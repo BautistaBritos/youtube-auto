@@ -84,7 +84,14 @@
             "candle dark"
           ]
         }
-      ]
+      ],
+      "publish": "now"
     }
-  ]
+  ],
+  "result": {
+    "rendered_at": "2026-12-14T22:30:00Z",
+    "short_ids": [
+      "cPuQ23CKnSg"
+    ]
+  }
 }
