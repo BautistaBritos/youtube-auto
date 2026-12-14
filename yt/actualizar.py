@@ -1,0 +1,82 @@
+"""Actualiza videos YA subidos (título, descripción, hashtags, tags, visibilidad/programación).
+
+Uso: python -m yt.actualizar scripts/done/<canal>/<id>.json [...]
+Lee del guion:
+  "title"/"description"/"hashtags"/"tags" (video largo, solo si "update_long": true)
+  shorts[i]: "title", "description", "publish": "now" | "YYYY-MM-DDTHH:MM:SSZ" | "private"
+Los IDs salen de result.video_id / result.short_ids.
+"""
+import json
+import sys
+from pathlib import Path
+
+from .config import load_channel
+from .upload import client, credentials_for
+
+FULL = {"es": "Video completo:", "en": "Full video:"}
+
+
+def update_video(yt, vid, title, description, tags, ch, publish=None, log=print):
+    snippet = {"title": title[:100], "description": description[:4900], "tags": tags,
+               "categoryId": ch["upload"].get("category_id", "27"),
+               "defaultLanguage": ch["upload"].get("default_language", ch["language"]),
+               "defaultAudioLanguage": ch["upload"].get("default_language", ch["language"])}
+    body = {"id": vid, "snippet": snippet}
+    parts = "snippet"
+    if publish:
+        status = {"selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False)),
+                  "embeddable": True, "publicStatsViewable": True}
+        if publish == "now":
+            status["privacyStatus"] = "public"
+        elif publish == "private":
+            status["privacyStatus"] = "private"
+        else:
+            status["privacyStatus"] = "private"
+            status["publishAt"] = publish
+        body["status"] = status
+        parts += ",status"
+    res = yt.videos().update(part=parts, body=body).execute()
+    st = res.get("status", {})
+    log(f"   ✓ {vid}: «{res['snippet']['title']}» → {st.get('privacyStatus', '?')}"
+        f"{' (programado ' + st['publishAt'] + ')' if st.get('publishAt') else ''}")
+    return res
+
+
+def run(path: Path, log=print):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    ch = load_channel(data["channel"])
+    cred = credentials_for(ch)
+    if not cred:
+        log(f"✗ {ch['id']}: sin credenciales")
+        return False
+    yt = client(cred)
+    r = data.get("result", {})
+    lang = ch["language"]
+    hs = [h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])]
+    log(f"▶ {ch['id']} / {data['id']}")
+    ok = True
+    if data.get("update_long") and r.get("video_id"):
+        desc = data["description"].strip() + ("\n\n" + " ".join(hs[:15]) if hs else "")
+        try:
+            update_video(yt, r["video_id"], data["title"], desc, data.get("tags", []), ch, data.get("publish"), log)
+        except Exception as e:  # noqa: BLE001
+            ok = False
+            log(f"   ✗ largo {r['video_id']}: {e}")
+    for sh, sid in zip(data.get("shorts", []), r.get("short_ids", [])):
+        title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
+        desc = sh.get("description", "").strip()
+        if r.get("video_id"):
+            desc += f"\n\n{FULL.get(lang, 'Full video:')} https://youtu.be/{r['video_id']}"
+        if hs:
+            desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])
+        try:
+            update_video(yt, sid, title, desc, data.get("tags", []) + ["shorts"], ch, sh.get("publish"), log)
+        except Exception as e:  # noqa: BLE001
+            ok = False
+            log(f"   ✗ short {sid}: {e}")
+    return ok
+
+
+if __name__ == "__main__":
+    results = [run(Path(f)) for f in sys.argv[1:]]
+    sys.exit(0 if all(results) else 1)

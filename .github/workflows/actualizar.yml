@@ -1,0 +1,23 @@
+name: Actualizar videos subidos
+on:
+  workflow_dispatch:
+    inputs:
+      scripts:
+        description: "Guiones (rutas separadas por espacio) de scripts/done/ a actualizar"
+        required: true
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Actualizar en YouTube
+        env:
+          YT_TOKEN_MISTERIOS_ES: ${{ secrets.YT_TOKEN_MISTERIOS_ES }}
+          YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
+          YT_TOKEN_FINANZAS_ES: ${{ secrets.YT_TOKEN_FINANZAS_ES }}
+          YT_TOKEN_FINANZAS_EN: ${{ secrets.YT_TOKEN_FINANZAS_EN }}
+        run: python -m yt.actualizar ${{ inputs.scripts }}

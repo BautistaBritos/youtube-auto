@@ -159,8 +159,8 @@
   ],
   "shorts": [
     {
-      "title": "Huyeron descalzos a 30 grados bajo cero",
-      "description": "El caso del Paso Dyatlov, 1959.",
+      "title": "Huyeron descalzos a -30 °C y nadie sabe por qué",
+      "description": "Nueve excursionistas cortaron su carpa desde adentro y salieron corriendo a la nieve. El caso real del Paso Dyatlov, 1959.",
       "segments": [
         {
           "text": "En 1959, nueve excursionistas cortaron su propia carpa desde adentro y salieron a la nieve. A treinta grados bajo cero. Casi todos descalzos. Adentro dejaron las botas, los abrigos y la comida. Dos aparecieron junto a una fogata, en ropa interior. Tres, en el camino de vuelta a la carpa. Y los últimos cuatro, meses después, en un barranco, con costillas rotas como si los hubiera chocado un auto, pero sin heridas por fuera. La investigación soviética lo cerró con una sola frase: una fuerza natural irresistible. ¿Qué hace que nueve expertos en montaña abandonen su único refugio en plena noche? En el canal te cuento la explicación que encontraron los científicos.",
@@ -173,11 +173,13 @@
           ]
         }
       ],
-      "hook": "Nadie sabe por qué huyeron"
+      "hook": "Nadie sabe por qué huyeron",
+      "title_original": "Huyeron descalzos a 30 grados bajo cero",
+      "publish": "now"
     },
     {
-      "title": "Un misterio de 60 años y la película Frozen",
-      "description": "Cómo una simulación de nieve explicó el Paso Dyatlov.",
+      "title": "Frozen resolvió un misterio de 60 años",
+      "description": "La simulación de nieve de Frozen ayudó a explicar qué pasó en el Paso Dyatlov. Historia real.",
       "segments": [
         {
           "text": "¿Qué tiene que ver la película Frozen con uno de los misterios más famosos del mundo? En 1959, nueve excursionistas murieron en el Paso Dyatlov, en Rusia, después de huir de su carpa en plena noche. Durante sesenta años hubo teorías de todo tipo: misiles secretos, ovnis, hasta el yeti. Pero en 2021, dos científicos suizos usaron una simulación basada en el código de animación de nieve de Frozen. Y mostraron que una pequeña placa de nieve pudo desprenderse durante la noche y caer sobre la carpa. Suficiente para romper costillas sin dejar marcas por fuera, y para que el grupo huyera hacia el bosque. ¿Misterio resuelto? No todos están convencidos. ¿Vos qué pensás?",
@@ -192,7 +194,9 @@
           ]
         }
       ],
-      "hook": "¿Frozen resolvió este misterio?"
+      "hook": "¿Frozen resolvió este misterio?",
+      "title_original": "Un misterio de 60 años y la película Frozen",
+      "publish": "2026-12-15T23:00:00Z"
     }
   ],
   "result": {

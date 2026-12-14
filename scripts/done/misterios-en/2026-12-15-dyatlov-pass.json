@@ -159,8 +159,8 @@
   ],
   "shorts": [
     {
-      "title": "They Fled Barefoot at -30 Degrees",
-      "description": "The Dyatlov Pass case, 1959.",
+      "title": "They Ran Barefoot Into -30°C… and No One Knows Why",
+      "description": "Nine hikers cut their tent open from the inside and ran into the snow. The true story of the Dyatlov Pass, 1959.",
       "segments": [
         {
           "text": "In 1959, nine hikers cut open their own tent from the inside and walked out into the snow. At minus thirty degrees. Most of them barefoot. They left their boots, their coats, and their food behind. Two were found next to a small fire, in their underwear. Three were found on the way back to the tent. And the last four turned up months later in a ravine, with ribs broken as if they'd been hit by a car, but almost no marks on the outside. The Soviet investigation closed the case with a single phrase: a compelling natural force. So what makes nine mountain experts abandon their only shelter in the middle of the night? The scientific answer is on the channel.",
@@ -173,11 +173,13 @@
           ]
         }
       ],
-      "hook": "Why did they run?"
+      "hook": "Why did they run?",
+      "title_original": "They Fled Barefoot at -30 Degrees",
+      "publish": "now"
     },
     {
-      "title": "How Frozen Helped Solve a 60-Year Mystery",
-      "description": "A snow simulation and the Dyatlov Pass incident.",
+      "title": "Frozen Solved a 60-Year-Old Mystery",
+      "description": "The snow simulation from Frozen helped explain what happened at the Dyatlov Pass. A true story.",
       "segments": [
         {
           "text": "What does the movie Frozen have to do with one of the most famous mysteries in the world? In 1959, nine hikers died at Dyatlov Pass, in Russia, after fleeing their tent in the middle of the night. For sixty years, the theories went wild: secret missiles, UFOs, even the Yeti. But in 2021, two Swiss scientists ran a simulation based on the snow animation code from Frozen. They showed that a small slab of snow could have broken loose during the night and landed on the tent. Enough to break ribs without leaving marks on the outside, and enough to send the group running for the trees. Mystery solved? Not everyone is convinced. What do you think?",
@@ -192,7 +194,9 @@
           ]
         }
       ],
-      "hook": "Did Frozen solve this mystery?"
+      "hook": "Did Frozen solve this mystery?",
+      "title_original": "How Frozen Helped Solve a 60-Year Mystery",
+      "publish": "2026-12-16T00:00:00Z"
     }
   ],
   "result": {
