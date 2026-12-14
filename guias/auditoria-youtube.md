@@ -19,6 +19,8 @@ console.cloud.google.com → elegir proyecto → Panel → "Te damos la bienveni
 - Sitio web: `https://bautistabritos.github.io/youtube-auto/`
 
 ## Sección 3 (usuarios, monetización, Google)
+- Describe el trabajo de tu organización en relación con YouTube:
+  `I am an independent creator who runs two YouTube channels: "Lo Que Ocultó la Historia" (Spanish) and "What History Hid" (English). Both publish original educational videos and Shorts about historical mysteries and little-known history, with narration, licensed stock footage, public-domain archive images and on-screen sources. My API client is an internal publishing tool used only by me: a scheduled job renders each of my own videos and uploads it to my own channels with videos.insert, sets the custom thumbnail with thumbnails.set and confirms the authorized channel with channels.list (mine=true). It has no other users, no public interface, and it does not read, store or display any YouTube data from other users or channels. The value for viewers is a steady schedule of well-researched, original history content in two languages.`
 - Usuarios: **solo "Usuarios internos"**
 - Modelo de monetización: **solo "Otra opción (especificar)"**:
   `The tool itself is not monetized and has no users. It only uploads my own original videos to my own YouTube channels, which may earn revenue through the YouTube Partner Program.`
