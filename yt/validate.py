@@ -1,0 +1,87 @@
+"""Valida los guiones JSON de scripts/queue antes de renderizar.
+
+Uso:  python -m yt.validate [archivo.json ...]   (sin argumentos: toda la cola)
+"""
+import json
+import sys
+from pathlib import Path
+
+from .config import QUEUE_DIR, CHANNELS_DIR
+
+WPM = {"es": 165, "en": 160}  # palabras por minuto aproximadas de la voz
+
+
+def _words(segments):
+    return sum(len(s.get("text", "").split()) for s in segments)
+
+
+def _check_segments(segs, where, errors):
+    if not isinstance(segs, list) or not segs:
+        errors.append(f"{where}: 'segments' debe ser una lista no vacía")
+        return
+    for i, s in enumerate(segs):
+        if not isinstance(s.get("text"), str) or len(s["text"].strip()) < 5:
+            errors.append(f"{where}.segments[{i}]: falta 'text'")
+        v = s.get("visuals")
+        if not isinstance(v, list) or not v or not all(isinstance(x, str) and x.strip() for x in v):
+            errors.append(f"{where}.segments[{i}]: 'visuals' debe ser lista de búsquedas (strings)")
+
+
+def validate_script(path: Path) -> tuple[list[str], list[str]]:
+    errors, warnings = [], []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        return [f"JSON inválido: {e}"], []
+    ch = data.get("channel")
+    if not ch or not (CHANNELS_DIR / f"{ch}.yaml").exists():
+        errors.append(f"'channel' inválido: {ch!r}")
+    for k in ("id", "title", "description", "thumbnail_text"):
+        if not isinstance(data.get(k), str) or not data[k].strip():
+            errors.append(f"falta '{k}'")
+    if len(data.get("title", "")) > 100:
+        errors.append("el título supera 100 caracteres (límite de YouTube)")
+    if len(data.get("description", "")) > 4500:
+        errors.append("la descripción es demasiado larga")
+    tags = data.get("tags", [])
+    if not isinstance(tags, list) or len(",".join(tags)) > 480:
+        errors.append("'tags' debe ser lista y sumar menos de 480 caracteres")
+    _check_segments(data.get("segments"), "video", errors)
+    lang = (ch or "x-es").split("-")[-1]
+    if isinstance(data.get("segments"), list):
+        mins = _words(data["segments"]) / WPM.get(lang, 160)
+        if mins < 6:
+            warnings.append(f"video largo de ~{mins:.1f} min (ideal 8-12 min)")
+        if mins > 16:
+            warnings.append(f"video largo de ~{mins:.1f} min, ¿demasiado?")
+    for j, sh in enumerate(data.get("shorts", []) or []):
+        where = f"shorts[{j}]"
+        if not isinstance(sh.get("title"), str) or not sh["title"].strip():
+            errors.append(f"{where}: falta 'title'")
+        _check_segments(sh.get("segments"), where, errors)
+        if isinstance(sh.get("segments"), list):
+            secs = _words(sh["segments"]) / WPM.get(lang, 160) * 60
+            if secs > 58:
+                errors.append(f"{where}: ~{secs:.0f}s, un Short debe durar menos de 60s")
+    return errors, warnings
+
+
+def main(argv):
+    files = [Path(a) for a in argv] or sorted(QUEUE_DIR.rglob("*.json"))
+    bad = 0
+    for f in files:
+        errs, warns = validate_script(f)
+        status = "OK " if not errs else "ERR"
+        print(f"[{status}] {f}")
+        for e in errs:
+            print(f"   ✗ {e}")
+        for w in warns:
+            print(f"   ! {w}")
+        bad += bool(errs)
+    if not files:
+        print("Cola vacía.")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

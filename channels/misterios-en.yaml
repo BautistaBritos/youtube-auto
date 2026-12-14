@@ -1,0 +1,17 @@
+# Canal: Historia oscura y misterios (inglés)
+id: misterios-en
+enabled: true
+language: en
+niche: misterios
+voice: en-US-ChristopherNeural
+voice_rate: "+0%"
+voice_pitch: "-4Hz"
+style:
+  accent: "#FFD400"     # color de la palabra resaltada en subtítulos
+  grade: dark           # dark | neutral  (tono de color de las imágenes)
+upload:
+  token_secret: YT_TOKEN_MISTERIOS_EN   # nombre del secreto de GitHub con el refresh token
+  category_id: "27"                     # 27 = Educación
+  privacy: private                      # private | unlisted | public
+  default_language: en
+  made_for_kids: false

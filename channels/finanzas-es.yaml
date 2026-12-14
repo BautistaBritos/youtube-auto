@@ -1,0 +1,17 @@
+# Canal: Finanzas personales (español)
+id: finanzas-es
+enabled: false
+language: es
+niche: finanzas
+voice: es-MX-JorgeNeural
+voice_rate: "+6%"
+voice_pitch: "+0Hz"
+style:
+  accent: "#3DDC84"     # color de la palabra resaltada en subtítulos
+  grade: neutral           # dark | neutral  (tono de color de las imágenes)
+upload:
+  token_secret: YT_TOKEN_FINANZAS_ES   # nombre del secreto de GitHub con el refresh token
+  category_id: "27"                     # 27 = Educación
+  privacy: private                      # private | unlisted | public
+  default_language: es
+  made_for_kids: false
