@@ -37,7 +37,11 @@ class MediaLibrary:
         p = self.cache / f"q_{h}.json"
         if p.exists():
             return json.loads(p.read_text())
-        r = requests.get(url, params=params, headers=UA, timeout=30)
+        for attempt in range(4):
+            r = requests.get(url, params=params, headers=UA, timeout=30)
+            if r.status_code != 429:
+                break
+            time.sleep(min(int(r.headers.get("Retry-After", "10") or 10), 60) + attempt * 5)
         r.raise_for_status()
         data = r.json()
         p.write_text(json.dumps(data))

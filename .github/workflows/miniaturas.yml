@@ -8,6 +8,9 @@ on:
       scripts:
         description: "Guiones (rutas separadas por espacio) para generar sus miniaturas llamativas; opcional"
         required: false
+      buscar:
+        description: "Búsquedas en Wikimedia Commons separadas por ';' (solo lista resultados)"
+        required: false
 permissions:
   contents: write
   actions: read
@@ -16,6 +19,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Buscar en Commons
+        if: ${{ inputs.buscar != '' }}
+        env:
+          Q: ${{ inputs.buscar }}
+        run: |
+          pip install -q pillow requests pyyaml
+          python -m yt.miniatura --buscar "$Q"
       - name: Miniaturas llamativas desde guiones
         if: ${{ inputs.scripts != '' }}
         env:

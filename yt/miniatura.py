@@ -7,7 +7,9 @@ Spec (en el JSON del guion, lista "thumbnails"; la primera es la que se sube):
    "text": "*FROZEN* LO RESOLVIÓ",              # *palabra* = color destacado; "/" = salto de línea
    "highlight": "#7FDBFF",                      # opcional, color de las palabras destacadas (default: acento)
    "badge": "CASO REAL · 1959",                 # opcional, etiqueta roja arriba
-   "arrow": true}                               # opcional (default true si hay inset)
+   "arrow": true,                               # opcional (default true si hay inset)
+   "inset_crop": [0.05, 0.1, 0.45, 0.9]}        # opcional: recorte (x0,y0,x1,y1 en fracciones) de la imagen del círculo
+  bg/inset también aceptan "file:Nombre exacto.jpg" (archivo concreto de Wikimedia Commons).
 Uso suelto: python -m yt.miniatura scripts/done/<canal>/<id>.json  -> previews/<canal>/<id>-miniatura-N.jpg
 """
 import json
@@ -63,7 +65,8 @@ def _arrow(draw: ImageDraw.ImageDraw, p0, p1, width=22, color=RED):
 
 
 def make_clickbait(bg: Path, out: Path, text: str, accent="#FFD400", inset: Path | None = None,
-                   highlight: str | None = None, badge: str | None = None, arrow: bool | None = None) -> Path:
+                   highlight: str | None = None, badge: str | None = None, arrow: bool | None = None,
+                   inset_crop: list | None = None) -> Path:
     img = _cover(Image.open(bg), W, H)
     img = ImageEnhance.Contrast(img).enhance(1.35)
     img = ImageEnhance.Color(img).enhance(1.35)
@@ -85,7 +88,11 @@ def make_clickbait(bg: Path, out: Path, text: str, accent="#FFD400", inset: Path
     if inset:
         r = 205
         cx, cy = W - r - 55, H // 2 + 10
-        face = _cover(Image.open(inset), 2 * r, 2 * r, focus_y=0.3)
+        src = Image.open(inset)
+        if inset_crop:
+            x0, y0, x1, y1 = inset_crop
+            src = src.crop((int(x0 * src.width), int(y0 * src.height), int(x1 * src.width), int(y1 * src.height)))
+        face = _cover(src, 2 * r, 2 * r, focus_y=0.3)
         face = ImageEnhance.Contrast(face).enhance(1.2)
         mask = Image.new("L", (2 * r, 2 * r), 0)
         ImageDraw.Draw(mask).ellipse((0, 0, 2 * r, 2 * r), fill=255)
@@ -155,6 +162,8 @@ def make_clickbait(bg: Path, out: Path, text: str, accent="#FFD400", inset: Path
 
 
 def _fetch(lib, query: str) -> Path | None:
+    if query.lower().startswith("file:"):
+        return _commons_file(lib, query[5:].strip())
     for item in lib.search(query):
         if item["kind"] != "image" or not item.get("url"):
             continue
@@ -164,6 +173,38 @@ def _fetch(lib, query: str) -> Path | None:
                 lib.credits.append(item["credit"])
             return p
     return None
+
+
+def _commons_file(lib, name: str) -> Path | None:
+    from .media import COMMONS
+    data = lib._cached_json(COMMONS, {"action": "query", "format": "json", "titles": "File:" + name,
+                                      "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 1600})
+    for page in data.get("query", {}).get("pages", {}).values():
+        ii = (page.get("imageinfo") or [{}])[0]
+        if ii.get("url"):
+            meta = ii.get("extmetadata", {})
+            artist = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:80]
+            item = {"id": f"wc{page.get('pageid')}", "kind": "image", "url": ii.get("thumburl") or ii["url"]}
+            p = lib._download(item)
+            if p:
+                lib.credits.append(f"{name} — {artist or 'Wikimedia Commons'} ({meta.get('LicenseShortName', {}).get('value', '')})")
+            return p
+    return None
+
+
+def search_report(queries):
+    """Lista lo que hay en Commons para cada búsqueda (para elegir archivos exactos)."""
+    from .media import COMMONS, MediaLibrary
+    lib = MediaLibrary(WORK_DIR / "_media", vertical=False)
+    for q in queries:
+        data = lib._cached_json(COMMONS, {"action": "query", "format": "json", "generator": "search",
+                                          "gsrnamespace": 6, "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": 40,
+                                          "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 400})
+        print(f"## {q}")
+        for page in sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+            ii = (page.get("imageinfo") or [{}])[0]
+            lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
+            print(f"{page['title'][5:]} | {ii.get('width')}x{ii.get('height')} | {lic} | {ii.get('thumburl')}")
 
 
 def build_all(data: dict, channel: dict, clean_frame: Path | None = None, log=print) -> list[Path]:
@@ -182,7 +223,7 @@ def build_all(data: dict, channel: dict, clean_frame: Path | None = None, log=pr
             inset = _fetch(lib, sp["inset"]) if sp.get("inset") else None
             out = ROOT / "previews" / channel["id"] / f"{data['id']}-miniatura-{i}.jpg"
             make_clickbait(Path(bg), out, sp["text"], channel["style"]["accent"], inset,
-                           sp.get("highlight"), sp.get("badge"), sp.get("arrow"))
+                           sp.get("highlight"), sp.get("badge"), sp.get("arrow"), sp.get("inset_crop"))
             outs.append(out)
             log(f"   miniatura {i}: {out.relative_to(ROOT)}")
         except Exception as e:  # noqa: BLE001
@@ -193,6 +234,9 @@ def build_all(data: dict, channel: dict, clean_frame: Path | None = None, log=pr
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--buscar"]:
+        search_report([q for q in " ".join(sys.argv[2:]).split(";") if q.strip()])
+        sys.exit(0)
     for f in sys.argv[1:]:
         data = json.loads(Path(f).read_text())
         build_all(data, load_channel(data["channel"]))
