@@ -179,5 +179,19 @@
       ],
       "hook": "Did Frozen solve this mystery?"
     }
-  ]
+  ],
+  "result": {
+    "rendered_at": "2026-12-14T19:04:09Z",
+    "duration": 452.784,
+    "files": [
+      "misterios-en/2026-12-15-dyatlov-pass/video.mp4",
+      "misterios-en/2026-12-15-dyatlov-pass/short_1.mp4",
+      "misterios-en/2026-12-15-dyatlov-pass/short_2.mp4"
+    ],
+    "video_id": "4xvoCV_5or4",
+    "short_ids": [
+      "u7hgDlLxorc",
+      "HN82i2g9BUk"
+    ]
+  }
 }
