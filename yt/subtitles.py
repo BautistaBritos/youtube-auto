@@ -29,7 +29,7 @@ def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=()
         font, fsize, per, margin_v, align, outline = "Archivo Black", 58, 6, 70, 2, 4
     acc = _ass_color(accent)
     if vertical:  # etiqueta tipo "hook" con fondo de color
-        card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 84, "&H00000000", acc, acc, 3, 18, int(H * 0.13)
+        card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 112, "&H00000000", acc, acc, 3, 18, int(H * 0.13)
     else:
         card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 110, "&H00FFFFFF", "&H00000000", "&H80000000", 1, 6, 80
     header = f"""[Script Info]

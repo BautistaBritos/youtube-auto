@@ -6,6 +6,7 @@ Fuentes:
 Sin clave o sin resultados se usa un fondo generado (nunca se corta el render).
 """
 import hashlib
+import math
 import time
 import json
 import os
@@ -42,22 +43,40 @@ class MediaLibrary:
         p.write_text(json.dumps(data))
         return data
 
+    @staticmethod
+    def _score(query: str, tags: str) -> int:
+        """Cuántas palabras de la búsqueda aparecen en las etiquetas del recurso (compara raíces)."""
+        stop = {"of", "the", "in", "a", "an", "and", "at", "on", "with", "old", "de", "la", "el"}
+        words = [w for w in re.findall(r"[a-z]+", query.lower()) if w not in stop and len(w) > 2]
+        tagw = re.findall(r"[a-z]+", (tags or "").lower())
+        return sum(any(t[:4] == w[:4] for t in tagw) for w in words), len(words)
+
+    def _relevant(self, q, hits):
+        """Se queda con los resultados que de verdad coinciden con la búsqueda, mejores primero."""
+        scored = []
+        for h in hits:
+            sc, n = self._score(q, h.get("tags", ""))
+            if sc >= max(1, math.ceil(n * 0.6)):
+                scored.append((sc, h))
+        scored.sort(key=lambda x: -x[0])
+        return [h for _, h in scored]
+
     def _pixabay(self, q):
         if not self.key:
             return []
         out = []
         try:
             orient = "vertical" if self.vertical else "horizontal"
-            v = self._cached_json(PIXABAY + "videos/", {"key": self.key, "q": q[:100], "per_page": 15,
+            v = self._cached_json(PIXABAY + "videos/", {"key": self.key, "q": q[:100], "per_page": 30,
                                                          "safesearch": "true"})
-            for hit in v.get("hits", []):
+            for hit in self._relevant(q, v.get("hits", [])):
                 vids = hit.get("videos", {})
                 pick = vids.get("large") if vids.get("large", {}).get("url") else vids.get("medium")
                 if pick and pick.get("url") and hit.get("duration", 0) >= 3:
                     out.append({"id": f"pv{hit['id']}", "kind": "video", "url": pick["url"]})
-            im = self._cached_json(PIXABAY, {"key": self.key, "q": q[:100], "per_page": 10, "image_type": "photo",
+            im = self._cached_json(PIXABAY, {"key": self.key, "q": q[:100], "per_page": 30, "image_type": "photo",
                                              "orientation": orient, "safesearch": "true"})
-            for hit in im.get("hits", []):
+            for hit in self._relevant(q, im.get("hits", [])):
                 out.append({"id": f"pi{hit['id']}", "kind": "image", "url": hit.get("largeImageURL")})
         except Exception as e:  # noqa: BLE001
             print(f"   [media] Pixabay falló para {q!r}: {e}")
