@@ -58,8 +58,12 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
             if len(t["text"].replace("*", "").replace("/", " ").split()) > 5:
                 warnings.append(f"thumbnails[{i}]: más de 5 palabras, en miniatura se lee mal")
     hs = data.get("hashtags", [])
-    if not isinstance(hs, list) or len(hs) > 3:
-        errors.append("'hashtags' debe ser una lista de hasta 3")
+    if not isinstance(hs, list) or len(hs) > 15:
+        errors.append("'hashtags' debe ser una lista de hasta 15 (con más, YouTube los ignora todos)")
+    elif len(hs) < 10:
+        warnings.append("pocos hashtags: usá 12-15 (los 3 primeros son los que se ven)")
+    if isinstance(tags, list) and len(",".join(tags)) < 300:
+        warnings.append("pocas tags: aprovechá ~450 caracteres (caso, variantes, gancho famoso, nicho)")
     _check_segments(data.get("segments"), "video", errors)
     lang = (ch or "x-es").split("-")[-1]
     if isinstance(data.get("segments"), list):

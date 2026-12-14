@@ -111,10 +111,14 @@ fiel al video. Todo lo que promete el título y la miniatura tiene que pasar en 
   - `badge`: etiqueta roja corta ("CASO REAL · 1959", "-30 °C", "9 MUERTOS", "NUNCA RESUELTO").
   - `highlight` opcional: color de la palabra destacada (ej. celeste hielo `#7FDBFF`, rojo
     `#FF3B30`); por defecto el amarillo del canal.
-- `hashtags`: exactamente 3 (aparecen arriba del título): 1 del nicho (#misterios /
-  #mysteries), 1 del caso (#pasodyatlov), 1 del gancho pop si lo hay (#frozen).
-- `tags`: 10-15, primero el caso y sus variantes de búsqueda, después el gancho pop
-  ("frozen", "frozen historia real"), después el nicho.
+- `hashtags`: 12-15 (nunca más de 15: YouTube ignora todos). **Los 3 primeros se ven arriba
+  del título**: nicho (#misterios / #mystery), caso (#pasodyatlov), gancho famoso (#frozen).
+  Después: personajes/marcas del gancho (#olaf #disney), nicho amplio (#historia #curiosidades
+  #datoscuriosos #casosreales), tema (#urss #ciencia), formato (#documental).
+- `tags`: 20-25, aprovechando ~450 caracteres: el caso y todas sus variantes de búsqueda
+  (incluso mal escritas: "diatlov"), preguntas ("qué pasó en el paso dyatlov"), el gancho
+  famoso ("frozen", "frozen historia real", "olaf"), el nicho ("misterios sin resolver").
+  Solo cosas que tengan que ver con el video.
 - Shorts: el `title` también con gancho (≤ 50 caracteres) y el `hook` distinto del título.
 
 **Shorts (120-150 palabras; la voz va más rápida, ~45-55 s):**

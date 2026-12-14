@@ -78,8 +78,8 @@ def process(path: Path, do_upload: bool) -> bool:
         (tk / f"{name}.txt").write_text(f"{caption}\n\n{hashtags}".strip()[:2200], encoding="utf-8")
 
     description = data["description"].strip()
-    tags_line = " ".join(h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])[:3])
-    if tags_line:  # YouTube muestra los 3 primeros hashtags arriba del título
+    tags_line = " ".join(h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])[:15])
+    if tags_line:  # hasta 15 (más de 15 = YouTube ignora todos); los 3 primeros se ven arriba del título
         description += "\n\n" + tags_line
     credits = sorted(set(info["credits"] + [c for _, _, si in shorts for c in si["credits"]]))
     if credits:
@@ -100,7 +100,7 @@ def process(path: Path, do_upload: bool) -> bool:
         for j, (sh, sp, _) in enumerate(shorts):
             title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:90]} #shorts"
             desc = (sh.get("description", "") + f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{vid}"
-                    + (f"\n\n#shorts {tags_line}" if tags_line else "")).strip()
+                    + (f"\n\n#shorts " + " ".join(tags_line.split()[:9]) if tags_line else "")).strip()
             sid = upload_video(yt, sp, title, desc, data.get("tags", []), ch, None,
                                next_slot(times[j] if j < len(times) else None), log)
             result["short_ids"].append(sid)

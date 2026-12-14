@@ -25,8 +25,10 @@ renderice tiene que seguir esto.
     globos, estatuas, museos de cera, cosplay. Buscar con el flujo "Extraer miniaturas"
     (campo `buscar`) y usar el archivo exacto con `file:Nombre.jpg` + `inset_crop` para
     agrandar al personaje.
-- **Hashtags**: 3 en la descripción (nicho + caso + gancho famoso), y muchas `tags`
-  (caso, variantes de búsqueda, el gancho famoso, el nicho).
+- **Hashtags**: 12-15 en la descripción (máximo 15). Los 3 primeros, los que se ven arriba
+  del título: nicho + caso + gancho famoso. Después personajes, nicho amplio, tema, formato.
+- **Tags**: 20-25 (~450 caracteres): caso + variantes y errores de escritura + preguntas +
+  gancho famoso + nicho. Todo relacionado con el video (si no, YouTube lo toma como spam).
 - **Descripción**: 2-3 frases que enganchen con el gancho famoso, fuentes y créditos.
 
 ## Videos
