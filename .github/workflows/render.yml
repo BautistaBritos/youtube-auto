@@ -18,7 +18,11 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:   # cada canal en su propia máquina, en paralelo
+        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en]
     steps:
       - uses: actions/checkout@v4
 
@@ -32,7 +36,13 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt
 
+      - name: ¿Hay guiones para este canal?
+        id: q
+        run: |
+          if ls scripts/queue/${{ matrix.channel }}/*.json >/dev/null 2>&1; then echo "go=1" >> $GITHUB_OUTPUT; fi
+
       - name: Validar guiones
+        if: steps.q.outputs.go == '1'
         run: python -m yt.validate
 
       - name: Renderizar y subir
@@ -42,13 +52,14 @@ jobs:
           YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
           YT_TOKEN_FINANZAS_ES: ${{ secrets.YT_TOKEN_FINANZAS_ES }}
           YT_TOKEN_FINANZAS_EN: ${{ secrets.YT_TOKEN_FINANZAS_EN }}
-        run: python -m yt.build
+        if: steps.q.outputs.go == '1'
+        run: python -m yt.build --channel ${{ matrix.channel }}
 
       - name: Guardar videos para descargar (7 días)
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: videos-${{ github.run_number }}
+          name: videos-${{ github.run_number }}-${{ matrix.channel }}
           path: out/
           retention-days: 7
           if-no-files-found: ignore
@@ -57,13 +68,13 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: tiktok-${{ github.run_number }}
+          name: tiktok-${{ github.run_number }}-${{ matrix.channel }}
           path: out/**/tiktok/
           retention-days: 10
           if-no-files-found: ignore
 
       - name: Guardar estado de la cola
-        if: always()
+        if: always() && steps.q.outputs.go == '1'
         run: |
           git config user.name "render-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
