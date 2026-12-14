@@ -63,6 +63,11 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     if len(data.get("title", "")) > 70:
         warnings.append("título de más de 70 caracteres: en celular se corta (ideal 45-65)")
     thumbs = data.get("thumbnails")
+    for tsp in thumbs or []:
+        ins = tsp.get("inset") if isinstance(tsp, dict) else None
+        first = ins if isinstance(ins, str) else (ins or [None])[0]
+        if isinstance(first, str) and first.startswith("wiki:"):
+            warnings.append(f"miniatura con inset {first!r}: la búsqueda puede traer una foto equivocada; usá file: con el título exacto (verificá con buscar=)")
     if shorts_only:
         pass
     elif not thumbs:

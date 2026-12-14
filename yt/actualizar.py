@@ -3,6 +3,7 @@
 Uso: python -m yt.actualizar scripts/done/<canal>/<id>.json [...]
 Lee del guion:
   "title"/"description"/"hashtags"/"tags" (video largo, solo si "update_long": true)
+  "update_thumbnail": true -> regenera "thumbnails" y reemplaza la del video largo
   shorts[i]: "title", "description", "publish": "now" | "YYYY-MM-DDTHH:MM:SSZ" | "private"
 Los IDs salen de result.video_id / result.short_ids.
 """
@@ -55,6 +56,20 @@ def run(path: Path, log=print):
     hs = [h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])]
     log(f"▶ {ch['id']} / {data['id']}")
     ok = True
+    if data.get("update_thumbnail") and r.get("video_id"):  # rehace la miniatura y la reemplaza en YouTube
+        from googleapiclient.http import MediaFileUpload
+        from .miniatura import build_all
+        outs = build_all(data, ch, None, log)
+        if outs:
+            try:
+                yt.thumbnails().set(videoId=r["video_id"], media_body=MediaFileUpload(str(outs[0]))).execute()
+                log(f"   ✓ miniatura nueva en {r['video_id']}")
+            except Exception as e:  # noqa: BLE001
+                ok = False
+                log(f"   ✗ miniatura {r['video_id']}: {e}")
+        else:
+            ok = False
+            log("   ✗ no se pudo generar la miniatura")
     if data.get("update_long") and r.get("video_id"):
         desc = data["description"].strip() + ("\n\n" + " ".join(hs[:15]) if hs else "")
         try:
@@ -62,7 +77,7 @@ def run(path: Path, log=print):
         except Exception as e:  # noqa: BLE001
             ok = False
             log(f"   ✗ largo {r['video_id']}: {e}")
-    for sh, sid in zip(data.get("shorts", []), r.get("short_ids", [])):
+    for sh, sid in zip(data.get("shorts", []) if data.get("update_shorts", True) else [], r.get("short_ids", [])):
         title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
         desc = sh.get("description", "").strip()
         if r.get("video_id"):

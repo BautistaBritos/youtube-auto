@@ -47,7 +47,7 @@
     {
       "bg": "file:Titanic sinking, painting by Willy Stöwer.jpg",
       "inset": [
-        "wiki:Charles Joughin Titanic baker",
+        "file:Charles Joughin.jpg",
         "file:Lifeboat 6 RMS Titanic.jpg"
       ],
       "text": "SOBREVIVIÓ / *BORRACHO*",
@@ -55,7 +55,10 @@
     },
     {
       "bg": "file:Stöwer Titanic.jpg",
-      "inset": "file:Lifeboat 6 RMS Titanic.jpg",
+      "inset": [
+        "file:Charles Joughin.jpg",
+        "file:Lifeboat 6 RMS Titanic.jpg"
+      ],
       "text": "2 HORAS EN / *AGUA HELADA*",
       "highlight": "#7FDBFF",
       "badge": "-2 °C"
@@ -63,7 +66,10 @@
     {
       "bg": "frame",
       "text": "SALE EN LA / *PELÍCULA*",
-      "badge": "HISTORIA REAL"
+      "badge": "HISTORIA REAL",
+      "inset": [
+        "file:Charles Joughin.jpg"
+      ]
     }
   ],
   "segments": [
@@ -311,5 +317,7 @@
     "rendered_at": "2026-12-14T22:52:15Z",
     "duration": 411.336,
     "video_id": "Xxu2yRQ-4wo"
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }
