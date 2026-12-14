@@ -6,6 +6,7 @@ Fuentes:
 Sin clave o sin resultados se usa un fondo generado (nunca se corta el render).
 """
 import hashlib
+import time
 import json
 import os
 import re
@@ -13,7 +14,7 @@ from pathlib import Path
 
 import requests
 
-UA = {"User-Agent": "youtube-auto-render/1.0 (video pipeline; contact via repository)"}
+UA = {"User-Agent": "youtube-auto-render/1.0 (https://github.com/BautistaBritos/youtube-auto) python-requests"}
 PIXABAY = "https://pixabay.com/api/"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 
@@ -66,7 +67,7 @@ class MediaLibrary:
             data = self._cached_json(COMMONS, {
                 "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                 "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": 12, "prop": "imageinfo",
-                "iiprop": "url|size|extmetadata", "iiurlwidth": 2400})
+                "iiprop": "url|size|extmetadata", "iiurlwidth": 1920})
         except Exception as e:  # noqa: BLE001
             print(f"   [media] Commons falló para {q!r}: {e}")
             return []
@@ -99,17 +100,25 @@ class MediaLibrary:
         p = self.cache / f"{item['id']}{ext}"
         if p.exists() and p.stat().st_size > 0:
             return p
-        try:
-            with requests.get(item["url"], headers=UA, timeout=120, stream=True) as r:
-                r.raise_for_status()
-                with open(p, "wb") as f:
-                    for chunk in r.iter_content(1 << 16):
-                        f.write(chunk)
-            return p
-        except Exception as e:  # noqa: BLE001
-            print(f"   [media] descarga falló {item['url']}: {e}")
-            p.unlink(missing_ok=True)
-            return None
+        wiki = "wikimedia.org" in item["url"]
+        for attempt in range(4):
+            if wiki:
+                time.sleep(1.2 + attempt * 4)  # Wikimedia limita descargas rápidas: vamos despacio
+            try:
+                with requests.get(item["url"], headers=UA, timeout=120, stream=True) as r:
+                    if r.status_code == 429:
+                        wait = min(int(r.headers.get("Retry-After", "10") or 10), 60)
+                        time.sleep(wait)
+                        continue
+                    r.raise_for_status()
+                    with open(p, "wb") as f:
+                        for chunk in r.iter_content(1 << 16):
+                            f.write(chunk)
+                return p
+            except Exception as e:  # noqa: BLE001
+                print(f"   [media] descarga falló ({attempt + 1}/4) {item['id']}: {str(e)[:120]}")
+                p.unlink(missing_ok=True)
+        return None
 
     def next_asset(self, queries: list[str], start: int):
         """Devuelve (kind, path) del siguiente recurso no usado, rotando entre las búsquedas."""

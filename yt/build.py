@@ -7,12 +7,13 @@
 import argparse
 import json
 import shutil
+import subprocess
 import sys
 import time
 import traceback
 from pathlib import Path
 
-from .config import QUEUE_DIR, DONE_DIR, WORK_DIR, OUT_DIR, LONG_SIZE, SHORT_SIZE, load_channel
+from .config import ROOT, QUEUE_DIR, DONE_DIR, WORK_DIR, OUT_DIR, LONG_SIZE, SHORT_SIZE, load_channel
 from .render import render
 from .thumbnail import make_thumbnail
 from .upload import client, credentials_for, next_slot, upload_video
@@ -84,6 +85,21 @@ def process(path: Path, do_upload: bool) -> bool:
             result["short_ids"].append(sid)
     else:
         log("   (sin credenciales de YouTube para este canal: queda sólo renderizado, para descargar)")
+
+    # hoja de vista previa (12 cuadros) que queda en el repo para revisar la calidad
+    try:
+        prev = ROOT / "previews" / ch["id"] / f"{data['id']}.jpg"
+        prev.parent.mkdir(parents=True, exist_ok=True)
+        step = max(info["duration"] / 12, 1)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(long_mp4), "-vf",
+                        f"fps=1/{step:.2f},scale=640:-2,tile=3x4:padding=6", "-frames:v", "1", "-q:v", "4", str(prev)],
+                       check=True)
+        if shorts:
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(shorts[0][1]), "-vf",
+                            "fps=1/6,scale=270:-2,tile=4x2:padding=6", "-frames:v", "1", "-q:v", "4",
+                            str(prev.with_name(prev.stem + "-short.jpg"))], check=True)
+    except Exception as e:  # noqa: BLE001
+        log(f"   ! no se pudo crear la vista previa: {e}")
 
     # mover a done/ con el resultado
     data["result"] = result
