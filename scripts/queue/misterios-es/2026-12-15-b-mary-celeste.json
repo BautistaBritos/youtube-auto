@@ -1,0 +1,320 @@
+{
+  "id": "2026-12-15-b-mary-celeste",
+  "channel": "misterios-es",
+  "title": "El barco fantasma que el creador de Sherlock Holmes hizo famoso",
+  "description": "En 1872 encontraron el Mary Celeste navegando solo en el Atlántico: 10 personas desaparecidas, comida para seis meses y ni una pista. Años después, Arthur Conan Doyle, el futuro creador de Sherlock Holmes, escribió un cuento que convirtió el caso en leyenda y llenó la historia de mitos. Qué pasó de verdad y qué se inventó.\n\nFuentes:\n- Royal Museums Greenwich: The mystery of the Mary Celeste\n- Smithsonian Magazine: Abandoned Ship: The Mary Celeste\n- Conan Doyle, A. (1884). J. Habakuk Jephson's Statement, The Cornhill Magazine\n- History.com: What happened to the Mary Celeste?",
+  "tags": [
+    "mary celeste",
+    "barco fantasma",
+    "misterio del mary celeste",
+    "marie celeste",
+    "barco fantasma real",
+    "qué pasó con el mary celeste",
+    "barcos abandonados",
+    "sherlock holmes",
+    "arthur conan doyle",
+    "conan doyle mary celeste",
+    "misterios del mar",
+    "misterios sin resolver",
+    "benjamin briggs",
+    "dei gratia",
+    "triángulo de las bermudas",
+    "desapariciones misteriosas",
+    "casos sin resolver",
+    "curiosidades",
+    "historia real",
+    "misterios de la historia",
+    "maria celeste barco"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#maryceleste",
+    "#sherlockholmes",
+    "#barcofantasma",
+    "#conandoyle",
+    "#misteriosdelmar",
+    "#historiareal",
+    "#casosreales",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historia",
+    "#misteriossinresolver",
+    "#barcos",
+    "#desapariciones",
+    "#documental"
+  ],
+  "thumbnail_text": "10 DESAPARECIDOS",
+  "thumbnails": [
+    {
+      "bg": "file:Mary Celeste as Amazon in 1861.jpg",
+      "inset": [
+        "file:Arthur Conan Doyle by Herbert Rose Barraud 1893.jpg",
+        "file:Conan doyle.jpg"
+      ],
+      "inset_crop": [
+        0.15,
+        0.05,
+        0.9,
+        0.6
+      ],
+      "text": "10 PERSONAS / *DESAPARECIDAS*",
+      "highlight": "#FF3B30",
+      "badge": "BARCO FANTASMA · 1872"
+    },
+    {
+      "bg": "file:Mary Celeste engraving.jpg",
+      "inset": "file:Benjamin Briggs captain of Mary Celeste.jpg",
+      "text": "*NADIE* / A BORDO",
+      "badge": "CASO REAL · 1872"
+    },
+    {
+      "bg": "frame",
+      "inset": "file:Arthur Conan Doyle by Herbert Rose Barraud 1893.jpg",
+      "inset_crop": [
+        0.15,
+        0.05,
+        0.9,
+        0.6
+      ],
+      "text": "EL MITO DE / *SHERLOCK*",
+      "badge": "MARY CELESTE"
+    }
+  ],
+  "segments": [
+    {
+      "text": "Cuatro de diciembre de 1872. En medio del Atlántico, los marineros de un barco ven a otro velero navegando raro, como sin rumbo. Se acercan, gritan, y nadie contesta. Suben a bordo, y el barco está vacío. No hay nadie. Ni el capitán, ni su esposa, ni su hija de dos años, ni la tripulación. Diez personas desaparecidas sin dejar rastro. El barco se llamaba Mary Celeste, y es el barco fantasma más famoso de la historia. Pero buena parte de lo que creés saber sobre él lo inventó un joven escritor que años después crearía a Sherlock Holmes.",
+      "visuals": [
+        "card:MARY CELESTE|El barco fantasma",
+        "wiki:Mary Celeste as Amazon 1861",
+        "old sailing ship ocean fog",
+        "stormy atlantic ocean"
+      ],
+      "onscreen": "Océano Atlántico, 1872"
+    },
+    {
+      "text": "Empecemos por el barco. Lo construyeron en Nueva Escocia, en Canadá, en 1861, y al principio se llamaba Amazon. Tuvo varios dueños y accidentes, hasta que unos estadounidenses lo compraron, lo arreglaron y le cambiaron el nombre a Mary Celeste. Y en noviembre de 1872 sale de Nueva York rumbo a Génova, en Italia, con un cargamento muy particular: mil setecientos un barriles de alcohol industrial. Un detalle que va a ser clave al final.",
+      "visuals": [
+        "wiki:Mary Celeste engraving",
+        "old harbor sailing ships",
+        "wooden barrels ship cargo",
+        "new york harbor 19th century"
+      ],
+      "onscreen": "Nueva York · Noviembre de 1872"
+    },
+    {
+      "text": "El capitán era Benjamin Briggs, un marino experimentado, serio y muy religioso. No viajaba solo: llevó a su esposa, Sarah, y a su hija Sophia, de dos años. A su hijo mayor lo dejaron en tierra para que fuera a la escuela. En total, a bordo iban diez personas: la familia del capitán y siete tripulantes. Antes de zarpar, Sarah le escribió una carta a su suegra contando que el viaje prometía ser tranquilo. Fue lo último que se supo de ellos.",
+      "visuals": [
+        "wiki:Benjamin Briggs captain of Mary Celeste",
+        "card:10 PERSONAS|Ninguna volvió",
+        "old family portrait 19th century",
+        "old letter handwriting"
+      ],
+      "onscreen": "El capitán Benjamin Briggs"
+    },
+    {
+      "text": "Ahora volvamos al barco que lo encontró. Se llamaba Dei Gratia y su capitán, David Morehouse, conocía a Briggs. Habían salido de Nueva York con pocos días de diferencia. Y casi un mes después, entre las islas Azores y Portugal, Morehouse ve al Mary Celeste moviéndose de forma extraña, con algunas velas puestas y otras rotas. Manda a su primer oficial, Oliver Deveau, a revisarlo. Y lo que encontró Deveau es lo que convirtió este caso en leyenda.",
+      "visuals": [
+        "old sailing ship ocean",
+        "telescope sailor ship deck",
+        "card:DEI GRATIA|El barco que lo encontró",
+        "rough sea sailing ship"
+      ],
+      "onscreen": "4 de diciembre de 1872"
+    },
+    {
+      "text": "Antes de ver qué había adentro, si te está gustando este misterio, suscribite y dale like, que acá contamos casos reales con documentos. Ahora sí. Deveau no encontró a nadie. El bote salvavidas no estaba. Había comida y agua para seis meses. Las cosas personales de la tripulación seguían en su lugar, incluso sus pipas. El cargamento de alcohol estaba casi intacto. Había bastante agua en la bodega, pero el barco flotaba perfectamente. Y el último registro del diario de navegación era del veinticinco de noviembre, cerca de una isla de las Azores. Nueve días antes.",
+      "visuals": [
+        "card:NADIE A BORDO|Y comida para 6 meses",
+        "empty ship cabin old",
+        "old logbook ship",
+        "water in ship hold"
+      ],
+      "onscreen": "Lo que encontraron",
+      "cta": true
+    },
+    {
+      "text": "El Dei Gratia llevó el Mary Celeste hasta Gibraltar para reclamar la recompensa por rescatarlo. Y ahí empezó otro misterio: la investigación. El fiscal del tribunal, Frederick Solly-Flood, sospechaba un crimen. Pensó en un motín, o incluso en que los rescatistas habían matado a todos para cobrar. Revisó manchas que parecían sangre y marcas en la madera. Pero los análisis no confirmaron nada. Al final, el tribunal no encontró culpables y le pagó a los rescatistas una recompensa bastante menor de la esperada.",
+      "visuals": [
+        "wiki:Gibraltar rock old photo",
+        "old courtroom 19th century",
+        "magnifying glass wood",
+        "card:GIBRALTAR|La investigación"
+      ],
+      "onscreen": "Gibraltar, 1873"
+    },
+    {
+      "text": "Y acá entra nuestro escritor. En 1884, una revista británica publica un relato anónimo, contado como si fuera el testimonio de un sobreviviente del barco. El autor era un médico de veinticuatro años llamado Arthur Conan Doyle, que tres años después iba a crear a Sherlock Holmes. Doyle cambió el nombre a Marie Celeste, inventó detalles, personajes y un final violento. Era ficción, pero mucha gente se la creyó. Hasta un diario de Boston la reprodujo como si fuera real.",
+      "visuals": [
+        "wiki:Arthur Conan Doyle portrait",
+        "old magazine pages 1880s",
+        "card:CONAN DOYLE|El creador de Sherlock Holmes",
+        "writer desk old typewriter"
+      ],
+      "onscreen": "Arthur Conan Doyle, 1884"
+    },
+    {
+      "text": "Por eso hoy circulan versiones con tazas de té todavía calientes y desayunos a medio comer sobre la mesa. Suena increíble, pero esos detalles no figuran en los testimonios de los marineros que subieron al barco. Son agregados que se fueron sumando con los años, en cuentos, películas y artículos. Y hasta el nombre equivocado, Marie Celeste, se volvió más conocido que el verdadero. Una historia real, contaminada por la ficción de un futuro escritor famoso.",
+      "visuals": [
+        "card:MITO|El desayuno a medio comer",
+        "tea cup table old",
+        "old ship dining table",
+        "fog sea mystery"
+      ],
+      "onscreen": "El mito del desayuno"
+    },
+    {
+      "text": "Entonces, ¿qué pasó de verdad? La pista más importante es el bote salvavidas que faltaba: todo indica que la tripulación abandonó el barco por su cuenta. La pregunta es por qué. Una de las teorías más fuertes apunta al cargamento. Cuando descargaron los barriles en Génova, nueve estaban vacíos. Esos nueve eran de roble rojo, una madera más porosa, que pierde líquido. El capitán podría haber sentido olor a alcohol, temido una explosión, y ordenado subir todos al bote para esperar a una distancia segura.",
+      "visuals": [
+        "card:9 BARRILES|Estaban vacíos",
+        "wooden barrels dark",
+        "small lifeboat ocean",
+        "alcohol vapor smoke"
+      ],
+      "onscreen": "La teoría del alcohol"
+    },
+    {
+      "text": "Hay otras teorías. Algunos investigadores creen que una bomba de agua estaba rota y que el capitán, al medir el agua de la bodega, pensó que se hundían más rápido de lo real. De hecho, la vara para medir el agua apareció sobre la cubierta. Y si además el cronómetro marcaba mal la posición, pudo creer que estaba más cerca de la costa de lo que estaba. En cualquier caso, la idea es la misma: abandonaron un barco sano, con miedo a algo que no pasó.",
+      "visuals": [
+        "ship water pump old",
+        "sailor measuring water",
+        "old chronometer clock",
+        "azores island coast"
+      ],
+      "onscreen": "Otras teorías"
+    },
+    {
+      "text": "Lo más triste es lo que pasó después. Si se subieron al bote, el barco, que había quedado con algunas velas puestas, pudo alejarse con el viento, y ellos quedaron solos en un bote chico en pleno Atlántico. Nunca encontraron ni el bote ni a ninguna de las diez personas. Y el Mary Celeste terminó de la peor manera: en 1885, su último capitán lo encalló a propósito frente a Haití para cobrar el seguro. Hasta su final fue un engaño.",
+      "visuals": [
+        "small boat alone ocean",
+        "sailing ship drifting fog",
+        "wiki:Haiti coast",
+        "shipwreck reef"
+      ],
+      "onscreen": "El final del Mary Celeste"
+    },
+    {
+      "text": "Diez personas desaparecieron, un barco siguió navegando solo, y un joven Conan Doyle convirtió la historia en una leyenda que todavía se repite. Lo que pasó en esos nueve días sigue sin respuesta definitiva. Vos, ¿qué creés que los hizo abandonar el barco? Dejámelo en los comentarios. Y si te gustan estos misterios reales, suscribite, que el próximo también tiene trampa.",
+      "visuals": [
+        "sailing ship sunset silhouette",
+        "wiki:Mary Celeste as Amazon 1861",
+        "fog sea mystery",
+        "card:SUSCRIBITE|Misterios reales"
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Un barco apareció vacío: 10 personas desaparecidas",
+      "description": "Mary Celeste, 1872: el barco fantasma más famoso de la historia.",
+      "hook": "El barco fantasma real",
+      "segments": [
+        {
+          "text": "En 1872 encontraron un barco navegando solo en medio del Atlántico. Adentro no había nadie.",
+          "visuals": [
+            "card:1872|Nadie a bordo",
+            "old sailing ship ocean fog",
+            "empty ship cabin old"
+          ]
+        },
+        {
+          "text": "Faltaban diez personas: el capitán, su esposa, su hija de dos años y siete marineros. Pero había comida para seis meses y todas sus cosas seguían ahí.",
+          "visuals": [
+            "wiki:Benjamin Briggs captain of Mary Celeste",
+            "old logbook ship"
+          ]
+        },
+        {
+          "text": "Si te gustan estos misterios reales, suscribite, que subo uno nuevo todos los días.",
+          "visuals": [
+            "card:SUSCRIBITE|Misterios reales",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Lo único que faltaba era el bote salvavidas. Una teoría: nueve barriles de alcohol perdían líquido, el capitán temió una explosión y subió a todos al bote. El barco siguió navegando solo. Y a ellos nunca más los encontraron.",
+          "visuals": [
+            "card:9 BARRILES|Vacíos",
+            "small lifeboat ocean",
+            "sailing ship drifting fog"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "El creador de Sherlock Holmes inventó este mito",
+      "description": "Arthur Conan Doyle y el barco fantasma Mary Celeste.",
+      "hook": "Antes de Sherlock Holmes",
+      "segments": [
+        {
+          "text": "Antes de crear a Sherlock Holmes, Arthur Conan Doyle escribió un cuento sobre un barco fantasma real.",
+          "visuals": [
+            "wiki:Arthur Conan Doyle portrait",
+            "card:CONAN DOYLE|24 años"
+          ]
+        },
+        {
+          "text": "El barco era el Mary Celeste, encontrado vacío en 1872. Doyle le cambió el nombre, inventó un sobreviviente y un final violento, y lo publicó sin firma.",
+          "visuals": [
+            "wiki:Mary Celeste as Amazon 1861",
+            "old magazine pages 1880s"
+          ]
+        },
+        {
+          "text": "Si te gustan estas curiosidades, suscribite, que subo una nueva todos los días.",
+          "visuals": [
+            "card:SUSCRIBITE|Más curiosidades",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Mucha gente creyó que era verdad. De ahí vienen mitos como el desayuno a medio comer sobre la mesa, que no aparece en los testimonios reales. Hasta hoy, mucha gente le dice Marie Celeste, el nombre que inventó Doyle.",
+          "visuals": [
+            "card:MITO|El desayuno caliente",
+            "tea cup table old",
+            "fog sea mystery"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "El barco fantasma terminó en una estafa",
+      "description": "El final del Mary Celeste: Haití, 1885.",
+      "hook": "Su final fue peor",
+      "segments": [
+        {
+          "text": "El Mary Celeste es famoso por aparecer vacío en 1872. Pero su final es casi peor.",
+          "visuals": [
+            "card:MARY CELESTE|El final",
+            "old sailing ship ocean"
+          ]
+        },
+        {
+          "text": "Después del misterio, nadie lo quería: decían que traía mala suerte. Pasó de dueño en dueño durante años.",
+          "visuals": [
+            "old harbor sailing ships",
+            "sailing ship drifting fog"
+          ]
+        },
+        {
+          "text": "Si te gustan estas historias reales, suscribite, que subo una nueva todos los días.",
+          "visuals": [
+            "card:SUSCRIBITE|Historias reales",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "En 1885, su último capitán lo cargó con mercadería casi sin valor, declarada como valiosa, la aseguró y encalló el barco a propósito en un arrecife frente a Haití para cobrar el seguro. Lo investigaron y terminó en juicio. El barco fantasma más famoso del mundo terminó siendo la prueba de una estafa.",
+          "visuals": [
+            "card:HAITÍ · 1885|Encallado a propósito",
+            "shipwreck reef",
+            "wiki:Haiti coast"
+          ]
+        }
+      ]
+    }
+  ]
+}

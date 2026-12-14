@@ -1,0 +1,320 @@
+{
+  "id": "2026-12-15-b-mary-celeste",
+  "channel": "misterios-en",
+  "title": "The Ghost Ship Sherlock Holmes' Creator Made Famous",
+  "description": "In 1872 the Mary Celeste was found sailing alone in the Atlantic: 10 people gone, six months of food on board, and not a single clue. Years later, Arthur Conan Doyle, the future creator of Sherlock Holmes, wrote a story that turned the case into a legend and filled it with myths. What really happened, and what was made up.\n\nSources:\n- Royal Museums Greenwich: The mystery of the Mary Celeste\n- Smithsonian Magazine: Abandoned Ship: The Mary Celeste\n- Conan Doyle, A. (1884). J. Habakuk Jephson's Statement, The Cornhill Magazine\n- History.com: What happened to the Mary Celeste?",
+  "tags": [
+    "mary celeste",
+    "ghost ship",
+    "mary celeste mystery",
+    "marie celeste",
+    "real ghost ship",
+    "what happened to the mary celeste",
+    "abandoned ships",
+    "sherlock holmes",
+    "arthur conan doyle",
+    "conan doyle mary celeste",
+    "mysteries of the sea",
+    "unsolved mysteries",
+    "benjamin briggs",
+    "dei gratia",
+    "bermuda triangle",
+    "mysterious disappearances",
+    "unsolved cases",
+    "history facts",
+    "true story",
+    "history mysteries",
+    "ghost ship found"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#maryceleste",
+    "#sherlockholmes",
+    "#ghostship",
+    "#conandoyle",
+    "#unsolvedmysteries",
+    "#truestory",
+    "#history",
+    "#didyouknow",
+    "#historyfacts",
+    "#ocean",
+    "#shipwreck",
+    "#creepy",
+    "#disappearance",
+    "#documentary"
+  ],
+  "thumbnail_text": "10 VANISHED",
+  "thumbnails": [
+    {
+      "bg": "file:Mary Celeste as Amazon in 1861.jpg",
+      "inset": [
+        "file:Arthur Conan Doyle by Herbert Rose Barraud 1893.jpg",
+        "file:Conan doyle.jpg"
+      ],
+      "inset_crop": [
+        0.15,
+        0.05,
+        0.9,
+        0.6
+      ],
+      "text": "10 PEOPLE / *VANISHED*",
+      "highlight": "#FF3B30",
+      "badge": "GHOST SHIP · 1872"
+    },
+    {
+      "bg": "file:Mary Celeste engraving.jpg",
+      "inset": "file:Benjamin Briggs captain of Mary Celeste.jpg",
+      "text": "*NO ONE* / ON BOARD",
+      "badge": "TRUE CASE · 1872"
+    },
+    {
+      "bg": "frame",
+      "inset": "file:Arthur Conan Doyle by Herbert Rose Barraud 1893.jpg",
+      "inset_crop": [
+        0.15,
+        0.05,
+        0.9,
+        0.6
+      ],
+      "text": "SHERLOCK'S / *MYTH*",
+      "badge": "MARY CELESTE"
+    }
+  ],
+  "segments": [
+    {
+      "text": "December 4, 1872. In the middle of the Atlantic, sailors on one ship spot another sailing ship moving strangely, as if no one were steering. They get closer, they shout, and no one answers. They climb aboard, and the ship is empty. No captain, no wife, no two-year-old daughter, no crew. Ten people gone without a trace. The ship was called the Mary Celeste, and it's the most famous ghost ship in history. But a lot of what you think you know about it was made up by a young writer who would later create Sherlock Holmes.",
+      "visuals": [
+        "card:MARY CELESTE|The ghost ship",
+        "wiki:Mary Celeste as Amazon 1861",
+        "old sailing ship ocean fog",
+        "stormy atlantic ocean"
+      ],
+      "onscreen": "Atlantic Ocean, 1872"
+    },
+    {
+      "text": "Let's start with the ship. It was built in Nova Scotia, Canada, in 1861, and its first name was Amazon. It went through several owners and accidents, until some Americans bought it, repaired it and renamed it Mary Celeste. In November 1872 it left New York for Genoa, Italy, carrying a very particular cargo: one thousand seven hundred and one barrels of industrial alcohol. A detail that will matter at the end.",
+      "visuals": [
+        "wiki:Mary Celeste engraving",
+        "old harbor sailing ships",
+        "wooden barrels ship cargo",
+        "new york harbor 19th century"
+      ],
+      "onscreen": "New York · November 1872"
+    },
+    {
+      "text": "The captain was Benjamin Briggs, an experienced, serious and very religious sailor. He didn't travel alone: he brought his wife, Sarah, and their two-year-old daughter, Sophia. Their older son stayed ashore to go to school. In total there were ten people on board: the captain's family and seven crew members. Before sailing, Sarah wrote a letter to her mother-in-law saying the trip looked like it would be calm. It was the last anyone heard from them.",
+      "visuals": [
+        "wiki:Benjamin Briggs captain of Mary Celeste",
+        "card:10 PEOPLE|None came back",
+        "old family portrait 19th century",
+        "old letter handwriting"
+      ],
+      "onscreen": "Captain Benjamin Briggs"
+    },
+    {
+      "text": "Now, back to the ship that found it. It was the Dei Gratia, and its captain, David Morehouse, knew Briggs. They had left New York only days apart. Almost a month later, between the Azores and Portugal, Morehouse saw the Mary Celeste moving oddly, with some sails set and others torn. He sent his first mate, Oliver Deveau, to check it out. And what Deveau found turned this case into a legend.",
+      "visuals": [
+        "old sailing ship ocean",
+        "telescope sailor ship deck",
+        "card:DEI GRATIA|The ship that found it",
+        "rough sea sailing ship"
+      ],
+      "onscreen": "December 4, 1872"
+    },
+    {
+      "text": "Before we see what was inside, if you're enjoying this mystery, subscribe and hit like, because here we tell real cases backed by documents. Deveau found no one. The lifeboat was gone. There was food and water for six months. The crew's belongings were still in place, even their pipes. The alcohol cargo was almost untouched. There was a fair amount of water in the hold, but the ship floated just fine. And the last entry in the log was from November 25, near an island in the Azores. Nine days earlier.",
+      "visuals": [
+        "card:NO ONE ON BOARD|With food for 6 months",
+        "empty ship cabin old",
+        "old logbook ship",
+        "water in ship hold"
+      ],
+      "onscreen": "What they found",
+      "cta": true
+    },
+    {
+      "text": "The Dei Gratia sailed the Mary Celeste to Gibraltar to claim the salvage reward. And that's where another mystery began: the investigation. The court's attorney general, Frederick Solly-Flood, suspected a crime. He considered a mutiny, or even that the salvors had killed everyone to collect the money. He examined stains that looked like blood and marks on the wood. But the tests confirmed nothing. In the end, the court found no one guilty and paid the salvors a much smaller reward than expected.",
+      "visuals": [
+        "wiki:Gibraltar rock old photo",
+        "old courtroom 19th century",
+        "magnifying glass wood",
+        "card:GIBRALTAR|The investigation"
+      ],
+      "onscreen": "Gibraltar, 1873"
+    },
+    {
+      "text": "And this is where our writer comes in. In 1884, a British magazine published an anonymous story, told as if it were the statement of a survivor from the ship. The author was a twenty-four-year-old doctor named Arthur Conan Doyle, who three years later would create Sherlock Holmes. Doyle changed the name to Marie Celeste, invented details, characters and a violent ending. It was fiction, but plenty of people believed it. A Boston newspaper even reprinted it as if it were true.",
+      "visuals": [
+        "wiki:Arthur Conan Doyle portrait",
+        "old magazine pages 1880s",
+        "card:CONAN DOYLE|Creator of Sherlock Holmes",
+        "writer desk old typewriter"
+      ],
+      "onscreen": "Arthur Conan Doyle, 1884"
+    },
+    {
+      "text": "That's why today you'll hear versions with cups of tea still warm and half-eaten breakfasts on the table. It sounds incredible, but those details don't appear in the testimony of the sailors who boarded the ship. They were added over the years, in stories, movies and articles. Even the wrong name, Marie Celeste, became better known than the real one. A true story, contaminated by the fiction of a future famous author.",
+      "visuals": [
+        "card:MYTH|The half-eaten breakfast",
+        "tea cup table old",
+        "old ship dining table",
+        "fog sea mystery"
+      ],
+      "onscreen": "The breakfast myth"
+    },
+    {
+      "text": "So what really happened? The most important clue is the missing lifeboat: everything suggests the crew left the ship on their own. The question is why. One of the strongest theories points to the cargo. When the barrels were unloaded in Genoa, nine were empty. Those nine were made of red oak, a more porous wood that leaks. The captain may have smelled alcohol fumes, feared an explosion, and ordered everyone into the boat to wait at a safe distance.",
+      "visuals": [
+        "card:9 BARRELS|Were empty",
+        "wooden barrels dark",
+        "small lifeboat ocean",
+        "alcohol vapor smoke"
+      ],
+      "onscreen": "The alcohol theory"
+    },
+    {
+      "text": "There are other theories. Some researchers think a water pump was broken, and the captain, measuring the water in the hold, believed they were sinking faster than they really were. In fact, the rod used to measure the water was found lying on deck. And if the chronometer was also off, he might have thought he was closer to land than he was. Either way, the idea is the same: they abandoned a sound ship, afraid of something that never happened.",
+      "visuals": [
+        "ship water pump old",
+        "sailor measuring water",
+        "old chronometer clock",
+        "azores island coast"
+      ],
+      "onscreen": "Other theories"
+    },
+    {
+      "text": "The saddest part is what came next. If they got into the boat, the ship, still carrying some sail, could have drifted away with the wind, leaving them alone in a small boat in the middle of the Atlantic. Neither the boat nor any of the ten people were ever found. And the Mary Celeste ended in the worst way: in 1885, her last captain ran her aground on purpose off Haiti to collect the insurance. Even her ending was a scam.",
+      "visuals": [
+        "small boat alone ocean",
+        "sailing ship drifting fog",
+        "wiki:Haiti coast",
+        "shipwreck reef"
+      ],
+      "onscreen": "The end of the Mary Celeste"
+    },
+    {
+      "text": "Ten people vanished, a ship kept sailing on its own, and a young Conan Doyle turned the story into a legend people still repeat. What happened in those nine days still has no definitive answer. What do you think made them abandon ship? Tell me in the comments. And if you like real mysteries like this, subscribe, because the next one has a twist too.",
+      "visuals": [
+        "sailing ship sunset silhouette",
+        "wiki:Mary Celeste as Amazon 1861",
+        "fog sea mystery",
+        "card:SUBSCRIBE|Real mysteries"
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "A Ship Was Found Empty: 10 People Vanished",
+      "description": "Mary Celeste, 1872: the most famous ghost ship in history.",
+      "hook": "The real ghost ship",
+      "segments": [
+        {
+          "text": "In 1872, a ship was found sailing on its own in the middle of the Atlantic. There was no one on board.",
+          "visuals": [
+            "card:1872|No one on board",
+            "old sailing ship ocean fog",
+            "empty ship cabin old"
+          ]
+        },
+        {
+          "text": "Ten people were missing: the captain, his wife, their two-year-old daughter and seven sailors. But there was food for six months and all their belongings were still there.",
+          "visuals": [
+            "wiki:Benjamin Briggs captain of Mary Celeste",
+            "old logbook ship"
+          ]
+        },
+        {
+          "text": "If you like real mysteries like this, subscribe, I post a new one every day.",
+          "visuals": [
+            "card:SUBSCRIBE|Real mysteries",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "The only thing missing was the lifeboat. One theory: nine barrels of alcohol were leaking, the captain feared an explosion and put everyone in the boat. The ship kept sailing on its own. And they were never seen again.",
+          "visuals": [
+            "card:9 BARRELS|Empty",
+            "small lifeboat ocean",
+            "sailing ship drifting fog"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sherlock Holmes' Creator Invented This Myth",
+      "description": "Arthur Conan Doyle and the ghost ship Mary Celeste.",
+      "hook": "Before Sherlock Holmes",
+      "segments": [
+        {
+          "text": "Before creating Sherlock Holmes, Arthur Conan Doyle wrote a story about a real ghost ship.",
+          "visuals": [
+            "wiki:Arthur Conan Doyle portrait",
+            "card:CONAN DOYLE|Age 24"
+          ]
+        },
+        {
+          "text": "The ship was the Mary Celeste, found empty in 1872. Doyle changed its name, invented a survivor and a violent ending, and published it unsigned.",
+          "visuals": [
+            "wiki:Mary Celeste as Amazon 1861",
+            "old magazine pages 1880s"
+          ]
+        },
+        {
+          "text": "If you like facts like this, subscribe, I post a new one every day.",
+          "visuals": [
+            "card:SUBSCRIBE|More facts",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Plenty of people believed it was true. That's where myths like the half-eaten breakfast on the table come from, which isn't in the real testimony. To this day, many people call it the Marie Celeste, the name Doyle made up.",
+          "visuals": [
+            "card:MYTH|The warm breakfast",
+            "tea cup table old",
+            "fog sea mystery"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Ghost Ship Ended in an Insurance Scam",
+      "description": "The end of the Mary Celeste: Haiti, 1885.",
+      "hook": "Its ending was worse",
+      "segments": [
+        {
+          "text": "The Mary Celeste is famous for being found empty in 1872. But its ending is almost worse.",
+          "visuals": [
+            "card:MARY CELESTE|The ending",
+            "old sailing ship ocean"
+          ]
+        },
+        {
+          "text": "After the mystery, nobody wanted it: people said it was bad luck. It passed from owner to owner for years.",
+          "visuals": [
+            "old harbor sailing ships",
+            "sailing ship drifting fog"
+          ]
+        },
+        {
+          "text": "If you like true stories like this, subscribe, I post a new one every day.",
+          "visuals": [
+            "card:SUBSCRIBE|True stories",
+            "candle dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "In 1885, its last captain loaded it with nearly worthless goods declared as valuable, insured them, and ran the ship aground on purpose on a reef off Haiti to collect the insurance. He was investigated and taken to court. The world's most famous ghost ship ended up as evidence in a scam.",
+          "visuals": [
+            "card:HAITI · 1885|Wrecked on purpose",
+            "shipwreck reef",
+            "wiki:Haiti coast"
+          ]
+        }
+      ]
+    }
+  ]
+}
