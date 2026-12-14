@@ -71,8 +71,12 @@ def process(path: Path, do_upload: bool) -> bool:
         if j < len(result["short_ids"]) and result["short_ids"][j]:
             continue
         sp = out / f"short_{j + 1}.mp4"
-        si = render(sh["segments"], ch, SHORT_SIZE, work / f"short{j}", sp, cache, log,
-                    hook_title=sh.get("hook") or sh["title"])
+        if data.get("engine") == "stickman":
+            from .stickman.engine import render_short
+            si = render_short(sh, ch, SHORT_SIZE, work / f"short{j}", sp, log, hook_title=sh.get("hook") or sh["title"])
+        else:
+            si = render(sh["segments"], ch, SHORT_SIZE, work / f"short{j}", sp, cache, log,
+                        hook_title=sh.get("hook") or sh["title"])
         shorts.append((j, sh, sp, si))
         log(f"   short {j + 1}: {si['duration']:.0f}s")
 
@@ -93,7 +97,8 @@ def process(path: Path, do_upload: bool) -> bool:
         description += "\n\n" + " ".join(hs[:15])
     credits = sorted(set(info["credits"] + [c for *_, si in shorts for c in si["credits"]]))
     if credits:
-        description += f"\n\n{CREDITS_HDR.get(lang, 'Credits:')}\n" + "\n".join(f"• {c}" for c in credits[:25])
+        hdr = CREDITS_HDR.get(lang, 'Credits:') if data.get("engine") != "stickman" else ("Créditos:" if lang == "es" else "Credits:")
+        description += f"\n\n{hdr}\n" + "\n".join(f"• {c}" for c in credits[:25])
 
     result["rendered_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     if info["duration"]:
@@ -114,11 +119,13 @@ def process(path: Path, do_upload: bool) -> bool:
                     next_slot(sched.get("long")), log)
                 save_partial()
             times = sched.get("shorts", []) or []
-            for j, sh, sp, _ in shorts:
+            for j, sh, sp, si in shorts:
                 title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
                 desc = sh.get("description", "").strip()
                 if long_id:
                     desc += f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{long_id}"
+                if data.get("engine") == "stickman" and si.get("credits"):
+                    desc += "\n\n" + "\n".join(si["credits"])
                 if hs:
                     desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])
                 sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None,

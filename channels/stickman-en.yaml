@@ -1,0 +1,19 @@
+# Canal: Stickman vs la Historia (inglés) — Shorts animados con el motor yt/stickman
+id: stickman-en
+enabled: true
+language: en
+niche: stickman
+voice: en-US-AndrewMultilingualNeural
+voice_rate: "+10%"
+voice_rate_short: "+18%"
+voice_pitch: "+0Hz"
+meter_label: "SURVIVAL"
+tiktok_hashtags: "#stickman #history #survival #dinosaurs #funfacts #animation #fyp"
+style:
+  accent: "#FFD400"
+upload:
+  token_secret: YT_TOKEN_STICKMAN_EN
+  category_id: "27"
+  privacy: public
+  default_language: en
+  made_for_kids: false

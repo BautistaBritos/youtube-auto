@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:   # cada canal en su propia máquina, en paralelo
-        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en]
+        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en]
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +33,7 @@ jobs:
 
       - name: Instalar ffmpeg y dependencias
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
           pip install -r requirements.txt
 
       - name: ¿Hay guiones para este canal?
@@ -52,6 +52,8 @@ jobs:
           YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
           YT_TOKEN_FINANZAS_ES: ${{ secrets.YT_TOKEN_FINANZAS_ES }}
           YT_TOKEN_FINANZAS_EN: ${{ secrets.YT_TOKEN_FINANZAS_EN }}
+          YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
+          YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
         if: steps.q.outputs.go == '1'
         run: python -m yt.build --channel ${{ matrix.channel }}
 

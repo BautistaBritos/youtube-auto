@@ -19,14 +19,17 @@ def _esc(w: str) -> str:
     return w.replace("\\", "").replace("{", "(").replace("}", ")")
 
 
-def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=(), ctas=()):
+def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=(), ctas=(), margin_v=None):
     """words: [[ini, fin, palabra], ...] en tiempo global del video.
     cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque."""
     W, H = size
+    mv_override = margin_v
     if vertical:
         font, fsize, per, margin_v, align, outline = "Anton", 124, 2, int(H * 0.30), 2, 6
     else:
         font, fsize, per, margin_v, align, outline = "Archivo Black", 58, 6, 70, 2, 4
+    if mv_override is not None:
+        margin_v = int(mv_override)
     acc = _ass_color(accent)
     if vertical:  # etiqueta tipo "hook" con fondo de color
         card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 112, "&H00000000", acc, acc, 3, 18, int(H * 0.13)

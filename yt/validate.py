@@ -15,13 +15,24 @@ def _words(segments):
     return sum(len(s.get("text", "").split()) for s in segments)
 
 
-def _check_segments(segs, where, errors):
+STICK_TYPES = {"stickman", "trex", "longneck", "ptero", "mammoth", "sabercat"}
+
+
+def _check_segments(segs, where, errors, engine=None):
     if not isinstance(segs, list) or not segs:
         errors.append(f"{where}: 'segments' debe ser una lista no vacía")
         return
     for i, s in enumerate(segs):
         if not isinstance(s.get("text"), str) or len(s["text"].strip()) < 5:
             errors.append(f"{where}.segments[{i}]: falta 'text'")
+        if engine == "stickman":
+            from .stickman.scenery import SCENES
+            if s.get("scene") and s["scene"] not in SCENES:
+                errors.append(f"{where}.segments[{i}]: escena desconocida {s['scene']!r} (opciones: {sorted(SCENES)})")
+            for a in s.get("actors", []):
+                if a.get("type", "stickman") not in STICK_TYPES:
+                    errors.append(f"{where}.segments[{i}]: actor desconocido {a.get('type')!r}")
+            continue
         v = s.get("visuals")
         if not isinstance(v, list) or not v or not all(isinstance(x, str) and x.strip() for x in v):
             errors.append(f"{where}.segments[{i}]: 'visuals' debe ser lista de búsquedas (strings)")
@@ -70,7 +81,7 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     if isinstance(tags, list) and len(",".join(tags)) < 300:
         warnings.append("pocas tags: aprovechá ~450 caracteres (caso, variantes, gancho famoso, nicho)")
     if not shorts_only:
-        _check_segments(data.get("segments"), "video", errors)
+        _check_segments(data.get("segments"), "video", errors, data.get("engine"))
     lang = (ch or "x-es").split("-")[-1]
     if isinstance(data.get("segments"), list):
         mins = _words(data["segments"]) / WPM.get(lang, 160)
@@ -82,7 +93,7 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         where = f"shorts[{j}]"
         if not isinstance(sh.get("title"), str) or not sh["title"].strip():
             errors.append(f"{where}: falta 'title'")
-        _check_segments(sh.get("segments"), where, errors)
+        _check_segments(sh.get("segments"), where, errors, data.get("engine"))
         if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
             warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")
         if isinstance(sh.get("segments"), list):
@@ -93,8 +104,9 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
             except Exception:  # noqa: BLE001
                 pass
             secs = _words(sh["segments"]) / (WPM.get(lang, 160) * speed) * 60
-            if secs > 58:
-                errors.append(f"{where}: ~{secs:.0f}s, un Short debe durar menos de 60s")
+            limit = 85 if data.get("engine") == "stickman" else 58  # Shorts admiten hasta 3 min; stickman apunta a ~60s
+            if secs > limit:
+                errors.append(f"{where}: ~{secs:.0f}s, este Short debe durar menos de {limit + 2}s")
     return errors, warnings
 
 
