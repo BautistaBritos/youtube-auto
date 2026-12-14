@@ -3,8 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       run_id:
-        description: "ID de la ejecución de 'Renderizar y subir'"
-        required: true
+        description: "ID de la ejecución de 'Renderizar y subir' (para sacar cuadros); opcional"
+        required: false
+      scripts:
+        description: "Guiones (rutas separadas por espacio) para generar sus miniaturas llamativas; opcional"
+        required: false
 permissions:
   contents: write
   actions: read
@@ -13,17 +16,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Miniaturas llamativas desde guiones
+        if: ${{ inputs.scripts != '' }}
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          pip install -q pillow requests pyyaml
+          python -m yt.miniatura ${{ inputs.scripts }}
       - name: Descargar artefactos de videos
+        if: ${{ inputs.run_id != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh run download "${{ inputs.run_id }}" --pattern 'videos-*' --dir /tmp/art
       - name: Copiar miniaturas a previews/
+        if: ${{ inputs.run_id != '' }}
         run: |
           find /tmp/art -name thumbnail.jpg | while read f; do
             d=$(dirname "$f"); id=$(basename "$d"); ch=$(basename "$(dirname "$d")")
             mkdir -p "previews/$ch"; cp "$f" "previews/$ch/$id-miniatura.jpg"; echo "previews/$ch/$id-miniatura.jpg"
           done
       - name: Cuadros candidatos (sin subtítulos) para elegir miniatura
+        if: ${{ inputs.run_id != '' }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           find /tmp/art -name video.mp4 | while read v; do
@@ -41,5 +54,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add previews
-          git commit -m "Miniaturas de la ejecución ${{ inputs.run_id }} [skip ci]" || exit 0
+          git commit -m "Miniaturas ${{ inputs.run_id }}${{ inputs.scripts }} [skip ci]" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

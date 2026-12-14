@@ -1,11 +1,14 @@
 {
   "id": "2026-12-15-dyatlov-pass",
   "channel": "misterios-en",
-  "title": "Dyatlov Pass: Why Did They Cut Their Way Out?",
+  "title": "Frozen Solved a 60-Year-Old Mystery: Dyatlov Pass",
   "description": "In 1959, nine experienced hikers sliced open their tent from the inside and fled into the snow, barefoot, at minus 30 degrees. None of them survived. We rebuild the Dyatlov Pass case step by step, the most famous theories, and the newest scientific explanation.\n\nSources:\n- Gaume, J. & Puzrin, A. (2021). Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959. Communications Earth & Environment.\n- Russian Prosecutor's Office conclusions on the reopened case (2020).\n- 1959 investigation files and the group's diaries.",
   "tags": [
     "dyatlov pass",
     "dyatlov pass incident",
+    "frozen",
+    "frozen true story",
+    "frozen solved a mystery",
     "unsolved mysteries",
     "mystery",
     "history",
@@ -193,5 +196,32 @@
       "u7hgDlLxorc",
       "HN82i2g9BUk"
     ]
-  }
+  },
+  "title_original": "Dyatlov Pass: Why Did They Cut Their Way Out?",
+  "hashtags": [
+    "#mystery",
+    "#dyatlovpass",
+    "#frozen"
+  ],
+  "thumbnails": [
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Dyatlov group 1959",
+      "text": "*FROZEN* / SOLVED IT",
+      "highlight": "#7FDBFF",
+      "badge": "TRUE STORY · 1959"
+    },
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Igor Dyatlov",
+      "text": "CUT FROM / *THE INSIDE*",
+      "badge": "9 DEAD"
+    },
+    {
+      "bg": "tent snow night mountain",
+      "inset": "wiki:Dyatlov group 1959",
+      "text": "THEY RAN / *BAREFOOT*",
+      "badge": "-30 °C"
+    }
+  ]
 }

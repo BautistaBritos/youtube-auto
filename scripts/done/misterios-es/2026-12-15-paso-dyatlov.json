@@ -1,11 +1,14 @@
 {
   "id": "2026-12-15-paso-dyatlov",
   "channel": "misterios-es",
-  "title": "Paso Dyatlov: por qué huyeron de su propia carpa",
+  "title": "Frozen resolvió un misterio de 60 años: el Paso Dyatlov",
   "description": "En 1959, nueve excursionistas cortaron su carpa desde adentro y huyeron descalzos a la nieve, a treinta grados bajo cero. Ninguno sobrevivió. Reconstruimos paso a paso el caso del Paso Dyatlov, las teorías más famosas y la explicación científica más reciente.\n\nFuentes:\n- Gaume, J. y Puzrin, A. (2021). Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959. Communications Earth & Environment.\n- Conclusiones de la Fiscalía de Rusia sobre la reapertura del caso (2020).\n- Archivos de la investigación de 1959 y diarios del grupo.",
   "tags": [
     "paso dyatlov",
     "misterios sin resolver",
+    "frozen",
+    "frozen historia real",
+    "frozen resolvió un misterio",
     "incidente del paso dyatlov",
     "misterios",
     "historia",
@@ -193,5 +196,32 @@
       "goZ0y7dlvhs",
       "cLow94r-600"
     ]
-  }
+  },
+  "title_original": "Paso Dyatlov: por qué huyeron de su propia carpa",
+  "hashtags": [
+    "#misterios",
+    "#pasodyatlov",
+    "#frozen"
+  ],
+  "thumbnails": [
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Dyatlov group 1959",
+      "text": "*FROZEN* LO / RESOLVIÓ",
+      "highlight": "#7FDBFF",
+      "badge": "CASO REAL · 1959"
+    },
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Igor Dyatlov",
+      "text": "LA CORTARON / *DESDE ADENTRO*",
+      "badge": "9 MUERTOS"
+    },
+    {
+      "bg": "tent snow night mountain",
+      "inset": "wiki:Dyatlov group 1959",
+      "text": "HUYERON / *DESCALZOS*",
+      "badge": "-30 °C"
+    }
+  ]
 }

@@ -16,6 +16,7 @@ from pathlib import Path
 
 from .config import ROOT, QUEUE_DIR, DONE_DIR, WORK_DIR, OUT_DIR, LONG_SIZE, SHORT_SIZE, load_channel
 from .render import render
+from .miniatura import build_all
 from .thumbnail import make_thumbnail
 from .upload import client, credentials_for, next_slot, upload_video
 from .validate import validate_script
@@ -50,6 +51,10 @@ def process(path: Path, do_upload: bool) -> bool:
     long_mp4 = out / "video.mp4"
     info = render(data["segments"], ch, LONG_SIZE, work / "long", long_mp4, cache, log)
     thumb = make_thumbnail(info["clean_frame"], data["thumbnail_text"], out / "thumbnail.jpg", accent)
+    if data.get("thumbnails"):  # miniaturas llamativas: la primera es la que se sube
+        variants = build_all(data, ch, info["clean_frame"], log)
+        if variants:
+            thumb = shutil.copy(variants[0], out / "thumbnail.jpg")
     log(f"   video largo: {info['duration'] / 60:.1f} min")
 
     # Shorts
@@ -73,6 +78,9 @@ def process(path: Path, do_upload: bool) -> bool:
         (tk / f"{name}.txt").write_text(f"{caption}\n\n{hashtags}".strip()[:2200], encoding="utf-8")
 
     description = data["description"].strip()
+    tags_line = " ".join(h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])[:3])
+    if tags_line:  # YouTube muestra los 3 primeros hashtags arriba del título
+        description += "\n\n" + tags_line
     credits = sorted(set(info["credits"] + [c for _, _, si in shorts for c in si["credits"]]))
     if credits:
         description += f"\n\n{CREDITS_HDR.get(lang, 'Credits:')}\n" + "\n".join(f"• {c}" for c in credits[:25])
@@ -91,7 +99,8 @@ def process(path: Path, do_upload: bool) -> bool:
         times = sched.get("shorts", []) or []
         for j, (sh, sp, _) in enumerate(shorts):
             title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:90]} #shorts"
-            desc = (sh.get("description", "") + f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{vid}").strip()
+            desc = (sh.get("description", "") + f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{vid}"
+                    + (f"\n\n#shorts {tags_line}" if tags_line else "")).strip()
             sid = upload_video(yt, sp, title, desc, data.get("tags", []), ch, None,
                                next_slot(times[j] if j < len(times) else None), log)
             result["short_ids"].append(sid)

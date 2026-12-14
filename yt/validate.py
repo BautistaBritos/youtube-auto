@@ -46,6 +46,20 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     tags = data.get("tags", [])
     if not isinstance(tags, list) or len(",".join(tags)) > 480:
         errors.append("'tags' debe ser lista y sumar menos de 480 caracteres")
+    if len(data.get("title", "")) > 70:
+        warnings.append("título de más de 70 caracteres: en celular se corta (ideal 45-65)")
+    thumbs = data.get("thumbnails")
+    if not thumbs:
+        warnings.append("sin 'thumbnails': se usará la miniatura simple (menos llamativa)")
+    elif not isinstance(thumbs, list) or not all(isinstance(t, dict) and t.get("text") for t in thumbs):
+        errors.append("'thumbnails' debe ser una lista de objetos con 'text'")
+    else:
+        for i, t in enumerate(thumbs):
+            if len(t["text"].replace("*", "").replace("/", " ").split()) > 5:
+                warnings.append(f"thumbnails[{i}]: más de 5 palabras, en miniatura se lee mal")
+    hs = data.get("hashtags", [])
+    if not isinstance(hs, list) or len(hs) > 3:
+        errors.append("'hashtags' debe ser una lista de hasta 3")
     _check_segments(data.get("segments"), "video", errors)
     lang = (ch or "x-es").split("-")[-1]
     if isinstance(data.get("segments"), list):

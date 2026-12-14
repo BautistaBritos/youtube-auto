@@ -36,6 +36,12 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   "description": "2-3 frases que enganchen + qué va a aprender.\n\nCapítulos opcionales\n\nFuentes:\n- ...",
   "tags": ["paso dyatlov", "misterios sin resolver", "..."],
   "thumbnail_text": "NADIE SOBREVIVIÓ",
+  "hashtags": ["#misterios", "#pasodyatlov", "#frozen"],
+  "thumbnails": [
+    {"bg": "wiki:Dyatlov Pass tent 1959", "inset": "wiki:Dyatlov group 1959",
+     "text": "*FROZEN* LO / RESOLVIÓ", "highlight": "#7FDBFF", "badge": "CASO REAL · 1959"},
+    {"bg": "frame", "text": "HUYERON *DESCALZOS*", "badge": "-30 °C"}
+  ],
   "segments": [
     {"text": "Narración de este bloque (60-130 palabras).",
      "visuals": ["snowy mountains night", "wiki:Dyatlov Pass incident", "old tent in snow"],
@@ -76,8 +82,35 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   60-90 s. Frases cortas, tono de conversación, segunda persona ("imaginate...").
 - Estructura: gancho → contexto → desarrollo con giros → revelación/teorías → cierre con
   reflexión y una pregunta para comentarios + invitar a suscribirse en una frase.
-- Título: < 60 caracteres, genera curiosidad sin mentir. `thumbnail_text`: 2-4 palabras
-  fuertes que complementen (no repitan) el título.
+- **Título + miniatura = el 80 % de las vistas.** Ver la sección "Empaquetado" más abajo.
+
+**Empaquetado (título, miniatura, hashtags): tiene que ser bien llamativo ("baitero"), pero
+fiel al video. Todo lo que promete el título y la miniatura tiene que pasar en el video.**
+- Elegí **el dato más impactante o sorprendente del guion** y vendé eso, no el tema en
+  abstracto. Si hay un nombre famoso o cultura pop (una película, una marca, una celebridad,
+  un objeto conocido) metelo en el título y en la miniatura: es lo que la gente ya busca.
+  Ej.: no "Paso Dyatlov: por qué huyeron de su carpa" sino
+  "Frozen resolvió un misterio de 60 años" / "La historia oculta detrás de Frozen".
+- Fórmulas que funcionan: el giro inesperado ("X resolvió Y"), lo prohibido/oculto
+  ("Lo que la URSS ocultó de..."), número + extremo ("9 muertos y nadie sabe por qué"),
+  pregunta directa ("¿Qué los hizo huir descalzos?"), contraste ("Sobrevivió 76 días en...").
+- Título: 45-65 caracteres, palabra fuerte al principio, nada de "Hola"/"Video sobre". Una
+  sola mayúscula sostenida como mucho (ej. "NADIE"), sin emojis.
+- `thumbnails`: 2-3 variantes; la primera es la que se sube. Cada una:
+  - `text`: 2-5 palabras MUY grandes que **complementen** el título (no lo repitan).
+    `*palabra*` = color destacado (la palabra gancho); `/` = salto de línea.
+  - `bg`: foto real y dramática del caso (`wiki:` con el lugar/objeto/persona real) o `frame`
+    (un cuadro del video). `inset` (opcional pero recomendado): **una cara** o el objeto clave
+    (foto real de la persona del caso, de la víctima, del investigador...) va en un círculo con
+    flecha roja. Nunca capturas de películas ni logos con copyright.
+  - `badge`: etiqueta roja corta ("CASO REAL · 1959", "-30 °C", "9 MUERTOS", "NUNCA RESUELTO").
+  - `highlight` opcional: color de la palabra destacada (ej. celeste hielo `#7FDBFF`, rojo
+    `#FF3B30`); por defecto el amarillo del canal.
+- `hashtags`: exactamente 3 (aparecen arriba del título): 1 del nicho (#misterios /
+  #mysteries), 1 del caso (#pasodyatlov), 1 del gancho pop si lo hay (#frozen).
+- `tags`: 10-15, primero el caso y sus variantes de búsqueda, después el gancho pop
+  ("frozen", "frozen historia real"), después el nicho.
+- Shorts: el `title` también con gancho (≤ 50 caracteres) y el `hook` distinto del título.
 
 **Shorts (120-150 palabras; la voz va más rápida, ~45-55 s):**
 - Independientes: tienen que entenderse sin ver el video largo.
