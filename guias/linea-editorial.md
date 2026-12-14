@@ -1,0 +1,38 @@
+# Línea editorial (qué buscamos en cada video)
+
+Objetivo: **vistas y suscriptores**. Canales de curiosidades, historia y misterios
+(ES "Lo Que Ocultó la Historia" / EN "What History Hid"). Todo lo que se escriba o se
+renderice tiene que seguir esto.
+
+## Temas
+- Curiosidades e historia **que estén en auge** o que den vistas seguro: casos reales,
+  misterios, "lo que no te contaron de...", datos increíbles de cosas que todos conocen.
+- Siempre buscar **el cruce con algo famoso** (película, serie, marca, celebridad, videojuego,
+  personaje, evento viral): es lo que la gente ya busca y hace clic.
+  Ej.: el Paso Dyatlov se vende como "Frozen resolvió un misterio de 60 años".
+- Todo tiene que ser **real y verificable**. Hechos ≠ teorías.
+
+## Empaquetado: título + miniatura + hashtags (lo más importante)
+- **Baitero pero fiel**: se vende el dato más impactante del video; todo lo que prometen el
+  título y la miniatura pasa en el video (si no, YouTube lo castiga).
+- **Título**: 45-65 caracteres, gancho al principio, con el nombre famoso si lo hay.
+  Ej.: "Frozen resolvió un misterio de 60 años: el Paso Dyatlov".
+- **Miniatura**: foto real y dramática del caso de fondo + **un personaje famoso o una cara**
+  en el círculo con flecha roja + 2-5 palabras gigantes con la palabra gancho en color +
+  etiqueta roja ("CASO REAL · 1959"). Ej.: Olaf en el círculo + "FROZEN LO RESOLVIÓ".
+  - Personajes con copyright (Disney, Marvel, etc.): **nunca capturas de la película ni
+    imágenes oficiales**. Sí fotos libres de Wikimedia Commons de disfraces, desfiles,
+    globos, estatuas, museos de cera, cosplay. Buscar con el flujo "Extraer miniaturas"
+    (campo `buscar`) y usar el archivo exacto con `file:Nombre.jpg` + `inset_crop` para
+    agrandar al personaje.
+- **Hashtags**: 3 en la descripción (nicho + caso + gancho famoso), y muchas `tags`
+  (caso, variantes de búsqueda, el gancho famoso, el nicho).
+- **Descripción**: 2-3 frases que enganchen con el gancho famoso, fuentes y créditos.
+
+## Videos
+- **Dinámicos y animados**: cortes cada 2-4 s, placas (`card:`), títulos en pantalla
+  (`onscreen`), flashes, zooms, subtítulos karaoke, efectos de sonido. Nada de planos quietos.
+- **Mostrar lo que se nombra**: si se habla de Frozen, se ve algo de Frozen (foto libre o placa).
+- Arranque brutal (primeros 15 s), loops abiertos, cambios de ángulo cada 60-90 s.
+- Shorts: aún más rápidos, gancho en la primera frase, remate que invite a re-ver.
+- Voz: la de español queda como está (es-MX-JorgeNeural); inglés AndrewMultilingual.

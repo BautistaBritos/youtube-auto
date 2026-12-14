@@ -26,6 +26,8 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
 7. **Publicar:** `git add -A && git commit -m "Guiones AAAA-MM-DD" && git push origin main`.
    Si el push falla por cambios remotos: `git pull --rebase` y volvé a pushear.
 
+**Antes de elegir temas, leé `guias/linea-editorial.md`: manda sobre todo lo demás.**
+
 ## Formato del guion (JSON)
 
 ```json
@@ -38,7 +40,8 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   "thumbnail_text": "NADIE SOBREVIVIÓ",
   "hashtags": ["#misterios", "#pasodyatlov", "#frozen"],
   "thumbnails": [
-    {"bg": "wiki:Dyatlov Pass tent 1959", "inset": "wiki:Dyatlov group 1959",
+    {"bg": "file:Dyatlov Pass incident 02.jpg",
+     "inset": "file:Olaf the Snowman, Hamburg, Germany (48828338602).jpg", "inset_crop": [0.3, 0.12, 1.0, 0.62],
      "text": "*FROZEN* LO / RESOLVIÓ", "highlight": "#7FDBFF", "badge": "CASO REAL · 1959"},
     {"bg": "frame", "text": "HUYERON *DESCALZOS*", "badge": "-30 °C"}
   ],
@@ -101,8 +104,10 @@ fiel al video. Todo lo que promete el título y la miniatura tiene que pasar en 
     `*palabra*` = color destacado (la palabra gancho); `/` = salto de línea.
   - `bg`: foto real y dramática del caso (`wiki:` con el lugar/objeto/persona real) o `frame`
     (un cuadro del video). `inset` (opcional pero recomendado): **una cara** o el objeto clave
-    (foto real de la persona del caso, de la víctima, del investigador...) va en un círculo con
-    flecha roja. Nunca capturas de películas ni logos con copyright.
+    (foto real de la persona del caso) **o el personaje famoso del gancho** (Olaf para Frozen)
+    va en un círculo con flecha roja. Personajes con copyright: solo fotos libres de Commons
+    (disfraces, desfiles, globos, estatuas, cosplay), nunca capturas ni imágenes oficiales.
+    Si conocés el archivo exacto: `file:Nombre.jpg`; `inset_crop` [x0,y0,x1,y1] lo agranda.
   - `badge`: etiqueta roja corta ("CASO REAL · 1959", "-30 °C", "9 MUERTOS", "NUNCA RESUELTO").
   - `highlight` opcional: color de la palabra destacada (ej. celeste hielo `#7FDBFF`, rojo
     `#FF3B30`); por defecto el amarillo del canal.
