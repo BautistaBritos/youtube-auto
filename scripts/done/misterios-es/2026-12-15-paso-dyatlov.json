@@ -174,8 +174,7 @@
         }
       ],
       "hook": "Nadie sabe por qué huyeron",
-      "title_original": "Huyeron descalzos a 30 grados bajo cero",
-      "publish": "now"
+      "title_original": "Huyeron descalzos a 30 grados bajo cero"
     },
     {
       "title": "Frozen resolvió un misterio de 60 años",
@@ -196,7 +195,7 @@
       ],
       "hook": "¿Frozen resolvió este misterio?",
       "title_original": "Un misterio de 60 años y la película Frozen",
-      "publish": "2026-12-15T23:00:00Z"
+      "publish": "now"
     }
   ],
   "result": {
