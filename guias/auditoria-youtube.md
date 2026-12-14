@@ -1,95 +1,61 @@
-# Auditoría de la API de YouTube (para publicar videos automáticamente)
+# Formulario de auditoría de la API de YouTube: respuestas en orden
 
-Mientras el proyecto de Google Cloud no pase esta revisión, los videos subidos por la API quedan
-**bloqueados en privado**. La revisión es gratuita.
+Formulario: https://support.google.com/youtube/contact/yt_api_form
+Un solo formulario para los dos canales (dos proyectos). Completá los `[...]`.
 
-## Antes de empezar: anotá los números de proyecto
-En console.cloud.google.com, elegí cada proyecto y en **Panel / Dashboard → Información del proyecto**
-copiá el **Número de proyecto** (son solo dígitos, no el nombre):
-- `lo-que-oculto-historia` → número: ____________
-- `what-history-hid` → número: ____________
-
-## Dónde se envía
-https://support.google.com/youtube/contact/yt_api_form
-→ elegí **"YouTube API Services - Audit and Quota Extension Form"** (o "I want to have my API client audited").
-Usá el **Gmail del proyecto**. Podés poner los **dos números de proyecto en un solo formulario**
-(si el formulario solo acepta uno, mandá uno por cada proyecto con las mismas respuestas).
-
-Copiá y pegá las respuestas de abajo. Donde dice `[...]` completá vos.
+Antes: anotá el **Número de proyecto** (solo dígitos) de cada proyecto en
+console.cloud.google.com → elegir proyecto → Panel → "Te damos la bienvenida" / "Información del proyecto".
+- lo-que-oculto-historia → [NÚMERO 1]
+- what-history-hid → [NÚMERO 2]
 
 ---
 
-## Respuestas (copiar y pegar)
+## Sección 1: Tipo de solicitud
+- Motivo: **"Llevar a cabo una auditoría de cumplimiento para solicitar cuota adicional"** (primera opción)
 
-**Organization / Company name:**
-Lo Que Ocultó la Historia / What History Hid (independent creator)
+## Sección 2: Contacto y organización
+- Nombre: [tu nombre] · Correo: [Gmail del proyecto] · País: Argentina
+- Organización: `Lo Que Ocultó la Historia / What History Hid (independent creator)`
+- Sitio web: `https://bautistabritos.github.io/youtube-auto/`
 
-**Contact name:** [tu nombre]
-**Contact email:** [el Gmail del proyecto]
-**Country:** Argentina
+## Sección 3 (usuarios, monetización, Google)
+- Usuarios: **solo "Usuarios internos"**
+- Modelo de monetización: **solo "Otra opción (especificar)"**:
+  `The tool itself is not monetized and has no users. It only uploads my own original videos to my own YouTube channels, which may earn revenue through the YouTube Partner Program.`
+- ¿Administrador de socios de Google?: **"No, no tengo ningún representante de Google."**
+- ¿Cómo te enteraste de la API?: **Documentación para desarrolladores de Google**
+- IDs de propietario del contenido: **vacío**
+- URL del canal de YouTube asociado: URL del canal en español; "Add additional field" → URL del canal en inglés
+- IDs de cliente de Google Ads: **vacío**
 
-**Website / URL of the API client:**
-https://bautistabritos.github.io/youtube-auto/
+## Sección 4: Cliente de API y acceso
+- Nombre del Cliente de API: `Lo Que Ocultó / What History Hid Uploader`
+- ¿Contiene "YouTube"?: **No**
+- URL de acceso principal: `https://bautistabritos.github.io/youtube-auto/`
+- URL de la política de privacidad: `https://bautistabritos.github.io/youtube-auto/privacidad.html`
+- URL de las Condiciones del Servicio: `https://bautistabritos.github.io/youtube-auto/terminos.html`
+- ¿Se puede acceder públicamente?: **No**
+- Usuario / contraseña de demostración: **vacíos** (nunca poner datos reales)
+- URL de acceso: `https://github.com/BautistaBritos/youtube-auto`
+- Instrucciones especiales:
+  `Internal tool with no login or user interface: it runs as a scheduled GitHub Actions job that uploads videos to my own channels. There is no demo account. A full screencast of the upload flow is provided in Section 6 (Other supporting materials). Source code: yt/upload.py in the repository above.`
+- Casilla "Se requiere confirmación": **marcar**
 
-**Privacy Policy URL:**
-https://bautistabritos.github.io/youtube-auto/privacidad.html
+## Sección 5: Casos de uso y cuota
+- ¿Cuántos números de proyecto?: **2**
+- Proyecto 1: [NÚMERO 1] · Proyecto 2: [NÚMERO 2]
+- Categoría (en cada proyecto): **solo "Carga de videos y administración de cuentas"**
+- Cuota solicitada (si la piden): `20000`
+- Descripción / justificación (si la piden):
+  `Internal uploader for my own channel. Daily uploads of 1 long video + 2 Shorts with custom thumbnails (~5,000 units), plus re-uploads after processing errors and metadata updates. Only methods used: videos.insert, thumbnails.set, channels.list (mine=true).`
+- Descripción general del cliente (si la piden):
+  `This is an internal, server-side publishing tool used only by me, the owner of two YouTube channels ("Lo Que Ocultó la Historia" in Spanish and "What History Hid" in English). I produce original educational videos about historical mysteries. A scheduled job (GitHub Actions) renders each video and then uses the YouTube Data API to upload it to my own channel with its title, description, tags and custom thumbnail. The tool is not offered to other users, has no public interface, and never accesses any channel other than my own, which I authorized through OAuth. No YouTube user data is stored or displayed; the only stored item is my own OAuth refresh token, kept encrypted as a GitHub Actions secret.`
+- Permisos (si los piden): `https://www.googleapis.com/auth/youtube.upload` y `https://www.googleapis.com/auth/youtube`
 
-**Terms of Service URL:**
-https://bautistabritos.github.io/youtube-auto/terminos.html
-
-**Google Cloud project number(s):**
-[número proyecto 1], [número proyecto 2]
-
-**API client name:**
-Lo Que Ocultó Uploader / What History Hid Uploader
-
-**Which YouTube API Services does your client use?**
-YouTube Data API v3
-
-**Describe your API client and how it uses YouTube API Services:**
-This is an internal, server-side publishing tool used only by me, the owner of two YouTube channels
-("Lo Que Ocultó la Historia" in Spanish and "What History Hid" in English). I produce original
-educational videos about historical mysteries. A scheduled job (GitHub Actions) renders each video and
-then uses the YouTube Data API to upload it to my own channel with its title, description, tags and
-custom thumbnail. The tool is not offered to other users, has no public interface, and never accesses
-any channel other than my own, which I authorized through OAuth.
-
-**API methods / endpoints used:**
-- videos.insert — upload my own videos (long-form and Shorts) with snippet and status.
-- thumbnails.set — set the custom thumbnail of my own videos.
-- channels.list (mine=true) — verify that the authorized account is the correct channel.
-
-**OAuth scopes requested:**
-https://www.googleapis.com/auth/youtube.upload
-https://www.googleapis.com/auth/youtube
-
-**How many users will use your API client?**
-One (only me, the channel owner). There are no external users.
-
-**Do you store or display any YouTube data?**
-No YouTube user data is stored or displayed. The only stored item is my own OAuth refresh token,
-kept encrypted as a GitHub Actions secret. Uploaded video IDs are saved in my private project log to
-link Shorts to their full video. No data is sold or shared with third parties.
-
-**Expected daily usage / quota:**
-Around 6 uploads per day per project (1 long video + 2 Shorts per channel, plus thumbnails),
-which fits within the default quota of 10,000 units per day. I am not requesting a quota increase at
-this time, only the audit so that uploaded videos can be public.
-
-**Why do you need the audit?**
-My project was created after July 2020, so videos uploaded through the API are restricted to private.
-I need the audit so that the videos I upload to my own channels can be published (public or
-scheduled with publishAt).
-
-**Link to documentation / demo (si te lo piden):**
-Source code of the uploader: https://github.com/BautistaBritos/youtube-auto (folder `yt/upload.py`).
-Si piden un video de demostración: grabá la pantalla 1-2 minutos mostrando GitHub Actions →
-"Renderizar y subir videos" → una ejecución terminada (el log con "subido: https://youtu.be/...") y
-luego ese video en YouTube Studio.
+## Sección 6: Materiales de apoyo
+- Link al video de demostración (Google Drive, "Cualquier persona con el enlace"), 1-2 min mostrando:
+  repositorio en GitHub → Actions → ejecución "Renderizar y subir videos" → log con
+  `subido: https://youtu.be/...` → ese video en YouTube Studio.
 
 ---
-
-## Después de enviarlo
-- Google responde por mail (puede tardar de días a algunas semanas). A veces piden aclaraciones:
-  reenviame el mail (sin datos privados) y te preparo la respuesta.
-- Cuando aprueben, cambiamos `privacy: private` → `public` en `channels/*.yaml` y listo.
+Cuando aprueben: cambiar `privacy: private` → `public` en `channels/*.yaml`.
