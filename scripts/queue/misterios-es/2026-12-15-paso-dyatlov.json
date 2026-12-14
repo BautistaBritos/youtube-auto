@@ -18,6 +18,7 @@
     {
       "text": "Febrero de 1959. En una montaña de los Urales, nueve jóvenes excursionistas hacen algo que no tiene ningún sentido. En plena noche, con treinta grados bajo cero, cortan su propia carpa desde adentro y salen hacia la oscuridad. Casi todos descalzos. Algunos, solo en ropa interior. Ninguno volvió. Semanas después, los rescatistas encontraron los cuerpos, y con ellos aparecieron más preguntas que respuestas: fracturas que parecían de un choque de auto, ropa con rastros de radiación, y una de las víctimas sin lengua. Durante más de sesenta años, este caso alimentó teorías de todo tipo. Hoy vamos a reconstruir lo que pasó, paso a paso. Y al final vas a ver qué dice la explicación más reciente, porque puede que este misterio ya tenga respuesta.",
       "visuals": [
+        "card:-30 °C|Y salieron descalzos a la nieve",
         "snowy mountains night",
         "wiki:Dyatlov Pass incident tent",
         "blizzard snow forest",
@@ -58,6 +59,7 @@
     {
       "text": "Como no había noticias del grupo, que debía avisar al terminar la ruta, a mediados de febrero empiezan las búsquedas. El veintiséis de febrero, los rescatistas encuentran la carpa. Está medio enterrada en la nieve y cortada desde adentro. Adentro siguen las botas, la ropa de abrigo, la comida y casi todo el equipo. Afuera ven huellas de ocho o nueve personas que bajan hacia el bosque. Según varios testimonios, no parecían huellas de gente corriendo en pánico, sino caminando, una detrás de otra. Muchos estaban descalzos o solo con medias. Ese mismo día aparecen los primeros cuerpos, y el misterio empieza a tomar forma.",
       "visuals": [
+        "card:Cortada desde adentro|26 de febrero de 1959",
         "wiki:Dyatlov Pass tent 1959",
         "rescue team snow search",
         "footprints in snow",
@@ -78,6 +80,7 @@
     {
       "text": "Faltaban cuatro. Recién en mayo, cuando la nieve empezó a derretirse, los encuentran en un barranco, bajo varios metros de nieve, cerca de un arroyo. Y acá el caso se vuelve realmente extraño. Estos cuatro estaban mejor abrigados, y algunos llevaban prendas de los compañeros muertos junto al cedro. Pero tenían heridas terribles. Nikolai Thibeaux-Brignolle tenía una fractura grave en el cráneo. Lyudmila Dubinina y Semyon Zolotaryov tenían varias costillas rotas, lesiones que un forense comparó con el impacto de un auto. Y sin embargo, casi no tenían heridas por fuera. A Dubinina, además, le faltaban la lengua y los ojos.",
       "visuals": [
+        "card:Costillas rotas|Pero casi sin heridas por fuera",
         "ravine snow forest",
         "melting snow stream spring",
         "wiki:Dyatlov Pass ravine",
@@ -88,6 +91,7 @@
     {
       "text": "Hubo más detalles inquietantes. Algunas prendas tenían rastros de radiactividad, aunque Krivonischenko había trabajado en una planta nuclear, lo que podría explicarlo. Además, en esas semanas, otras personas de la región reportaron esferas brillantes en el cielo nocturno. En mayo de 1959, la investigación oficial se cerró con una frase que se volvió famosa: los jóvenes murieron por una fuerza natural irresistible. Nada más. Los archivos quedaron restringidos durante años. Y como suele pasar, cuando no hay respuestas oficiales, aparecen todas las demás.",
       "visuals": [
+        "card:Fuerza natural irresistible|La conclusión oficial de 1959",
         "geiger counter radiation",
         "orange light night sky",
         "old documents archive",
@@ -108,10 +112,12 @@
     {
       "text": "La explicación que más fuerza ganó es mucho menos espectacular: una avalancha. En 2019, la fiscalía rusa reabrió el caso y en 2020 concluyó que una avalancha de nieve cayó sobre la carpa. Al principio muchos la rechazaron: la pendiente parecía poco inclinada y los rescatistas no vieron señales claras de una avalancha. Pero en 2021, dos investigadores suizos, Johan Gaume y Alexander Puzrin, publicaron un estudio en la revista Communications Earth and Environment. Con simulaciones por computadora, una de ellas basada en el código de animación de nieve de la película Frozen, mostraron que una placa de nieve pequeña podía desprenderse horas después de cortar la ladera.",
       "visuals": [
+        "card:Frozen (2013)|La película que ayudó a resolver el misterio",
+        "wiki:Frozen 2013 film premiere",
+        "wiki:Elsa Frozen cosplay",
+        "wiki:Walt Disney Animation Studios",
         "avalanche snow mountain",
-        "snow layers closeup",
-        "computer simulation screen",
-        "wind blowing snow ridge"
+        "snow layers closeup"
       ],
       "onscreen": "La explicación científica"
     },
@@ -162,6 +168,9 @@
           "text": "¿Qué tiene que ver la película Frozen con uno de los misterios más famosos del mundo? En 1959, nueve excursionistas murieron en el Paso Dyatlov, en Rusia, después de huir de su carpa en plena noche. Durante sesenta años hubo teorías de todo tipo: misiles secretos, ovnis, hasta el yeti. Pero en 2021, dos científicos suizos usaron una simulación basada en el código de animación de nieve de Frozen. Y mostraron que una pequeña placa de nieve pudo desprenderse durante la noche y caer sobre la carpa. Suficiente para romper costillas sin dejar marcas por fuera, y para que el grupo huyera hacia el bosque. ¿Misterio resuelto? No todos están convencidos. ¿Vos qué pensás?",
           "visuals": [
             "avalanche snow mountain",
+            "card:Frozen (2013)|¿Qué tiene que ver con este misterio?",
+            "wiki:Elsa Frozen cosplay",
+            "wiki:Frozen 2013 film premiere",
             "snow falling mountain",
             "wiki:Dyatlov Pass incident tent",
             "snowy mountains night"
@@ -170,14 +179,5 @@
       ],
       "hook": "¿Frozen resolvió este misterio?"
     }
-  ],
-  "result": {
-    "rendered_at": "2026-12-14T17:58:40Z",
-    "duration": 531.072,
-    "files": [
-      "misterios-es/2026-12-15-paso-dyatlov/video.mp4",
-      "misterios-es/2026-12-15-paso-dyatlov/short_1.mp4",
-      "misterios-es/2026-12-15-paso-dyatlov/short_2.mp4"
-    ]
-  }
+  ]
 }

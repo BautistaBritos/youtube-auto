@@ -20,7 +20,8 @@ COMMONS = "https://commons.wikimedia.org/w/api.php"
 
 
 class MediaLibrary:
-    def __init__(self, cache_dir: Path, vertical: bool):
+    def __init__(self, cache_dir: Path, vertical: bool, accent: str = "#FFD400"):
+        self.accent = accent
         self.cache = cache_dir
         self.cache.mkdir(parents=True, exist_ok=True)
         self.vertical = vertical
@@ -94,6 +95,50 @@ class MediaLibrary:
             self.results[query] = res
         return self.results[query]
 
+    # ---------- placas de texto ----------
+    def _card(self, spec: str) -> Path:
+        """'TÍTULO|subtítulo' -> imagen con texto grande para momentos clave."""
+        from PIL import Image, ImageDraw, ImageFont
+
+        from .branding import _bg
+        from .config import FONT_TITLE, FONT_BODY, LONG_SIZE, SHORT_SIZE
+
+        W, H = SHORT_SIZE if self.vertical else LONG_SIZE
+        h = hashlib.sha1(f"{spec}{W}{self.accent}".encode()).hexdigest()[:12]
+        p = self.cache / f"card_{h}.jpg"
+        if p.exists():
+            return p
+        title, _, sub = spec.partition("|")
+        img = _bg(W, H, seed=len(spec))
+        d = ImageDraw.Draw(img)
+        maxw = W * 0.84
+        size = int(H * (0.12 if self.vertical else 0.2))
+        font = ImageFont.truetype(str(FONT_TITLE), size)
+        while font.getlength(title.upper()) > maxw and size > 40:
+            size -= 4
+            font = ImageFont.truetype(str(FONT_TITLE), size)
+        sf = ImageFont.truetype(str(FONT_BODY), max(28, int(size * 0.28)))
+        tb = d.textbbox((0, 0), title.upper(), font=font)
+        th = tb[3] - tb[1]
+        y = H / 2 - th / 2 - (size * 0.25 if sub else 0)
+        d.text(((W - font.getlength(title.upper())) / 2, y - tb[1]), title.upper(), font=font, fill=self.accent,
+               stroke_width=max(3, size // 30), stroke_fill="#000000")
+        if sub:
+            ly = y + th + size * 0.18
+            d.line([(W / 2 - W * 0.12, ly), (W / 2 + W * 0.12, ly)], fill=self.accent, width=5)
+            import textwrap
+            sf = ImageFont.truetype(str(FONT_BODY), max(44 if self.vertical else 30, int(size * 0.28)))
+            lines = textwrap.wrap(sub, 22) if self.vertical else [sub]
+            ty = ly + size * 0.15
+            for line in lines:
+                lf = sf
+                while lf.getlength(line) > maxw and lf.size > 20:
+                    lf = ImageFont.truetype(str(FONT_BODY), lf.size - 2)
+                d.text(((W - lf.getlength(line)) / 2, ty), line, font=lf, fill=(235, 230, 220))
+                ty += lf.size * 1.3
+        img.save(p, quality=92)
+        return p
+
     # ---------- descarga ----------
     def _download(self, item) -> Path | None:
         ext = ".mp4" if item["kind"] == "video" else ".jpg"
@@ -125,6 +170,11 @@ class MediaLibrary:
         n = len(queries)
         for k in range(n):
             q = queries[(start + k) % n]
+            if q.lower().startswith("card:"):
+                if q in self.used:
+                    continue
+                self.used.add(q)
+                return "image", self._card(q[5:].strip())
             for item in self.search(q):
                 if item["id"] in self.used or not item.get("url"):
                     continue

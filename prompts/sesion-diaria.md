@@ -50,6 +50,14 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
 
 - `visuals`: 3-5 búsquedas **en inglés** por segmento, concretas y visuales ("abandoned soviet
   hospital corridor", no "misterio"). Se usan en orden rotativo, ~1 toma cada 5 s.
+  **Mostrá lo que se nombra:** si el guion menciona una película, persona, lugar u objeto
+  concreto, poné una búsqueda específica de eso (ej. `wiki:Frozen 2013 film premiere`,
+  `wiki:Elsa Frozen cosplay`). No uses capturas de películas/series: tienen copyright
+  y generan reclamos de Content ID; usá fotos libres (estrenos, cosplay, lugares) + una placa.
+- Prefijo `card:` = placa animada con texto grande para momentos clave y datos impactantes:
+  `card:TÍTULO|subtítulo` (ej. `card:-30 °C|Y salieron descalzos`). Usá 3-6 por video
+  largo y 1-2 por Short: dan ritmo y retención. Va primera en la lista para que salga al
+  inicio del bloque.
   Prefijo `wiki:` = foto real de Wikimedia Commons (personas, lugares, documentos históricos
   reales). Para finanzas usá escenas cotidianas (supermarket, credit card payment, city skyline).
 - `onscreen` (opcional, recomendado en casi todos los bloques): título corto animado que aparece
@@ -71,7 +79,7 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
 - Título: < 60 caracteres, genera curiosidad sin mentir. `thumbnail_text`: 2-4 palabras
   fuertes que complementen (no repitan) el título.
 
-**Shorts (110-140 palabras, < 55 s):**
+**Shorts (120-150 palabras; la voz va más rápida, ~45-55 s):**
 - Independientes: tienen que entenderse sin ver el video largo.
 - Primera frase = gancho brutal. Nada de introducción.
 - Terminar con un remate o con una frase que conecte con el comienzo (para que se re-vea).

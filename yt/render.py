@@ -60,7 +60,7 @@ def _shot(kind, src, dur, size, out: Path, grade: str, move: str):
              "-t", f"{dur:.3f}", "-vf", f"format=yuv420p{g}"] + enc)
 
 
-def _xfade_join(shots, durs, out: Path, transitions):
+def _xfade_join(shots, durs, out: Path, transitions, xf=XF):
     """Une tomas con transiciones animadas. durs incluyen el solapamiento XF (salvo la última)."""
     if len(shots) == 1:
         run(["-i", shots[0], "-c", "copy", out])
@@ -72,8 +72,8 @@ def _xfade_join(shots, durs, out: Path, transitions):
     for k in range(1, len(shots)):
         tr = random.choice(transitions)
         lbl = f"[x{k}]"
-        parts.append(f"{prev}[{k}:v]xfade=transition={tr}:duration={XF}:offset={acc - XF:.3f}{lbl}")
-        prev, acc = lbl, acc + durs[k] - XF
+        parts.append(f"{prev}[{k}:v]xfade=transition={tr}:duration={xf}:offset={acc - xf:.3f}{lbl}")
+        prev, acc = lbl, acc + durs[k] - xf
     run(inputs + ["-filter_complex", ";".join(parts), "-map", prev, "-r", FPS, "-c:v", "libx264",
                   "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out])
 
@@ -122,9 +122,11 @@ def _sfx_track(boundaries, total, workdir: Path, ambience: bool) -> Path:
 def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print, hook_title=None):
     vertical = size[1] > size[0]
     workdir.mkdir(parents=True, exist_ok=True)
-    lib = MediaLibrary(media_cache, vertical)
-    gap = 0.15 if vertical else 0.45
-    shot_len = 3.0 if vertical else 4.6
+    lib = MediaLibrary(media_cache, vertical, channel.get("style", {}).get("accent", "#FFD400"))
+    gap = 0.06 if vertical else 0.4
+    shot_len = 2.2 if vertical else 4.2
+    rate = channel.get("voice_rate_short") if vertical else channel.get("voice_rate")
+    xf = 0.25 if vertical else XF  # transiciones más rápidas en Shorts
     style = channel.get("style", {})
     grade = style.get("grade", "neutral")
     transitions = TRANSITIONS.get(grade, TRANSITIONS["neutral"])
@@ -136,7 +138,7 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     run(["-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{gap}", silence])
     for i, seg in enumerate(segments):
         mp3 = workdir / f"voice_{i:03d}.mp3"
-        _, words = synthesize(seg["text"], channel, mp3)
+        _, words = synthesize(seg["text"], channel, mp3, rate=rate)
         wav = workdir / f"voice_{i:03d}.wav"
         run(["-i", mp3, "-ar", "24000", "-ac", "1", wav])
         dur = probe_duration(wav)
@@ -150,21 +152,23 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     total = probe_duration(voice)
 
     # 2) Tomas animadas, unidas con transiciones dentro de cada bloque
-    seg_files, k, boundaries, cards, acc = [], 0, [], [], 0.0
+    seg_files, k, boundaries, cards, acc, cuts = [], 0, [], [], 0.0, []
     for i, (seg, slot) in enumerate(zip(segments, slots)):
         n = max(1, math.ceil(slot / shot_len))
         base = slot / n
         shots, durs = [], []
         for j in range(n):
             kind, path = lib.next_asset(seg["visuals"], j)
-            d = base + (XF if j < n - 1 else 0)
+            d = base + (xf if j < n - 1 else 0)
             sp = workdir / f"shot_{k:04d}.mp4"
             _shot(kind, path, d, size, sp, grade, rnd.choice(MOVES))
             shots.append(sp)
             durs.append(d)
+            if j > 0:
+                cuts.append(acc + j * base)
             k += 1
         sf = workdir / f"seg_{i:03d}.mp4"
-        _xfade_join(shots, durs, sf, transitions)
+        _xfade_join(shots, durs, sf, transitions, xf)
         seg_files.append(sf)
         if i > 0:
             boundaries.append(acc)
@@ -179,7 +183,8 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
 
     # 3) Subtítulos, textos en pantalla, destellos y barra de progreso
     ass = workdir / "subs.ass"
-    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=boundaries)
+    flashes = boundaries + (cuts[1::3] if vertical else [])
+    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=flashes)
     vf = f"[0:v]ass={ass}:fontsdir={FONTS_DIR}"
     if vertical:
         acc_hex = style.get("accent", "#FFD400").lstrip("#")
@@ -187,7 +192,9 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     vf += "[v]"
 
     # 4) Audio: voz + efectos + música/ambiente
-    sfx = _sfx_track(boundaries, total, workdir, ambience=(grade == "dark" and style.get("ambience", True)))
+    # en Shorts: "whoosh" cada dos cortes para más ritmo; en videos largos sólo al cambiar de bloque
+    whooshes = sorted(boundaries + (cuts[::2] if vertical else []))
+    sfx = _sfx_track(whooshes, total, workdir, ambience=(grade == "dark" and style.get("ambience", True)))
     music = _pick_music(channel)
     inputs = ["-i", visuals, "-i", voice, "-i", sfx]
     af = "[1:a]aresample=48000,aformat=channel_layouts=stereo[voz];[2:a]aresample=48000[fx]"

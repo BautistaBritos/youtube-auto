@@ -3,8 +3,9 @@ id: finanzas-en
 enabled: false
 language: en
 niche: finanzas
-voice: en-US-AndrewNeural
-voice_rate: "+6%"
+voice: en-US-BrianMultilingualNeural
+voice_rate: "+8%"          # velocidad video largo
+voice_rate_short: "+18%"   # velocidad Shorts (más dinámicos)
 voice_pitch: "+0Hz"
 style:
   accent: "#3DDC84"     # color de la palabra resaltada en subtítulos

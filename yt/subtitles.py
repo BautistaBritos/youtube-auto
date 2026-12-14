@@ -24,7 +24,7 @@ def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=()
     cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque."""
     W, H = size
     if vertical:
-        font, fsize, per, margin_v, align, outline = "Anton", 110, 3, int(H * 0.30), 2, 6
+        font, fsize, per, margin_v, align, outline = "Anton", 124, 2, int(H * 0.30), 2, 6
     else:
         font, fsize, per, margin_v, align, outline = "Archivo Black", 58, 6, 70, 2, 4
     acc = _ass_color(accent)

@@ -18,6 +18,7 @@
     {
       "text": "February 1959. On a mountain in the Ural range, nine young hikers do something that makes no sense at all. In the middle of the night, at around minus thirty degrees, they slice open their own tent from the inside and walk out into the darkness. Most of them barefoot. Some of them in nothing but their underwear. None of them came back. When search teams finally found the bodies, the questions only multiplied: fractures like those from a car crash, clothing with traces of radiation, and one victim missing her tongue. For more than sixty years, this case has fueled every kind of theory. Today, we're going to rebuild what happened, step by step. And stay until the end, because this mystery may finally have an answer.",
       "visuals": [
+        "card:-30 °C|And they walked out barefoot",
         "snowy mountains night",
         "wiki:Dyatlov Pass incident tent",
         "blizzard snow forest",
@@ -58,6 +59,7 @@
     {
       "text": "The group was supposed to send word once they finished the route. When no message came, a search began in mid-February. On February twenty-sixth, rescuers find the tent. It's half-buried in snow, and it has been cut open from the inside. The boots are still there. So are the warm clothes, the food, almost all the gear. Outside, there are footprints from eight or nine people heading down toward the forest. According to several witnesses, they didn't look like people running in panic. They looked like people walking, one behind the other. Many were barefoot, or in socks. That same day, the first bodies appear.",
       "visuals": [
+        "card:Cut from the inside|February 26, 1959",
         "wiki:Dyatlov Pass tent 1959",
         "rescue team snow search",
         "footprints in snow",
@@ -78,6 +80,7 @@
     {
       "text": "Four were still missing. It wasn't until May, when the snow began to melt, that searchers found them in a ravine, under several meters of snow, near a stream. And this is where the case gets truly strange. These four were better dressed, and some wore clothing taken from the friends who died by the cedar. But their injuries were horrific. Nikolai Thibeaux-Brignolle had a severe skull fracture. Lyudmila Dubinina and Semyon Zolotaryov had multiple broken ribs, injuries one examiner compared to being hit by a car. And yet, there were almost no external wounds. Dubinina was also missing her tongue and her eyes.",
       "visuals": [
+        "card:Broken ribs|But almost no external wounds",
         "ravine snow forest",
         "melting snow stream spring",
         "wiki:Dyatlov Pass ravine",
@@ -88,6 +91,7 @@
     {
       "text": "There were more unsettling details. Some of the clothing showed traces of radioactivity, although Krivonischenko had worked at a nuclear facility, which might explain it. And during those weeks, other people in the region reported glowing spheres in the night sky. In May 1959, the official investigation was closed with a phrase that became famous: the hikers died because of a compelling natural force. That was it. The files stayed restricted for years. And as always happens, when there are no official answers, every other answer shows up.",
       "visuals": [
+        "card:A compelling natural force|The official 1959 verdict",
         "geiger counter radiation",
         "orange light night sky",
         "old documents archive",
@@ -108,10 +112,12 @@
     {
       "text": "The explanation that has gained the most ground is far less dramatic: an avalanche. In 2019, Russian prosecutors reopened the case, and in 2020 they concluded that an avalanche hit the tent. At first, many people rejected it. The slope didn't look steep enough, and rescuers saw no clear signs of an avalanche. But in 2021, two Swiss researchers, Johan Gaume and Alexander Puzrin, published a study in the journal Communications Earth and Environment. Using computer simulations, including one built on the snow animation code from the movie Frozen, they showed that a small slab of snow could break loose hours after the slope had been cut.",
       "visuals": [
+        "card:Frozen (2013)|The movie that helped crack the case",
+        "wiki:Frozen 2013 film premiere",
+        "wiki:Elsa Frozen cosplay",
+        "wiki:Walt Disney Animation Studios",
         "avalanche snow mountain",
-        "snow layers closeup",
-        "computer simulation screen",
-        "wind blowing snow ridge"
+        "snow layers closeup"
       ],
       "onscreen": "The scientific answer"
     },
@@ -162,6 +168,9 @@
           "text": "What does the movie Frozen have to do with one of the most famous mysteries in the world? In 1959, nine hikers died at Dyatlov Pass, in Russia, after fleeing their tent in the middle of the night. For sixty years, the theories went wild: secret missiles, UFOs, even the Yeti. But in 2021, two Swiss scientists ran a simulation based on the snow animation code from Frozen. They showed that a small slab of snow could have broken loose during the night and landed on the tent. Enough to break ribs without leaving marks on the outside, and enough to send the group running for the trees. Mystery solved? Not everyone is convinced. What do you think?",
           "visuals": [
             "avalanche snow mountain",
+            "card:Frozen (2013)|What does it have to do with this mystery?",
+            "wiki:Elsa Frozen cosplay",
+            "wiki:Frozen 2013 film premiere",
             "snow falling mountain",
             "wiki:Dyatlov Pass incident tent",
             "snowy mountains night"
@@ -170,14 +179,5 @@
       ],
       "hook": "Did Frozen solve this mystery?"
     }
-  ],
-  "result": {
-    "rendered_at": "2026-12-14T17:36:02Z",
-    "duration": 508.632,
-    "files": [
-      "misterios-en/2026-12-15-dyatlov-pass/video.mp4",
-      "misterios-en/2026-12-15-dyatlov-pass/short_1.mp4",
-      "misterios-en/2026-12-15-dyatlov-pass/short_2.mp4"
-    ]
-  }
+  ]
 }

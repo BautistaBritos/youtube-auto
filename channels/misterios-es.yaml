@@ -4,8 +4,9 @@ enabled: true
 language: es
 niche: misterios
 voice: es-MX-JorgeNeural
-voice_rate: "+0%"
-voice_pitch: "-4Hz"
+voice_rate: "+8%"          # velocidad video largo
+voice_rate_short: "+18%"   # velocidad Shorts (más dinámicos)
+voice_pitch: "+0Hz"
 style:
   accent: "#FFD400"     # color de la palabra resaltada en subtítulos
   grade: dark           # dark | neutral  (tono de color de las imágenes)

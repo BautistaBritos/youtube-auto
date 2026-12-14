@@ -4,7 +4,8 @@ enabled: false
 language: es
 niche: finanzas
 voice: es-MX-JorgeNeural
-voice_rate: "+6%"
+voice_rate: "+8%"          # velocidad video largo
+voice_rate_short: "+18%"   # velocidad Shorts (más dinámicos)
 voice_pitch: "+0Hz"
 style:
   accent: "#3DDC84"     # color de la palabra resaltada en subtítulos
