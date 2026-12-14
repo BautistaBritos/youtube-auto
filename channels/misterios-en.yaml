@@ -14,6 +14,6 @@ style:
 upload:
   token_secret: YT_TOKEN_MISTERIOS_EN   # nombre del secreto de GitHub con el refresh token
   category_id: "27"                     # 27 = Educación
-  privacy: private                      # private | unlisted | public
+  privacy: public                       # private | unlisted | public
   default_language: en
   made_for_kids: false
