@@ -65,8 +65,11 @@ class Stickman:
         return k, e
 
     def draw(self, pen: Pen, pose: dict, expr="normal", t=0.0, rot=0.0, lift=0.0, prop=None, sweat=False,
-             look=0.0, blink_seed=0.0):
+             look=0.0, blink_seed=0.0, open_hands=False, squash=0.0):
         c = pen.c
+        c.save()
+        if squash:  # estirar/aplastar desde los pies (saltos y aterrizajes)
+            c.scale(1 + squash * 0.8, 1 - squash)
         hr = self.head_r
         L = R(pose["lean"])
         up = (math.sin(L), -math.cos(L))
@@ -99,7 +102,7 @@ class Stickman:
         stroke("hip", "bk", "bf")
         self._foot(pen, P["bk"], P["bf"])
         stroke("sh", "be", "bh")
-        pen.dot(*P["bh"], 9.5)
+        self._hand(pen, P["be"], P["bh"], open_hands, t, 1.3)
         # torso
         pen.line([P["hip"], P["neck"]], lw=limb_w + 1, color=ink, smooth=False)
         if self.outfit == "caveman":
@@ -120,8 +123,22 @@ class Stickman:
         stroke("sh", "fe", "fh")
         if prop:
             draw_prop(pen, prop, P["fh"], P["fe"], t)
-        pen.dot(*P["fh"], 9.5)
+        self._hand(pen, P["fe"], P["fh"], open_hands and not prop, t, 0.0)
+        c.restore()
         return P
+
+    def _hand(self, pen, elbow, hand, open_, t, ph):
+        """Mano: puño redondo, o mano abierta con dedos (saludo, miedo, festejo)."""
+        a = math.atan2(hand[1] - elbow[1], hand[0] - elbow[0])
+        if not open_:
+            pen.circle(*hand, 10.5, INK, lw=0)
+            return
+        pen.circle(*hand, 9.5, INK, lw=0)
+        wig = math.sin(t * 14 + ph) * 0.12
+        for k, da in enumerate((-0.75, -0.25, 0.25, 0.75)):
+            L = 17 if k in (1, 2) else 14
+            ang = a + da * 0.9 + wig
+            pen.line([hand, (hand[0] + math.cos(ang) * L, hand[1] + math.sin(ang) * L)], lw=5.5, smooth=False)
 
     def _foot(self, pen, knee, foot):
         pen.line([foot, (foot[0] + 16, foot[1] + 1)], lw=12.5, smooth=False)
@@ -303,85 +320,148 @@ def _rot(p, ang, o):
     return (o[0] + x * ca - y * sa, o[1] + x * sa + y * ca)
 
 
+def _pt(p, a, L):
+    return (p[0] + math.sin(a) * L, p[1] + math.cos(a) * L)
+
+
+def _claw(pen, base, ang, L=22, col=WHITE):
+    """Garra curva (triángulo con punta doblada) desde base, apuntando en ang (radianes, 0 = abajo)."""
+    tip = _pt(base, ang, L)
+    side = _pt(base, ang + 1.4, L * 0.45)
+    mid = _pt(base, ang + 0.35, L * 0.75)
+    pen.shape([base, mid, tip, side], col, lw=3)
+
+
+def _wave(n, x0, y0, dx, dy, t, amp, speed=2.4, lag=0.6, curve=0.0):
+    """Línea con onda secundaria (cola / cuello): cada punto sigue al anterior con retraso."""
+    pts = []
+    for i in range(n):
+        k = i / (n - 1)
+        off = amp * math.sin(t * speed - i * lag) * k ** 1.3
+        pts.append((x0 + dx * k, y0 + dy * k + curve * k * k + off))
+    return pts
+
+
 class TRex:
+    """T-rex con piernas articuladas (muslo, tibia, metatarso), garras curvas, cola con onda y volumen."""
+
     def __init__(self, color="#57B847"):
         self.col = hexrgb(color)
 
+    def _leg_geo(self, p, walking):
+        s, c = (math.sin(p), math.cos(p)) if walking else (0.0, -1.0)
+        lift = max(0.0, c)
+        a1 = math.radians(18 + 24 * s)
+        knee = _pt((0, 0), a1, 140)
+        a2 = a1 - math.radians(72 + 28 * lift)
+        ank = _pt(knee, a2, 120)
+        a3 = a2 + math.radians(88 + 10 * lift)
+        toe = _pt(ank, a3, 70)
+        return a1, knee, ank, toe
+
     def draw(self, pen: Pen, t, phase=0.0, walking=False, jaw=0.0, head_up=0.0, angry=True, blink_seed=0.0):
-        col, dark, belly = self.col, shade(self.col, -0.35), shade(self.col, 0.55)
-        sw = math.sin(phase) if walking else 0
-        bob = abs(math.cos(phase)) * 10 if walking else math.sin(t * 2.2) * 4
-        tail_sway = math.sin(t * 2.4) * 18 + sw * 10
-        oy = -bob
+        col, dark, belly = self.col, shade(self.col, -0.3), shade(self.col, 0.5)
+        far_col = shade(self.col, -0.22)
+        hip = (-40, -300)
+        legs = [self._leg_geo(phase + math.pi, walking), self._leg_geo(phase, walking)]
+        low = max(hip[1] + g[3][1] for g in legs) + 14
+        oy = -low
+        breath = math.sin(t * 2.2) * 3
 
         def P(x, y):
             return (x, y + oy)
 
-        # pierna lejana
-        self._leg(pen, P(-30, -300), -sw * 24, dark)
-        # cola
-        pen.taper([P(-130, -330), P(-290, -345), P(-430, -315 + tail_sway * 0.6), P(-570, -258 + tail_sway * 1.5)],
-                  118, 10, col)
+        def leg(g, cc, dx=0):
+            a1, knee, ank, toe = g
+            H = P(hip[0] + dx, hip[1])
+            K, A, T = [(H[0] + q[0], H[1] + q[1]) for q in (knee, ank, toe)]
+            pen.taper([K, ((K[0] + A[0]) / 2 - 6, (K[1] + A[1]) / 2), A], 74, 48, cc, sh=0.2)
+            pen.taper([A, T], 48, 36, cc, sh=0.2)
+            # dedos con garras
+            for k, da in enumerate((-0.25, 0.1, 0.45)):
+                base = _pt(T, math.pi / 2 + da * 0.6 - 0.2, 6)
+                tip = _pt(base, math.pi / 2 + da * 0.5 - 0.1, 46)
+                pen.taper([base, tip], 28, 20, cc, lw=5)
+                _claw(pen, (tip[0] - 4, tip[1] - 6), math.pi / 2 + 0.75, 26)
+            thigh_c = ((H[0] + K[0]) / 2 + 8, (H[1] + K[1]) / 2 - 10)
+            pen.ellipse(*thigh_c, 66, 98, cc, rot=-a1 * 0.9, sh=0.22)
+
+        leg(legs[0], far_col, 45)
+        # cola con onda (follow-through)
+        tail = _wave(7, -120, -330 + oy, -460, 40, t, 34 if not walking else 44, curve=40)
+        pen.taper(tail, 124, 8, col, sh=0.25)
         # cuerpo
-        body = [P(-150, -350), P(-60, -392), P(60, -392), P(150, -372), P(200, -330), P(180, -270), P(110, -226),
-                P(10, -206), P(-90, -226), P(-155, -275)]
-        pen.shape(body, col)
-        pen.shape([P(40, -232), P(140, -258), P(176, -300), P(120, -240), P(20, -214)], belly, lw=0)
-        for sx, sy, r in ((-60, -360, 16), (0, -372, 12), (-110, -335, 11), (55, -366, 10)):
-            pen.ellipse(*P(sx, sy), r * 1.5, r, dark, lw=0)
-        self._leg(pen, P(-60, -290), sw * 24, col)
-        # bracito
-        pen.taper([P(140, -290), P(172, -262), P(190, -248)], 26, 14, col, lw=5)
-        pen.line([P(190, -248), P(200, -240)], lw=5, smooth=False)
-        # cabeza (gira hacia arriba al rugir)
+        body = [P(-150, -352 - breath), P(-60, -396 - breath), P(60, -396 - breath), P(150, -374), P(202, -330),
+                P(184, -270), P(112, -224), P(10, -204), P(-92, -224), P(-158, -278)]
+        pen.shape(body, col, sh=0.25)
+        pen.shape([P(30, -230), P(140, -256), P(180, -305), P(150, -250), P(20, -212)], belly, lw=0, alpha=0.85)
+        for k in range(5):  # rayas del lomo
+            x0 = -120 + k * 52
+            pen.taper([P(x0, -388 + abs(k - 2) * 6 - breath), P(x0 + 18, -350), P(x0 + 30, -322)], 20, 3, dark, lw=0)
+        leg(legs[1], col)
+        # bracitos con dos garras
+        for k, dx in enumerate((-14, 0)):
+            wig = math.sin(t * 5 + k) * 6
+            S, E, Hn = P(128 + dx, -296), P(156 + dx, -262), P(182 + dx, -262 + wig)
+            pen.taper([S, E, Hn], 28 - k * 4, 16, col if k else far_col, lw=5, sh=0.15)
+            _claw(pen, Hn, 0.4, 14)
+            _claw(pen, (Hn[0] - 6, Hn[1] + 2), 0.1, 12)
+        # cabeza
+        nod = math.sin(t * 1.6) * 0.035 + (math.sin(phase * 2) * 0.03 if walking else 0)
         N = P(170, -385)
-        a = -head_up
-        def H(x, y):  # noqa: E306
+        a = -head_up + nod
+
+        def Hd(x, y):
             return _rot((N[0] + x, N[1] + y), a, N)
         hinge = (40, -20)
         jaw_a = jaw * 0.62
-        def J(x, y):  # noqa: E306
-            return _rot(H(x, y), jaw_a, H(*hinge))
-        # interior de la boca
+
+        def J(x, y):
+            return _rot(Hd(x, y), jaw_a, Hd(*hinge))
         if jaw > 0.05:
-            pen.shape([H(40, -24), H(250, -40), J(230, -38), J(60, 10)], hexrgb("#8E1B2E"), lw=4, smooth=False)
+            pen.shape([Hd(40, -24), Hd(250, -40), J(230, -38), J(60, 10)], hexrgb("#8E1B2E"), lw=4, smooth=False)
             pen.ellipse(*J(150, -8), 50, 13, hexrgb("#FF7A9A"), lw=0, rot=a + jaw_a)
-        # mandíbula inferior
-        pen.shape([J(36, -22), J(232, -38), J(226, -6), J(150, 20), J(60, 26), J(20, 8)], col)
+        pen.shape([J(36, -22), J(232, -38), J(226, -6), J(150, 20), J(60, 26), J(20, 8)], col, sh=0.2)
         for k in range(5):
             bx = 80 + k * 32
             pen.shape([J(bx, -26), J(bx + 10, -44), J(bx + 20, -27)], WHITE, lw=3, smooth=False)
-        # cuello + cráneo
-        pen.shape([H(-60, 70), H(-30, -40), H(10, -100), H(90, -124), H(190, -108), H(252, -78), H(258, -40),
-                   H(150, -26), H(40, -16), H(0, 60)], col)
+        pen.shape([Hd(-60, 70), Hd(-30, -40), Hd(10, -100), Hd(90, -124), Hd(190, -108), Hd(252, -78),
+                   Hd(258, -40), Hd(150, -26), Hd(40, -16), Hd(0, 60)], col, sh=0.22)
         for k in range(6):
             bx = 70 + k * 30
-            pen.shape([H(bx, -28), H(bx + 10, -8 - jaw * 4), H(bx + 20, -28)], WHITE, lw=3, smooth=False)
-        pen.dot(*H(226, -86), 5)
-        # ojo y ceja
-        ex, ey = H(122, -80)
+            pen.shape([Hd(bx, -28), Hd(bx + 10, -8 - jaw * 4), Hd(bx + 20, -28)], WHITE, lw=3, smooth=False)
+        pen.dot(*Hd(226, -86), 5)
+        pen.line([Hd(60, -40), Hd(100, -60)], lw=3.5, color=dark)  # pliegue de la mejilla
+        ex, ey = Hd(122, -80)
         blink = ((t + blink_seed) % 3.7) < 0.12
         if blink:
             pen.line([(ex - 16, ey), (ex + 16, ey)], lw=5, smooth=False)
         else:
             pen.ellipse(ex, ey, 19, 17, (1, 0.93, 0.35), lw=5)
             pen.ellipse(ex + 5, ey + 1, 5, 12, INK, lw=0)
+            pen.dot(ex + 1, ey - 6, 3.5, WHITE)
         if angry:
-            pen.line([H(95, -112), H(150, -94)], lw=9, smooth=False)
+            pen.taper([Hd(92, -110), Hd(122, -104), Hd(152, -92)], 14, 8, INK, lw=0)
         return N
 
-    def _leg(self, pen, hip, a, col):
-        k = _rot((hip[0] + 30, hip[1] + 150), math.radians(a), hip)
-        ank = (k[0] - 32, k[1] + 120 + (min(0, math.sin(math.radians(a * 3))) * 0))
-        lift = max(0, -a) * 1.1
-        ank = (ank[0], min(ank[1] - lift, 0 + hip[1] + 300))
-        pen.ellipse(hip[0] + 15, hip[1] + 55, 62, 92, col, rot=math.radians(a) * 0.8)
-        pen.taper([k, ank], 50, 34, col)
-        pen.shape([(ank[0] - 22, ank[1] - 12), (ank[0] + 62, ank[1] - 14), (ank[0] + 72, ank[1] + 2),
-                   (ank[0] - 26, ank[1] + 4)], col, lw=6)
-        for dx in (40, 60, 74):
-            pen.shape([(ank[0] + dx - 6, ank[1] - 4), (ank[0] + dx + 10, ank[1] + 2), (ank[0] + dx - 4, ank[1] + 4)],
-                      WHITE, lw=3, smooth=False)
+
+def _pillar_leg(pen, top, phase, walking, length, w, col, nails=True, fur=None):
+    """Pata gruesa (saurópodo/mamut) con rodilla, pie redondeado y uñas."""
+    s, c = (math.sin(phase), math.cos(phase)) if walking else (0.0, -1.0)
+    lift = max(0.0, c) * 16
+    fx = top[0] + s * 26
+    knee = (top[0] + s * 10 + 8, top[1] + length * 0.5 - lift * 0.4)
+    foot = (fx, top[1] + length - lift)
+    pen.taper([top, knee, foot], w, w * 0.82, col, sh=0.2)
+    pen.ellipse(foot[0] + 4, foot[1] - 8, w * 0.58, 16, col, lw=6, sh=0.15)
+    if fur:
+        for k in range(4):
+            x0 = foot[0] - w * 0.45 + k * w * 0.3
+            pen.line([(x0, foot[1] - 30), (x0 + 6, foot[1] - 12)], lw=4, color=fur)
+    if nails:
+        for d in (-0.3, 0.0, 0.3):
+            pen.ellipse(foot[0] + 4 + d * w, foot[1] - 4, 7, 5, (0.97, 0.95, 0.88), lw=2.5)
+    return foot[1]
 
 
 class LongNeck:
@@ -389,31 +469,33 @@ class LongNeck:
         self.col = hexrgb(color)
 
     def draw(self, pen: Pen, t, phase=0.0, walking=False, chew=False, blink_seed=0.0, **_):
-        col, dark, belly = self.col, shade(self.col, -0.3), shade(self.col, 0.5)
-        sw = math.sin(phase) if walking else 0
-        bob = abs(math.cos(phase)) * 6 if walking else math.sin(t * 1.8) * 3
-        nsw = math.sin(t * 1.3) * 22
+        col, dark, belly = self.col, shade(self.col, -0.28), shade(self.col, 0.5)
+        far = shade(col, -0.2)
+        bob = abs(math.cos(phase)) * 5 if walking else 0
+        br = math.sin(t * 1.8) * 3
+        oy = -bob
 
         def P(x, y):
-            return (x, y - bob)
-
-        for lx, s, cc in ((-140, -sw, dark), (110, sw, dark)):  # patas lejanas
-            pen.shape([P(lx - 30 + s * 14, -170), P(lx + 30 + s * 14, -170), P(lx + 28 + s * 22, 0 + bob),
-                       P(lx - 28 + s * 22, 0 + bob)], cc, smooth=False)
-        pen.taper([P(-200, -270), P(-360, -240), P(-480, -170 + nsw * 0.5), P(-590, -110 + nsw)], 110, 8, col)
-        pen.taper([P(160, -300), P(250, -420), P(310 + nsw * 0.5, -580), P(330 + nsw, -720)], 100, 52, col)
-        pen.shape([P(-230, -250), P(-150, -370), P(20, -405), P(170, -350), P(225, -270), P(160, -170),
-                   P(-120, -160), P(-220, -190)], col)
-        pen.shape([P(-120, -175), P(150, -182), P(190, -240), P(100, -210), P(-60, -200)], belly, lw=0)
-        for sx, sy, r in ((-90, -330, 20), (0, -360, 15), (80, -330, 13), (-160, -290, 12)):
-            pen.ellipse(*P(sx, sy), r * 1.4, r, dark, lw=0)
-        for lx, s in ((-100, sw), (150, -sw)):
-            pen.shape([P(lx - 32 + s * 14, -200), P(lx + 32 + s * 14, -200), P(lx + 30 + s * 22, 0 + bob),
-                       P(lx - 30 + s * 22, 0 + bob)], col, smooth=False)
-            for d in (-18, 0, 18):
-                pen.dot(*P(lx + s * 22 + d, -10 + bob), 5, WHITE)
-        hx, hy = P(345 + nsw, -748)
-        pen.ellipse(hx + 10, hy, 72, 44, col)
+            return (x, y + oy)
+        legs = [(-150, phase + math.pi * 0.5, far), (100, phase + math.pi * 1.5, far),
+                (-100, phase + math.pi * 1.5, col), (150, phase + math.pi * 0.5, col)]
+        for x, ph, cc in legs[:2]:
+            _pillar_leg(pen, P(x, -200), ph, walking, 200, 64, cc)
+        pen.taper(_wave(7, -210, -270 + oy, -390, 150, t, 30, speed=1.8, curve=-10), 112, 8, col, sh=0.22)
+        sway = math.sin(t * 1.3) * 18
+        neck = _wave(6, 160, -300 + oy, 170, -420, t * 0.55, 26, speed=2.0, lag=-0.5, curve=0)
+        neck = [(x + sway * (i / 5) ** 1.5 - 40 * math.sin(i / 5 * math.pi) * 0.6, y) for i, (x, y) in enumerate(neck)]
+        pen.taper(neck, 100, 50, col, sh=0.2)
+        pen.shape([P(-232, -250), P(-150, -372 - br), P(20, -406 - br), P(170, -350), P(226, -270), P(160, -170),
+                   P(-120, -160), P(-222, -190)], col, sh=0.25)
+        pen.shape([P(-120, -175), P(150, -182), P(190, -240), P(100, -210), P(-60, -200)], belly, lw=0, alpha=0.8)
+        for sx, sy, r in ((-90, -330, 20), (0, -362, 15), (80, -330, 13), (-160, -290, 12)):
+            pen.ellipse(*P(sx, sy - br), r * 1.4, r, dark, lw=0, alpha=0.8)
+        for x, ph, cc in legs[2:]:
+            _pillar_leg(pen, P(x, -200), ph, walking, 200, 68, cc)
+        hx, hy = neck[-1]
+        hx, hy = hx + 16, hy - 26
+        pen.ellipse(hx + 10, hy, 72, 44, col, sh=0.2)
         blink = ((t + blink_seed) % 4.1) < 0.12
         if blink:
             pen.line([(hx + 14, hy - 12), (hx + 34, hy - 12)], lw=5, smooth=False)
@@ -423,6 +505,8 @@ class LongNeck:
         o = abs(math.sin(t * 8)) * 6 if chew else 0
         pen.line([(hx + 40, hy + 14), (hx + 60, hy + 18 + o), (hx + 78, hy + 8)], lw=5)
         pen.ellipse(hx - 5, hy + 6, 10, 6, hexrgb("#FF9EB5"), lw=0)
+        if chew:
+            pen.taper([(hx + 76, hy + 10), (hx + 100, hy + 30 + o)], 12, 4, hexrgb("#43A047"), lw=3)
 
 
 class Ptero:
@@ -430,21 +514,22 @@ class Ptero:
         self.col = hexrgb(color)
 
     def draw(self, pen: Pen, t, phase=0.0, **_):
-        col, wing, dark = self.col, shade(hexrgb("#E07A3F"), 0), shade(self.col, -0.35)
-        f = math.sin(t * 9)
-        # ala lejana
-        pen.shape([(-10, -12), (-70, -60 - f * 50), (-170, -40 - f * 100), (-80, -10 - f * 30), (-30, 16)],
-                  shade(wing, -0.25), lw=6)
-        # cuerpo
-        pen.ellipse(0, 0, 78, 30, col)
-        pen.taper([(-70, 0), (-120, 8), (-150, 14)], 22, 4, col, lw=5)
-        # cabeza con pico y cresta
-        pen.shape([(55, -22), (95, -40), (120, -26), (210, -10), (118, -6), (70, 10)], col)
-        pen.shape([(90, -36), (40, -70), (70, -32)], dark, lw=5, smooth=False)
-        pen.ellipse(100, -24, 8, 9, WHITE, lw=4)
-        pen.dot(103, -24, 3.5)
-        # ala cercana
-        pen.shape([(-20, -10), (60, -70 - f * 55), (190, -50 - f * 120), (90, -14 - f * 35), (40, 16)], wing, lw=6)
+        col, wing, dark = self.col, hexrgb("#E07A3F"), shade(self.col, -0.35)
+        f = math.sin(t * 7)
+        g = math.sin(t * 7 - 0.6)  # la punta del ala va retrasada (más natural)
+        pen.shape([(-10, -12), (-70, -60 - f * 50), (-170, -40 - g * 100), (-80, -10 - g * 30), (-30, 16)],
+                  shade(wing, -0.25), lw=6, sh=0.15)
+        pen.ellipse(0, f * 6, 78, 30, col, sh=0.25)
+        pen.taper([(-70, f * 6), (-120, 8 + f * 4), (-150, 14)], 22, 4, col, lw=5)
+        hy = f * 6
+        pen.shape([(55, -22 + hy), (95, -40 + hy), (120, -26 + hy), (210, -10 + hy), (118, -6 + hy), (70, 10 + hy)],
+                  col, sh=0.2)
+        pen.shape([(90, -36 + hy), (40, -70 + hy), (70, -32 + hy)], dark, lw=5, smooth=False)
+        pen.ellipse(100, -24 + hy, 8, 9, WHITE, lw=4)
+        pen.dot(103, -24 + hy, 3.5)
+        pen.shape([(-20, -10), (60, -70 - f * 55), (190, -50 - g * 120), (90, -14 - g * 35), (40, 16)], wing, lw=6,
+                  sh=0.15)
+        pen.line([(-10, -6), (60, -68 - f * 55), (186, -50 - g * 120)], lw=4, color=dark)  # hueso del ala
         pen.line([(-10, 26), (0, 46)], lw=6, smooth=False)
         pen.line([(14, 26), (24, 46)], lw=6, smooth=False)
 
@@ -454,41 +539,49 @@ class Mammoth:
         self.col = hexrgb(color)
 
     def draw(self, pen: Pen, t, phase=0.0, walking=False, blink_seed=0.0, **_):
-        col, dark, fur = self.col, shade(self.col, -0.35), shade(self.col, -0.2)
-        sw = math.sin(phase) if walking else 0
-        bob = abs(math.cos(phase)) * 6 if walking else math.sin(t * 2) * 3
-        trunk = math.sin(t * 2.6) * 25
+        col, dark, fur = self.col, shade(self.col, -0.35), shade(self.col, -0.22)
+        bob = abs(math.cos(phase)) * 5 if walking else 0
+        br = math.sin(t * 2) * 3
+        oy = -bob
 
         def P(x, y):
-            return (x, y - bob)
-
-        for lx, s in ((-130, -sw), (90, sw)):
-            pen.shape([P(lx - 34 + s * 14, -180), P(lx + 34 + s * 14, -180), P(lx + 32 + s * 22, 0 + bob),
-                       P(lx - 32 + s * 22, 0 + bob)], dark, smooth=False)
-        pen.taper([P(-210, -300), P(-260, -250), P(-275, -200)], 26, 10, col, lw=5)
-        body = [P(-230, -230), P(-200, -380), P(-60, -440), P(90, -430), P(200, -360), P(220, -220),
+            return (x, y + oy)
+        legs = [(-130, phase + math.pi * 0.5, dark), (90, phase + math.pi * 1.5, dark),
+                (-100, phase + math.pi * 1.5, col), (130, phase + math.pi * 0.5, col)]
+        for x, ph, cc in legs[:2]:
+            _pillar_leg(pen, P(x, -190), ph, walking, 190, 70, cc, nails=False, fur=fur)
+        pen.taper(_wave(4, -210, -300 + oy, -70, 110, t, 14), 26, 10, col, lw=5)
+        body = [P(-232, -230), P(-202, -382 - br), P(-60, -444 - br), P(90, -434 - br), P(200, -362), P(222, -220),
                 P(150, -150), P(-150, -150)]
-        pen.shape(body, col)
-        for k in range(9):  # pelaje
-            x0 = -190 + k * 42
-            pen.line([P(x0, -170), P(x0 + 10, -150), P(x0 + 20, -172)], lw=4, color=fur, smooth=False)
-        for k in range(6):
-            x0 = -150 + k * 50
-            pen.line([P(x0, -380 + abs(k - 2.5) * 12), P(x0 + 14, -360 + abs(k - 2.5) * 12)], lw=4, color=fur,
-                     smooth=False)
-        for lx, s in ((-100, sw), (130, -sw)):
-            pen.shape([P(lx - 36 + s * 14, -200), P(lx + 36 + s * 14, -200), P(lx + 34 + s * 22, 0 + bob),
-                       P(lx - 34 + s * 22, 0 + bob)], col, smooth=False)
+        pen.shape(body, col, sh=0.25)
+        for k in range(14):  # pelaje largo colgando
+            x0 = -200 + k * 30
+            sw = math.sin(t * 2 + k) * 4
+            pen.line([P(x0, -200), P(x0 + 6 + sw, -158), P(x0 + 2 + sw, -136)], lw=4, color=fur)
+        for k in range(8):
+            x0 = -170 + k * 40
+            yy = -400 + abs(k - 3.5) * 10 - br
+            pen.line([P(x0, yy), P(x0 + 12, yy + 22)], lw=4, color=fur)
+        for x, ph, cc in legs[2:]:
+            _pillar_leg(pen, P(x, -200), ph, walking, 200, 74, cc, nails=False, fur=fur)
         hx, hy = P(230, -360)
-        pen.ellipse(hx, hy, 105, 100, col)
-        pen.ellipse(hx - 70, hy + 10, 50, 70, dark, rot=0.2)
-        pen.taper([(hx + 80, hy + 30), (hx + 120, hy + 140), (hx + 110 + trunk * 0.5, hy + 240),
-                   (hx + 70 + trunk, hy + 290)], 60, 22, col)
+        pen.ellipse(hx, hy, 105, 100, col, sh=0.22)
+        pen.ellipse(hx - 70, hy + 10, 50, 70, dark, rot=0.2 + math.sin(t * 1.5) * 0.08)
+        trunk = _wave(6, hx + 80, hy + 30, 10, 270, t, 30, speed=2.2, lag=0.5)
+        trunk = [(x + 40 * math.sin(i / 5 * math.pi * 0.9), y) for i, (x, y) in enumerate(trunk)]
+        pen.taper(trunk, 60, 20, col, sh=0.18)
+        for k in range(5):
+            x, y = trunk[k + 1]
+            pen.line([(x - 18, y), (x + 14, y + 4)], lw=3, color=dark)
         tusk = (0.99, 0.96, 0.86)
         pen.taper([(hx + 60, hy + 70), (hx + 140, hy + 140), (hx + 220, hy + 110), (hx + 245, hy + 50)], 26, 8,
-                  tusk, lw=5)
-        pen.ellipse(hx + 50, hy - 15, 9, 11, INK, lw=0)
-        pen.dot(hx + 52, hy - 19, 3, WHITE)
+                  tusk, lw=5, sh=0.15)
+        blink = ((t + blink_seed) % 3.9) < 0.12
+        if blink:
+            pen.line([(hx + 40, hy - 15), (hx + 60, hy - 15)], lw=5, smooth=False)
+        else:
+            pen.ellipse(hx + 50, hy - 15, 9, 11, INK, lw=0)
+            pen.dot(hx + 52, hy - 19, 3, WHITE)
         pen.line([(hx + 30, hy - 40), (hx + 70, hy - 34)], lw=6, smooth=False)
 
 
@@ -496,26 +589,36 @@ class SaberCat:
     def __init__(self, color="#E0A84A"):
         self.col = hexrgb(color)
 
+    def _leg(self, pen, top, phase, walking, cc):
+        s, c = (math.sin(phase), math.cos(phase)) if walking else (0.0, -1.0)
+        lift = max(0.0, c) * 22
+        knee = (top[0] + 14 + s * 16, top[1] + 75 - lift * 0.5)
+        paw = (top[0] + s * 36, top[1] + 150 - lift)
+        pen.taper([top, knee, paw], 44, 26, cc, sh=0.2)
+        pen.ellipse(paw[0] + 10, paw[1] - 6, 26, 12, cc, lw=5)
+        for d in (0, 12, 24):
+            _claw(pen, (paw[0] + 10 + d, paw[1] + 2), 0.9, 10)
+
     def draw(self, pen: Pen, t, phase=0.0, walking=False, jaw=0.0, blink_seed=0.0, **_):
         col, dark = self.col, shade(self.col, -0.4)
-        sw = math.sin(phase) if walking else 0
-        bob = abs(math.cos(phase)) * 8 if walking else math.sin(t * 2.5) * 3
-        tail = math.sin(t * 3) * 20
+        bob = abs(math.cos(phase)) * 8 if walking else 0
+        br = math.sin(t * 2.5) * 2.5
+        oy = -bob
 
         def P(x, y):
-            return (x, y - bob)
-
-        for lx, s in ((-110, -sw), (80, sw)):
-            pen.taper([P(lx + s * 20, -150), P(lx + s * 30, -60), P(lx + s * 36, 0 + bob)], 40, 26, dark)
-        pen.taper([P(-150, -200), P(-230, -250 + tail), P(-280, -300 + tail * 1.3)], 30, 12, col, lw=6)
-        pen.shape([P(-170, -190), P(-120, -250), P(60, -260), P(140, -220), P(130, -140), P(-150, -140)], col)
+            return (x, y + oy)
+        self._leg(pen, P(-110, -150), phase + math.pi, walking, dark)
+        self._leg(pen, P(90, -150), phase, walking, dark)
+        pen.taper(_wave(6, -150, -200 + oy, -150, -110, t, 26, speed=3), 30, 12, col, lw=6, sh=0.2)
+        pen.shape([P(-172, -190), P(-120, -252 - br), P(60, -262 - br), P(140, -222), P(130, -140), P(-150, -140)],
+                  col, sh=0.25)
         for k in range(4):
             x0 = -110 + k * 55
-            pen.shape([P(x0, -252), P(x0 + 14, -200), P(x0 + 26, -255)], dark, lw=0, smooth=False)
-        for lx, s in ((-80, sw), (110, -sw)):
-            pen.taper([P(lx + s * 20, -160), P(lx + s * 30, -60), P(lx + s * 36, 0 + bob)], 44, 30, col)
-        hx, hy = P(170, -250)
-        pen.ellipse(hx, hy, 70, 58, col)
+            pen.shape([P(x0, -252 - br), P(x0 + 14, -200), P(x0 + 26, -255 - br)], dark, lw=0, smooth=False)
+        self._leg(pen, P(-80, -160), phase, walking, col)
+        self._leg(pen, P(110, -160), phase + math.pi, walking, col)
+        hx, hy = P(170, -250 + math.sin(t * 1.7) * 4)
+        pen.ellipse(hx, hy, 70, 58, col, sh=0.2)
         pen.shape([(hx - 40, hy - 40), (hx - 30, hy - 80), (hx - 5, hy - 48)], col, lw=5, smooth=False)
         open_ = jaw * 26
         pen.shape([(hx + 10, hy + 20), (hx + 80, hy + 14), (hx + 70, hy + 34 + open_), (hx + 20, hy + 40 + open_)],
@@ -523,10 +626,17 @@ class SaberCat:
         for dx in (38, 60):
             pen.shape([(hx + dx - 6, hy + 16), (hx + dx + 2, hy + 70), (hx + dx + 8, hy + 16)], WHITE, lw=4,
                       smooth=False)
-        pen.ellipse(hx + 28, hy - 16, 12, 10, (1, 0.9, 0.3), lw=4)
-        pen.ellipse(hx + 31, hy - 16, 3, 8, INK, lw=0)
+        blink = ((t + blink_seed) % 3.3) < 0.12
+        if blink:
+            pen.line([(hx + 16, hy - 16), (hx + 40, hy - 16)], lw=5, smooth=False)
+        else:
+            pen.ellipse(hx + 28, hy - 16, 12, 10, (1, 0.9, 0.3), lw=4)
+            pen.ellipse(hx + 31, hy - 16, 3, 8, INK, lw=0)
         pen.line([(hx + 10, hy - 34), (hx + 46, hy - 26)], lw=7, smooth=False)
         pen.dot(hx + 70, hy - 2, 7)
+        for k in (-1, 1):
+            pen.line([(hx + 60, hy + 8), (hx + 96, hy + 4 + k * 10)], lw=2.5, color=dark)
 
 
 ANIMALS = {"trex": TRex, "longneck": LongNeck, "ptero": Ptero, "mammoth": Mammoth, "sabercat": SaberCat}
+SHADOW_W = {"stickman": 70, "trex": 300, "longneck": 340, "mammoth": 300, "sabercat": 220, "ptero": 0}

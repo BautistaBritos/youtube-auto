@@ -1,4 +1,8 @@
-"""Fondos animados (cielo, volcán, selva, cueva, hielo...), objetos del escenario, efectos y HUD."""
+"""Fondos animados (cielo, volcán, selva, cueva, hielo...), objetos del escenario, efectos y HUD.
+
+Estilo ilustración: capas con perspectiva atmosférica (lo lejano más claro y azulado, sin contorno),
+luz cálida del sol, nubes suaves, vegetación en varias capas y tonos; lo cercano con contorno negro.
+"""
 import math
 import random
 
@@ -10,33 +14,40 @@ from .gfx import INK, Pen, clamp, draw_sprite, ease_back, hexrgb, lerp, mix, sha
 W, H = 1080, 1920
 GY = 1240  # línea del piso
 
+# cielo: arriba, medio, horizonte
 SKIES = {
-    "dawn": ("#FFB38A", "#FFE3B3"),
-    "day": ("#56C2FF", "#CFF1FF"),
-    "sunset": ("#7B4BC9", "#FF9A5A"),
-    "night": ("#0A1238", "#2B3D7E"),
-    "storm": ("#36404F", "#77808F"),
-    "lava": ("#5A1A1A", "#FF7043"),
-    "ice": ("#7FC8F8", "#EAF7FF"),
+    "dawn": ("#6C7FD8", "#FFB38A", "#FFE3B3"),
+    "day": ("#2E9BEA", "#7FD0FF", "#E3F6FF"),
+    "sunset": ("#3A2A7A", "#C2508A", "#FFB06A"),
+    "night": ("#060B26", "#14205A", "#2E447F"),
+    "storm": ("#232A35", "#465060", "#7B8492"),
+    "lava": ("#2A0A0A", "#8A2416", "#FF7A3D"),
+    "ice": ("#4FA7E8", "#9ED6FA", "#F1FAFF"),
 }
+SUN = {"day": (820, 330), "dawn": (760, 760), "ice": (800, 360), "sunset": (540, 1000)}
 # preset de escena -> (cielo, suelo, capas)
 SCENES = {
-    "jungle": dict(sky="day", ground="#7CC24A", dirt="#B07A45", far="volcano", mid="palms", fg="ferns"),
-    "plains": dict(sky="day", ground="#A5D65A", dirt="#C7955A", far="mountains", mid="bushes", fg="grass"),
-    "river": dict(sky="day", ground="#7CC24A", dirt="#B07A45", far="mountains", mid="palms", fg="ferns", water=True),
-    "sunset": dict(sky="sunset", ground="#6E9F3D", dirt="#8A5A33", far="volcano", mid="palms", fg="ferns"),
-    "night": dict(sky="night", ground="#2F5A3A", dirt="#4A3527", far="mountains", mid="palms", fg="ferns"),
+    "jungle": dict(sky="day", ground="#74C043", dirt="#A9733F", far="volcano", mid="palms", fg="ferns"),
+    "plains": dict(sky="day", ground="#9BD158", dirt="#C08E55", far="mountains", mid="bushes", fg="grass"),
+    "river": dict(sky="day", ground="#74C043", dirt="#A9733F", far="mountains", mid="palms", fg="ferns", water=True),
+    "sunset": dict(sky="sunset", ground="#5E8F38", dirt="#7E5230", far="volcano", mid="palms", fg="ferns"),
+    "night": dict(sky="night", ground="#24493A", dirt="#3C2C22", far="mountains", mid="palms", fg="ferns"),
     "cave": dict(sky="cave", ground="#6B4F3A", dirt="#4A3527", far="cave", mid=None, fg="rocks"),
-    "volcano": dict(sky="lava", ground="#5B4A3F", dirt="#3E2F27", far="eruption", mid="deadtrees", fg="rocks"),
-    "ice": dict(sky="ice", ground="#F4FAFF", dirt="#CFE3F2", far="icepeaks", mid="pines", fg="snowdrift"),
-    "storm": dict(sky="storm", ground="#4F7A3A", dirt="#5E4330", far="mountains", mid="palms", fg="ferns"),
+    "volcano": dict(sky="lava", ground="#584638", dirt="#3A2B23", far="eruption", mid="deadtrees", fg="rocks"),
+    "ice": dict(sky="ice", ground="#F1F8FF", dirt="#C9DEEF", far="icepeaks", mid="pines", fg="snowdrift"),
+    "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
 }
 
 
-def _grad(c, y0, y1, c0, c1):
+_CACHE = {}  # superficies estáticas reutilizadas entre cuadros
+
+
+def _grad(c, y0, y1, *cols):
     g = cairo.LinearGradient(0, y0, 0, y1)
-    g.add_color_stop_rgb(0, *hexrgb(c0))
-    g.add_color_stop_rgb(1, *hexrgb(c1))
+    n = len(cols)
+    for i, col in enumerate(cols):
+        rgb = hexrgb(col) if isinstance(col, str) else col
+        g.add_color_stop_rgb(i / (n - 1), *rgb)
     c.set_source(g)
 
 
@@ -46,110 +57,173 @@ class Scene:
         if time:
             cfg["sky"] = time
             if time == "night":
-                cfg["ground"], cfg["dirt"] = "#2F5A3A", "#4A3527"
+                cfg["ground"], cfg["dirt"] = "#24493A", "#3C2C22"
         self.name, self.cfg = name, cfg
         rnd = random.Random(seed)
-        self.stars = [(rnd.uniform(0, W), rnd.uniform(0, 900), rnd.uniform(1.5, 4), rnd.uniform(0, 6)) for _ in range(90)]
-        self.clouds = [(rnd.uniform(-200, W + 200), rnd.uniform(150, 650), rnd.uniform(0.7, 1.4), rnd.uniform(8, 22))
-                       for _ in range(5)]
+        self.stars = [(rnd.uniform(0, W), rnd.uniform(0, 900), rnd.uniform(1.5, 4), rnd.uniform(0, 6)) for _ in range(110)]
+        self.clouds = [(rnd.uniform(-200, W + 200), rnd.uniform(130, 640), rnd.uniform(0.7, 1.3), rnd.uniform(8, 20),
+                        rnd.randint(0, 999)) for _ in range(5)]
         self.trees = sorted([rnd.uniform(-300, W + 300) for _ in range(7)])
+        self.treeline = [(rnd.uniform(-200, W + 200), rnd.uniform(60, 120)) for _ in range(16)]
         self.ferns = [rnd.uniform(-200, W + 200) for _ in range(9)]
-        self.rocks = [(rnd.uniform(-100, W + 100), rnd.uniform(GY + 60, H - 80), rnd.uniform(14, 34)) for _ in range(10)]
-        self.tufts = [(rnd.uniform(-100, W + 100), rnd.uniform(GY + 20, H - 40)) for _ in range(26)]
-        self.puffs = [rnd.uniform(0, 1) for _ in range(6)]
+        self.rocks = [(rnd.uniform(-100, W + 100), rnd.uniform(GY + 70, H - 80), rnd.uniform(12, 30)) for _ in range(10)]
+        self.tufts = [(rnd.uniform(-150, W + 150), rnd.uniform(GY + 10, GY + 120)) for _ in range(46)]
+        self.flowers = [(rnd.uniform(-100, W + 100), rnd.uniform(GY + 20, GY + 110), rnd.choice(
+            ["#FF5C8A", "#FFD54F", "#FFFFFF", "#B388FF"])) for _ in range(14)]
+        self.puffs = [rnd.uniform(0, 1) for _ in range(7)]
+        top, mid, hor = SKIES.get(cfg["sky"], SKIES["day"]) if cfg["sky"] != "cave" else ("#2A1E16",) * 3
+        self.haze = hexrgb(hor)
+
+    def _hazy(self, col, k):
+        """Perspectiva atmosférica: mezcla el color con el del horizonte."""
+        return mix(hexrgb(col) if isinstance(col, str) else col, self.haze, k)
 
     # ------------------------------------------------------------------ cielo (sin cámara)
     def sky(self, pen: Pen, t):
         c = pen.c
         sk = self.cfg["sky"]
         if sk == "cave":
-            _grad(c, 0, H, "#2A1E16", "#4A3527")
+            _grad(c, 0, H, "#1E140E", "#3A2A1F", "#4A3527")
             c.paint()
             return
-        top, bot = SKIES.get(sk, SKIES["day"])
-        _grad(c, 0, GY, top, bot)
+        # fondo estático (degradado + resplandor del sol): se dibuja una vez por escena y se reutiliza
+        key = ("skybase", sk)
+        base = _CACHE.get(key)
+        if base is None:
+            base = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+            bc = cairo.Context(base)
+            top, mid, hor = SKIES.get(sk, SKIES["day"])
+            _grad(bc, 0, GY, top, mid, hor)
+            bc.paint()
+            if sk in SUN:
+                sx, sy = SUN[sk]
+                warm = (1, 0.92, 0.6) if sk != "sunset" else (1, 0.7, 0.35)
+                bp = Pen(bc, 0)
+                bp.soft(sx, sy, 520, 520, warm, 0.45)
+                bp.soft(sx, sy, 220, 220, (1, 1, 0.9), 0.6)
+            elif sk == "night":
+                Pen(bc, 0).soft(820, 300, 260, 260, (0.85, 0.9, 1), 0.25)
+            _CACHE[key] = base
+        c.set_source_surface(base, 0, 0)
         c.paint()
         if sk == "night":
             for x, y, r, ph in self.stars:
                 a = 0.5 + 0.5 * math.sin(t * 2 + ph)
-                pen.dot(x, y, r * (0.7 + 0.3 * a), (1, 1, 0.9), alpha=0.4 + 0.6 * a)
-            pen.circle(820, 300, 80, hexrgb("#FFF6D5"), lw=6)
+                pen.dot(x, y, r * (0.7 + 0.3 * a), (1, 1, 0.9), alpha=0.35 + 0.65 * a)
+            pen.circle(820, 300, 80, hexrgb("#FFF6D5"), lw=0, sh=0.15)
             pen.circle(790, 280, 14, hexrgb("#E9DDB5"), lw=0)
             pen.circle(845, 330, 10, hexrgb("#E9DDB5"), lw=0)
-        elif sk in ("day", "dawn", "sunset", "ice"):
-            sx, sy = (820, 330) if sk != "sunset" else (540, 980)
-            col = hexrgb("#FFE04D") if sk != "sunset" else hexrgb("#FFB347")
+        elif sk in SUN:
+            sx, sy = SUN[sk]
+            col = hexrgb("#FFE869") if sk != "sunset" else hexrgb("#FFC56B")
             c.save()
             c.translate(sx, sy)
-            c.rotate(t * 0.25)
+            c.rotate(t * 0.15)
             for k in range(12):
                 c.rotate(math.pi / 6)
-                pen.shape([(-14, -120), (0, -175), (14, -120)], col, lw=5, smooth=False)
+                pen.shape([(-12, -118), (0, -160 - 8 * math.sin(t * 2 + k)), (12, -118)], col, lw=0, smooth=False,
+                          alpha=0.7)
             c.restore()
-            pen.circle(sx, sy, 100, col, lw=7)
+            pen.circle(sx, sy, 98, col, lw=0, sh=0.12)
         if sk in ("day", "dawn", "ice", "sunset", "storm"):
-            for x, y, s, sp in self.clouds:
+            for x, y, s, sp, seed in self.clouds:
                 xx = (x + t * sp) % (W + 500) - 250
-                self.cloud(pen, xx, y, s, dark=(sk == "storm"))
+                key = ("cloud", seed, s, sk)
+                spr = _CACHE.get(key)
+                if spr is None:  # cada nube se dibuja una vez y después solo se desplaza
+                    spr = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(500 * s), int(300 * s))
+                    cc = cairo.Context(spr)
+                    self.cloud(Pen(cc, 0), 250 * s, 160 * s, s, seed, sk)
+                    _CACHE[key] = spr
+                c.set_source_surface(spr, xx - 250 * s, y - 160 * s)
+                c.paint()
 
-    def cloud(self, pen, x, y, s, dark=False):
-        col = hexrgb("#9AA3AE") if dark else (1, 1, 1)
-        pts = []
-        for k in range(14):
-            a = 2 * math.pi * k / 14
-            r = 1 + 0.25 * math.sin(a * 3.0)
-            pts.append((x + math.cos(a) * 130 * s * r, y + math.sin(a) * 52 * s * r))
-        pen.shape(pts, col, lw=6)
+    def cloud(self, pen, x, y, s, seed, sk):
+        """Nube suave: varios círculos superpuestos, base con sombra, sin contorno duro."""
+        rnd = random.Random(seed)
+        if sk == "storm":
+            base, top = (0.42, 0.46, 0.52), (0.62, 0.66, 0.72)
+        elif sk == "sunset":
+            base, top = (0.85, 0.5, 0.6), (1, 0.85, 0.75)
+        else:
+            base, top = (0.82, 0.88, 0.96), (1, 1, 1)
+        blobs = [(rnd.uniform(-110, 110) * s, rnd.uniform(-40, 10) * s, rnd.uniform(45, 75) * s) for _ in range(7)]
+        for bx, by, r in blobs:  # sombra inferior
+            pen.circle(x + bx, y + by + 14 * s, r, base, lw=0, alpha=0.95)
+        for bx, by, r in blobs:
+            pen.circle(x + bx - 6 * s, y + by, r * 0.88, top, lw=0, alpha=0.97)
 
     # ------------------------------------------------------------------ capa lejana
     def far(self, pen: Pen, t):
         kind = self.cfg["far"]
         if kind in ("volcano", "eruption"):
-            self.mountains(pen, "#8FA6C8" if kind == "volcano" else "#5A3A3A")
+            self.mountains(pen, "#7F96C2" if kind == "volcano" else "#5A3434")
             vx, vy = 300, GY - 120
-            col = hexrgb("#8A6A5A") if kind == "volcano" else hexrgb("#4A2E2A")
-            pen.shape([(vx - 330, vy + 120), (vx - 70, vy - 360), (vx + 70, vy - 360), (vx + 330, vy + 120)], col,
-                      smooth=False)
-            lava = hexrgb("#FF5722")
-            pen.shape([(vx - 70, vy - 360), (vx + 70, vy - 360), (vx + 40, vy - 300), (vx + 10, vy - 330),
-                       (vx - 30, vy - 280)], lava, lw=5, smooth=False)
+            col = self._hazy("#8A6452" if kind == "volcano" else "#4A2A26", 0.25)
+            pen.shape([(vx - 340, vy + 130), (vx - 80, vy - 350), (vx - 40, vy - 368), (vx + 40, vy - 368),
+                       (vx + 80, vy - 350), (vx + 340, vy + 130)], col, lw=3, smooth=False, sh=0.25,
+                      ink=shade(col, -0.5))
+            for k in range(4):  # surcos
+                x0 = vx - 50 + k * 34
+                pen.line([(x0, vy - 340), (x0 - 40 + k * 26, vy + 80)], lw=3, color=shade(col, -0.18), alpha=0.7)
+            glow = 0.5 + 0.2 * math.sin(t * 3)
+            pen.soft(vx, vy - 365, 150, 60, (1, 0.45, 0.1), glow)
+            pen.shape([(vx - 40, vy - 366), (vx + 40, vy - 366), (vx + 26, vy - 310), (vx + 6, vy - 340),
+                       (vx - 18, vy - 290)], hexrgb("#FF6A2A"), lw=0, smooth=False)
             for k, ph in enumerate(self.puffs):
-                u = (t * 0.12 + ph) % 1
-                r = 30 + u * 90
-                cx = vx + math.sin(u * 6 + k) * 40 + u * 60
-                cy = vy - 380 - u * 520
-                g = 0.78 if kind == "volcano" else 0.35
-                pen.circle(cx, cy, r, (g, g, g + 0.03), lw=0, alpha=(1 - u) * 0.75)
+                u = (t * 0.1 + ph) % 1
+                r = 40 + u * 120
+                cx = vx + math.sin(u * 5 + k) * 50 + u * 90
+                cy = vy - 400 - u * 560
+                g = 0.8 if kind == "volcano" else 0.32
+                pen.soft(cx, cy, r, r, (g, g, g + 0.03), (1 - u) * 0.9)
             if kind == "eruption":
-                for k in range(7):
-                    u = (t * 0.6 + k / 7) % 1
-                    bx = vx + (k - 3) * 60 * u * 3
-                    by = vy - 380 - math.sin(u * math.pi) * 420
-                    pen.circle(bx, by, 14, hexrgb("#FFB300"), lw=4)
+                for k in range(8):
+                    u = (t * 0.6 + k / 8) % 1
+                    bx = vx + (k - 3.5) * 55 * u * 3
+                    by = vy - 380 - math.sin(u * math.pi) * 430
+                    pen.soft(bx, by, 40, 40, (1, 0.6, 0.1), 0.6)
+                    pen.circle(bx, by, 13, hexrgb("#FFB300"), lw=3)
         elif kind == "mountains":
-            self.mountains(pen, "#8FA6C8")
+            self.mountains(pen, "#7F96C2")
         elif kind == "icepeaks":
-            self.mountains(pen, "#BFD9F2", snow=True)
+            self.mountains(pen, "#A9C9EC", snow=True)
         elif kind == "cave":
             c = pen.c
-            # boca de la cueva: arco con luz de afuera
-            _grad(c, 300, GY, "#FFE9B0", "#FFC46B")
-            pen.smooth([(380, GY), (360, 760), (540, 560), (720, 760), (700, GY)], True)
+            pen.soft(540, 900, 600, 700, (1, 0.8, 0.45), 0.35)
+            _grad(c, 520, GY, "#FFF1C4", "#FFD083", "#F4A85A")
+            pen.smooth([(380, GY), (350, 780), (440, 620), (540, 560), (640, 620), (730, 780), (700, GY)], True)
             c.fill()
             for k, (x, y) in enumerate(((150, 700), (900, 820), (120, 1050), (930, 1080))):
                 self.cave_painting(pen, x, y, k)
+        # neblina del horizonte (da profundidad)
+        c = pen.c
+        g = cairo.LinearGradient(0, GY - 420, 0, GY + 20)
+        g.add_color_stop_rgba(0, *self.haze, 0)
+        g.add_color_stop_rgba(1, *self.haze, 0.55 if self.cfg["sky"] not in ("night", "cave") else 0.3)
+        c.set_source(g)
+        c.rectangle(-600, GY - 420, W + 1200, 440)
+        c.fill()
 
     def mountains(self, pen, color, snow=False):
-        col = hexrgb(color)
-        pts = [(-100, GY), (-60, 700), (160, 520), (330, 760), (520, 470), (760, 720), (930, 540), (1180, 760),
-               (1180, GY)]
-        pen.shape(pts, col, lw=6, smooth=False)
+        back = self._hazy(color, 0.55)
+        pts = [(-200, GY), (-120, 640), (40, 560), (220, 700), (420, 520), (600, 640), (800, 500), (1000, 640),
+               (1260, 560), (1300, GY)]
+        pen.shape(pts, back, lw=0, smooth=False, sh=0.12)
+        front = self._hazy(color, 0.25)
+        pts = [(-200, GY), (-60, 760), (160, 620), (330, 800), (520, 600), (760, 780), (930, 640), (1180, 800),
+               (1300, GY)]
+        pen.shape(pts, front, lw=3, smooth=False, sh=0.22, ink=shade(front, -0.45))
+        for px, py in ((160, 620), (520, 600), (930, 640)):  # caras en sombra
+            pen.shape([(px, py), (px + 120, py + 170), (px + 40, py + 260), (px + 10, py + 120)], shade(front, -0.12),
+                      lw=0, smooth=False, alpha=0.8)
         if snow:
-            for px, py in ((160, 520), (520, 470), (930, 540)):
-                pen.shape([(px - 60, py + 70), (px, py), (px + 60, py + 70), (px + 20, py + 55), (px - 20, py + 75)],
-                          (1, 1, 1), lw=5, smooth=False)
-        pen.shape([(-100, GY), (-100, 900), (200, 840), (480, 920), (760, 850), (1180, 930), (1180, GY)],
-                  shade(col, 0.25), lw=6)
+            for px, py in ((160, 620), (520, 600), (930, 640), (40, 560), (800, 500)):
+                pen.shape([(px - 55, py + 64), (px, py), (px + 55, py + 64), (px + 22, py + 50), (px, py + 72),
+                           (px - 22, py + 52)], (1, 1, 1), lw=0, smooth=False, alpha=0.95)
+        hill = self._hazy(self.cfg["ground"], 0.35)
+        pen.shape([(-200, GY), (-200, 960), (150, 890), (480, 960), (760, 900), (1300, 970), (1300, GY)], hill, lw=3,
+                  sh=0.18, ink=shade(hill, -0.45))
 
     def cave_painting(self, pen, x, y, k):
         col = hexrgb("#E8A05A")
@@ -169,11 +243,16 @@ class Scene:
         kind = self.cfg["mid"]
         if not kind:
             return
+        if kind in ("palms", "bushes"):  # línea de árboles lejana, brumosa
+            tl = self._hazy("#3E8E45", 0.45)
+            for x, r in self.treeline:
+                pen.circle(x, GY - 40 - r * 0.4, r, tl, lw=0, sh=0.15)
         for i, x in enumerate(self.trees):
             sway = math.sin(t * 1.4 + i) * 0.05
             y = GY + 10
+            pen.soft(x + 30, GY + 14, 130, 22, (0.1, 0.1, 0.05), 0.25)
             if kind == "palms":
-                self.palm(pen, x, y, 0.8 + (i % 3) * 0.15, sway)
+                self.palm(pen, x, y, 0.8 + (i % 3) * 0.15, sway, i)
             elif kind == "bushes":
                 self.bush(pen, x, y - 10, 0.9 + (i % 2) * 0.3)
             elif kind == "pines":
@@ -181,50 +260,53 @@ class Scene:
             elif kind == "deadtrees":
                 self.deadtree(pen, x, y, 0.8 + (i % 2) * 0.3)
 
-    def palm(self, pen, x, y, s, sway):
+    def palm(self, pen, x, y, s, sway, i=0):
         c = pen.c
         trunk = hexrgb("#8D6E4E")
-        top = (x + 40 * s, y - 420 * s)
-        pen.taper([(x, y), (x + 20 * s, y - 200 * s), top], 46 * s, 30 * s, trunk, lw=6)
-        for k in range(5):
-            yy = y - 80 * s * (k + 1)
-            pen.line([(x + 6 * s * k / 2 - 14 * s, yy), (x + 6 * s * k / 2 + 22 * s, yy - 8 * s)], lw=4,
+        bend = 40 + (i % 3) * 18
+        top = (x + bend * s, y - 420 * s)
+        pen.taper([(x, y), (x + bend * 0.4 * s, y - 210 * s), top], 46 * s, 28 * s, trunk, lw=4, sh=0.2)
+        for k in range(7):
+            yy = y - 58 * s * (k + 1)
+            xx = x + bend * s * ((k + 1) / 7.5) ** 1.6
+            pen.line([(xx - 18 * s, yy + 4 * s), (xx, yy - 6 * s), (xx + 18 * s, yy + 2 * s)], lw=3,
                      color=shade(trunk, -0.3))
         c.save()
         c.translate(*top)
         c.rotate(sway)
         leaf = hexrgb("#3FA34D")
-        for k, ang in enumerate((-2.7, -2.0, -1.2, -0.4, 0.3)):
-            L = 230 * s
-            ex, ey = math.cos(ang) * L, math.sin(ang) * L * 0.55 + 60 * s
-            mx, my = math.cos(ang) * L * 0.5, math.sin(ang) * L * 0.5 - 40 * s
-            pen.taper([(0, 0), (mx, my), (ex, ey)], 60 * s, 6 * s, shade(leaf, -0.12 * (k % 2)), lw=5)
-        pen.circle(0, 10 * s, 22 * s, hexrgb("#6D4C2F"), lw=4)
+        for k, ang in enumerate((-2.9, -2.3, -1.7, -1.1, -0.5, 0.15)):
+            L = (240 - abs(k - 2.5) * 12) * s
+            wob = math.sin(sway * 20 + k) * 8 * s
+            ex, ey = math.cos(ang) * L, math.sin(ang) * L * 0.5 + 75 * s + wob
+            mx, my = math.cos(ang) * L * 0.5, math.sin(ang) * L * 0.5 - 45 * s
+            col = shade(leaf, -0.16 * (k % 2))
+            pen.taper([(0, 0), (mx, my), (ex, ey)], 62 * s, 5 * s, col, lw=4, sh=0.25)
+            pen.line([(0, 0), (mx, my + 4 * s), (ex, ey)], lw=2.5, color=shade(col, -0.35))
+        for d in (-14, 6, 22):
+            pen.circle(d * s, 12 * s + abs(d) * 0.3 * s, 15 * s, hexrgb("#6D4C2F"), lw=3, sh=0.3)
         c.restore()
 
     def bush(self, pen, x, y, s, berries=False):
         col = hexrgb("#4CAF50")
-        pts = []
-        for k in range(12):
-            a = math.pi + math.pi * k / 11
-            r = 1 + 0.18 * math.sin(k * 2.3)
-            pts.append((x + math.cos(a) * 110 * s * r, y + math.sin(a) * 80 * s * r))
-        pen.shape(pts, col, lw=6)
+        for k, (dx, dy, r) in enumerate(((-60, -40, 60), (0, -70, 72), (60, -38, 58), (-20, -30, 64), (30, -26, 60))):
+            pen.circle(x + dx * s, y + dy * s, r * s, shade(col, -0.08 * (k % 2)), lw=4, sh=0.25)
         if berries:
-            for dx, dy in ((-40, -40), (10, -60), (50, -30), (-10, -20)):
-                pen.circle(x + dx * s, y + dy * s, 10 * s, hexrgb("#D81B60"), lw=3.5)
+            for dx, dy in ((-40, -40), (10, -80), (50, -30), (-10, -20), (30, -60)):
+                pen.circle(x + dx * s, y + dy * s, 10 * s, hexrgb("#D81B60"), lw=3, sh=0.3)
+                pen.dot(x + dx * s - 3 * s, y + dy * s - 3 * s, 2.5 * s, (1, 1, 1))
 
     def pine(self, pen, x, y, s):
-        pen.taper([(x, y), (x, y - 80 * s)], 26 * s, 20 * s, hexrgb("#6D4C2F"), lw=5)
+        pen.taper([(x, y), (x, y - 80 * s)], 26 * s, 20 * s, hexrgb("#6D4C2F"), lw=4)
         for k in range(3):
             w, yy = (150 - k * 35) * s, y - (70 + k * 95) * s
-            pen.shape([(x - w, yy), (x, yy - 170 * s), (x + w, yy)], hexrgb("#2E7D5B"), lw=6, smooth=False)
+            pen.shape([(x - w, yy), (x, yy - 170 * s), (x + w, yy)], hexrgb("#2E7D5B"), lw=4, smooth=False, sh=0.25)
             pen.shape([(x - w * 0.6, yy - 50 * s), (x, yy - 170 * s), (x + w * 0.6, yy - 50 * s)], (1, 1, 1), lw=0,
-                      smooth=False)
+                      smooth=False, alpha=0.9)
 
     def deadtree(self, pen, x, y, s):
         col = hexrgb("#3A2A22")
-        pen.taper([(x, y), (x + 10 * s, y - 220 * s), (x - 20 * s, y - 330 * s)], 34 * s, 10 * s, col, lw=5)
+        pen.taper([(x, y), (x + 10 * s, y - 220 * s), (x - 20 * s, y - 330 * s)], 34 * s, 10 * s, col, lw=4)
         pen.line([(x + 6 * s, y - 180 * s), (x + 80 * s, y - 260 * s)], lw=10 * s, color=col)
         pen.line([(x, y - 120 * s), (x - 70 * s, y - 190 * s)], lw=9 * s, color=col)
 
@@ -236,36 +318,55 @@ class Scene:
         pen.smooth([(-400, GY + 8), (200, GY - 6), (600, GY + 6), (1000, GY - 4), (W + 400, GY + 6),
                     (W + 400, H + 400), (-400, H + 400)], True, jit=0)
         g2 = cairo.LinearGradient(0, GY, 0, H)
-        g2.add_color_stop_rgb(0, *g)
-        g2.add_color_stop_rgb(0.18, *g)
-        g2.add_color_stop_rgb(0.2, *d)
-        g2.add_color_stop_rgb(1, *shade(d, -0.45))
+        g2.add_color_stop_rgb(0, *shade(g, 0.15))
+        g2.add_color_stop_rgb(0.12, *g)
+        g2.add_color_stop_rgb(0.2, *shade(g, -0.25))
+        g2.add_color_stop_rgb(0.215, *d)
+        g2.add_color_stop_rgb(0.5, *shade(d, -0.15))
+        g2.add_color_stop_rgb(1, *shade(d, -0.5))
         c.set_source(g2)
         c.fill_preserve()
         c.set_source_rgb(*INK)
-        c.set_line_width(7)
+        c.set_line_width(6)
         c.stroke()
         c.restore()
+        # vetas de tierra
+        for k in range(5):
+            yy = GY + 170 + k * 95
+            pen.line([(-100, yy), (300, yy + 12), (700, yy - 6), (W + 100, yy + 8)], lw=4, color=shade(d, -0.22),
+                     alpha=0.55)
         if self.cfg.get("water"):
-            _grad(c, GY + 120, GY + 330, "#3BA7E0", "#1F78B4")
+            _grad(c, GY + 120, GY + 330, "#59C3F0", "#2C8CC9", "#1C6FA6")
             c.rectangle(-400, GY + 120, W + 800, 210)
             c.fill()
-            for k in range(9):
-                xx = ((k * 150 + t * 70) % (W + 300)) - 150
-                pen.line([(xx, GY + 170 + (k % 3) * 45), (xx + 70, GY + 166 + (k % 3) * 45)], lw=6,
-                         color=(1, 1, 1), alpha=0.75)
+            pen.line([(-400, GY + 121), (W + 400, GY + 121)], lw=5, color=(0.9, 0.97, 1), alpha=0.8)
+            for k in range(11):
+                xx = ((k * 130 + t * 70) % (W + 300)) - 150
+                yy = GY + 160 + (k % 4) * 42
+                pen.line([(xx, yy), (xx + 30, yy - 5), (xx + 70, yy)], lw=5, color=(1, 1, 1), alpha=0.7)
         for x, y, r in self.rocks:
             if self.cfg.get("water") and GY + 110 < y < GY + 340:
                 continue
-            pen.ellipse(x, y, r * 1.4, r, shade(d, -0.25), lw=4)
-        for x, y in self.tufts:
-            if self.cfg.get("water") and GY + 110 < y < GY + 340:
+            col = shade(d, -0.3)
+            pen.ellipse(x, y, r * 1.4, r, col, lw=3, sh=0.3)
+            pen.ellipse(x - r * 0.4, y - r * 0.4, r * 0.45, r * 0.22, shade(col, 0.3), lw=0, alpha=0.7)
+        gg, gl = shade(g, -0.28), shade(g, 0.2)
+        for k, (x, y) in enumerate(self.tufts):
+            if self.cfg.get("water") and y > GY + 110:
                 continue
-            if y < GY + 130:
-                gg = shade(g, -0.25)
-                pen.line([(x - 12, y), (x - 16, y - 22)], lw=4, color=gg)
-                pen.line([(x, y), (x + 1, y - 28)], lw=4, color=gg)
-                pen.line([(x + 12, y), (x + 17, y - 20)], lw=4, color=gg)
+            sw = math.sin(t * 2 + x * 0.01) * 3
+            col = gg if k % 2 else gl
+            pen.line([(x - 10, y), (x - 15 + sw, y - 24)], lw=4, color=col)
+            pen.line([(x, y), (x + 1 + sw, y - 32)], lw=4, color=col)
+            pen.line([(x + 10, y), (x + 16 + sw, y - 22)], lw=4, color=col)
+        if self.cfg["sky"] in ("day", "dawn"):
+            for x, y, col in self.flowers:
+                if self.cfg.get("water") and y > GY + 110:
+                    continue
+                for a in range(5):
+                    ang = a * 2 * math.pi / 5 + t * 0.2
+                    pen.circle(x + math.cos(ang) * 7, y - 16 + math.sin(ang) * 7, 5.5, hexrgb(col), lw=1.5)
+                pen.circle(x, y - 16, 4, hexrgb("#FFB300"), lw=0)
 
     # ------------------------------------------------------------------ primer plano (sobre los actores)
     def fg(self, pen: Pen, t):
@@ -275,10 +376,37 @@ class Scene:
                 self.fern(pen, x, H - 330, 1.1, math.sin(t * 1.6 + i) * 0.06)
         elif kind == "snowdrift":
             pen.shape([(-200, H - 260), (300, H - 330), (700, H - 280), (W + 200, H - 340), (W + 200, H + 50),
-                       (-200, H + 50)], (1, 1, 1), lw=6)
+                       (-200, H + 50)], (1, 1, 1), lw=5, sh=0.15)
         elif kind == "rocks":
-            pen.ellipse(-20, H - 290, 170, 110, hexrgb("#5E5048"), lw=7)
-            pen.ellipse(W + 30, H - 270, 190, 120, hexrgb("#54473F"), lw=7)
+            pen.ellipse(-20, H - 290, 170, 110, hexrgb("#5E5048"), lw=6, sh=0.3)
+            pen.ellipse(W + 30, H - 270, 190, 120, hexrgb("#54473F"), lw=6, sh=0.3)
+
+    def overlay(self, grain):
+        """Luz ambiente + grano/viñeta horneados en una sola superficie (una pintada por cuadro)."""
+        key = ("overlay", self.cfg["sky"], id(grain))
+        surf = _CACHE.get(key)
+        if surf is None:
+            surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+            oc = cairo.Context(surf)
+            self.light(Pen(oc, 0), 0)
+            oc.set_source_surface(grain, 0, 0)
+            oc.paint()
+            _CACHE[key] = surf
+        return surf
+
+    def light(self, pen: Pen, t):
+        """Luz ambiente cálida desde el sol (en pantalla, sobre todo el escenario)."""
+        sk = self.cfg["sky"]
+        if sk in SUN:
+            sx, sy = SUN[sk]
+            col = (1, 0.85, 0.55) if sk != "sunset" else (1, 0.55, 0.3)
+            pen.soft(sx, sy, 1300, 1300, col, 0.12)
+        elif sk == "lava":
+            pen.soft(W / 2, GY, 1200, 900, (1, 0.35, 0.1), 0.14)
+        elif sk == "night":
+            c = pen.c
+            c.set_source_rgba(0.05, 0.08, 0.25, 0.18)
+            c.paint()
 
     def fern(self, pen, x, y, s, sway):
         c = pen.c
@@ -286,11 +414,13 @@ class Scene:
         c.translate(x, y)
         c.rotate(sway)
         leaf = hexrgb("#2E8B3E")
-        for k, ang in enumerate((-2.3, -1.9, -1.5, -1.15, -0.8)):
-            L = 260 * s
-            pen.taper([(0, 0), (math.cos(ang) * L * 0.5, math.sin(ang) * L * 0.6),
-                       (math.cos(ang) * L, math.sin(ang) * L * 0.75 + 40)], 46 * s, 6, shade(leaf, -0.1 * (k % 2)),
-                      lw=5)
+        for k, ang in enumerate((-2.4, -2.0, -1.6, -1.25, -0.9, -0.6)):
+            L = 270 * s
+            col = shade(leaf, -0.12 * (k % 2))
+            pts = [(0, 0), (math.cos(ang) * L * 0.5, math.sin(ang) * L * 0.6),
+                   (math.cos(ang) * L, math.sin(ang) * L * 0.75 + 40)]
+            pen.taper(pts, 50 * s, 6, col, lw=4, sh=0.25)
+            pen.line(pts, lw=2.5, color=shade(col, -0.35))
         c.restore()
 
 

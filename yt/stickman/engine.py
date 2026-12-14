@@ -15,7 +15,7 @@ from ..config import FONTS_DIR, FPS, ROOT
 from ..ffmpeg import run, probe_duration
 from ..subtitles import build_ass
 from ..tts import synthesize
-from .actors import ANIMALS, POSES, Stickman, draw_prop
+from .actors import ANIMALS, POSES, SHADOW_W, Stickman, draw_prop
 from .gfx import Pen, clamp, draw_sprite, ease, ease_back, ease_out, lerp, text_sprite
 from .scenery import GY, H, W, Scene, bubble_icon, burst, draw_set_prop, dust, fx_overlay, hud, speedlines
 
@@ -92,7 +92,10 @@ class Mixer:
 class ActorTrack:
     """Estado de un actor dentro de un bloque: posición, pose, expresión, etc."""
 
-    def __init__(self, spec, prev_x, D, rnd):
+    def __init__(self, spec, prev_x, D, rnd, prev=None):
+        self.prev = prev
+        self.danger_x = None
+        self.last_pose, self.last_rot = None, 0.0
         self.s = spec
         self.type = spec.get("type", "stickman")
         self.id = spec.get("id", self.type)
@@ -258,9 +261,27 @@ class ActorTrack:
         elif do in MOVES:  # ya llegó
             pose = dict(POSES[s.get("then", "stand")]) if s.get("then") in POSES else pose
         expr = expr or "normal"
+        squash = 0.0
+        if do == "jump":
+            hops = s.get("hops", 2)
+            ph = (u * hops) % 1
+            # estira en el aire, aplasta al despegar y al caer
+            squash = -0.09 * math.sin(ph * math.pi) if 0.08 < ph < 0.92 else 0.07
+        elif do in MOVES and moving and tl < 0.25:  # anticipación al arrancar
+            pose = Stickman.blend(POSES["crouch"], pose, ease(tl / 0.25))
+        # transición suave desde la pose del bloque anterior (sin saltos de pose)
+        if self.prev is not None and getattr(self.prev, "last_pose", None) and tl < 0.35:
+            k = ease(tl / 0.35)
+            pose = Stickman.blend(self.prev.last_pose, pose, k)
+            rot = lerp(self.prev.last_rot, rot, k)
+        self.last_pose, self.last_rot = dict(pose), rot
+        # mira hacia el peligro (otro animal en escena)
         look = 0.0
+        if self.danger_x is not None:
+            look = 1.0 if (self.danger_x - self.x_at(tl)) * self.facing > 0 else -1.0
+        open_hands = do in ("wave", "cheer", "scared", "jump", "shrug", "flee") or s.get("pose") in ("wave", "cheer", "scared", "shrug")
         self.fig.draw(pen, pose, expr, t=t, rot=rot, lift=lift, prop=prop, sweat=sweat or s.get("sweat", False),
-                      look=look, blink_seed=self.seed)
+                      look=look, blink_seed=self.seed, open_hands=open_hands, squash=squash)
 
 
 # ============================================================================ cámara
@@ -328,7 +349,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     log(f"   voz: {len(segs)} bloques, {total:.1f}s")
 
     # 2) armar pistas de actores (continuidad de posición entre bloques)
-    tracks, last_x, scenes, kinds = [], {}, [], {}
+    tracks, last_x, scenes, kinds, last_tr = [], {}, [], {}, {}
     for i, seg in enumerate(segs):
         trs = []
         for a in seg.get("actors", []):
@@ -336,9 +357,14 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             if "type" not in a and aid in kinds:  # el mismo personaje conserva su tipo y colores
                 a = {**{k: v for k, v in kinds[aid].items() if k in ("type", "color", "band", "outfit")}, **a}
             kinds[aid] = {**kinds.get(aid, {}), **a}
-            tr = ActorTrack(a, last_x.get(a.get("id", a.get("type"))), durs[i], rnd)
+            tr = ActorTrack(a, last_x.get(a.get("id", a.get("type"))), durs[i], rnd, prev=last_tr.get(aid))
             trs.append(tr)
             last_x[tr.id] = tr.end_x()
+            last_tr[aid] = tr
+        animals = [r for r in trs if r.type != "stickman"]
+        for r in trs:
+            if r.type == "stickman" and animals:
+                r.danger_x = animals[0].x0
         tracks.append(trs)
         scenes.append(Scene(seg.get("scene", scenes[-1].name if scenes else "jungle"), seg.get("time"),
                             seed=hash(seg.get("scene", "j")) % 1000))
@@ -360,25 +386,31 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         credits.append(f"Música: \"{MUSIC_TITLES.get(music, music)}\" Kevin MacLeod (incompetech.com), CC BY 4.0"
                        if lang == "es" else
                        f"Music: \"{MUSIC_TITLES.get(music, music)}\" Kevin MacLeod (incompetech.com), CC BY 4.0")
-    meter_prev, clock = None, None
+    # ambiente continuo (pájaros / fuego): una sola pista por tramo de escenas seguidas, muy baja,
+    # para que no "arranque" de nuevo en cada cambio de escena
+    def _runs(pred):
+        out, cur = [], None
+        for i, seg in enumerate(segs):
+            if pred(seg):
+                cur = [starts[i], starts[i] + durs[i]] if cur is None else [cur[0], starts[i] + durs[i]]
+            elif cur:
+                out.append(cur)
+                cur = None
+        if cur:
+            out.append(cur)
+        return out
+
+    for a, b in _runs(lambda sg: sg.get("scene", "") in ("jungle", "plains", "river")
+                      and sg.get("time", "day") in ("day", "dawn")):
+        mix.add("birds", a, 0.10, dur=b - a, loop=True, fade=1.2)
+    for a, b in _runs(lambda sg: any(p.get("type") == "fire" for p in sg.get("props", []))):
+        mix.add("fire", a, 0.25, dur=b - a, loop=True, fade=0.8)
     for i, seg in enumerate(segs):
         t0, D = starts[i], durs[i]
-        if i > 0:
-            mix.add(rnd.choice(["whoosh1", "whoosh2"]), t0 - 0.12, 0.55)
+        if i > 0:  # transición: soplido suave, casi imperceptible
+            mix.add(rnd.choice(["whoosh1", "whoosh2"]), t0 - 0.15, 0.12)
         if seg.get("pop") or (i == 0 and hook_title):
-            mix.add("pop", t0 + 0.05, 0.6)
-        if "meter" in seg and meter_prev is not None and seg["meter"] != meter_prev:
-            mix.add("fail" if seg["meter"] < meter_prev else "ding", t0 + 0.15, 0.45)
-        if "meter" in seg:
-            meter_prev = seg["meter"]
-        if seg.get("clock") and seg.get("clock") != clock:
-            mix.add("tick", t0 + 0.1, 0.5)
-            clock = seg["clock"]
-        sc = seg.get("scene", "")
-        if sc in ("jungle", "plains", "river") and seg.get("time", "day") in ("day", "dawn"):
-            mix.add("birds", t0, 0.22, dur=D, loop=True)
-        if any(p.get("type") == "fire" for p in seg.get("props", [])):
-            mix.add("fire", t0, 0.35, dur=D, loop=True)
+            mix.add("pop", t0 + 0.05, 0.25)
         fxs = [f if isinstance(f, str) else f.get("k") for f in seg.get("fx", [])]
         if "lightning" in fxs:
             k = 0.0
@@ -389,18 +421,18 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         for tr in tracks[i]:
             a0 = t0 + tr.start * D
             if tr.do == "roar":
-                mix.add("roar", t0 + D * (tr.start + (tr.until - tr.start) * 0.1), 0.9)
+                mix.add("roar", t0 + D * (tr.start + (tr.until - tr.start) * 0.1), 0.6)
             if tr.do in ("jump",):
                 for h in range(tr.s.get("hops", 2)):
-                    mix.add("bung", a0 + h * D / tr.s.get("hops", 2), 0.5)
+                    mix.add("bung", a0 + h * D / tr.s.get("hops", 2), 0.3)
             if tr.do in ("fall", "die", "trip"):
-                mix.add("slide_down", a0 + D * 0.12, 0.5)
+                mix.add("slide_down", a0 + D * 0.12, 0.3)
                 mix.add("hit", a0 + D * 0.36, 0.7)
             if tr.do == "throw":
                 mix.add("whoosh1", a0 + D * 0.4, 0.8)
                 mix.add("hit_heavy", a0 + D * 0.7, 0.8)
             if tr.s.get("icon") == "!":
-                mix.add("sting", t0 + 0.1, 0.45)
+                mix.add("sting", t0 + 0.1, 0.16)
             if tr.do in MOVES and tr.x1 != tr.x0:
                 stride = (52 if tr.do in ("run", "flee", "chase") else 40) * math.pi
                 if tr.type != "stickman":
@@ -412,9 +444,9 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     # posición -> tiempo (la carrera es lineal; caminar con suavizado aprox.)
                     tt = a + (b - a) * (k / (n + 1))
                     if tr.type == "trex" or tr.type == "mammoth":
-                        mix.add("hit_heavy", t0 + tt, 0.35)
+                        mix.add("hit_heavy", t0 + tt, 0.28)
                     elif tr.type == "stickman":
-                        mix.add("step1" if k % 2 else "step2", t0 + tt, 0.35)
+                        mix.add("step1" if k % 2 else "step2", t0 + tt, 0.22)
         for e in seg.get("sfx", []):
             if isinstance(e, str):
                 mix.add(e, t0 + 0.1, 0.8)
@@ -431,7 +463,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             ctas.append((starts[i] + 0.1, starts[i] + max(1.5, durs[i] - 0.1), label))
     ass = workdir / "subs.ass"
     accent = channel.get("style", {}).get("accent", "#FFD400")
-    build_ass(words, ass, size, True, accent, flashes=starts[1:], ctas=ctas, margin_v=int(H * 0.215))
+    build_ass(words, ass, size, True, accent, flashes=(), ctas=ctas, margin_v=int(H * 0.215))
 
     # 5) cuadros -> ffmpeg (video + subtítulos + audio en una pasada)
     vf = f"ass={ass}:fontsdir={FONTS_DIR},drawbox=x=0:y=ih-14:w='iw*t/{total:.3f}':h=14:color=0x{accent.lstrip('#')}@0.95:t=fill"
@@ -442,6 +474,11 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
            "-shortest", "-movflags", "+faststart", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)  # último cuadro del bloque anterior (fundido)
+    grain = _grain_surface()
+    mid_surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W + 2 * MID_M, H)
+    mid_key = [None, -1]
+    last_i = 0
     ctx = cairo.Context(surf)
     nframes = int(total * FPS)
     clean = workdir / "clean_frame.png"
@@ -484,11 +521,32 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     amp = max(amp, 6)
             shake = (math.sin(t * 71) * amp, math.cos(t * 53) * amp)
             # cielo, capas con paralaje
+            if i != last_i:  # nuevo bloque: guardo el cuadro anterior para fundir suave (sin corte seco)
+                sc2 = cairo.Context(snap)
+                sc2.set_source_surface(surf, 0, 0)
+                sc2.paint()
+                last_i = i
             sc.sky(pen, t)
-            for depth, layer in ((0.3, sc.far), (0.6, sc.mid)):
+            ctx.save()
+            apply_cam(ctx, cam, 0.3, shake)
+            sc.far(pen, t)
+            ctx.restore()
+            # capa media (árboles): se redibuja cada 4 cuadros (al ritmo del 'temblor') en una superficie
+            # del mundo y se pinta con la cámara en cada cuadro: mismo look, mucho más rápido
+            if sc.cfg.get("mid"):
+                if (mid_key[0] is not sc) or mid_key[1] != fi // 4:
+                    mc = cairo.Context(mid_surf)
+                    mc.set_operator(cairo.OPERATOR_CLEAR)
+                    mc.paint()
+                    mc.set_operator(cairo.OPERATOR_OVER)
+                    mc.translate(MID_M, 0)
+                    sc.mid(Pen(mc, boil=fi // 4), t)
+                    mid_surf.flush()
+                    mid_key[:] = [sc, fi // 4]
                 ctx.save()
-                apply_cam(ctx, cam, depth, shake)
-                layer(pen, t)
+                apply_cam(ctx, cam, 0.6, shake)
+                ctx.set_source_surface(mid_surf, -MID_M, 0)
+                ctx.paint()
                 ctx.restore()
             ctx.save()
             apply_cam(ctx, cam, 1.0, shake)
@@ -500,6 +558,9 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if tr.do in MOVES and tr.type == "stickman" and tr.do in ("run", "flee", "chase") \
                         and 0 < tr.progress(tl) < 1:
                     speedlines(pen, tr.x_at(tl), GY - 60, tr.facing, t)
+                sw = SHADOW_W.get(tr.type, 0) * tr.scale
+                if sw:
+                    pen.soft(tr.x_at(tl), GY + 8, sw, sw * 0.16, (0.1, 0.08, 0.05), 0.32)
                 tr.draw(pen, tl, t)
                 if tr.do in ("fall", "die", "trip") and 0.33 < tr.progress(tl) < 0.6:
                     dust(pen, tr.x_at(tl), GY, (tr.progress(tl) - 0.33) / 0.27)
@@ -536,6 +597,13 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     sw = spr.get_width()
                     fit = min(1.0, (W - 90) / sw)
                     draw_sprite(ctx, spr, W / 2, 520, k * fit, math.sin(t * 3) * 0.03 - 0.03, a)
+            # textura de papel muy sutil + fundido desde el bloque anterior
+            ctx.identity_matrix()
+            ctx.set_source_surface(sc.overlay(grain), 0, 0)
+            ctx.paint()
+            if i > 0 and tl < 0.28:
+                ctx.set_source_surface(snap, 0, 0)
+                ctx.paint_with_alpha(1 - ease(tl / 0.28))
             if "flash" in fxs and tl < 0.15:
                 ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - tl / 0.15))
                 ctx.paint()
@@ -551,6 +619,30 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     if proc.returncode != 0:
         raise RuntimeError("ffmpeg falló al codificar el stickman")
     return {"duration": total, "credits": credits, "shots": len(segs), "clean_frame": clean}
+
+
+def _grain_surface():
+    """Grano/papel sutil y viñeta suave (se calcula una sola vez)."""
+    rng = np.random.default_rng(7)
+    n = rng.normal(0, 1, (H // 2, W // 2)).astype(np.float32)
+    n = np.kron(n, np.ones((2, 2), dtype=np.float32))
+    a = (np.clip(np.abs(n), 0, 3) * 6).astype(np.uint8)  # alfa 0..18
+    v = np.where(n > 0, 255, 0).astype(np.uint16)
+    pm = (v * a // 255).astype(np.uint8)
+    yy, xx = np.mgrid[0:H, 0:W]
+    d = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
+    vig = (np.clip(d - 0.55, 0, 1) * 150).astype(np.uint8)
+    alpha = np.maximum(a, vig)
+    col = np.where(vig > a, 0, pm).astype(np.uint8)
+    bgra = np.ascontiguousarray(np.dstack([col, col, col, alpha]))
+    buf = bytearray(bgra.tobytes())
+    surf = cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, W, H, W * 4)
+    _GRAIN_KEEP.append(buf)
+    return surf
+
+
+_GRAIN_KEEP = []
+MID_M = 520  # margen lateral de la capa media cacheada
 
 
 def _wrap(text, n=14):

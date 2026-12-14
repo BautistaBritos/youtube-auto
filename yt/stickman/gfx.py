@@ -97,9 +97,22 @@ class Pen:
         if closed:
             self.c.close_path()
 
-    def fill_stroke(self, fill=None, lw=LW, ink=INK, alpha=1.0):
+    def fill_stroke(self, fill=None, lw=LW, ink=INK, alpha=1.0, sh=0.0):
         c = self.c
-        if fill is not None:
+        if fill is not None and sh:
+            # volumen: degradé vertical (luz arriba, sombra abajo)
+            x1, y1, x2, y2 = c.fill_extents()
+            g = cairo.LinearGradient(0, y1, 0, y2)
+            g.add_color_stop_rgba(0, *shade(fill, sh * 0.55), alpha)
+            g.add_color_stop_rgba(0.45, *fill, alpha)
+            g.add_color_stop_rgba(1, *shade(fill, -sh), alpha)
+            c.set_source(g)
+            if lw > 0:
+                c.fill_preserve()
+            else:
+                c.fill()
+                return
+        elif fill is not None:
             c.set_source_rgba(*fill, alpha)
             if lw > 0:
                 c.fill_preserve()
@@ -116,21 +129,36 @@ class Pen:
             c.new_path()
 
     # --- formas
-    def shape(self, pts, fill, lw=LW, jit=None, smooth=True, alpha=1.0):
+    def shape(self, pts, fill, lw=LW, jit=None, smooth=True, alpha=1.0, sh=0.0, ink=INK):
         (self.smooth if smooth else self.poly)(pts, True, jit)
-        self.fill_stroke(fill, lw, alpha=alpha)
+        self.fill_stroke(fill, lw, alpha=alpha, sh=sh, ink=ink)
 
-    def ellipse(self, cx, cy, rx, ry, fill, lw=LW, rot=0.0, n=16, jit=None, alpha=1.0):
+    def ellipse(self, cx, cy, rx, ry, fill, lw=LW, rot=0.0, n=16, jit=None, alpha=1.0, sh=0.0, ink=INK):
         ca, sa = math.cos(rot), math.sin(rot)
         pts = []
         for i in range(n):
             a = 2 * math.pi * i / n
             x, y = rx * math.cos(a), ry * math.sin(a)
             pts.append((cx + x * ca - y * sa, cy + x * sa + y * ca))
-        self.shape(pts, fill, lw, jit, alpha=alpha)
+        self.shape(pts, fill, lw, jit, alpha=alpha, sh=sh, ink=ink)
 
-    def circle(self, cx, cy, r, fill, lw=LW, jit=None, alpha=1.0):
-        self.ellipse(cx, cy, r, r, fill, lw, jit=jit, alpha=alpha)
+    def circle(self, cx, cy, r, fill, lw=LW, jit=None, alpha=1.0, sh=0.0, ink=INK):
+        self.ellipse(cx, cy, r, r, fill, lw, jit=jit, alpha=alpha, sh=sh, ink=ink)
+
+    def soft(self, cx, cy, rx, ry, color, alpha):
+        """Mancha difusa (sombras en el piso, brillos, niebla)."""
+        c = self.c
+        c.save()
+        c.translate(cx, cy)
+        c.scale(1, ry / max(rx, 1))
+        g = cairo.RadialGradient(0, 0, 0, 0, 0, rx)
+        g.add_color_stop_rgba(0, *color, alpha)
+        g.add_color_stop_rgba(0.6, *color, alpha * 0.6)
+        g.add_color_stop_rgba(1, *color, 0)
+        c.set_source(g)
+        c.arc(0, 0, rx, 0, 2 * math.pi)
+        c.fill()
+        c.restore()
 
     def line(self, pts, lw=LW, color=INK, jit=None, alpha=1.0, smooth=True):
         if smooth and len(pts) > 2:
@@ -149,7 +177,7 @@ class Pen:
         self.c.set_source_rgba(*color, alpha)
         self.c.fill()
 
-    def taper(self, pts, w0, w1, fill, lw=LW):
+    def taper(self, pts, w0, w1, fill, lw=LW, sh=0.0, ink=INK):
         """Forma alargada que se afina (colas, cuellos, hojas): pts es el eje central."""
         left, right = [], []
         n = len(pts)
@@ -162,7 +190,7 @@ class Pen:
             w = lerp(w0, w1, i / (n - 1)) / 2
             left.append((x + nx * w, y + ny * w))
             right.append((x - nx * w, y - ny * w))
-        self.shape(left + right[::-1], fill, lw)
+        self.shape(left + right[::-1], fill, lw, sh=sh, ink=ink)
 
 
 # ---------------------------------------------------------------- textos (PIL -> superficie cairo)
