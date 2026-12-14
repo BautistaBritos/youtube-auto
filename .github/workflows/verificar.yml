@@ -1,0 +1,22 @@
+name: Verificar canales de YouTube
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Verificar conexión de cada canal
+        env:
+          YT_TOKEN_MISTERIOS_ES: ${{ secrets.YT_TOKEN_MISTERIOS_ES }}
+          YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
+          YT_TOKEN_FINANZAS_ES: ${{ secrets.YT_TOKEN_FINANZAS_ES }}
+          YT_TOKEN_FINANZAS_EN: ${{ secrets.YT_TOKEN_FINANZAS_EN }}
+        run: python -m yt.check | tee -a $GITHUB_STEP_SUMMARY
