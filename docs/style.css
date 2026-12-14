@@ -3,3 +3,8 @@ main{max-width:760px;margin:0 auto;padding:56px 24px}
 h1{font-size:2.1rem;line-height:1.15;margin:0 0 8px}h1 span{color:#ffd400}
 h2{font-size:1.2rem;margin-top:2em;color:#ffd400}a{color:#ffd400}
 .muted{color:#a39d92;font-size:.95rem}nav a{margin-right:18px}
+nav.top{margin-bottom:36px;font-size:.95rem}nav.top a{margin-right:22px}
+.yt{display:flex;gap:16px;align-items:flex-start;border:1px solid #3a3530;border-radius:10px;padding:16px 18px;margin:28px 0;background:#17151b}
+.play{background:#ff0000;color:#fff;border-radius:8px;padding:6px 12px;font-size:1.1rem}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #2c2830;font-size:.95rem}
+code{background:#211e26;padding:1px 5px;border-radius:4px}

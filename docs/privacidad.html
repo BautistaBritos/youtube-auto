@@ -2,33 +2,50 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Política de privacidad · Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
-<h1>Política de <span>privacidad</span></h1>
-<p class="muted">Última actualización: 14 de diciembre de 2026</p>
-<p>"Lo Que Ocultó Uploader" es una herramienta interna que utiliza la API de datos de YouTube (YouTube API Services)
-para subir videos, miniaturas y metadatos (título, descripción, etiquetas) a los canales de YouTube propiedad del
-titular de este proyecto.</p>
-<h2>Datos a los que accede</h2>
-<p>La aplicación solo accede a la cuenta de YouTube de su propio titular, con su autorización expresa, y únicamente para
-publicar y administrar los videos de sus canales. No accede a cuentas de otras personas ni recopila datos de espectadores.</p>
-<h2>Uso y almacenamiento</h2>
-<p>El token de autorización se guarda cifrado como secreto en GitHub Actions y se usa solo para subir videos.
-No se venden, comparten ni transfieren datos a terceros. El uso de la información recibida de las APIs de Google
-cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>,
-incluidos los requisitos de uso limitado.</p>
-<p>Al usar esta aplicación también aplican los <a href="https://www.youtube.com/t/terms">Términos del Servicio de YouTube</a>
-y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</p>
-<h2>Revocar el acceso</h2>
-<p>El acceso se puede revocar en cualquier momento desde
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<nav class="top"><a href="index.html">Inicio / Home</a><a href="terminos.html">Términos / Terms</a></nav>
+<h1>Privacy <span>Policy</span></h1>
+<p class="muted">Last updated: December 14, 2026 · Lo Que Ocultó / What History Hid Uploader</p>
+
+<h2>1. Use of YouTube API Services</h2>
+<p>This application uses <b>YouTube API Services</b> (YouTube Data API v3). By using it, you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a> (https://policies.google.com/privacy).</p>
+
+<h2>2. Information we access, collect and use</h2>
+<p>The application is an internal tool used only by the owner of the channels "Lo Que Ocultó la Historia" and "What
+History Hid". With the owner's OAuth authorization (scopes <code>youtube.upload</code> and <code>youtube</code>), it:</p>
+<ul><li>uploads the owner's own videos with their title, description, tags and privacy settings (videos.insert);</li>
+<li>sets custom thumbnails on those videos (thumbnails.set);</li>
+<li>reads the authorized channel's basic information to confirm it is the correct channel (channels.list, mine=true).</li></ul>
+<p>It does not access, collect or process data from any other YouTube user or viewer, and it does not use cookies or
+tracking on this website.</p>
+
+<h2>3. How information is stored</h2>
+<p>The only stored credential is the owner's OAuth refresh token, kept encrypted as a GitHub Actions secret. The IDs of
+the uploaded videos are kept in the project's log so Shorts can link to their full video. Nothing else is stored.</p>
+
+<h2>4. Sharing</h2>
+<p>No information is sold, shared with, or disclosed to third parties. Data received from Google APIs is used in
+accordance with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User
+Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>5. Data retention and deletion</h2>
+<p>Authorization can be revoked at any time through the Google security settings page:
+<a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
+When access is revoked, the stored refresh token stops working and is deleted from GitHub Secrets within 7 days.
+Any stored API data (video IDs) is deleted or refreshed at least every 30 days, or immediately on request.</p>
+
+<h2>6. Contact</h2>
+<p>Questions or deletion requests:
+<a href="https://github.com/BautistaBritos/youtube-auto/issues">github.com/BautistaBritos/youtube-auto/issues</a>.</p>
+
 <hr>
-<h1 style="font-size:1.6rem">Privacy <span>Policy</span></h1>
-<p>"Lo Que Ocultó Uploader" is an internal tool that uses the YouTube API Services solely to upload videos, thumbnails and
-metadata to YouTube channels owned by this project's owner. It only accesses the owner's own account, with their
-explicit authorization. No data is sold, shared or transferred to third parties. The authorization token is stored
-encrypted as a GitHub Actions secret. Use of information received from Google APIs adheres to the Google API Services
-User Data Policy, including the Limited Use requirements. By using this app, the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a> apply. Access can be revoked at any time at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-<p><a href="index.html">← Inicio / Home</a></p>
+<h1 style="font-size:1.6rem">Política de <span>privacidad</span> (resumen en español)</h1>
+<p>Esta aplicación utiliza los <b>Servicios de API de YouTube</b>; al usarla aceptás los
+<a href="https://www.youtube.com/t/terms">Términos del Servicio de YouTube</a> y se aplica la
+<a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. Es una herramienta interna que solo
+sube videos y miniaturas a los canales propios del titular, con su autorización. No accede a datos de otros usuarios,
+no comparte ni vende información, y guarda únicamente el token de autorización cifrado. El acceso puede revocarse en
+<a href="https://security.google.com/settings/security/permissions">la página de seguridad de Google</a>; al revocarlo,
+el token se elimina en un plazo de 7 días.</p>
 </main></body></html>
