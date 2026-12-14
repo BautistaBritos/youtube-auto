@@ -23,6 +23,19 @@ jobs:
             d=$(dirname "$f"); id=$(basename "$d"); ch=$(basename "$(dirname "$d")")
             mkdir -p "previews/$ch"; cp "$f" "previews/$ch/$id-miniatura.jpg"; echo "previews/$ch/$id-miniatura.jpg"
           done
+      - name: Cuadros candidatos (sin subtítulos) para elegir miniatura
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          find /tmp/art -name video.mp4 | while read v; do
+            d=$(dirname "$v"); id=$(basename "$d"); ch=$(basename "$(dirname "$d")")
+            mkdir -p "previews/_cuadros/$ch"
+            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$v")
+            for i in $(seq 0 23); do
+              t=$(python3 -c "print(round($dur*$i/24+1,2))")
+              ffmpeg -y -loglevel error -ss "$t" -i "$v" -frames:v 1 -vf "crop=1536:864:192:0,scale=1280:720" -q:v 3 \
+                "previews/_cuadros/$ch/$id-$(printf %02d $i).jpg"
+            done
+          done
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
