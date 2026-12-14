@@ -6,6 +6,7 @@
 """
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -59,6 +60,17 @@ def process(path: Path, do_upload: bool) -> bool:
                     hook_title=sh.get("hook") or sh["title"])
         shorts.append((sh, sp, si))
         log(f"   short {j + 1}: {si['duration']:.0f}s")
+
+    # copia para TikTok: el Short + su texto de publicación
+    tk = out / "tiktok"
+    tk.mkdir(exist_ok=True)
+    for j, (sh, sp, _) in enumerate(shorts):
+        name = f"{data['id']}-{j + 1}"
+        shutil.copy(sp, tk / f"{name}.mp4")
+        extra = " ".join("#" + re.sub(r"\W", "", t.lower()) for t in data.get("tags", [])[:3])
+        caption = sh.get("tiktok_caption") or f"{sh['title']} 👀 {sh.get('description', '')}".strip()
+        hashtags = " ".join(dict.fromkeys(f"{extra} {ch.get('tiktok_hashtags', '')}".split()))
+        (tk / f"{name}.txt").write_text(f"{caption}\n\n{hashtags}".strip()[:2200], encoding="utf-8")
 
     description = data["description"].strip()
     credits = sorted(set(info["credits"] + [c for _, _, si in shorts for c in si["credits"]]))

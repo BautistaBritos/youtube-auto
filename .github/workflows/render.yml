@@ -53,6 +53,15 @@ jobs:
           retention-days: 7
           if-no-files-found: ignore
 
+      - name: Guardar Shorts para TikTok (10 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiktok-${{ github.run_number }}
+          path: out/**/tiktok/
+          retention-days: 10
+          if-no-files-found: ignore
+
       - name: Guardar estado de la cola
         if: always()
         run: |

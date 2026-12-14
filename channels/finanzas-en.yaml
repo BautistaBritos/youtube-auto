@@ -7,6 +7,7 @@ voice: en-US-BrianMultilingualNeural
 voice_rate: "+8%"          # velocidad video largo
 voice_rate_short: "+18%"   # velocidad Shorts (más dinámicos)
 voice_pitch: "+0Hz"
+tiktok_hashtags: "#money #personalfinance #finance #moneytips #financetok #fyp"
 style:
   accent: "#3DDC84"     # color de la palabra resaltada en subtítulos
   grade: neutral           # dark | neutral  (tono de color de las imágenes)

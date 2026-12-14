@@ -7,6 +7,7 @@ voice: en-US-AndrewMultilingualNeural
 voice_rate: "+8%"          # velocidad video largo
 voice_rate_short: "+18%"   # velocidad Shorts (más dinámicos)
 voice_pitch: "+0Hz"
+tiktok_hashtags: "#mystery #history #unsolvedmysteries #truestory #historytok #creepy #fyp"
 style:
   accent: "#FFD400"     # color de la palabra resaltada en subtítulos
   grade: dark           # dark | neutral  (tono de color de las imágenes)
