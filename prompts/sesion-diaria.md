@@ -71,6 +71,9 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   reales). Para finanzas usá escenas cotidianas (supermarket, credit card payment, city skyline).
 - `onscreen` (opcional, recomendado en casi todos los bloques): título corto animado que aparece
   al empezar el bloque (2-5 palabras: una fecha, un lugar, un nombre, "La teoría del misil").
+- `cta` (opcional, `true`): muestra el botón animado de suscripción durante ese bloque.
+- Guion de **solo Shorts** (más Shorts de un tema que ya tiene video largo): sin `segments`,
+  con `"long_video_id": "ID"` (para el link "Video completo"), `hashtags`, `tags` y `shorts`.
 - `hook` (en cada Short): etiqueta de gancho que aparece arriba los primeros segundos
   (3-6 palabras, distinta del título, ej. "Nadie sabe por qué huyeron").
 - El campo `text` es exactamente lo que dice la voz: escribí números como se leen cuando sea
@@ -120,6 +123,14 @@ fiel al video. Todo lo que promete el título y la miniatura tiene que pasar en 
   famoso ("frozen", "frozen historia real", "olaf"), el nicho ("misterios sin resolver").
   Solo cosas que tengan que ver con el video.
 - Shorts: el `title` también con gancho (≤ 50 caracteres) y el `hook` distinto del título.
+
+**Llamado a suscribirse (CTA) — obligatorio:**
+- Shorts: un bloque corto a la mitad con `"cta": true` (aparece el botón rojo animado
+  "SUSCRIBITE + LIKE") y la voz lo dice en una frase natural, ej. "Si te gustan estas
+  historias, suscribite, que subo una nueva todos los días." Y una última frase de cierre
+  que invite a seguir ("...y seguime para la parte dos" / "suscribite para más casos así").
+- Video largo: un bloque `"cta": true` entre el 30 % y el 40 % del video ("antes de seguir,
+  si te está gustando, suscribite y dale like") y otro al final.
 
 **Shorts (120-150 palabras; la voz va más rápida, ~45-55 s):**
 - Independientes: tienen que entenderse sin ver el video largo.

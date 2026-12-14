@@ -36,7 +36,10 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     ch = data.get("channel")
     if not ch or not (CHANNELS_DIR / f"{ch}.yaml").exists():
         errors.append(f"'channel' inválido: {ch!r}")
-    for k in ("id", "title", "description", "thumbnail_text"):
+    shorts_only = not data.get("segments")
+    if shorts_only and not data.get("shorts"):
+        errors.append("el guion no tiene 'segments' (video largo) ni 'shorts'")
+    for k in (("id",) if shorts_only else ("id", "title", "description", "thumbnail_text")):
         if not isinstance(data.get(k), str) or not data[k].strip():
             errors.append(f"falta '{k}'")
     if len(data.get("title", "")) > 100:
@@ -49,7 +52,9 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     if len(data.get("title", "")) > 70:
         warnings.append("título de más de 70 caracteres: en celular se corta (ideal 45-65)")
     thumbs = data.get("thumbnails")
-    if not thumbs:
+    if shorts_only:
+        pass
+    elif not thumbs:
         warnings.append("sin 'thumbnails': se usará la miniatura simple (menos llamativa)")
     elif not isinstance(thumbs, list) or not all(isinstance(t, dict) and t.get("text") for t in thumbs):
         errors.append("'thumbnails' debe ser una lista de objetos con 'text'")
@@ -64,7 +69,8 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         warnings.append("pocos hashtags: usá 12-15 (los 3 primeros son los que se ven)")
     if isinstance(tags, list) and len(",".join(tags)) < 300:
         warnings.append("pocas tags: aprovechá ~450 caracteres (caso, variantes, gancho famoso, nicho)")
-    _check_segments(data.get("segments"), "video", errors)
+    if not shorts_only:
+        _check_segments(data.get("segments"), "video", errors)
     lang = (ch or "x-es").split("-")[-1]
     if isinstance(data.get("segments"), list):
         mins = _words(data["segments"]) / WPM.get(lang, 160)
@@ -77,6 +83,8 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         if not isinstance(sh.get("title"), str) or not sh["title"].strip():
             errors.append(f"{where}: falta 'title'")
         _check_segments(sh.get("segments"), where, errors)
+        if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
+            warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")
         if isinstance(sh.get("segments"), list):
             secs = _words(sh["segments"]) / WPM.get(lang, 160) * 60
             if secs > 58:

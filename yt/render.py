@@ -119,6 +119,9 @@ def _sfx_track(boundaries, total, workdir: Path, ambience: bool) -> Path:
     return out
 
 
+CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
+
+
 def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print, hook_title=None):
     vertical = size[1] > size[0]
     workdir.mkdir(parents=True, exist_ok=True)
@@ -152,7 +155,7 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     total = probe_duration(voice)
 
     # 2) Tomas animadas, unidas con transiciones dentro de cada bloque
-    seg_files, k, boundaries, cards, acc, cuts = [], 0, [], [], 0.0, []
+    seg_files, k, boundaries, cards, acc, cuts, ctas = [], 0, [], [], 0.0, [], []
     for i, (seg, slot) in enumerate(zip(segments, slots)):
         n = max(1, math.ceil(slot / shot_len))
         base = slot / n
@@ -174,6 +177,9 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
             boundaries.append(acc)
         if seg.get("onscreen"):
             cards.append((acc + 0.2, seg["onscreen"]))
+        if seg.get("cta"):
+            label = seg["cta"] if isinstance(seg["cta"], str) else CTA_LABEL.get(channel.get("language"), "SUBSCRIBE")
+            ctas.append((acc + 0.1, acc + max(1.5, slot - 0.1), label))
         acc += slot
     if hook_title:
         cards.insert(0, (0.0, hook_title))
@@ -184,7 +190,7 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     # 3) Subtítulos, textos en pantalla, destellos y barra de progreso
     ass = workdir / "subs.ass"
     flashes = boundaries + (cuts[1::3] if vertical else [])
-    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=flashes)
+    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=flashes, ctas=ctas)
     vf = f"[0:v]ass={ass}:fontsdir={FONTS_DIR}"
     if vertical:
         acc_hex = style.get("accent", "#FFD400").lstrip("#")

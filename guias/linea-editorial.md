@@ -37,4 +37,6 @@ renderice tiene que seguir esto.
 - **Mostrar lo que se nombra**: si se habla de Frozen, se ve algo de Frozen (foto libre o placa).
 - Arranque brutal (primeros 15 s), loops abiertos, cambios de ángulo cada 60-90 s.
 - Shorts: aún más rápidos, gancho en la primera frase, remate que invite a re-ver.
+- **Siempre pedir la suscripción**: en los Shorts a la mitad (bloque `cta` con botón rojo
+  animado) y al final; en los largos al 30-40 % y al final. Natural, en una frase.
 - Voz: la de español queda como está (es-MX-JorgeNeural); inglés AndrewMultilingual.

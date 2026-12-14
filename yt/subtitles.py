@@ -19,7 +19,7 @@ def _esc(w: str) -> str:
     return w.replace("\\", "").replace("{", "(").replace("}", ")")
 
 
-def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=()):
+def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=(), ctas=()):
     """words: [[ini, fin, palabra], ...] en tiempo global del video.
     cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque."""
     W, H = size
@@ -43,6 +43,7 @@ ScaledBorderAndShadow: yes
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{font},{fsize},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,{outline},2,{align},80,80,{margin_v},1
 Style: Card,Anton,{card_size},{card_fg},&H00FFFFFF,{card_outline},{card_bg},0,0,0,0,100,100,2,0,{card_border},{card_ol},0,8,90,90,{card_mv},1
+Style: Sub,Anton,{96 if vertical else 64},&H00FFFFFF,&H00FFFFFF,&H001E14E6,&H001E14E6,0,0,0,0,100,100,2,0,3,{22 if vertical else 14},0,5,0,0,0,1
 Style: Flash,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 
 [Events]
@@ -79,6 +80,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         dur = 3.6 if vertical else 3.2
         anim = "{\\fad(200,350)\\fscx70\\fscy70\\t(0,220,\\fscx104\\fscy104)\\t(220,320,\\fscx100\\fscy100)}"
         lines.append(f"Dialogue: 2,{_ts(t0)},{_ts(t0 + dur)},Card,,0,0,0,,{anim}{_esc(text.upper())}")
+    for t0, t1, text in ctas:  # botón rojo "SUSCRIBITE + LIKE" que entra con pop y late
+        x, y = (W // 2, int(H * 0.40)) if vertical else (int(W * 0.80), int(H * 0.16))
+        pulse = "".join(f"\\t({a},{a + 300},\\fscx108\\fscy108)\\t({a + 300},{a + 600},\\fscx100\\fscy100)"
+                        for a in range(400, int((t1 - t0) * 1000) - 600, 600))
+        anim = f"{{\\an5\\pos({x},{y})\\fad(120,200)\\fscx40\\fscy40\\t(0,180,\\fscx112\\fscy112)\\t(180,320,\\fscx100\\fscy100){pulse}}}"
+        lines.append(f"Dialogue: 4,{_ts(t0)},{_ts(t1)},Sub,,0,0,0,,{anim}{_esc(text)}")
     for t0 in flashes:
         box = f"{{\\an7\\pos(0,0)\\1a&H70&\\fad(0,260)\\p1}}m 0 0 l {W} 0 {W} {H} 0 {H}{{\\p0}}"
         lines.append(f"Dialogue: 3,{_ts(t0)},{_ts(t0 + 0.28)},Flash,,0,0,0,,{box}")
