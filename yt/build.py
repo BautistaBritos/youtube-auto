@@ -102,6 +102,7 @@ def process(path: Path, do_upload: bool) -> bool:
     try:
         prev = ROOT / "previews" / ch["id"] / f"{data['id']}.jpg"
         prev.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(thumb, prev.with_name(prev.stem + "-miniatura.jpg"))
         step = max(info["duration"] / 12, 1)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(long_mp4), "-vf",
                         f"fps=1/{step:.2f},scale=640:-2,tile=3x4:padding=6", "-frames:v", "1", "-q:v", "4", str(prev)],

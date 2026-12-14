@@ -1,0 +1,32 @@
+name: Extraer miniaturas de una ejecución
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "ID de la ejecución de 'Renderizar y subir'"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  extraer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar artefactos de videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download "${{ inputs.run_id }}" --pattern 'videos-*' --dir /tmp/art
+      - name: Copiar miniaturas a previews/
+        run: |
+          find /tmp/art -name thumbnail.jpg | while read f; do
+            d=$(dirname "$f"); id=$(basename "$d"); ch=$(basename "$(dirname "$d")")
+            mkdir -p "previews/$ch"; cp "$f" "previews/$ch/$id-miniatura.jpg"; echo "previews/$ch/$id-miniatura.jpg"
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add previews
+          git commit -m "Miniaturas de la ejecución ${{ inputs.run_id }} [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
