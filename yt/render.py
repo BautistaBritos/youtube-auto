@@ -1,4 +1,4 @@
-"""Arma un video completo: voz + imágenes/clips + subtítulos + música."""
+"""Arma un video completo: voz + imágenes/clips animados + transiciones + subtítulos + sonido."""
 import math
 import random
 from pathlib import Path
@@ -10,30 +10,72 @@ from .subtitles import build_ass
 from .tts import synthesize
 
 GRADES = {
-    "dark": ",eq=contrast=1.06:brightness=-0.05:saturation=0.80,vignette=PI/4.5",
-    "neutral": ",eq=contrast=1.03:saturation=1.05",
+    # tono oscuro/cinematográfico + grano de película
+    "dark": ",eq=contrast=1.08:brightness=-0.04:saturation=0.78,vignette=PI/4.5",
+    "neutral": ",eq=contrast=1.04:saturation=1.08",
 }
+# transiciones entre tomas dentro de un mismo bloque del guion
+TRANSITIONS = {
+    "dark": ["fade", "dissolve", "fadeblack", "smoothleft", "smoothright", "hblur", "circleopen", "zoomin"],
+    "neutral": ["fade", "smoothleft", "smoothright", "smoothup", "slideleft", "wipeleft", "circleopen", "zoomin"],
+}
+XF = 0.45  # duración de cada transición (s)
+MOVES = ["zoom_in", "zoom_out", "pan_left", "pan_right", "zoom_in", "pan_up"]
 
 
-def _shot(kind, src, dur, size, out: Path, grade: str, flip: bool):
+def _image_vf(dur, size, move):
+    """Efecto Ken Burns suave (zoom y paneo) con zoompan sobre imagen agrandada (evita temblor)."""
+    W, H = size
+    frames = max(2, int(round(dur * FPS)))
+    SW, SH = W * 2, H * 2
+    z0, z1 = 1.0, 1.16
+    if move == "zoom_in":
+        z, x, y = f"{z0}+({z1 - z0})*on/{frames}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    elif move == "zoom_out":
+        z, x, y = f"{z1}-({z1 - z0})*on/{frames}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"
+    elif move == "pan_left":
+        z, x, y = f"{z1}", f"(iw-iw/zoom)*(1-on/{frames})", "ih/2-(ih/zoom/2)"
+    elif move == "pan_up":
+        z, x, y = f"{z1}", "iw/2-(iw/zoom/2)", f"(ih-ih/zoom)*(1-on/{frames})"
+    else:  # pan_right
+        z, x, y = f"{z1}", f"(iw-iw/zoom)*on/{frames}", "ih/2-(ih/zoom/2)"
+    return (f"scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},"
+            f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS}"), frames
+
+
+def _shot(kind, src, dur, size, out: Path, grade: str, move: str):
     W, H = size
     g = GRADES.get(grade, "")
-    common = ["-t", f"{dur:.3f}", "-an", "-r", FPS, "-c:v", "libx264", "-preset", "veryfast",
-              "-crf", "21", "-pix_fmt", "yuv420p", out]
+    enc = ["-an", "-r", FPS, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out]
     if kind == "video":
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-              f"fps={FPS},setsar=1{g},format=yuv420p")
-        run(["-stream_loop", "-1", "-i", src, "-vf", vf] + common)
+        # leve acercamiento continuo para que ningún clip quede "quieto"
+        vf = (f"scale={int(W * 1.08) // 2 * 2}:{int(H * 1.08) // 2 * 2}:force_original_aspect_ratio=increase,"
+              f"crop={W}:{H}:x='(iw-{W})/2*(1-t/{dur:.3f})':y='(ih-{H})/2',fps={FPS},setsar=1{g},format=yuv420p")
+        run(["-stream_loop", "-1", "-i", src, "-t", f"{dur:.3f}", "-vf", vf] + enc)
     elif kind == "image":
-        SW, SH = int(W * 1.18) // 2 * 2, int(H * 1.18) // 2 * 2
-        x = f"(iw-{W})*(1-t/{dur:.3f})" if flip else f"(iw-{W})*t/{dur:.3f}"
-        y = f"(ih-{H})*t/{dur:.3f}" if flip else f"(ih-{H})/2"
-        vf = (f"scale={SW}:{SH}:force_original_aspect_ratio=increase,crop={SW}:{SH},"
-              f"fps={FPS},crop={W}:{H}:x='{x}':y='{y}',setsar=1{g},format=yuv420p")
-        run(["-loop", "1", "-framerate", FPS, "-i", src, "-vf", vf] + common)
+        vf, frames = _image_vf(dur, size, move)
+        run(["-i", src, "-vf", f"{vf},setsar=1{g},format=yuv420p", "-frames:v", frames] + enc)
     else:
         run(["-f", "lavfi", "-i", f"gradients=s={W}x{H}:c0=0x101018:c1=0x2a2a3a:speed=0.01:r={FPS}",
-             "-vf", "format=yuv420p"] + common)
+             "-t", f"{dur:.3f}", "-vf", f"format=yuv420p{g}"] + enc)
+
+
+def _xfade_join(shots, durs, out: Path, transitions):
+    """Une tomas con transiciones animadas. durs incluyen el solapamiento XF (salvo la última)."""
+    if len(shots) == 1:
+        run(["-i", shots[0], "-c", "copy", out])
+        return
+    inputs = []
+    for s in shots:
+        inputs += ["-i", s]
+    parts, prev, acc = [], "[0:v]", durs[0]
+    for k in range(1, len(shots)):
+        tr = random.choice(transitions)
+        lbl = f"[x{k}]"
+        parts.append(f"{prev}[{k}:v]xfade=transition={tr}:duration={XF}:offset={acc - XF:.3f}{lbl}")
+        prev, acc = lbl, acc + durs[k] - XF
+    run(inputs + ["-filter_complex", ";".join(parts), "-map", prev, "-r", FPS, "-c:v", "libx264",
+                  "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out])
 
 
 def _concat(files, out: Path, workdir: Path, name: str):
@@ -50,21 +92,51 @@ def _pick_music(channel) -> Path | None:
     return None
 
 
-def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print):
+def _sfx_track(boundaries, total, workdir: Path, ambience: bool) -> Path:
+    """Pista de efectos: 'whoosh' en cada cambio de bloque + (opcional) ambiente oscuro de fondo."""
+    whoosh = workdir / "whoosh.wav"
+    run(["-f", "lavfi", "-i", "anoisesrc=d=0.9:c=pink:r=48000:a=0.6",
+         "-af", "highpass=f=350,lowpass=f=4200,afade=t=in:d=0.45:curve=exp,afade=t=out:st=0.5:d=0.4,volume=0.55",
+         whoosh])
+    out = workdir / "sfx.wav"
+    inputs, parts, mix = ["-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={total:.2f}"], [], ["[0:a]"]
+    for i, b in enumerate(boundaries):
+        inputs += ["-i", whoosh]
+        ms = max(0, int((b - 0.5) * 1000))
+        parts.append(f"[{i + 1}:a]adelay={ms}|{ms},aformat=channel_layouts=stereo[w{i}]")
+        mix.append(f"[w{i}]")
+    if ambience:
+        n = len(boundaries) + 1
+        inputs += ["-f", "lavfi", "-i", f"sine=f=55:r=48000:d={total:.2f}",
+                   "-f", "lavfi", "-i", f"sine=f=82.4:r=48000:d={total:.2f}",
+                   "-f", "lavfi", "-i", f"anoisesrc=c=brown:r=48000:a=0.5:d={total:.2f}"]
+        parts.append(f"[{n}:a][{n + 1}:a][{n + 2}:a]amix=inputs=3:normalize=0,lowpass=f=260,"
+                     f"tremolo=f=0.15:d=0.6,volume=0.07,afade=t=in:d=3,afade=t=out:st={max(total - 4, 0):.2f}:d=4,"
+                     f"aformat=channel_layouts=stereo[amb]")
+        mix.append("[amb]")
+    parts.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first[s]")
+    run(inputs + ["-filter_complex", ";".join(parts), "-map", "[s]", "-t", f"{total:.2f}", out])
+    return out
+
+
+def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print, hook_title=None):
     vertical = size[1] > size[0]
     workdir.mkdir(parents=True, exist_ok=True)
     lib = MediaLibrary(media_cache, vertical)
     gap = 0.15 if vertical else 0.45
-    shot_len = 3.2 if vertical else 5.0
-    grade = channel.get("style", {}).get("grade", "neutral")
+    shot_len = 3.0 if vertical else 4.6
+    style = channel.get("style", {})
+    grade = style.get("grade", "neutral")
+    transitions = TRANSITIONS.get(grade, TRANSITIONS["neutral"])
+    rnd = random.Random(str(out))
 
-    # 1) Voz por segmento
+    # 1) Voz por bloque
     audio_parts, all_words, slots, t = [], [], [], 0.0
     silence = workdir / "gap.wav"
     run(["-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", f"{gap}", silence])
     for i, seg in enumerate(segments):
         mp3 = workdir / f"voice_{i:03d}.mp3"
-        dur, words = synthesize(seg["text"], channel, mp3)
+        _, words = synthesize(seg["text"], channel, mp3)
         wav = workdir / f"voice_{i:03d}.wav"
         run(["-i", mp3, "-ar", "24000", "-ac", "1", wav])
         dur = probe_duration(wav)
@@ -77,35 +149,59 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     _concat(audio_parts, voice, workdir, "audio")
     total = probe_duration(voice)
 
-    # 2) Tomas visuales
-    shots, k = [], 0
+    # 2) Tomas animadas, unidas con transiciones dentro de cada bloque
+    seg_files, k, boundaries, cards, acc = [], 0, [], [], 0.0
     for i, (seg, slot) in enumerate(zip(segments, slots)):
         n = max(1, math.ceil(slot / shot_len))
+        base = slot / n
+        shots, durs = [], []
         for j in range(n):
             kind, path = lib.next_asset(seg["visuals"], j)
+            d = base + (XF if j < n - 1 else 0)
             sp = workdir / f"shot_{k:04d}.mp4"
-            _shot(kind, path, slot / n, size, sp, grade, flip=(k % 2 == 1))
+            _shot(kind, path, d, size, sp, grade, rnd.choice(MOVES))
             shots.append(sp)
+            durs.append(d)
             k += 1
-    log(f"   {len(shots)} tomas renderizadas")
+        sf = workdir / f"seg_{i:03d}.mp4"
+        _xfade_join(shots, durs, sf, transitions)
+        seg_files.append(sf)
+        if i > 0:
+            boundaries.append(acc)
+        if seg.get("onscreen"):
+            cards.append((acc + 0.2, seg["onscreen"]))
+        acc += slot
+    if hook_title:
+        cards.insert(0, (0.0, hook_title))
+    log(f"   {k} tomas animadas en {len(seg_files)} bloques")
     visuals = workdir / "visuals.mp4"
-    _concat(shots, visuals, workdir, "shots")
+    _concat(seg_files, visuals, workdir, "segs")
 
-    # 3) Subtítulos + mezcla final
+    # 3) Subtítulos, textos en pantalla, destellos y barra de progreso
     ass = workdir / "subs.ass"
-    build_ass(all_words, ass, size, vertical, channel.get("style", {}).get("accent", "#FFD400"))
+    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=boundaries)
+    vf = f"[0:v]ass={ass}:fontsdir={FONTS_DIR}"
+    if vertical:
+        acc_hex = style.get("accent", "#FFD400").lstrip("#")
+        vf += f",drawbox=x=0:y=ih-14:w='iw*t/{total:.3f}':h=14:color=0x{acc_hex}@0.95:t=fill"
+    vf += "[v]"
+
+    # 4) Audio: voz + efectos + música/ambiente
+    sfx = _sfx_track(boundaries, total, workdir, ambience=(grade == "dark" and style.get("ambience", True)))
     music = _pick_music(channel)
-    inputs = ["-i", visuals, "-i", voice]
-    vf = f"[0:v]ass={ass}:fontsdir={FONTS_DIR}[v]"
+    inputs = ["-i", visuals, "-i", voice, "-i", sfx]
+    af = "[1:a]aresample=48000,aformat=channel_layouts=stereo[voz];[2:a]aresample=48000[fx]"
+    mix = "[voz][fx]"
     if music:
         inputs += ["-stream_loop", "-1", "-i", music]
-        af = (f"[1:a]aresample=48000[voz];[2:a]aresample=48000,volume=0.09,afade=t=out:st={max(total - 3, 0):.2f}:d=3[mus];"
-              f"[voz][mus]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    else:
-        af = "[1:a]aresample=48000,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+        af += (f";[3:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.09,"
+               f"afade=t=out:st={max(total - 3, 0):.2f}:d=3[mus]")
+        mix += "[mus]"
+    n_in = mix.count("[")
+    af += f";{mix}amix=inputs={n_in}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
     run(inputs + ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
                   "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                   "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out])
     clean = workdir / "clean_frame.jpg"  # cuadro sin subtítulos para la miniatura
     run(["-ss", f"{total * 0.15:.2f}", "-i", visuals, "-frames:v", "1", clean])
-    return {"duration": total, "credits": lib.credits, "shots": len(shots), "clean_frame": clean}
+    return {"duration": total, "credits": lib.credits, "shots": k, "clean_frame": clean}

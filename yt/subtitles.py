@@ -19,14 +19,19 @@ def _esc(w: str) -> str:
     return w.replace("\\", "").replace("{", "(").replace("}", ")")
 
 
-def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400"):
-    """words: [[ini, fin, palabra], ...] en tiempo global del video."""
+def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=()):
+    """words: [[ini, fin, palabra], ...] en tiempo global del video.
+    cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque."""
     W, H = size
     if vertical:
         font, fsize, per, margin_v, align, outline = "Anton", 110, 3, int(H * 0.30), 2, 6
     else:
         font, fsize, per, margin_v, align, outline = "Archivo Black", 58, 6, 70, 2, 4
     acc = _ass_color(accent)
+    if vertical:  # etiqueta tipo "hook" con fondo de color
+        card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 84, "&H00000000", acc, acc, 3, 18, int(H * 0.13)
+    else:
+        card_size, card_fg, card_outline, card_bg, card_border, card_ol, card_mv = 110, "&H00FFFFFF", "&H00000000", "&H80000000", 1, 6, 80
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -37,6 +42,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{font},{fsize},&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,1,0,1,{outline},2,{align},80,80,{margin_v},1
+Style: Card,Anton,{card_size},{card_fg},&H00FFFFFF,{card_outline},{card_bg},0,0,0,0,100,100,2,0,{card_border},{card_ol},0,8,90,90,{card_mv},1
+Style: Flash,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -63,6 +70,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             for k, x in enumerate(g):
                 txt = _esc(x[2].upper() if vertical else x[2])
                 parts.append(f"{{\\c{acc}}}{txt}{{\\c&H00FFFFFF&}}" if k == wi else txt)
-            pop = "{\\fscx108\\fscy108}" if vertical else ""
+            if wi == 0:  # el grupo entra con un pequeño "pop"
+                pop = "{\\fscx80\\fscy80\\t(0,110,\\fscx106\\fscy106)\\t(110,190,\\fscx100\\fscy100)}"
+            else:
+                pop = "{\\fscx100\\fscy100}"
             lines.append(f"Dialogue: 0,{_ts(start)},{_ts(end)},Cap,,0,0,0,,{pop}{' '.join(parts)}")
+    for t0, text in cards:
+        dur = 3.6 if vertical else 3.2
+        anim = "{\\fad(200,350)\\fscx70\\fscy70\\t(0,220,\\fscx104\\fscy104)\\t(220,320,\\fscx100\\fscy100)}"
+        lines.append(f"Dialogue: 2,{_ts(t0)},{_ts(t0 + dur)},Card,,0,0,0,,{anim}{_esc(text.upper())}")
+    for t0 in flashes:
+        box = f"{{\\an7\\pos(0,0)\\1a&H70&\\fad(0,260)\\p1}}m 0 0 l {W} 0 {W} {H} 0 {H}{{\\p0}}"
+        lines.append(f"Dialogue: 3,{_ts(t0)},{_ts(t0 + 0.28)},Flash,,0,0,0,,{box}")
     out.write_text(header + "\n".join(lines) + "\n", encoding="utf-8")

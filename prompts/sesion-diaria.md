@@ -38,10 +38,11 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   "thumbnail_text": "NADIE SOBREVIVIÓ",
   "segments": [
     {"text": "Narración de este bloque (60-130 palabras).",
-     "visuals": ["snowy mountains night", "wiki:Dyatlov Pass incident", "old tent in snow"]}
+     "visuals": ["snowy mountains night", "wiki:Dyatlov Pass incident", "old tent in snow"],
+     "onscreen": "Montes Urales, 1959"}
   ],
   "shorts": [
-    {"title": "Huyeron descalzos a -30°C", "description": "Una línea.",
+    {"title": "Huyeron descalzos a -30°C", "description": "Una línea.", "hook": "Nadie sabe por qué",
      "segments": [{"text": "...", "visuals": ["..."]}]}
   ]
 }
@@ -51,6 +52,10 @@ dejarlos en la cola. GitHub Actions renderiza y sube los videos automáticamente
   hospital corridor", no "misterio"). Se usan en orden rotativo, ~1 toma cada 5 s.
   Prefijo `wiki:` = foto real de Wikimedia Commons (personas, lugares, documentos históricos
   reales). Para finanzas usá escenas cotidianas (supermarket, credit card payment, city skyline).
+- `onscreen` (opcional, recomendado en casi todos los bloques): título corto animado que aparece
+  al empezar el bloque (2-5 palabras: una fecha, un lugar, un nombre, "La teoría del misil").
+- `hook` (en cada Short): etiqueta de gancho que aparece arriba los primeros segundos
+  (3-6 palabras, distinta del título, ej. "Nadie sabe por qué huyeron").
 - El campo `text` es exactamente lo que dice la voz: escribí números como se leen cuando sea
   ambiguo, sin emojis, sin acotaciones entre corchetes.
 

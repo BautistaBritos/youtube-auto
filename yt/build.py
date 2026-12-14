@@ -54,7 +54,8 @@ def process(path: Path, do_upload: bool) -> bool:
     shorts = []
     for j, sh in enumerate(data.get("shorts", []) or []):
         sp = out / f"short_{j + 1}.mp4"
-        si = render(sh["segments"], ch, SHORT_SIZE, work / f"short{j}", sp, cache, log)
+        si = render(sh["segments"], ch, SHORT_SIZE, work / f"short{j}", sp, cache, log,
+                    hook_title=sh.get("hook") or sh["title"])
         shorts.append((sh, sp, si))
         log(f"   short {j + 1}: {si['duration']:.0f}s")
 
