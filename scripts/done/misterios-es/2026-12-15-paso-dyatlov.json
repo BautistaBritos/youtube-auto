@@ -206,7 +206,21 @@
   "thumbnails": [
     {
       "bg": "wiki:Dyatlov Pass tent 1959",
-      "inset": "wiki:Dyatlov group 1959",
+      "inset": "wiki:Olaf Frozen costume parade",
+      "text": "*FROZEN* LO / RESOLVIÓ",
+      "highlight": "#7FDBFF",
+      "badge": "CASO REAL · 1959"
+    },
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Olaf snowman Disney",
+      "text": "*FROZEN* LO / RESOLVIÓ",
+      "highlight": "#7FDBFF",
+      "badge": "CASO REAL · 1959"
+    },
+    {
+      "bg": "wiki:Dyatlov Pass tent 1959",
+      "inset": "wiki:Olaf Frozen",
       "text": "*FROZEN* LO / RESOLVIÓ",
       "highlight": "#7FDBFF",
       "badge": "CASO REAL · 1959"
