@@ -220,7 +220,11 @@ def build_all(data: dict, channel: dict, clean_frame: Path | None = None, log=pr
             if not bg:
                 log(f"   ! miniatura {i}: no encontré imagen de fondo para {sp.get('bg')!r}")
                 continue
-            inset = _fetch(lib, sp["inset"]) if sp.get("inset") else None
+            inset = None
+            for q in ([sp["inset"]] if isinstance(sp.get("inset"), str) else sp.get("inset") or []):
+                inset = _fetch(lib, q)  # si es una lista, usa la primera que aparezca
+                if inset:
+                    break
             out = ROOT / "previews" / channel["id"] / f"{data['id']}-miniatura-{i}.jpg"
             make_clickbait(Path(bg), out, sp["text"], channel["style"]["accent"], inset,
                            sp.get("highlight"), sp.get("badge"), sp.get("arrow"), sp.get("inset_crop"))
