@@ -3,91 +3,314 @@
   "channel": "misterios-en",
   "title": "The REAL CIA Experiment Behind Stranger Things",
   "description": "Stranger Things was almost called \"Montauk\", after a real New York town surrounded by legends of secret experiments. And the experiment behind Eleven's origin really happened: it was called MKUltra, the CIA ran it, and it was exposed before the U.S. Senate. Let's separate the facts from the legend.\n\nSources:\n- U.S. Senate (1977). Project MKULTRA, the CIA's Program of Research in Behavioral Modification (joint hearing)\n- Church Committee (1976), final report\n- CIA Reading Room: declassified STAR GATE documents\n- Kinzer, S. (2019). Poisoner in Chief: Sidney Gottlieb and the CIA Search for Mind Control\n- TVLine / Rolling Stone: the Duffer Brothers' original \"Montauk\" title",
-  "tags": ["stranger things", "stranger things true story", "mkultra", "project mkultra", "stranger things real experiment", "montauk", "montauk project", "eleven stranger things", "cia experiments", "cia secret experiments", "camp hero", "stargate project", "psychic spies", "sidney gottlieb", "frank olson", "stranger things finale", "conspiracy theories", "hidden history", "real mysteries", "history facts", "did you know"],
-  "hashtags": ["#strangerthings", "#mystery", "#mkultra", "#truestory", "#historyfacts", "#eleven", "#netflix", "#cia", "#montauk", "#conspiracy", "#hiddenhistory", "#facts", "#didyouknow", "#history", "#documentary"],
+  "tags": [
+    "stranger things",
+    "stranger things true story",
+    "mkultra",
+    "project mkultra",
+    "stranger things real experiment",
+    "montauk",
+    "montauk project",
+    "eleven stranger things",
+    "cia experiments",
+    "cia secret experiments",
+    "camp hero",
+    "stargate project",
+    "psychic spies",
+    "sidney gottlieb",
+    "frank olson",
+    "stranger things finale",
+    "conspiracy theories",
+    "hidden history",
+    "real mysteries",
+    "history facts",
+    "did you know"
+  ],
+  "hashtags": [
+    "#strangerthings",
+    "#mystery",
+    "#mkultra",
+    "#truestory",
+    "#historyfacts",
+    "#eleven",
+    "#netflix",
+    "#cia",
+    "#montauk",
+    "#conspiracy",
+    "#hiddenhistory",
+    "#facts",
+    "#didyouknow",
+    "#history",
+    "#documentary"
+  ],
   "thumbnail_text": "THE EXPERIMENT WAS REAL",
   "thumbnails": [
-    {"bg": "abandoned laboratory dark", "inset": "file:Sidney Gottlieb photo.jpg", "text": "IT WAS / *REAL*", "highlight": "#FF3B30", "badge": "STRANGER THINGS"},
-    {"bg": "radar tower night", "inset": "file:Mkultra-lsd-doc.jpg", "text": "THE CIA / *ADMITTED IT*", "highlight": "#FF3B30", "badge": "MKULTRA · 1953"},
-    {"bg": "frame", "text": "NOT / *FICTION*", "highlight": "#FF3B30", "badge": "STRANGER THINGS"}
+    {
+      "bg": "abandoned laboratory dark",
+      "inset": "file:Sidney Gottlieb photo.jpg",
+      "text": "IT WAS / *REAL*",
+      "highlight": "#FF3B30",
+      "badge": "STRANGER THINGS"
+    },
+    {
+      "bg": "radar tower night",
+      "inset": "file:Mkultra-lsd-doc.jpg",
+      "text": "THE CIA / *ADMITTED IT*",
+      "highlight": "#FF3B30",
+      "badge": "MKULTRA · 1953"
+    },
+    {
+      "bg": "frame",
+      "text": "NOT / *FICTION*",
+      "highlight": "#FF3B30",
+      "badge": "STRANGER THINGS"
+    }
   ],
   "segments": [
-    {"text": "Stranger Things is fiction. A monster from another dimension, a girl with powers, a secret government lab. All made up, right? Well, not all of it. The show almost had a different name: Montauk, a real town in New York, famous for a legend about secret experiments on children. And the experiment where Eleven's story begins really happened. It had a name, a budget and a director. The CIA ran it, and had to admit it in front of the United States Senate. Today we separate the facts from the legend. And the last thing I'll tell you is the most disturbing of all.",
-     "visuals": ["card:STRANGER THINGS|Pure fiction?", "abandoned laboratory dark", "dark forest night flashlight", "old radar tower"],
-     "onscreen": "Fact vs. legend"},
-    {"text": "Let's start at the beginning. The show was created by twin brothers Matt and Ross Duffer. When they first pitched it, the project was called Montauk, and it was set in that town, at the tip of Long Island. More than fifteen networks turned them down. When Netflix finally bought it, they changed everything: the town became Hawkins, a fictional place in Indiana, and the title became Stranger Things. It premiered in July 2016 and turned into one of the most watched shows ever. But why Montauk in the first place? Because, in their own words, the Duffers love a good conspiracy theory.",
-     "visuals": ["card:MONTAUK|The original title", "wiki:Montauk Point Lighthouse", "long island beach", "retro 80s bicycle night"],
-     "onscreen": "Original title: Montauk"},
-    {"text": "In Montauk there's an abandoned military base called Camp Hero. During World War Two, it was built disguised as a fishing village, so enemy planes wouldn't recognize it. Later, in the Cold War, it became an Air Force station, with a giant radar scanning the sky for Soviet bombers. The base closed in 1981. Today it's a state park, but the radar is still there, rusty and enormous, in the middle of the woods. And a place like that, secret, sealed off and abandoned, was the perfect setting for a legend to be born.",
-     "visuals": ["wiki:Camp Hero State Park radar", "old radar tower", "abandoned military bunker", "foggy forest"],
-     "onscreen": "Camp Hero, Montauk"},
-    {"text": "In 1992, a book came out that changed everything: The Montauk Project, by Preston Nichols and Peter Moon. It claimed that beneath Camp Hero there were underground labs where the government abducted kids to train them in mind control. That they experimented with teleportation and time travel. And that one day, a psychic's mind conjured up a beast that destroyed part of the base. Sound familiar? Kids with powers, a secret lab and a monster from another dimension. Now, let's be clear: there's zero evidence for any of this. It's a legend. But what comes next is not.",
-     "visuals": ["card:THE MONTAUK PROJECT|The legend", "old book pages dark", "underground tunnel dark", "monster shadow fog"],
-     "onscreen": "The legend (no evidence)"},
-    {"text": "Quick thing before we keep going: if you're enjoying this, subscribe and hit like. It really helps me keep making these videos.",
-     "visuals": ["card:SUBSCRIBE|A true story every day", "dark forest night flashlight"],
-     "cta": true},
-    {"text": "April thirteenth, 1953. At the height of the Cold War, CIA director Allen Dulles approves a secret program called MKUltra. The fear was real: there were reports that the Soviets and the Chinese had found a way to brainwash prisoners of war. And the United States wanted to get there first. The man in charge was a chemist named Sidney Gottlieb. His mission: find drugs and techniques to control the human mind, extract confessions and erase memories. All of it in total secrecy.",
-     "visuals": ["card:MKULTRA|April 13, 1953", "wiki:Allen Dulles", "wiki:Sidney Gottlieb photo", "cold war soviet propaganda"],
-     "onscreen": "MKUltra, 1953"},
-    {"text": "What they did is hard to believe. They tested LSD and other drugs, hypnosis, sensory deprivation, isolation and electroshock. They did it at more than eighty institutions: universities, hospitals and prisons. And many of the people involved had no idea what they were being given. There was one operation, called Midnight Climax, where the CIA set up apartments in San Francisco and New York. Men were lured in, dosed with LSD without knowing it, and agents watched everything from behind a one-way mirror. None of this is a theory. It's in official documents.",
-     "visuals": ["laboratory test tubes", "hypnosis spiral", "old hospital corridor", "one way mirror room"],
-     "onscreen": "What they did"},
-    {"text": "And there were victims. In November 1953, Frank Olson, an Army scientist, had a drink at a work retreat without knowing it was spiked with LSD. Days later, he fell from a hotel window in New York and died. His family didn't learn the truth for more than twenty years. In 1975, President Gerald Ford invited them to the White House and apologized in person. The government eventually paid them a settlement. One of the very few times anyone paid for MKUltra.",
-     "visuals": ["card:FRANK OLSON|1953", "old new york hotel night", "wiki:Gerald Ford", "old newspaper headlines"],
-     "onscreen": "Frank Olson"},
-    {"text": "So how do we know all this if it was so secret? In 1973, CIA director Richard Helms ordered every MKUltra file destroyed. And they almost pulled it off. But in 1977, thanks to a Freedom of Information request, around twenty thousand documents turned up that had been filed in the wrong place: financial records that survived the purge. That led to public Senate hearings, and the world learned the truth. Some familiar names turned up among people who'd been through those tests, like novelist Ken Kesey, author of One Flew Over the Cuckoo's Nest, who volunteered for LSD trials.",
-     "visuals": ["card:1973|Order: destroy everything", "burning documents", "wiki:Declassified MKULTRA", "old archive files"],
-     "onscreen": "The files that survived"},
-    {"text": "And here's the direct link to the show. In season one, Chief Hopper finds records about a woman named Terry Ives, who took part in MKUltra experiments. She's Eleven's mother. In the show, those experiments produce a girl with powers. In real life, what came out of them was suffering, secrets and people who never knew what had been done to them. The Duffers didn't invent the government lab. They took it from history and added a monster.",
-     "visuals": ["card:TERRY IVES|Eleven's mother", "old files desk lamp", "abandoned laboratory dark", "retro 80s tv static"],
-     "onscreen": "The Eleven connection"},
-    {"text": "But I saved the most disturbing part for last. Eleven can spy from a distance: she closes her eyes and sees places miles away. That's not as made up as it sounds either. For more than twenty years, the U.S. government funded programs to train psychic spies, people who tried to see enemy facilities with their minds. It was called remote viewing, and from 1991, the Stargate Project. In 1995 the CIA had it evaluated, concluded it had never been useful in any intelligence operation, shut it down and made it public. But they tried. For decades.",
-     "visuals": ["card:STARGATE|Psychic spies", "person meditating dark", "satellite map", "old military documents"],
-     "onscreen": "Stargate: psychic spies"},
-    {"text": "So what's real in Stranger Things? Secret government experiments on people who had no idea: real. The drugs, the hypnosis, the destroyed files: real. The attempts to create spies with mental powers: real. The Upside Down and the Demogorgon, thankfully, are not. And Montauk never really went away: the name even shows up again in the show's finale, as a nod to where it all started. Did you know MKUltra was real? Tell me in the comments. And if you want more true stories behind your favorite shows and movies, subscribe and turn on notifications.",
-     "visuals": ["card:WHAT'S REAL?|More than you think", "retro 80s bicycle night", "dark forest night flashlight", "card:SUBSCRIBE|A true story every day"],
-     "cta": true}
+    {
+      "text": "Stranger Things is fiction. A monster from another dimension, a girl with powers, a secret government lab. All made up, right? Well, not all of it. The show almost had a different name: Montauk, a real town in New York, famous for a legend about secret experiments on children. And the experiment where Eleven's story begins really happened. It had a name, a budget and a director. The CIA ran it, and had to admit it in front of the United States Senate. Today we separate the facts from the legend. And the last thing I'll tell you is the most disturbing of all.",
+      "visuals": [
+        "card:STRANGER THINGS|Pure fiction?",
+        "abandoned laboratory dark",
+        "dark forest night flashlight",
+        "old radar tower"
+      ],
+      "onscreen": "Fact vs. legend"
+    },
+    {
+      "text": "Let's start at the beginning. The show was created by twin brothers Matt and Ross Duffer. When they first pitched it, the project was called Montauk, and it was set in that town, at the tip of Long Island. More than fifteen networks turned them down. When Netflix finally bought it, they changed everything: the town became Hawkins, a fictional place in Indiana, and the title became Stranger Things. It premiered in July 2016 and turned into one of the most watched shows ever. But why Montauk in the first place? Because, in their own words, the Duffers love a good conspiracy theory.",
+      "visuals": [
+        "card:MONTAUK|The original title",
+        "wiki:Montauk Point Lighthouse",
+        "long island beach",
+        "retro 80s bicycle night"
+      ],
+      "onscreen": "Original title: Montauk"
+    },
+    {
+      "text": "In Montauk there's an abandoned military base called Camp Hero. During World War Two, it was built disguised as a fishing village, so enemy planes wouldn't recognize it. Later, in the Cold War, it became an Air Force station, with a giant radar scanning the sky for Soviet bombers. The base closed in 1981. Today it's a state park, but the radar is still there, rusty and enormous, in the middle of the woods. And a place like that, secret, sealed off and abandoned, was the perfect setting for a legend to be born.",
+      "visuals": [
+        "wiki:Camp Hero State Park radar",
+        "old radar tower",
+        "abandoned military bunker",
+        "foggy forest"
+      ],
+      "onscreen": "Camp Hero, Montauk"
+    },
+    {
+      "text": "In 1992, a book came out that changed everything: The Montauk Project, by Preston Nichols and Peter Moon. It claimed that beneath Camp Hero there were underground labs where the government abducted kids to train them in mind control. That they experimented with teleportation and time travel. And that one day, a psychic's mind conjured up a beast that destroyed part of the base. Sound familiar? Kids with powers, a secret lab and a monster from another dimension. Now, let's be clear: there's zero evidence for any of this. It's a legend. But what comes next is not.",
+      "visuals": [
+        "card:THE MONTAUK PROJECT|The legend",
+        "old book pages dark",
+        "underground tunnel dark",
+        "monster shadow fog"
+      ],
+      "onscreen": "The legend (no evidence)"
+    },
+    {
+      "text": "Quick thing before we keep going: if you're enjoying this, subscribe and hit like. It really helps me keep making these videos.",
+      "visuals": [
+        "card:SUBSCRIBE|A true story every day",
+        "dark forest night flashlight"
+      ],
+      "cta": true
+    },
+    {
+      "text": "April thirteenth, 1953. At the height of the Cold War, CIA director Allen Dulles approves a secret program called MKUltra. The fear was real: there were reports that the Soviets and the Chinese had found a way to brainwash prisoners of war. And the United States wanted to get there first. The man in charge was a chemist named Sidney Gottlieb. His mission: find drugs and techniques to control the human mind, extract confessions and erase memories. All of it in total secrecy.",
+      "visuals": [
+        "card:MKULTRA|April 13, 1953",
+        "wiki:Allen Dulles",
+        "wiki:Sidney Gottlieb photo",
+        "cold war soviet propaganda"
+      ],
+      "onscreen": "MKUltra, 1953"
+    },
+    {
+      "text": "What they did is hard to believe. They tested LSD and other drugs, hypnosis, sensory deprivation, isolation and electroshock. They did it at more than eighty institutions: universities, hospitals and prisons. And many of the people involved had no idea what they were being given. There was one operation, called Midnight Climax, where the CIA set up apartments in San Francisco and New York. Men were lured in, dosed with LSD without knowing it, and agents watched everything from behind a one-way mirror. None of this is a theory. It's in official documents.",
+      "visuals": [
+        "laboratory test tubes",
+        "hypnosis spiral",
+        "old hospital corridor",
+        "one way mirror room"
+      ],
+      "onscreen": "What they did"
+    },
+    {
+      "text": "And there were victims. In November 1953, Frank Olson, an Army scientist, had a drink at a work retreat without knowing it was spiked with LSD. Days later, he fell from a hotel window in New York and died. His family didn't learn the truth for more than twenty years. In 1975, President Gerald Ford invited them to the White House and apologized in person. The government eventually paid them a settlement. One of the very few times anyone paid for MKUltra.",
+      "visuals": [
+        "card:FRANK OLSON|1953",
+        "old new york hotel night",
+        "wiki:Gerald Ford",
+        "old newspaper headlines"
+      ],
+      "onscreen": "Frank Olson"
+    },
+    {
+      "text": "So how do we know all this if it was so secret? In 1973, CIA director Richard Helms ordered every MKUltra file destroyed. And they almost pulled it off. But in 1977, thanks to a Freedom of Information request, around twenty thousand documents turned up that had been filed in the wrong place: financial records that survived the purge. That led to public Senate hearings, and the world learned the truth. Some familiar names turned up among people who'd been through those tests, like novelist Ken Kesey, author of One Flew Over the Cuckoo's Nest, who volunteered for LSD trials.",
+      "visuals": [
+        "card:1973|Order: destroy everything",
+        "burning documents",
+        "wiki:Declassified MKULTRA",
+        "old archive files"
+      ],
+      "onscreen": "The files that survived"
+    },
+    {
+      "text": "And here's the direct link to the show. In season one, Chief Hopper finds records about a woman named Terry Ives, who took part in MKUltra experiments. She's Eleven's mother. In the show, those experiments produce a girl with powers. In real life, what came out of them was suffering, secrets and people who never knew what had been done to them. The Duffers didn't invent the government lab. They took it from history and added a monster.",
+      "visuals": [
+        "card:TERRY IVES|Eleven's mother",
+        "old files desk lamp",
+        "abandoned laboratory dark",
+        "retro 80s tv static"
+      ],
+      "onscreen": "The Eleven connection"
+    },
+    {
+      "text": "But I saved the most disturbing part for last. Eleven can spy from a distance: she closes her eyes and sees places miles away. That's not as made up as it sounds either. For more than twenty years, the U.S. government funded programs to train psychic spies, people who tried to see enemy facilities with their minds. It was called remote viewing, and from 1991, the Stargate Project. In 1995 the CIA had it evaluated, concluded it had never been useful in any intelligence operation, shut it down and made it public. But they tried. For decades.",
+      "visuals": [
+        "card:STARGATE|Psychic spies",
+        "person meditating dark",
+        "satellite map",
+        "old military documents"
+      ],
+      "onscreen": "Stargate: psychic spies"
+    },
+    {
+      "text": "So what's real in Stranger Things? Secret government experiments on people who had no idea: real. The drugs, the hypnosis, the destroyed files: real. The attempts to create spies with mental powers: real. The Upside Down and the Demogorgon, thankfully, are not. And Montauk never really went away: the name even shows up again in the show's finale, as a nod to where it all started. Did you know MKUltra was real? Tell me in the comments. And if you want more true stories behind your favorite shows and movies, subscribe and turn on notifications.",
+      "visuals": [
+        "card:WHAT'S REAL?|More than you think",
+        "retro 80s bicycle night",
+        "dark forest night flashlight",
+        "card:SUBSCRIBE|A true story every day"
+      ],
+      "cta": true
+    }
   ],
   "shorts": [
-    {"title": "The CIA Drugged People Without Telling Them (Real)",
-     "description": "MKUltra, the secret CIA program that inspired Stranger Things.",
-     "hook": "The CIA admitted this",
-     "segments": [
-       {"text": "In 1953, the CIA launched a secret program to control the human mind. It was called MKUltra. And what they did sounds like it's straight out of Stranger Things.",
-        "visuals": ["card:MKULTRA|1953", "abandoned laboratory dark", "wiki:Sidney Gottlieb photo"]},
-       {"text": "They gave LSD to people who had no idea. They even set up apartments where they drugged unsuspecting men and watched them from behind a mirror.",
-        "visuals": ["laboratory test tubes", "one way mirror room", "old hospital corridor"]},
-       {"text": "If you like true stories like this, subscribe. I post one every day.",
-        "visuals": ["card:SUBSCRIBE|True stories", "retro 80s tv static"], "cta": true},
-       {"text": "In 1973 they ordered every file destroyed. But twenty thousand pages survived, misfiled by mistake. That's how the world found out. In the show, Eleven's mother is an MKUltra victim. Full story on the channel.",
-        "visuals": ["burning documents", "wiki:Declassified MKULTRA", "retro 80s bicycle night"]}
-     ]},
-    {"title": "Stranger Things Was Almost Called \"Montauk\"",
-     "description": "The legend of Camp Hero and the Montauk Project, the secret origin of Stranger Things.",
-     "hook": "Its first name",
-     "segments": [
-       {"text": "Stranger Things was almost called Montauk. It's a real town in New York, with an abandoned military base and a giant radar standing in the middle of the woods.",
-        "visuals": ["card:MONTAUK|The original title", "old radar tower", "foggy forest"]},
-       {"text": "Legend says the government abducted kids there for mind control experiments, and that a psychic's mind summoned a monster.",
-        "visuals": ["underground tunnel dark", "monster shadow fog", "abandoned military bunker"]},
-       {"text": "Subscribe for more true stories behind your favorite shows.",
-        "visuals": ["card:SUBSCRIBE|True stories", "retro 80s bicycle night"], "cta": true},
-       {"text": "There's no evidence for that legend. But the creators loved it, and turned it into Hawkins, Eleven and the Demogorgon. What was real is a different experiment. I break it down in the full video.",
-        "visuals": ["dark forest night flashlight", "retro 80s tv static", "abandoned laboratory dark"]}
-     ]},
-    {"title": "The CIA Really Trained Psychic Spies",
-     "description": "The Stargate Project: remote viewing that sounds a lot like Eleven's powers.",
-     "hook": "Was Eleven real?",
-     "segments": [
-       {"text": "In Stranger Things, Eleven closes her eyes and sees places miles away. Sounds like pure fantasy. But the U.S. government actually tried to do it.",
-        "visuals": ["card:WAS ELEVEN REAL?|Psychic spies", "person meditating dark", "retro 80s tv static"]},
-       {"text": "For more than twenty years, it funded remote viewing programs: people trying to spy on enemy bases using nothing but their minds.",
-        "visuals": ["satellite map", "old military documents", "dark room desk lamp"]},
-       {"text": "If you like facts like this, subscribe. I post a new one every day.",
-        "visuals": ["card:SUBSCRIBE|A fact every day", "person meditating dark"], "cta": true},
-       {"text": "It was called the Stargate Project. In 1995 the CIA reviewed it, concluded it had never been useful, shut it down and made it public. But they kept trying for decades. And that's stranger than the show.",
-        "visuals": ["card:STARGATE|Declassified in 1995", "old archive files", "abandoned laboratory dark"]}
-     ]}
-  ]
+    {
+      "title": "The CIA Drugged People Without Telling Them (Real)",
+      "description": "MKUltra, the secret CIA program that inspired Stranger Things.",
+      "hook": "The CIA admitted this",
+      "segments": [
+        {
+          "text": "In 1953, the CIA launched a secret program to control the human mind. It was called MKUltra. And what they did sounds like it's straight out of Stranger Things.",
+          "visuals": [
+            "card:MKULTRA|1953",
+            "abandoned laboratory dark",
+            "wiki:Sidney Gottlieb photo"
+          ]
+        },
+        {
+          "text": "They gave LSD to people who had no idea. They even set up apartments where they drugged unsuspecting men and watched them from behind a mirror.",
+          "visuals": [
+            "laboratory test tubes",
+            "one way mirror room",
+            "old hospital corridor"
+          ]
+        },
+        {
+          "text": "If you like true stories like this, subscribe. I post one every day.",
+          "visuals": [
+            "card:SUBSCRIBE|True stories",
+            "retro 80s tv static"
+          ],
+          "cta": true
+        },
+        {
+          "text": "In 1973 they ordered every file destroyed. But twenty thousand pages survived, misfiled by mistake. That's how the world found out. In the show, Eleven's mother is an MKUltra victim. Full story on the channel.",
+          "visuals": [
+            "burning documents",
+            "wiki:Declassified MKULTRA",
+            "retro 80s bicycle night"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stranger Things Was Almost Called \"Montauk\"",
+      "description": "The legend of Camp Hero and the Montauk Project, the secret origin of Stranger Things.",
+      "hook": "Its first name",
+      "segments": [
+        {
+          "text": "Stranger Things was almost called Montauk. It's a real town in New York, with an abandoned military base and a giant radar standing in the middle of the woods.",
+          "visuals": [
+            "card:MONTAUK|The original title",
+            "old radar tower",
+            "foggy forest"
+          ]
+        },
+        {
+          "text": "Legend says the government abducted kids there for mind control experiments, and that a psychic's mind summoned a monster.",
+          "visuals": [
+            "underground tunnel dark",
+            "monster shadow fog",
+            "abandoned military bunker"
+          ]
+        },
+        {
+          "text": "Subscribe for more true stories behind your favorite shows.",
+          "visuals": [
+            "card:SUBSCRIBE|True stories",
+            "retro 80s bicycle night"
+          ],
+          "cta": true
+        },
+        {
+          "text": "There's no evidence for that legend. But the creators loved it, and turned it into Hawkins, Eleven and the Demogorgon. What was real is a different experiment. I break it down in the full video.",
+          "visuals": [
+            "dark forest night flashlight",
+            "retro 80s tv static",
+            "abandoned laboratory dark"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The CIA Really Trained Psychic Spies",
+      "description": "The Stargate Project: remote viewing that sounds a lot like Eleven's powers.",
+      "hook": "Was Eleven real?",
+      "segments": [
+        {
+          "text": "In Stranger Things, Eleven closes her eyes and sees places miles away. Sounds like pure fantasy. But the U.S. government actually tried to do it.",
+          "visuals": [
+            "card:WAS ELEVEN REAL?|Psychic spies",
+            "person meditating dark",
+            "retro 80s tv static"
+          ]
+        },
+        {
+          "text": "For more than twenty years, it funded remote viewing programs: people trying to spy on enemy bases using nothing but their minds.",
+          "visuals": [
+            "satellite map",
+            "old military documents",
+            "dark room desk lamp"
+          ]
+        },
+        {
+          "text": "If you like facts like this, subscribe. I post a new one every day.",
+          "visuals": [
+            "card:SUBSCRIBE|A fact every day",
+            "person meditating dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "It was called the Stargate Project. In 1995 the CIA reviewed it, concluded it had never been useful, shut it down and made it public. But they kept trying for decades. And that's stranger than the show.",
+          "visuals": [
+            "card:STARGATE|Declassified in 1995",
+            "old archive files",
+            "abandoned laboratory dark"
+          ]
+        }
+      ]
+    }
+  ],
+  "result_partial": {
+    "short_ids": [
+      "dOVIJofKp5U"
+    ],
+    "rendered_at": "2026-12-14T23:33:43Z",
+    "duration": 365.04,
+    "video_id": "gl0Fk1FxnWk"
+  }
 }
