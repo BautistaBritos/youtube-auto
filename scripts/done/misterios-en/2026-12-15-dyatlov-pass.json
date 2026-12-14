@@ -209,21 +209,26 @@
       "inset": "file:Olaf the Snowman, Hamburg, Germany (48828338602).jpg",
       "text": "*FROZEN* / SOLVED IT",
       "highlight": "#7FDBFF",
-      "badge": "TRUE STORY · 1959"
+      "badge": "TRUE STORY · 1959",
+      "inset_crop": [
+        0.3,
+        0.12,
+        1.0,
+        0.62
+      ]
     },
     {
       "bg": "file:Dyatlov Pass incident 02.jpg",
       "inset": "file:Globo Gigante Olaf - A740178.jpg",
       "text": "*FROZEN* / SOLVED IT",
       "highlight": "#7FDBFF",
-      "badge": "TRUE STORY · 1959"
-    },
-    {
-      "bg": "file:Dyatlov Pass incident 02.jpg",
-      "inset": "file:Frozen - Anna & Olaf - Magic On Parade (12291315553).jpg",
-      "text": "*FROZEN* / SOLVED IT",
-      "highlight": "#7FDBFF",
-      "badge": "TRUE STORY · 1959"
+      "badge": "TRUE STORY · 1959",
+      "inset_crop": [
+        0.38,
+        0.02,
+        1.0,
+        0.55
+      ]
     },
     {
       "bg": "wiki:Dyatlov Pass tent 1959",
