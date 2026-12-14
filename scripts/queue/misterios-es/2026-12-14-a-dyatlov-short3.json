@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-14-a-dyatlov-short3",
+  "channel": "misterios-es",
+  "long_video_id": "XSNSHE07fnU",
+  "hashtags": [
+    "#misterios",
+    "#pasodyatlov",
+    "#frozen",
+    "#olaf",
+    "#disney",
+    "#historia",
+    "#misteriossinresolver",
+    "#casosreales",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiareal",
+    "#misteriosdelahistoria",
+    "#ciencia",
+    "#urss",
+    "#documental"
+  ],
+  "tags": [
+    "paso dyatlov",
+    "incidente del paso dyatlov",
+    "frozen",
+    "frozen historia real",
+    "frozen resolvió un misterio",
+    "olaf",
+    "disney frozen",
+    "misterio del paso dyatlov",
+    "qué pasó en el paso dyatlov",
+    "montes urales 1959",
+    "dyatlov",
+    "diatlov",
+    "avalancha paso dyatlov",
+    "ciencia de frozen",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "misterios reales",
+    "historia oculta",
+    "curiosidades",
+    "datos curiosos",
+    "misterios de la historia",
+    "unión soviética",
+    "documental misterio"
+  ],
+  "shorts": [
+    {
+      "title": "Se salvó del Paso Dyatlov por un dolor de espalda",
+      "description": "Yuri Yudin era el décimo integrante del grupo. Un dolor lo hizo volver… y fue el único que sobrevivió. Historia real, 1959.",
+      "hook": "El único que se salvó",
+      "segments": [
+        {
+          "text": "Eran diez. Diez jóvenes que salieron a cruzar los Urales en pleno invierno de 1959. Pero solo nueve llegaron a la montaña. El décimo se llamaba Yuri Yudin, y lo que lo salvó fue un dolor de espalda.",
+          "visuals": [
+            "card:1959|Eran diez",
+            "wiki:Dyatlov group 1959",
+            "snowy mountains winter",
+            "skiers in snow forest"
+          ]
+        },
+        {
+          "text": "El veintiocho de enero, Yudin no podía más. Le dolía la pierna, le dolía la espalda. Abrazó a sus amigos, les dio sus cosas y se volvió solo. Fue la última persona que los vio con vida.",
+          "visuals": [
+            "man walking alone snow",
+            "wiki:Yuri Yudin Dyatlov",
+            "frozen forest path"
+          ]
+        },
+        {
+          "text": "Si te gustan estas historias reales, suscribite, que subo una nueva todos los días.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia real por día",
+            "snow night stars"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Una semana después, sus nueve amigos cortaron la carpa desde adentro y huyeron descalzos a la nieve. Ninguno sobrevivió. Yudin tuvo que identificar sus cosas, una por una. Vivió hasta 2013, y siempre dijo lo mismo: que si pudiera hacerle una sola pregunta a Dios, sería qué les pasó a sus amigos esa noche. ¿Vos qué creés que pasó? El video completo está en el canal.",
+          "visuals": [
+            "torn tent snow",
+            "wiki:Dyatlov Pass incident",
+            "wiki:Dyatlov Pass memorial",
+            "candle dark"
+          ]
+        }
+      ]
+    }
+  ]
+}

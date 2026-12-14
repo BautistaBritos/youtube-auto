@@ -86,7 +86,13 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
             warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")
         if isinstance(sh.get("segments"), list):
-            secs = _words(sh["segments"]) / WPM.get(lang, 160) * 60
+            speed = 1.0
+            try:
+                from .config import load_channel
+                speed += int(str(load_channel(ch).get("voice_rate_short", "+0%")).strip("%+")) / 100
+            except Exception:  # noqa: BLE001
+                pass
+            secs = _words(sh["segments"]) / (WPM.get(lang, 160) * speed) * 60
             if secs > 58:
                 errors.append(f"{where}: ~{secs:.0f}s, un Short debe durar menos de 60s")
     return errors, warnings
