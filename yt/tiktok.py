@@ -167,6 +167,9 @@ def main(argv):
     if len(argv) >= 4 and argv[0] == "publicar":
         print(publish(argv[1], argv[2], argv[3]))
         return 0
+    if len(argv) >= 3 and argv[0] == "estado":
+        print(_post(argv[1], "/v2/post/publish/status/fetch/", {"publish_id": argv[2]}))
+        return 0
     if argv and argv[0] == "verificar":
         from .config import all_channels
         for ch in all_channels():

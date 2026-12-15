@@ -12,6 +12,10 @@ on:
         description: "Ruta del video en el repo"
         required: true
         default: previews/stickman/futbol-es-2026-12-15-pickles-short_1.mp4
+      estado:
+        description: "(opcional) publish_id para consultar su estado en vez de publicar"
+        required: false
+        default: ""
       texto:
         description: "Texto del post"
         required: true
@@ -38,8 +42,10 @@ jobs:
           CANAL: ${{ inputs.canal }}
           VIDEO: ${{ inputs.video }}
           TEXTO: ${{ inputs.texto }}
+          ESTADO: ${{ inputs.estado }}
         run: |
           set -o pipefail
+          if [ -n "$ESTADO" ]; then python -m yt.tiktok estado "$CANAL" "$ESTADO"; exit 0; fi
           python -m yt.tiktok publicar "$CANAL" "$VIDEO" "$TEXTO" | tee -a $GITHUB_STEP_SUMMARY
       - name: Guardar token renovado (cifrado)
         if: always()
