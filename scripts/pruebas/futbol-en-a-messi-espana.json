@@ -1,0 +1,297 @@
+{
+  "id": "2026-12-17-a-messi-espana",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi Almost Played for Spain",
+  "hook": "MESSI FOR SPAIN?",
+  "description": "Spain wanted him, Argentina panicked and set up an emergency friendly. The true story.",
+  "hashtags": [
+    "#messi",
+    "#argentina",
+    "#spain",
+    "#nationalteam",
+    "#controversy",
+    "#football",
+    "#soccer",
+    "#worldcup",
+    "#facts",
+    "#funfacts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi spain",
+    "messi could have played for spain",
+    "messi spanish national team",
+    "messi citizenship",
+    "messi argentina",
+    "messi paraguay u20",
+    "messi controversy",
+    "messi world cup",
+    "messi facts",
+    "messi story",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "messi",
+    "argentina",
+    "spain",
+    "nationalteam",
+    "controversy",
+    "football",
+    "soccer",
+    "worldcup",
+    "facts",
+    "funfacts",
+    "footballhistory",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Messi Almost Played for Spain",
+      "hook": "MESSI FOR SPAIN?",
+      "description": "Spain wanted him, Argentina panicked and set up an emergency friendly. The true story.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi could have played for Spain. And it almost happened.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "messi2",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "MESSI FOR SPAIN?"
+        },
+        {
+          "text": "He had lived in Barcelona since he was thirteen and had Spanish citizenship.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "SPANISH PASSPORT"
+        },
+        {
+          "text": "In 2004, Spain's federation started moving to bring him into its youth teams.",
+          "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "fed",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "SPAIN WANTED HIM"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Argentina found out and panicked.",
+          "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "afa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#75AADB",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "PANIC!"
+        },
+        {
+          "text": "So they quickly set up a youth friendly against Paraguay in Buenos Aires, just to get him in the sky blue and white.",
+          "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "RUSHED FRIENDLY"
+        },
+        {
+          "text": "Messi chose Argentina. He lost three finals in a row... then won the Copa América and the World Cup.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "HE CHOSE ARGENTINA"
+        },
+        {
+          "text": "Think about it: if he said yes, Spain would have had Messi with Xavi and Iniesta. Who could stop them?",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "meter": 95,
+          "pop": "WHO STOPS THAT?"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

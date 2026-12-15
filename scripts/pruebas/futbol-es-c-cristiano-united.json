@@ -1,0 +1,336 @@
+{
+  "id": "2026-12-17-c-cristiano-united",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Cristiano llegó al United por humillar a sus defensores",
+  "hook": "LOS HUMILLÓ Y LO FICHARON",
+  "description": "Lisboa 2003: un chico de 18 años destrozó al Manchester United en un amistoso. Días después era su jugador.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#manchesterunited",
+    "#sporting",
+    "#ferguson",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#portugal",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano manchester united",
+    "cristiano sporting 2003",
+    "como llego cristiano al united",
+    "cristiano ferguson",
+    "cristiano numero 7",
+    "cr7 origen",
+    "cristiano 18 años",
+    "curiosidades de cristiano",
+    "historia de cristiano ronaldo",
+    "cristiano ronaldo",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "cristiano",
+    "cristianoronaldo",
+    "cr7",
+    "manchesterunited",
+    "sporting",
+    "ferguson",
+    "futbol",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "portugal",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Cristiano llegó al United por humillar a sus defensores",
+      "hook": "LOS HUMILLÓ Y LO FICHARON",
+      "description": "Lisboa 2003: un chico de 18 años destrozó al Manchester United en un amistoso. Días después era su jugador.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Cristiano llegó al Manchester United por humillar a sus defensores en un amistoso.",
+          "ai": "new football stadium in Lisbon in 2003, green seats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "28"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "POR HUMILLARLOS"
+        },
+        {
+          "text": "Agosto de 2003, Lisboa. El Sporting inauguraba su estadio nuevo, contra el Manchester United.",
+          "ai": "new football stadium in Lisbon in 2003, green seats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "28"
+              },
+              "x": 0.3,
+              "do": "stand",
+              "face": "normal"
+            },
+            {
+              "id": "mun6",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "6"
+              },
+              "x": 0.7,
+              "do": "stand",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "LISBOA 2003"
+        },
+        {
+          "text": "Un chico de dieciocho años, Cristiano Ronaldo, se cansó de gambetear a los defensores ingleses.",
+          "ai": "new football stadium in Lisbon in 2003, green seats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "28"
+              },
+              "x": 0.3,
+              "do": "run",
+              "face": "happy",
+              "to": 0.75
+            },
+            {
+              "id": "mun6",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "6"
+              },
+              "x": 0.6,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "GAMBETA TRAS GAMBETA"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "new football stadium in Lisbon in 2003, green seats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Según contaron después, en el vestuario y en el avión de vuelta los jugadores del United le insistían a Ferguson: hay que traerlo.",
+          "ai": "inside a private airplane cabin with leather seats, window showing clouds",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ferguson",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#212121",
+              "x": 0.35,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "mun5",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "¡FICHALO!"
+        },
+        {
+          "text": "A los pocos días, Cristiano ya era jugador del Manchester United.",
+          "ai": "big English football stadium with red seats, cloudy day, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "FICHADO"
+        },
+        {
+          "text": "Él pidió el número veintiocho, como en el Sporting. Ferguson le dio el siete, el de las leyendas del club.",
+          "ai": "big English football stadium with red seats, cloudy day, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "shock"
+            }
+          ],
+          "pop": "EL 7"
+        },
+        {
+          "text": "Y así nació CR7.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "NACIÓ CR7"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

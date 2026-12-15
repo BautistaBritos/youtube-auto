@@ -1,0 +1,33 @@
+name: Dosificar cola
+
+# Cada día, apenas se renueva el cupo de imágenes IA (00:00 UTC), pasa unos pocos guiones de scripts/espera/<canal>/
+# a scripts/queue/<canal>/ (en orden), para no gastar todo el cupo ni el límite de subidas de un solo golpe.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  mover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mover hasta 2 guiones por canal
+        run: |
+          shopt -s nullglob
+          for d in scripts/espera/*/; do
+            ch=$(basename "$d"); mkdir -p "scripts/queue/$ch"
+            n=0
+            for f in $(ls "$d"*.json | sort); do
+              [ $n -ge 2 ] && break
+              git mv "$f" "scripts/queue/$ch/$(basename "$f")"; echo "→ $ch: $(basename "$f")"; n=$((n+1))
+            done
+          done
+          git config user.name "render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Cola: guiones del día"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done

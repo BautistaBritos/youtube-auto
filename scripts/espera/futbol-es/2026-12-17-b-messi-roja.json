@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-17-b-messi-roja",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El debut de Messi con Argentina duró menos de 1 minuto",
+  "hook": "EXPULSADO EN SU DEBUT",
+  "description": "Hungría 2005: entró, lo agarraron de la camiseta y vio la roja. Y lloró en el vestuario.",
+  "hashtags": [
+    "#messi",
+    "#argentina",
+    "#tarjetaroja",
+    "#debut",
+    "#hungria",
+    "#futbol",
+    "#polemica",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#seleccionargentina",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "debut de messi",
+    "messi expulsado",
+    "messi roja hungria",
+    "messi 2005",
+    "messi primer partido seleccion",
+    "messi lloro",
+    "polemica messi",
+    "curiosidades de messi",
+    "messi argentina",
+    "historia de messi",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "argentina",
+    "tarjetaroja",
+    "debut",
+    "hungria",
+    "futbol",
+    "polemica",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "seleccionargentina",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "El debut de Messi con Argentina duró menos de 1 minuto",
+      "hook": "EXPULSADO EN SU DEBUT",
+      "description": "Hungría 2005: entró, lo agarraron de la camiseta y vio la roja. Y lloró en el vestuario.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "El debut de Messi con la selección argentina duró... menos de un minuto.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "to": 0.6
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "MENOS DE 1 MINUTO"
+        },
+        {
+          "text": "Agosto de 2005, amistoso contra Hungría en Budapest. Tenía dieciocho años y entró en el segundo tiempo.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "clock": "63:00",
+          "pop": "HUNGRÍA 2005"
+        },
+        {
+          "text": "Agarró la pelota, un defensor lo agarró de la camiseta, y Messi sacudió el brazo para soltarse.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "angry",
+              "prop": "ball"
+            },
+            {
+              "id": "hun5",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1E8C3A",
+                "numcol": "#C8102E",
+                "num": "5"
+              },
+              "x": 0.65,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡LO AGARRARON!"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "El árbitro dijo que fue un codazo... y le mostró la roja directa.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "angry",
+              "prop": "red"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "ROJA DIRECTA"
+        },
+        {
+          "text": "Según contaron sus compañeros, Messi se fue llorando al vestuario.",
+          "ai": "football locker room with wooden benches and hanging shirts, dim light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "LLORANDO"
+        },
+        {
+          "text": "Ese chico que se fue expulsado en su debut terminó siendo el jugador con más partidos en la historia de Argentina.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "meter": 100,
+          "pop": "EL QUE MÁS JUGÓ"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

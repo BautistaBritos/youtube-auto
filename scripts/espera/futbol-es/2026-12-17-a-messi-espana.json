@@ -1,0 +1,297 @@
+{
+  "id": "2026-12-17-a-messi-espana",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi pudo jugar para España (y casi pasa)",
+  "hook": "¿MESSI PARA ESPAÑA?",
+  "description": "España lo quería, Argentina entró en pánico y armó un amistoso de urgencia. La historia real.",
+  "hashtags": [
+    "#messi",
+    "#argentina",
+    "#españa",
+    "#seleccion",
+    "#polemica",
+    "#futbol",
+    "#mundial",
+    "#copaamerica",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi españa",
+    "messi pudo jugar para españa",
+    "messi seleccion española",
+    "messi nacionalidad",
+    "messi argentina",
+    "messi paraguay sub 20",
+    "polemica messi",
+    "messi mundial",
+    "curiosidades de messi",
+    "historia de messi",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "argentina",
+    "españa",
+    "seleccion",
+    "polemica",
+    "futbol",
+    "mundial",
+    "copaamerica",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Messi pudo jugar para España (y casi pasa)",
+      "hook": "¿MESSI PARA ESPAÑA?",
+      "description": "España lo quería, Argentina entró en pánico y armó un amistoso de urgencia. La historia real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi pudo haber jugado para España. Y casi pasa.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "messi2",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿MESSI ESPAÑOL?"
+        },
+        {
+          "text": "Vivía en Barcelona desde los trece años y tenía la nacionalidad española.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "TENÍA PASAPORTE ESPAÑOL"
+        },
+        {
+          "text": "En 2004, la federación española empezó a moverse para llevarlo a sus selecciones juveniles.",
+          "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "fed",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "ESPAÑA LO QUERÍA"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En Argentina se enteraron y entraron en pánico.",
+          "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "afa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#75AADB",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡PÁNICO!"
+        },
+        {
+          "text": "Así que armaron a las apuradas un amistoso juvenil contra Paraguay en Buenos Aires, solo para que se pusiera la celeste y blanca.",
+          "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "AMISTOSO EXPRESS"
+        },
+        {
+          "text": "Messi eligió Argentina. Perdió tres finales seguidas... y después ganó la Copa América y el Mundial.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ELIGIÓ ARGENTINA"
+        },
+        {
+          "text": "Pensalo: si decía que sí, España tenía a Messi y a Xavi e Iniesta juntos en la selección. ¿Quién los paraba?",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "meter": 95,
+          "pop": "¿QUIÉN LOS PARABA?"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

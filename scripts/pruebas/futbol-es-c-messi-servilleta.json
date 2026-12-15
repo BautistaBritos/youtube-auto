@@ -1,0 +1,306 @@
+{
+  "id": "2026-12-16-c-messi-servilleta",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi firmó con el Barcelona en una servilleta",
+  "hook": "FIRMÓ EN UNA SERVILLETA",
+  "description": "Tenía 13 años, necesitaba un tratamiento carísimo y nadie se decidía. Hasta que apareció una servilleta.",
+  "hashtags": [
+    "#messi",
+    "#leomessi",
+    "#barcelona",
+    "#barça",
+    "#servilleta",
+    "#futbol",
+    "#historiadelfutbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#balondeoro",
+    "#argentina",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi servilleta",
+    "contrato de messi",
+    "messi barcelona",
+    "messi 13 años",
+    "charly rexach",
+    "messi hormona de crecimiento",
+    "historia de messi",
+    "messi balon de oro",
+    "curiosidades de messi",
+    "datos de messi",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "leomessi",
+    "barcelona",
+    "barça",
+    "servilleta",
+    "futbol",
+    "historiadelfutbol",
+    "curiosidades",
+    "datoscuriosos",
+    "balondeoro",
+    "argentina",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Messi firmó con el Barcelona en una servilleta",
+      "hook": "FIRMÓ EN UNA SERVILLETA",
+      "description": "Tenía 13 años, necesitaba un tratamiento carísimo y nadie se decidía. Hasta que apareció una servilleta.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi firmó su primer contrato con el Barcelona... en una servilleta.",
+          "ai": "close up of a white paper napkin with handwriting on a restaurant table, a pen next to it, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "size": 0.8
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿EN UNA SERVILLETA?"
+        },
+        {
+          "text": "Tenía trece años, era bajito y necesitaba un tratamiento de hormonas de crecimiento muy caro.",
+          "ai": "quiet street in Rosario Argentina with low houses and a small dirt football field, afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "sad",
+              "size": 0.8
+            }
+          ],
+          "pop": "13 AÑOS"
+        },
+        {
+          "text": "Varios clubes dudaban. Y el Barcelona tardaba en decidir.",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "shrug",
+              "face": "sad",
+              "size": 0.8
+            },
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "NADIE SE DECIDÍA"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En diciembre del 2000, en el bar de un club de tenis, los representantes le pusieron un ultimátum al director deportivo, Charly Rexach.",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "agente",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.3,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "ULTIMÁTUM"
+        },
+        {
+          "text": "Rexach agarró lo que tenía a mano, una servilleta de papel, y escribió el compromiso ahí mismo.",
+          "ai": "close up of a white paper napkin with handwriting on a restaurant table, a pen next to it, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡FIRMADO!"
+        },
+        {
+          "text": "El Barça se hizo cargo del tratamiento. Y ese chico bajito terminó ganando ocho Balones de Oro.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "pop": "8 BALONES DE ORO"
+        },
+        {
+          "text": "¿Y la servilleta? En 2024 se subastó por casi un millón de dólares.",
+          "ai": "elegant auction house room with a wooden podium and rows of chairs, spotlight on a glass case",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "subasta",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#212121",
+              "x": 0.5,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CASI 1 MILLÓN"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "elegant auction house room with a wooden podium and rows of chairs, spotlight on a glass case",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

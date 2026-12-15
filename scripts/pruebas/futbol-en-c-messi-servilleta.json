@@ -1,0 +1,306 @@
+{
+  "id": "2026-12-16-c-messi-servilleta",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi Signed With Barcelona on a Napkin",
+  "hook": "SIGNED ON A NAPKIN",
+  "description": "He was 13, needed an expensive treatment and nobody would commit. Until a napkin showed up.",
+  "hashtags": [
+    "#messi",
+    "#leomessi",
+    "#barcelona",
+    "#barca",
+    "#napkin",
+    "#football",
+    "#soccer",
+    "#footballhistory",
+    "#facts",
+    "#ballondor",
+    "#argentina",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi napkin",
+    "messi contract",
+    "messi barcelona",
+    "messi age 13",
+    "charly rexach",
+    "messi growth hormone",
+    "messi story",
+    "messi ballon dor",
+    "messi facts",
+    "messi fun facts",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "messi",
+    "leomessi",
+    "barcelona",
+    "barca",
+    "napkin",
+    "football",
+    "soccer",
+    "footballhistory",
+    "facts",
+    "ballondor",
+    "argentina",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Messi Signed With Barcelona on a Napkin",
+      "hook": "SIGNED ON A NAPKIN",
+      "description": "He was 13, needed an expensive treatment and nobody would commit. Until a napkin showed up.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi signed his first contract with Barcelona... on a napkin.",
+          "ai": "close up of a white paper napkin with handwriting on a restaurant table, a pen next to it, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "size": 0.8
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "ON A NAPKIN?"
+        },
+        {
+          "text": "He was thirteen, very small, and needed an expensive growth hormone treatment.",
+          "ai": "quiet street in Rosario Argentina with low houses and a small dirt football field, afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "sad",
+              "size": 0.8
+            }
+          ],
+          "pop": "AGE 13"
+        },
+        {
+          "text": "Several clubs hesitated. And Barcelona was taking too long to decide.",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "shrug",
+              "face": "sad",
+              "size": 0.8
+            },
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "NOBODY DECIDED"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "In December 2000, at a tennis club bar, his agents gave Barça's sporting director, Charly Rexach, an ultimatum.",
+          "ai": "small Spanish tennis club restaurant terrace in Barcelona in the year 2000, tables with white tablecloths, sunny",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "agente",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.3,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "ULTIMATUM"
+        },
+        {
+          "text": "Rexach grabbed what was at hand, a paper napkin, and wrote the commitment right there.",
+          "ai": "close up of a white paper napkin with handwriting on a restaurant table, a pen next to it, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rexach",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "SIGNED!"
+        },
+        {
+          "text": "Barça paid for the treatment. And that small kid went on to win eight Ballon d'Or awards.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "pop": "8 BALLON D'ORS"
+        },
+        {
+          "text": "And the napkin? In 2024 it sold at auction for almost a million dollars.",
+          "ai": "elegant auction house room with a wooden podium and rows of chairs, spotlight on a glass case",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "subasta",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#212121",
+              "x": 0.5,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ALMOST $1 MILLION"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "elegant auction house room with a wooden podium and rows of chairs, spotlight on a glass case",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

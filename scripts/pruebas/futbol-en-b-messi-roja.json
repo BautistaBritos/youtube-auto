@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-17-b-messi-roja",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi's Argentina Debut Lasted Under 1 Minute",
+  "hook": "SENT OFF ON DEBUT",
+  "description": "Hungary 2005: he came on, got grabbed by the shirt and saw red. And he cried in the locker room.",
+  "hashtags": [
+    "#messi",
+    "#argentina",
+    "#redcard",
+    "#debut",
+    "#hungary",
+    "#football",
+    "#soccer",
+    "#controversy",
+    "#facts",
+    "#funfacts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi debut",
+    "messi red card",
+    "messi sent off hungary",
+    "messi 2005",
+    "messi first argentina game",
+    "messi cried",
+    "messi controversy",
+    "messi facts",
+    "messi argentina",
+    "messi story",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "messi",
+    "argentina",
+    "redcard",
+    "debut",
+    "hungary",
+    "football",
+    "soccer",
+    "controversy",
+    "facts",
+    "funfacts",
+    "footballhistory",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Messi's Argentina Debut Lasted Under 1 Minute",
+      "hook": "SENT OFF ON DEBUT",
+      "description": "Hungary 2005: he came on, got grabbed by the shirt and saw red. And he cried in the locker room.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi's debut for Argentina lasted... less than a minute.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "to": 0.6
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "UNDER 1 MINUTE"
+        },
+        {
+          "text": "August 2005, a friendly against Hungary in Budapest. He was eighteen and came on in the second half.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "clock": "63:00",
+          "pop": "HUNGARY 2005"
+        },
+        {
+          "text": "He got the ball, a defender grabbed his shirt, and Messi swung his arm to break free.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "angry",
+              "prop": "ball"
+            },
+            {
+              "id": "hun5",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1E8C3A",
+                "numcol": "#C8102E",
+                "num": "5"
+              },
+              "x": 0.65,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "GRABBED!"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The referee called it an elbow... and showed him a straight red card.",
+          "ai": "old football stadium in Budapest at dusk, floodlights, crowd in the stands",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "angry",
+              "prop": "red"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "STRAIGHT RED"
+        },
+        {
+          "text": "According to his teammates, Messi went to the locker room in tears.",
+          "ai": "football locker room with wooden benches and hanging shirts, dim light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "IN TEARS"
+        },
+        {
+          "text": "The kid sent off on his debut ended up as the most capped player in Argentina's history.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "meter": 100,
+          "pop": "MOST CAPPED"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

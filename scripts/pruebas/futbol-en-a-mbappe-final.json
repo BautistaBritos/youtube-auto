@@ -1,0 +1,334 @@
+{
+  "id": "2026-12-18-a-mbappe-final",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Mbappé Scored a Hat-Trick in the Final and Lost",
+  "hook": "HAT-TRICK AND LOST",
+  "description": "Qatar 2022: Mbappé's hat-trick, Messi's goal and the penalties. The craziest final ever.",
+  "hashtags": [
+    "#mbappe",
+    "#messi",
+    "#qatar2022",
+    "#worldcup",
+    "#final",
+    "#argentina",
+    "#france",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe hat trick final",
+    "qatar 2022 final",
+    "argentina france final",
+    "mbappe messi",
+    "mbappe three goals",
+    "geoff hurst",
+    "mbappe pele",
+    "world cup 2022",
+    "world cup facts",
+    "mbappe real madrid",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "mbappe",
+    "messi",
+    "qatar2022",
+    "worldcup",
+    "final",
+    "argentina",
+    "france",
+    "football",
+    "soccer",
+    "facts",
+    "footballhistory",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Mbappé Scored a Hat-Trick in the Final and Lost",
+      "hook": "HAT-TRICK AND LOST",
+      "description": "Qatar 2022: Mbappé's hat-trick, Messi's goal and the penalties. The craziest final ever.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Mbappé scored three goals in a World Cup final... and lost.",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "3 GOALS AND LOST"
+        },
+        {
+          "text": "Qatar 2022. Argentina led France two to zero. It looked over.",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "ARG 2 - 0 FRA"
+        },
+        {
+          "text": "Then, in less than two minutes, Mbappé scored twice. Two all.",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "shake",
+            "flash"
+          ],
+          "pop": "2 - 2"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "In extra time, Messi made it three to two. And Mbappé, from the spot, again: three all.",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "happy"
+            },
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "3 - 3"
+        },
+        {
+          "text": "It was the first hat-trick in a World Cup final since Geoff Hurst in 1966.",
+          "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "LIKE IN 1966"
+        },
+        {
+          "text": "But Argentina won on penalties. And Mbappé took the Golden Boot... without the trophy.",
+          "ai": "giant modern golden football stadium in Qatar at night, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            },
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "NO TROPHY"
+        },
+        {
+          "text": "And a fact: four years earlier, at nineteen, he had already scored in another final. The only teenager to do it besides Pelé.",
+          "ai": "big football stadium in Moscow in 2018 under heavy rain, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "meter": 100,
+          "pop": "LIKE PELÉ"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "big football stadium in Moscow in 2018 under heavy rain, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
