@@ -40,8 +40,14 @@ class Stickman:
     upper, fore = 58, 54
     thigh, shin = 66, 66
 
-    def __init__(self, outfit="caveman", band="#E53935", color="#FFFFFF", cloth=None):
+    def __init__(self, outfit="caveman", band="#E53935", color="#FFFFFF", cloth=None, kit=None):
         self.outfit = outfit
+        kit = kit or {}
+        # camiseta de fútbol: color base (cloth), rayas verticales, short y número
+        self.stripe = hexrgb(kit["stripe"]) if kit.get("stripe") else None
+        self.shorts = hexrgb(kit.get("shorts", "#1F2A44"))
+        self.num = str(kit.get("num", "")) or None
+        self.numcol = hexrgb(kit.get("numcol", "#141414" if not kit.get("dark") else "#FFFFFF"))
         self.band = hexrgb(band) if band and band != "none" else None
         self.color = hexrgb(color)
         self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A", "suit": "#2E3444",
@@ -123,7 +129,9 @@ class Stickman:
         # pierna de adelante
         stroke("hip", "fk", "ff")
         self._foot(pen, P["fk"], P["ff"])
-        if self.outfit in ("tunic", "toga"):
+        if self.outfit == "jersey":
+            self._jersey(pen, P, t)
+        elif self.outfit in ("tunic", "toga"):
             self._tunic(pen, P, t)
         elif self.outfit in ("suit", "lifejacket"):
             self._suit(pen, P, t)
@@ -177,6 +185,58 @@ class Stickman:
                      color=shade(self.cloth, 0.78), smooth=True)
         else:
             pen.line([at(hx, hy, -27, 12), at(hx, hy, 27, 12)], lw=8, color=hexrgb("#6B4423"), smooth=False)
+
+    def _jersey(self, pen, P, t):
+        """Camiseta de fútbol (lisa o a rayas, con número) y short."""
+        hx, hy = P["hip"]
+        nx, ny = P["neck"]
+        L = math.hypot(nx - hx, ny - hy) or 1
+        d = ((nx - hx) / L, (ny - hy) / L)
+        n = (-d[1], d[0])
+        sx, sy = hx + d[0] * L * 0.86, hy + d[1] * L * 0.86
+
+        def at(bx, by, w, k):
+            return (bx + n[0] * w + d[0] * k, by + n[1] * w + d[1] * k)
+        # short: del cadero a mitad del muslo
+        for leg, sgn in (("bk", -1), ("fk", 1)):
+            kx, ky = P[leg]
+            m = ((hx + kx) / 2, (hy + ky) / 2)
+            pen.shape([at(hx, hy, -20, 8), at(hx, hy, 20, 8), (m[0] + 13, m[1]), (m[0] - 13, m[1])], self.shorts, lw=5)
+        body = [at(sx, sy, -26, 0), at(sx, sy, 26, 0), at(hx, hy, 25, -2), at(hx, hy, -25, -2)]
+        pen.shape(body, self.cloth, lw=6, smooth=False)
+        if self.stripe:
+            c = pen.c
+            c.save()
+            c.new_path()
+            c.move_to(*body[0])
+            for q in body[1:]:
+                c.line_to(*q)
+            c.close_path()
+            c.clip()
+            for w in (-17, 0, 17):
+                pen.line([at(sx, sy, w, 4), at(hx, hy, w, -6)], lw=8, color=self.stripe, smooth=False)
+            c.restore()
+            pen.line(body + [body[0]], lw=6, color=INK, smooth=False)
+        # mangas cortas
+        for el in ("be", "fe"):
+            ex, ey = P[el]
+            a = (sx + (ex - sx) * 0.45, sy + (ey - sy) * 0.45)
+            pen.line([(sx, sy), a], lw=26, color=INK, smooth=False)
+            pen.line([(sx, sy), a], lw=16, color=self.stripe or self.cloth, smooth=False)
+        pen.shape([at(sx, sy, -9, 1), at(sx, sy, 9, 1), at(sx, sy, 0, -12)], (1, 1, 1), lw=3, smooth=False)
+        if self.num:
+            from .gfx import text_sprite, draw_sprite
+            c = pen.c
+            mx, my = (sx + hx) / 2, (sy + hy) / 2
+            c.save()
+            c.translate(mx, my)
+            c.rotate(math.atan2(d[1], d[0]) + math.pi / 2)
+            k = 0.42
+            m = c.get_matrix()
+            c.scale(-k if m.xx * m.yy - m.xy * m.yx < 0 else k, k)  # que el número no salga espejado
+            col = "#%02X%02X%02X" % tuple(int(v * 255) for v in self.numcol)
+            draw_sprite(c, text_sprite(self.num, 64, col, "#FFFFFF" if col != "#FFFFFF" else "#141414", 5), 0, 0)
+            c.restore()
 
     def _suit(self, pen, P, t):
         """Saco de 1912 con camisa blanca (y chaleco salvavidas de corcho si outfit='lifejacket')."""
@@ -294,6 +354,9 @@ def draw_prop(pen: Pen, kind, hand, elbow, t):
     c = pen.c
     x, y = hand
     wood, dark = hexrgb("#9C6B3C"), hexrgb("#5B3A1E")
+    if kind == "ball":
+        football(pen, x, y - 22, 26, t)
+        return
     if kind == "spear":
         a = math.atan2(hand[1] - elbow[1], hand[0] - elbow[0]) - math.pi / 2
         c.save()
@@ -349,6 +412,23 @@ def draw_prop(pen: Pen, kind, hand, elbow, t):
             pen.circle(-8, yy, 11, bone, lw=4)
             pen.circle(8, yy, 11, bone, lw=4)
         c.restore()
+
+
+def football(pen: Pen, x, y, r, t=0.0, spin=0.0):
+    """Pelota clásica blanca con pentágonos negros."""
+    c = pen.c
+    pen.circle(x, y, r, (1, 1, 1), lw=min(max(3, r * 0.16), 7 + r * 0.03))
+    c.save()
+    c.arc(x, y, r * 0.92, 0, math.tau)
+    c.clip()
+    for k in range(6):
+        a = spin + k * math.tau / 5
+        cx, cy = (x, y) if k == 5 else (x + math.cos(a) * r * 0.78, y + math.sin(a) * r * 0.78)
+        rr = r * (0.3 if k == 5 else 0.26)
+        pts = [(cx + math.cos(spin + j * math.tau / 5 - math.pi / 2) * rr,
+                cy + math.sin(spin + j * math.tau / 5 - math.pi / 2) * rr) for j in range(5)]
+        pen.shape(pts, INK, lw=0, smooth=False)
+    c.restore()
 
 
 def flame(pen: Pen, x, y, s, t, seed=0.0):

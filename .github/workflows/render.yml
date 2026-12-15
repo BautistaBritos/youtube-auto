@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:   # cada canal en su propia máquina, en paralelo
-        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en]
+        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en, futbol-es, futbol-en]
     steps:
       - uses: actions/checkout@v4
 
@@ -54,6 +54,8 @@ jobs:
           YT_TOKEN_FINANZAS_EN: ${{ secrets.YT_TOKEN_FINANZAS_EN }}
           YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
           YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
+          YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
+          YT_TOKEN_FUTBOL_EN: ${{ secrets.YT_TOKEN_FUTBOL_EN }}
         if: steps.q.outputs.go == '1'
         run: python -m yt.build --channel ${{ matrix.channel }}
 

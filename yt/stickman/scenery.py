@@ -37,6 +37,8 @@ SCENES = {
     "volcano": dict(sky="lava", ground="#584638", dirt="#3A2B23", far="eruption", mid="deadtrees", fg="rocks"),
     "ice": dict(sky="ice", ground="#F1F8FF", dirt="#C9DEEF", far="icepeaks", mid="pines", fg="snowdrift"),
     "roman": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="volcano", mid="bushes", fg="grass"),
+    "stadium": dict(sky="night", ground="#3E9B4A", dirt="#2C6E36", far="stadium", mid=None, fg=None, pitch=True, keep=True),
+    "pitch": dict(sky="day", ground="#4FAF57", dirt="#2F7A3A", far="stadium", mid=None, fg=None, pitch=True, keep=True),
     "rome": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="mountains", mid="bushes", fg="grass"),
     "ashfall": dict(sky="storm", ground="#8C8478", dirt="#5E574E", far="eruption", mid="deadtrees", fg="rocks"),
     "coast": dict(sky="day", ground="#D8C38E", dirt="#A88B5A", far="mountains", mid="palms", fg="grass", water=True),
@@ -194,6 +196,32 @@ class Scene:
                     by = vy - 380 - math.sin(u * math.pi) * 430
                     pen.soft(bx, by, 40, 40, (1, 0.6, 0.1), 0.6)
                     pen.circle(bx, by, 13, hexrgb("#FFB300"), lw=3)
+        elif kind == "stadium":  # tribunas de fútbol con público, torres de luz y carteles
+            night = self.cfg["sky"] in ("night", "storm")
+            top, bot = GY - 560, GY - 60
+            stand = hexrgb("#2B3246" if night else "#5B6478")
+            pen.shape([(-400, bot), (-400, top + 70), (W / 2, top), (W + 400, top + 70), (W + 400, bot)], stand, lw=6,
+                      smooth=True)
+            rnd = random.Random(8)
+            cols = [hexrgb(c) for c in ("#E53935", "#FDD835", "#1E88E5", "#FFFFFF", "#75AADB", "#43A047", "#FB8C00")]
+            for k in range(420):
+                x = rnd.uniform(-380, W + 380)
+                y = rnd.uniform(top + 70, bot - 30)
+                jump = max(0.0, math.sin(t * 7 + k * 1.7)) * 6 * (k % 4 == 0)
+                pen.dot(x, y - jump, 9, cols[k % len(cols)], alpha=0.85)
+            pen.line([(-400, top + 190), (W + 400, top + 190)], lw=5, color=shade(stand, -0.4), alpha=0.7)
+            # carteles de publicidad a ras del piso (sin marcas)
+            for i, x in enumerate(range(-400, W + 400, 260)):
+                col = hexrgb(("#1565C0", "#F9A825", "#C62828", "#00897B")[i % 4])
+                pen.shape([(x, bot), (x + 250, bot), (x + 250, bot + 52), (x, bot + 52)], col, lw=4, smooth=False)
+                pen.line([(x + 40, bot + 26), (x + 210, bot + 26)], lw=8, color=(1, 1, 1), alpha=0.75, smooth=False)
+            # torres de iluminación
+            for tx in (90, W - 90):
+                pen.line([(tx, top + 80), (tx, top - 260)], lw=12, color=hexrgb("#3A3F4B"), smooth=False)
+                pen.shape([(tx - 70, top - 330), (tx + 70, top - 330), (tx + 70, top - 260), (tx - 70, top - 260)],
+                          hexrgb("#F5F5F0"), lw=5, smooth=False)
+                if night:
+                    pen.soft(tx, top - 295, 260, 180, (1, 1, 0.85), 0.45)
         elif kind == "arena":  # gradas del Coliseo: tres pisos de arcos y público
             stone = self._hazy("#D9B98A", 0.15)
             top, bot = GY - 640, GY - 40
@@ -366,6 +394,17 @@ class Scene:
         if self.cfg.get("deck"):
             self.deck(pen, t, g, d)
             return
+        if self.cfg.get("pitch"):  # césped cortado a franjas con la línea de cal
+            _grad(c, GY - 10, H, *(("#3E9B4A", "#3A8F45", "#2C6E36") if self.cfg["sky"] != "night" else ("#2F7D3B", "#2A6F35", "#1E5428")))
+            c.rectangle(-400, GY - 10, W + 800, H - GY + 410)
+            c.fill()
+            for i, x in enumerate(range(-400, W + 400, 180)):
+                if i % 2:
+                    pen.shape([(x, GY - 10), (x + 180, GY - 10), (x + 260, H + 400), (x + 80, H + 400)],
+                              (1, 1, 1), lw=0, smooth=False, alpha=0.06)
+            pen.line([(-400, GY + 30), (W + 400, GY + 30)], lw=9, color=(1, 1, 1), alpha=0.85, smooth=False)
+            pen.line([(-400, GY - 10), (W + 400, GY - 10)], lw=6, color=INK, smooth=False)
+            return
         if self.cfg.get("sea"):
             _grad(c, GY - 40, H, "#1B3A5E", "#0E2440", "#061222")
             c.rectangle(-400, GY - 40, W + 800, H - GY + 440)
@@ -524,6 +563,23 @@ def draw_set_prop(pen: Pen, kind, x, t, scale=1.0, y=GY, rot=0.0):
     if rot:
         c.rotate(math.radians(rot))
     c.scale(scale, scale)
+    if kind == "ball":  # pelota en el piso (rueda si se le da rot)
+        from .actors import football
+        c.restore()
+        football(pen, x, y - 24 * scale, 24 * scale, t, spin=math.radians(rot))
+        return
+    if kind == "goal":  # arco de fútbol con red
+        for gx in (-230, 230):
+            pen.line([(gx, 0), (gx, -330)], lw=16, color=INK, smooth=False)
+            pen.line([(gx, 0), (gx, -330)], lw=9, color=(1, 1, 1), smooth=False)
+        pen.line([(-230, -330), (230, -330)], lw=16, color=INK, smooth=False)
+        pen.line([(-230, -330), (230, -330)], lw=9, color=(1, 1, 1), smooth=False)
+        for k in range(1, 9):
+            pen.line([(-230 + k * 51, -330), (-200 + k * 46, -20)], lw=2.5, color=(1, 1, 1), alpha=0.55, smooth=False)
+        for k in range(1, 7):
+            pen.line([(-228, -330 + k * 47), (228, -330 + k * 47)], lw=2.5, color=(1, 1, 1), alpha=0.55, smooth=False)
+        c.restore()
+        return
     if kind == "lifeboat":  # bote salvavidas colgando de sus pescantes, sobre la baranda
         for sx in (-150, 150):
             pen.line([(sx, -150), (sx, -330), (sx * 0.7, -360)], lw=10, smooth=True)

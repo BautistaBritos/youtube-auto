@@ -1,0 +1,19 @@
+# Canal: Fútbol Oculto (español) — historias y secretos del fútbol, animados con el motor yt/stickman
+id: futbol-es
+enabled: true
+language: es
+niche: futbol
+voice: es-US-AlonsoNeural
+voice_rate: "+12%"
+voice_rate_short: "+22%"
+voice_pitch: "+0Hz"
+meter_label: "POLÉMICA"
+tiktok_hashtags: "#futbol #messi #mundial #curiosidades #historia #polemica #animacion #parati"
+style:
+  accent: "#2EE06F"
+upload:
+  token_secret: YT_TOKEN_FUTBOL_ES
+  category_id: "17"
+  privacy: public
+  default_language: es
+  made_for_kids: false

@@ -32,6 +32,8 @@ SCENE_QUERIES = {
     "sea": ["ocean waves", "sea waves"],  # de día: el grado "night" ya lo oscurece
     "deck": ["ocean waves", "calm sea horizon"],
     "arena": ["colosseum rome", "colosseum"],
+    "stadium": ["football stadium night", "soccer stadium lights"],
+    "pitch": ["football stadium", "soccer field stadium"],
     "iceberg": ["iceberg ocean", "iceberg"],
     "roman": ["pompeii ruins", "roman ruins"],
     "rome": ["roman forum ruins", "ancient rome ruins", "roman ruins"],
