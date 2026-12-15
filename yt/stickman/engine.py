@@ -347,6 +347,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     workdir.mkdir(parents=True, exist_ok=True)
     segs = sh["segments"]
     lang = channel.get("language", "es")
+    cta_lang = sh.get("cta_lang") or lang  # "tt-es"/"tt-en": versión TikTok (SEGUINOS + YOUTUBE)
     rate = sh.get("voice_rate") or channel.get("voice_rate_short") or channel.get("voice_rate")
     labels = {"meter": channel.get("meter_label", "SUPERVIVENCIA" if lang == "es" else "SURVIVAL")}
     rnd = random.Random(sh.get("title", "x"))
@@ -728,7 +729,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if land:
                     ctx.translate(OW * 0.74 - W / 2 * 0.75, -150)
                     ctx.scale(0.75, 0.75)
-                draw_cta(pen, tl, D, lang)
+                draw_cta(pen, tl, D, cta_lang)
                 ctx.identity_matrix()
             # textura de papel muy sutil + fundido desde el bloque anterior
             view(ctx)

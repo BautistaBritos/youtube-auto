@@ -844,7 +844,8 @@ def hud(pen: Pen, clock, meter, meter_prev, u, t, labels):
 
 
 # ---------------------------------------------------------------------------- llamado a la acción
-CTA_TXT = {"es": ("SUSCRIBITE", "SUSCRIPTO", "LIKE", "COMPARTÍ"), "en": ("SUBSCRIBE", "SUBSCRIBED", "LIKE", "SHARE")}
+CTA_TXT = {"es": ("SUSCRIBITE", "SUSCRIPTO", "LIKE", "COMPARTÍ"), "en": ("SUBSCRIBE", "SUBSCRIBED", "LIKE", "SHARE"),
+           "tt-es": ("SEGUINOS", "SIGUIENDO", "LIKE", "YOUTUBE"), "tt-en": ("FOLLOW", "FOLLOWING", "LIKE", "YOUTUBE")}
 
 
 def draw_cta(pen: Pen, tl, D, lang="es", y=430):

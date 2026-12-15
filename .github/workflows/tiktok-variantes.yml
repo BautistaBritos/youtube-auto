@@ -1,0 +1,56 @@
+name: "TikTok: versiones para subir a mano"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guiones:
+        description: "Guiones (rutas separadas por espacio). Vacío = todos los de scripts/done/*-es salvo fútbol"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  variantes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fonts-dejavu
+          pip install -r requirements.txt
+      - name: Renderizar versiones TikTok
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GUIONES: ${{ inputs.guiones }}
+        run: |
+          shopt -s nullglob
+          mkdir -p tiktok /tmp/tt
+          list="$GUIONES"
+          if [ -z "$list" ]; then list=$(ls scripts/done/*-es/*.json | grep -v futbol); fi
+          for f in $list; do
+            b=$(basename "$f" .json)
+            python -m yt.tiktok_variante "$f" "/tmp/tt/$b.json" || continue
+            ch=$(python -c "import json;print(json.load(open('/tmp/tt/$b.json'))['channel'])")
+            id=$(python -c "import json;print(json.load(open('/tmp/tt/$b.json'))['id'])")
+            cp "/tmp/tt/$b.json" /tmp/guion.json
+            python -m yt.build --no-upload /tmp/guion.json || { echo "falló $f"; continue; }
+            for v in out/$ch/$id/short_*.mp4; do cp "$v" "tiktok/$ch-$b-$(basename $v)"; done
+            { echo "=== $ch / $b ==="; cat "/tmp/tt/$b.txt"; echo; echo; } >> tiktok/textos-para-tiktok.txt
+          done
+          ls -la tiktok
+      - name: Publicar para descargar (Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="tiktok-${{ github.run_number }}"
+          gh release create "$tag" tiktok/* --title "Videos para TikTok (${{ github.run_number }})" \
+            --notes "Shorts en versión TikTok (cierre: seguinos + video completo en YouTube). Los textos para cada publicación están en textos-para-tiktok.txt."
