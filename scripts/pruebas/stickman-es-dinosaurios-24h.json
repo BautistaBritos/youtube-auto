@@ -47,7 +47,7 @@
       "music": "monkeys-spinning-monkeys",
       "segments": [
         {
-          "text": "Una máquina del tiempo te deja hace 68 millones de años, en el Cretácico. Misión: sobrevivir 24 horas.",
+          "text": "Una máquina del tiempo te deja hace 68 millones de años. Misión: sobrevivir 24 horas.",
           "scene": "jungle",
           "cam": "zoom_in",
           "clock": "00:00",
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "text": "Primero, el calor: no había hielo ni en los polos, y el aire tenía mucho más dióxido de carbono que hoy.",
+          "text": "Primero, el calor: no había hielo ni en los polos.",
           "scene": "jungle",
           "cam": "close",
           "meter": 95,
@@ -83,7 +83,7 @@
           ]
         },
         {
-          "text": "Tenés sed y vas al río. Pero tu cuerpo nunca vio esos microbios: un trago y podés terminar muy enfermo.",
+          "text": "Tenés sed. Pero tu cuerpo nunca vio esos microbios: un trago y te enfermás.",
           "scene": "river",
           "cam": "pan_right",
           "clock": "01:00",
@@ -101,7 +101,7 @@
           "pop": "¡NO TOMES DE AHÍ!"
         },
         {
-          "text": "Hora tres: hambre. El pasto casi no existía, y muchas plantas de esa época eran venenosas.",
+          "text": "Hora tres: hambre. Casi no había pasto, y muchas plantas eran venenosas.",
           "scene": "plains",
           "cam": "zoom_in",
           "clock": "03:00",
@@ -140,7 +140,7 @@
           ]
         },
         {
-          "text": "Tranquilo: es un Alamosaurus. Casi treinta metros y más de treinta toneladas, ¡pero solo come plantas!",
+          "text": "Tranquilo: es un Alamosaurus. ¡Treinta metros, pero solo come plantas!",
           "scene": "plains",
           "cam": "zoom_out",
           "meter": 85,
@@ -164,7 +164,7 @@
           ]
         },
         {
-          "text": "¡Ey! Si te gusta Palito, suscribite para más videos y no te pierdas nada de este canal.",
+          "text": "¡Ey! Suscribite para más videos y no te pierdas nada de este canal.",
           "scene": "jungle",
           "cam": "close",
           "cta": true,
@@ -194,7 +194,7 @@
           ]
         },
         {
-          "text": "Un T-rex: la mordida más fuerte de cualquier animal terrestre conocido. ¡Partía huesos!",
+          "text": "Un T-rex: la mordida más fuerte de cualquier animal terrestre. ¡Partía huesos!",
           "scene": "jungle",
           "cam": "zoom_in",
           "focus": "rex",
@@ -218,7 +218,7 @@
           ]
         },
         {
-          "text": "¡Corré! Iba a unos veinte kilómetros por hora: si corrés con todo, te escapás por poco.",
+          "text": "¡Corré! Iba a unos veinte kilómetros por hora: te escapás por poco.",
           "scene": "jungle",
           "cam": "pan_left",
           "meter": 40,
@@ -243,7 +243,7 @@
           ]
         },
         {
-          "text": "Te escondés atrás de una roca. Mala idea: tenía uno de los mejores olfatos de todos los dinosaurios.",
+          "text": "Te escondés atrás de una roca. Mala idea: tenía un olfato tremendo.",
           "scene": "jungle",
           "cam": "zoom_in",
           "focus": "palito",
@@ -275,7 +275,7 @@
           ]
         },
         {
-          "text": "Al atardecer pasa un Quetzalcoatlus: alto como una jirafa y con alas de diez metros, ¡como una avioneta!",
+          "text": "Al atardecer, un Quetzalcoatlus: alto como una jirafa, con alas de diez metros.",
           "scene": "sunset",
           "cam": "wide",
           "clock": "18:00",
@@ -301,7 +301,7 @@
           ]
         },
         {
-          "text": "De noche, sin fuego, cada ruido te asusta. Y sí: los mosquitos ya existían.",
+          "text": "De noche, sin fuego, cada ruido asusta. Y sí: ya había mosquitos.",
           "scene": "night",
           "cam": "zoom_in",
           "clock": "21:00",
@@ -318,7 +318,7 @@
           "pop": "MOSQUITOS: YA EXISTÍAN"
         },
         {
-          "text": "Si llegás a la hora veinticuatro, ganaste. Salvo que sea el día del asteroide de diez kilómetros.",
+          "text": "Si llegás a la hora veinticuatro, ganaste. Salvo que caiga el asteroide.",
           "scene": "volcano",
           "cam": "zoom_out",
           "clock": "23:59",
@@ -328,7 +328,7 @@
             "ash",
             "shake"
           ],
-          "pop": "ASTEROIDE: 10 KM",
+          "pop": "¿EL ASTEROIDE?",
           "pop_color": "#FF3B30",
           "actors": [
             {
@@ -340,7 +340,7 @@
           ]
         },
         {
-          "text": "¿Vos sobrevivías? ¡Dale like, compartilo con un amigo y suscribite, que el próximo es Pompeya!",
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite, que se viene Pompeya!",
           "scene": "jungle",
           "cam": "close",
           "cta": true,

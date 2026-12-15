@@ -347,6 +347,11 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                                  if seg.get("cta") else {})
         _, w = synthesize(seg["text"], channel, mp3, rate=v.get("rate", rate), pitch=v.get("pitch"))
         arr = _load(mp3)
+        if w:  # recortar el silencio que el TTS deja al principio y al final de cada frase
+            s0 = max(0.0, w[0][0] - 0.05)
+            e0 = min(len(arr) / SR, w[-1][1] + 0.14)
+            arr = arr[int(s0 * SR):int(e0 * SR)]
+            w = [[a - s0, b - s0, x] for a, b, x in w]
         d = len(arr) / SR + gap
         voices.append(arr)
         words += [[a + t, b + t, x] for a, b, x in w]

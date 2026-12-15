@@ -47,7 +47,7 @@
       "music": "monkeys-spinning-monkeys",
       "segments": [
         {
-          "text": "A time machine drops you 68 million years ago, in the Cretaceous. Mission: survive 24 hours.",
+          "text": "A time machine drops you 68 million years ago. Mission: survive 24 hours.",
           "scene": "jungle",
           "cam": "zoom_in",
           "clock": "00:00",
@@ -68,7 +68,7 @@
           ]
         },
         {
-          "text": "First, the heat: there was no ice even at the poles, and the air had way more carbon dioxide than today.",
+          "text": "First, the heat: there was no ice even at the poles.",
           "scene": "jungle",
           "cam": "close",
           "meter": 95,
@@ -83,7 +83,7 @@
           ]
         },
         {
-          "text": "You're thirsty, so you hit the river. But your body has never met those microbes: one sip could make you really sick.",
+          "text": "You're thirsty. But your body has never met those microbes: one sip and you're sick.",
           "scene": "river",
           "cam": "pan_right",
           "clock": "01:00",
@@ -101,7 +101,7 @@
           "pop": "DON'T DRINK THAT!"
         },
         {
-          "text": "Hour three: hunger. Grass barely existed, and lots of plants back then were poisonous.",
+          "text": "Hour three: hunger. Grass barely existed, and lots of plants were poisonous.",
           "scene": "plains",
           "cam": "zoom_in",
           "clock": "03:00",
@@ -140,7 +140,7 @@
           ]
         },
         {
-          "text": "Relax: it's an Alamosaurus. Almost a hundred feet long and over thirty tons, but it only eats plants!",
+          "text": "Relax: it's an Alamosaurus. A hundred feet long, but it only eats plants!",
           "scene": "plains",
           "cam": "zoom_out",
           "meter": 85,
@@ -164,7 +164,7 @@
           ]
         },
         {
-          "text": "Hey! If you like Stickman, subscribe for more videos and don't miss anything on this channel!",
+          "text": "Hey! Subscribe for more videos and don't miss anything on this channel!",
           "scene": "jungle",
           "cam": "close",
           "cta": true,
@@ -194,7 +194,7 @@
           ]
         },
         {
-          "text": "A T. rex: the strongest bite of any known land animal. It crushed bones!",
+          "text": "A T. rex: the strongest bite of any land animal. It crushed bones!",
           "scene": "jungle",
           "cam": "zoom_in",
           "focus": "rex",
@@ -218,7 +218,7 @@
           ]
         },
         {
-          "text": "Run! It went about twelve miles per hour: if you sprint all out, you barely escape.",
+          "text": "Run! It went about twelve miles per hour: you barely escape.",
           "scene": "jungle",
           "cam": "pan_left",
           "meter": 40,
@@ -243,7 +243,7 @@
           ]
         },
         {
-          "text": "You hide behind a rock. Bad idea: it had one of the best noses of any dinosaur.",
+          "text": "You hide behind a rock. Bad idea: it had an incredible nose.",
           "scene": "jungle",
           "cam": "zoom_in",
           "focus": "palito",
@@ -275,7 +275,7 @@
           ]
         },
         {
-          "text": "At sunset, a Quetzalcoatlus flies by: as tall as a giraffe, with a thirty-three-foot wingspan. Like a small plane!",
+          "text": "At sunset, a Quetzalcoatlus: giraffe-tall, with a thirty-three-foot wingspan.",
           "scene": "sunset",
           "cam": "wide",
           "clock": "18:00",
@@ -301,7 +301,7 @@
           ]
         },
         {
-          "text": "At night, with no fire, every sound scares you. And yes: mosquitoes already existed.",
+          "text": "At night, with no fire, every sound is scary. And yes: mosquitoes existed.",
           "scene": "night",
           "cam": "zoom_in",
           "clock": "21:00",
@@ -318,7 +318,7 @@
           "pop": "MOSQUITOES EXISTED"
         },
         {
-          "text": "Make it to hour twenty-four and you win. Unless it's the day the six-mile asteroid hits.",
+          "text": "Make it to hour twenty-four and you win. Unless the asteroid hits.",
           "scene": "volcano",
           "cam": "zoom_out",
           "clock": "23:59",
@@ -328,7 +328,7 @@
             "ash",
             "shake"
           ],
-          "pop": "6-MILE ASTEROID",
+          "pop": "THE ASTEROID?",
           "pop_color": "#FF3B30",
           "actors": [
             {
@@ -340,7 +340,7 @@
           ]
         },
         {
-          "text": "Would you survive? Smash like, share it with a friend and subscribe, because Pompeii is next!",
+          "text": "Would you survive? Smash like, share it and subscribe, because Pompeii is next!",
           "scene": "jungle",
           "cam": "close",
           "cta": true,

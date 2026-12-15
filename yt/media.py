@@ -58,7 +58,10 @@ class MediaLibrary:
     def _relevant(self, q, hits):
         """Se queda con los resultados que de verdad coinciden con la búsqueda, mejores primero."""
         scored = []
+        ex = getattr(self, "exclude", ())
         for h in hits:
+            if ex and set(re.findall(r"[a-z]+", (h.get("tags") or "").lower())) & ex:
+                continue
             sc, n = self._score(q, h.get("tags", ""))
             if sc >= max(1, math.ceil(n * 0.6)):
                 scored.append((sc, h))

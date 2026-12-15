@@ -21,9 +21,9 @@ BW, BH = int(W * HEAD) // 2 * 2, int(H * HEAD) // 2 * 2
 # búsquedas por defecto (en inglés: Pixabay responde mejor)
 SCENE_QUERIES = {
     "jungle": ["tropical rainforest", "jungle trees"],
-    "plains": ["savanna landscape", "grassland landscape"],
-    "river": ["jungle river", "river forest"],
-    "sunset": ["sunset savanna", "sunset landscape"],
+    "plains": ["green hills meadow", "fern forest"],
+    "river": ["rainforest river", "river forest"],
+    "sunset": ["sunset sky clouds", "sunset mountains"],
     "night": ["night forest moon", "starry night landscape"],
     "cave": ["cave interior", "cave"],
     "volcano": ["volcano eruption lava", "volcano"],
@@ -42,6 +42,9 @@ GRADES = {  # (saturación, contraste, brillo, tinte RGB, mezcla de tinte)
     "ice": (1.0, 1.05, 1.05, (190, 225, 255), 0.1),
     "cave": (0.9, 1.1, 0.7, (120, 80, 50), 0.2),
 }
+BG_EXCLUDE = ("elephant", "elephants", "giraffe", "zebra", "lion", "animal", "animals", "wildlife", "safari", "bird",
+              "birds", "deer", "antelope", "monkey", "horse", "cow", "cattle", "dog", "cat", "people", "person", "man",
+              "woman", "girl", "boy", "tourist", "hiker", "car", "road", "city", "building", "house", "boat", "bridge")
 SCENE_TIME = {"night": "night", "sunset": "sunset", "volcano": "lava", "storm": "storm", "ice": "ice", "cave": "cave"}
 
 
@@ -59,6 +62,8 @@ def _ff_grade(g):
 class Backgrounds:
     def __init__(self, log=print):
         self.lib = MediaLibrary(WORK_DIR / "_media", vertical=True)
+        # fondos "vacíos": sin animales reales, gente, autos ni edificios (no encajan con la época)
+        self.lib.exclude = set(BG_EXCLUDE)
         self.log = log
         self.picked = {}  # (búsquedas) -> (kind, path)
         self.surfaces = {}
