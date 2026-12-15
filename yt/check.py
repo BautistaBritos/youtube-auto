@@ -8,8 +8,13 @@ from .upload import client, credentials_for
 def main():
     ok = True
     for ch in all_channels():
-        cred = credentials_for(ch)
         name = ch["upload"]["token_secret"]
+        try:
+            cred = credentials_for(ch)
+        except ValueError as e:
+            print(f"✗  {ch['id']}: el secreto {name} no es un JSON válido (revisá comillas, dos puntos y comas): {e}")
+            ok = False
+            continue
         if not cred:
             print(f"–  {ch['id']}: sin secreto {name}")
             continue
