@@ -54,6 +54,24 @@ SEGS = [
    [{**DOG, "x": 0.3, "do": "idle"}, {"id": "diez", "type": "stickman", "outfit": "jersey", "band": "none", "cloth": "#75AADB",
      "kit": {"stripe": "#FFFFFF", "shorts": "#141414", "num": "10"}, "x": 0.65, "do": "cheer", "face": "happy"}], cta=True),
 ]
+HASH = {
+ "es": ["#futbol", "#mundial", "#copadelmundo", "#perros", "#pickles", "#historiadelfutbol", "#curiosidades", "#datoscuriosos",
+        "#inglaterra", "#1966", "#robo", "#misterio", "#futboloculto", "#shorts"],
+ "en": ["#football", "#soccer", "#worldcup", "#dogs", "#pickles", "#footballhistory", "#facts", "#funfacts",
+        "#england", "#1966", "#heist", "#mystery", "#footballuncovered", "#shorts"],
+}
+TAGS = {
+ "es": ["pickles", "perro pickles", "perro que encontró la copa", "robo de la copa del mundo", "copa jules rimet", "mundial 1966",
+        "inglaterra 1966", "robo copa 1983", "historia del futbol", "curiosidades del futbol", "datos curiosos", "futbol oculto",
+        "historias de futbol", "perros famosos", "mundial", "copa del mundo"],
+ "en": ["pickles the dog", "dog who found the world cup", "world cup theft", "jules rimet trophy", "1966 world cup",
+        "england 1966", "jules rimet stolen 1983", "football history", "football facts", "fun facts", "football uncovered",
+        "football stories", "famous dogs", "world cup", "soccer history"],
+}
+DESC = {
+ "es": "En 1966 robaron la Copa del Mundo en Londres... y la encontró un perro llamado Pickles. Y en 1983 la volvieron a robar, en Brasil. Nunca apareció.",
+ "en": "In 1966 the World Cup was stolen in London... and a dog named Pickles found it. In 1983 it was stolen again, in Brazil. It was never found.",
+}
 META = {
  "es": ("futbol-es", "El perro que encontró la Copa del Mundo", "EL PERRO QUE SALVÓ EL MUNDIAL"),
  "en": ("futbol-en", "The Dog Who Found the World Cup", "THE DOG WHO SAVED THE WORLD CUP"),
@@ -65,8 +83,8 @@ for li, lang in enumerate(("es", "en")):
         s = {"text": (es, en)[li], **{k: (v[li] if k == "pop" else v) for k, v in d.items()}}
         segs.append(s)
     data = {"id": "2026-12-15-pickles", "channel": ch, "engine": "stickman", "title": title, "hook": hook,
-            "description": "", "hashtags": [], "tags": [],
-            "shorts": [{"title": title, "hook": hook, "description": "", "music": "sneaky-snitch", "segments": segs}]}
+            "description": DESC[lang], "hashtags": HASH[lang], "tags": TAGS[lang],
+            "shorts": [{"title": title, "hook": hook, "description": DESC[lang], "music": "sneaky-snitch", "segments": segs}]}
     fn = ROOT / f"{ch}-pickles.json"
     fn.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(fn.name, sum(len(s["text"].split()) for s in segs))

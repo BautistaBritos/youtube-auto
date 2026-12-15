@@ -1,0 +1,2125 @@
+{
+  "id": "2026-12-18-edad-media",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías en la Edad Media?",
+  "hook": "¿SOBREVIVIRÍAS EN LA EDAD MEDIA?",
+  "thumbnail_text": "¿SOBREVIVÍAS?",
+  "music": "volatile-reaction",
+  "voice_rate": "+2%",
+  "stick_thumb": {
+    "scene": "plains",
+    "text": [
+      "¿SOBRE-",
+      "VIVÍAS?"
+    ],
+    "actors": [
+      {
+        "id": "caballero",
+        "type": "stickman",
+        "outfit": "tunic",
+        "band": "none",
+        "cloth": "#90A4AE",
+        "x": 0.95,
+        "do": "point",
+        "face": "angry",
+        "facing": "left",
+        "prop": "spear"
+      },
+      {
+        "id": "palito",
+        "type": "stickman",
+        "outfit": "tunic",
+        "cloth": "#8D6E4E",
+        "x": 0.6,
+        "do": "scared",
+        "face": "shock",
+        "prop": "ball"
+      }
+    ]
+  },
+  "description": "Palito viaja a un pueblo de Europa en el año 1300: trabajo gratis para el señor feudal, pan y guiso, el doble sueño, baños públicos, juicios a animales, el fútbol que prohibió el rey y la peste negra. Con los mitos aclarados.\n\n¿Qué hubieras sido: campesino, caballero o monje? Comentalo.",
+  "hashtags": [
+    "#stickman",
+    "#edadmedia",
+    "#medieval",
+    "#historia",
+    "#pestenegra",
+    "#caballeros",
+    "#castillos",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#mitos",
+    "#sobrevivir",
+    "#animacion",
+    "#feudalismo",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "edad media",
+    "medieval",
+    "sobrevivirías en la edad media",
+    "vida en la edad media",
+    "peste negra",
+    "campesinos",
+    "siervos",
+    "señor feudal",
+    "feudalismo",
+    "castillos",
+    "caballeros",
+    "armadura",
+    "juicio a animales",
+    "cerda de falaise",
+    "ordalías",
+    "fútbol medieval",
+    "mitos de la edad media",
+    "tierra plana",
+    "baños medievales",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "stickman vs la historia",
+    "animación",
+    "máquina del tiempo"
+  ],
+  "segments": [
+    {
+      "text": "Una máquina del tiempo te deja en un pueblito de Europa, en el año 1300. Bienvenido a la Edad Media.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "jump",
+          "face": "happy",
+          "hops": 1
+        }
+      ],
+      "clock": "06:00",
+      "meter": 100,
+      "fx": [
+        "flash"
+      ],
+      "pop": "¿SOBREVIVIRÍAS EN LA EDAD MEDIA?"
+    },
+    {
+      "text": "La Edad Media duró casi mil años. Y te tocó la parte justo antes de la peor catástrofe de todas.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "icon": "?"
+        }
+      ],
+      "pop": "1.000 AÑOS"
+    },
+    {
+      "text": "Primera mala noticia: casi nueve de cada diez personas eran campesinos. Así que vos también.",
+      "ai": "medieval farm fields with plowed rows of soil, a wooden fence and a stone castle on a distant hill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "meter": 80,
+      "pop": "SOS CAMPESINO"
+    },
+    {
+      "text": "Y muchos eran siervos: no podías irte del pueblo sin permiso del señor feudal.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.3,
+          "do": "scared",
+          "face": "shock"
+        },
+        {
+          "id": "senor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#6A1B9A",
+          "x": 0.68,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "NO PODÉS IRTE"
+    },
+    {
+      "text": "Tu día empieza con el sol. No hay relojes: te guían las campanas de la iglesia.",
+      "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "wave",
+          "face": "normal"
+        }
+      ],
+      "clock": "05:30",
+      "pop": "LAS CAMPANAS"
+    },
+    {
+      "text": "Trabajás tu tierra... pero también algunos días por semana la del señor, gratis.",
+      "ai": "medieval farm fields with plowed rows of soil, a wooden fence and a stone castle on a distant hill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "sad",
+          "prop": "stick"
+        }
+      ],
+      "meter": 70,
+      "pop": "TRABAJO GRATIS"
+    },
+    {
+      "text": "Y encima le dabas a la Iglesia la décima parte de lo que producías. Se llamaba diezmo.",
+      "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "pop": "EL DIEZMO: 10%"
+    },
+    {
+      "text": "Querés moler tu trigo? Tenías que usar el molino del señor. Y pagarle por usarlo.",
+      "ai": "medieval village by a river with a wooden water mill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "angry"
+        }
+      ],
+      "pop": "PAGÁ EL MOLINO"
+    },
+    {
+      "text": "Dato loco: en Inglaterra, algunos alquileres se pagaban con anguilas. Miles de anguilas.",
+      "ai": "medieval village by a river with a wooden water mill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "shock",
+          "prop": "meat"
+        }
+      ],
+      "pop": "¡CON ANGUILAS!"
+    },
+    {
+      "text": "Los chicos trabajaban desde muy chicos: cuidando animales, juntando leña o espantando pájaros del sembrado.",
+      "ai": "medieval farm fields with plowed rows of soil, a wooden fence and a stone castle on a distant hill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "wave",
+          "face": "normal"
+        }
+      ],
+      "pop": "A TRABAJAR"
+    },
+    {
+      "text": "¿Y qué comés? Pan, pan y más pan. Era la base de todo.",
+      "ai": "inside a poor medieval peasant hut with a straw bed, a cooking pot over a fire and a wooden table, night",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "eat",
+          "face": "eat",
+          "prop": "berries"
+        }
+      ],
+      "time": "night",
+      "pop": "PAN, PAN Y PAN"
+    },
+    {
+      "text": "Y un guiso espeso de verduras y granos que quedaba siempre en la olla, al fuego.",
+      "ai": "inside a poor medieval peasant hut with a straw bed, a cooking pot over a fire and a wooden table, night",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy"
+        }
+      ],
+      "time": "night",
+      "pop": "EL GUISO ETERNO"
+    },
+    {
+      "text": "¿Carne? Poca. Un campesino comía carne de vez en cuando, en fiestas o si mataban un cerdo.",
+      "ai": "inside a poor medieval peasant hut with a straw bed, a cooking pot over a fire and a wooden table, night",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "happy",
+          "prop": "meat"
+        }
+      ],
+      "time": "night",
+      "pop": "CARNE: A VECES"
+    },
+    {
+      "text": "Mito: que tomaban cerveza porque el agua estaba sucia. Tomaban agua. Pero la cerveza suave era una bebida de todos los días, también para comer.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "MITO"
+    },
+    {
+      "text": "Y a la noche, algo que hoy nos parece rarísimo: dormías en dos turnos.",
+      "ai": "inside a poor medieval peasant hut with a straw bed, a cooking pot over a fire and a wooden table, night",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "sleep",
+          "face": "sleep"
+        }
+      ],
+      "time": "night",
+      "pop": "DOS SUEÑOS"
+    },
+    {
+      "text": "Te acostabas al anochecer, te despertabas a la madrugada una hora para rezar, charlar o hacer cosas... y volvías a dormir.",
+      "ai": "inside a poor medieval peasant hut with a straw bed, a cooking pot over a fire and a wooden table, night",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "time": "night",
+      "clock": "02:00",
+      "pop": "EL 'PRIMER SUEÑO'"
+    },
+    {
+      "text": "¿Y si te enfermabas? El médico creía en los cuatro humores: sangre, flema, bilis amarilla y bilis negra.",
+      "ai": "medieval barber surgeon shop with jars, a chair, candles and herbs hanging from the ceiling",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "sad",
+          "icon": "?"
+        }
+      ],
+      "pop": "LOS 4 HUMORES"
+    },
+    {
+      "text": "Para equilibrarlos te hacían sangrías: te sacaban sangre, a veces con sanguijuelas.",
+      "ai": "medieval barber surgeon shop with jars, a chair, candles and herbs hanging from the ceiling",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "SANGUIJUELAS"
+    },
+    {
+      "text": "¿Y quién te operaba? Muchas veces, el barbero. Te cortaba el pelo, te sacaba una muela y te hacía una sangría.",
+      "ai": "medieval barber surgeon shop with jars, a chair, candles and herbs hanging from the ceiling",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "pop": "EL BARBERO CIRUJANO"
+    },
+    {
+      "text": "Según la tradición, por eso el poste de los barberos es rojo y blanco: la sangre y las vendas.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "pop": "ROJO Y BLANCO"
+    },
+    {
+      "text": "Y si te dolía una muela, mucha gente creía que adentro había un gusano comiéndose el diente.",
+      "ai": "medieval barber surgeon shop with jars, a chair, candles and herbs hanging from the ceiling",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "sad"
+        }
+      ],
+      "pop": "EL GUSANO DE MUELAS"
+    },
+    {
+      "text": "Ahora, los mitos. Mito uno: que en la Edad Media nadie se bañaba.",
+      "ai": "medieval public bathhouse with big wooden tubs and steam, warm light, stone walls",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "icon": "?"
+        }
+      ],
+      "pop": "¿NO SE BAÑABAN?"
+    },
+    {
+      "text": "Falso. En las ciudades había baños públicos, con tinas de agua caliente. Eran un lugar para charlar, como un club.",
+      "ai": "medieval public bathhouse with big wooden tubs and steam, warm light, stone walls",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "BAÑOS PÚBLICOS"
+    },
+    {
+      "text": "Los que cerraron fueron más tarde, por miedo a las enfermedades. Y ahí sí, la higiene empeoró.",
+      "ai": "medieval public bathhouse with big wooden tubs and steam, warm light, stone walls",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "CERRARON DESPUÉS"
+    },
+    {
+      "text": "¡Ey! Si te está gustando, suscribite para no perderte ningún viaje de Palito. ¡Y dale like!",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Mito dos: que creían que la Tierra era plana. Los que estudiaban sabían perfectamente que era redonda.",
+      "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "smug",
+          "icon": "idea"
+        }
+      ],
+      "pop": "LA TIERRA ERA REDONDA"
+    },
+    {
+      "text": "Hasta los reyes aparecen en cuadros con una esfera en la mano: el orbe, que representa al mundo.",
+      "ai": "inside a medieval castle great hall with a long wooden table, banners and a big fireplace",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "happy",
+          "prop": "rock"
+        }
+      ],
+      "pop": "EL ORBE"
+    },
+    {
+      "text": "Mito tres: la quema de brujas. La gran caza de brujas no fue en la Edad Media, sino después, entre los años 1500 y 1700.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "shock"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "FUE DESPUÉS"
+    },
+    {
+      "text": "Y mito cuatro: que todos morían a los treinta. El promedio era bajo porque morían muchísimos bebés.",
+      "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "pop": "¿MORÍAN A LOS 30?"
+    },
+    {
+      "text": "Pero si sobrevivías la infancia, podías llegar tranquilamente a los cincuenta o sesenta.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "flex",
+          "face": "happy"
+        }
+      ],
+      "meter": 75,
+      "pop": "LLEGABAN A 60"
+    },
+    {
+      "text": "Ahora, un plan para escapar: irte a la ciudad. En muchas regiones había un dicho: el aire de la ciudad te hace libre.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.2,
+          "do": "run",
+          "face": "happy",
+          "to": 0.6
+        }
+      ],
+      "pop": "A LA CIUDAD"
+    },
+    {
+      "text": "En varias ciudades, si un siervo vivía ahí un año y un día sin que lo reclamaran, quedaba libre.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "meter": 80,
+      "pop": "UN AÑO Y UN DÍA"
+    },
+    {
+      "text": "Pero ojo: tu ropa decía quién eras. Los colores fuertes, como el rojo intenso o el violeta, eran carísimos.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "normal"
+        }
+      ],
+      "pop": "COLORES DE RICOS"
+    },
+    {
+      "text": "Y en muchos lugares había leyes que decían qué ropa podía usar cada clase social. Se llamaban leyes suntuarias.",
+      "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "angry"
+        }
+      ],
+      "pop": "LEYES DE ROPA"
+    },
+    {
+      "text": "Y a la noche había toque de queda: cerraban las puertas de la ciudad y había que tapar el fuego.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "sleep",
+          "face": "sleep"
+        }
+      ],
+      "time": "night",
+      "pop": "TOQUE DE QUEDA"
+    },
+    {
+      "text": "De ahí viene la palabra en inglés curfew: del francés 'cubrí el fuego'. Las casas eran de madera, y un incendio podía quemar todo.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock",
+          "icon": "idea"
+        }
+      ],
+      "time": "night",
+      "pop": "'CUBRÍ EL FUEGO'"
+    },
+    {
+      "text": "Lo bueno: había decenas de días de fiesta religiosa al año, además de los domingos. Y en esas fiestas no se trabajaba.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "DÍAS DE FIESTA"
+    },
+    {
+      "text": "Y en algunas fiestas el mundo se daba vuelta: elegían a un chico como obispo por un día, o a un rey de los locos.",
+      "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "jump",
+          "face": "happy"
+        }
+      ],
+      "pop": "REY DE LOS LOCOS"
+    },
+    {
+      "text": "Ahora imaginá que te ascienden y te vas a vivir al castillo. ¿Mejor? Más o menos.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.25,
+          "do": "walk",
+          "face": "happy",
+          "to": 0.55
+        }
+      ],
+      "pop": "AL CASTILLO"
+    },
+    {
+      "text": "Los castillos eran fríos y oscuros: las ventanas eran chiquitas y el vidrio era carísimo.",
+      "ai": "inside a medieval castle great hall with a long wooden table, banners and a big fireplace",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "time": "night",
+      "pop": "FRÍO Y OSCURO"
+    },
+    {
+      "text": "El baño era un agujero en la pared que caía directo al foso. Por eso nadie quería nadar en el foso.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "pop": "EL BAÑO DEL CASTILLO"
+    },
+    {
+      "text": "En los banquetes había platos locos, como pavos reales cocinados y vueltos a vestir con sus propias plumas.",
+      "ai": "inside a medieval castle great hall with a long wooden table, banners and a big fireplace",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "happy",
+          "prop": "meat"
+        }
+      ],
+      "pop": "PAVO REAL VESTIDO"
+    },
+    {
+      "text": "Y los caballeros? Mito: que necesitaban una grúa para subir al caballo por la armadura.",
+      "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.28,
+          "do": "think",
+          "face": "normal"
+        },
+        {
+          "id": "caballero",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#90A4AE",
+          "x": 0.68,
+          "do": "flex",
+          "face": "smug",
+          "facing": "left",
+          "prop": "spear"
+        }
+      ],
+      "pop": "¿UNA GRÚA?"
+    },
+    {
+      "text": "Una armadura completa pesaba unos veinte o veinticinco kilos, repartidos en todo el cuerpo. Podían correr, saltar y subir solos.",
+      "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.28,
+          "do": "point",
+          "face": "shock"
+        },
+        {
+          "id": "caballero",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#90A4AE",
+          "x": 0.66,
+          "do": "jump",
+          "face": "happy",
+          "facing": "left"
+        }
+      ],
+      "pop": "20-25 KILOS"
+    },
+    {
+      "text": "Lo de la grúa salió de una película de 1944. No de la historia.",
+      "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "ERA UNA PELÍCULA"
+    },
+    {
+      "text": "Cuidado con meterte en problemas. Porque la justicia medieval era... creativa.",
+      "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "pop": "JUSTICIA MEDIEVAL"
+    },
+    {
+      "text": "Existían las ordalías: te hacían agarrar un hierro caliente, y si la herida sanaba bien, eras inocente.",
+      "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "LA ORDALÍA"
+    },
+    {
+      "text": "La Iglesia le prohibió a los curas participar en eso en el año 1215. Y las ordalías se fueron apagando.",
+      "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "PROHIBIDAS EN 1215"
+    },
+    {
+      "text": "Pero lo más loco: también se juzgaba a animales. Con abogado y todo.",
+      "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "JUICIO A ANIMALES"
+    },
+    {
+      "text": "En 1386, en el pueblo francés de Falaise, una cerda fue condenada por atacar a un bebé.",
+      "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "FALAISE, 1386"
+    },
+    {
+      "text": "Según los registros, la vistieron con ropa de persona para la ejecución. Y hasta pagaron al verdugo por el trabajo.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "CON ROPA DE PERSONA"
+    },
+    {
+      "text": "¿Y para divertirte? Fiestas, ferias, torneos... y un deporte salvaje: el fútbol medieval.",
+      "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "prop": "ball"
+        }
+      ],
+      "pop": "FÚTBOL MEDIEVAL"
+    },
+    {
+      "text": "Jugaban pueblo contra pueblo, cientos de personas, y el arco podía estar a kilómetros.",
+      "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+      "scene": "plains",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.2,
+          "do": "run",
+          "face": "happy",
+          "to": 0.75
+        }
+      ],
+      "pop": "PUEBLO vs PUEBLO"
+    },
+    {
+      "text": "Casi no había reglas. Había huesos rotos, peleas, y a veces hasta muertos.",
+      "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "SIN REGLAS"
+    },
+    {
+      "text": "Fue tan caótico que en 1314 se prohibió en Londres en nombre del rey Eduardo segundo.",
+      "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "PROHIBIDO EN 1314"
+    },
+    {
+      "text": "Y otros reyes lo volvieron a prohibir, porque querían que la gente practicara tiro con arco en vez de patear una pelota.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.3,
+          "do": "hold",
+          "face": "sad",
+          "prop": "ball"
+        },
+        {
+          "id": "senor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#6A1B9A",
+          "x": 0.68,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "¡A PRACTICAR ARCO!"
+    },
+    {
+      "text": "No funcionó. Siglos después, de ese caos nació el fútbol que conocemos hoy.",
+      "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "prop": "ball"
+        }
+      ],
+      "pop": "NO FUNCIONÓ"
+    },
+    {
+      "text": "Y un dato para nerds: los monjes que copiaban libros dibujaban en los márgenes caballeros peleando contra caracoles gigantes.",
+      "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "happy",
+          "icon": "?"
+        }
+      ],
+      "pop": "CABALLEROS vs CARACOLES"
+    },
+    {
+      "text": "Hay cientos de dibujos así. Y hasta hoy los historiadores discuten qué significaban.",
+      "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "NADIE SABE POR QUÉ"
+    },
+    {
+      "text": "Y si atacaban el castillo, había asedios que podían durar meses. La idea era dejar a todos sin comida.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "meter": 50,
+      "pop": "EL ASEDIO"
+    },
+    {
+      "text": "Las máquinas más temidas eran las catapultas gigantes, los trebuchets. Tiraban piedras de más de cien kilos.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "TREBUCHET"
+    },
+    {
+      "text": "Y no solo piedras. Un cronista cuenta que en 1346, en la ciudad de Caffa, los atacantes lanzaron cuerpos de enfermos de peste por arriba de las murallas.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "time": "sunset",
+      "pop_color": "#FF3B30",
+      "pop": "CAFFA, 1346"
+    },
+    {
+      "text": "Muchos historiadores creen que desde ahí la peste viajó en barco hacia Europa. Y eso nos lleva a la peor parte.",
+      "ai": "medieval Mediterranean harbor with wooden sailing ships and stone buildings, sunset",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "time": "sunset",
+      "pop": "RUMBO A EUROPA"
+    },
+    {
+      "text": "Pero ahora viene la peor parte. Año 1347. Unos barcos llegan al puerto de Mesina, en Sicilia.",
+      "ai": "medieval Mediterranean harbor with wooden sailing ships and stone buildings, sunset",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "time": "sunset",
+      "meter": 60,
+      "pop": "MESINA, 1347"
+    },
+    {
+      "text": "Muchos de los marineros venían enfermos o muertos. Había llegado la peste negra.",
+      "ai": "medieval Mediterranean harbor with wooden sailing ships and stone buildings, sunset",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "time": "sunset",
+      "meter": 40,
+      "pop_color": "#FF3B30",
+      "pop": "LA PESTE NEGRA"
+    },
+    {
+      "text": "La causaba una bacteria. La llevaban las pulgas de las ratas, y probablemente también pasaba de persona a persona.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "pop": "PULGAS Y RATAS"
+    },
+    {
+      "text": "En unos cuatro años mató a entre un tercio y la mitad de toda la gente de Europa.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "meter": 20,
+      "pop_color": "#FF3B30",
+      "pop": "1 DE CADA 3"
+    },
+    {
+      "text": "Pueblos enteros quedaron vacíos. Y nadie entendía de dónde venía.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop": "PUEBLOS VACÍOS"
+    },
+    {
+      "text": "Desesperados, algunos grupos, los flagelantes, iban de pueblo en pueblo azotándose en público para pedir perdón.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "pop": "LOS FLAGELANTES"
+    },
+    {
+      "text": "Y otro mito: la canción infantil inglesa de la ronda, Ring around the Rosie, no habla de la peste. Esa teoría es un invento moderno.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "MITO"
+    },
+    {
+      "text": "Mito: el médico con la máscara de pico de pájaro. Esa máscara se inventó casi trescientos años después.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock",
+          "icon": "!"
+        }
+      ],
+      "pop": "LA MÁSCARA ES DE 1600"
+    },
+    {
+      "text": "Y lo inesperado: como faltaban trabajadores, los campesinos que sobrevivieron empezaron a pedir mejores pagos.",
+      "ai": "medieval farm fields with plowed rows of soil, a wooden fence and a stone castle on a distant hill, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "meter": 55,
+      "pop": "MEJORES PAGOS"
+    },
+    {
+      "text": "La peste fue un desastre. Pero también ayudó a que el sistema feudal empezara a derrumbarse.",
+      "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "ADIÓS FEUDALISMO"
+    },
+    {
+      "text": "Entonces, ¿sobrevivías? Si eras campesino y te agarraba la peste, era muy difícil.",
+      "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "meter": 30,
+      "pop": "¿SOBREVIVÍAS?"
+    },
+    {
+      "text": "Pero si pasabas la infancia, evitabas al juez y a la peste, y no jugabas al fútbol medieval... capaz llegabas a viejo.",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "happy"
+        }
+      ],
+      "meter": 60,
+      "pop": "TENÍAS CHANCES"
+    },
+    {
+      "text": "¿Y vos? ¿Campesino, caballero o monje dibujando caracoles? Dejalo en los comentarios.",
+      "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "?"
+        }
+      ]
+    },
+    {
+      "text": "¡Dale like, compartilo con tu amigo más medieval, y suscribite: el próximo viaje es todavía más loco!",
+      "ai": "medieval European peasant village with thatched roof houses, muddy road and fields, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Los mitos de la Edad Media que todos creen",
+      "hook": "TODO LO QUE CREÉS ES FALSO",
+      "description": "Baños, Tierra plana, brujas y la máscara de pico: lo que de verdad pasaba.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Mito uno de la Edad Media: que nadie se bañaba.",
+          "ai": "medieval public bathhouse with big wooden tubs and steam, warm light, stone walls",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "icon": "?"
+            }
+          ],
+          "pop": "¿NO SE BAÑABAN?"
+        },
+        {
+          "text": "Falso. En las ciudades había baños públicos, con tinas de agua caliente. Eran un lugar para charlar, como un club.",
+          "ai": "medieval public bathhouse with big wooden tubs and steam, warm light, stone walls",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "BAÑOS PÚBLICOS"
+        },
+        {
+          "text": "Mito dos: que creían que la Tierra era plana. Los que estudiaban sabían perfectamente que era redonda.",
+          "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "icon": "idea"
+            }
+          ],
+          "pop": "LA TIERRA ERA REDONDA"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "medieval monastery library with wooden desks, candles and old illuminated books",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Mito tres: la quema de brujas. La gran caza de brujas no fue en la Edad Media, sino después, entre los años 1500 y 1700.",
+          "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "shock"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "FUE DESPUÉS"
+        },
+        {
+          "text": "Mito: el médico con la máscara de pico de pájaro. Esa máscara se inventó casi trescientos años después.",
+          "ai": "empty medieval town street at dusk, closed wooden doors, foggy and gloomy atmosphere",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "icon": "!"
+            }
+          ],
+          "pop": "LA MÁSCARA ES DE 1600"
+        },
+        {
+          "text": "Y los caballeros? Mito: que necesitaban una grúa para subir al caballo por la armadura.",
+          "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.28,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "caballero",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#90A4AE",
+              "x": 0.68,
+              "do": "flex",
+              "face": "smug",
+              "facing": "left",
+              "prop": "spear"
+            }
+          ],
+          "pop": "¿UNA GRÚA?"
+        },
+        {
+          "text": "Una armadura completa pesaba unos veinte o veinticinco kilos, repartidos en todo el cuerpo. Podían correr, saltar y subir solos.",
+          "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.28,
+              "do": "point",
+              "face": "shock"
+            },
+            {
+              "id": "caballero",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#90A4AE",
+              "x": 0.66,
+              "do": "jump",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "20-25 KILOS"
+        },
+        {
+          "text": "Lo de la grúa salió de una película de 1944. No de la historia.",
+          "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "ERA UNA PELÍCULA"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "medieval jousting tournament field with colorful tents, flags and wooden stands, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "En la Edad Media juzgaban a los animales",
+      "hook": "UN CERDO EN EL TRIBUNAL",
+      "description": "Ordalías, hierro caliente y una cerda juzgada en Falaise en 1386. Todo real.",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "En la Edad Media juzgaban a los animales. Con abogado y todo.",
+          "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "JUICIO A ANIMALES"
+        },
+        {
+          "text": "En 1386, en el pueblo francés de Falaise, una cerda fue condenada por atacar a un bebé.",
+          "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "pop": "FALAISE, 1386"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Según los registros, la vistieron con ropa de persona para la ejecución. Y hasta pagaron al verdugo por el trabajo.",
+          "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop": "CON ROPA DE PERSONA"
+        },
+        {
+          "text": "Existían las ordalías: te hacían agarrar un hierro caliente, y si la herida sanaba bien, eras inocente.",
+          "ai": "medieval courtroom with a wooden judge bench, stone walls and tall windows",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "LA ORDALÍA"
+        },
+        {
+          "text": "La Iglesia le prohibió a los curas participar en eso en el año 1215. Y las ordalías se fueron apagando.",
+          "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "PROHIBIDAS EN 1215"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "small medieval stone church with a bell tower in a village square, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "El fútbol que prohibió el rey de Inglaterra",
+      "hook": "EL REY PROHIBIÓ EL FÚTBOL",
+      "description": "Pueblo contra pueblo, sin reglas y con arcos a kilómetros: el fútbol medieval.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "En la Edad Media el fútbol era tan violento que el rey lo prohibió.",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "prop": "ball"
+            }
+          ],
+          "pop": "FÚTBOL MEDIEVAL"
+        },
+        {
+          "text": "Jugaban pueblo contra pueblo, cientos de personas, y el arco podía estar a kilómetros.",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "zoom_out",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.2,
+              "do": "run",
+              "face": "happy",
+              "to": 0.75
+            }
+          ],
+          "pop": "PUEBLO vs PUEBLO"
+        },
+        {
+          "text": "Casi no había reglas. Había huesos rotos, peleas, y a veces hasta muertos.",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "SIN REGLAS"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Fue tan caótico que en 1314 se prohibió en Londres en nombre del rey Eduardo segundo.",
+          "ai": "crowded medieval town street with timber framed houses and market stalls, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "PROHIBIDO EN 1314"
+        },
+        {
+          "text": "Y otros reyes lo volvieron a prohibir, porque querían que la gente practicara tiro con arco en vez de patear una pelota.",
+          "ai": "big medieval stone castle with towers and flags on a green hill, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.3,
+              "do": "hold",
+              "face": "sad",
+              "prop": "ball"
+            },
+            {
+              "id": "senor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#6A1B9A",
+              "x": 0.68,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "¡A PRACTICAR ARCO!"
+        },
+        {
+          "text": "No funcionó. Siglos después, de ese caos nació el fútbol que conocemos hoy.",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "prop": "ball"
+            }
+          ],
+          "pop": "NO FUNCIONÓ"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "huge muddy medieval field between two villages, crowd in the distance, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
