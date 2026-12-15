@@ -173,8 +173,9 @@ def process(path: Path, do_upload: bool) -> bool:
             if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e):
                 save_partial()
                 _pause_channel(ch["id"])
-                log("   ⏸ YouTube cortó la cuota del día: queda en la cola y se retoma solo después de las "
-                    "08:00 UTC (lo ya subido no se repite)")
+                why = "límite de subidas del canal" if "uploadLimitExceeded" in str(e) else "cuota de la API"
+                log(f"   ⏸ YouTube cortó la subida ({why}): queda en la cola y se retoma solo después de las "
+                    f"08:00 UTC (lo ya subido no se repite) — {str(e)[:200]}")
                 shutil.rmtree(work, ignore_errors=True)
                 return True
             raise
