@@ -715,7 +715,8 @@
         "colosseum rome",
         "colosseum"
       ],
-      "pop": "¡BATALLAS NAVALES!"
+      "pop": "¡BATALLAS NAVALES!",
+      "ai": "the Roman Colosseum arena flooded with water for a naval battle, small Roman ships, crowd in the stands"
     },
     {
       "text": "Pero vos no viniste a mirar. Te anotaron en una escuela de gladiadores: el Ludus Magnus.",
@@ -761,7 +762,8 @@
         "colosseum underground",
         "colosseum hypogeum",
         "ancient tunnel"
-      ]
+      ],
+      "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
     },
     {
       "text": "La mayoría de los gladiadores eran esclavos o prisioneros. Pero algunos eran voluntarios que firmaban por plata y fama.",
@@ -1036,7 +1038,8 @@
         "colosseum underground",
         "colosseum hypogeum",
         "ancient tunnel"
-      ]
+      ],
+      "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
     },
     {
       "text": "Ahí abajo había jaulas, decenas de montacargas movidos a mano con poleas, y cientos de trabajadores.",
@@ -1057,7 +1060,8 @@
         "colosseum underground",
         "colosseum hypogeum",
         "ancient tunnel"
-      ]
+      ],
+      "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
     },
     {
       "text": "Era como el detrás de escena de un show: decorados, animales y gladiadores esperando su turno a oscuras.",
@@ -1085,7 +1089,8 @@
         "colosseum underground",
         "colosseum hypogeum",
         "ancient tunnel"
-      ]
+      ],
+      "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
     },
     {
       "text": "Ahora elegí tu tipo de gladiador. Había más de diez estilos distintos.",
@@ -1267,7 +1272,8 @@
         "colosseum underground",
         "colosseum hypogeum",
         "ancient tunnel"
-      ]
+      ],
+      "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
     },
     {
       "text": "Por esos mismos montacargas aparecían de golpe los animales, por trampas en el piso.",
@@ -2205,7 +2211,8 @@
             "colosseum underground",
             "colosseum hypogeum",
             "ancient tunnel"
-          ]
+          ],
+          "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
         },
         {
           "text": "Cincuenta mil personas gritan. Y en la pelea hay árbitro: sí, los gladiadores tenían árbitro.",
@@ -2671,7 +2678,8 @@
             "colosseum underground",
             "colosseum hypogeum",
             "ancient tunnel"
-          ]
+          ],
+          "ai": "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches"
         },
         {
           "text": "Por esos mismos montacargas aparecían de golpe los animales, por trampas en el piso.",
@@ -2768,10 +2776,5 @@
         }
       ]
     }
-  ],
-  "result_partial": {
-    "short_ids": [],
-    "rendered_at": "2026-12-15T14:49:07Z",
-    "duration": 507.1187291666665
-  }
+  ]
 }

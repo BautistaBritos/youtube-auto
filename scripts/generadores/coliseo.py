@@ -28,6 +28,9 @@ def S(es, en, scene="arena", pop=None, do="stand", face="normal", x=0.45, **k):
         d["bg"] = ROME
     if d.get("bg") is None and scene == "cave":
         d["bg"] = UNDER
+        d.setdefault("ai", "underground stone tunnels beneath the Roman Colosseum with wooden lifts, animal cages and torches")
+    if scene == "sea":
+        d.setdefault("ai", "the Roman Colosseum arena flooded with water for a naval battle, small Roman ships, crowd in the stands")
     return (es, en, d)
 
 
