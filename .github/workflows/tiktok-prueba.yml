@@ -1,0 +1,50 @@
+name: "TikTok: publicación de prueba"
+
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        description: "Canal (cuenta de TikTok conectada)"
+        required: true
+        type: choice
+        options: [futbol-es, stickman-es, misterios-es]
+      video:
+        description: "Ruta del video en el repo"
+        required: true
+        default: previews/stickman/futbol-es-2026-12-15-pickles-short_1.mp4
+      texto:
+        description: "Texto del post"
+        required: true
+        default: "El perro que encontró la Copa del Mundo #futbol #mundial #curiosidades"
+
+permissions:
+  contents: write
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml cryptography
+      - name: Publicar (privado mientras la app no esté aprobada)
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_PRIVACY: SELF_ONLY
+          CANAL: ${{ inputs.canal }}
+          VIDEO: ${{ inputs.video }}
+          TEXTO: ${{ inputs.texto }}
+        run: python -m yt.tiktok publicar "$CANAL" "$VIDEO" "$TEXTO" | tee -a $GITHUB_STEP_SUMMARY
+      - name: Guardar token renovado (cifrado)
+        if: always()
+        run: |
+          git config user.name "render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tiktok/
+          git diff --cached --quiet && exit 0
+          git commit -q -m "TikTok: token renovado"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
