@@ -428,7 +428,7 @@ for li, lang in enumerate(("es", "en")):
     m = META[lang]
     segs = build(LONG, li)
     d = {"id": m["id"], "channel": m["channel"], "engine": "stickman", "title": m["title"], "hook": m["hook"],
-         "thumbnail_text": m["thumbnail_text"], "music": "volatile-reaction", "voice_rate": "+6%",
+         "thumbnail_text": m["thumbnail_text"], "music": "volatile-reaction", "voice_rate": "+6%" if lang == "es" else "+0%",
          "stick_thumb": {"scene": "arena", "text": m["thumb_text"], "actors": [
              {"type": "lion", "x": 0.95, "do": "roar", "facing": "left", "size": 1.1},
              {"type": "stickman", "outfit": "tunic", "cloth": "#8E2B2B", "x": 0.6, "do": "scared", "face": "shock", "prop": "spear"}]},
