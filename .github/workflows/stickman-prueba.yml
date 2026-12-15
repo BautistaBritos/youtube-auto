@@ -30,6 +30,7 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
+          shopt -s nullglob
           mkdir -p previews/stickman
           for f in ${{ inputs.scripts }}; do
             cp "$f" /tmp/guion.json
@@ -38,7 +39,7 @@ jobs:
             id=$(python -c "import json;print(json.load(open('$f'))['id'])")
             for v in out/$ch/$id/short_*.mp4; do cp "$v" "previews/stickman/$ch-$id-$(basename $v)"; done
             # video largo: copia liviana (360p) para revisarlo, y las miniaturas
-            for v in $(ls out/$ch/$id/*.mp4 | grep -v short_); do
+            for v in out/$ch/$id/*.mp4; do [[ "$v" == *short_* ]] && continue
               ffmpeg -v error -y -i "$v" -vf scale=-2:360 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 64k "previews/stickman/$ch-$id-largo-360p.mp4"
             done
             for j in out/$ch/$id/*.jpg; do [ -f "$j" ] && cp "$j" "previews/stickman/$ch-$id-$(basename $j)"; done
