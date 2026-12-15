@@ -37,8 +37,10 @@ SCENES = {
     "volcano": dict(sky="lava", ground="#584638", dirt="#3A2B23", far="eruption", mid="deadtrees", fg="rocks"),
     "ice": dict(sky="ice", ground="#F1F8FF", dirt="#C9DEEF", far="icepeaks", mid="pines", fg="snowdrift"),
     "roman": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="volcano", mid="bushes", fg="grass"),
+    "rome": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="mountains", mid="bushes", fg="grass"),
     "ashfall": dict(sky="storm", ground="#8C8478", dirt="#5E574E", far="eruption", mid="deadtrees", fg="rocks"),
     "coast": dict(sky="day", ground="#D8C38E", dirt="#A88B5A", far="mountains", mid="palms", fg="grass", water=True),
+    "arena": dict(sky="day", ground="#E2C48C", dirt="#C49A5C", far="arena", mid=None, fg=None),
     "deck": dict(sky="night", ground="#B07A48", dirt="#7A4F2C", far="sea", mid=None, fg=None, deck=True, keep=True),
     "iceberg": dict(sky="night", ground="#B07A48", dirt="#7A4F2C", far="sea", mid=None, fg=None, deck=True, keep=True,
                     iceberg=True),
@@ -192,6 +194,26 @@ class Scene:
                     by = vy - 380 - math.sin(u * math.pi) * 430
                     pen.soft(bx, by, 40, 40, (1, 0.6, 0.1), 0.6)
                     pen.circle(bx, by, 13, hexrgb("#FFB300"), lw=3)
+        elif kind == "arena":  # gradas del Coliseo: tres pisos de arcos y público
+            stone = self._hazy("#D9B98A", 0.15)
+            top, bot = GY - 640, GY - 40
+            pen.shape([(-400, bot), (-400, top + 40), (W / 2, top), (W + 400, top + 40), (W + 400, bot)], stone, lw=6,
+                      smooth=True, sh=0.2)
+            rows = 3
+            for r in range(rows):
+                y0 = top + 60 + r * 170
+                pen.line([(-400, y0 - 14), (W + 400, y0 - 14)], lw=5, color=shade(stone, -0.3), alpha=0.8)
+                for x in range(-380 + (r % 2) * 50, W + 400, 100):
+                    ax, ah = x, 110
+                    pen.shape([(ax - 32, y0 + ah), (ax - 32, y0 + 30), (ax, y0 + 4), (ax + 32, y0 + 30),
+                               (ax + 32, y0 + ah)], shade(stone, -0.45), lw=0, smooth=True)
+            rnd = random.Random(5)  # público en la parte de arriba
+            cols = [hexrgb(c) for c in ("#E53935", "#FDD835", "#1E88E5", "#FFFFFF", "#8E24AA", "#43A047")]
+            for k in range(140):
+                x = rnd.uniform(-380, W + 380)
+                y = top + 10 + rnd.uniform(-20, 40) + math.sin(t * 6 + k) * 3 * (k % 3 == 0)
+                pen.dot(x, y - 18, 9, INK)
+                pen.dot(x, y, 11, cols[k % len(cols)])
         elif kind == "sea":
             c = pen.c
             hy = GY - 280
@@ -394,7 +416,7 @@ class Scene:
             pen.line([(x - 10, y), (x - 15 + sw, y - 24)], lw=4, color=col)
             pen.line([(x, y), (x + 1 + sw, y - 32)], lw=4, color=col)
             pen.line([(x + 10, y), (x + 16 + sw, y - 22)], lw=4, color=col)
-        if self.cfg["sky"] in ("day", "dawn"):
+        if self.cfg["sky"] in ("day", "dawn") and self.cfg.get("far") != "arena":
             for x, y, col in self.flowers:
                 if self.cfg.get("water") and y > GY + 110:
                     continue

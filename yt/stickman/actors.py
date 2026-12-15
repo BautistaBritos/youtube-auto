@@ -643,6 +643,8 @@ class Mammoth:
 
 
 class SaberCat:
+    stripes, fangs, mane = True, True, None
+
     def __init__(self, color="#E0A84A"):
         self.col = hexrgb(color)
 
@@ -669,19 +671,32 @@ class SaberCat:
         pen.taper(_wave(6, -150, -200 + oy, -150, -110, t, 26, speed=3), 30, 12, col, lw=6, sh=0.2)
         pen.shape([P(-172, -190), P(-120, -252 - br), P(60, -262 - br), P(140, -222), P(130, -140), P(-150, -140)],
                   col, sh=0.25)
-        for k in range(4):
+        for k in range(4 if self.stripes else 0):
             x0 = -110 + k * 55
             pen.shape([P(x0, -252 - br), P(x0 + 14, -200), P(x0 + 26, -255 - br)], dark, lw=0, smooth=False)
+        if self.mane:  # mechón de la cola
+            tx, ty = P(-196, -96)
+            pen.ellipse(tx, ty, 16, 22, hexrgb(self.mane), lw=4)
         self._leg(pen, P(-80, -160), phase, walking, col)
         self._leg(pen, P(110, -160), phase + math.pi, walking, col)
         hx, hy = P(170, -250 + math.sin(t * 1.7) * 4)
+        if self.mane:  # melena del león
+            mc = hexrgb(self.mane)
+            pts = []
+            for k in range(22):
+                a = k / 22 * math.tau
+                r = 112 if k % 2 else 88
+                r += math.sin(t * 3 + k) * 4
+                pts.append((hx - 14 + math.cos(a) * r, hy + 6 + math.sin(a) * r * 0.95))
+            pen.shape(pts, mc, lw=5, smooth=True, sh=0.25)
         pen.ellipse(hx, hy, 70, 58, col, sh=0.2)
         pen.shape([(hx - 40, hy - 40), (hx - 30, hy - 80), (hx - 5, hy - 48)], col, lw=5, smooth=False)
         open_ = jaw * 26
         pen.shape([(hx + 10, hy + 20), (hx + 80, hy + 14), (hx + 70, hy + 34 + open_), (hx + 20, hy + 40 + open_)],
                   hexrgb("#8E1B2E") if jaw > 0.05 else col, lw=5, smooth=False)
+        fl = 70 if self.fangs else 30 + open_ * 0.3
         for dx in (38, 60):
-            pen.shape([(hx + dx - 6, hy + 16), (hx + dx + 2, hy + 70), (hx + dx + 8, hy + 16)], WHITE, lw=4,
+            pen.shape([(hx + dx - 6, hy + 16), (hx + dx + 2, hy + fl), (hx + dx + 8, hy + 16)], WHITE, lw=4,
                       smooth=False)
         blink = ((t + blink_seed) % 3.3) < 0.12
         if blink:
@@ -695,5 +710,12 @@ class SaberCat:
             pen.line([(hx + 60, hy + 8), (hx + 96, hy + 4 + k * 10)], lw=2.5, color=dark)
 
 
-ANIMALS = {"trex": TRex, "longneck": LongNeck, "ptero": Ptero, "mammoth": Mammoth, "sabercat": SaberCat}
-SHADOW_W = {"stickman": 70, "trex": 300, "longneck": 340, "mammoth": 300, "sabercat": 220, "ptero": 0}
+class Lion(SaberCat):
+    stripes, fangs, mane = False, False, "#A0522D"
+
+    def __init__(self, color="#E2B355"):
+        super().__init__(color)
+
+
+ANIMALS = {"trex": TRex, "longneck": LongNeck, "ptero": Ptero, "mammoth": Mammoth, "sabercat": SaberCat, "lion": Lion}
+SHADOW_W = {"stickman": 70, "trex": 300, "longneck": 340, "mammoth": 300, "sabercat": 220, "lion": 220, "ptero": 0}

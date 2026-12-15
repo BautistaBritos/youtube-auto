@@ -28,8 +28,8 @@ MUSIC_TITLES = {
     "volatile-reaction": "Volatile Reaction", "meatball-parade": "Meatball Parade",
 }
 CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
-DEFAULT_SCALE = {"stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "ptero": 0.8}
-HEIGHT = {"stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "ptero": 120}
+DEFAULT_SCALE = {"stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "lion": 0.85, "ptero": 0.8}
+HEIGHT = {"stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "lion": 340, "ptero": 120}
 FADE = 0.16  # fundido entre bloques (corto: más ritmo)
 SKY_TOP = [150]  # altura mínima de vuelo (en apaisado se baja para que se vea)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
@@ -173,7 +173,7 @@ class ActorTrack:
             elif self.do == "idle" and self.type == "trex":
                 jaw = 0.12 + 0.1 * math.sin(t * 1.7)
             kw = dict(phase=phase, walking=moving)
-            if self.type in ("trex", "sabercat"):
+            if self.type in ("trex", "sabercat", "lion"):
                 kw["jaw"] = jaw
             if self.type == "trex":
                 kw["head_up"] = head_up
@@ -297,7 +297,7 @@ class ActorTrack:
 
 
 # ============================================================================ cámara
-def camera(seg, u, tl, D, focus):
+def camera(seg, u, tl, D, focus, zmax=None):
     kind = seg.get("cam", "punch")
     z, cx, cy = 1.0, W / 2, H / 2
     fx, fy = focus if focus else (W / 2, GY - 250)
@@ -322,6 +322,8 @@ def camera(seg, u, tl, D, focus):
     if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'corte' a mitad del bloque: reencuadre más cerca
         m = D * 0.52
         z *= 1 + 0.13 * ease_out(clamp((tl - m) / 0.12))
+    if zmax:
+        z = min(z, zmax)
     k = clamp((z - 1) * 2.2)
     if kind not in ("pan_left", "pan_right"):
         cx = lerp(W / 2, fx, k)
@@ -564,7 +566,14 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             for tr in tracks[i]:
                 if (fid and tr.id == fid) or (not fid and tr.type == "stickman" and focus is None):
                     focus = (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
-            cam = camera(seg, u, tl, D, focus)
+            zmax = None
+            xs = [tr.x_at(tl) for tr in tracks[i]]
+            if not fid and focus and len(xs) > 1 and max(xs) - min(xs) > W * 0.3:
+                # varios personajes separados: encuadrar a todos, no sólo a Palito
+                span = max(xs) - min(xs)
+                focus = ((max(xs) + min(xs)) / 2, focus[1])
+                zmax = max(1.0, W / (span + 420))
+            cam = camera(seg, u, tl, D, focus, zmax)
             fxs = [f if isinstance(f, str) else f.get("k") for f in seg.get("fx", [])]
             amp = 0.0
             if "shake" in fxs:

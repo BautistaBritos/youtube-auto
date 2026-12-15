@@ -1,0 +1,2772 @@
+{
+  "id": "2026-12-16-coliseo",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías como Gladiador en el Coliseo?",
+  "hook": "¿SOBREVIVIRÍAS COMO GLADIADOR?",
+  "thumbnail_text": "¿SOBREVIVÍAS?",
+  "music": "volatile-reaction",
+  "voice_rate": "+6%",
+  "stick_thumb": {
+    "scene": "arena",
+    "text": [
+      "¿SOBRE-",
+      "VIVÍAS?"
+    ],
+    "actors": [
+      {
+        "type": "lion",
+        "x": 0.95,
+        "do": "roar",
+        "facing": "left",
+        "size": 1.1
+      },
+      {
+        "type": "stickman",
+        "outfit": "tunic",
+        "cloth": "#8E2B2B",
+        "x": 0.6,
+        "do": "scared",
+        "face": "shock",
+        "prop": "spear"
+      }
+    ]
+  },
+  "description": "Palito viaja a la inauguración del Coliseo en el año 80 y termina en una escuela de gladiadores: la dieta de cebada, el árbitro, los ascensores bajo la arena, el mito del pulgar y cómo te perdonaba el público. Todo con datos reales.\n\n¿Qué gladiador hubieras sido? Comentalo.",
+  "hashtags": [
+    "#stickman",
+    "#coliseo",
+    "#gladiador",
+    "#roma",
+    "#historia",
+    "#curiosidades",
+    "#imperioromano",
+    "#datoscuriosos",
+    "#animacion",
+    "#sobrevivir",
+    "#historiaantigua",
+    "#antiguaroma",
+    "#mitos",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "coliseo",
+    "gladiador",
+    "gladiadores",
+    "coliseo romano",
+    "antigua roma",
+    "imperio romano",
+    "sobrevivirías",
+    "cómo sobrevivir",
+    "ludus magnus",
+    "reciario",
+    "secutor",
+    "pulgar abajo",
+    "cómodo",
+    "tito",
+    "hipogeo",
+    "velario",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "stickman vs la historia",
+    "animación",
+    "historia antigua",
+    "mitos de roma",
+    "máquina del tiempo",
+    "qué pasaría si"
+  ],
+  "segments": [
+    {
+      "text": "Una máquina del tiempo te deja en Roma, en el año ochenta. Están inaugurando el Coliseo.",
+      "scene": "rome",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "jump",
+          "face": "happy",
+          "cloth": "#C9A46A",
+          "hops": 1
+        }
+      ],
+      "clock": "08:00",
+      "meter": 100,
+      "fx": [
+        "flash"
+      ],
+      "pop": "¿SOBREVIVIRÍAS COMO GLADIADOR?",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "El emperador Tito organiza cien días de juegos para celebrarlo.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "100 DÍAS DE JUEGOS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Dato uno: el Coliseo se construyó donde antes estaba el lago privado de Nerón, en el jardín de su palacio.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "EL LAGO DE NERÓN",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Al lado había una estatua gigante de Nerón, el Coloso. Y de ahí viene, probablemente, el nombre Coliseo.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "pop": "EL COLOSO",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y se pagó, en buena parte, con el botín que Roma trajo de su guerra en Judea.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "PAGADO CON UN BOTÍN",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Pero su nombre real era Anfiteatro Flavio, por la familia del emperador.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "smug"
+        }
+      ],
+      "pop": "ANFITEATRO FLAVIO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Medía casi cincuenta metros de alto: como un edificio de quince pisos, hecho con piedra, ladrillo y hormigón romano.",
+      "scene": "arena",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "jump",
+          "face": "shock",
+          "hops": 1
+        }
+      ],
+      "pop": "15 PISOS",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Entraban unas cincuenta mil personas. Y la entrada era gratis: la pagaba el emperador.",
+      "scene": "arena",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "50.000 PERSONAS",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Tu entrada tenía número de puerta, de sector y de fila. Había ochenta entradas numeradas.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "pop": "80 ENTRADAS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y si había mucho sol, marineros de la flota desplegaban un toldo gigante sobre el público: el velario.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "TECHO RETRÁCTIL",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Lo construyeron en unos diez años, con miles de trabajadores y prisioneros de guerra.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "10 AÑOS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Ahora, ¿dónde te sentás? Eso dependía de quién eras.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "icon": "?"
+        }
+      ],
+      "pop": "¿DÓNDE TE SENTÁS?",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Abajo, cerca de la arena, los senadores, con sus nombres grabados en los asientos.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "pop": "SENADORES ADELANTE",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y arriba de todo, lejísimos y parados, los más pobres, los esclavos y las mujeres.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "LOS POBRES, ARRIBA",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "A veces el emperador hacía tirar regalos al público: comida, monedas o fichas para premios.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "¡REGALOS AL PÚBLICO!",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y la gente apostaba plata a qué gladiador iba a ganar. Las apuestas ya existían hace dos mil años.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "APUESTAS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "¿Y para comer? En las cloacas del Coliseo encontraron restos de lo que comía el público.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "?"
+        }
+      ],
+      "pop": "¿QUÉ COMÍA EL PÚBLICO?",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Aceitunas, higos, duraznos, uvas, nueces y huesos de pollo y de cerdo. Básicamente, comida de cancha.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "eat",
+          "face": "eat",
+          "prop": "berries"
+        }
+      ],
+      "pop": "COMIDA DE CANCHA",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y había fuentes de agua y baños repartidos por todo el edificio.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "¡TENÍA BAÑOS!",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Un día de juegos tenía programa. A la mañana: cacerías de animales.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.25,
+          "do": "scared",
+          "face": "shock"
+        },
+        {
+          "id": "leo",
+          "type": "lion",
+          "x": 0.72,
+          "do": "roar",
+          "facing": "left"
+        }
+      ],
+      "clock": "09:00",
+      "pop": "MAÑANA: ANIMALES",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Traían leones, leopardos, osos, elefantes y hasta hipopótamos y cocodrilos.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.25,
+          "do": "point",
+          "face": "shock"
+        },
+        {
+          "id": "leo",
+          "x": 0.72,
+          "do": "idle",
+          "facing": "left"
+        }
+      ],
+      "pop": "¡HIPOPÓTAMOS!",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Solo en los juegos de inauguración murieron unos nueve mil animales.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "9.000 ANIMALES",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Los que peleaban contra animales no eran gladiadores: eran los venatores, cazadores entrenados.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.28,
+          "do": "hold",
+          "face": "angry",
+          "prop": "spear"
+        },
+        {
+          "id": "leo",
+          "type": "lion",
+          "x": 0.75,
+          "do": "idle",
+          "facing": "left"
+        }
+      ],
+      "pk": {
+        "prop": "spear"
+      },
+      "pop": "VENATORES",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Los animales venían de todo el Imperio: leones del norte de África, osos de Europa, tigres de Asia.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "DE TODO EL IMPERIO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Capturaron tantos que algunos animales desaparecieron de ciertas regiones del norte de África.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "ANIMALES EXTINTOS",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y a veces el público se ponía del lado de los animales: con unos elefantes, en otra arena, la gente lloró y pidió que pararan.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop": "EL PÚBLICO LLORÓ",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Dato extra: el piso de madera estaba cubierto de arena para absorber la sangre. En latín, arena se decía 'harena'. De ahí viene la palabra.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "pop": "ARENA = 'HARENA'",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Al mediodía, ejecuciones. Y a la tarde, lo que todos esperaban: los gladiadores.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "angry",
+          "prop": "spear"
+        }
+      ],
+      "clock": "14:00",
+      "pop": "TARDE: GLADIADORES",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Según los cronistas, al principio hasta inundaban la arena para hacer batallas navales.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ],
+      "pop": "¡BATALLAS NAVALES!"
+    },
+    {
+      "text": "Pero vos no viniste a mirar. Te anotaron en una escuela de gladiadores: el Ludus Magnus.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock",
+          "cloth": "#8E2B2B"
+        }
+      ],
+      "clock": "10:00",
+      "meter": 80,
+      "pop": "LUDUS MAGNUS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Estaba pegada al Coliseo, y un túnel la conectaba directo con la arena.",
+      "scene": "cave",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.7,
+          "do": "walk",
+          "face": "scared",
+          "to": 0.3
+        }
+      ],
+      "pop": "TÚNEL A LA ARENA",
+      "bg": [
+        "colosseum underground",
+        "colosseum hypogeum",
+        "ancient tunnel"
+      ]
+    },
+    {
+      "text": "La mayoría de los gladiadores eran esclavos o prisioneros. Pero algunos eran voluntarios que firmaban por plata y fama.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "ALGUNOS ERAN VOLUNTARIOS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Te entrenan con una espada de madera. Y te dan de comer... cebada y porotos.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "hold",
+          "face": "sad",
+          "prop": "stick"
+        }
+      ],
+      "pop": "CEBADA Y POROTOS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "¡Ey! Si te está gustando, suscribite para no perderte ningún viaje de Palito. ¡Y dale like!",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true,
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Los análisis de huesos de gladiadores muestran que comían casi solo plantas. Les decían 'los hombres de cebada'.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "eat",
+          "face": "eat",
+          "prop": "berries"
+        }
+      ],
+      "pop": "'HOMBRES DE CEBADA'",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "¿Por qué? Un poco de grasa protegía los órganos de los cortes. Ser flaco no convenía.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "pop": "LA GRASA PROTEGÍA",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y para los huesos tomaban una bebida asquerosa: ceniza de plantas mezclada con agua.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "BEBIDA DE CENIZA",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Antes de pelear, los gladiadores hacían un juramento: aceptaban ser quemados, encadenados, golpeados o morir por la espada.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "pop": "EL JURAMENTO",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Pero también tenían médicos. Galeno, uno de los médicos más famosos de la historia, empezó curando gladiadores.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy"
+        }
+      ],
+      "pop": "MÉDICO DE GLADIADORES",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "En Éfeso encontraron un cementerio de gladiadores: muchos huesos tenían heridas curadas. Los cuidaban bien.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "shock"
+        }
+      ],
+      "pop": "HERIDAS CURADAS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y no todos eran hombres: también hubo gladiadoras, hasta que un emperador las prohibió alrededor del año doscientos.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "¡GLADIADORAS!",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "El más famoso de todos, Espartaco, escapó de una escuela de gladiadores y armó un ejército de miles de esclavos.",
+      "scene": "rome",
+      "cam": "pan_left",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.7,
+          "do": "flee",
+          "face": "angry",
+          "to": 0.2
+        }
+      ],
+      "pop": "ESPARTACO",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Pero eso fue antes del Coliseo, y terminó mal: Roma lo derrotó.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Unos años después, el emperador Domiciano le agregó el hipogeo: dos pisos de túneles debajo de la arena.",
+      "scene": "cave",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.25,
+          "do": "walk",
+          "face": "shock",
+          "to": 0.6
+        }
+      ],
+      "pop": "EL HIPOGEO",
+      "bg": [
+        "colosseum underground",
+        "colosseum hypogeum",
+        "ancient tunnel"
+      ]
+    },
+    {
+      "text": "Ahí abajo había jaulas, decenas de montacargas movidos a mano con poleas, y cientos de trabajadores.",
+      "scene": "cave",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "dig",
+          "face": "normal"
+        }
+      ],
+      "pop": "POLEAS Y JAULAS",
+      "bg": [
+        "colosseum underground",
+        "colosseum hypogeum",
+        "ancient tunnel"
+      ]
+    },
+    {
+      "text": "Era como el detrás de escena de un show: decorados, animales y gladiadores esperando su turno a oscuras.",
+      "scene": "cave",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "scared",
+          "face": "scared"
+        },
+        {
+          "id": "leo",
+          "type": "lion",
+          "x": 0.75,
+          "do": "roar",
+          "facing": "left"
+        }
+      ],
+      "pop": "EL BACKSTAGE",
+      "bg": [
+        "colosseum underground",
+        "colosseum hypogeum",
+        "ancient tunnel"
+      ]
+    },
+    {
+      "text": "Ahora elegí tu tipo de gladiador. Había más de diez estilos distintos.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "?"
+        }
+      ],
+      "meter": 80,
+      "pop": "+10 ESTILOS",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "El reciario peleaba casi sin armadura: solo con una red y un tridente.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "hold",
+          "face": "smug",
+          "prop": "spear"
+        }
+      ],
+      "pop": "RECIARIO: RED Y TRIDENTE",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y su rival típico era el secutor, con un casco liso y redondo para que la red resbalara.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "hold",
+          "face": "smug",
+          "prop": "spear"
+        },
+        {
+          "id": "secutor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#8E2B2B",
+          "x": 0.7,
+          "do": "flex",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "SECUTOR: CASCO LISO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "También estaba el mirmillón, con escudo grande, espada corta y un casco con forma de pez.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "hold",
+          "face": "angry",
+          "prop": "stick"
+        }
+      ],
+      "pop": "MIRMILLÓN",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y el tracio, con escudo chiquito y una espada curva. Cada tipo tenía sus fans, como los equipos de fútbol.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "COMO EQUIPOS DE FÚTBOL",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Elegís reciario: sos más rápido. Pero si perdés la red, estás en problemas.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "happy",
+          "prop": "spear"
+        }
+      ],
+      "meter": 75,
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Llega el día. Suena la música: había cuernos y hasta un órgano de agua.",
+      "scene": "arena",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "clock": "15:00",
+      "meter": 70,
+      "pop": "¡ÓRGANO DE AGUA!",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Subís a la arena por un ascensor. Abajo del Coliseo había un laberinto de túneles con montacargas.",
+      "scene": "cave",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "jump",
+          "face": "shock",
+          "hops": 1
+        }
+      ],
+      "pop": "¡ASCENSORES!",
+      "bg": [
+        "colosseum underground",
+        "colosseum hypogeum",
+        "ancient tunnel"
+      ]
+    },
+    {
+      "text": "Por esos mismos montacargas aparecían de golpe los animales, por trampas en el piso.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.25,
+          "do": "scared",
+          "face": "scared"
+        },
+        {
+          "id": "leo",
+          "type": "lion",
+          "x": 0.75,
+          "do": "roar",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "TRAMPAS EN EL PISO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Cincuenta mil personas gritan. Y en la pelea hay árbitro: sí, los gladiadores tenían árbitro.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.25,
+          "do": "hold",
+          "face": "scared",
+          "prop": "spear"
+        },
+        {
+          "id": "arbitro",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#FFFFFF",
+          "band": "none",
+          "x": 0.5,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "secutor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#8E2B2B",
+          "x": 0.78,
+          "do": "flex",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "HABÍA ÁRBITRO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Pelean. Tirás la red... ¡y la esquiva!",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "throw",
+          "face": "angry",
+          "prop": "rock"
+        },
+        {
+          "id": "secutor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#8E2B2B",
+          "x": 0.75,
+          "do": "jump",
+          "face": "angry",
+          "facing": "left",
+          "hops": 1
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Ahora él ataca. Corrés en círculos: el reciario sobrevivía moviéndose.",
+      "scene": "arena",
+      "cam": "pan_left",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.6,
+          "to": -0.2,
+          "do": "flee"
+        },
+        {
+          "id": "secutor",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#8E2B2B",
+          "x": 1.1,
+          "to": 0.35,
+          "do": "chase",
+          "facing": "left"
+        }
+      ],
+      "meter": 40,
+      "pop": "¡MOVETE!",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Te caés. Se termina. El público decide.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "trip",
+          "face": "shock"
+        }
+      ],
+      "meter": 20,
+      "pop_color": "#FF3B30",
+      "pop": "EL PÚBLICO DECIDE",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y acá un mito: el pulgar para abajo. Hoy no sabemos bien qué gesto pedía la muerte.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "lie",
+          "face": "shock"
+        }
+      ],
+      "pop": "MITO: EL PULGAR",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y otro: la mayoría de las peleas no terminaban en muerte. Un gladiador entrenado costaba muchísimo.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "happy"
+        }
+      ],
+      "pop_color": "#34C759",
+      "pop": "NO SIEMPRE MORÍAN",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "¿Y los cristianos tirados a los leones en el Coliseo? Pasó en el Imperio, pero en el Coliseo no hay pruebas firmes.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "shrug",
+          "face": "normal"
+        },
+        {
+          "id": "leo",
+          "type": "lion",
+          "x": 0.75,
+          "do": "idle",
+          "facing": "left"
+        }
+      ],
+      "pop": "¿MITO O VERDAD?",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y la frase 'Ave César, los que van a morir te saludan' aparece una sola vez en los textos antiguos, y no en el Coliseo.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "wave",
+          "face": "smug"
+        }
+      ],
+      "pop": "FRASE CASI INVENTADA",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Peleaste bien, así que el público grita '¡missus!': te perdonan. ¡Sobrevivís!",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "meter": 70,
+      "pop_color": "#34C759",
+      "pop": "¡MISSUS! PERDONADO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Los gladiadores eran ídolos. En Pompeya hay grafitis que dicen que uno volvía locas a las chicas.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "pop": "ÍDOLOS DE ROMA",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Hasta un emperador, Cómodo, bajaba a la arena a pelear como gladiador.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "pop": "UN EMPERADOR GLADIADOR",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Sobre Cómodo hay una historia increíble. Un senador que estaba ahí, Casio Dion, la contó.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "TESTIGO DIRECTO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Cómodo le cortó la cabeza a un avestruz y se acercó a los senadores mostrándola, como amenaza.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "LA CABEZA DEL AVESTRUZ",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y Dion confiesa que mordía hojas de laurel de su corona para que no lo vieran reírse. Si se reía, lo mataban.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "happy"
+        }
+      ],
+      "pop": "NO TE RÍAS",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y un dato raro: algunos romanos creían que la sangre de gladiador curaba enfermedades.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "SANGRE 'MEDICINAL'",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Si ganabas muchas veces, podías recibir la espada de madera, el rudis. Significaba libertad.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "prop": "stick"
+        }
+      ],
+      "pop_color": "#34C759",
+      "pop": "RUDIS = LIBERTAD",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Pero la mayoría de los gladiadores no llegaba a los treinta años.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop": "POCOS LLEGABAN A 30",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Los combates de gladiadores dejaron de hacerse a comienzos del siglo cinco.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "time": "sunset",
+      "clock": "20:00",
+      "pop": "FIN: SIGLO V",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Después, terremotos lo dañaron y durante siglos lo usaron como cantera: sus piedras están en otros edificios de Roma.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "time": "sunset",
+      "pop": "USADO COMO CANTERA",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "¿Ves esos agujeros en las paredes? Son de cuando arrancaron las grampas de metal que unían las piedras.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "time": "sunset",
+      "pop": "AGUJEROS DE GRAMPAS",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "En la Edad Media el Coliseo se convirtió en un barrio: adentro había casas, talleres y hasta establos.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "pop": "UN BARRIO ADENTRO",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Una familia noble, los Frangipane, lo usó como fortaleza.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "pop": "FORTALEZA",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Y en el año 1349 un terremoto tiró abajo toda una parte. Por eso hoy se ve 'mordido'.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "time": "sunset",
+      "pop": "TERREMOTO DE 1349",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y un dato lindo para terminar: hoy el Coliseo se ilumina cuando algún país del mundo abolió la pena de muerte.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "time": "night",
+      "pop_color": "#34C759",
+      "pop": "SE ILUMINA",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "El lugar donde morían gladiadores ahora celebra la vida. Bastante épico, ¿no?",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "night",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Hoy es una de las siete maravillas del mundo moderno, y lo visitan millones de personas por año.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "pop": "MARAVILLA DEL MUNDO",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Entonces, ¿sobrevivías? Si eras voluntario, entrenado y famoso, tenías bastantes chances.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "meter": 70,
+      "pop": "¿SOBREVIVÍAS?",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Si eras un prisionero tirado a la arena sin entrenamiento, casi ninguna.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "scared",
+          "face": "sad"
+        }
+      ],
+      "meter": 20,
+      "pop_color": "#FF3B30",
+      "pop": "CASI NINGUNA",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y si eras del público, el mayor peligro era quedarte sin asiento... o apostar al gladiador equivocado.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "meter": 100,
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Resumen: cómo sobrevivir como gladiador.",
+      "scene": "rome",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "meter": 100,
+      "clock": "24:00",
+      "pop": "CÓMO SOBREVIVIR",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Uno: entrená y comé bien. Ser caro de reemplazar era tu mejor seguro de vida.",
+      "scene": "rome",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "flex",
+          "face": "happy"
+        }
+      ],
+      "pop": "1. SÉ VALIOSO",
+      "bg": [
+        "roman forum ruins",
+        "ancient rome ruins",
+        "roman ruins"
+      ]
+    },
+    {
+      "text": "Dos: dale show al público. Si te querían, te perdonaban.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "2. DALE SHOW",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "Y tres: no te pelees con un emperador. Nunca.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "3. NUNCA AL EMPERADOR",
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "¿Y vos? ¿Qué gladiador hubieras sido? Dejalo en los comentarios.",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "?"
+        }
+      ],
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    },
+    {
+      "text": "¡Dale like, compartilo con tu amigo más gladiador, y suscribite: el próximo viaje es a la Edad Media!",
+      "scene": "arena",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "cta": true,
+      "bg": [
+        "colosseum rome",
+        "colosseum"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías como gladiador?",
+      "hook": "¿SOBREVIVIRÍAS COMO GLADIADOR?",
+      "description": "Escuela, cebada, árbitro y la decisión del público. Todo real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Una máquina del tiempo te deja en Roma, año ochenta. Te anotaron en una escuela de gladiadores.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "cloth": "#8E2B2B"
+            }
+          ],
+          "clock": "10:00",
+          "meter": 80,
+          "pop": "LUDUS MAGNUS",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "Te entrenan con una espada de madera. Y te dan de comer... cebada y porotos.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "hold",
+              "face": "sad",
+              "prop": "stick"
+            }
+          ],
+          "pop": "CEBADA Y POROTOS",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "¿Por qué? Un poco de grasa protegía los órganos de los cortes. Ser flaco no convenía.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "LA GRASA PROTEGÍA",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "Subís a la arena por un ascensor. Abajo del Coliseo había un laberinto de túneles con montacargas.",
+          "scene": "cave",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "jump",
+              "face": "shock",
+              "hops": 1
+            }
+          ],
+          "pop": "¡ASCENSORES!",
+          "bg": [
+            "colosseum underground",
+            "colosseum hypogeum",
+            "ancient tunnel"
+          ]
+        },
+        {
+          "text": "Cincuenta mil personas gritan. Y en la pelea hay árbitro: sí, los gladiadores tenían árbitro.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.25,
+              "do": "hold",
+              "face": "scared",
+              "prop": "spear"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#FFFFFF",
+              "band": "none",
+              "x": 0.5,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "secutor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8E2B2B",
+              "x": 0.78,
+              "do": "flex",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "HABÍA ÁRBITRO",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Ahora él ataca. Corrés en círculos: el reciario sobrevivía moviéndose.",
+          "scene": "arena",
+          "cam": "pan_left",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.6,
+              "to": -0.2,
+              "do": "flee"
+            },
+            {
+              "id": "secutor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8E2B2B",
+              "x": 1.1,
+              "to": 0.35,
+              "do": "chase",
+              "facing": "left"
+            }
+          ],
+          "meter": 40,
+          "pop": "¡MOVETE!",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Te caés. Se termina. El público decide.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "trip",
+              "face": "shock"
+            }
+          ],
+          "meter": 20,
+          "pop_color": "#FF3B30",
+          "pop": "EL PÚBLICO DECIDE",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Peleaste bien, así que el público grita '¡missus!': te perdonan. ¡Sobrevivís!",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "meter": 70,
+          "pop_color": "#34C759",
+          "pop": "¡MISSUS! PERDONADO",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Los mitos de los gladiadores que todos creen",
+      "hook": "MITOS DE GLADIADORES",
+      "description": "El pulgar abajo, las peleas a muerte y la dieta: lo que de verdad pasaba.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Mito uno: el pulgar para abajo. Hoy no sabemos bien qué gesto pedía la muerte.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "lie",
+              "face": "shock"
+            }
+          ],
+          "pop": "MITO: EL PULGAR",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Y otro: la mayoría de las peleas no terminaban en muerte. Un gladiador entrenado costaba muchísimo.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "stand",
+              "face": "happy"
+            }
+          ],
+          "pop_color": "#34C759",
+          "pop": "NO SIEMPRE MORÍAN",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Los análisis de huesos de gladiadores muestran que comían casi solo plantas. Les decían 'los hombres de cebada'.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "eat",
+              "face": "eat",
+              "prop": "berries"
+            }
+          ],
+          "pop": "'HOMBRES DE CEBADA'",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "¿Por qué? Un poco de grasa protegía los órganos de los cortes. Ser flaco no convenía.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "LA GRASA PROTEGÍA",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "Cincuenta mil personas gritan. Y en la pelea hay árbitro: sí, los gladiadores tenían árbitro.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.25,
+              "do": "hold",
+              "face": "scared",
+              "prop": "spear"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#FFFFFF",
+              "band": "none",
+              "x": 0.5,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "secutor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8E2B2B",
+              "x": 0.78,
+              "do": "flex",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "HABÍA ÁRBITRO",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Los gladiadores eran ídolos. En Pompeya hay grafitis que dicen que uno volvía locas a las chicas.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "ÍDOLOS DE ROMA",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "Hasta un emperador, Cómodo, bajaba a la arena a pelear como gladiador.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "UN EMPERADOR GLADIADOR",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "El Coliseo tenía ascensores y techo retráctil",
+      "hook": "EL COLISEO ERA DEMASIADO MODERNO",
+      "description": "Entradas numeradas, toldo retráctil, ascensores y batallas navales. Hace casi 2.000 años.",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "El Coliseo, hace casi dos mil años: entraban cincuenta mil personas, y gratis.",
+          "scene": "arena",
+          "cam": "zoom_out",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "pop": "50.000 PERSONAS",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Tu entrada tenía número de puerta, de sector y de fila. Había ochenta entradas numeradas.",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "think",
+              "face": "happy",
+              "icon": "idea"
+            }
+          ],
+          "pop": "80 ENTRADAS",
+          "bg": [
+            "roman forum ruins",
+            "ancient rome ruins",
+            "roman ruins"
+          ]
+        },
+        {
+          "text": "Y si había mucho sol, marineros de la flota desplegaban un toldo gigante sobre el público: el velario.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "TECHO RETRÁCTIL",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Subís a la arena por un ascensor. Abajo del Coliseo había un laberinto de túneles con montacargas.",
+          "scene": "cave",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "jump",
+              "face": "shock",
+              "hops": 1
+            }
+          ],
+          "pop": "¡ASCENSORES!",
+          "bg": [
+            "colosseum underground",
+            "colosseum hypogeum",
+            "ancient tunnel"
+          ]
+        },
+        {
+          "text": "Por esos mismos montacargas aparecían de golpe los animales, por trampas en el piso.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.25,
+              "do": "scared",
+              "face": "scared"
+            },
+            {
+              "id": "leo",
+              "type": "lion",
+              "x": 0.75,
+              "do": "roar",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "TRAMPAS EN EL PISO",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "Al mediodía, ejecuciones. Y a la tarde, lo que todos esperaban: los gladiadores.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "flex",
+              "face": "angry",
+              "prop": "spear"
+            }
+          ],
+          "clock": "14:00",
+          "pop": "TARDE: GLADIADORES",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "¿Ves esos agujeros en las paredes? Son de cuando arrancaron las grampas de metal que unían las piedras.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "time": "sunset",
+          "pop": "AGUJEROS DE GRAMPAS",
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "bg": [
+            "colosseum rome",
+            "colosseum"
+          ]
+        }
+      ]
+    }
+  ]
+}
