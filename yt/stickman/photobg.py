@@ -111,9 +111,19 @@ class Backgrounds:
 
     def resolve(self, seg, prev_key=None):
         """Devuelve (clave, kind, path) del fondo del bloque, o None si no hay fondo realista."""
-        if seg.get("ai") and seg.get("bg") is not False and os.environ.get("CF_API_TOKEN"):  # fondo ilustrado con IA para este bloque
+        self.n += 1
+        prompt = seg.get("ai")  # fondo ilustrado con IA: el propio del bloque o el de su escena
+        if not prompt and self.ai_default and seg.get("ai") is not False:
+            opts = SCENE_AI.get(seg.get("scene", ""))
+            if opts:
+                prompt = opts[self.n // 4 % len(opts)]
+                if seg.get("time") == "night" and "night" not in prompt:
+                    prompt += ", at night"
+                elif seg.get("time") == "sunset" and "sunset" not in prompt:
+                    prompt += ", at sunset"
+        if prompt and seg.get("bg") is not False and os.environ.get("CF_API_TOKEN"):
             from .aibg import generate
-            p = seg["ai"]
+            p = prompt
             if p not in self.picked:
                 path = generate(p, WORK_DIR / "_aibg", self.log)
                 self.picked[p] = ("ai", path) if path else None
