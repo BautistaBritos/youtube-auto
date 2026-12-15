@@ -4,6 +4,7 @@ Cada bloque del guion puede pedir "bg": "búsqueda" (o lista). Si no, se usa una
 Las imágenes se ajustan (recorte 9:16, color, leve desenfoque para que el stickman resalte) y los videos se leen
 cuadro a cuadro con ffmpeg, en loop.
 """
+import os
 import subprocess
 from pathlib import Path
 
@@ -50,6 +51,7 @@ GRADES = {  # (saturación, contraste, brillo, tinte RGB, mezcla de tinte)
     "storm": (0.75, 1.1, 0.75, (90, 110, 140), 0.2),
     "ice": (1.0, 1.05, 1.05, (190, 225, 255), 0.1),
     "cave": (0.9, 1.1, 0.7, (120, 80, 50), 0.2),
+    "ai": (1.05, 1.02, 1.0, (255, 255, 255), 0.0),  # ilustración IA: casi sin tocar
 }
 BG_EXCLUDE = ("elephant", "elephants", "giraffe", "zebra", "lion", "animal", "animals", "wildlife", "safari", "bird",
               "birds", "deer", "antelope", "monkey", "horse", "cow", "cattle", "dog", "cat", "people", "person", "man",
@@ -82,6 +84,15 @@ class Backgrounds:
 
     def resolve(self, seg, prev_key=None):
         """Devuelve (clave, kind, path) del fondo del bloque, o None si no hay fondo realista."""
+        if seg.get("ai") and seg.get("bg") is not False and os.environ.get("CF_API_TOKEN"):  # fondo ilustrado con IA para este bloque
+            from .aibg import generate
+            p = seg["ai"]
+            if p not in self.picked:
+                path = generate(p, WORK_DIR / "_aibg", self.log)
+                self.picked[p] = ("ai", path) if path else None
+                self.log(f"   fondo IA: {p[:60]!r} → {'ok' if path else 'falló, sigo con el de siempre'}")
+            if self.picked[p]:
+                return ((p, "ai"),) + self.picked[p]
         q = seg.get("bg")
         if q is False:
             return None
@@ -117,7 +128,8 @@ class Backgrounds:
             im = ImageEnhance.Contrast(im).enhance(c)
             im = ImageEnhance.Brightness(im).enhance(b)
             im = Image.blend(im, Image.new("RGB", im.size, tint), k)
-            im = im.filter(ImageFilter.GaussianBlur(1.6))
+            if key[1] != "ai":  # la ilustración IA va nítida; las fotos, apenas desenfocadas
+                im = im.filter(ImageFilter.GaussianBlur(1.6))
             self.surfaces[key] = pil_to_surface(im)
         return self.surfaces[key]
 

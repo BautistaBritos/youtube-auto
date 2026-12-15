@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-15-pickles",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "The Dog Who Found the World Cup",
+  "hook": "THE DOG WHO SAVED THE WORLD CUP",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
+  "shorts": [
+    {
+      "title": "The Dog Who Found the World Cup",
+      "hook": "THE DOG WHO SAVED THE WORLD CUP",
+      "description": "",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "In 1966 someone stole the World Cup. And it was found... by a dog.",
+          "ai": "grand old London exhibition hall with an empty glass display case on a pedestal, red carpet, 1960s",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.3,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THE CUP WAS STOLEN"
+        },
+        {
+          "text": "The World Cup in England was four months away. The trophy was on display in London.",
+          "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.4,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "LONDON, 1966"
+        },
+        {
+          "text": "One Sunday it vanished from its case. Someone demanded a ransom, and the police found nothing.",
+          "ai": "old police station office in 1960s London, wooden desk with telephone and files, dim lamp",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop": "A RANSOM DEMAND"
+        },
+        {
+          "text": "A week later, David took his dog Pickles for a walk.",
+          "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.3,
+              "do": "walk",
+              "to": 0.5
+            },
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.55,
+              "do": "walk",
+              "to": 0.75
+            }
+          ],
+          "pop": "PICKLES"
+        },
+        {
+          "text": "Pickles started sniffing a package wrapped in newspaper, lying next to a car.",
+          "ai": "close view of a garden hedge next to a parked 1960s car, a package wrapped in newspaper on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.55,
+              "do": "idle"
+            },
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.25,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "WHAT'S THAT?"
+        },
+        {
+          "text": "David opened it... and it was the World Cup.",
+          "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "hold",
+              "prop": "trophy",
+              "face": "shock"
+            },
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.7,
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THE CUP!"
+        },
+        {
+          "text": "Pickles became famous: he was on TV and was even invited to the party when England won the World Cup.",
+          "ai": "fancy 1960s banquet hall with chandeliers, long table with food and balloons",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.5,
+              "do": "idle"
+            }
+          ],
+          "pop": "CHAMPION DOG"
+        },
+        {
+          "text": "But that's not the end: in 1983 the same trophy was stolen again, in Brazil. And it was never found.",
+          "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through window",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.4,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "NEVER FOUND"
+        },
+        {
+          "text": "Did you know? Follow for more hidden football stories.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.3,
+              "do": "idle"
+            },
+            {
+              "id": "diez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

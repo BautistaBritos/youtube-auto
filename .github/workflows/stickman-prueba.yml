@@ -27,6 +27,8 @@ jobs:
       - name: Renderizar
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: |
           mkdir -p previews/stickman
           for f in ${{ inputs.scripts }}; do

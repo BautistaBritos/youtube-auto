@@ -1,0 +1,229 @@
+{
+  "id": "2026-12-15-pickles",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El perro que encontró la Copa del Mundo",
+  "hook": "EL PERRO QUE SALVÓ EL MUNDIAL",
+  "description": "",
+  "hashtags": [],
+  "tags": [],
+  "shorts": [
+    {
+      "title": "El perro que encontró la Copa del Mundo",
+      "hook": "EL PERRO QUE SALVÓ EL MUNDIAL",
+      "description": "",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "En 1966 alguien se robó la Copa del Mundo. Y la encontró... un perro.",
+          "ai": "grand old London exhibition hall with an empty glass display case on a pedestal, red carpet, 1960s",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.3,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ROBARON LA COPA"
+        },
+        {
+          "text": "Faltaban cuatro meses para el Mundial de Inglaterra. La copa estaba en una exposición en Londres.",
+          "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.4,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "LONDRES, 1966"
+        },
+        {
+          "text": "Un domingo desapareció de la vitrina. Pidieron rescate y la policía no encontraba nada.",
+          "ai": "old police station office in 1960s London, wooden desk with telephone and files, dim lamp",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop": "PIDIERON RESCATE"
+        },
+        {
+          "text": "Una semana después, David sacó a pasear a su perro, Pickles.",
+          "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.3,
+              "do": "walk",
+              "to": 0.5
+            },
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.55,
+              "do": "walk",
+              "to": 0.75
+            }
+          ],
+          "pop": "PICKLES"
+        },
+        {
+          "text": "Pickles empezó a olfatear un paquete envuelto en diario, tirado al lado de un auto.",
+          "ai": "close view of a garden hedge next to a parked 1960s car, a package wrapped in newspaper on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.55,
+              "do": "idle"
+            },
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.25,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "¿Y ESO?"
+        },
+        {
+          "text": "David lo abrió... y era la Copa del Mundo.",
+          "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dave",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "hold",
+              "prop": "trophy",
+              "face": "shock"
+            },
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.7,
+              "do": "idle"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡LA COPA!"
+        },
+        {
+          "text": "Pickles se volvió famoso: salió en la tele y hasta lo invitaron al festejo cuando Inglaterra fue campeona.",
+          "ai": "fancy 1960s banquet hall with chandeliers, long table with food and balloons",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.5,
+              "do": "idle"
+            }
+          ],
+          "pop": "PERRO CAMPEÓN"
+        },
+        {
+          "text": "Pero la historia no termina ahí: en 1983 esa misma copa la volvieron a robar, en Brasil. Y nunca apareció.",
+          "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through window",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "poli",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.4,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "NUNCA APARECIÓ"
+        },
+        {
+          "text": "¿Lo sabías? Seguinos para más historias ocultas del fútbol.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pickles",
+              "type": "dog",
+              "color": "#F5F1E8",
+              "x": 0.3,
+              "do": "idle"
+            },
+            {
+              "id": "diez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -654,7 +654,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 ctx.translate(W / 2, GY)
                 ctx.rotate(math.radians(lerp(a0, seg["tilt"], ease(u))))
                 ctx.translate(-W / 2, -GY)
-            if not bgi or sc.cfg.get("keep"):
+            if not bgi or (sc.cfg.get("keep") and bgi[1] != "ai"):
                 sc.ground(pen, t)
             for p in seg.get("props", []):
                 if p["type"] == "ship":
@@ -686,7 +686,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if isinstance(f, dict) and f.get("k") == "burst" and tl >= D * f.get("at", 0.3):
                     burst(pen, f.get("x", 0.5) * W, GY - f.get("h", 0.15) * H, (tl - D * f.get("at", 0.3)) / 0.6,
                           f.get("color", "#FFD400"))
-            if not bgi or sc.cfg.get("keep"):
+            if not bgi or (sc.cfg.get("keep") and bgi[1] != "ai"):
                 sc.fg(pen, t)
             ctx.restore()
             for f in fxs:
