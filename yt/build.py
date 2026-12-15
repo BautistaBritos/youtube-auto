@@ -29,6 +29,31 @@ def log(msg):
     print(msg, flush=True)
 
 
+def _pause_file(ch_id):
+    return QUEUE_DIR / ch_id / ".cuota-agotada"
+
+
+def _pause_channel(ch_id):
+    """Anota hasta cuándo no conviene renderizar este canal (la cuota de YouTube vuelve a las 08:00 UTC)."""
+    now = time.time()
+    t = time.gmtime(now)
+    nxt = time.mktime((t.tm_year, t.tm_mon, t.tm_mday, 8, 5, 0, 0, 0, 0)) - time.timezone
+    if nxt <= now:
+        nxt += 86400
+    _pause_file(ch_id).write_text(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(nxt)) + "\n")
+
+
+def _paused(ch_id):
+    f = _pause_file(ch_id)
+    if not f.exists():
+        return False
+    until = f.read_text().strip()
+    if time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) < until:
+        return until
+    f.unlink()
+    return False
+
+
 def process(path: Path, do_upload: bool) -> bool:
     errs, warns = validate_script(path)
     if errs:
@@ -137,6 +162,7 @@ def process(path: Path, do_upload: bool) -> bool:
         except Exception as e:  # noqa: BLE001
             if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e):
                 save_partial()
+                _pause_channel(ch["id"])
                 log("   ⏸ YouTube cortó la cuota del día: queda en la cola y se retoma solo después de las "
                     "08:00 UTC (lo ya subido no se repite)")
                 shutil.rmtree(work, ignore_errors=True)
@@ -191,6 +217,10 @@ def main():
         return 0
     ok = True
     for f in files:
+        ch_id = f.parent.name if f.parent.parent == QUEUE_DIR else None
+        if ch_id and not a.no_upload and _paused(ch_id):
+            log(f"⏸ {ch_id}: cuota de YouTube agotada hasta {_paused(ch_id)}; {f.name} espera en la cola sin renderizar.")
+            continue
         try:
             ok &= process(f, not a.no_upload)
         except Exception:  # noqa: BLE001
