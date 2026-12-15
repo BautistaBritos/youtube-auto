@@ -150,7 +150,8 @@ def publish(ch_id, mp4, caption, log=print):
         s = _post(ch_id, "/v2/post/publish/status/fetch/", {"publish_id": pid})
         st = s.get("status")
         if st in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"):
-            log(f"   ✓ TikTok ({privacy}): publicado")
+            log("   ✓ TikTok: enviado como borrador a la bandeja (falta tocar Publicar en la app)" if privacy == "BORRADOR"
+                else f"   ✓ TikTok ({privacy}): publicado")
             return pid
         if st == "FAILED":
             raise RuntimeError(f"TikTok rechazó el video: {s.get('fail_reason')}")
