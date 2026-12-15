@@ -16,7 +16,8 @@ import requests
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
 STYLE = ("flat 2D cartoon illustration background, clean bold dark outlines, soft muted colors, "
          "simple shapes, storybook animation style, eye-level view, empty scene with no people, "
-         "no characters, no text, no letters, no logos, wide open floor area in the lower third")
+         "no characters, no text, no letters, no logos, camera at standing eye level looking straight ahead, "
+         "flat open ground or floor across the whole bottom 40 percent of the image, nothing big in the foreground")
 
 
 def _key(prompt):

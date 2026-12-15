@@ -71,8 +71,35 @@ def _ff_grade(g):
             f"colorchannelmixer=rr={1 - k + k * r:.3f}:gg={1 - k + k * gg:.3f}:bb={1 - k + k * bb:.3f},gblur=sigma=1.6")
 
 
+# fondo ilustrado por defecto de cada escena (si el canal tiene ai_bg y el bloque no trae su "ai")
+SCENE_AI = {
+    "jungle": ["prehistoric jungle with giant ferns, palm trees and a smoking volcano in the distance, daylight"],
+    "plains": ["prehistoric grassy plain with distant mountains and a few trees, daylight"],
+    "river": ["prehistoric river bank with rocks, ferns and palm trees, daylight"],
+    "sunset": ["prehistoric savanna at sunset with orange sky and silhouetted trees"],
+    "night": ["prehistoric forest clearing at night with full moon and stars"],
+    "cave": ["inside a prehistoric stone cave with a small campfire glow and rock walls"],
+    "ice": ["ice age frozen tundra with snow, glaciers and pine trees, cold daylight"],
+    "volcano": ["erupting volcano with glowing lava rivers, dark red sky"],
+    "storm": ["dark stormy landscape with heavy clouds and rain"],
+    "roman": ["ruined streets of ancient Pompeii with stone columns and Mount Vesuvius behind, daylight"],
+    "ashfall": ["ancient Roman town street covered in grey volcanic ash under a dark ash cloud"],
+    "coast": ["ancient Roman villa terrace by the bay of Naples with blue sea, daylight"],
+    "rome": ["ancient Rome street with marble temples, columns and red tile roofs, sunny day",
+             "ancient Roman forum square with statues and columns, sunny day"],
+    "arena": ["inside the Roman Colosseum arena, sand floor, huge stone stands full of tiny spectators, sunny day"],
+    "deck": ["deck of the Titanic ocean liner at night, wooden planks, white railing, lifeboats, dark sea"],
+    "iceberg": ["giant iceberg next to an ocean liner at night under the stars"],
+    "sea": ["freezing dark ocean at night with floating debris and stars"],
+    "stadium": ["football stadium at night with bright floodlights and crowd in the stands, green pitch"],
+    "pitch": ["football stadium on a sunny day, green striped pitch, crowd in the stands"],
+}
+
+
 class Backgrounds:
-    def __init__(self, log=print, size=(W, H)):
+    def __init__(self, log=print, size=(W, H), ai_default=False):
+        self.ai_default = ai_default
+        self.n = 0
         self.size = size
         self.BW, self.BH = int(size[0] * HEAD) // 2 * 2, int(size[1] * HEAD) // 2 * 2
         self.lib = MediaLibrary(WORK_DIR / "_media", vertical=size[1] > size[0])

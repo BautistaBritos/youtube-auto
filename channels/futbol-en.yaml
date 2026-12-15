@@ -1,6 +1,7 @@
 # Canal: Football Uncovered (inglés) — historias y secretos del fútbol, animados con el motor yt/stickman
 id: futbol-en
 enabled: true
+ai_bg: true   # fondos ilustrados con IA (Cloudflare) por escena
 language: en
 niche: futbol
 voice: en-GB-RyanNeural

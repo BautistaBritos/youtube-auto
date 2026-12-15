@@ -1,0 +1,169 @@
+{
+ "id": "test-ai-coliseo",
+ "channel": "stickman-es",
+ "engine": "stickman",
+ "title": "t",
+ "hook": "PRUEBA",
+ "description": "",
+ "hashtags": [],
+ "tags": [],
+ "shorts": [
+  {
+   "title": "t",
+   "hook": "¿SOBREVIVIRÍAS COMO GLADIADOR?",
+   "description": "",
+   "music": "volatile-reaction",
+   "segments": [
+    {
+     "text": "Una máquina del tiempo te deja en Roma, en el año ochenta. Están inaugurando el Coliseo.",
+     "scene": "rome",
+     "cam": "zoom_in",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "jump",
+       "face": "happy",
+       "cloth": "#C9A46A",
+       "hops": 1
+      }
+     ],
+     "clock": "08:00",
+     "meter": 100,
+     "fx": [
+      "flash"
+     ],
+     "pop": "¿SOBREVIVIRÍAS COMO GLADIADOR?"
+    },
+    {
+     "text": "Entraban unas cincuenta mil personas. Y la entrada era gratis: la pagaba el emperador.",
+     "scene": "arena",
+     "cam": "zoom_out",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "point",
+       "face": "shock"
+      }
+     ],
+     "pop": "50.000 PERSONAS"
+    },
+    {
+     "text": "Y había fuentes de agua y baños repartidos por todo el edificio.",
+     "scene": "rome",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "shrug",
+       "face": "smug"
+      }
+     ],
+     "pop": "¡TENÍA BAÑOS!"
+    },
+    {
+     "text": "Los que peleaban contra animales no eran gladiadores: eran los venatores, cazadores entrenados.",
+     "scene": "arena",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.28,
+       "do": "hold",
+       "face": "angry",
+       "prop": "spear"
+      },
+      {
+       "id": "leo",
+       "type": "lion",
+       "x": 0.75,
+       "do": "idle",
+       "facing": "left"
+      }
+     ],
+     "pk": {
+      "prop": "spear"
+     },
+     "pop": "VENATORES"
+    },
+    {
+     "text": "Y no todos eran hombres: también hubo gladiadoras, hasta que un emperador las prohibió alrededor del año doscientos.",
+     "scene": "arena",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "point",
+       "face": "shock"
+      }
+     ],
+     "pop": "¡GLADIADORAS!"
+    },
+    {
+     "text": "El reciario peleaba casi sin armadura: solo con una red y un tridente.",
+     "scene": "arena",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "hold",
+       "face": "smug",
+       "prop": "spear"
+      }
+     ],
+     "pop": "RECIARIO: RED Y TRIDENTE"
+    },
+    {
+     "text": "Y otro: la mayoría de las peleas no terminaban en muerte. Un gladiador entrenado costaba muchísimo.",
+     "scene": "arena",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "stand",
+       "face": "happy"
+      }
+     ],
+     "pop_color": "#34C759",
+     "pop": "NO SIEMPRE MORÍAN"
+    },
+    {
+     "text": "En la Edad Media el Coliseo se convirtió en un barrio: adentro había casas, talleres y hasta establos.",
+     "scene": "rome",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "x": 0.45,
+       "do": "shrug",
+       "face": "shock"
+      }
+     ],
+     "time": "day",
+     "pop": "UN BARRIO ADENTRO"
+    }
+   ]
+  }
+ ]
+}

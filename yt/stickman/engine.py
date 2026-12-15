@@ -416,7 +416,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     # 2b) fondos realistas (fotos / videos libres) por bloque
     from .photobg import Backgrounds, VideoStream, legibility, paint_bg
     use_real = sh.get("real_bg", channel.get("real_bg", True))
-    bgsrc = Backgrounds(log, (OW, OH)) if use_real else None
+    bgsrc = Backgrounds(log, (OW, OH), ai_default=sh.get("ai_bg", channel.get("ai_bg", False))) if use_real else None
     bg_info = [bgsrc.resolve(seg) if bgsrc else None for seg in segs]
 
     # 3) sonido
@@ -649,6 +649,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 ctx.restore()
             ctx.save()
             apply_cam(ctx, cam, 1.0, shake)
+            if bgi and bgi[1] == "ai":  # sobre la ilustración, los personajes pisan más abajo (el piso del dibujo)
+                ctx.translate(0, 120)
             if seg.get("tilt"):  # el mundo se inclina (barco hundiéndose)
                 a0 = seg.get("tilt0", seg["tilt"] * 0.6)
                 ctx.translate(W / 2, GY)

@@ -1,6 +1,7 @@
 # Canal: Stickman vs la Historia (inglés) — Shorts animados con el motor yt/stickman
 id: stickman-en
 enabled: true
+ai_bg: true   # fondos ilustrados con IA (Cloudflare) por escena
 language: en
 niche: stickman
 voice: en-US-AndrewMultilingualNeural
