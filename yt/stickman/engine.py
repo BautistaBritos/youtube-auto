@@ -112,7 +112,7 @@ class ActorTrack:
         self.until = spec.get("until", 0.85 if self.do in MOVES else 1.0)
         self.seed = rnd.uniform(0, 3)
         if self.type == "stickman":
-            self.fig = Stickman(outfit=spec.get("outfit", "caveman"), band=spec.get("band", "#E53935"),
+            self.fig = Stickman(outfit=spec.get("outfit", "caveman"), band=spec.get("band", "#E53935"), cloth=spec.get("cloth"),
                                 color=spec.get("color", "#FFFFFF"))
         else:
             self.fig = ANIMALS[self.type](**({"color": spec["color"]} if spec.get("color") else {}))
@@ -368,7 +368,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         for a in seg.get("actors", []):
             aid = a.get("id", a.get("type", "stickman"))
             if "type" not in a and aid in kinds:  # el mismo personaje conserva su tipo y colores
-                a = {**{k: v for k, v in kinds[aid].items() if k in ("type", "color", "band", "outfit")}, **a}
+                a = {**{k: v for k, v in kinds[aid].items() if k in ("type", "color", "band", "outfit", "cloth")}, **a}
             kinds[aid] = {**kinds.get(aid, {}), **a}
             tr = ActorTrack(a, last_x.get(a.get("id", a.get("type"))), durs[i], rnd, prev=last_tr.get(aid))
             trs.append(tr)

@@ -35,6 +35,9 @@ SCENES = {
     "cave": dict(sky="cave", ground="#6B4F3A", dirt="#4A3527", far="cave", mid=None, fg="rocks"),
     "volcano": dict(sky="lava", ground="#584638", dirt="#3A2B23", far="eruption", mid="deadtrees", fg="rocks"),
     "ice": dict(sky="ice", ground="#F1F8FF", dirt="#C9DEEF", far="icepeaks", mid="pines", fg="snowdrift"),
+    "roman": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="volcano", mid="bushes", fg="grass"),
+    "ashfall": dict(sky="storm", ground="#8C8478", dirt="#5E574E", far="eruption", mid="deadtrees", fg="rocks"),
+    "coast": dict(sky="day", ground="#D8C38E", dirt="#A88B5A", far="mountains", mid="palms", fg="grass", water=True),
     "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
 }
 

@@ -38,10 +38,11 @@ class Stickman:
     upper, fore = 58, 54
     thigh, shin = 66, 66
 
-    def __init__(self, outfit="caveman", band="#E53935", color="#FFFFFF"):
+    def __init__(self, outfit="caveman", band="#E53935", color="#FFFFFF", cloth=None):
         self.outfit = outfit
-        self.band = hexrgb(band)
+        self.band = hexrgb(band) if band and band != "none" else None
         self.color = hexrgb(color)
+        self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A"}.get(outfit, "#C9A46A"))
 
     @staticmethod
     def blend(p1, p2, u):
@@ -110,10 +111,13 @@ class Stickman:
         # pierna de adelante
         stroke("hip", "fk", "ff")
         self._foot(pen, P["fk"], P["ff"])
+        if self.outfit in ("tunic", "toga"):
+            self._tunic(pen, P, t)
         # cabeza
         hx, hy = P["head"]
         pen.circle(hx, hy, hr, self.color, lw=LW)
-        self._band(pen, hx, hy, hr, t)
+        if self.band:
+            self._band(pen, hx, hy, hr, t)
         self._face(pen, hx, hy, hr, expr, t, look, blink_seed)
         if sweat:
             ph = (t * 1.6) % 1
@@ -139,6 +143,26 @@ class Stickman:
             L = 17 if k in (1, 2) else 14
             ang = a + da * 0.9 + wig
             pen.line([hand, (hand[0] + math.cos(ang) * L, hand[1] + math.sin(ang) * L)], lw=5.5, smooth=False)
+
+    def _tunic(self, pen, P, t):
+        """Túnica romana (o toga, con banda cruzada) que cubre del hombro a la mitad del muslo."""
+        hx, hy = P["hip"]
+        nx, ny = P["neck"]
+        L = math.hypot(nx - hx, ny - hy) or 1
+        d = ((nx - hx) / L, (ny - hy) / L)  # hacia arriba por el torso
+        n = (-d[1], d[0])
+        sx, sy = hx + d[0] * L * 0.8, hy + d[1] * L * 0.8
+        sw = math.sin(t * 3) * 3
+        def at(bx, by, w, k):
+            return (bx + n[0] * w + d[0] * k, by + n[1] * w + d[1] * k)
+        pts = [at(sx, sy, -24, 0), at(sx, sy, 24, 0), at(hx, hy, 34 + sw, -40), at(hx, hy, 12, -46),
+               at(hx, hy, -12, -44), at(hx, hy, -34 - sw, -40)]
+        pen.shape(pts, self.cloth, lw=6)
+        if self.outfit == "toga":
+            pen.line([at(sx, sy, -22, -2), at(hx, hy, 0, 10), at(hx, hy, 30, -30)], lw=16,
+                     color=shade(self.cloth, 0.78), smooth=True)
+        else:
+            pen.line([at(hx, hy, -27, 12), at(hx, hy, 27, 12)], lw=8, color=hexrgb("#6B4423"), smooth=False)
 
     def _foot(self, pen, knee, foot):
         pen.line([foot, (foot[0] + 16, foot[1] + 1)], lw=12.5, smooth=False)

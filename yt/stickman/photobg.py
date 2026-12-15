@@ -30,6 +30,9 @@ SCENE_QUERIES = {
     "ice": ["glacier snow mountains", "snow landscape"],
     "storm": ["storm clouds landscape", "thunderstorm"],
     "sea": ["ocean waves", "sea"],
+    "roman": ["pompeii ruins", "roman ruins"],
+    "ashfall": ["volcano ash cloud", "volcanic eruption smoke"],
+    "coast": ["mediterranean coast", "bay of naples"],
     "city": ["ancient ruins", "old town street"],
 }
 GRADES = {  # (saturación, contraste, brillo, tinte RGB, mezcla de tinte)
@@ -45,7 +48,8 @@ GRADES = {  # (saturación, contraste, brillo, tinte RGB, mezcla de tinte)
 BG_EXCLUDE = ("elephant", "elephants", "giraffe", "zebra", "lion", "animal", "animals", "wildlife", "safari", "bird",
               "birds", "deer", "antelope", "monkey", "horse", "cow", "cattle", "dog", "cat", "people", "person", "man",
               "woman", "girl", "boy", "tourist", "hiker", "car", "road", "city", "building", "house", "boat", "bridge")
-SCENE_TIME = {"night": "night", "sunset": "sunset", "volcano": "lava", "storm": "storm", "ice": "ice", "cave": "cave"}
+PEOPLE = ("people", "person", "man", "woman", "girl", "boy", "tourist", "tourists", "hiker", "crowd", "selfie", "car")
+SCENE_TIME = {"ashfall": "storm", "night": "night", "sunset": "sunset", "volcano": "lava", "storm": "storm", "ice": "ice", "cave": "cave"}
 
 
 def _grade_name(seg):
@@ -77,6 +81,8 @@ class Backgrounds:
             q = SCENE_QUERIES.get(seg.get("scene", "jungle"))
         if not q:
             return None
+        # con búsqueda propia (p. ej. ruinas) sólo se descartan fotos con gente; si no, todo lo moderno
+        self.lib.exclude = set(PEOPLE) if seg.get("bg") else set(BG_EXCLUDE)
         qs = tuple([q] if isinstance(q, str) else q)
         key = (qs, _grade_name(seg))
         if qs not in self.picked:
