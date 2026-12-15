@@ -37,6 +37,11 @@ jobs:
             ch=$(python -c "import json;print(json.load(open('$f'))['channel'])")
             id=$(python -c "import json;print(json.load(open('$f'))['id'])")
             for v in out/$ch/$id/short_*.mp4; do cp "$v" "previews/stickman/$ch-$id-$(basename $v)"; done
+            # video largo: copia liviana (360p) para revisarlo, y las miniaturas
+            for v in $(ls out/$ch/$id/*.mp4 | grep -v short_); do
+              ffmpeg -v error -y -i "$v" -vf scale=-2:360 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 64k "previews/stickman/$ch-$id-largo-360p.mp4"
+            done
+            for j in out/$ch/$id/*.jpg; do [ -f "$j" ] && cp "$j" "previews/stickman/$ch-$id-$(basename $j)"; done
           done
       - name: Guardar videos completos (largos incluidos) como artefacto
         uses: actions/upload-artifact@v4
