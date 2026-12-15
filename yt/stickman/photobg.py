@@ -64,8 +64,10 @@ def _ff_grade(g):
 
 
 class Backgrounds:
-    def __init__(self, log=print):
-        self.lib = MediaLibrary(WORK_DIR / "_media", vertical=True)
+    def __init__(self, log=print, size=(W, H)):
+        self.size = size
+        self.BW, self.BH = int(size[0] * HEAD) // 2 * 2, int(size[1] * HEAD) // 2 * 2
+        self.lib = MediaLibrary(WORK_DIR / "_media", vertical=size[1] > size[0])
         # fondos "vacíos": sin animales reales, gente, autos ni edificios (no encajan con la época)
         self.lib.exclude = set(BG_EXCLUDE)
         self.log = log
@@ -99,6 +101,7 @@ class Backgrounds:
     def image_surface(self, key, path):
         if key not in self.surfaces:
             im = Image.open(path).convert("RGB")
+            BW, BH = self.BW, self.BH
             sc = max(BW / im.width, BH / im.height)
             im = im.resize((int(im.width * sc + 1), int(im.height * sc + 1)), Image.LANCZOS)
             x0, y0 = (im.width - BW) // 2, int((im.height - BH) * 0.55)
@@ -116,7 +119,9 @@ class Backgrounds:
 class VideoStream:
     """Lee un video de fondo cuadro a cuadro (ya recortado 9:16, con color y loop)."""
 
-    def __init__(self, path, grade):
+    def __init__(self, path, grade, size=(W, H)):
+        BW, BH = int(size[0] * HEAD) // 2 * 2, int(size[1] * HEAD) // 2 * 2
+        self.BW, self.BH = BW, BH
         vf = (f"scale={BW}:{BH}:force_original_aspect_ratio=increase,crop={BW}:{BH},fps=30,"
               f"{_ff_grade(grade)},format=bgra")
         self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", str(path), "-an", "-vf", vf,
@@ -129,7 +134,8 @@ class VideoStream:
         data = self.p.stdout.read(self.n)
         if len(data) == self.n:
             self.buf = bytearray(data)
-            self.surf = cairo.ImageSurface.create_for_data(self.buf, cairo.FORMAT_ARGB32, BW, BH, BW * 4)
+            self.surf = cairo.ImageSurface.create_for_data(self.buf, cairo.FORMAT_ARGB32, self.BW, self.BH,
+                                                           self.BW * 4)
         return self.surf
 
     def close(self):
@@ -139,28 +145,35 @@ class VideoStream:
             pass
 
 
-def paint_bg(ctx, surf, cam, shake, depth=0.55):
-    """Pinta el fondo con la cámara (paralaje suave)."""
-    from .engine import apply_cam
+def paint_bg(ctx, surf, cam, shake, depth=0.55, size=(W, H), vs=1.0):
+    """Pinta el fondo en coordenadas del cuadro, con un zoom y paneo suaves que siguen a la cámara."""
+    ow, oh = size
+    z, cx, cy = cam
+    zd = 1 + (z - 1) * depth
+    dx = -(cx - W / 2) * depth * vs
+    dy = -(cy - H / 2) * depth * vs * 0.5
     ctx.save()
-    apply_cam(ctx, cam, depth, shake)
-    ctx.set_source_surface(surf, -(BW - W) / 2, -(BH - H) / 2)
+    ctx.translate(ow / 2 + dx + shake[0] * depth, oh / 2 + dy + shake[1] * depth)
+    ctx.scale(zd, zd)
+    ctx.set_source_surface(surf, -surf.get_width() / 2, -surf.get_height() / 2)
     ctx.paint()
     ctx.restore()
 
 
-def legibility(ctx, gy):
+def legibility(ctx, gy, size=(W, H)):
     """Degradés oscuros arriba (HUD) y abajo (subtítulos) para que todo se lea sobre la foto."""
-    g = cairo.LinearGradient(0, 0, 0, 420)
+    w, h = size
+    top, y0 = h * 0.22, h * 0.615
+    g = cairo.LinearGradient(0, 0, 0, top)
     g.add_color_stop_rgba(0, 0, 0, 0, 0.55)
     g.add_color_stop_rgba(1, 0, 0, 0, 0)
     ctx.set_source(g)
-    ctx.rectangle(0, 0, W, 420)
+    ctx.rectangle(0, 0, w, top)
     ctx.fill()
-    g = cairo.LinearGradient(0, gy - 60, 0, H)
+    g = cairo.LinearGradient(0, y0, 0, h)
     g.add_color_stop_rgba(0, 0, 0, 0, 0)
     g.add_color_stop_rgba(0.35, 0, 0, 0, 0.35)
     g.add_color_stop_rgba(1, 0, 0, 0, 0.75)
     ctx.set_source(g)
-    ctx.rectangle(0, gy - 60, W, H - gy + 60)
+    ctx.rectangle(0, y0, w, h - y0)
     ctx.fill()

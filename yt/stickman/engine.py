@@ -31,6 +31,7 @@ CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
 DEFAULT_SCALE = {"stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "ptero": 0.8}
 HEIGHT = {"stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "ptero": 120}
 FADE = 0.16  # fundido entre bloques (corto: más ritmo)
+SKY_TOP = [150]  # altura mínima de vuelo (en apaisado se baja para que se vea)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
 MOVES = {"walk", "run", "flee", "chase", "sneak"}
 
@@ -149,7 +150,7 @@ class ActorTrack:
         dist = abs(x - self.x0)
         c.save()
         if self.type == "ptero":
-            yy = lerp(150, GY - 200, self.y) + math.sin(t * 3 + self.seed) * 25
+            yy = lerp(SKY_TOP[0], GY - 200, self.y) + math.sin(t * 3 + self.seed) * 25
             c.translate(x, yy)
             c.scale(self.scale * self.facing, self.scale)
             self.fig.draw(pen, t + self.seed)
@@ -334,7 +335,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     workdir.mkdir(parents=True, exist_ok=True)
     segs = sh["segments"]
     lang = channel.get("language", "es")
-    rate = channel.get("voice_rate_short") or channel.get("voice_rate")
+    rate = sh.get("voice_rate") or channel.get("voice_rate_short") or channel.get("voice_rate")
     labels = {"meter": channel.get("meter_label", "SUPERVIVENCIA" if lang == "es" else "SURVIVAL")}
     rnd = random.Random(sh.get("title", "x"))
 
@@ -361,6 +362,20 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     total = t + 0.6
     log(f"   voz: {len(segs)} bloques, {total:.1f}s")
 
+    # formato: vertical (Shorts) o apaisado 16:9 (videos largos). El mundo se dibuja siempre en las
+    # coordenadas verticales (1080 de ancho, piso en GY) y en apaisado se lo mira con una "vista" escalada.
+    OW, OH = size
+    land = OW > OH
+    VS = OW / W if land else 1.0
+    SKY_TOP[0] = GY - OH * 0.78 / VS if land else 150
+
+    def view(c):
+        c.identity_matrix()
+        if land:
+            c.translate(0, OH * 0.86)
+            c.scale(VS, VS)
+            c.translate(0, -GY)
+
     # 2) armar pistas de actores (continuidad de posición entre bloques)
     tracks, last_x, scenes, kinds, last_tr = [], {}, [], {}, {}
     for i, seg in enumerate(segs):
@@ -371,6 +386,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 a = {**{k: v for k, v in kinds[aid].items() if k in ("type", "color", "band", "outfit", "cloth")}, **a}
             kinds[aid] = {**kinds.get(aid, {}), **a}
             tr = ActorTrack(a, last_x.get(a.get("id", a.get("type"))), durs[i], rnd, prev=last_tr.get(aid))
+            if land:
+                tr.scale *= 0.48
             trs.append(tr)
             last_x[tr.id] = tr.end_x()
             last_tr[aid] = tr
@@ -385,7 +402,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     # 2b) fondos realistas (fotos / videos libres) por bloque
     from .photobg import Backgrounds, VideoStream, legibility, paint_bg
     use_real = sh.get("real_bg", channel.get("real_bg", True))
-    bgsrc = Backgrounds(log) if use_real else None
+    bgsrc = Backgrounds(log, (OW, OH)) if use_real else None
     bg_info = [bgsrc.resolve(seg) if bgsrc else None for seg in segs]
 
     # 3) sonido
@@ -488,18 +505,18 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             ctas.append((starts[i] + 0.1, starts[i] + max(1.5, durs[i] - 0.1), label))
     ass = workdir / "subs.ass"
     accent = channel.get("style", {}).get("accent", "#FFD400")
-    build_ass(words, ass, size, True, accent, flashes=(), ctas=(), margin_v=int(H * 0.215))
+    build_ass(words, ass, size, not land, accent, flashes=(), ctas=(), margin_v=int(OH * (0.06 if land else 0.215)))
 
     # 5) cuadros -> ffmpeg (video + subtítulos + audio en una pasada)
     vf = f"ass={ass}:fontsdir={FONTS_DIR},drawbox=x=0:y=ih-14:w='iw*t/{total:.3f}':h=14:color=0x{accent.lstrip('#')}@0.95:t=fill"
     cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
-           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", str(audio), "-vf", vf,
+           "-s", f"{OW}x{OH}", "-r", str(FPS), "-i", "-", "-i", str(audio), "-vf", vf,
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR),
            "-shortest", "-movflags", "+faststart", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)  # último cuadro del bloque anterior (fundido)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH)
+    snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH)  # último cuadro del bloque anterior (fundido)
     grain = _grain_surface()
     mid_surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W + 2 * MID_M, H)
     mid_key = [None, -1]
@@ -508,7 +525,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     ctx = cairo.Context(surf)
     nframes = int(total * FPS)
     clean = workdir / "clean_frame.png"
-    clean_at = int(nframes * 0.3)
+    ts = sh.get("thumb_segment")
+    clean_at = int((starts[ts] + durs[ts] * 0.45) * FPS) if ts is not None and ts < len(segs) else int(nframes * 0.3)
     meters = []
     mp = None
     for seg in segs:
@@ -526,7 +544,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             seg, D, tl = segs[i], durs[i], t - starts[i]
             u = clamp(tl / D)
             pen = Pen(ctx, boil=fi // 4)
-            ctx.identity_matrix()
+            view(ctx)
             sc = scenes[i]
             # foco de cámara
             focus = None
@@ -558,17 +576,28 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     if stream[0] is None or stream[1] != bgi[0]:
                         if stream[0]:
                             stream[0].close()
-                        stream[:] = [VideoStream(bgi[2], bgi[0][1]), bgi[0]]
+                        stream[:] = [VideoStream(bgi[2], bgi[0][1], (OW, OH)), bgi[0]]
                     bsurf = stream[0].next()
                 else:
                     bsurf = bgsrc.image_surface(bgi[0], bgi[2])
+                ctx.identity_matrix()
                 if bsurf is not None:
-                    paint_bg(ctx, bsurf, cam, shake)
-                legibility(ctx, GY)
+                    paint_bg(ctx, bsurf, cam, shake, size=(OW, OH), vs=VS)
+                legibility(ctx, GY, size=(OW, OH))
+                view(ctx)
             if not bgi:
-                sc.sky(pen, t)
+                if land:  # el cielo cubre todo el cuadro apaisado
+                    ctx.save()
+                    ctx.identity_matrix()
+                    ctx.scale(VS, VS)
+                    sc.sky(pen, t)
+                    ctx.restore()
+                else:
+                    sc.sky(pen, t)
                 ctx.save()
                 apply_cam(ctx, cam, 0.3, shake)
+                if land:  # montañas más abajo para que entren en el cuadro
+                    ctx.translate(0, 260)
                 sc.far(pen, t)
                 ctx.restore()
             # capa media (árboles): se redibuja cada 4 cuadros (al ritmo del 'temblor') en una superficie
@@ -623,10 +652,22 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             ctx.restore()
             for f in fxs:
                 if f in ("rain", "snow", "ash", "lightning", "night", "vignette", "red", "meteor"):
-                    fx_overlay(pen, f, t, u)
+                    if land:
+                        ctx.save()
+                        ctx.identity_matrix()
+                        ctx.scale(VS, VS)  # partículas en todo el cuadro
+                        fx_overlay(pen, f, t, u)
+                        ctx.restore()
+                    else:
+                        fx_overlay(pen, f, t, u)
             # HUD
+            ctx.identity_matrix()
+            if land:
+                ctx.translate(10, -84)
+                ctx.scale(0.8, 0.8)
             mprev, mval = meters[i]
             hud(pen, clocks[i], mval, mprev if mprev is not None else mval, u, t, labels)
+            ctx.identity_matrix()
             # texto pop (gancho al inicio)
             pop = seg.get("pop") or (hook_title if i == 0 else None)
             if pop:
@@ -638,13 +679,25 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                                       seg.get("pop_color", "#FFD400"), "#141414", 12)
                     sw = spr.get_width()
                     fit = min(1.0, (W - 90) / sw)
-                    draw_sprite(ctx, spr, W / 2, 520, k * fit, math.sin(t * 3) * 0.03 - 0.03, a)
+                    if land:
+                        fit = min(0.85, OW * 0.7 / sw)
+                    draw_sprite(ctx, spr, OW / 2, OH * 0.29 if land else 520, k * fit,
+                                math.sin(t * 3) * 0.03 - 0.03, a)
             if seg.get("cta"):
+                if land:
+                    ctx.translate(OW * 0.74 - W / 2 * 0.75, -150)
+                    ctx.scale(0.75, 0.75)
                 draw_cta(pen, tl, D, lang)
+                ctx.identity_matrix()
             # textura de papel muy sutil + fundido desde el bloque anterior
-            ctx.identity_matrix()
+            view(ctx)
+            if land:
+                ctx.identity_matrix()
+                ctx.scale(VS, VS)
+                ctx.translate(0, -(H - OH / VS) / 2)
             ctx.set_source_surface(sc.overlay(grain), 0, 0)
             ctx.paint()
+            ctx.identity_matrix()
             if i > 0 and tl < FADE:
                 ctx.set_source_surface(snap, 0, 0)
                 ctx.paint_with_alpha(1 - ease(tl / FADE))

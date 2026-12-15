@@ -81,7 +81,14 @@ def process(path: Path, do_upload: bool) -> bool:
 
     # Video largo (si el guion lo tiene y todavía no se subió)
     if has_long and not result.get("video_id"):
-        info = render(data["segments"], ch, LONG_SIZE, work / "long", long_mp4, cache, log)
+        if data.get("engine") == "stickman":
+            from .stickman.engine import render_short as render_stick
+            long_spec = {"segments": data["segments"], "music": data.get("music"), "title": data.get("title", ""),
+                         "voice_rate": ch.get("voice_rate"),
+                         "thumb_segment": data.get("thumb_segment")}
+            info = render_stick(long_spec, ch, LONG_SIZE, work / "long", long_mp4, log, hook_title=data.get("hook"))
+        else:
+            info = render(data["segments"], ch, LONG_SIZE, work / "long", long_mp4, cache, log)
         thumb = make_thumbnail(info["clean_frame"], data["thumbnail_text"], out / "thumbnail.jpg", accent)
         if data.get("thumbnails"):  # miniaturas llamativas: la primera es la que se sube
             variants = build_all(data, ch, info["clean_frame"], log)
