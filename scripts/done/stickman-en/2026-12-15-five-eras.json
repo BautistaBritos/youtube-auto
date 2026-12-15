@@ -2650,5 +2650,15 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "Ios-kaKMMcA",
+      "eJTMhDaVgrg",
+      "VXo2In8o3ZM"
+    ],
+    "rendered_at": "2026-12-15T02:51:07Z",
+    "duration": 383.63431250000014,
+    "video_id": "lOv2z5RA4R4"
+  }
 }
