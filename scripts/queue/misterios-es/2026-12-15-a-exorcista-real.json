@@ -305,5 +305,10 @@
         }
       ]
     }
-  ]
+  ],
+  "result_partial": {
+    "short_ids": [],
+    "rendered_at": "2026-12-14T23:54:29Z",
+    "duration": 401.592
+  }
 }
