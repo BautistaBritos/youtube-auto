@@ -117,10 +117,22 @@ def publish(ch_id, mp4, caption, log=print):
     size = Path(mp4).stat().st_size
     chunk = size if size <= 64 * 2**20 else 10 * 2**20
     n = 1 if chunk == size else math.floor(size / chunk)
-    d = _post(ch_id, "/v2/post/publish/video/init/", {
-        "post_info": {"title": caption[:2200], "privacy_level": privacy, "disable_duet": False,
-                      "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": 1500},
-        "source_info": {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": n}})
+    src = {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": n}
+    mode = os.environ.get("TIKTOK_MODE", "direct")
+    d = None
+    if mode == "direct":
+        try:
+            d = _post(ch_id, "/v2/post/publish/video/init/", {
+                "post_info": {"title": caption[:2200], "privacy_level": privacy, "disable_duet": False,
+                              "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": 1500},
+                "source_info": src})
+        except RuntimeError as e:
+            if "unaudited" not in str(e):
+                raise
+            log("   (TikTok: la app todavía no está aprobada para publicar directo; va como borrador a la bandeja)")
+    if d is None:  # borrador en la bandeja de TikTok: el dueño lo publica con un toque
+        privacy = "BORRADOR"
+        d = _post(ch_id, "/v2/post/publish/inbox/video/init/", {"source_info": src})
     pid, url = d["publish_id"], d["upload_url"]
     with open(mp4, "rb") as fh:
         for i in range(n):

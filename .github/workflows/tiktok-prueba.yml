@@ -38,7 +38,9 @@ jobs:
           CANAL: ${{ inputs.canal }}
           VIDEO: ${{ inputs.video }}
           TEXTO: ${{ inputs.texto }}
-        run: python -m yt.tiktok publicar "$CANAL" "$VIDEO" "$TEXTO" | tee -a $GITHUB_STEP_SUMMARY
+        run: |
+          set -o pipefail
+          python -m yt.tiktok publicar "$CANAL" "$VIDEO" "$TEXTO" | tee -a $GITHUB_STEP_SUMMARY
       - name: Guardar token renovado (cifrado)
         if: always()
         run: |
