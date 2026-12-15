@@ -4,7 +4,7 @@
 <body><main>
 <nav class="top"><a href="index.html">Inicio / Home</a><a href="terminos.html">Términos / Terms</a></nav>
 <h1>Privacy <span>Policy</span></h1>
-<p class="muted">Last updated: December 14, 2026 · Lo Que Ocultó / What History Hid Uploader</p>
+<p class="muted">Last updated: December 15, 2026 · Lo Que Ocultó / What History Hid Uploader</p>
 
 <h2>1. Use of YouTube API Services</h2>
 <p>This application uses <b>YouTube API Services</b> (YouTube Data API v3). By using it, you agree to be bound by the
@@ -35,7 +35,18 @@ Data Policy</a>, including the Limited Use requirements.</p>
 When access is revoked, the stored refresh token stops working and is deleted from GitHub Secrets within 7 days.
 Any stored API data (video IDs) is deleted or refreshed at least every 30 days, or immediately on request.</p>
 
-<h2>6. Contact</h2>
+<h2>6. TikTok</h2>
+<p>The same internal tool also publishes the owner's own short videos to the owner's TikTok accounts ("Lo Que Ocultó la
+Historia", "Stickman vs la Historia", "Fútbol Oculto" and their English versions) through the TikTok Content Posting API
+and Login Kit. With the owner's authorization (scopes <code>user.info.basic</code>, <code>video.upload</code> and
+<code>video.publish</code>) it only reads the authorized account's basic profile (to confirm it is the right account)
+and uploads the owner's original videos with their caption. It does not access data from any other TikTok user or
+viewer. The only stored data is the account's OAuth token, kept encrypted. Data is handled according to the
+<a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> and the
+<a href="https://www.tiktok.com/legal/page/global/tik-tok-developer-terms-of-service/en">TikTok Developer Terms</a>.
+Access can be revoked at any time in the TikTok app (Settings and privacy → Security → Manage app permissions).</p>
+
+<h2>7. Contact</h2>
 <p>Questions or deletion requests:
 <a href="https://github.com/BautistaBritos/youtube-auto/issues">github.com/BautistaBritos/youtube-auto/issues</a>.</p>
 
@@ -47,5 +58,6 @@ Any stored API data (video IDs) is deleted or refreshed at least every 30 days, 
 sube videos y miniaturas a los canales propios del titular, con su autorización. No accede a datos de otros usuarios,
 no comparte ni vende información, y guarda únicamente el token de autorización cifrado. El acceso puede revocarse en
 <a href="https://security.google.com/settings/security/permissions">la página de seguridad de Google</a>; al revocarlo,
-el token se elimina en un plazo de 7 días.</p>
+el token se elimina en un plazo de 7 días. Lo mismo vale para las cuentas propias de TikTok: la herramienta solo sube
+videos originales del titular con su autorización, y el permiso se revoca desde la app de TikTok.</p>
 </main></body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conectar TikTok · Connect TikTok</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css">
+<style>#code{font-family:monospace;word-break:break-all;background:#191c22;padding:12px;border-radius:8px;color:#fff}
+button{font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#2EE06F;cursor:pointer;margin-top:10px}</style>
+</head><body><main>
+<nav class="top"><a href="index.html">Inicio / Home</a><a href="privacidad.html">Privacidad / Privacy</a><a href="terminos.html">Términos / Terms</a></nav>
+<h1>Conectar <span>TikTok</span></h1>
+<p id="msg">Esta página recibe la autorización de TikTok. / This page receives TikTok's authorization.</p>
+<div id="box" hidden>
+<p><b>Cuenta / Account:</b> <span id="state"></span></p>
+<p>Copiá este código y pegalo en GitHub → Actions → «TikTok: conectar cuenta». Vence en unos minutos.<br>
+Copy this code into GitHub → Actions → "TikTok: conectar cuenta". It expires in a few minutes.</p>
+<div id="code"></div><button id="copy">Copiar / Copy</button>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const code = q.get("code"), err = q.get("error");
+if (code) {
+  document.getElementById("box").hidden = false;
+  document.getElementById("code").textContent = code;
+  document.getElementById("state").textContent = q.get("state") || "";
+  document.getElementById("copy").onclick = () => navigator.clipboard.writeText(code).then(() => {
+    document.getElementById("copy").textContent = "¡Copiado! / Copied!"; });
+} else if (err) {
+  document.getElementById("msg").textContent = "TikTok devolvió un error / TikTok returned an error: " + err + " — " + (q.get("error_description") || "");
+}
+</script>
+<p class="muted">El código no se envía a ningún lado desde esta página. / The code is never sent anywhere from this page.</p>
+</main></body></html>
