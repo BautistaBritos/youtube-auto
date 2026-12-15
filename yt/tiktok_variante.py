@@ -21,10 +21,10 @@ YT = {
     "stickman-en": ("Stickman vs History", "@stickmanvshistory-tv"),
     "futbol-en": ("Football Uncovered", "@footballuncovered_en"),
 }
-MID = {"es": "¡Seguinos para más! Y los videos completos están en YouTube.",
-       "en": "Follow for more! And the full videos are on YouTube."}
-END = {"es": "¡Seguinos y buscá {n} en YouTube para ver el video completo!",
-       "en": "Follow us, and search {n} on YouTube to watch the full video!"}
+MID = {"es": "¡Seguinos para más! Y suscribite a {n} en YouTube, que ahí están los videos completos.",
+       "en": "Follow for more! And subscribe to {n} on YouTube for the full videos."}
+END = {"es": "¡Seguinos acá y suscribite a nuestro canal de YouTube, {n}, para ver el video completo!",
+       "en": "Follow us here, and subscribe to our YouTube channel, {n}, to watch the full video!"}
 CTA_WORDS = re.compile(r"suscrib|subscrib", re.I)
 
 
@@ -42,7 +42,7 @@ def variante(data):
         cta_idx = [i for i, s in enumerate(segs) if s.get("cta") or CTA_WORDS.search(s.get("text", ""))]
         for i in cta_idx:
             last = i == len(segs) - 1
-            segs[i]["text"] = END[lang].format(n=name) if last else MID[lang]
+            segs[i]["text"] = (END if last else MID)[lang].format(n=name)
             if segs[i].get("cta") and isinstance(segs[i]["cta"], str):
                 segs[i]["cta"] = "SEGUINOS  +  YOUTUBE" if lang == "es" else "FOLLOW  +  YOUTUBE"
             elif data.get("engine") != "stickman":
@@ -57,7 +57,7 @@ def variante(data):
         sh["cta_lang"] = f"tt-{lang}"
         tags = [h for h in data.get("hashtags", []) if h.lower() not in ("#shorts",)][:6]
         tags += ["#fyp", "#parati"] if lang == "es" else ["#fyp", "#foryou"]
-        more = "Video completo en YouTube:" if lang == "es" else "Full video on YouTube:"
+        more = "Video completo en YouTube (suscribite):" if lang == "es" else "Full video on YouTube (subscribe):"
         captions.append(f"{sh['title']}\n{more} {handle}\n{' '.join(tags)}")
     return out, captions
 

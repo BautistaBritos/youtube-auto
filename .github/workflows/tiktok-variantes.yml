@@ -44,7 +44,7 @@ jobs:
             cp "/tmp/tt/$b.json" /tmp/guion.json
             python -m yt.build --no-upload /tmp/guion.json || { echo "falló $f"; continue; }
             for v in out/$ch/$id/short_*.mp4; do cp "$v" "tiktok/$ch-$b-$(basename $v)"; done
-            { echo "=== $ch / $b ==="; cat "/tmp/tt/$b.txt"; echo; echo; } >> tiktok/textos-para-tiktok.txt
+            { echo "=== $b ==="; cat "/tmp/tt/$b.txt"; echo; echo; } >> "tiktok/$ch-textos-para-tiktok.txt"
           done
           ls -la tiktok
       - name: Publicar para descargar (Releases)
@@ -53,4 +53,4 @@ jobs:
         run: |
           tag="tiktok-${{ github.run_number }}"
           gh release create "$tag" tiktok/* --title "Videos para TikTok (${{ github.run_number }})" \
-            --notes "Shorts en versión TikTok (cierre: seguinos + video completo en YouTube). Los textos para cada publicación están en textos-para-tiktok.txt."
+            --notes "Shorts en versión TikTok (cierre: seguinos + video completo en YouTube). Los textos de cada publicación están en <canal>-textos-para-tiktok.txt."
