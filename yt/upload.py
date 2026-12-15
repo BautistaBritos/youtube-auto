@@ -41,6 +41,18 @@ def next_slot(hhmm: str | None) -> str | None:
     return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _fit_tags(tags, limit=490):
+    """YouTube rechaza el video si las tags suman más de 500 (las de varias palabras cuentan con comillas)."""
+    out, n = [], 0
+    for t in dict.fromkeys(t.strip() for t in tags if t and t.strip()):
+        k = len(t) + (2 if " " in t else 0) + (1 if out else 0)
+        if n + k > limit:
+            continue
+        out.append(t)
+        n += k
+    return out
+
+
 def upload_video(yt, path, title, description, tags, channel, thumbnail=None, publish_at=None, log=print):
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
@@ -51,7 +63,7 @@ def upload_video(yt, path, title, description, tags, channel, thumbnail=None, pu
     if publish_at and privacy == "public":
         status.update(privacyStatus="private", publishAt=publish_at)
     body = {
-        "snippet": {"title": title[:100], "description": description[:4900], "tags": tags,
+        "snippet": {"title": title[:100], "description": description[:4900], "tags": _fit_tags(tags),
                     "categoryId": str(up.get("category_id", "27")),
                     "defaultLanguage": up.get("default_language", channel.get("language")),
                     "defaultAudioLanguage": up.get("default_language", channel.get("language"))},

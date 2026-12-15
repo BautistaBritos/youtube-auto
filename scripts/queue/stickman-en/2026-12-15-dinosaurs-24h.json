@@ -1,0 +1,371 @@
+{
+  "id": "2026-12-15-dinosaurs-24h",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "description": "Could you survive 24 hours in the age of the dinosaurs? T. rex, Alamosaurus, Quetzalcoatlus... and an asteroid.",
+  "hashtags": [
+    "#stickman",
+    "#dinosaurs",
+    "#trex",
+    "#survival",
+    "#funfacts",
+    "#history",
+    "#prehistoric",
+    "#animation",
+    "#didyouknow",
+    "#jurassicpark",
+    "#science",
+    "#paleontology"
+  ],
+  "tags": [
+    "stickman",
+    "dinosaurs",
+    "t rex",
+    "survive 24 hours",
+    "could you survive",
+    "fun facts",
+    "prehistoric",
+    "cretaceous",
+    "asteroid",
+    "quetzalcoatlus",
+    "alamosaurus",
+    "animation",
+    "did you know",
+    "history",
+    "jurassic park",
+    "jurassic world",
+    "paleontology",
+    "stickman vs history",
+    "what if",
+    "time machine",
+    "survive 24 hours with dinosaurs",
+    "tyrannosaurus rex",
+    "real dinosaurs",
+    "pterosaur",
+    "dinosaur extinction",
+    "68 million years ago",
+    "time travel",
+    "animated shorts",
+    "stickman animation",
+    "dinosaur facts",
+    "prehistoric survival",
+    "cartoon",
+    "history in 60 seconds"
+  ],
+  "shorts": [
+    {
+      "title": "Could You Survive 24 Hours With Dinosaurs?",
+      "hook": "COULD YOU SURVIVE 24H WITH DINOSAURS?",
+      "description": "A time machine drops you 68 million years in the past. Can you make it to hour 24?",
+      "music": "monkeys-spinning-monkeys",
+      "segments": [
+        {
+          "text": "A time machine drops you 68 million years ago. Mission: survive 24 hours.",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "clock": "00:00",
+          "meter": 100,
+          "fx": [
+            "flash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "x": 0.45,
+              "do": "jump",
+              "hops": 1,
+              "face": "shock",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "First, the heat: there was no ice even at the poles.",
+          "scene": "jungle",
+          "cam": "close",
+          "meter": 95,
+          "pop": "NO ICE AT THE POLES",
+          "actors": [
+            {
+              "id": "palito",
+              "do": "facepalm",
+              "face": "sad",
+              "sweat": true
+            }
+          ]
+        },
+        {
+          "text": "You're thirsty. But your body has never met those microbes: one sip and you're sick.",
+          "scene": "river",
+          "cam": "pan_right",
+          "clock": "01:00",
+          "meter": 90,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.2,
+              "to": 0.6,
+              "do": "walk",
+              "face": "normal",
+              "then": "think"
+            }
+          ],
+          "pop": "DON'T DRINK THAT!"
+        },
+        {
+          "text": "Hour three: hunger. Grass barely existed, and lots of plants were poisonous.",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "clock": "03:00",
+          "meter": 80,
+          "pop": "GRASS? BARELY",
+          "props": [
+            {
+              "type": "bush",
+              "x": 0.72
+            }
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "think",
+              "icon": "?",
+              "prop": "berries"
+            }
+          ]
+        },
+        {
+          "text": "Suddenly, the ground shakes.",
+          "scene": "plains",
+          "cam": "close",
+          "fx": [
+            "shake"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "scared",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "Relax: it's an Alamosaurus. A hundred feet long, but it only eats plants!",
+          "scene": "plains",
+          "cam": "zoom_out",
+          "meter": 85,
+          "pop": "ALAMOSAURUS: 100 FT!",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.22,
+              "do": "wave",
+              "face": "happy",
+              "scale": 0.8
+            },
+            {
+              "id": "alamo",
+              "type": "longneck",
+              "x": 1.3,
+              "to": 0.62,
+              "do": "walk",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Hey! Subscribe for more videos and don't miss anything on this channel!",
+          "scene": "jungle",
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "But where there's food, there are hunters.",
+          "scene": "jungle",
+          "cam": "close",
+          "clock": "06:00",
+          "meter": 70,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.4,
+              "do": "stand",
+              "face": "shock",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "A T. rex: the strongest bite of any land animal. It crushed bones!",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "focus": "rex",
+          "meter": 30,
+          "pop": "RECORD BITE",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.18,
+              "do": "scared",
+              "scale": 0.75
+            },
+            {
+              "id": "rex",
+              "type": "trex",
+              "x": 0.72,
+              "do": "roar",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Run! It went about twelve miles per hour: you barely escape.",
+          "scene": "jungle",
+          "cam": "pan_left",
+          "meter": 40,
+          "pop": "12 MPH",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.42,
+              "to": -0.25,
+              "do": "flee",
+              "until": 0.95,
+              "scale": 0.8
+            },
+            {
+              "id": "rex",
+              "x": 1.25,
+              "to": 0.4,
+              "do": "chase",
+              "until": 1.0,
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "You hide behind a rock. Bad idea: it had an incredible nose.",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "focus": "palito",
+          "meter": 25,
+          "pop": "BLOODHOUND NOSE",
+          "props": [
+            {
+              "type": "bigrock",
+              "x": 0.36
+            }
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.22,
+              "do": "crouch",
+              "face": "scared",
+              "sweat": true,
+              "scale": 0.8
+            },
+            {
+              "id": "rex",
+              "x": 0.95,
+              "to": 0.82,
+              "do": "walk",
+              "facing": "left",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "At sunset, a Quetzalcoatlus: giraffe-tall, with a thirty-three-foot wingspan.",
+          "scene": "sunset",
+          "cam": "wide",
+          "clock": "18:00",
+          "meter": 20,
+          "pop": "33 FT WINGS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "scared",
+              "scale": 0.8
+            },
+            {
+              "id": "quetza",
+              "type": "ptero",
+              "x": 1.3,
+              "to": -0.4,
+              "do": "fly",
+              "y": 0.3,
+              "scale": 1.3,
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "At night, with no fire, every sound is scary. And yes: mosquitoes existed.",
+          "scene": "night",
+          "cam": "zoom_in",
+          "clock": "21:00",
+          "meter": 15,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "sit",
+              "face": "scared",
+              "icon": "!"
+            }
+          ],
+          "pop": "MOSQUITOES EXISTED"
+        },
+        {
+          "text": "Make it to hour twenty-four and you win. Unless the asteroid hits.",
+          "scene": "volcano",
+          "cam": "zoom_out",
+          "clock": "23:59",
+          "meter": 1,
+          "fx": [
+            "meteor",
+            "ash",
+            "shake"
+          ],
+          "pop": "THE ASTEROID?",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.42,
+              "do": "scared",
+              "face": "shock"
+            }
+          ]
+        },
+        {
+          "text": "Would you survive? Smash like, share it and subscribe, because Pompeii is next!",
+          "scene": "jungle",
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "wave"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

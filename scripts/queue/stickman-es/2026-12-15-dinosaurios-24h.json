@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-15-dinosaurios-24h",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "description": "¿Podrías sobrevivir 24 horas en la época de los dinosaurios? T-rex, Alamosaurus, Quetzalcoatlus... y un asteroide.",
+  "hashtags": [
+    "#stickman",
+    "#dinosaurios",
+    "#trex",
+    "#sobrevivir",
+    "#curiosidades",
+    "#historia",
+    "#prehistoria",
+    "#animacion",
+    "#datoscuriosos",
+    "#jurassicpark",
+    "#ciencia",
+    "#paleontologia"
+  ],
+  "tags": [
+    "stickman",
+    "dinosaurios",
+    "t rex",
+    "sobrevivir 24 horas",
+    "sobrevivirías",
+    "curiosidades",
+    "prehistoria",
+    "cretácico",
+    "asteroide",
+    "quetzalcoatlus",
+    "alamosaurus",
+    "animación",
+    "datos curiosos",
+    "historia",
+    "jurassic park",
+    "jurassic world",
+    "paleontología",
+    "stickman vs la historia",
+    "qué pasaría si",
+    "máquina del tiempo",
+    "sobrevivir 24 horas con dinosaurios",
+    "tiranosaurio rex",
+    "dinosaurios reales",
+    "pterosaurio",
+    "extinción de los dinosaurios",
+    "hace 68 millones de años",
+    "viaje en el tiempo",
+    "shorts animados",
+    "stickman animación",
+    "palito"
+  ],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías 24 horas con dinosaurios?",
+      "hook": "¿SOBREVIVIRÍAS 24 H CON DINOSAURIOS?",
+      "description": "Una máquina del tiempo te deja 68 millones de años atrás. ¿Llegás a la hora 24?",
+      "music": "monkeys-spinning-monkeys",
+      "segments": [
+        {
+          "text": "Una máquina del tiempo te deja hace 68 millones de años. Misión: sobrevivir 24 horas.",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "clock": "00:00",
+          "meter": 100,
+          "fx": [
+            "flash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "x": 0.45,
+              "do": "jump",
+              "hops": 1,
+              "face": "shock",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "Primero, el calor: no había hielo ni en los polos.",
+          "scene": "jungle",
+          "cam": "close",
+          "meter": 95,
+          "pop": "SIN HIELO EN LOS POLOS",
+          "actors": [
+            {
+              "id": "palito",
+              "do": "facepalm",
+              "face": "sad",
+              "sweat": true
+            }
+          ]
+        },
+        {
+          "text": "Tenés sed. Pero tu cuerpo nunca vio esos microbios: un trago y te enfermás.",
+          "scene": "river",
+          "cam": "pan_right",
+          "clock": "01:00",
+          "meter": 90,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.2,
+              "to": 0.6,
+              "do": "walk",
+              "face": "normal",
+              "then": "think"
+            }
+          ],
+          "pop": "¡NO TOMES DE AHÍ!"
+        },
+        {
+          "text": "Hora tres: hambre. Casi no había pasto, y muchas plantas eran venenosas.",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "clock": "03:00",
+          "meter": 80,
+          "pop": "¿PASTO? CASI NADA",
+          "props": [
+            {
+              "type": "bush",
+              "x": 0.72
+            }
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "think",
+              "icon": "?",
+              "prop": "berries"
+            }
+          ]
+        },
+        {
+          "text": "De repente, la tierra tiembla.",
+          "scene": "plains",
+          "cam": "close",
+          "fx": [
+            "shake"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "scared",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "Tranquilo: es un Alamosaurus. ¡Treinta metros, pero solo come plantas!",
+          "scene": "plains",
+          "cam": "zoom_out",
+          "meter": 85,
+          "pop": "ALAMOSAURUS: ¡30 METROS!",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.22,
+              "do": "wave",
+              "face": "happy",
+              "scale": 0.8
+            },
+            {
+              "id": "alamo",
+              "type": "longneck",
+              "x": 1.3,
+              "to": 0.62,
+              "do": "walk",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "¡Ey! Suscribite para más videos y no te pierdas nada de este canal.",
+          "scene": "jungle",
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "Pero donde hay comida, hay cazadores.",
+          "scene": "jungle",
+          "cam": "close",
+          "clock": "06:00",
+          "meter": 70,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.4,
+              "do": "stand",
+              "face": "shock",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "Un T-rex: la mordida más fuerte de cualquier animal terrestre. ¡Partía huesos!",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "focus": "rex",
+          "meter": 30,
+          "pop": "MORDIDA RÉCORD",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.18,
+              "do": "scared",
+              "scale": 0.75
+            },
+            {
+              "id": "rex",
+              "type": "trex",
+              "x": 0.72,
+              "do": "roar",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "¡Corré! Iba a unos veinte kilómetros por hora: te escapás por poco.",
+          "scene": "jungle",
+          "cam": "pan_left",
+          "meter": 40,
+          "pop": "20 KM/H",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.42,
+              "to": -0.25,
+              "do": "flee",
+              "until": 0.95,
+              "scale": 0.8
+            },
+            {
+              "id": "rex",
+              "x": 1.25,
+              "to": 0.4,
+              "do": "chase",
+              "until": 1.0,
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Te escondés atrás de una roca. Mala idea: tenía un olfato tremendo.",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "focus": "palito",
+          "meter": 25,
+          "pop": "OLFATO DE SABUESO",
+          "props": [
+            {
+              "type": "bigrock",
+              "x": 0.36
+            }
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.22,
+              "do": "crouch",
+              "face": "scared",
+              "sweat": true,
+              "scale": 0.8
+            },
+            {
+              "id": "rex",
+              "x": 0.95,
+              "to": 0.82,
+              "do": "walk",
+              "facing": "left",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "Al atardecer, un Quetzalcoatlus: alto como una jirafa, con alas de diez metros.",
+          "scene": "sunset",
+          "cam": "wide",
+          "clock": "18:00",
+          "meter": 20,
+          "pop": "ALAS DE 10 METROS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "scared",
+              "scale": 0.8
+            },
+            {
+              "id": "quetza",
+              "type": "ptero",
+              "x": 1.3,
+              "to": -0.4,
+              "do": "fly",
+              "y": 0.3,
+              "scale": 1.3,
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "De noche, sin fuego, cada ruido asusta. Y sí: ya había mosquitos.",
+          "scene": "night",
+          "cam": "zoom_in",
+          "clock": "21:00",
+          "meter": 15,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "sit",
+              "face": "scared",
+              "icon": "!"
+            }
+          ],
+          "pop": "MOSQUITOS: YA EXISTÍAN"
+        },
+        {
+          "text": "Si llegás a la hora veinticuatro, ganaste. Salvo que caiga el asteroide.",
+          "scene": "volcano",
+          "cam": "zoom_out",
+          "clock": "23:59",
+          "meter": 1,
+          "fx": [
+            "meteor",
+            "ash",
+            "shake"
+          ],
+          "pop": "¿EL ASTEROIDE?",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.42,
+              "do": "scared",
+              "face": "shock"
+            }
+          ]
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite, que se viene Pompeya!",
+          "scene": "jungle",
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "wave"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
