@@ -33,7 +33,7 @@ def generate(prompt, outdir: Path, log=print, seed=7):
     if out.exists():
         return out
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{MODEL}"
-    body = {"prompt": full, "steps": 8, "seed": seed}
+    body = {"prompt": full, "steps": 8}
     for attempt in range(3):
         try:
             r = requests.post(url, headers={"Authorization": f"Bearer {tok}"}, json=body, timeout=90)
