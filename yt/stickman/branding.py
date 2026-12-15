@@ -102,17 +102,11 @@ def logo(out):
         c.set_source_rgba(1, 1, 1, 0.08)
         c.fill()
     c.restore()
-    # T-rex asomando atrás, a la derecha
+    # primer plano de Palito: la cabeza con la vincha llena casi todo el círculo
+    k = 3.3
     c.save()
-    c.translate(S * 0.98, S * 0.98)
-    c.scale(0.9, 0.9)
-    c.translate(-540, -GY)
-    _actor(pen, {"type": "trex", "x": 0.5, "do": "roar", "facing": "left", "scale": 0.75})
-    c.restore()
-    # Palito grande, de medio cuerpo, festejando
-    c.save()
-    c.translate(S * 0.4, S * 1.36)
-    c.scale(1.45, 1.45)
+    c.translate(S * 0.5, S * 0.47 + 368 * k)
+    c.scale(k, k)
     c.translate(-540, -GY)
     _actor(pen, {"type": "stickman", "x": 0.5, "do": "cheer", "face": "happy"})
     c.restore()
