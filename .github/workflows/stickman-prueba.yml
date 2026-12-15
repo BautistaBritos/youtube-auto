@@ -38,6 +38,14 @@ jobs:
             id=$(python -c "import json;print(json.load(open('$f'))['id'])")
             for v in out/$ch/$id/short_*.mp4; do cp "$v" "previews/stickman/$ch-$id-$(basename $v)"; done
           done
+      - name: Guardar videos completos (largos incluidos) como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-prueba
+          path: |
+            out/**/*.mp4
+            out/**/*.jpg
+          retention-days: 7
       - name: Guardar en el repo
         run: |
           git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
