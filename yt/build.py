@@ -198,6 +198,24 @@ def process(path: Path, do_upload: bool) -> bool:
             raise
     else:
         log("   (sin credenciales de YouTube para este canal: queda sólo renderizado, para descargar)")
+    if ch.get("tiktok") and do_upload:
+        from . import tiktok
+        tk = result.setdefault("tiktok_ids", [])
+        for j, sh, sp, si in shorts:
+            if j < len(tk) and tk[j]:
+                continue
+            try:
+                cap = sh["title"] + "\n\n" + " ".join(h for h in (hs or [])[:8] if h.lower() != "#shorts")
+                pid = tiktok.publish(ch["id"], sp, cap.strip(), log)
+            except Exception as e:  # noqa: BLE001 — TikTok nunca frena lo de YouTube
+                log(f"   ! TikTok: {str(e)[:200]}")
+                break
+            if not pid:
+                break
+            while len(tk) <= j:
+                tk.append(None)
+            tk[j] = pid
+            save_partial()
     data.pop("result_partial", None)
 
     # hoja de vista previa (12 cuadros) que queda en el repo para revisar la calidad

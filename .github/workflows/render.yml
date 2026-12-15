@@ -58,6 +58,9 @@ jobs:
           YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
           YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
           YT_TOKEN_FUTBOL_EN: ${{ secrets.YT_TOKEN_FUTBOL_EN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY || 'SELF_ONLY' }}
         if: steps.q.outputs.go == '1'
         run: python -m yt.build --channel ${{ matrix.channel }}
 

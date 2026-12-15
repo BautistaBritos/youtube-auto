@@ -1,6 +1,7 @@
 # Canal: Fútbol Oculto (español) — historias y secretos del fútbol, animados con el motor yt/stickman
 id: futbol-es
 enabled: true
+tiktok: true   # publica los Shorts también en la cuenta de TikTok conectada
 ai_bg: true   # fondos ilustrados con IA (Cloudflare) por escena
 language: es
 niche: futbol

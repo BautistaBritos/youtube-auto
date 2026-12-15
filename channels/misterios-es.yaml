@@ -1,6 +1,7 @@
 # Canal: Historia oscura y misterios (español)
 id: misterios-es
 enabled: true
+tiktok: true   # publica los Shorts también en la cuenta de TikTok conectada
 language: es
 niche: misterios
 voice: es-MX-JorgeNeural

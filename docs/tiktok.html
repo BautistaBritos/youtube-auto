@@ -7,6 +7,15 @@ button{font-size:16px;padding:10px 18px;border-radius:8px;border:0;background:#2
 <nav class="top"><a href="index.html">Inicio / Home</a><a href="privacidad.html">Privacidad / Privacy</a><a href="terminos.html">Términos / Terms</a></nav>
 <h1>Conectar <span>TikTok</span></h1>
 <p id="msg">Esta página recibe la autorización de TikTok. / This page receives TikTok's authorization.</p>
+<div id="start">
+<p><b>1.</b> Pegá el <b>Client key</b> de la app (no es secreto; el Client secret NO va acá). Queda guardado en este navegador.</p>
+<input id="ck" placeholder="Client key" style="width:100%;padding:10px;font-size:16px;border-radius:8px;border:1px solid #444;background:#111;color:#fff">
+<p><b>2.</b> Con la cuenta correcta abierta en TikTok (en este navegador), tocá la que querés conectar:</p>
+<p><button data-c="misterios-es">Lo Que Ocultó la Historia</button> <button data-c="stickman-es">Stickman vs la Historia</button>
+<button data-c="futbol-es">Fútbol Oculto</button></p>
+<p class="muted">Inglés / English: <button data-c="misterios-en">What History Hid</button> <button data-c="stickman-en">Stickman vs History</button>
+<button data-c="futbol-en">Football Uncovered</button></p>
+</div>
 <div id="box" hidden>
 <p><b>Cuenta / Account:</b> <span id="state"></span></p>
 <p>Copiá este código y pegalo en GitHub → Actions → «TikTok: conectar cuenta». Vence en unos minutos.<br>
@@ -14,10 +23,21 @@ Copy this code into GitHub → Actions → "TikTok: conectar cuenta". It expires
 <div id="code"></div><button id="copy">Copiar / Copy</button>
 </div>
 <script>
+const ck = document.getElementById("ck");
+ck.value = localStorage.getItem("tt_ck") || "";
+document.querySelectorAll("button[data-c]").forEach(b => b.onclick = () => {
+  const k = ck.value.trim(); if (!k) { alert("Falta el Client key"); return; }
+  localStorage.setItem("tt_ck", k);
+  const u = new URL("https://www.tiktok.com/v2/auth/authorize/");
+  u.search = new URLSearchParams({client_key: k, scope: "user.info.basic,video.upload,video.publish",
+    response_type: "code", redirect_uri: location.origin + location.pathname, state: b.dataset.c}).toString();
+  location.href = u.toString();
+});
 const q = new URLSearchParams(location.search);
 const code = q.get("code"), err = q.get("error");
 if (code) {
   document.getElementById("box").hidden = false;
+  document.getElementById("start").hidden = true;
   document.getElementById("code").textContent = code;
   document.getElementById("state").textContent = q.get("state") || "";
   document.getElementById("copy").onclick = () => navigator.clipboard.writeText(code).then(() => {
