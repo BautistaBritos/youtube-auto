@@ -1,0 +1,403 @@
+{
+  "id": "2026-12-15-pompeya-24h",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "description": "¿Podrías sobrevivir 24 horas en Pompeya cuando explotó el Vesubio? Comida rápida romana, grafitis, Plinio y la nube ardiente: todo real.",
+  "hashtags": [
+    "#stickman",
+    "#pompeya",
+    "#vesubio",
+    "#sobrevivir",
+    "#curiosidades",
+    "#historia",
+    "#roma",
+    "#animacion",
+    "#datoscuriosos",
+    "#volcan",
+    "#imperioromano",
+    "#historiaantigua",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "pompeya",
+    "vesubio",
+    "sobrevivir 24 horas",
+    "sobrevivirías",
+    "curiosidades",
+    "historia",
+    "imperio romano",
+    "antigua roma",
+    "erupción del vesubio",
+    "plinio el joven",
+    "plinio el viejo",
+    "año 79",
+    "volcán",
+    "termopolio",
+    "grafitis romanos",
+    "datos curiosos",
+    "stickman vs la historia",
+    "qué pasaría si",
+    "máquina del tiempo",
+    "animación",
+    "historia en 1 minuto",
+    "nube piroclástica",
+    "ciudad perdida"
+  ],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías 24 horas en Pompeya?",
+      "hook": "¿SOBREVIVIRÍAS 24 H EN POMPEYA?",
+      "description": "Año 79, Pompeya. El Vesubio está por explotar y nadie sabe que es un volcán. ¿Llegás a la hora 24?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Una máquina del tiempo te deja en Pompeya, en el año 79. Misión: sobrevivir 24 horas.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "zoom_in",
+          "clock": "00:00",
+          "meter": 100,
+          "fx": [
+            "flash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "jump",
+              "hops": 1,
+              "face": "shock",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "Buena noticia: había más de ochenta puestos de comida rápida, los termopolios.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "meter": 100,
+          "pop": "+80 COMIDAS RÁPIDAS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "eat",
+              "face": "eat",
+              "prop": "meat"
+            },
+            {
+              "id": "vendedor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8FB3D9",
+              "x": 0.74,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Las paredes estaban llenas de grafitis: chistes, insultos y hasta propaganda política.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "pan_right",
+          "meter": 95,
+          "pop": "GRAFITIS ROMANOS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "to": 0.55,
+              "do": "walk",
+              "then": "point",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "Y en las lavanderías, la ropa se lavaba con pis. Sí: orina humana.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "meter": 90,
+          "pop": "LAVABAN CON PIS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad",
+              "sweat": true
+            }
+          ]
+        },
+        {
+          "text": "Lo raro: nadie sabía que el Vesubio era un volcán. Tenía viñedos hasta arriba.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "zoom_out",
+          "clock": "04:00",
+          "meter": 90,
+          "pop": "¿UN VOLCÁN? NI IDEA",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.4,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ]
+        },
+        {
+          "text": "Hora cinco: ¡BUM! La montaña explota y lanza una columna de más de treinta kilómetros.",
+          "scene": "volcano",
+          "cam": "zoom_in",
+          "clock": "05:00",
+          "meter": 65,
+          "fx": [
+            "flash",
+            "shake",
+            "meteor"
+          ],
+          "pop": "COLUMNA DE 30 KM",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "¡Ey! Suscribite para más videos y no te pierdas nada de este canal.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "Empieza a llover piedra pómez: unos quince centímetros por hora. Los techos se derrumban.",
+          "scene": "ashfall",
+          "cam": "pan_left",
+          "meter": 50,
+          "fx": [
+            "ash",
+            "shake"
+          ],
+          "pop": "15 CM POR HORA",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.75,
+              "to": 0.15,
+              "do": "flee",
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "text": "Muchos se quedan adentro esperando que pase. Error fatal.",
+          "scene": "ashfall",
+          "cam": "close",
+          "meter": 40,
+          "fx": [
+            "ash"
+          ],
+          "pop": "ERROR FATAL",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.35,
+              "do": "crouch",
+              "face": "scared",
+              "sweat": true
+            },
+            {
+              "id": "vecino",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#B5654A",
+              "x": 0.7,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Del otro lado de la bahía, un chico de diecisiete años lo anota todo: Plinio el Joven.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "zoom_in",
+          "meter": 40,
+          "pop": "PLINIO EL JOVEN",
+          "actors": [
+            {
+              "id": "plinio",
+              "type": "stickman",
+              "outfit": "toga",
+              "band": "none",
+              "x": 0.55,
+              "do": "point",
+              "face": "shock",
+              "facing": "left"
+            },
+            {
+              "id": "palito",
+              "x": 0.25,
+              "do": "think",
+              "scale": 0.8
+            }
+          ]
+        },
+        {
+          "text": "Su tío, Plinio el Viejo, salió en barco a rescatar gente... y no volvió.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "close",
+          "meter": 35,
+          "pop": "PLINIO EL VIEJO",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "stand",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "text": "Hora catorce: todo es ceniza y oscuridad. Ni las antorchas alcanzan.",
+          "scene": "night",
+          "cam": "zoom_in",
+          "clock": "14:00",
+          "meter": 25,
+          "fx": [
+            "ash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "hold",
+              "face": "scared",
+              "prop": "torch"
+            }
+          ]
+        },
+        {
+          "text": "Hora veintitrés: baja una nube ardiente, a más de cien kilómetros por hora y a cientos de grados.",
+          "scene": "volcano",
+          "cam": "pan_left",
+          "clock": "23:00",
+          "meter": 5,
+          "fx": [
+            "red",
+            "shake",
+            "ash"
+          ],
+          "pop": "+100 KM/H",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.8,
+              "to": -0.2,
+              "do": "flee",
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "text": "¿Cómo sobrevivir? Irte apenas empezó. La mayoría de los pompeyanos lo hizo y se salvó.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "zoom_out",
+          "clock": "24:00",
+          "meter": 60,
+          "pop": "LA MAYORÍA HUYÓ",
+          "pop_color": "#34C759",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "¿Vos te ibas o te quedabas? ¡Dale like, compartilo y suscribite, que se viene el Titanic!",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

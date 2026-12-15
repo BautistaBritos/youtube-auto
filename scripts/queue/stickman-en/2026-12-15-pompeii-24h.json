@@ -1,0 +1,402 @@
+{
+  "id": "2026-12-15-pompeii-24h",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "description": "Could you survive 24 hours in Pompeii when Vesuvius erupted? Roman fast food, graffiti, Pliny and the burning cloud: all real.",
+  "hashtags": [
+    "#stickman",
+    "#pompeii",
+    "#vesuvius",
+    "#survival",
+    "#history",
+    "#facts",
+    "#rome",
+    "#animation",
+    "#funfacts",
+    "#volcano",
+    "#romanempire",
+    "#ancienthistory",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "pompeii",
+    "vesuvius",
+    "survive 24 hours",
+    "could you survive",
+    "history facts",
+    "roman empire",
+    "ancient rome",
+    "vesuvius eruption",
+    "pliny the younger",
+    "pliny the elder",
+    "79 ad",
+    "volcano",
+    "thermopolium",
+    "roman graffiti",
+    "fun facts",
+    "stickman vs history",
+    "what if",
+    "time machine",
+    "animation",
+    "history in 60 seconds",
+    "pyroclastic flow",
+    "lost city"
+  ],
+  "shorts": [
+    {
+      "title": "Could You Survive 24 Hours in Pompeii?",
+      "hook": "COULD YOU SURVIVE 24 H IN POMPEII?",
+      "description": "Pompeii, year 79. Vesuvius is about to blow, and nobody knows it's a volcano. Can you make it to hour 24?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "A time machine drops you in Pompeii, in the year 79. Mission: survive 24 hours.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "zoom_in",
+          "clock": "00:00",
+          "meter": 100,
+          "fx": [
+            "flash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "x": 0.45,
+              "do": "jump",
+              "hops": 1,
+              "face": "shock",
+              "icon": "?"
+            }
+          ]
+        },
+        {
+          "text": "Good news: there were over eighty fast-food counters, called thermopolia.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "meter": 100,
+          "pop": "80+ FAST FOOD SPOTS",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.38,
+              "do": "eat",
+              "face": "eat",
+              "prop": "meat"
+            },
+            {
+              "id": "vendedor",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8FB3D9",
+              "x": 0.74,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "The walls were covered in graffiti: jokes, insults and even political ads.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "pan_right",
+          "meter": 95,
+          "pop": "ROMAN GRAFFITI",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "to": 0.55,
+              "do": "walk",
+              "then": "point",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "And at the laundries, clothes were washed with pee. Yes: human urine.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "meter": 90,
+          "pop": "WASHED WITH PEE",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad",
+              "sweat": true
+            }
+          ]
+        },
+        {
+          "text": "The weird part: nobody knew Vesuvius was a volcano. It had vineyards almost to the top.",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "zoom_out",
+          "clock": "04:00",
+          "meter": 90,
+          "pop": "A VOLCANO? NO IDEA",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.4,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ]
+        },
+        {
+          "text": "Hour five: BOOM! The mountain explodes, blasting a column over twenty miles high.",
+          "scene": "volcano",
+          "cam": "zoom_in",
+          "clock": "05:00",
+          "meter": 65,
+          "fx": [
+            "flash",
+            "shake",
+            "meteor"
+          ],
+          "pop": "20-MILE COLUMN",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "icon": "!"
+            }
+          ]
+        },
+        {
+          "text": "Hey! Subscribe for more videos and don't miss anything on this channel!",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "Then it rains pumice: about six inches per hour. Roofs start collapsing.",
+          "scene": "ashfall",
+          "cam": "pan_left",
+          "meter": 50,
+          "fx": [
+            "ash",
+            "shake"
+          ],
+          "pop": "6 INCHES AN HOUR",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.75,
+              "to": 0.15,
+              "do": "flee",
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "text": "Many people stay inside, waiting for it to pass. Fatal mistake.",
+          "scene": "ashfall",
+          "cam": "close",
+          "meter": 40,
+          "fx": [
+            "ash"
+          ],
+          "pop": "FATAL MISTAKE",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.35,
+              "do": "crouch",
+              "face": "scared",
+              "sweat": true
+            },
+            {
+              "id": "vecino",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#B5654A",
+              "x": 0.7,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Across the bay, a seventeen-year-old writes it all down: Pliny the Younger.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "zoom_in",
+          "meter": 40,
+          "pop": "PLINY THE YOUNGER",
+          "actors": [
+            {
+              "id": "plinio",
+              "type": "stickman",
+              "outfit": "toga",
+              "band": "none",
+              "x": 0.55,
+              "do": "point",
+              "face": "shock",
+              "facing": "left"
+            },
+            {
+              "id": "palito",
+              "x": 0.25,
+              "do": "think",
+              "scale": 0.8
+            }
+          ]
+        },
+        {
+          "text": "His uncle, Pliny the Elder, sailed off to rescue people... and never came back.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "close",
+          "meter": 35,
+          "pop": "PLINY THE ELDER",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "stand",
+              "face": "sad"
+            }
+          ]
+        },
+        {
+          "text": "Hour fourteen: everything is ash and darkness. Even torches barely help.",
+          "scene": "night",
+          "cam": "zoom_in",
+          "clock": "14:00",
+          "meter": 25,
+          "fx": [
+            "ash"
+          ],
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "hold",
+              "face": "scared",
+              "prop": "torch"
+            }
+          ]
+        },
+        {
+          "text": "Hour twenty-three: a burning cloud rushes down at over sixty miles per hour, hundreds of degrees hot.",
+          "scene": "volcano",
+          "cam": "pan_left",
+          "clock": "23:00",
+          "meter": 5,
+          "fx": [
+            "red",
+            "shake",
+            "ash"
+          ],
+          "pop": "60+ MPH",
+          "pop_color": "#FF3B30",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.8,
+              "to": -0.2,
+              "do": "flee",
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "text": "How to survive? Leave the moment it started. Most people in Pompeii did, and they made it.",
+          "scene": "coast",
+          "bg": [
+            "bay of naples",
+            "mediterranean coast"
+          ],
+          "cam": "zoom_out",
+          "clock": "24:00",
+          "meter": 60,
+          "pop": "MOST ESCAPED",
+          "pop_color": "#34C759",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ]
+        },
+        {
+          "text": "Would you leave or stay? Smash like, share it and subscribe, because the Titanic is next!",
+          "scene": "roman",
+          "bg": [
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
+          ],
+          "cam": "close",
+          "cta": true,
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

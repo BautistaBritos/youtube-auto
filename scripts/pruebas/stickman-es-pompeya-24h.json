@@ -157,8 +157,9 @@
           "text": "Lo raro: nadie sabía que el Vesubio era un volcán. Tenía viñedos hasta arriba.",
           "scene": "roman",
           "bg": [
-            "mount vesuvius",
-            "vesuvius"
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
           ],
           "cam": "zoom_out",
           "clock": "04:00",

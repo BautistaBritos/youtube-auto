@@ -156,8 +156,9 @@
           "text": "The weird part: nobody knew Vesuvius was a volcano. It had vineyards almost to the top.",
           "scene": "roman",
           "bg": [
-            "mount vesuvius",
-            "vesuvius"
+            "pompeii ruins vesuvius",
+            "pompeii ruins",
+            "roman ruins"
           ],
           "cam": "zoom_out",
           "clock": "04:00",
