@@ -378,6 +378,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     land = OW > OH
     VS = OW / W if land else 1.0
     SKY_TOP[0] = GY - OH * 0.78 / VS if land else 150
+    from . import scenery as _scn
+    _scn.WATER_TOP[0] = 85 if land else 150
 
     def view(c):
         c.identity_matrix()
@@ -606,9 +608,18 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     sc.sky(pen, t)
                 ctx.save()
                 apply_cam(ctx, cam, 0.3, shake)
-                if land:  # montañas más abajo para que entren en el cuadro
+                if land and sc.cfg.get("far") != "sea":  # montañas más abajo para que entren en el cuadro
                     ctx.translate(0, 260)
                 sc.far(pen, t)
+                ctx.restore()
+            # barcos lejanos: van en la capa del horizonte (misma profundidad que el mar del fondo)
+            ships = [p for p in seg.get("props", []) if p["type"] == "ship"]
+            if ships:
+                ctx.save()
+                apply_cam(ctx, cam, 0.3, shake)
+                for p in ships:
+                    draw_set_prop(pen, "ship", p.get("x", 0.5) * W, t, p.get("scale", 1.0) * (0.7 if land else 1.0),
+                                  y=GY + p.get("dy", -300), rot=lerp(p.get("rot0", p.get("rot", 0)), p.get("rot", 0), ease(u)))
                 ctx.restore()
             # capa media (árboles): se redibuja cada 4 cuadros (al ritmo del 'temblor') en una superficie
             # del mundo y se pinta con la cámara en cada cuadro: mismo look, mucho más rápido
@@ -629,10 +640,19 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 ctx.restore()
             ctx.save()
             apply_cam(ctx, cam, 1.0, shake)
-            if not bgi:
+            if seg.get("tilt"):  # el mundo se inclina (barco hundiéndose)
+                a0 = seg.get("tilt0", seg["tilt"] * 0.6)
+                ctx.translate(W / 2, GY)
+                ctx.rotate(math.radians(lerp(a0, seg["tilt"], ease(u))))
+                ctx.translate(-W / 2, -GY)
+            if not bgi or sc.cfg.get("keep"):
                 sc.ground(pen, t)
             for p in seg.get("props", []):
-                draw_set_prop(pen, p["type"], p.get("x", 0.5) * W, t, p.get("scale", 1.0))
+                if p["type"] == "ship":
+                    continue
+                draw_set_prop(pen, p["type"], p.get("x", 0.5) * W, t,
+                              p.get("scale", 1.0) * (0.7 if land and p["type"] == "ship" else 1.0), y=GY + p.get("dy", 0),
+                              rot=lerp(p.get("rot0", p.get("rot", 0)), p.get("rot", 0), ease(u)))
             # actores: los grandes atrás
             for tr in sorted(tracks[i], key=lambda r: -HEIGHT.get(r.type, 300) * r.scale):
                 if tr.do in MOVES and tr.type == "stickman" and tr.do in ("run", "flee", "chase") \
@@ -657,7 +677,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if isinstance(f, dict) and f.get("k") == "burst" and tl >= D * f.get("at", 0.3):
                     burst(pen, f.get("x", 0.5) * W, GY - f.get("h", 0.15) * H, (tl - D * f.get("at", 0.3)) / 0.6,
                           f.get("color", "#FFD400"))
-            if not bgi:
+            if not bgi or sc.cfg.get("keep"):
                 sc.fg(pen, t)
             ctx.restore()
             for f in fxs:

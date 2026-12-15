@@ -84,7 +84,7 @@ def process(path: Path, do_upload: bool) -> bool:
         if data.get("engine") == "stickman":
             from .stickman.engine import render_short as render_stick
             long_spec = {"segments": data["segments"], "music": data.get("music"), "title": data.get("title", ""),
-                         "voice_rate": ch.get("voice_rate"),
+                         "voice_rate": data.get("voice_rate") or ch.get("voice_rate"),
                          "thumb_segment": data.get("thumb_segment")}
             info = render_stick(long_spec, ch, LONG_SIZE, work / "long", long_mp4, log, hook_title=data.get("hook"))
         else:

@@ -13,6 +13,7 @@ from .gfx import INK, Pen, clamp, draw_sprite, ease, ease_back, hexrgb, lerp, mi
 
 W, H = 1080, 1920
 GY = 1240  # línea del piso
+WATER_TOP = [150]  # altura del agua delantera (en apaisado los personajes son más chicos)
 
 # cielo: arriba, medio, horizonte
 SKIES = {
@@ -38,6 +39,10 @@ SCENES = {
     "roman": dict(sky="day", ground="#C9B48A", dirt="#9C7E55", far="volcano", mid="bushes", fg="grass"),
     "ashfall": dict(sky="storm", ground="#8C8478", dirt="#5E574E", far="eruption", mid="deadtrees", fg="rocks"),
     "coast": dict(sky="day", ground="#D8C38E", dirt="#A88B5A", far="mountains", mid="palms", fg="grass", water=True),
+    "deck": dict(sky="night", ground="#B07A48", dirt="#7A4F2C", far="sea", mid=None, fg=None, deck=True, keep=True),
+    "iceberg": dict(sky="night", ground="#B07A48", dirt="#7A4F2C", far="sea", mid=None, fg=None, deck=True, keep=True,
+                    iceberg=True),
+    "sea": dict(sky="night", ground="#0E2440", dirt="#081628", far="sea", mid=None, fg="waterfront", sea=True, keep=True),
     "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
 }
 
@@ -187,6 +192,25 @@ class Scene:
                     by = vy - 380 - math.sin(u * math.pi) * 430
                     pen.soft(bx, by, 40, 40, (1, 0.6, 0.1), 0.6)
                     pen.circle(bx, by, 13, hexrgb("#FFB300"), lw=3)
+        elif kind == "sea":
+            c = pen.c
+            hy = GY - 280
+            night = self.cfg["sky"] in ("night", "storm")
+            _grad(c, hy, GY + 60, *(("#1D3557", "#12243F", "#0A1628") if night else ("#3A86C8", "#2468A6", "#174C80")))
+            c.rectangle(-600, hy, W + 1200, GY + 400 - hy)
+            c.fill()
+            for k in range(14):
+                xx = ((k * 157 + t * 25) % (W + 400)) - 200
+                yy = hy + 20 + (k % 5) * 50
+                pen.line([(xx, yy), (xx + 26, yy - 4), (xx + 60, yy)], lw=3, color=(0.75, 0.85, 1), alpha=0.35)
+            if self.cfg.get("iceberg"):
+                ice = hexrgb("#DCEEFF")
+                pts = [(560, hy + 14), (620, hy - 120), (680, hy - 90), (750, hy - 250), (800, hy - 200),
+                       (860, hy - 300), (930, hy - 150), (1010, hy + 14)]
+                pen.shape(pts, ice, lw=5, smooth=False)
+                pen.shape([(750, hy - 250), (800, hy - 200), (780, hy + 10), (700, hy + 10)], shade(ice, -0.18), lw=0,
+                          smooth=False, alpha=0.8)
+                pen.soft(800, hy - 120, 260, 180, (0.8, 0.9, 1), 0.18)
         elif kind == "mountains":
             self.mountains(pen, "#7F96C2")
         elif kind == "icepeaks":
@@ -317,6 +341,14 @@ class Scene:
     def ground(self, pen: Pen, t):
         c = pen.c
         g, d = hexrgb(self.cfg["ground"]), hexrgb(self.cfg["dirt"])
+        if self.cfg.get("deck"):
+            self.deck(pen, t, g, d)
+            return
+        if self.cfg.get("sea"):
+            _grad(c, GY - 40, H, "#1B3A5E", "#0E2440", "#061222")
+            c.rectangle(-400, GY - 40, W + 800, H - GY + 440)
+            c.fill()
+            return
         c.save()
         pen.smooth([(-400, GY + 8), (200, GY - 6), (600, GY + 6), (1000, GY - 4), (W + 400, GY + 6),
                     (W + 400, H + 400), (-400, H + 400)], True, jit=0)
@@ -371,6 +403,31 @@ class Scene:
                     pen.circle(x + math.cos(ang) * 7, y - 16 + math.sin(ang) * 7, 5.5, hexrgb(col), lw=1.5)
                 pen.circle(x, y - 16, 4, hexrgb("#FFB300"), lw=0)
 
+    def deck(self, pen: Pen, t, g, d):
+        """Cubierta de madera del barco con baranda blanca atrás."""
+        c = pen.c
+        # baranda (detrás de los personajes)
+        rail = (0.96, 0.96, 0.92)
+        for x in range(-260, W + 300, 96):
+            pen.line([(x, GY - 4), (x, GY - 150)], lw=9, color=INK)
+            pen.line([(x, GY - 6), (x, GY - 148)], lw=5, color=rail)
+        for yy, lw in ((GY - 150, 16), (GY - 78, 9)):
+            pen.line([(-400, yy), (W + 400, yy)], lw=lw + 6, color=INK, smooth=False)
+            pen.line([(-400, yy), (W + 400, yy)], lw=lw, color=rail, smooth=False)
+        # tablones
+        _grad(c, GY - 6, H, shade(g, 0.12), g, shade(g, -0.35))
+        c.rectangle(-400, GY - 6, W + 800, H - GY + 400)
+        c.fill()
+        pen.line([(-400, GY - 6), (W + 400, GY - 6)], lw=6, smooth=False)
+        y, k = GY + 30, 0
+        while y < H + 50:
+            pen.line([(-400, y), (W + 400, y)], lw=3, color=shade(d, -0.1), alpha=0.6, smooth=False)
+            off = (k * 173) % 260
+            for x in range(-400 + off, W + 400, 260):
+                pen.line([(x, y - (24 + k * 7)), (x, y)], lw=3, color=shade(d, -0.1), alpha=0.5, smooth=False)
+            k += 1
+            y += 30 + k * 7
+
     # ------------------------------------------------------------------ primer plano (sobre los actores)
     def fg(self, pen: Pen, t):
         kind = self.cfg["fg"]
@@ -380,6 +437,16 @@ class Scene:
         elif kind == "snowdrift":
             pen.shape([(-200, H - 260), (300, H - 330), (700, H - 280), (W + 200, H - 340), (W + 200, H + 50),
                        (-200, H + 50)], (1, 1, 1), lw=5, sh=0.15)
+        elif kind == "waterfront":  # agua por delante: los personajes quedan metidos hasta la cintura
+            c = pen.c
+            top = GY - WATER_TOP[0]
+            pts = [(-400, top)] + [(x, top + math.sin(x * 0.012 + t * 2.2) * 12) for x in range(-400, W + 401, 40)] + \
+                  [(W + 400, H + 400), (-400, H + 400)]
+            pen.shape(pts, hexrgb("#1A3A60"), lw=6, smooth=True, alpha=0.88)
+            for k in range(9):
+                xx = ((k * 151 + t * 40) % (W + 300)) - 150
+                yy = top + 60 + (k % 4) * 90
+                pen.line([(xx, yy), (xx + 30, yy - 5), (xx + 70, yy)], lw=4, color=(0.8, 0.9, 1), alpha=0.5)
         elif kind == "rocks":
             pen.ellipse(-20, H - 290, 170, 110, hexrgb("#5E5048"), lw=6, sh=0.3)
             pen.ellipse(W + 30, H - 270, 190, 120, hexrgb("#54473F"), lw=6, sh=0.3)
@@ -428,11 +495,35 @@ class Scene:
 
 
 # ---------------------------------------------------------------------------- objetos del escenario
-def draw_set_prop(pen: Pen, kind, x, t, scale=1.0, y=GY):
+def draw_set_prop(pen: Pen, kind, x, t, scale=1.0, y=GY, rot=0.0):
     c = pen.c
     c.save()
     c.translate(x, y)
+    if rot:
+        c.rotate(math.radians(rot))
     c.scale(scale, scale)
+    if kind == "lifeboat":  # bote salvavidas colgando de sus pescantes, sobre la baranda
+        for sx in (-150, 150):
+            pen.line([(sx, -150), (sx, -330), (sx * 0.7, -360)], lw=10, smooth=True)
+        pen.shape([(-200, -300), (200, -300), (170, -230), (-170, -230)], hexrgb("#F4F1E8"), lw=6)
+        pen.line([(-185, -282), (185, -282)], lw=6, color=hexrgb("#E8913A"), smooth=False)
+        c.restore()
+        return
+    if kind == "ship":  # el Titanic a lo lejos (con "tilt" en grados se hunde de proa)
+        k = 1.0
+        hull = [(-330, -40), (330, -40), (300, 40), (-300, 40)]
+        pen.shape(hull, hexrgb("#1C1C1C"), lw=5, smooth=False)
+        pen.shape([(-330, -40), (330, -40), (320, -22), (-322, -22)], (0.95, 0.95, 0.95), lw=3, smooth=False)
+        pen.shape([(-250, -40), (250, -40), (240, -90), (-240, -90)], (0.96, 0.96, 0.92), lw=4, smooth=False)
+        for fx in (-160, -60, 40, 140):
+            pen.shape([(fx - 22, -90), (fx + 22, -90), (fx + 18, -190), (fx - 18, -190)], hexrgb("#E3A33C"), lw=4,
+                      smooth=False)
+            pen.shape([(fx - 18, -190), (fx + 18, -190), (fx + 18, -172), (fx - 18, -172)], INK, lw=0, smooth=False)
+        for wx in range(-230, 240, 36):  # ventanas encendidas
+            pen.dot(wx, -65, 5, hexrgb("#FFE08A"))
+            pen.dot(wx + 14, -5, 4, hexrgb("#FFE08A"))
+        c.restore()
+        return
     if kind == "fire":
         g = cairo.RadialGradient(0, -60, 10, 0, -60, 380)
         g.add_color_stop_rgba(0, 1, 0.75, 0.3, 0.45 + 0.08 * math.sin(t * 11))

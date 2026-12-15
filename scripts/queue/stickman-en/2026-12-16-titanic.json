@@ -1,0 +1,2311 @@
+{
+  "id": "2026-12-16-titanic",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive the Titanic? Minute by Minute",
+  "hook": "COULD YOU SURVIVE THE TITANIC?",
+  "thumbnail_text": "WOULD YOU MAKE IT?",
+  "music": "volatile-reaction",
+  "voice_rate": "+6%",
+  "stick_thumb": {
+    "scene": "iceberg",
+    "text": [
+      "WOULD YOU",
+      "MAKE IT?"
+    ],
+    "actors": [
+      {
+        "type": "stickman",
+        "outfit": "lifejacket",
+        "x": 0.62,
+        "do": "scared",
+        "face": "shock"
+      }
+    ]
+  },
+  "description": "Stickman boards the Titanic in 1912 and has to survive the night of the iceberg, minute by minute: ignored warnings, lookouts without binoculars, lifeboats for half, the starboard-side trick and the baker who lasted two hours in icy water. All real facts.\n\nWould you take the first boat or stay? Tell me in the comments.",
+  "hashtags": [
+    "#stickman",
+    "#titanic",
+    "#history",
+    "#facts",
+    "#survival",
+    "#funfacts",
+    "#animation",
+    "#iceberg",
+    "#1912",
+    "#shipwreck",
+    "#truestory",
+    "#mystery",
+    "#ships",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "titanic",
+    "could you survive the titanic",
+    "titanic sinking",
+    "iceberg",
+    "1912",
+    "lifeboats",
+    "charles joughin",
+    "violet jessop",
+    "carpathia",
+    "californian",
+    "sos",
+    "history",
+    "history facts",
+    "fun facts",
+    "stickman vs history",
+    "animation",
+    "minute by minute",
+    "what if",
+    "time machine",
+    "shipwreck",
+    "true story",
+    "titanic 1912",
+    "how to survive",
+    "captain smith",
+    "isidor straus",
+    "millvina dean",
+    "thomas andrews",
+    "unsinkable"
+  ],
+  "segments": [
+    {
+      "text": "A time machine drops you in Southampton, England, on April tenth, nineteen twelve. You have a ticket for the Titanic.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "jump",
+          "face": "happy",
+          "type": "stickman",
+          "outfit": "suit",
+          "hops": 1
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "clock": "12:00",
+      "meter": 100,
+      "fx": [
+        "flash"
+      ],
+      "pop": "COULD YOU SURVIVE THE TITANIC?"
+    },
+    {
+      "text": "It was the largest moving object ever built: eight hundred eighty-two feet long.",
+      "scene": "deck",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.68,
+          "dy": -300,
+          "scale": 0.9
+        }
+      ],
+      "pop": "882 FEET"
+    },
+    {
+      "text": "There are about two thousand two hundred people on board, passengers and crew.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "meter": 100,
+      "pop": "2,200 ON BOARD"
+    },
+    {
+      "text": "First class had a heated pool, a Turkish bath, a gym and even a squash court.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "POOL & TURKISH BATH"
+    },
+    {
+      "text": "A ticket for the best suite cost more than a worker earned in a lifetime.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "A LIFETIME OF WAGES"
+    },
+    {
+      "text": "And the kitchen loaded, among other things, about forty thousand fresh eggs.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "eat",
+          "face": "eat",
+          "prop": "meat"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "40,000 EGGS"
+    },
+    {
+      "text": "Its full name was RMS Titanic: Royal Mail Ship. It also carried mail between Europe and America.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "hold",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "RMS = ROYAL MAIL SHIP"
+    },
+    {
+      "text": "It had a doctor, a library, a barber shop and even an internal telephone switchboard.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "PHONES IN 1912!"
+    },
+    {
+      "text": "And it had sisters: the Olympic sailed for over twenty years. The Britannic sank in World War One.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "point",
+          "face": "normal"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.7,
+          "dy": -300,
+          "scale": 0.7
+        }
+      ],
+      "pop": "3 SISTER SHIPS"
+    },
+    {
+      "text": "But there's a catch: there are only twenty lifeboats. Room for one thousand one hundred seventy-eight people.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.68
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "meter": 90,
+      "pop": "BOATS FOR HALF"
+    },
+    {
+      "text": "Illegal? No: the rules back then required even fewer. The ship actually carried more than required.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.68
+        }
+      ],
+      "pop": "IT WAS LEGAL"
+    },
+    {
+      "text": "It was built in Belfast, Ireland: thousands of workers spent about three years on it.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "flex",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "MADE IN BELFAST"
+    },
+    {
+      "text": "It had four funnels, but the fourth was mostly for show: it was for ventilation and to look more impressive.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.68,
+          "dy": -300,
+          "scale": 0.9
+        }
+      ],
+      "pop": "4TH FUNNEL: FOR SHOW"
+    },
+    {
+      "text": "A magazine described it as practically unsinkable. And the phrase stuck.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "'PRACTICALLY UNSINKABLE'"
+    },
+    {
+      "text": "Some of the richest men in the world were aboard, and in third class, families emigrating to America.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "rico",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A1A1A",
+          "x": 0.68,
+          "do": "flex",
+          "face": "smug",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ]
+    },
+    {
+      "text": "And to move, it burned more than six hundred tons of coal a day.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "600 TONS OF COAL"
+    },
+    {
+      "text": "Leaving port, it nearly hit another ship, the New York, pulled loose by its propellers' suction. First scare.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.7,
+          "dy": -300,
+          "scale": 0.7
+        }
+      ],
+      "pop": "NEAR MISS AT DEPARTURE"
+    },
+    {
+      "text": "April fourteenth. During the day, the Titanic receives several ice warnings from other ships.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "time": "sunset",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "clock": "13:00",
+      "meter": 85,
+      "pop": "ICE WARNINGS"
+    },
+    {
+      "text": "That Sunday, the lifeboat drill was cancelled. Almost nobody knew which boat was theirs.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "time": "sunset",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.68
+        }
+      ],
+      "pop": "NO LIFEBOAT DRILL"
+    },
+    {
+      "text": "And a myth: they weren't racing for a record. The Titanic wasn't built to beat anyone on speed.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "smug"
+        }
+      ],
+      "time": "sunset",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "MYTH: THE RECORD"
+    },
+    {
+      "text": "The radio operators weren't even crew: they worked for the Marconi company.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "clock": "20:00",
+      "pop": "MARCONI OPERATORS"
+    },
+    {
+      "text": "And that night they were buried in private telegrams from wealthy passengers.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "BURIED IN TELEGRAMS"
+    },
+    {
+      "text": "That night, a nearby ship warns it's surrounded by ice. The swamped radio operator cuts it off.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "phillips",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "x": 0.6,
+          "do": "facepalm",
+          "face": "angry",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "clock": "22:40",
+      "meter": 75,
+      "pop": "SHUT UP, I'M BUSY!"
+    },
+    {
+      "text": "The lookouts up the mast have no binoculars: the locker key stayed with an officer who left before the voyage.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "meter": 65,
+      "pop": "NO BINOCULARS"
+    },
+    {
+      "text": "And the sea is dead calm, no moon, no waves. Sounds nice, but with no breaking foam, the ice is invisible.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "scared"
+        }
+      ],
+      "meter": 60,
+      "pop": "NO WAVES"
+    },
+    {
+      "text": "And on top of that, the ship is going almost full speed: about twenty-two knots.",
+      "scene": "deck",
+      "cam": "pan_left",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "meter": 55,
+      "pop": "NEAR FULL SPEED"
+    },
+    {
+      "text": "At night, the temperature drops to almost freezing. It's bitterly cold on deck.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "clock": "21:00",
+      "meter": 70,
+      "pop": "NEAR FREEZING"
+    },
+    {
+      "text": "Eleven forty p.m. Iceberg, right ahead! They spot it only about thirty-seven seconds before.",
+      "scene": "iceberg",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock",
+          "icon": "!"
+        }
+      ],
+      "clock": "23:40",
+      "meter": 45,
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "ICEBERG!"
+    },
+    {
+      "text": "Lookout Frederick Fleet rings the bell three times and calls the bridge: Iceberg, right ahead!",
+      "scene": "iceberg",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "3 BELLS"
+    },
+    {
+      "text": "And remember: you only see part of an iceberg. About ninety percent of the ice is underwater.",
+      "scene": "iceberg",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "pop": "90% UNDERWATER"
+    },
+    {
+      "text": "Officer Murdoch orders a hard turn and full astern. It almost dodges it... but scrapes along the side.",
+      "scene": "iceberg",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "murdoch",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1F2A44",
+          "x": 0.6,
+          "do": "point",
+          "face": "angry",
+          "facing": "right"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "meter": 40,
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "text": "The impact is barely felt. Some passengers play with chunks of ice that fell on the deck.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "meter": 40,
+      "props": [
+        {
+          "type": "rock",
+          "x": 0.7
+        }
+      ],
+      "pop": "PLAYING WITH THE ICE"
+    },
+    {
+      "text": "It wasn't a giant gash: it was thin openings that, all together, added up to about twelve square feet.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "shock"
+        }
+      ],
+      "pop": "THIN OPENINGS"
+    },
+    {
+      "text": "In the boiler rooms, water rushed in so fast the stokers had to climb out to escape.",
+      "scene": "deck",
+      "cam": "pan_left",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.7,
+          "do": "flee",
+          "face": "scared",
+          "to": 0.2
+        }
+      ],
+      "pop": "WATER RUSHING IN"
+    },
+    {
+      "text": "But below, water floods five compartments. The ship could survive four. With five, it sinks.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "meter": 30,
+      "pop_color": "#FF3B30",
+      "pop": "5 OF 4 ALLOWED"
+    },
+    {
+      "text": "The ship's designer, Thomas Andrews, does the math: one or two hours left.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "andrews",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#4A3B2A",
+          "x": 0.62,
+          "do": "think",
+          "face": "sad",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "clock": "00:00",
+      "meter": 25,
+      "pop": "1 OR 2 HOURS"
+    },
+    {
+      "text": "Hey! If you're enjoying this, subscribe so you never miss a Stickman trip. And hit like!",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Twelve oh five: lifeboats are uncovered. Women and children first.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "point",
+          "face": "normal",
+          "outfit": "lifejacket"
+        }
+      ],
+      "clock": "00:05",
+      "meter": 30,
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop": "WOMEN & CHILDREN FIRST"
+    },
+    {
+      "text": "But almost nobody wants to get in. The Titanic seems safer than a little boat on the freezing sea.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop": "NOBODY GETS IN"
+    },
+    {
+      "text": "You put on your life jacket. It was made of cork, stiff and uncomfortable, and many didn't want to wear it.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "flex",
+          "face": "happy",
+          "outfit": "lifejacket"
+        }
+      ],
+      "pop": "CORK LIFE JACKET"
+    },
+    {
+      "text": "The first lifeboat goes down with twenty-eight people. It had room for sixty-five.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "clock": "00:45",
+      "meter": 35,
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "28 OUT OF 65"
+    },
+    {
+      "text": "Survival trick: go to the right side. Over there, Officer Murdoch let men in too.",
+      "scene": "deck",
+      "cam": "pan_right",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "meter": 55,
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop_color": "#34C759",
+      "pop": "STARBOARD: MEN ALLOWED"
+    },
+    {
+      "text": "On the left side, Officer Lightoller was strict: women and children only.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "meter": 50,
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop": "PORT: WOMEN & KIDS ONLY"
+    },
+    {
+      "text": "Meanwhile, the radio calls for help with CQD and a new signal: SOS. One of its first famous uses.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "meter": 50,
+      "pop": "S.O.S."
+    },
+    {
+      "text": "From the deck, they fire eight white distress rockets into the sky.",
+      "scene": "deck",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "8 ROCKETS"
+    },
+    {
+      "text": "A nearby ship, the Californian, sees the flares... but its radio is off and it does nothing.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "angry"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.75,
+          "dy": -300,
+          "scale": 0.45
+        }
+      ],
+      "pop": "IT WAS CLOSE!"
+    },
+    {
+      "text": "The one that does come is the Carpathia, fifty-eight miles away. It even shuts off the heating to go faster.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "meter": 55,
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.7,
+          "dy": -300,
+          "scale": 0.55
+        }
+      ],
+      "pop": "FULL STEAM"
+    },
+    {
+      "text": "On deck, the band keeps playing to calm people down. They played until the end.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "violin",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "x": 0.65,
+          "do": "hold",
+          "face": "sleep",
+          "facing": "left"
+        },
+        {
+          "id": "cello",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "x": 0.82,
+          "do": "hold",
+          "face": "sleep",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "meter": 45,
+      "pop": "THE BAND PLAYED ON"
+    },
+    {
+      "text": "Below, many third-class passengers get lost: the ship was a maze of corridors and stairs.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "scared",
+          "icon": "?"
+        }
+      ],
+      "pop": "A MAZE"
+    },
+    {
+      "text": "The last boats were collapsibles, with canvas sides. The last one went down at two oh five.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "clock": "02:05",
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop": "LAST BOAT: 2:05"
+    },
+    {
+      "text": "Isidor and Ida Straus, owners of a famous department store, refused to be separated. They stayed on board together.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "isidor",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "x": 0.6,
+          "do": "stand",
+          "face": "sad",
+          "facing": "left"
+        },
+        {
+          "id": "ida",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#6B4C7A",
+          "x": 0.72,
+          "do": "stand",
+          "face": "sad",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop": "TOGETHER TO THE END"
+    },
+    {
+      "text": "And Captain Edward Smith stayed with his ship until the end.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "smith",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1F2A44",
+          "x": 0.55,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "pop": "THE CAPTAIN STAYED"
+    },
+    {
+      "text": "Look at the numbers: more than half of first class survived, but only one in four in third class.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "meter": 45,
+      "pop": "1ST: 60%+ · 3RD: 25%"
+    },
+    {
+      "text": "The lights stayed on almost to the end: the engineers stayed below with the generators.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "tilt": -6,
+      "pop": "THE ENGINEERS STAYED"
+    },
+    {
+      "text": "None of them survived. Thanks to them, the radio could call for help until the last minute.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "tilt": -7,
+      "pop": "HEROES"
+    },
+    {
+      "text": "Two fifteen a.m. The bow goes under and the stern rises into the air.",
+      "scene": "deck",
+      "cam": "pan_left",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.6,
+          "do": "flee",
+          "face": "scared",
+          "to": 0.2
+        }
+      ],
+      "clock": "02:15",
+      "meter": 20,
+      "tilt": -12,
+      "tilt0": -5,
+      "fx": [
+        "shake"
+      ],
+      "pop": "IT'S SINKING!"
+    },
+    {
+      "text": "The lights go out, and the ship breaks in two.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "clock": "02:17",
+      "meter": 15,
+      "fx": [
+        "shake"
+      ],
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.7,
+          "dy": -280,
+          "scale": 0.8,
+          "rot": -30,
+          "rot0": -12
+        }
+      ],
+      "pop": "IT BROKE IN TWO"
+    },
+    {
+      "text": "Two twenty: the Titanic is gone. More than fifteen hundred people are left in the water.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "clock": "02:20",
+      "meter": 10,
+      "pop_color": "#FF3B30",
+      "pop": "1,500+ IN THE WATER"
+    },
+    {
+      "text": "The water is twenty-eight degrees Fahrenheit. Most people can't last more than fifteen to thirty minutes.",
+      "scene": "sea",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "meter": 5,
+      "pop": "28 °F WATER"
+    },
+    {
+      "text": "Of the half-empty lifeboats, only one goes back for people.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "sad"
+        }
+      ],
+      "meter": 5,
+      "pop": "ONLY 1 BOAT WENT BACK"
+    },
+    {
+      "text": "Many died wearing life jackets: they didn't drown, they froze.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "meter": 5,
+      "pop": "THE COLD, NOT THE WATER"
+    },
+    {
+      "text": "But there was an incredible case: Charles Joughin, the chief baker.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "joughin",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#F2F2F2",
+          "x": 0.55,
+          "do": "flex",
+          "face": "smug"
+        },
+        {
+          "id": "palito",
+          "x": 0.25,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "clock": "01:30",
+      "pop": "CHARLES JOUGHIN"
+    },
+    {
+      "text": "As the ship sank, he threw deck chairs into the sea so people could float.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "joughin",
+          "x": 0.55,
+          "do": "dig",
+          "face": "angry"
+        }
+      ],
+      "tilt": -6,
+      "pop": "HE THREW CHAIRS OVERBOARD"
+    },
+    {
+      "text": "And by his own account, he had a few good drinks of whisky.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "joughin",
+          "x": 0.5,
+          "do": "eat",
+          "face": "happy"
+        }
+      ],
+      "tilt": -8,
+      "pop": "WHISKY"
+    },
+    {
+      "text": "When the stern went down, he rode it like an elevator. He said his head barely got wet.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "joughin",
+          "x": 0.5,
+          "do": "stand",
+          "face": "smug"
+        }
+      ],
+      "tilt": -14,
+      "tilt0": -9,
+      "pop": "LIKE AN ELEVATOR"
+    },
+    {
+      "text": "And he lasted about two hours in the freezing water until a boat pulled him in. He survived.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "joughin",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "pop_color": "#34C759",
+      "pop": "2 HOURS IN THE WATER!"
+    },
+    {
+      "text": "Was it the whisky? Probably not: alcohol makes you lose heat. More likely, he was incredibly lucky.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop": "THE WHISKY? NO"
+    },
+    {
+      "text": "And another survivor, Violet Jessop, was on three sister-ship disasters... and survived all three.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "violet",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#E9E2F2",
+          "x": 0.6,
+          "do": "wave",
+          "face": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "pop": "'MISS UNSINKABLE'"
+    },
+    {
+      "text": "Four ten a.m.: the Carpathia arrives. It rescues about seven hundred people from the lifeboats.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "time": "dawn",
+      "clock": "04:10",
+      "meter": 60,
+      "pop_color": "#34C759",
+      "props": [
+        {
+          "type": "ship",
+          "x": 0.7,
+          "dy": -300,
+          "scale": 0.6
+        }
+      ],
+      "pop": "RESCUE!"
+    },
+    {
+      "text": "More than fifteen hundred people died. After this, the law required lifeboats for everyone.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "stand",
+          "face": "sad"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.65
+        }
+      ],
+      "pop": "BOATS FOR EVERYONE"
+    },
+    {
+      "text": "They reached New York three days later. Tens of thousands of people were waiting at the docks.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "NEW YORK"
+    },
+    {
+      "text": "Fun fact: three dogs survived too. Two Pomeranians and a Pekingese.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "3 DOGS SURVIVED"
+    },
+    {
+      "text": "The last survivor, Millvina Dean, was two months old on the voyage. She lived until two thousand nine.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "stand",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "LAST SURVIVOR"
+    },
+    {
+      "text": "And an international patrol was created to watch for icebergs in the North Atlantic. It still runs today.",
+      "scene": "iceberg",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "time": "day",
+      "bg": [
+        "iceberg ocean",
+        "iceberg"
+      ],
+      "pop": "ICE PATROL"
+    },
+    {
+      "text": "The wreck lay almost two and a half miles deep. It wasn't found until nineteen eighty-five.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "bg": [
+        "deep ocean",
+        "underwater dark"
+      ],
+      "pop": "FOUND IN 1985"
+    },
+    {
+      "text": "And today bacteria are slowly eating it. Someday, the Titanic will be gone.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "bg": [
+        "deep ocean",
+        "underwater dark"
+      ],
+      "pop": "IRON-EATING BACTERIA"
+    },
+    {
+      "text": "Recap: how to survive the Titanic, step by step.",
+      "scene": "deck",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "meter": 100,
+      "clock": "24:00",
+      "pop": "HOW TO SURVIVE"
+    },
+    {
+      "text": "One: a first-class ticket. Sounds unfair, but it changed your odds a lot.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "1. FIRST CLASS"
+    },
+    {
+      "text": "Two: the moment you feel the bump, put on every warm thing you own, plus the life jacket.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold",
+          "outfit": "lifejacket"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "pop": "2. BUNDLE UP"
+    },
+    {
+      "text": "Three: don't wait. The first lifeboats left almost empty.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.7,
+          "do": "flee",
+          "face": "scared",
+          "to": 0.3
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.2
+        }
+      ],
+      "pop": "3. DON'T WAIT"
+    },
+    {
+      "text": "Four: head to starboard, the right side, where men were allowed in.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "props": [
+        {
+          "type": "lifeboat",
+          "x": 0.68
+        }
+      ],
+      "pop": "4. STARBOARD"
+    },
+    {
+      "text": "And five: if you end up in the water, climb onto anything that floats. About thirty men survived on an overturned collapsible boat.",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.4,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "time": "dawn",
+      "pop": "5. GET ON SOMETHING"
+    },
+    {
+      "text": "What about you? Would you take the first boat or stay on the ship? Tell me in the comments.",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.45,
+          "do": "think",
+          "face": "happy",
+          "icon": "?"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ]
+    },
+    {
+      "text": "Smash like, share it with someone who wouldn't get in the boat, and subscribe: next trip is the Roman Colosseum!",
+      "scene": "deck",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "time": "dawn",
+      "bg": [
+        "calm sea horizon",
+        "ocean horizon"
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Could You Survive the Titanic?",
+      "hook": "COULD YOU SURVIVE THE TITANIC?",
+      "description": "An iceberg, boats for half and 28 °F water. The trick that saved you is real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "A time machine drops you on the Titanic. Eleven forty p.m.: iceberg, right ahead!",
+          "scene": "iceberg",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "icon": "!"
+            }
+          ],
+          "clock": "23:40",
+          "meter": 45,
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "ICEBERG!"
+        },
+        {
+          "text": "But below, water floods five compartments. The ship could survive four. With five, it sinks.",
+          "scene": "deck",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "meter": 30,
+          "pop_color": "#FF3B30",
+          "pop": "5 OF 4 ALLOWED"
+        },
+        {
+          "text": "The first lifeboat goes down with twenty-eight people. It had room for sixty-five.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "clock": "00:45",
+          "meter": 35,
+          "props": [
+            {
+              "type": "lifeboat",
+              "x": 0.65
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "28 OUT OF 65"
+        },
+        {
+          "text": "Survival trick: go to the right side. Over there, Officer Murdoch let men in too.",
+          "scene": "deck",
+          "cam": "pan_right",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "point",
+              "face": "happy"
+            }
+          ],
+          "meter": 55,
+          "props": [
+            {
+              "type": "lifeboat",
+              "x": 0.65
+            }
+          ],
+          "pop_color": "#34C759",
+          "pop": "STARBOARD: MEN ALLOWED"
+        },
+        {
+          "text": "Subscribe for more videos and don't miss anything on this channel!",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "On the left side, Officer Lightoller was strict: women and children only.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "meter": 50,
+          "props": [
+            {
+              "type": "lifeboat",
+              "x": 0.65
+            }
+          ],
+          "pop": "PORT: WOMEN & KIDS ONLY"
+        },
+        {
+          "text": "Two fifteen a.m. The bow goes under and the stern rises into the air.",
+          "scene": "deck",
+          "cam": "pan_left",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.6,
+              "do": "flee",
+              "face": "scared",
+              "to": 0.2
+            }
+          ],
+          "clock": "02:15",
+          "meter": 20,
+          "tilt": -12,
+          "tilt0": -5,
+          "fx": [
+            "shake"
+          ],
+          "pop": "IT'S SINKING!"
+        },
+        {
+          "text": "The water is twenty-eight degrees Fahrenheit. Most people can't last more than fifteen to thirty minutes.",
+          "scene": "sea",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "meter": 5,
+          "pop": "28 °F WATER"
+        },
+        {
+          "text": "Four ten a.m.: the Carpathia arrives. It rescues about seven hundred people from the lifeboats.",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "time": "dawn",
+          "clock": "04:10",
+          "meter": 60,
+          "pop_color": "#34C759",
+          "props": [
+            {
+              "type": "ship",
+              "x": 0.7,
+              "dy": -300,
+              "scale": 0.6
+            }
+          ],
+          "pop": "RESCUE!"
+        },
+        {
+          "text": "Would you survive? Smash like, share it and subscribe! The full video is on the channel.",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true,
+          "time": "dawn"
+        }
+      ]
+    },
+    {
+      "title": "The Baker Who Survived the Titanic on Whisky",
+      "hook": "HE SURVIVED 2 HOURS IN ICY WATER",
+      "description": "Charles Joughin, the Titanic's chief baker, and the woman who survived three shipwrecks.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "When the Titanic sank, the water was twenty-eight degrees. Most didn't last half an hour.",
+          "scene": "sea",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "meter": 5,
+          "pop": "28 °F WATER"
+        },
+        {
+          "text": "But there was an incredible case: Charles Joughin, the chief baker.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "joughin",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#F2F2F2",
+              "x": 0.55,
+              "do": "flex",
+              "face": "smug"
+            },
+            {
+              "id": "palito",
+              "x": 0.25,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "clock": "01:30",
+          "pop": "CHARLES JOUGHIN"
+        },
+        {
+          "text": "As the ship sank, he threw deck chairs into the sea so people could float.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "joughin",
+              "x": 0.55,
+              "do": "dig",
+              "face": "angry"
+            }
+          ],
+          "tilt": -6,
+          "pop": "HE THREW CHAIRS OVERBOARD"
+        },
+        {
+          "text": "And by his own account, he had a few good drinks of whisky.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "joughin",
+              "x": 0.5,
+              "do": "eat",
+              "face": "happy"
+            }
+          ],
+          "tilt": -8,
+          "pop": "WHISKY"
+        },
+        {
+          "text": "Subscribe for more videos and don't miss anything on this channel!",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "When the stern went down, he rode it like an elevator. He said his head barely got wet.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "joughin",
+              "x": 0.5,
+              "do": "stand",
+              "face": "smug"
+            }
+          ],
+          "tilt": -14,
+          "tilt0": -9,
+          "pop": "LIKE AN ELEVATOR"
+        },
+        {
+          "text": "And he lasted about two hours in the freezing water until a boat pulled him in. He survived.",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "joughin",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "pop_color": "#34C759",
+          "pop": "2 HOURS IN THE WATER!"
+        },
+        {
+          "text": "Was it the whisky? Probably not: alcohol makes you lose heat. More likely, he was incredibly lucky.",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "THE WHISKY? NO"
+        },
+        {
+          "text": "And another survivor, Violet Jessop, was on three sister-ship disasters... and survived all three.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "violet",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#E9E2F2",
+              "x": 0.6,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            },
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "'MISS UNSINKABLE'"
+        },
+        {
+          "text": "Would you survive? Smash like, share it and subscribe! The full video is on the channel.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "The Mistakes That Sank the Titanic",
+      "hook": "THE MISTAKES THAT SANK THE TITANIC",
+      "description": "Ignored warnings, lookouts without binoculars and boats for half. All real.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "The Titanic carried only twenty lifeboats: room for half the people.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.3,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "time": "day",
+          "bg": [
+            "calm sea horizon",
+            "ocean horizon"
+          ],
+          "props": [
+            {
+              "type": "lifeboat",
+              "x": 0.68
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "meter": 90,
+          "pop": "BOATS FOR HALF"
+        },
+        {
+          "text": "That night, a nearby ship warns it's surrounded by ice. The swamped radio operator cuts it off.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "phillips",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "x": 0.6,
+              "do": "facepalm",
+              "face": "angry",
+              "facing": "left"
+            },
+            {
+              "id": "palito",
+              "x": 0.25,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "clock": "22:40",
+          "meter": 75,
+          "pop": "SHUT UP, I'M BUSY!"
+        },
+        {
+          "text": "The lookouts up the mast have no binoculars: the locker key stayed with an officer who left before the voyage.",
+          "scene": "deck",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "sad"
+            }
+          ],
+          "meter": 65,
+          "pop": "NO BINOCULARS"
+        },
+        {
+          "text": "Subscribe for more videos and don't miss anything on this channel!",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And the sea is dead calm, no moon, no waves. Sounds nice, but with no breaking foam, the ice is invisible.",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "think",
+              "face": "scared"
+            }
+          ],
+          "meter": 60,
+          "pop": "NO WAVES"
+        },
+        {
+          "text": "And on top of that, the ship is going almost full speed: about twenty-two knots.",
+          "scene": "deck",
+          "cam": "pan_left",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "meter": 55,
+          "pop": "NEAR FULL SPEED"
+        },
+        {
+          "text": "Eleven forty p.m. Iceberg, right ahead! They spot it only about thirty-seven seconds before.",
+          "scene": "iceberg",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "icon": "!"
+            }
+          ],
+          "clock": "23:40",
+          "meter": 45,
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "ICEBERG!"
+        },
+        {
+          "text": "Would you survive? Smash like, share it and subscribe! The full video is on the channel.",
+          "scene": "iceberg",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

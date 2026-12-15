@@ -44,7 +44,8 @@ class Stickman:
         self.outfit = outfit
         self.band = hexrgb(band) if band and band != "none" else None
         self.color = hexrgb(color)
-        self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A"}.get(outfit, "#C9A46A"))
+        self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A", "suit": "#2E3444",
+                                      "lifejacket": "#2E3444"}.get(outfit, "#C9A46A"))
 
     @staticmethod
     def blend(p1, p2, u):
@@ -124,6 +125,8 @@ class Stickman:
         self._foot(pen, P["fk"], P["ff"])
         if self.outfit in ("tunic", "toga"):
             self._tunic(pen, P, t)
+        elif self.outfit in ("suit", "lifejacket"):
+            self._suit(pen, P, t)
         # cabeza
         hx, hy = P["head"]
         pen.circle(hx, hy, hr, self.color, lw=LW)
@@ -174,6 +177,25 @@ class Stickman:
                      color=shade(self.cloth, 0.78), smooth=True)
         else:
             pen.line([at(hx, hy, -27, 12), at(hx, hy, 27, 12)], lw=8, color=hexrgb("#6B4423"), smooth=False)
+
+    def _suit(self, pen, P, t):
+        """Saco de 1912 con camisa blanca (y chaleco salvavidas de corcho si outfit='lifejacket')."""
+        hx, hy = P["hip"]
+        nx, ny = P["neck"]
+        L = math.hypot(nx - hx, ny - hy) or 1
+        d = ((nx - hx) / L, (ny - hy) / L)
+        n = (-d[1], d[0])
+        sx, sy = hx + d[0] * L * 0.8, hy + d[1] * L * 0.8
+
+        def at(bx, by, w, k):
+            return (bx + n[0] * w + d[0] * k, by + n[1] * w + d[1] * k)
+        pen.shape([at(sx, sy, -24, 0), at(sx, sy, 24, 0), at(hx, hy, 28, -16), at(hx, hy, -28, -16)], self.cloth, lw=6)
+        pen.shape([at(sx, sy, -10, 2), at(sx, sy, 10, 2), at(sx, sy, 0, -34)], (1, 1, 1), lw=3, smooth=False)
+        if self.outfit == "lifejacket":
+            for w in (-17, 17):
+                pen.shape([at(sx, sy, w - 13, -6), at(sx, sy, w + 13, -6), at(hx, hy, w + 13, 2), at(hx, hy, w - 13, 2)],
+                          (0.97, 0.96, 0.9), lw=5, smooth=False)
+            pen.line([at(hx, hy, -30, 30), at(hx, hy, 30, 30)], lw=5, color=hexrgb("#B5651D"), smooth=False)
 
     def _foot(self, pen, knee, foot):
         pen.line([foot, (foot[0] + 16, foot[1] + 1)], lw=12.5, smooth=False)
