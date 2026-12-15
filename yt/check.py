@@ -23,7 +23,8 @@ def main():
             for it in r.get("items", []):
                 s = it["statistics"]
                 print(f"✓  {ch['id']}: conectado a «{it['snippet']['title']}» "
-                      f"({s.get('subscriberCount', '?')} suscriptores, {s.get('videoCount', '?')} videos)")
+                      f"({s.get('subscriberCount', '?')} suscriptores, {s.get('videoCount', '?')} videos) "
+                      f"https://www.youtube.com/{it['snippet'].get('customUrl') or 'channel/' + it['id']}")
             if not r.get("items"):
                 print(f"✗  {ch['id']}: el token no tiene canal de YouTube asociado")
                 ok = False
