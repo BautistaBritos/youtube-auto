@@ -29,8 +29,8 @@ SCENE_QUERIES = {
     "volcano": ["volcano eruption lava", "volcano"],
     "ice": ["glacier snow mountains", "snow landscape"],
     "storm": ["storm clouds landscape", "thunderstorm"],
-    "sea": ["ocean night", "dark ocean waves"],
-    "deck": ["ocean night", "night sea"],
+    "sea": ["ocean waves", "sea waves"],  # de día: el grado "night" ya lo oscurece
+    "deck": ["ocean waves", "calm sea horizon"],
     "arena": ["colosseum rome", "colosseum"],
     "iceberg": ["iceberg ocean", "iceberg"],
     "roman": ["pompeii ruins", "roman ruins"],
