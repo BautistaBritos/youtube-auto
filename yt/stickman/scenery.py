@@ -568,6 +568,24 @@ def draw_set_prop(pen: Pen, kind, x, t, scale=1.0, y=GY, rot=0.0):
         c.restore()
         football(pen, x, y - 24 * scale, 24 * scale, t, spin=math.radians(rot))
         return
+    if kind == "trophy":  # copa grande en un pedestal
+        from .actors import trophy
+        c.restore()
+        pen.shape([(x - 90 * scale, y), (x + 90 * scale, y), (x + 90 * scale, y - 120 * scale), (x - 90 * scale, y - 120 * scale)],
+                  hexrgb("#ECEFF1"), lw=6, smooth=False)
+        trophy(pen, x, y - 120 * scale, 0.9 * scale, t)
+        return
+    if kind == "traffic":  # semáforo
+        pen.line([(0, 0), (0, -420)], lw=16, color=INK, smooth=False)
+        pen.shape([(-55, -420), (55, -420), (55, -700), (-55, -700)], hexrgb("#263238"), lw=6, smooth=False)
+        on = int(t * 1.2) % 3
+        for k, col in enumerate(("#E53935", "#FFD400", "#43A047")):
+            cc = hexrgb(col)
+            pen.circle(0, -650 + k * 90, 34, cc if k == on else shade(cc, -0.6), lw=5)
+            if k == on:
+                pen.soft(0, -650 + k * 90, 90, 90, cc, 0.5)
+        c.restore()
+        return
     if kind == "goal":  # arco de fútbol con red
         for gx in (-230, 230):
             pen.line([(gx, 0), (gx, -330)], lw=16, color=INK, smooth=False)

@@ -357,6 +357,17 @@ def draw_prop(pen: Pen, kind, hand, elbow, t):
     if kind == "ball":
         football(pen, x, y - 22, 26, t)
         return
+    if kind in ("yellow", "red"):  # tarjeta del árbitro, levantada
+        col = hexrgb("#FFD400" if kind == "yellow" else "#E53935")
+        c.save()
+        c.translate(x, y)
+        c.rotate(0.12)
+        pen.shape([(-24, -10), (24, -10), (24, -84), (-24, -84)], col, lw=5, smooth=False)
+        c.restore()
+        return
+    if kind == "trophy":
+        trophy(pen, x, y + 10, 0.42, t)
+        return
     if kind == "spear":
         a = math.atan2(hand[1] - elbow[1], hand[0] - elbow[0]) - math.pi / 2
         c.save()
@@ -412,6 +423,26 @@ def draw_prop(pen: Pen, kind, hand, elbow, t):
             pen.circle(-8, yy, 11, bone, lw=4)
             pen.circle(8, yy, 11, bone, lw=4)
         c.restore()
+
+
+def trophy(pen: Pen, x, y, s, t=0.0):
+    """Copa dorada genérica (base verde, asas y brillo). (x, y) = la base."""
+    c = pen.c
+    gold, dk = hexrgb("#F4C430"), hexrgb("#C8961E")
+    c.save()
+    c.translate(x, y)
+    c.scale(s, s)
+    pen.shape([(-70, 0), (70, 0), (60, -50), (-60, -50)], hexrgb("#2E7D32"), lw=6, smooth=False)
+    pen.shape([(-30, -50), (30, -50), (18, -150), (-18, -150)], gold, lw=6, smooth=False)
+    pen.shape([(-95, -330), (95, -330), (70, -220), (30, -160), (-30, -160), (-70, -220)], gold, lw=6, sh=0.25,
+              ink=INK)
+    for sgn in (-1, 1):
+        pen.line([(sgn * 88, -310), (sgn * 140, -290), (sgn * 120, -220), (sgn * 60, -200)], lw=22, color=INK)
+        pen.line([(sgn * 88, -310), (sgn * 140, -290), (sgn * 120, -220), (sgn * 60, -200)], lw=12, color=dk)
+    pen.line([(-50, -300), (-30, -200)], lw=10, color=(1, 1, 1), alpha=0.6)
+    gl = 0.5 + 0.5 * math.sin(t * 3)
+    pen.soft(30, -280, 60, 60, (1, 1, 0.9), 0.35 * gl)
+    c.restore()
 
 
 def football(pen: Pen, x, y, r, t=0.0, spin=0.0):
@@ -723,7 +754,7 @@ class Mammoth:
 
 
 class SaberCat:
-    stripes, fangs, mane = True, True, None
+    stripes, fangs, mane, dog = True, True, None, False
 
     def __init__(self, color="#E0A84A"):
         self.col = hexrgb(color)
@@ -770,6 +801,15 @@ class SaberCat:
                 pts.append((hx - 14 + math.cos(a) * r, hy + 6 + math.sin(a) * r * 0.95))
             pen.shape(pts, mc, lw=5, smooth=True, sh=0.25)
         pen.ellipse(hx, hy, 70, 58, col, sh=0.2)
+        if self.dog:  # oreja caída y lengua afuera
+            ear = shade(col, -0.55) if sum(col) > 2.4 else dark
+            pen.shape([(hx - 44, hy - 36), (hx - 14, hy - 56), (hx - 2, hy - 40), (hx - 36, hy + 22)], ear, lw=5)
+            pen.shape([(hx + 40, hy + 30), (hx + 58, hy + 30), (hx + 54, hy + 58 + math.sin(t * 9) * 4), (hx + 44, hy + 56)],
+                      hexrgb("#F06292"), lw=4)
+            pen.ellipse(hx + 30, hy - 14, 10, 11, INK, lw=0)
+            pen.dot(hx + 33, hy - 18, 3.5, WHITE)
+            pen.ellipse(hx + 74, hy + 2, 12, 10, INK, lw=0)
+            return
         pen.shape([(hx - 40, hy - 40), (hx - 30, hy - 80), (hx - 5, hy - 48)], col, lw=5, smooth=False)
         open_ = jaw * 26
         pen.shape([(hx + 10, hy + 20), (hx + 80, hy + 14), (hx + 70, hy + 34 + open_), (hx + 20, hy + 40 + open_)],
@@ -797,5 +837,13 @@ class Lion(SaberCat):
         super().__init__(color)
 
 
-ANIMALS = {"trex": TRex, "longneck": LongNeck, "ptero": Ptero, "mammoth": Mammoth, "sabercat": SaberCat, "lion": Lion}
-SHADOW_W = {"stickman": 70, "trex": 300, "longneck": 340, "mammoth": 300, "sabercat": 220, "lion": 220, "ptero": 0}
+class Dog(SaberCat):
+    """Perro (collie blanco y negro, como Pickles): mismo cuerpo que el felino, cara de perro."""
+    stripes, fangs, mane, dog = False, False, None, True
+
+    def __init__(self, color="#F5F1E8"):
+        super().__init__(color)
+
+
+ANIMALS = {"dog": Dog, "trex": TRex, "longneck": LongNeck, "ptero": Ptero, "mammoth": Mammoth, "sabercat": SaberCat, "lion": Lion}
+SHADOW_W = {"dog": 220, "stickman": 70, "trex": 300, "longneck": 340, "mammoth": 300, "sabercat": 220, "lion": 220, "ptero": 0}

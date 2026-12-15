@@ -15,7 +15,7 @@ def _words(segments):
     return sum(len(s.get("text", "").split()) for s in segments)
 
 
-STICK_TYPES = {"stickman", "trex", "longneck", "ptero", "mammoth", "sabercat", "lion"}
+STICK_TYPES = {"dog", "stickman", "trex", "longneck", "ptero", "mammoth", "sabercat", "lion"}
 
 
 def _check_segments(segs, where, errors, engine=None):

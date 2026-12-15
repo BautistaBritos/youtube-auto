@@ -28,8 +28,8 @@ MUSIC_TITLES = {
     "volatile-reaction": "Volatile Reaction", "meatball-parade": "Meatball Parade",
 }
 CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
-DEFAULT_SCALE = {"stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "lion": 0.85, "ptero": 0.8}
-HEIGHT = {"stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "lion": 340, "ptero": 120}
+DEFAULT_SCALE = {"dog": 0.5, "stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "lion": 0.85, "ptero": 0.8}
+HEIGHT = {"dog": 330, "stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "lion": 340, "ptero": 120}
 FADE = 0.16  # fundido entre bloques (corto: más ritmo)
 SKY_TOP = [150]  # altura mínima de vuelo (en apaisado se baja para que se vea)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
