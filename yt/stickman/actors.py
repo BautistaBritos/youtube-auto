@@ -4,6 +4,8 @@ Todos se dibujan en coordenadas locales: origen en el piso (entre los pies), mir
 """
 import math
 
+import cairo
+
 from .gfx import INK, LW, Pen, ease, hexrgb, lerp, shade
 
 R = math.radians
@@ -97,7 +99,16 @@ class Stickman:
         limb_w = 12.5
 
         def stroke(a, b, cc):
-            pen.line([P[a], P[b], P[cc]], lw=limb_w, color=ink, smooth=False)
+            # extremidad tipo "manguera": curva suave que usa la articulación como punto de control
+            p0, k, p1 = pen.j(P[a]), pen.j(P[b]), pen.j(P[cc])
+            k = (k[0] + (k[0] - (p0[0] + p1[0]) / 2) * 0.35, k[1] + (k[1] - (p0[1] + p1[1]) / 2) * 0.35)
+            c.move_to(*p0)
+            c.curve_to(p0[0] + (k[0] - p0[0]) * 2 / 3, p0[1] + (k[1] - p0[1]) * 2 / 3,
+                       p1[0] + (k[0] - p1[0]) * 2 / 3, p1[1] + (k[1] - p1[1]) * 2 / 3, *p1)
+            c.set_source_rgba(*ink, 1)
+            c.set_line_width(limb_w)
+            c.set_line_cap(cairo.LINE_CAP_ROUND)
+            c.stroke()
 
         # pierna y brazo de atrás
         stroke("hip", "bk", "bf")

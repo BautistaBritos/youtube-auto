@@ -271,9 +271,19 @@ class ActorTrack:
             squash = -0.09 * math.sin(ph * math.pi) if 0.08 < ph < 0.92 else 0.07
         elif do in MOVES and moving and tl < 0.25:  # anticipación al arrancar
             pose = Stickman.blend(POSES["crouch"], pose, ease(tl / 0.25))
-        # transición suave desde la pose del bloque anterior (sin saltos de pose)
-        if self.prev is not None and getattr(self.prev, "last_pose", None) and tl < 0.35:
-            k = ease(tl / 0.35)
+        # movimiento secundario en las poses quietas: brazos, codos y rodillas se mecen desfasados
+        if not (do in MOVES and moving) and do not in ("jump", "fall", "die", "trip", "lie", "sleep", "throw", "shiver"):
+            ph = t * 2.4 + self.seed
+            pose = dict(pose)
+            pose["bs"] += math.sin(ph + 0.6) * 4
+            pose["fs"] += math.sin(ph + 1.4) * 4
+            pose["be"] += math.sin(ph * 1.3 + 1.1) * 6
+            pose["fe"] += math.sin(ph * 1.3 + 2.0) * 6
+            pose["bk"] -= (1 + breathe) * 3
+            pose["fk"] -= (1 + breathe) * 3
+        # transición suave desde la pose del bloque anterior (con un leve rebote, sin saltos de pose)
+        if self.prev is not None and getattr(self.prev, "last_pose", None) and tl < 0.4:
+            k = lerp(ease(tl / 0.4), ease_back(tl / 0.4), 0.45)
             pose = Stickman.blend(self.prev.last_pose, pose, k)
             rot = lerp(self.prev.last_rot, rot, k)
         self.last_pose, self.last_rot = dict(pose), rot
