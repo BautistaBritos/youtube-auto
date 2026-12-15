@@ -90,6 +90,9 @@ def process(path: Path, do_upload: bool) -> bool:
         else:
             info = render(data["segments"], ch, LONG_SIZE, work / "long", long_mp4, cache, log)
         thumb = make_thumbnail(info["clean_frame"], data["thumbnail_text"], out / "thumbnail.jpg", accent)
+        if data.get("stick_thumb"):  # miniatura dibujada (stickman)
+            from .stickman.thumb import make_stick_thumb
+            thumb = make_stick_thumb(data["stick_thumb"], out / "thumbnail.jpg", accent)
         if data.get("thumbnails"):  # miniaturas llamativas: la primera es la que se sube
             variants = build_all(data, ch, info["clean_frame"], log)
             if variants:

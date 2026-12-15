@@ -330,7 +330,10 @@ for li, lang in enumerate(("es", "en")):
     segs = build(LONG, li)
     thumb = next(i for i, s in enumerate(segs) if any(a.get("do") == "roar" and a.get("type") == "trex" for a in s.get("actors", [])))
     d = {"id": m["id"], "channel": m["channel"], "engine": "stickman", "title": m["title"], "hook": m["hook"],
-         "thumbnail_text": m["thumbnail_text"], "thumb_segment": thumb, "music": "monkeys-spinning-monkeys",
+         "thumbnail_text": m["thumbnail_text"], "thumb_segment": thumb,
+         "stick_thumb": {"scene": "jungle", "text": m["thumbnail_text"].replace("1 DÍA", "\n1 DÍA").replace("LAST", "\nLAST").split("\n"),
+                         "actors": [{"type": "trex", "x": 0.97, "do": "roar", "facing": "left", "size": 1.05},
+                                    {"type": "stickman", "x": 0.62, "do": "scared", "face": "shock"}]}, "music": "monkeys-spinning-monkeys",
          "description": m["description"], "hashtags": m["hashtags"], "tags": m["tags"], "segments": segs, "shorts": []}
     for sh in SHORTS:
         d["shorts"].append({"title": sh["title"][li], "hook": sh["hook"][li], "description": sh["sdesc"][li],

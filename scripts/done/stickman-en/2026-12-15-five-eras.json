@@ -2660,5 +2660,29 @@
     "rendered_at": "2026-12-15T02:51:07Z",
     "duration": 383.63431250000014,
     "video_id": "lOv2z5RA4R4"
-  }
+  },
+  "stick_thumb": {
+    "scene": "jungle",
+    "text": [
+      "COULD YOU",
+      "LAST 1 DAY?"
+    ],
+    "actors": [
+      {
+        "type": "trex",
+        "x": 0.97,
+        "do": "roar",
+        "facing": "left",
+        "size": 1.05
+      },
+      {
+        "type": "stickman",
+        "x": 0.62,
+        "do": "scared",
+        "face": "shock"
+      }
+    ]
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

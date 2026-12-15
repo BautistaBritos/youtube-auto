@@ -59,7 +59,11 @@ def run(path: Path, log=print):
     if data.get("update_thumbnail") and r.get("video_id"):  # rehace la miniatura y la reemplaza en YouTube
         from googleapiclient.http import MediaFileUpload
         from .miniatura import build_all
-        outs = build_all(data, ch, None, log)
+        if data.get("stick_thumb"):
+            from .stickman.thumb import make_stick_thumb
+            outs = [make_stick_thumb(data["stick_thumb"], Path("out") / f"{data['id']}-thumb.jpg")]
+        else:
+            outs = build_all(data, ch, None, log)
         if outs:
             try:
                 yt.thumbnails().set(videoId=r["video_id"], media_body=MediaFileUpload(str(outs[0]))).execute()

@@ -2660,5 +2660,29 @@
     "rendered_at": "2026-12-15T02:40:43Z",
     "duration": 407.62937499999975,
     "video_id": "h0OjzNzd8nA"
-  }
+  },
+  "stick_thumb": {
+    "scene": "jungle",
+    "text": [
+      "¿DURARÍAS",
+      "1 DÍA?"
+    ],
+    "actors": [
+      {
+        "type": "trex",
+        "x": 0.97,
+        "do": "roar",
+        "facing": "left",
+        "size": 1.05
+      },
+      {
+        "type": "stickman",
+        "x": 0.62,
+        "do": "scared",
+        "face": "shock"
+      }
+    ]
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }
