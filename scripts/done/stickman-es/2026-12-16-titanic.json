@@ -2307,5 +2307,15 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "RGKuUgdtNiA",
+      "rf3hh5nviRM",
+      "zLcJklxWl1k"
+    ],
+    "rendered_at": "2026-12-15T03:26:34Z",
+    "duration": 488.3271458333334,
+    "video_id": "iu3fySoaPOM"
+  }
 }
