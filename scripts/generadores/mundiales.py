@@ -532,18 +532,23 @@ def build(items, li):
     return out
 
 
-for li, lang in enumerate(("es", "en")):
-    m = META[lang]
-    segs = build(LONG, li)
-    d = {"id": m["id"], "channel": m["channel"], "engine": "stickman", "title": m["title"], "hook": m["hook"],
-         "thumbnail_text": m["thumbnail_text"], "music": "volatile-reaction", "voice_rate": "+4%" if lang == "es" else "+0%",
-         "stick_thumb": {"scene": "stadium", "text": m["thumb_text"], "actors": [
-             REF(0.62, "hold", "angry", prop="red"), J("arg", "10", 0.88, "scared", "shock", facing="left")]},
-         "description": m["description"], "hashtags": m["hashtags"], "tags": m["tags"], "segments": segs, "shorts": []}
-    for sh in SHORTS:
-        d["shorts"].append({"title": sh["title"][li], "hook": sh["hook"][li], "description": sh["sdesc"][li],
-                            "music": sh["music"], "segments": build(sh["segs"], li)})
-    fn = ROOT / f"{m['channel']}-mundiales.json"
-    fn.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(fn.name, len(segs), sum(len(s["text"].split()) for s in segs), [len(s["segments"]) for s in d["shorts"]],
-          len({s["ai"] for s in segs}), "fondos")
+def main():
+    for li, lang in enumerate(("es", "en")):
+        m = META[lang]
+        segs = build(LONG, li)
+        d = {"id": m["id"], "channel": m["channel"], "engine": "stickman", "title": m["title"], "hook": m["hook"],
+             "thumbnail_text": m["thumbnail_text"], "music": "volatile-reaction", "voice_rate": "+4%" if lang == "es" else "+0%",
+             "stick_thumb": {"scene": "stadium", "text": m["thumb_text"], "actors": [
+                 REF(0.62, "hold", "angry", prop="red"), J("arg", "10", 0.88, "scared", "shock", facing="left")]},
+             "description": m["description"], "hashtags": m["hashtags"], "tags": m["tags"], "segments": segs, "shorts": []}
+        for sh in SHORTS:
+            d["shorts"].append({"title": sh["title"][li], "hook": sh["hook"][li], "description": sh["sdesc"][li],
+                                "music": sh["music"], "segments": build(sh["segs"], li)})
+        fn = ROOT / f"{m['channel']}-mundiales.json"
+        fn.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(fn.name, len(segs), sum(len(s["text"].split()) for s in segs), [len(s["segments"]) for s in d["shorts"]],
+              len({s["ai"] for s in segs}), "fondos")
+
+
+if __name__ == "__main__":
+    main()

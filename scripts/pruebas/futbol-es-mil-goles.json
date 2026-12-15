@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-16-mil-goles",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Cristiano y los 1000 goles: Pelé y Romário dicen que llegaron antes",
+  "hook": "¿QUIÉN LLEGÓ A 1000 GOLES?",
+  "description": "Pelé, Romário y Cristiano: tres formas de contar mil goles. ¿Quién es el verdadero rey del gol?",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#pele",
+    "#romario",
+    "#1000goles",
+    "#futbol",
+    "#goles",
+    "#polemica",
+    "#records",
+    "#curiosidades",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano",
+    "cristianoronaldo",
+    "cr7",
+    "pele",
+    "romario",
+    "1000goles",
+    "futbol",
+    "goles",
+    "polemica",
+    "records",
+    "curiosidades",
+    "futboloculto",
+    "shorts",
+    "cristiano 1000 goles",
+    "cuantos goles tiene cristiano",
+    "pele 1283 goles",
+    "romario gol 1000",
+    "maximo goleador de la historia",
+    "rey del gol",
+    "pele vs cristiano",
+    "messi vs cristiano",
+    "records de cristiano",
+    "goles oficiales",
+    "datos curiosos del futbol"
+  ],
+  "shorts": [
+    {
+      "title": "Cristiano y los 1000 goles: Pelé y Romário dicen que llegaron antes",
+      "hook": "¿QUIÉN LLEGÓ A 1000 GOLES?",
+      "description": "Pelé, Romário y Cristiano: tres formas de contar mil goles. ¿Quién es el verdadero rey del gol?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo está a muy poquitos goles de los mil. Pero hay dos jugadores que dicen que llegaron antes.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "num": "7",
+                "numcol": "#FFD400"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿1000 GOLES?"
+        },
+        {
+          "text": "El primero: Pelé. Siempre dijo que hizo más de mil doscientos goles.",
+          "ai": "1960s Brazilian football stadium by the sea, sunny day, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "PELÉ: +1200"
+        },
+        {
+          "text": "El detalle: en esa cuenta entran amistosos, giras y partidos de exhibición.",
+          "ai": "old 1950s newspaper printing room with stacks of newspapers and printing machines",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "CON AMISTOSOS"
+        },
+        {
+          "text": "El segundo: Romário. En 2007 festejó su gol mil... contando goles de juveniles y partidos no oficiales.",
+          "ai": "1990s Rio de Janeiro beach football field with palm trees, sunny day",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra11",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "ROMÁRIO: 1000"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Cristiano, en cambio, cuenta solo partidos oficiales. Y ya es el máximo goleador de la historia en esos partidos.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "num": "7",
+                "numcol": "#FFD400"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "SOLO OFICIALES"
+        },
+        {
+          "text": "También es el que más goles hizo con su selección y en la Champions League.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "num": "7",
+                "numcol": "#FFD400"
+              },
+              "x": 0.45,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "pop": "RÉCORD TRAS RÉCORD"
+        },
+        {
+          "text": "Entonces, ¿quién es el verdadero rey del gol? ¿El que hizo más, o el que hizo más en serio?",
+          "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "num": "7",
+                "numcol": "#FFD400"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 90,
+          "pop": "¿QUIÉN ES EL REY?"
+        },
+        {
+          "text": "Comentá: ¿Pelé o Cristiano? Dale like, compartilo y suscribite a Fútbol Oculto.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "wave",
+              "face": "happy"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "num": "7",
+                "numcol": "#FFD400"
+              },
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
