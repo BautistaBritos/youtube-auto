@@ -33,9 +33,13 @@ def _pause_file(ch_id):
     return QUEUE_DIR / ch_id / ".cuota-agotada"
 
 
-def _pause_channel(ch_id):
-    """Anota hasta cuándo no conviene renderizar este canal (la cuota de YouTube vuelve a las 08:00 UTC)."""
+def _pause_channel(ch_id, hours=None):
+    """Anota hasta cuándo no conviene renderizar este canal (la cuota de YouTube vuelve a las 08:00 UTC;
+    el límite de subidas por canal es una ventana móvil, así que ahí se reintenta a las `hours` horas)."""
     now = time.time()
+    if hours:
+        _pause_file(ch_id).write_text(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now + hours * 3600)) + "\n")
+        return
     t = time.gmtime(now)
     nxt = time.mktime((t.tm_year, t.tm_mon, t.tm_mday, 8, 5, 0, 0, 0, 0)) - time.timezone
     if nxt <= now:
@@ -170,12 +174,12 @@ def process(path: Path, do_upload: bool) -> bool:
                 result["short_ids"][j] = sid
                 save_partial()
         except Exception as e:  # noqa: BLE001
-            if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e):
+            if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e) or "number of videos" in str(e):
                 save_partial()
-                _pause_channel(ch["id"])
-                why = "límite de subidas del canal" if "uploadLimitExceeded" in str(e) else "cuota de la API"
-                log(f"   ⏸ YouTube cortó la subida ({why}): queda en la cola y se retoma solo después de las "
-                    f"08:00 UTC (lo ya subido no se repite) — {str(e)[:200]}")
+                _pause_channel(ch["id"], 8 if "uploadLimitExceeded" in str(e) or "number of videos" in str(e) else None)
+                why = "límite de subidas del canal" if ("uploadLimitExceeded" in str(e) or "number of videos" in str(e)) else "cuota de la API"
+                log(f"   ⏸ YouTube cortó la subida ({why}): queda en la cola y se reintenta solo "
+                    f"más tarde (lo ya subido no se repite) — {str(e)[:200]}")
                 shutil.rmtree(work, ignore_errors=True)
                 return True
             raise
