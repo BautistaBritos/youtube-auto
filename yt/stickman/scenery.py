@@ -9,7 +9,7 @@ import random
 import cairo
 
 from .actors import flame
-from .gfx import INK, Pen, clamp, draw_sprite, ease_back, hexrgb, lerp, mix, shade, text_sprite
+from .gfx import INK, Pen, clamp, draw_sprite, ease, ease_back, hexrgb, lerp, mix, shade, text_sprite
 
 W, H = 1080, 1920
 GY = 1240  # línea del piso
@@ -651,3 +651,69 @@ def hud(pen: Pen, clock, meter, meter_prev, u, t, labels):
             txt = f"{'+' if diff > 0 else ''}{int(diff)}%"
             draw_sprite(c, text_sprite(txt, 90, "#43A047" if diff > 0 else "#FF3B30", "#141414", 9),
                         x0 + w - 170, y0 + h + 60 + uu * 40, scale=ease_back(min(1, uu * 3)), alpha=1 - uu ** 3)
+
+
+# ---------------------------------------------------------------------------- llamado a la acción
+CTA_TXT = {"es": ("SUSCRIBITE", "SUSCRIPTO", "LIKE", "COMPARTÍ"), "en": ("SUBSCRIBE", "SUBSCRIBED", "LIKE", "SHARE")}
+
+
+def draw_cta(pen: Pen, tl, D, lang="es", y=430):
+    """Botón de suscripción que entra con rebote + cursor que hace clic + 'LIKE' y 'COMPARTÍ' que aparecen."""
+    c = pen.c
+    sub, done, like, share = CTA_TXT.get(lang, CTA_TXT["en"])
+    t_click = min(D * 0.45, 1.6)
+    clicked = tl >= t_click
+    s = ease_back(clamp(tl / 0.3))
+    if s <= 0.02:
+        return
+    press = 1 - 0.08 * max(0, 1 - abs(tl - t_click) / 0.12)
+    pulse = 1 + 0.04 * math.sin(tl * 10) * (0 if clicked else 1)
+    k = s * press * pulse
+    c.save()
+    c.translate(W / 2, y)
+    c.scale(k, k)
+    col = hexrgb("#8A8A8A") if clicked else hexrgb("#E62117")
+    bw, bh = 300, 74
+    pen.shape([(-bw, -bh), (bw, -bh), (bw + 30, 0), (bw, bh), (-bw, bh), (-bw - 30, 0)], col, lw=8)
+    # ícono "play" o campana
+    if not clicked:
+        pen.shape([(-bw + 30, -34), (-bw + 30, 34), (-bw + 86, 0)], (1, 1, 1), lw=0, smooth=False)
+    else:
+        a = math.sin(tl * 30) * 0.4 * max(0, 1 - (tl - t_click) / 0.8)
+        c.save()
+        c.translate(-bw + 58, -6)
+        c.rotate(a)
+        pen.shape([(-26, 22), (-20, -14), (0, -30), (20, -14), (26, 22)], (1, 1, 1), lw=0)
+        pen.dot(0, 30, 8, (1, 1, 1))
+        c.restore()
+    draw_sprite(c, text_sprite(done if clicked else sub, 84, "#FFFFFF", "#141414", 0, shadow=False), 40, 2)
+    c.restore()
+    # cursor que va al botón y hace clic
+    if tl < t_click + 0.5:
+        u = ease(clamp((tl - 0.2) / max(0.3, t_click - 0.2)))
+        cx, cy = lerp(W - 120, W / 2 + 120, u), lerp(y + 380, y + 30, u)
+        c.save()
+        c.translate(cx, cy)
+        c.scale(0.9 if abs(tl - t_click) < 0.1 else 1, 0.9 if abs(tl - t_click) < 0.1 else 1)
+        pen.shape([(0, 0), (0, 70), (18, 54), (32, 84), (44, 78), (30, 50), (54, 48)], (1, 1, 1), lw=5,
+                  smooth=False)
+        c.restore()
+    # LIKE y COMPARTÍ, uno detrás del otro
+    for j, (label, t0, x) in enumerate(((like, t_click + 0.25, W * 0.17), (share, t_click + 0.7, W * 0.83))):
+        if tl < t0:
+            continue
+        ss = ease_back(clamp((tl - t0) / 0.3)) * (1 + 0.05 * math.sin(tl * 9 + j))
+        if ss < 0.02:
+            continue
+        c.save()
+        c.translate(x, y + 250)
+        c.scale(ss, ss)
+        pen.circle(0, -10, 74, hexrgb("#1E88E5") if j == 0 else hexrgb("#43A047"), lw=7)
+        if j == 0:  # pulgar arriba
+            pen.shape([(-30, -4), (-8, -4), (-8, 36), (-30, 36)], (1, 1, 1), lw=4, smooth=False)
+            pen.shape([(-8, -4), (2, -44), (16, -46), (14, -12), (36, -12), (34, 34), (-8, 36)], (1, 1, 1), lw=4)
+        else:  # flecha de compartir
+            pen.shape([(-34, 26), (-30, -6), (4, -16), (4, -40), (40, -8), (4, 24), (4, 2), (-14, 6)], (1, 1, 1),
+                      lw=4, smooth=False)
+        draw_sprite(c, text_sprite(label, 60, "#FFFFFF", "#141414", 8, shadow=False), 0, 108)
+        c.restore()

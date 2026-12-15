@@ -54,7 +54,8 @@ def _align_punctuation(words, text):
     return out
 
 
-def synthesize(text: str, channel: dict, out_mp3: Path, retries: int = 3, rate: str | None = None):
+def synthesize(text: str, channel: dict, out_mp3: Path, retries: int = 3, rate: str | None = None,
+               pitch: str | None = None):
     """Genera out_mp3 y devuelve (duración_seg, [[ini, fin, palabra], ...])."""
     engine = os.environ.get("TTS_ENGINE", "edge")
     if engine == "fake":
@@ -64,7 +65,7 @@ def synthesize(text: str, channel: dict, out_mp3: Path, retries: int = 3, rate: 
         for _ in range(retries):
             try:
                 words = asyncio.run(_edge(text, channel["voice"], rate or channel.get("voice_rate", "+0%"),
-                                          channel.get("voice_pitch", "+0Hz"), out_mp3))
+                                          pitch or channel.get("voice_pitch", "+0Hz"), out_mp3))
                 if out_mp3.stat().st_size > 1000:
                     break
             except Exception as e:  # noqa: BLE001

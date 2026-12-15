@@ -17,7 +17,7 @@ from ..subtitles import build_ass
 from ..tts import synthesize
 from .actors import ANIMALS, POSES, SHADOW_W, Stickman, draw_prop
 from .gfx import Pen, clamp, draw_sprite, ease, ease_back, ease_out, lerp, text_sprite
-from .scenery import GY, H, W, Scene, bubble_icon, burst, draw_set_prop, dust, fx_overlay, hud, speedlines
+from .scenery import draw_cta, GY, H, W, Scene, bubble_icon, burst, draw_set_prop, dust, fx_overlay, hud, speedlines
 
 SFX_DIR = ROOT / "assets" / "sfx"
 MUSIC_DIR = ROOT / "assets" / "music" / "stickman"
@@ -30,6 +30,7 @@ MUSIC_TITLES = {
 CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
 DEFAULT_SCALE = {"stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "ptero": 0.8}
 HEIGHT = {"stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "ptero": 120}
+FADE = 0.16  # fundido entre bloques (corto: más ritmo)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
 MOVES = {"walk", "run", "flee", "chase", "sneak"}
 
@@ -303,8 +304,13 @@ def camera(seg, u, tl, D, focus):
         z = 1.15
     elif kind == "wide":
         z = 1.0
+    else:  # 'punch' (por defecto): acercamiento lento y constante para que nunca quede quieto
+        z = 1.0 + 0.08 * u
     if kind not in ("wide",):  # golpe de zoom al entrar a cada bloque
-        z *= 1 + 0.07 * (1 - ease_out(clamp(tl / 0.35)))
+        z *= 1 + 0.09 * (1 - ease_out(clamp(tl / 0.3)))
+    if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'corte' a mitad del bloque: reencuadre más cerca
+        m = D * 0.52
+        z *= 1 + 0.13 * ease_out(clamp((tl - m) / 0.12))
     k = clamp((z - 1) * 2.2)
     if kind not in ("pan_left", "pan_right"):
         cx = lerp(W / 2, fx, k)
@@ -333,11 +339,13 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     rnd = random.Random(sh.get("title", "x"))
 
     # 1) voz por bloque
-    gap = 0.05
+    gap = 0.02
     words, starts, durs, voices, t = [], [], [], [], 0.0
     for i, seg in enumerate(segs):
         mp3 = workdir / f"v{i:03d}.mp3"
-        _, w = synthesize(seg["text"], channel, mp3, rate=rate)
+        v = seg.get("voice") or ({"rate": _bump(rate, 8), "pitch": channel.get("cta_pitch", "+12Hz")}
+                                 if seg.get("cta") else {})
+        _, w = synthesize(seg["text"], channel, mp3, rate=v.get("rate", rate), pitch=v.get("pitch"))
         arr = _load(mp3)
         d = len(arr) / SR + gap
         voices.append(arr)
@@ -368,6 +376,12 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         tracks.append(trs)
         scenes.append(Scene(seg.get("scene", scenes[-1].name if scenes else "jungle"), seg.get("time"),
                             seed=hash(seg.get("scene", "j")) % 1000))
+
+    # 2b) fondos realistas (fotos / videos libres) por bloque
+    from .photobg import Backgrounds, VideoStream, legibility, paint_bg
+    use_real = sh.get("real_bg", channel.get("real_bg", True))
+    bgsrc = Backgrounds(log) if use_real else None
+    bg_info = [bgsrc.resolve(seg) if bgsrc else None for seg in segs]
 
     # 3) sonido
     mix = Mixer(total)
@@ -411,6 +425,12 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             mix.add(rnd.choice(["whoosh1", "whoosh2"]), t0 - 0.15, 0.12)
         if seg.get("pop") or (i == 0 and hook_title):
             mix.add("pop", t0 + 0.05, 0.25)
+        if seg.get("cta"):  # botón, clic, like y compartir: sonidos suaves
+            tc = min(D * 0.45, 1.6)
+            mix.add("pop", t0 + 0.05, 0.3)
+            mix.add("bung", t0 + tc, 0.25)
+            mix.add("pop", t0 + tc + 0.25, 0.22)
+            mix.add("pop", t0 + tc + 0.7, 0.22)
         fxs = [f if isinstance(f, str) else f.get("k") for f in seg.get("fx", [])]
         if "lightning" in fxs:
             k = 0.0
@@ -463,7 +483,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             ctas.append((starts[i] + 0.1, starts[i] + max(1.5, durs[i] - 0.1), label))
     ass = workdir / "subs.ass"
     accent = channel.get("style", {}).get("accent", "#FFD400")
-    build_ass(words, ass, size, True, accent, flashes=(), ctas=ctas, margin_v=int(H * 0.215))
+    build_ass(words, ass, size, True, accent, flashes=(), ctas=(), margin_v=int(H * 0.215))
 
     # 5) cuadros -> ffmpeg (video + subtítulos + audio en una pasada)
     vf = f"ass={ass}:fontsdir={FONTS_DIR},drawbox=x=0:y=ih-14:w='iw*t/{total:.3f}':h=14:color=0x{accent.lstrip('#')}@0.95:t=fill"
@@ -479,6 +499,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     mid_surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W + 2 * MID_M, H)
     mid_key = [None, -1]
     last_i = 0
+    stream = [None, None]
     ctx = cairo.Context(surf)
     nframes = int(total * FPS)
     clean = workdir / "clean_frame.png"
@@ -526,14 +547,28 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 sc2.set_source_surface(surf, 0, 0)
                 sc2.paint()
                 last_i = i
-            sc.sky(pen, t)
-            ctx.save()
-            apply_cam(ctx, cam, 0.3, shake)
-            sc.far(pen, t)
-            ctx.restore()
+            bgi = bg_info[i]
+            if bgi:
+                if bgi[1] == "video":
+                    if stream[0] is None or stream[1] != bgi[0]:
+                        if stream[0]:
+                            stream[0].close()
+                        stream[:] = [VideoStream(bgi[2], bgi[0][1]), bgi[0]]
+                    bsurf = stream[0].next()
+                else:
+                    bsurf = bgsrc.image_surface(bgi[0], bgi[2])
+                if bsurf is not None:
+                    paint_bg(ctx, bsurf, cam, shake)
+                legibility(ctx, GY)
+            if not bgi:
+                sc.sky(pen, t)
+                ctx.save()
+                apply_cam(ctx, cam, 0.3, shake)
+                sc.far(pen, t)
+                ctx.restore()
             # capa media (árboles): se redibuja cada 4 cuadros (al ritmo del 'temblor') en una superficie
             # del mundo y se pinta con la cámara en cada cuadro: mismo look, mucho más rápido
-            if sc.cfg.get("mid"):
+            if sc.cfg.get("mid") and not bgi:
                 if (mid_key[0] is not sc) or mid_key[1] != fi // 4:
                     mc = cairo.Context(mid_surf)
                     mc.set_operator(cairo.OPERATOR_CLEAR)
@@ -550,7 +585,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 ctx.restore()
             ctx.save()
             apply_cam(ctx, cam, 1.0, shake)
-            sc.ground(pen, t)
+            if not bgi:
+                sc.ground(pen, t)
             for p in seg.get("props", []):
                 draw_set_prop(pen, p["type"], p.get("x", 0.5) * W, t, p.get("scale", 1.0))
             # actores: los grandes atrás
@@ -577,7 +613,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if isinstance(f, dict) and f.get("k") == "burst" and tl >= D * f.get("at", 0.3):
                     burst(pen, f.get("x", 0.5) * W, GY - f.get("h", 0.15) * H, (tl - D * f.get("at", 0.3)) / 0.6,
                           f.get("color", "#FFD400"))
-            sc.fg(pen, t)
+            if not bgi:
+                sc.fg(pen, t)
             ctx.restore()
             for f in fxs:
                 if f in ("rain", "snow", "ash", "lightning", "night", "vignette", "red", "meteor"):
@@ -597,13 +634,15 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     sw = spr.get_width()
                     fit = min(1.0, (W - 90) / sw)
                     draw_sprite(ctx, spr, W / 2, 520, k * fit, math.sin(t * 3) * 0.03 - 0.03, a)
+            if seg.get("cta"):
+                draw_cta(pen, tl, D, lang)
             # textura de papel muy sutil + fundido desde el bloque anterior
             ctx.identity_matrix()
             ctx.set_source_surface(sc.overlay(grain), 0, 0)
             ctx.paint()
-            if i > 0 and tl < 0.28:
+            if i > 0 and tl < FADE:
                 ctx.set_source_surface(snap, 0, 0)
-                ctx.paint_with_alpha(1 - ease(tl / 0.28))
+                ctx.paint_with_alpha(1 - ease(tl / FADE))
             if "flash" in fxs and tl < 0.15:
                 ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - tl / 0.15))
                 ctx.paint()
@@ -614,11 +653,23 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             if fi % (FPS * 10) == 0:
                 log(f"   cuadro {fi}/{nframes}")
     finally:
+        if stream[0]:
+            stream[0].close()
         proc.stdin.close()
         proc.wait()
     if proc.returncode != 0:
         raise RuntimeError("ffmpeg falló al codificar el stickman")
+    if bgsrc and bgsrc.lib.credits:
+        credits += list(dict.fromkeys(bgsrc.lib.credits))
     return {"duration": total, "credits": credits, "shots": len(segs), "clean_frame": clean}
+
+
+def _bump(rate, k):
+    """'+22%' -> '+30%' (voz más rápida/enérgica para el pedido de suscripción)."""
+    try:
+        return f"{int(str(rate).strip('%')) + k:+d}%"
+    except Exception:  # noqa: BLE001
+        return rate
 
 
 def _grain_surface():
