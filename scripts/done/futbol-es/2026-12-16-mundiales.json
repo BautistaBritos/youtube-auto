@@ -3821,5 +3821,20 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "OjQoOYx4cR0",
+      "rrFtD4WMNx0",
+      "lG20yCfj5uM"
+    ],
+    "rendered_at": "2026-12-16T00:50:55Z",
+    "duration": 604.371979166667,
+    "video_id": "A8Shf6LHVJI",
+    "tiktok_ids": [
+      "v_inbox_file~v2.7719697527755294721",
+      "v_inbox_file~v2.7719697709481052180",
+      "v_inbox_file~v2.7719697969699850261"
+    ]
+  }
 }
