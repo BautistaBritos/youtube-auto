@@ -1,0 +1,34 @@
+name: Borrar videos (duplicados)
+
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        description: "Canal"
+        required: true
+        type: choice
+        options: [misterios-es, misterios-en, stickman-es, stickman-en, futbol-es, futbol-en]
+      ids:
+        description: "IDs de YouTube separados por espacio"
+        required: true
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - env:
+          IDS: ${{ inputs.ids }}
+          CANAL: ${{ inputs.canal }}
+          YT_TOKEN_MISTERIOS_ES: ${{ secrets.YT_TOKEN_MISTERIOS_ES }}
+          YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
+          YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
+          YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
+          YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
+          YT_TOKEN_FUTBOL_EN: ${{ secrets.YT_TOKEN_FUTBOL_EN }}
+        run: python -m yt.borrar "$CANAL" $IDS
