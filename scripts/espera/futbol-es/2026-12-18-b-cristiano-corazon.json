@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-18-b-cristiano-corazon",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "A Cristiano casi le cuesta la carrera su corazón",
+  "hook": "SU CORAZÓN CASI LO FRENA",
+  "description": "A los 15 años le encontraron taquicardia. Lo operaron con láser y a los días volvió a entrenar.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#sporting",
+    "#madeira",
+    "#futbol",
+    "#historiadelfutbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#superacion",
+    "#portugal",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano corazon",
+    "cristiano taquicardia",
+    "cristiano operacion 15 años",
+    "cristiano sporting",
+    "cristiano madeira",
+    "cristiano infancia",
+    "historia de cristiano ronaldo",
+    "curiosidades de cristiano",
+    "cristiano maximo goleador",
+    "cr7",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "cristiano",
+    "cristianoronaldo",
+    "cr7",
+    "sporting",
+    "madeira",
+    "futbol",
+    "historiadelfutbol",
+    "curiosidades",
+    "datoscuriosos",
+    "superacion",
+    "portugal",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "A Cristiano casi le cuesta la carrera su corazón",
+      "hook": "SU CORAZÓN CASI LO FRENA",
+      "description": "A los 15 años le encontraron taquicardia. Lo operaron con láser y a los días volvió a entrenar.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "A los quince años, a Cristiano Ronaldo le encontraron un problema en el corazón.",
+          "ai": "quiet hospital room with a bed and a heart monitor, soft daylight from the window",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿SU CORAZÓN?"
+        },
+        {
+          "text": "Era un chico de Madeira que se había ido solo a Lisboa, a las inferiores del Sporting.",
+          "ai": "small village on Madeira island with colorful houses on a green hill above the ocean",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "sad",
+              "size": 0.8
+            }
+          ],
+          "pop": "SOLO EN LISBOA"
+        },
+        {
+          "text": "En unos chequeos médicos vieron que el corazón le latía demasiado rápido, incluso en reposo.",
+          "ai": "quiet hospital room with a bed and a heart monitor, soft daylight from the window",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "medico",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.35,
+              "do": "point",
+              "face": "shock"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "TAQUICARDIA"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "quiet hospital room with a bed and a heart monitor, soft daylight from the window",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Su carrera podía terminarse antes de empezar.",
+          "ai": "youth football training ground in Lisbon with small goals and cones, sunny morning",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "¿SE TERMINABA TODO?"
+        },
+        {
+          "text": "Lo operaron con un láser. Según contó su madre, a los pocos días ya estaba entrenando otra vez.",
+          "ai": "youth football training ground in Lisbon with small goals and cones, sunny morning",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#00A651",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball",
+              "to": 0.7
+            }
+          ],
+          "pop": "VOLVIÓ EN DÍAS"
+        },
+        {
+          "text": "Ese chico que casi deja el fútbol terminó siendo el máximo goleador en partidos oficiales de la historia.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "EL MÁXIMO GOLEADOR"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

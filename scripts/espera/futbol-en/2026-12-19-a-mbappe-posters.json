@@ -1,0 +1,300 @@
+{
+  "id": "2026-12-19-a-mbappe-posters",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Mbappé's Room Was Full of Ronaldo Posters",
+  "hook": "HIS IDOL WAS CR7",
+  "description": "At 14 he met Ronaldo at Real Madrid, said no several times, and in 2024 he made the dream real.",
+  "hashtags": [
+    "#mbappe",
+    "#ronaldo",
+    "#cr7",
+    "#realmadrid",
+    "#psg",
+    "#france",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#funfacts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe ronaldo",
+    "mbappe ronaldo posters",
+    "mbappe idol",
+    "mbappe real madrid",
+    "mbappe age 14",
+    "mbappe bondy",
+    "mbappe psg",
+    "mbappe facts",
+    "mbappe story",
+    "mbappe cr7 photo",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "mbappe",
+    "ronaldo",
+    "cr7",
+    "realmadrid",
+    "psg",
+    "france",
+    "football",
+    "soccer",
+    "facts",
+    "funfacts",
+    "footballhistory",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Mbappé's Room Was Full of Ronaldo Posters",
+      "hook": "HIS IDOL WAS CR7",
+      "description": "At 14 he met Ronaldo at Real Madrid, said no several times, and in 2024 he made the dream real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Mbappé's bedroom was full of Cristiano Ronaldo posters.",
+          "ai": "teenage boy bedroom in a Paris suburb with football posters on the wall, evening light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "RONALDO FAN"
+        },
+        {
+          "text": "He grew up in Bondy, outside Paris, and his idol was CR7.",
+          "ai": "teenage boy bedroom in a Paris suburb with football posters on the wall, evening light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "size": 0.8
+            }
+          ],
+          "pop": "HIS IDOL"
+        },
+        {
+          "text": "At fourteen, Real Madrid invited him to visit the club. And there he was: Cristiano.",
+          "ai": "modern football training center in Madrid with perfect green pitches, sunny day",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy",
+              "size": 0.8
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "HE MET CR7!"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "modern football training center in Madrid with perfect green pitches, sunny day",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "He took a photo with him. But he didn't sign: he stayed in France, at Monaco.",
+          "ai": "modern football training center in Madrid with perfect green pitches, sunny day",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "happy",
+              "size": 0.8
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "pop": "HE DIDN'T SIGN"
+        },
+        {
+          "text": "Then he became a world champion, PSG's star... and said no to Madrid more than once.",
+          "ai": "big football stadium in Paris at night, floodlights, crowd in dark blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "HE SAID NO"
+        },
+        {
+          "text": "Until 2024. The kid with the posters finally put on the white shirt, the same one his idol wore.",
+          "ai": "huge modern white football stadium in Madrid at night full of fans, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "DREAM COME TRUE"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "huge modern white football stadium in Madrid at night full of fans, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
