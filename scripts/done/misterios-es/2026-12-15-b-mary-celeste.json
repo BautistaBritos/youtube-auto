@@ -317,9 +317,15 @@
       ]
     }
   ],
-  "result_partial": {
-    "short_ids": [],
-    "rendered_at": "2026-12-15T01:48:54Z",
-    "duration": 373.776
+  "result": {
+    "short_ids": [
+      "Xqrb6M21lw4",
+      "kGp_PmdHDLw",
+      "exE26DPfaDY"
+    ],
+    "rendered_at": "2026-12-16T00:57:16Z",
+    "duration": 373.776,
+    "video_id": "7rfJdLf04vg",
+    "tiktok_ids": []
   }
 }

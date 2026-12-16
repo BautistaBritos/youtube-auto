@@ -305,12 +305,19 @@
       ]
     }
   ],
-  "result_partial": {
+  "result": {
     "short_ids": [
-      "RQhv26eUqIU"
+      "RQhv26eUqIU",
+      "FBZz57KOKwk",
+      "LuNRq823Pf0"
     ],
-    "rendered_at": "2026-12-15T14:31:45Z",
+    "rendered_at": "2026-12-16T00:23:56Z",
     "duration": 422.928,
-    "video_id": "iTs9hKaaqnM"
+    "video_id": "iTs9hKaaqnM",
+    "tiktok_ids": [
+      null,
+      "v_inbox_file~v2.7719690714778486804",
+      "v_inbox_file~v2.7719690567316162581"
+    ]
   }
 }
