@@ -305,11 +305,13 @@
       ]
     }
   ],
-  "result_partial": {
+  "result": {
     "short_ids": [
-      "dOVIJofKp5U"
+      "dOVIJofKp5U",
+      "D0ixJ-i1IOg",
+      "boAWojwOrcc"
     ],
-    "rendered_at": "2026-12-15T08:16:06Z",
+    "rendered_at": "2026-12-16T08:46:27Z",
     "duration": 365.04,
     "video_id": "gl0Fk1FxnWk"
   }
