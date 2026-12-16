@@ -1,0 +1,3825 @@
+{
+  "id": "2026-12-16-world-cups",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "The Craziest Secrets in World Cup History",
+  "hook": "WORLD CUP SECRETS",
+  "thumbnail_text": "THIS HAPPENED!",
+  "music": "volatile-reaction",
+  "voice_rate": "+0%",
+  "stick_thumb": {
+    "scene": "stadium",
+    "text": [
+      "WORLD CUP",
+      "SECRETS"
+    ],
+    "actors": [
+      {
+        "id": "ref",
+        "type": "stickman",
+        "outfit": "jersey",
+        "band": "none",
+        "cloth": "#141414",
+        "kit": {
+          "shorts": "#141414",
+          "numcol": "#FFFFFF",
+          "num": ""
+        },
+        "x": 0.62,
+        "do": "hold",
+        "face": "angry",
+        "prop": "red"
+      },
+      {
+        "id": "arg10",
+        "type": "stickman",
+        "outfit": "jersey",
+        "band": "none",
+        "cloth": "#75AADB",
+        "kit": {
+          "stripe": "#FFFFFF",
+          "shorts": "#141414",
+          "num": "10"
+        },
+        "x": 0.88,
+        "do": "scared",
+        "face": "shock",
+        "facing": "left"
+      }
+    ]
+  },
+  "description": "The final played with two balls, the trophy hidden in a shoebox, the Maracanazo, the dog who found the World Cup, the traffic light that invented red cards, the sheikh who cancelled a goal, the Football War, Suárez's handball and the Hand of God. All true.\n\nWhich one is the most controversial? Tell me in the comments.",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#worldcup",
+    "#maradona",
+    "#handofgod",
+    "#suarez",
+    "#footballhistory",
+    "#facts",
+    "#controversy",
+    "#argentina",
+    "#uruguay",
+    "#brazil",
+    "#funfacts",
+    "#footballuncovered"
+  ],
+  "tags": [
+    "football",
+    "soccer",
+    "world cup",
+    "world cup history",
+    "world cup secrets",
+    "football facts",
+    "maradona",
+    "hand of god",
+    "suarez handball ghana",
+    "maracanazo",
+    "jules rimet trophy",
+    "pickles dog world cup",
+    "red card origin",
+    "ken aston",
+    "battle of santiago",
+    "football war",
+    "zidane headbutt",
+    "ghost goal",
+    "lampard goal",
+    "hakan sukur",
+    "kuwait france 1982",
+    "world cup controversies",
+    "fun facts",
+    "football uncovered",
+    "world cup 2026"
+  ],
+  "segments": [
+    {
+      "text": "A dog found the World Cup. A referee invented red cards by looking at a traffic light. And a sheikh changed a result from the stands.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "smug",
+          "prop": "red"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.65,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "WORLD CUP SECRETS"
+    },
+    {
+      "text": "All of this really happened. These are the craziest secrets in World Cup history.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "eng9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "9"
+          },
+          "x": 0.65,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "ALL TRUE"
+    },
+    {
+      "text": "And stay until the end, because the last one is the most controversial of all.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "pop": "THE LAST ONE IS WILD"
+    },
+    {
+      "text": "We start in 1930, at the very first World Cup, in Uruguay.",
+      "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "pop": "URUGUAY 1930"
+    },
+    {
+      "text": "Only thirteen teams went. And the European ones had to travel about two weeks by ship.",
+      "ai": "1930s ocean liner ship sailing on the Atlantic ocean, blue sky, seagulls",
+      "scene": "sea",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.45,
+          "do": "lie",
+          "face": "sad"
+        }
+      ],
+      "pop": "2 WEEKS BY SHIP"
+    },
+    {
+      "text": "The final was Uruguay versus Argentina. And before kickoff, they fought... over the ball.",
+      "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "WHICH BALL?"
+    },
+    {
+      "text": "Each team wanted to play with its own ball. And nobody would back down.",
+      "ai": "two old brown leather 1930s footballs lying on the grass of a football pitch, old stadium stands behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "hold",
+          "face": "angry",
+          "prop": "ball"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "hold",
+          "face": "angry",
+          "prop": "ball",
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "text": "The solution: one half with the Argentine ball, the other with the Uruguayan one.",
+      "ai": "two old brown leather 1930s footballs lying on the grass of a football pitch, old stadium stands behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "normal"
+        }
+      ],
+      "pop": "ONE HALF EACH"
+    },
+    {
+      "text": "First half, Argentine ball: Argentina went into halftime leading two to one.",
+      "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "ARG 2 - 1 URU"
+    },
+    {
+      "text": "Second half, Uruguayan ball: Uruguay turned it around and won four to two.",
+      "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "URU 4 - 2 ARG"
+    },
+    {
+      "text": "Was it the ball? We'll never know. But around the River Plate, people still argue about it.",
+      "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "smug",
+          "face": "smug"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "shrug",
+          "face": "angry",
+          "facing": "left"
+        }
+      ]
+    },
+    {
+      "text": "Now, the trophy. The first one was called the Jules Rimet, after the FIFA president who created the World Cup.",
+      "ai": "grand old London exhibition hall with an empty glass display case on a pedestal, red carpet, 1960s",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "man",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#37474F",
+          "x": 0.45,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "pop": "JULES RIMET TROPHY"
+    },
+    {
+      "text": "During World War Two, the trophy was in Italy, which had won the 1938 World Cup.",
+      "ai": "old Italian bank vault with a heavy round steel door, 1940s, dim light",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ita8",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "8"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "ITALY 1938"
+    },
+    {
+      "text": "And FIFA's vice president, Ottorino Barassi, feared the Nazis would take it.",
+      "ai": "old Italian bank vault with a heavy round steel door, 1940s, dim light",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "barassi",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#263238",
+          "x": 0.45,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "pop": "FEAR OF THE NAZIS"
+    },
+    {
+      "text": "So he took it out of the bank, put it in a shoebox... and hid it under his bed.",
+      "ai": "cozy 1940s Italian bedroom with a wooden bed and a shoebox under the bed, night lamp",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "barassi",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#263238",
+          "x": 0.45,
+          "do": "hold",
+          "face": "smug",
+          "prop": "trophy"
+        }
+      ],
+      "time": "night",
+      "pop": "IN A SHOEBOX"
+    },
+    {
+      "text": "The most famous trophy on the planet spent the war next to a pair of slippers.",
+      "ai": "cozy 1940s Italian bedroom with a wooden bed and a shoebox under the bed, night lamp",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "barassi",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#263238",
+          "x": 0.45,
+          "do": "sleep",
+          "face": "sleep"
+        }
+      ],
+      "time": "night",
+      "pop": "HIDDEN"
+    },
+    {
+      "text": "There was no World Cup in 1942 or 1946. Football only came back in 1950, in Brazil.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "BRAZIL 1950"
+    },
+    {
+      "text": "And that's when the biggest tragedy in Brazilian football happened: the Maracanazo.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "THE MARACANAZO"
+    },
+    {
+      "text": "Brazil had built the biggest stadium in the world: the Maracanã.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.45,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "pop": "THE BIGGEST"
+    },
+    {
+      "text": "In the last match, Brazil only needed a draw against Uruguay to be champions.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "flex",
+          "face": "smug"
+        },
+        {
+          "id": "uru7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "7"
+          },
+          "x": 0.7,
+          "do": "think",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "pop": "A DRAW WAS ENOUGH"
+    },
+    {
+      "text": "Newspapers already called them champions, and parties were ready all over the country.",
+      "ai": "old 1950s newspaper printing room with stacks of newspapers and printing machines",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "periodista",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#455A64",
+          "x": 0.45,
+          "do": "hold",
+          "face": "happy"
+        }
+      ],
+      "pop": "CHAMPIONS!"
+    },
+    {
+      "text": "There were almost two hundred thousand people in the stadium. A record that has never been broken.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "200,000 PEOPLE"
+    },
+    {
+      "text": "Brazil scored first and the Maracanã exploded.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "1 - 0"
+    },
+    {
+      "text": "But Uruguay equalized. And with eleven minutes left, Ghiggia scored the second.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "7"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "bra501",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "1"
+          },
+          "x": 0.72,
+          "do": "scared",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "1 - 2"
+    },
+    {
+      "text": "Two hundred thousand people went silent. Ghiggia later said: only three people silenced the Maracanã: Frank Sinatra, the Pope and me.",
+      "ai": "huge empty round stadium stands after a match, papers on the seats, sunset, sad atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "smug",
+          "face": "smug"
+        }
+      ],
+      "time": "sunset",
+      "pop": "SINATRA, THE POPE AND ME"
+    },
+    {
+      "text": "Brazil was so traumatized it stopped wearing its white shirt. That's why it plays in yellow today.",
+      "ai": "huge round football stadium in Rio de Janeiro in 1950, packed with a giant crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra509",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1E4FC2",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "sad"
+        },
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "GOODBYE WHITE SHIRT"
+    },
+    {
+      "text": "The new one came from a contest, and it was drawn by a nineteen year old from the border with Uruguay.",
+      "ai": "old 1950s newspaper printing room with stacks of newspapers and printing machines",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "pop": "A CONTEST"
+    },
+    {
+      "text": "The controversial detail: years later, he admitted he was a fan... of Uruguay.",
+      "ai": "old 1950s newspaper printing room with stacks of newspapers and printing machines",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "A URUGUAY FAN!"
+    },
+    {
+      "text": "But before that World Cup, we need to talk about an English referee: Ken Aston.",
+      "ai": "1960s football stadium in Santiago de Chile with the Andes mountains behind, crowd, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "stand",
+          "face": "normal"
+        }
+      ],
+      "pop": "KEN ASTON"
+    },
+    {
+      "text": "In 1962 he refereed Chile versus Italy, a match that went down in history as the Battle of Santiago.",
+      "ai": "1960s football stadium in Santiago de Chile with the Andes mountains behind, crowd, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "chi5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#D52B1E",
+          "kit": {
+            "shorts": "#1A3C8F",
+            "num": "5"
+          },
+          "x": 0.3,
+          "do": "flex",
+          "face": "angry"
+        },
+        {
+          "id": "ita4",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "4"
+          },
+          "x": 0.7,
+          "do": "flex",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "THE BATTLE OF SANTIAGO"
+    },
+    {
+      "text": "The first nasty foul came after twelve seconds. There were punches, kicks, and police had to come onto the pitch several times.",
+      "ai": "1960s football stadium in Santiago de Chile with the Andes mountains behind, crowd, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "chi5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#D52B1E",
+          "kit": {
+            "shorts": "#1A3C8F",
+            "num": "5"
+          },
+          "x": 0.3,
+          "do": "throw",
+          "face": "angry"
+        },
+        {
+          "id": "ita4",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "4"
+          },
+          "x": 0.7,
+          "do": "fall",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "PUNCHES AND KICKS"
+    },
+    {
+      "text": "And Aston had no cards. To send a player off, he had to convince him to leave.",
+      "ai": "1960s football stadium in Santiago de Chile with the Andes mountains behind, crowd, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "ita4",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "4"
+          },
+          "x": 0.7,
+          "do": "shrug",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "pop": "NO CARDS"
+    },
+    {
+      "text": "We jump to 1966. England hosts the World Cup... and four months before, someone steals the trophy.",
+      "ai": "grand old London exhibition hall with an empty glass display case on a pedestal, red carpet, 1960s",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "poli",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.4,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "THE CUP WAS STOLEN"
+    },
+    {
+      "text": "It was on display at an exhibition in London, and it vanished from its case one Sunday.",
+      "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "poli",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "LONDON, 1966"
+    },
+    {
+      "text": "Someone demanded a ransom. And the police found nothing.",
+      "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "poli",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "A RANSOM DEMAND"
+    },
+    {
+      "text": "A week later, a man named David took his dog Pickles for a walk.",
+      "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dave",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#5D4037",
+          "x": 0.3,
+          "do": "walk",
+          "face": "normal",
+          "to": 0.5
+        },
+        {
+          "id": "pickles",
+          "type": "dog",
+          "x": 0.55,
+          "do": "walk",
+          "to": 0.75
+        }
+      ],
+      "pop": "PICKLES"
+    },
+    {
+      "text": "Pickles sniffed a package wrapped in newspaper next to a car. Inside was the World Cup.",
+      "ai": "quiet suburban London street with small houses, front gardens and hedges, morning",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dave",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#5D4037",
+          "x": 0.35,
+          "do": "hold",
+          "face": "shock",
+          "prop": "trophy"
+        },
+        {
+          "id": "pickles",
+          "type": "dog",
+          "x": 0.7,
+          "do": "idle"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "THE CUP!"
+    },
+    {
+      "text": "Pickles became famous: he was on TV and was invited to the party when England won the World Cup.",
+      "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "pickles",
+          "type": "dog",
+          "x": 0.4,
+          "do": "idle"
+        },
+        {
+          "id": "eng6",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "6"
+          },
+          "x": 0.65,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "pop": "CHAMPION DOG"
+    },
+    {
+      "text": "Back to 1966. Quarterfinal: England versus Argentina. The referee was German and spoke no Spanish.",
+      "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "9"
+          },
+          "x": 0.25,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.75,
+          "do": "stand",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "pop": "ENGLAND vs ARGENTINA"
+    },
+    {
+      "text": "He sent off Argentina's captain, Antonio Rattín. And Rattín had no idea why.",
+      "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.65,
+          "do": "shrug",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "pop": "WHY?"
+    },
+    {
+      "text": "He refused to leave for several minutes. And when he finally did, he sat on the red carpet reserved for the Queen.",
+      "ai": "red carpet and royal box seats beside a 1960s football pitch, stadium stands behind",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "smug"
+        }
+      ],
+      "pop": "ON THE QUEEN'S CARPET"
+    },
+    {
+      "text": "On top of that, the next day, two English players, the Charlton brothers, found out from the newspaper that they had been booked too.",
+      "ai": "old 1950s newspaper printing room with stacks of newspapers and printing machines",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "5"
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "shock"
+        },
+        {
+          "id": "eng9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "9"
+          },
+          "x": 0.65,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "pop": "FOUND OUT FROM THE PAPER"
+    },
+    {
+      "text": "Ken Aston, now the head of referees, thought: there has to be something everyone understands, whatever language they speak.",
+      "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal",
+          "icon": "?"
+        }
+      ],
+      "pop": "A UNIVERSAL LANGUAGE"
+    },
+    {
+      "text": "Driving through London, he stopped at a traffic light. Yellow: careful. Red: stop.",
+      "ai": "1960s London street at dusk with a traffic light glowing amber, old cars, wet road",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "traffic",
+          "x": 0.72
+        }
+      ],
+      "time": "sunset",
+      "pop": "YELLOW AND RED"
+    },
+    {
+      "text": "That's how yellow and red cards were born. They were first used at the 1970 World Cup in Mexico.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "smug",
+          "prop": "yellow"
+        },
+        {
+          "id": "ref2",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.65,
+          "do": "hold",
+          "face": "smug",
+          "prop": "red",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "MEXICO 1970"
+    },
+    {
+      "text": "And the craziest part: in that entire World Cup, there wasn't a single red card.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "smug",
+          "prop": "red"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "ZERO RED CARDS"
+    },
+    {
+      "text": "Hey! If you're enjoying this, subscribe to Football Uncovered and hit like: the most controversial part is still coming.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "The 1966 final, England versus Germany, also ended in scandal.",
+      "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "ger5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#141414",
+            "num": "5"
+          },
+          "x": 0.7,
+          "do": "stand",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "pop": "THE 1966 FINAL"
+    },
+    {
+      "text": "In extra time, a shot by Geoff Hurst hit the crossbar, bounced on the line... and came out.",
+      "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "goal",
+          "x": 0.72
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "WAS IT IN?"
+    },
+    {
+      "text": "The linesman said it was in. Goal. England won four to two and became world champions.",
+      "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "10"
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        },
+        {
+          "id": "ger5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#141414",
+            "num": "5"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "ENG 4 - 2 GER"
+    },
+    {
+      "text": "That linesman was from Azerbaijan. And today his country's national stadium is named after him.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "pop": "HE GOT A STADIUM"
+    },
+    {
+      "text": "In Germany, to this day, they swear that ball never went in.",
+      "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ger5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#141414",
+            "num": "5"
+          },
+          "x": 0.4,
+          "do": "shrug",
+          "face": "angry"
+        }
+      ],
+      "props": [
+        {
+          "type": "goal",
+          "x": 0.74
+        }
+      ],
+      "pop": "IT NEVER WENT IN"
+    },
+    {
+      "text": "Spain 1982. France is beating Kuwait three to one, and scores a fourth.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra12",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "12"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "kuw1",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1565C0",
+            "numcol": "#1565C0",
+            "num": "1"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "pop": "SPAIN 1982"
+    },
+    {
+      "text": "But Kuwait's players complain: they had stopped because they heard a whistle... that came from the stands.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "kuw5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1565C0",
+            "numcol": "#1565C0",
+            "num": "5"
+          },
+          "x": 0.4,
+          "do": "point",
+          "face": "angry"
+        }
+      ],
+      "pop": "A WHISTLE!"
+    },
+    {
+      "text": "Then Sheikh Fahad, head of Kuwait's football federation, walks onto the pitch and threatens to pull his team off.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "jeque",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#ECEFF1",
+          "x": 0.3,
+          "do": "walk",
+          "face": "angry",
+          "to": 0.45
+        },
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.7,
+          "do": "scared",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "THE SHEIKH CAME DOWN!"
+    },
+    {
+      "text": "And the referee... disallowed the goal.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "scared"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "fx": [
+        "flash"
+      ],
+      "pop": "GOAL DISALLOWED"
+    },
+    {
+      "text": "An official walked down from the stands and changed the result of a World Cup match.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "jeque",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#ECEFF1",
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ]
+    },
+    {
+      "text": "France scored again anyway and won four to one. And that referee never officiated an international match again.",
+      "ai": "1980s Spanish football stadium at night with floodlights, crowd waving flags",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra12",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "12"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "pop": "FRA 4 - 1 KUW"
+    },
+    {
+      "text": "But the most extreme story is from 1969. El Salvador and Honduras were playing a qualifier for the World Cup in Mexico.",
+      "ai": "1960s Central American town square with palm trees and colonial buildings, dusk, tense atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "slv9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0F47AF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "stand",
+          "face": "angry"
+        },
+        {
+          "id": "hon9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#0F47AF",
+            "numcol": "#0F47AF",
+            "num": "9"
+          },
+          "x": 0.7,
+          "do": "stand",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "1969"
+    },
+    {
+      "text": "The two countries already had very serious problems, over land and immigrants.",
+      "ai": "1960s Central American town square with palm trees and colonial buildings, dusk, tense atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "man",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#6D4C41",
+          "x": 0.5,
+          "do": "think",
+          "face": "sad"
+        }
+      ]
+    },
+    {
+      "text": "The matches were extremely violent, on the pitch and in the stands.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "slv9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0F47AF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "throw",
+          "face": "angry"
+        },
+        {
+          "id": "hon9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#0F47AF",
+            "numcol": "#0F47AF",
+            "num": "9"
+          },
+          "x": 0.7,
+          "do": "scared",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "text": "And weeks later, a real war broke out. They called it the Football War.",
+      "ai": "1960s Central American town square with palm trees and colonial buildings, dusk, tense atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "man",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#6D4C41",
+          "x": 0.5,
+          "do": "scared",
+          "face": "scared"
+        }
+      ],
+      "time": "night",
+      "fx": [
+        "shake",
+        "flash"
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "THE FOOTBALL WAR"
+    },
+    {
+      "text": "It lasted about a hundred hours and thousands of people died. Football didn't cause it, but it was the spark.",
+      "ai": "1960s Central American town square with palm trees and colonial buildings, dusk, tense atmosphere",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "man",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#6D4C41",
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "time": "night",
+      "pop": "100 HOURS"
+    },
+    {
+      "text": "Oh, and El Salvador won the playoff and went to its first World Cup.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "slv9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0F47AF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "text": "Back to the Jules Rimet trophy. Brazil won it for the third time in 1970, and got to keep it forever.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "FOREVER"
+    },
+    {
+      "text": "They kept it at the federation in Rio, in a case with bulletproof glass.",
+      "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through the window",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "guardia",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1B5E20",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "pop": "BULLETPROOF"
+    },
+    {
+      "text": "The problem: the back of the case was made of wood.",
+      "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through the window",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "guardia",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1B5E20",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "pop": "MADE OF WOOD"
+    },
+    {
+      "text": "In 1983 it was stolen again. And this time there was no Pickles.",
+      "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through the window",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "pickles",
+          "type": "dog",
+          "x": 0.5,
+          "do": "idle",
+          "face": "sad"
+        }
+      ],
+      "time": "night",
+      "fx": [
+        "flash"
+      ],
+      "pop": "STOLEN AGAIN"
+    },
+    {
+      "text": "It's believed it was melted down to sell the gold. It was never found. The one you see today is a replica.",
+      "ai": "empty office at night in Rio de Janeiro with a broken glass display case, moonlight through the window",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "poli",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.5,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "time": "night",
+      "pop": "NEVER FOUND"
+    },
+    {
+      "text": "Now, a record: the fastest goal in World Cup history.",
+      "ai": "modern football stadium in South Korea in 2002, crowd dressed in red in the stands, daytime",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "tur9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#E30A17",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "run",
+          "face": "happy",
+          "to": 0.7
+        }
+      ],
+      "pop": "THE FASTEST GOAL"
+    },
+    {
+      "text": "2002, third place match, Turkey versus South Korea. Korea kicks off... and loses the ball.",
+      "ai": "modern football stadium in South Korea in 2002, crowd dressed in red in the stands, daytime",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "kor6",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#D32F2F",
+          "kit": {
+            "shorts": "#1A237E",
+            "num": "6"
+          },
+          "x": 0.3,
+          "do": "facepalm",
+          "face": "shock"
+        },
+        {
+          "id": "tur9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#E30A17",
+            "num": "9"
+          },
+          "x": 0.65,
+          "do": "run",
+          "face": "happy",
+          "to": 0.8
+        }
+      ],
+      "pop": "TUR vs KOR"
+    },
+    {
+      "text": "The ball reaches Hakan Şükür... and goal. After eleven seconds.",
+      "ai": "modern football stadium in South Korea in 2002, crowd dressed in red in the stands, daytime",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "tur9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#E30A17",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "clock": "00:11",
+      "pop": "11 SECONDS!"
+    },
+    {
+      "text": "And that same Korea team reached the semifinals with refereeing that Italy and Spain still haven't forgiven.",
+      "ai": "modern football stadium in South Korea in 2002, crowd dressed in red in the stands, daytime",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ita10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.65,
+          "do": "shrug",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "meter": 80,
+      "pop": "ROBBERY?"
+    },
+    {
+      "text": "A myth everyone repeats: India skipped the 1950 World Cup because they weren't allowed to play barefoot.",
+      "ai": "1950s Indian city with old colonial buildings and a dusty football field, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "indio",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#E65100",
+          "x": 0.5,
+          "do": "shrug",
+          "face": "normal"
+        }
+      ],
+      "pop": "BAREFOOT?"
+    },
+    {
+      "text": "The truth is more boring: the trip was very expensive, and their federation cared more about the Olympics.",
+      "ai": "1950s Indian city with old colonial buildings and a dusty football field, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "indio",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#E65100",
+          "x": 0.5,
+          "do": "think",
+          "face": "normal",
+          "icon": "idea"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "MYTH"
+    },
+    {
+      "text": "2006, the final, France versus Italy. Zidane, the best in the world, was playing the last match of his career.",
+      "ai": "big modern football stadium in Berlin at night, floodlights, crowd, a golden trophy on a pedestal by the pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "pop": "THE LAST MATCH"
+    },
+    {
+      "text": "In extra time, Materazzi says something to him... and Zidane headbutts him in the chest.",
+      "ai": "big modern football stadium in Berlin at night, floodlights, crowd, a golden trophy on a pedestal by the pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.35,
+          "do": "flex",
+          "face": "angry"
+        },
+        {
+          "id": "ita23",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E63C8",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "23"
+          },
+          "x": 0.62,
+          "do": "fall",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake",
+        "flash"
+      ],
+      "pop": "HEADBUTT!"
+    },
+    {
+      "text": "Red card. He walked right past the trophy without looking at it. And Italy won on penalties.",
+      "ai": "big modern football stadium in Berlin at night, floodlights, crowd, a golden trophy on a pedestal by the pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "fra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1F3A93",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "walk",
+          "face": "sad",
+          "to": 0.55
+        }
+      ],
+      "props": [
+        {
+          "type": "trophy",
+          "x": 0.75
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "RED CARD"
+    },
+    {
+      "text": "2010, South Africa. England versus Germany. Lampard shoots, it hits the bar and bounces half a meter inside the goal.",
+      "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "eng8",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "8"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "props": [
+        {
+          "type": "goal",
+          "x": 0.72
+        }
+      ],
+      "pop": "IN!"
+    },
+    {
+      "text": "The referee didn't see it. No goal. And Germany won four to one.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "shrug",
+          "face": "normal"
+        },
+        {
+          "id": "eng8",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "8"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "NO GOAL"
+    },
+    {
+      "text": "Forty-four years after the ghost goal of '66... Germany's revenge.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ger13",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#141414",
+            "num": "13"
+          },
+          "x": 0.5,
+          "do": "smug",
+          "face": "smug"
+        }
+      ],
+      "pop": "REVENGE"
+    },
+    {
+      "text": "It was such a scandal that FIFA ended up accepting goal-line technology.",
+      "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.4,
+          "do": "point",
+          "face": "happy",
+          "icon": "idea"
+        }
+      ],
+      "props": [
+        {
+          "type": "goal",
+          "x": 0.74
+        }
+      ],
+      "pop": "GOAL-LINE TECH"
+    },
+    {
+      "text": "Same World Cup, quarterfinal: Uruguay versus Ghana, last minute of extra time.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "gha3",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#141414",
+            "num": "3"
+          },
+          "x": 0.7,
+          "do": "stand",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "clock": "120:00",
+      "pop": "URU vs GHA"
+    },
+    {
+      "text": "Ghana fires a header that's a sure goal... and Luis Suárez blocks it with his hand, on the line.",
+      "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "shock"
+        }
+      ],
+      "props": [
+        {
+          "type": "goal",
+          "x": 0.72
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop": "WITH HIS HAND!"
+    },
+    {
+      "text": "Red card and a penalty. If they scored, Ghana would be the first African team ever in a semifinal.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "angry",
+          "prop": "red"
+        },
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "pop": "RED + PENALTY"
+    },
+    {
+      "text": "Asamoah Gyan stepped up... and hit the crossbar. Suárez celebrated like it was a goal. And Uruguay won on penalties.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.35,
+          "do": "jump",
+          "face": "happy"
+        },
+        {
+          "id": "gha3",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#141414",
+            "num": "3"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "CROSSBAR!"
+    },
+    {
+      "text": "Cheating or sacrifice? In Uruguay he's a hero. In Ghana, they still haven't forgiven him.",
+      "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "meter": 90,
+      "pop": "CHEAT OR SACRIFICE?"
+    },
+    {
+      "text": "And the most controversial of all: Mexico 1986. Argentina versus England.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "eng1",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "1"
+          },
+          "x": 0.7,
+          "do": "stand",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "meter": 100,
+      "fx": [
+        "flash"
+      ],
+      "pop": "ARG vs ENG"
+    },
+    {
+      "text": "Four years after the Falklands War. This was not just another match.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "angry"
+        }
+      ],
+      "pop": "NOT JUST A MATCH"
+    },
+    {
+      "text": "Maradona jumps against goalkeeper Shilton, who was twenty centimeters taller... and pushes the ball in with his hand.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.4,
+          "do": "jump",
+          "face": "smug"
+        },
+        {
+          "id": "eng1",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "1"
+          },
+          "x": 0.65,
+          "do": "scared",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "THE HAND!"
+    },
+    {
+      "text": "Goal. The referee didn't see it. The English players went crazy.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "normal"
+        },
+        {
+          "id": "eng1",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#1A237E",
+            "numcol": "#1A237E",
+            "num": "1"
+          },
+          "x": 0.65,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "GOAL"
+    },
+    {
+      "text": "Later Maradona said it was a little with Maradona's head... and a little with the hand of God.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "smug",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "THE HAND OF GOD"
+    },
+    {
+      "text": "And four minutes later he scored the greatest goal ever: he started in his own half and dribbled past half the English team.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "zoom_out",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.2,
+          "do": "run",
+          "face": "happy",
+          "to": 0.8
+        }
+      ],
+      "pop": "GOAL OF THE CENTURY"
+    },
+    {
+      "text": "In the same match, the most famous cheat and the most beautiful goal. Argentina won, and went on to become world champions.",
+      "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "CHAMPIONS 1986"
+    },
+    {
+      "text": "And in 2022, the shirt he wore that day sold at auction for more than nine million dollars.",
+      "ai": "elegant auction house room with a wooden podium and rows of chairs, spotlight on a glass case",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "subasta",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#212121",
+          "x": 0.5,
+          "do": "point",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "+$9 MILLION"
+    },
+    {
+      "text": "Which one was the craziest? Suárez's hand or the Hand of God? Tell me in the comments.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "uru9",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#5CBFEB",
+          "kit": {
+            "shorts": "#141414",
+            "num": "9"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "smug"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "point",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "pop": "WHICH WAS CRAZIER?"
+    },
+    {
+      "text": "Hit like, share it with that friend who knows everything about football, and subscribe to Football Uncovered: the stories they never told you.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        },
+        {
+          "id": "pickles",
+          "type": "dog",
+          "x": 0.65,
+          "do": "idle"
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Red Cards Were Invented Because of Argentina",
+      "hook": "RED CARDS WERE BORN FROM THIS MATCH",
+      "description": "Rattín, the Queen's carpet and a London traffic light: the real origin of yellow and red cards.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Red cards exist because of one match. 1966, England versus Argentina, and the referee spoke no Spanish.",
+          "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "eng9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "9"
+              },
+              "x": 0.25,
+              "do": "stand",
+              "face": "normal"
+            },
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.75,
+              "do": "stand",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "ENGLAND vs ARGENTINA"
+        },
+        {
+          "text": "He sent off Argentina's captain, Antonio Rattín. And Rattín had no idea why.",
+          "ai": "old 1960s English football stadium with two white towers, crowd in the stands, cloudy day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.65,
+              "do": "shrug",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "WHY?"
+        },
+        {
+          "text": "He refused to leave for several minutes. And when he finally did, he sat on the red carpet reserved for the Queen.",
+          "ai": "red carpet and royal box seats beside a 1960s football pitch, stadium stands behind",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "smug"
+            }
+          ],
+          "pop": "ON THE QUEEN'S CARPET"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "red carpet and royal box seats beside a 1960s football pitch, stadium stands behind",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ken Aston, now the head of referees, thought: there has to be something everyone understands, whatever language they speak.",
+          "ai": "1960s London street with red double decker bus and old buildings, rainy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "normal",
+              "icon": "?"
+            }
+          ],
+          "pop": "A UNIVERSAL LANGUAGE"
+        },
+        {
+          "text": "Driving through London, he stopped at a traffic light. Yellow: careful. Red: stop.",
+          "ai": "1960s London street at dusk with a traffic light glowing amber, old cars, wet road",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "type": "traffic",
+              "x": 0.72
+            }
+          ],
+          "time": "sunset",
+          "pop": "YELLOW AND RED"
+        },
+        {
+          "text": "That's how yellow and red cards were born. They were first used at the 1970 World Cup in Mexico.",
+          "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "smug",
+              "prop": "yellow"
+            },
+            {
+              "id": "ref2",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.65,
+              "do": "hold",
+              "face": "smug",
+              "prop": "red",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "MEXICO 1970"
+        },
+        {
+          "text": "And the craziest part: in that entire World Cup, there wasn't a single red card.",
+          "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "prop": "red"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "ZERO RED CARDS"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "giant football stadium in Mexico City in 1986, packed crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "The World Cup Final Played With Two Balls",
+      "hook": "A FINAL WITH TWO BALLS",
+      "description": "Uruguay and Argentina couldn't agree on the ball for the 1930 final. The solution was unbelievable.",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "The first World Cup final was played with two different balls. Uruguay versus Argentina, 1930, and they fought over the ball.",
+          "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "WHICH BALL?"
+        },
+        {
+          "text": "Each team wanted to play with its own ball. And nobody would back down.",
+          "ai": "two old brown leather 1930s footballs lying on the grass of a football pitch, old stadium stands behind",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.3,
+              "do": "hold",
+              "face": "angry",
+              "prop": "ball"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "hold",
+              "face": "angry",
+              "prop": "ball",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "The solution: one half with the Argentine ball, the other with the Uruguayan one.",
+          "ai": "two old brown leather 1930s footballs lying on the grass of a football pitch, old stadium stands behind",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "ONE HALF EACH"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "two old brown leather 1930s footballs lying on the grass of a football pitch, old stadium stands behind",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "First half, Argentine ball: Argentina went into halftime leading two to one.",
+          "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "ARG 2 - 1 URU"
+        },
+        {
+          "text": "Second half, Uruguayan ball: Uruguay turned it around and won four to two.",
+          "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "URU 4 - 2 ARG"
+        },
+        {
+          "text": "Was it the ball? We'll never know. But around the River Plate, people still argue about it.",
+          "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.3,
+              "do": "smug",
+              "face": "smug"
+            },
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "angry",
+              "facing": "left"
+            }
+          ]
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "old 1930s football stadium in Montevideo with concrete stands full of crowd wearing hats, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "Suárez's Handball: Cheating or Sacrifice?",
+      "hook": "CHEATING OR SACRIFICE?",
+      "description": "Uruguay vs Ghana, 2010, last minute. The most controversial handball after Maradona's.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Same World Cup, quarterfinal: Uruguay versus Ghana, last minute of extra time.",
+          "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.3,
+              "do": "stand",
+              "face": "normal"
+            },
+            {
+              "id": "gha3",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#141414",
+                "num": "3"
+              },
+              "x": 0.7,
+              "do": "stand",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "clock": "120:00",
+          "pop": "URU vs GHA"
+        },
+        {
+          "text": "Ghana fires a header that's a sure goal... and Luis Suárez blocks it with his hand, on the line.",
+          "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "shock"
+            }
+          ],
+          "props": [
+            {
+              "type": "goal",
+              "x": 0.72
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "WITH HIS HAND!"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "close view of a football goal with the white goal line on the grass and the crossbar above, stadium behind",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Red card and a penalty. If they scored, Ghana would be the first African team ever in a semifinal.",
+          "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "angry",
+              "prop": "red"
+            },
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "RED + PENALTY"
+        },
+        {
+          "text": "Asamoah Gyan stepped up... and hit the crossbar. Suárez celebrated like it was a goal. And Uruguay won on penalties.",
+          "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy"
+            },
+            {
+              "id": "gha3",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#141414",
+                "num": "3"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CROSSBAR!"
+        },
+        {
+          "text": "Cheating or sacrifice? In Uruguay he's a hero. In Ghana, they still haven't forgiven him.",
+          "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "uru9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5CBFEB",
+              "kit": {
+                "shorts": "#141414",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "meter": 90,
+          "pop": "CHEAT OR SACRIFICE?"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "football stadium in South Africa at night in 2010, colorful crowd with plastic horns, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
