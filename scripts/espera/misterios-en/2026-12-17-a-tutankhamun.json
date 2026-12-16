@@ -1,0 +1,374 @@
+{
+ "id": "2026-12-17-a-tutankhamun",
+ "channel": "misterios-en",
+ "title": "Tutankhamun's Curse: What Really Happened",
+ "description": "In 1922 Howard Carter found Tutankhamun's tomb, and months later Lord Carnarvon, the man who paid for the dig, was dead. Newspapers talked about the pharaoh's curse, a blackout in Cairo and a dog that died at the same hour. What's true and what did the press invent? Plus the secret almost nobody knows: what was done to the mummy in 1925.\n\nSources: Howard Carter's account; M. R. Nelson, BMJ 2002 (cohort study on the mummy's curse); 2010 DNA studies.",
+ "tags": [
+  "tutankhamun",
+  "tutankhamun curse",
+  "curse of the pharaoh",
+  "howard carter",
+  "lord carnarvon",
+  "tutankhamun tomb",
+  "tutankhamun mummy",
+  "valley of the kings",
+  "ancient egypt",
+  "egypt history",
+  "egypt mysteries",
+  "pharaohs",
+  "tutankhamun mask",
+  "archaeology",
+  "true story",
+  "unsolved mysteries",
+  "history facts",
+  "fun facts",
+  "history documentary",
+  "what history hid",
+  "akhenaten",
+  "conan doyle",
+  "real curses",
+  "egypt secrets",
+  "scary true stories",
+  "king tut",
+  "king tut curse"
+ ],
+ "hashtags": [
+  "#tutankhamun",
+  "#egypt",
+  "#curse",
+  "#pharaoh",
+  "#mystery",
+  "#history",
+  "#truestory",
+  "#facts",
+  "#funfacts",
+  "#archaeology",
+  "#ancientegypt",
+  "#mummy",
+  "#documentary",
+  "#whathistoryhid"
+ ],
+ "thumbnail_text": "CURSE?",
+ "thumbnails": [
+  {
+   "bg": "wiki:Tutankhamun mask",
+   "inset": "wiki:Howard Carter",
+   "text": "THE CURSE / *WAS A LIE*",
+   "highlight": "#FFC107",
+   "badge": "TUTANKHAMUN · 1922"
+  },
+  {
+   "bg": "frame",
+   "inset": "wiki:Tutankhamun mask",
+   "text": "THEY *CUT* / THE MUMMY",
+   "highlight": "#FF3B30",
+   "badge": "1925"
+  },
+  {
+   "bg": "wiki:Valley of the Kings",
+   "text": "20 DEAD / *A CURSE?*",
+   "highlight": "#FF3B30",
+   "badge": "TRUE STORY"
+  }
+ ],
+ "segments": [
+  {
+   "text": "April 1923. In a hotel in Cairo, the man who paid for the most famous excavation in history dies. According to his family, at that exact moment the lights went out across the whole city. And in England, thousands of miles away, his dog howled and dropped dead. The next day, newspapers around the world had one headline: the pharaoh's curse. Today I'll tell you what really happened in Tutankhamun's tomb, which part of the curse is real, which part the newspapers made up, and the secret almost nobody knows about what was done to the mummy.",
+   "visuals": [
+    "card:THE CURSE|Of Tutankhamun",
+    "wiki:Tutankhamun mask",
+    "cairo night city",
+    "old newspaper printing press"
+   ],
+   "onscreen": "Cairo, 1923"
+  },
+  {
+   "text": "To understand all this, we have to go to the Valley of the Kings, in Egypt. The most powerful pharaohs were buried there. And by 1920, almost all their tombs had already been robbed thousands of years earlier. Archaeologists said there was nothing left to find. But a stubborn Englishman, Howard Carter, was convinced one tomb was still missing: that of an almost unknown pharaoh, who died young and whom history barely remembered. His name was Tutankhamun.",
+   "visuals": [
+    "egypt desert valley",
+    "wiki:Valley of the Kings",
+    "archaeologist dig",
+    "wiki:Howard Carter"
+   ],
+   "onscreen": "The Valley of the Kings"
+  },
+  {
+   "text": "Who was Tutankhamun? A boy who took the throne at around nine years old, in a time of chaos. His father, the pharaoh Akhenaten, had banned the old gods and forced all of Egypt to worship just one, the sun. At first the boy wasn't even called Tutankhamun: his name was Tutankhaten. When he took the throne, his name was changed and the old gods were brought back. He reigned about ten years and died suddenly, so young that his tomb looks rushed: small, for a king.",
+   "visuals": [
+    "card:AGE 9|King of Egypt",
+    "wiki:Akhenaten",
+    "sun rays desert",
+    "ancient egyptian statue gold"
+   ],
+   "onscreen": "The boy king"
+  },
+  {
+   "text": "Carter had been digging for years and finding nothing. And the man paying for everything was an aristocrat, Lord Carnarvon, a fan of cars and antiquities. In 1922, Carnarvon told him this was the last season. If nothing turned up, the money was over. Carter asked for one last chance, in a corner nobody had checked: right under some workers' huts, next to the tomb of another pharaoh, Ramesses the Sixth.",
+   "visuals": [
+    "wiki:Lord Carnarvon",
+    "old money coins table",
+    "egypt desert workers dig",
+    "ancient ruins egypt"
+   ],
+   "onscreen": "The last chance"
+  },
+  {
+   "text": "On November fourth, 1922, a step carved into the rock appeared. Then another. And another. Sixteen steps going down to a sealed door. Carter covered it all up and sent a telegram to Carnarvon in England. He waited almost three weeks for him to arrive. And on November twenty-sixth, with a candle in his hand, he made a small hole in the second door and looked inside.",
+   "visuals": [
+    "card:NOVEMBER 4|1922",
+    "stone stairs underground",
+    "old telegram paper",
+    "candle dark"
+   ],
+   "onscreen": "November 4, 1922"
+  },
+  {
+   "text": "According to his own account, Carnarvon asked him: can you see anything? And Carter, his eyes adjusting to the dark, answered: yes, wonderful things. There was gold everywhere. Chariots, beds shaped like animals, statues, chests. The tomb was almost intact. It was the first royal Egyptian tomb found like that in all of modern history. Inside there were more than five thousand objects, and Carter spent ten years removing and cataloguing them one by one.",
+   "visuals": [
+    "card:WONDERFUL THINGS|Over 5,000 objects",
+    "egyptian gold treasure",
+    "wiki:Tutankhamun tomb antechamber",
+    "ancient egyptian statue gold"
+   ],
+   "onscreen": "Wonderful things"
+  },
+  {
+   "text": "And here's where it gets strange. Carnarvon sold the exclusive to The Times of London. Only they could publish photos and news from the tomb. And what did all the other newspapers in the world do, left out in the cold? They started making things up. If they couldn't report what was inside, they reported scary stories. And the best scary story was about to arrive.",
+   "visuals": [
+    "old newspaper headline",
+    "wiki:The Times 1923",
+    "journalists old cameras",
+    "card:THE EXCLUSIVE|The Times"
+   ],
+   "onscreen": "The newspaper war"
+  },
+  {
+   "text": "In March 1923, a famous novelist, Marie Corelli, published a letter warning that anyone who entered the tomb would face a terrible punishment. Two weeks later, Lord Carnarvon nicked a mosquito bite on his face while shaving. The wound got infected, he developed blood poisoning, then pneumonia. And on April fifth, 1923, he died in Cairo, at fifty-six.",
+   "visuals": [
+    "old letter handwriting",
+    "mosquito macro",
+    "vintage razor shaving",
+    "hospital bed vintage"
+   ],
+   "onscreen": "April 5, 1923"
+  },
+  {
+   "text": "And the newspapers exploded. They ran the story of the Cairo blackout and of Susie the dog in England, a story spread by Carnarvon's son. Even Arthur Conan Doyle, the creator of Sherlock Holmes, said the death could be the work of spirits placed by the priests to guard the tomb. And a sentence was published that was supposedly written at the entrance: death shall come on swift wings to him who disturbs the peace of the king.",
+   "visuals": [
+    "card:DEATH SHALL COME|on swift wings",
+    "dog howling night",
+    "wiki:Arthur Conan Doyle",
+    "egyptian hieroglyphs wall"
+   ],
+   "onscreen": "The curse hits the papers"
+  },
+  {
+   "text": "Before we go on: if you like these stories that official history doesn't tell you, subscribe and hit the bell, because I upload a new one every day. And tell me in the comments if you believe in the curse, because what's coming next will change your mind.",
+   "visuals": [
+    "card:SUBSCRIBE|A new story every day",
+    "egyptian gold treasure",
+    "candle dark"
+   ],
+   "cta": true
+  },
+  {
+   "text": "First, the sentence. That swift wings inscription was never found in the tomb. None of the Egyptologists who worked there ever saw it. It was invented or twisted by the press. Second, the Cairo blackout: back then, power cuts in the city were very common. And the dog story can't be verified. But the myth was already loose, and every time someone connected to the tomb died, the newspapers added them to the list.",
+   "visuals": [
+    "card:IT NEVER EXISTED|The curse inscription",
+    "magnifying glass old documents",
+    "power lines city night",
+    "old archive files"
+   ],
+   "onscreen": "What's false"
+  },
+  {
+   "text": "A millionaire who visited the tomb and died soon after of pneumonia. An Egyptian prince shot by his wife in a London hotel. Carter's secretary, who died young, and his father, who fell from a seventh floor. The newspapers spoke of more than twenty victims. It sounded terrifying. But there was a huge problem with that list. And it's the man who opened the tomb.",
+   "visuals": [
+    "card:20+ VICTIMS|According to the papers",
+    "old hotel london night",
+    "old newspaper headline",
+    "graveyard fog"
+   ],
+   "onscreen": "The list of victims"
+  },
+  {
+   "text": "Howard Carter, the first one in, the one who touched everything, who opened the sarcophagi and spent ten years inside the tomb, lived sixteen more years. He died in 1939, at sixty-four, of cancer. And in 2002, an Australian doctor, Mark Nelson, published a study in a British medical journal: he followed the forty-four Westerners who were in Egypt when the tomb was opened. Those exposed to the tomb lived, on average, to seventy. Exactly the same as everyone else.",
+   "visuals": [
+    "wiki:Howard Carter 1924",
+    "sarcophagus",
+    "card:2002 STUDY|They lived to 70 on average",
+    "medical journal research"
+   ],
+   "onscreen": "The proof"
+  },
+  {
+   "text": "And the fungus theory? Some said sealed tombs contain mold spores that can make anyone who breathes them sick. It's true that such fungi exist, and that they can be dangerous for people with weak immune systems. But it was never proven that anyone from the excavation died from that. Carnarvon died of an infected wound, in an era without antibiotics. The strange thing, really, would have been for him to survive.",
+   "visuals": [
+    "mold spores microscope",
+    "dark tomb corridor dust",
+    "old medicine bottles",
+    "card:NO ANTIBIOTICS|1923"
+   ],
+   "onscreen": "The fungus theory"
+  },
+  {
+   "text": "Now, the secret almost nobody knows. In 1925 they opened the last coffin, made of solid gold, and found Tutankhamun's mummy. But the oils the priests used for the burial had hardened and glued it to the coffin. They couldn't get it out. So what did they do? They cut it. They separated the head, arms and legs to free it, and even used hot knives to remove the golden mask.",
+   "visuals": [
+    "card:THEY CUT IT|1925",
+    "wiki:Tutankhamun mummy",
+    "golden coffin",
+    "old surgical tools"
+   ],
+   "onscreen": "1925: the autopsy"
+  },
+  {
+   "text": "So if anyone was cursed in this story, it was Tutankhamun himself. And think about this: his tomb survived intact because the pharaohs who came after tried to erase him from history, since he belonged to the family of the heretic pharaoh, Akhenaten. They struck his name from the king lists. They forgot about him. And on top of his tomb they built huts for workers. That forgetting is what saved it from the robbers.",
+   "visuals": [
+    "wiki:Akhenaten",
+    "egyptian hieroglyphs wall",
+    "ancient ruins egypt",
+    "card:ERASED|From history"
+   ],
+   "onscreen": "The erased pharaoh"
+  },
+  {
+   "text": "Today we know much more about him. He died at around nineteen. DNA studies found traces of malaria and a bone disease in his foot, and his tomb held more than a hundred walking sticks. He probably walked with difficulty. The pharaoh his successors wanted to make disappear is now the most famous in all of Egypt. His golden mask weighs over ten kilos and is one of the best-known objects on the planet.",
+   "visuals": [
+    "wiki:Tutankhamun mask",
+    "museum egypt gold",
+    "walking cane ancient",
+    "card:AGE 19|The boy pharaoh"
+   ],
+   "onscreen": "The boy pharaoh"
+  },
+  {
+   "text": "So, does Tutankhamun's curse exist? The facts say no: it was invented by a newspaper war, fed by a famous writer and confirmed by coincidence. But there is something true: a king they tried to erase forever ended up immortal. What do you think? Tell me in the comments. And if you like these real stories, subscribe to What History Hid, because the next one will surprise you even more.",
+   "visuals": [
+    "pyramids sunset",
+    "wiki:Tutankhamun mask",
+    "egyptian gold treasure",
+    "card:SUBSCRIBE|What History Hid"
+   ],
+   "cta": true
+  }
+ ],
+ "shorts": [
+  {
+   "title": "Tutankhamun's Curse Was Invented by Newspapers",
+   "description": "An exclusive deal, jealous newspapers and a sentence that never existed. That's how the pharaoh's curse was born.",
+   "hook": "THE CURSE WAS MADE UP",
+   "segments": [
+    {
+     "text": "Tutankhamun's curse was invented by newspapers. And I can prove it.",
+     "visuals": [
+      "card:THE CURSE|Real or made up?",
+      "wiki:Tutankhamun mask",
+      "old newspaper headline"
+     ]
+    },
+    {
+     "text": "In 1922 his tomb was found, and the man paying for it sold the exclusive to a single London paper. Everyone else was left out, and started inventing scary stories.",
+     "visuals": [
+      "old newspaper printing press",
+      "egyptian gold treasure",
+      "journalists old cameras"
+     ]
+    },
+    {
+     "text": "If you like these stories, subscribe.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "candle dark"
+     ],
+     "cta": true
+    },
+    {
+     "text": "They published that the tomb said: death shall come on swift wings to him who disturbs the king. That sentence was never found. And the man who opened the tomb, Howard Carter, lived sixteen more years. A 2002 study showed those who were there lived, on average, to seventy.",
+     "visuals": [
+      "egyptian hieroglyphs wall",
+      "wiki:Howard Carter",
+      "card:AGE 70|On average"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "He Died and All of Cairo Went Dark",
+   "description": "Lord Carnarvon, the mosquito, Susie the dog and the blackout. What's true and what isn't.",
+   "hook": "CAIRO WENT DARK",
+   "segments": [
+    {
+     "text": "The man who paid for Tutankhamun's tomb died, and they say at that moment all of Cairo went dark.",
+     "visuals": [
+      "cairo night city",
+      "wiki:Lord Carnarvon",
+      "card:CAIRO|1923"
+     ]
+    },
+    {
+     "text": "Lord Carnarvon nicked a mosquito bite while shaving. It got infected and he died in April 1923. His family said that in England his dog howled and died at the same hour.",
+     "visuals": [
+      "mosquito macro",
+      "vintage razor shaving",
+      "dog howling night"
+     ]
+    },
+    {
+     "text": "Subscribe for more stories like this.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "candle dark"
+     ],
+     "cta": true
+    },
+    {
+     "text": "The truth? Power cuts in Cairo were common back then, the dog story can't be verified, and in 1923 there were no antibiotics. But the papers already had their headline: the pharaoh's curse.",
+     "visuals": [
+      "power lines city night",
+      "old medicine bottles",
+      "old newspaper headline"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "They Cut Tutankhamun's Mummy Into Pieces",
+   "description": "In 1925 the mummy was stuck to its golden coffin. The archaeologists' solution was brutal.",
+   "hook": "THEY CUT IT TO PIECES",
+   "segments": [
+    {
+     "text": "Archaeologists cut Tutankhamun's mummy into pieces. And it's not a myth.",
+     "visuals": [
+      "card:1925|The mummy",
+      "wiki:Tutankhamun mummy",
+      "golden coffin"
+     ]
+    },
+    {
+     "text": "In 1925 they opened his last coffin, made of solid gold. But the burial oils had hardened and the mummy was stuck.",
+     "visuals": [
+      "golden coffin",
+      "sarcophagus",
+      "dark tomb corridor dust"
+     ]
+    },
+    {
+     "text": "Subscribe for more history secrets.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "candle dark"
+     ],
+     "cta": true
+    },
+    {
+     "text": "To get it out, they separated the head, arms and legs, and used hot knives to free the golden mask. If anyone was cursed in this story, it was him.",
+     "visuals": [
+      "old surgical tools",
+      "wiki:Tutankhamun mask",
+      "pyramids sunset"
+     ]
+    }
+   ]
+  }
+ ]
+}
