@@ -25,6 +25,8 @@ jobs:
         channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en, futbol-es, futbol-en]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # la punta de main al arrancar, no el commit del push: si esta ejecución esperó en fila, ve lo que ya subió la anterior
 
       - uses: actions/setup-python@v5
         with:
@@ -61,6 +63,7 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY || 'SELF_ONLY' }}
+          TIKTOK_AUTO: ${{ vars.TIKTOK_AUTO || '0' }}   # 1 = publicar solo en TikTok (cuando la app esté aprobada)
         if: steps.q.outputs.go == '1'
         run: python -m yt.build --channel ${{ matrix.channel }}
 

@@ -198,7 +198,7 @@ def process(path: Path, do_upload: bool) -> bool:
             raise
     else:
         log("   (sin credenciales de YouTube para este canal: queda sólo renderizado, para descargar)")
-    if ch.get("tiktok") and do_upload:
+    if ch.get("tiktok") and do_upload and os.environ.get("TIKTOK_AUTO") == "1":
         from . import tiktok
         tk = result.setdefault("tiktok_ids", [])
         for j, sh, sp, si in shorts:

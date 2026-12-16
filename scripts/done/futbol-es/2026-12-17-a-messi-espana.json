@@ -1,63 +1,63 @@
 {
   "id": "2026-12-17-a-messi-espana",
-  "channel": "futbol-en",
+  "channel": "futbol-es",
   "engine": "stickman",
-  "title": "Messi Almost Played for Spain",
-  "hook": "MESSI FOR SPAIN?",
-  "description": "Spain wanted him, Argentina panicked and set up an emergency friendly. The true story.",
+  "title": "Messi pudo jugar para España (y casi pasa)",
+  "hook": "¿MESSI PARA ESPAÑA?",
+  "description": "España lo quería, Argentina entró en pánico y armó un amistoso de urgencia. La historia real.",
   "hashtags": [
     "#messi",
     "#argentina",
-    "#spain",
-    "#nationalteam",
-    "#controversy",
-    "#football",
-    "#soccer",
-    "#worldcup",
-    "#facts",
-    "#funfacts",
-    "#footballhistory",
-    "#footballuncovered",
+    "#españa",
+    "#seleccion",
+    "#polemica",
+    "#futbol",
+    "#mundial",
+    "#copaamerica",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
     "#shorts"
   ],
   "tags": [
-    "messi spain",
-    "messi could have played for spain",
-    "messi spanish national team",
-    "messi citizenship",
+    "messi españa",
+    "messi pudo jugar para españa",
+    "messi seleccion española",
+    "messi nacionalidad",
     "messi argentina",
-    "messi paraguay u20",
-    "messi controversy",
-    "messi world cup",
-    "messi facts",
-    "messi story",
-    "football facts",
-    "football stories",
-    "football controversies",
-    "football uncovered",
-    "soccer facts",
+    "messi paraguay sub 20",
+    "polemica messi",
+    "messi mundial",
+    "curiosidades de messi",
+    "historia de messi",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
     "messi",
     "argentina",
-    "spain",
-    "nationalteam",
-    "controversy",
-    "football",
-    "soccer",
-    "worldcup",
-    "facts",
-    "funfacts",
-    "footballhistory",
-    "footballuncovered"
+    "españa",
+    "seleccion",
+    "polemica",
+    "futbol",
+    "mundial",
+    "copaamerica",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "futboloculto"
   ],
   "shorts": [
     {
-      "title": "Messi Almost Played for Spain",
-      "hook": "MESSI FOR SPAIN?",
-      "description": "Spain wanted him, Argentina panicked and set up an emergency friendly. The true story.",
+      "title": "Messi pudo jugar para España (y casi pasa)",
+      "hook": "¿MESSI PARA ESPAÑA?",
+      "description": "España lo quería, Argentina entró en pánico y armó un amistoso de urgencia. La historia real.",
       "music": "volatile-reaction",
       "segments": [
         {
-          "text": "Messi could have played for Spain. And it almost happened.",
+          "text": "Messi pudo haber jugado para España. Y casi pasa.",
           "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
           "scene": "stadium",
           "cam": "close",
@@ -98,10 +98,10 @@
             "flash"
           ],
           "meter": 100,
-          "pop": "MESSI FOR SPAIN?"
+          "pop": "¿MESSI ESPAÑOL?"
         },
         {
-          "text": "He had lived in Barcelona since he was thirteen and had Spanish citizenship.",
+          "text": "Vivía en Barcelona desde los trece años y tenía la nacionalidad española.",
           "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
           "scene": "stadium",
           "cam": "close",
@@ -123,10 +123,10 @@
               "face": "normal"
             }
           ],
-          "pop": "SPANISH PASSPORT"
+          "pop": "TENÍA PASAPORTE ESPAÑOL"
         },
         {
-          "text": "In 2004, Spain's federation started moving to bring him into its youth teams.",
+          "text": "En 2004, la federación española empezó a moverse para llevarlo a sus selecciones juveniles.",
           "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
           "scene": "plains",
           "cam": "close",
@@ -142,10 +142,10 @@
               "face": "smug"
             }
           ],
-          "pop": "SPAIN WANTED HIM"
+          "pop": "ESPAÑA LO QUERÍA"
         },
         {
-          "text": "Subscribe for more football secrets!",
+          "text": "¡Suscribite para más secretos del fútbol!",
           "ai": "Spanish football federation office with a big desk, flags and trophies, 2004",
           "scene": "plains",
           "cam": "close",
@@ -169,7 +169,7 @@
           "cta": true
         },
         {
-          "text": "Argentina found out and panicked.",
+          "text": "En Argentina se enteraron y entraron en pánico.",
           "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
           "scene": "plains",
           "cam": "close",
@@ -188,10 +188,10 @@
           "fx": [
             "shake"
           ],
-          "pop": "PANIC!"
+          "pop": "¡PÁNICO!"
         },
         {
-          "text": "So they quickly set up a youth friendly against Paraguay in Buenos Aires, just to get him in the sky blue and white.",
+          "text": "Así que armaron a las apuradas un amistoso juvenil contra Paraguay en Buenos Aires, solo para que se pusiera la celeste y blanca.",
           "ai": "small football stadium in Buenos Aires at night, floodlights, crowd in light blue and white",
           "scene": "stadium",
           "cam": "close",
@@ -212,10 +212,10 @@
               "face": "happy"
             }
           ],
-          "pop": "RUSHED FRIENDLY"
+          "pop": "AMISTOSO EXPRESS"
         },
         {
-          "text": "Messi chose Argentina. He lost three finals in a row... then won the Copa América and the World Cup.",
+          "text": "Messi eligió Argentina. Perdió tres finales seguidas... y después ganó la Copa América y el Mundial.",
           "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
           "scene": "stadium",
           "cam": "close",
@@ -240,10 +240,10 @@
           "fx": [
             "flash"
           ],
-          "pop": "HE CHOSE ARGENTINA"
+          "pop": "ELIGIÓ ARGENTINA"
         },
         {
-          "text": "Think about it: if he said yes, Spain would have had Messi with Xavi and Iniesta. Who could stop them?",
+          "text": "Pensalo: si decía que sí, España tenía a Messi y a Xavi e Iniesta juntos en la selección. ¿Quién los paraba?",
           "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
           "scene": "stadium",
           "cam": "close",
@@ -265,10 +265,10 @@
             }
           ],
           "meter": 95,
-          "pop": "WHO STOPS THAT?"
+          "pop": "¿QUIÉN LOS PARABA?"
         },
         {
-          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
           "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
           "scene": "stadium",
           "cam": "close",
@@ -293,5 +293,11 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "IW2R7bGAnuo"
+    ],
+    "rendered_at": "2026-12-16T01:30:00Z"
+  }
 }
