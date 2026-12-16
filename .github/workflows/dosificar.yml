@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   mover:
@@ -31,3 +32,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Cola: guiones del día"
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+      - name: Arrancar el render (un push con GITHUB_TOKEN no lo dispara solo)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run render.yml --ref main -R ${{ github.repository }}
