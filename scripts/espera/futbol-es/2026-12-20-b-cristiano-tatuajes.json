@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-20-b-cristiano-tatuajes",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Por qué Cristiano Ronaldo no tiene ni un tatuaje",
+  "hook": "CERO TATUAJES",
+  "description": "Casi todos los futbolistas están tatuados. CR7 no, y la razón es donar sangre.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#tatuajes",
+    "#donarsangre",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#realmadrid",
+    "#portugal",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano tatuajes",
+    "por que cristiano no tiene tatuajes",
+    "cristiano dona sangre",
+    "cr7 sin tatuajes",
+    "cristiano medula osea",
+    "cristiano solidario",
+    "curiosidades de cristiano",
+    "datos de cristiano ronaldo",
+    "historia de cristiano",
+    "cristiano ronaldo",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "cristiano",
+    "cristianoronaldo",
+    "cr7",
+    "tatuajes",
+    "donarsangre",
+    "futbol",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "realmadrid",
+    "portugal",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Por qué Cristiano Ronaldo no tiene ni un tatuaje",
+      "hook": "CERO TATUAJES",
+      "description": "Casi todos los futbolistas están tatuados. CR7 no, y la razón es donar sangre.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo no tiene ni un tatuaje. Y la razón te va a sorprender.",
+          "ai": "tattoo studio with a chair and ink bottles, dim warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "CERO TATUAJES"
+        },
+        {
+          "text": "Casi todos los futbolistas tienen los brazos llenos de tinta. Él no.",
+          "ai": "modern football training ground in Madrid, sunny day, cones and balls on the grass",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rma4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "4"
+              },
+              "x": 0.3,
+              "do": "flex",
+              "face": "smug"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "stand",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "ÉL NO"
+        },
+        {
+          "text": "Él mismo explicó que no se tatúa porque dona sangre varias veces por año.",
+          "ai": "clean blood donation room with a reclining chair and a blood bag, soft light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "happy"
+            }
+          ],
+          "pop": "DONA SANGRE"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "clean blood donation room with a reclining chair and a blood bag, soft light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y después de hacerte un tatuaje, en muchos países tenés que esperar meses para poder donar.",
+          "ai": "tattoo studio with a chair and ink bottles, dim warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "normal"
+            }
+          ],
+          "pop": "HAY QUE ESPERAR"
+        },
+        {
+          "text": "También se anotó como donante de médula ósea y pagó operaciones de chicos enfermos que necesitaban ayuda.",
+          "ai": "clean blood donation room with a reclining chair and a blood bag, soft light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "MÉDULA ÓSEA"
+        },
+        {
+          "text": "Así que la próxima vez que veas a CR7 sin tatuajes, ya sabés por qué.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "YA SABÉS POR QUÉ"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

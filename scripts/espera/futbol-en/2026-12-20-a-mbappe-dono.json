@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-20-a-mbappe-dono",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Mbappé Won the World Cup and Gave Away His Pay",
+  "hook": "HE GAVE IT ALL",
+  "description": "Russia 2018: world champion at 19, and his whole bonus to a charity for sick kids.",
+  "hashtags": [
+    "#mbappe",
+    "#worldcup2018",
+    "#france",
+    "#charity",
+    "#kindness",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#realmadrid",
+    "#psg",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe donated",
+    "mbappe world cup bonus charity",
+    "mbappe 2018",
+    "mbappe charity",
+    "mbappe premiers de cordee",
+    "mbappe world champion",
+    "mbappe age 19",
+    "mbappe facts",
+    "mbappe story",
+    "mbappe kindness",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "mbappe",
+    "worldcup2018",
+    "france",
+    "charity",
+    "kindness",
+    "football",
+    "soccer",
+    "facts",
+    "footballhistory",
+    "realmadrid",
+    "psg",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Mbappé Won the World Cup and Gave Away His Pay",
+      "hook": "HE GAVE IT ALL",
+      "description": "Russia 2018: world champion at 19, and his whole bonus to a charity for sick kids.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Mbappé won the 2018 World Cup... and gave away every cent he earned.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "GAVE IT ALL"
+        },
+        {
+          "text": "He was nineteen, scored four goals in the tournament and one in the final against Croatia.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "pop": "AGE 19"
+        },
+        {
+          "text": "Every player got a bonus per match and for winning. His share was a fortune.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "A FORTUNE"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And he gave all of it to a charity that does sports with sick and disabled kids.",
+          "ai": "bright children's sports club playroom with colorful balls and drawings on the wall, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "TO SICK KIDS"
+        },
+        {
+          "text": "Reportedly he'd been doing it already: everything he earned playing for France, he donated.",
+          "ai": "bright children's sports club playroom with colorful balls and drawings on the wall, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "HE ALWAYS DID"
+        },
+        {
+          "text": "He said playing for his country was an honor, and he shouldn't be paid for it.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "happy"
+            }
+          ],
+          "meter": 100,
+          "pop": "AN HONOR"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "2026-12-20-a-mbappe-dono",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Mbappé ganó el Mundial y donó todo lo que cobró",
+  "hook": "DONÓ TODO",
+  "description": "Rusia 2018: campeón a los 19 y el premio entero a una fundación para chicos enfermos.",
+  "hashtags": [
+    "#mbappe",
+    "#mundial2018",
+    "#francia",
+    "#donacion",
+    "#solidaridad",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#realmadrid",
+    "#psg",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe dono",
+    "mbappe donacion mundial",
+    "mbappe 2018",
+    "mbappe premios caridad",
+    "mbappe premiers de cordee",
+    "mbappe francia campeon",
+    "mbappe 19 años",
+    "curiosidades de mbappe",
+    "historia de mbappe",
+    "mbappe solidario",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "mbappe",
+    "mundial2018",
+    "francia",
+    "donacion",
+    "solidaridad",
+    "futbol",
+    "curiosidades",
+    "datoscuriosos",
+    "historiadelfutbol",
+    "realmadrid",
+    "psg",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Mbappé ganó el Mundial y donó todo lo que cobró",
+      "hook": "DONÓ TODO",
+      "description": "Rusia 2018: campeón a los 19 y el premio entero a una fundación para chicos enfermos.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Mbappé ganó el Mundial 2018... y donó todo lo que cobró.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "DONÓ TODO"
+        },
+        {
+          "text": "Tenía diecinueve años, hizo cuatro goles en el torneo y uno en la final contra Croacia.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "pop": "19 AÑOS"
+        },
+        {
+          "text": "Cada jugador cobraba un premio por partido y por salir campeón. A él le tocaba una fortuna.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "UNA FORTUNA"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y la donó entera a una fundación que hace deporte con chicos enfermos o con discapacidad.",
+          "ai": "bright children's sports club playroom with colorful balls and drawings on the wall, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A CHICOS ENFERMOS"
+        },
+        {
+          "text": "Según contaron, ya lo hacía desde antes: todo lo que cobraba por jugar en la selección de Francia, lo donaba.",
+          "ai": "bright children's sports club playroom with colorful balls and drawings on the wall, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "SIEMPRE LO HIZO"
+        },
+        {
+          "text": "Decía que jugar para su país era un honor, y que no tenía que cobrar por eso.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "happy"
+            }
+          ],
+          "meter": 100,
+          "pop": "UN HONOR"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-21-a-messi-roja-barsa",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi's Only Red Card at Barcelona",
+  "hook": "750 GAMES, ONE RED",
+  "description": "2021 Super Cup vs Athletic: the swipe, VAR and Messi's only sending-off for Barça.",
+  "hashtags": [
+    "#messi",
+    "#barcelona",
+    "#barca",
+    "#redcard",
+    "#supercup",
+    "#athletic",
+    "#football",
+    "#soccer",
+    "#controversy",
+    "#facts",
+    "#leomessi",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi red card barcelona",
+    "messi first red card",
+    "messi sent off super cup",
+    "messi athletic 2021",
+    "messi villalibre",
+    "messi 750 games",
+    "messi controversy",
+    "messi facts",
+    "messi barcelona",
+    "messi story",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "messi",
+    "barcelona",
+    "barca",
+    "redcard",
+    "supercup",
+    "athletic",
+    "football",
+    "soccer",
+    "controversy",
+    "facts",
+    "leomessi",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Messi's Only Red Card at Barcelona",
+      "hook": "750 GAMES, ONE RED",
+      "description": "2021 Super Cup vs Athletic: the swipe, VAR and Messi's only sending-off for Barça.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi played seven hundred and fifty games for Barcelona without a single red card.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "750 GAMES, NO RED"
+        },
+        {
+          "text": "He got kicked, grabbed and hacked on every pitch. And he never got sent off.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball"
+            },
+            {
+              "id": "rma4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "4"
+              },
+              "x": 0.65,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "NEVER"
+        },
+        {
+          "text": "Until January 2021. Spanish Super Cup final, against Athletic Bilbao, in Seville.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "angry"
+            }
+          ],
+          "clock": "120:00",
+          "pop": "SUPER CUP 2021"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "In the last minute of extra time, losing, he swiped at an opponent who was blocking him.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "ath",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#EE2523",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": ""
+              },
+              "x": 0.65,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "SWIPE!"
+        },
+        {
+          "text": "The referee checked VAR... and showed him the first red card of his Barcelona career.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "angry",
+              "prop": "red"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "FIRST RED"
+        },
+        {
+          "text": "That same year he left the club, in tears, without ever seeing another red in that shirt.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "meter": 100,
+          "pop": "JUST ONE"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
