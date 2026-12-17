@@ -1,0 +1,390 @@
+{
+ "id": "2026-12-19-a-chernobyl",
+ "channel": "misterios-en",
+ "title": "Chernobyl: What the HBO Show Didn't Tell You",
+ "description": "HBO's Chernobyl showed the worst nuclear disaster in history, but it changed several things. The three divers who survived, the scientist who never existed, the Swedish alarm that revealed everything to the world, and what the Soviet Union hid.\n\nSources: IAEA and WHO reports on Chernobyl; S. Alexievich, Voices from Chernobyl; interviews with A. Ananenko.",
+ "tags": [
+  "chernobyl",
+  "chernobyl hbo",
+  "chernobyl series",
+  "what chernobyl show got wrong",
+  "chernobyl disaster",
+  "chernobyl 1986",
+  "pripyat",
+  "chernobyl divers",
+  "valery legasov",
+  "elephants foot",
+  "liquidators",
+  "bio robots",
+  "exclusion zone",
+  "nuclear disaster",
+  "soviet union",
+  "true story",
+  "history mysteries",
+  "history facts",
+  "fun facts",
+  "history documentary",
+  "what history hid",
+  "chernobyl today",
+  "forsmark"
+ ],
+ "hashtags": [
+  "#chernobyl",
+  "#hbo",
+  "#mystery",
+  "#history",
+  "#truestory",
+  "#facts",
+  "#funfacts",
+  "#ussr",
+  "#pripyat",
+  "#nucleardisaster",
+  "#tvseries",
+  "#documentary",
+  "#coldwar",
+  "#whathistoryhid"
+ ],
+ "thumbnail_text": "THE SHOW LIED",
+ "thumbnails": [
+  {
+   "bg": "wiki:Chernobyl nuclear power plant",
+   "inset": "wiki:Valery Legasov",
+   "text": "*CHERNOBYL* / THE TRUTH",
+   "highlight": "#FFC107",
+   "badge": "TRUE STORY · 1986"
+  },
+  {
+   "bg": "frame",
+   "inset": "wiki:Pripyat",
+   "text": "THE 3 DIVERS / *SURVIVED*",
+   "highlight": "#4CAF50",
+   "badge": "CHERNOBYL"
+  },
+  {
+   "bg": "wiki:Pripyat",
+   "text": "*SWEDEN* / FOUND OUT",
+   "highlight": "#FF3B30",
+   "badge": "1986"
+  }
+ ],
+ "segments": [
+  {
+   "text": "A diver goes down into radioactive water, in the dark, beneath a reactor that just exploded. In HBO's series Chernobyl, that scene looks like a suicide mission. In real life, the men who went down lived for many more years. And that's not the only thing the show changed. Today I'll tell you what really happened at Chernobyl, what television invented, what the Soviet Union hid, and how the world found out: not from Moscow, but from an alarm in Sweden.",
+   "visuals": [
+    "card:CHERNOBYL|What the show didn't tell you",
+    "wiki:Chernobyl nuclear power plant",
+    "dark water underground",
+    "radiation warning sign"
+   ],
+   "onscreen": "Chernobyl, 1986"
+  },
+  {
+   "text": "April twenty-sixth, 1986, one twenty-three in the morning. Chernobyl nuclear plant, in Ukraine, then part of the Soviet Union. At reactor number four they're running a safety test that had been postponed several times. The idea was to see whether, in a power cut, the turbines could keep supplying energy for a few seconds until the emergency generators started. It was night, it wasn't the shift that was supposed to do it, and the reactor was in a very unstable state.",
+   "visuals": [
+    "card:01:23|April 26, 1986",
+    "nuclear power plant night",
+    "control room old buttons",
+    "clock night"
+   ],
+   "onscreen": "April 26, 01:23"
+  },
+  {
+   "text": "When they pressed the emergency shutdown button, the unthinkable happened. Because of a design flaw in the control rods, in the first seconds the reaction sped up instead of slowing down. Power spiked. And the reactor exploded. The concrete and steel lid, weighing more than a thousand tonnes, was blown into the air. The core was left open to the sky, on fire, pouring radiation into the atmosphere.",
+   "visuals": [
+    "card:AZ-5|The button that made it worse",
+    "explosion fire night",
+    "wiki:Chernobyl reactor 4 1986",
+    "smoke fire industrial"
+   ],
+   "onscreen": "The explosion"
+  },
+  {
+   "text": "The first to arrive were the firefighters. Nobody told them what was burning. They climbed onto the roof to put out the fire, stepping on chunks of graphite from the core, with no protection. Many died in the following weeks of acute radiation syndrome. The series has a scene with the wife of one of them, Vasily Ignatenko, at the Moscow hospital. That story is real, and it came from a book by Svetlana Alexievich, who won the Nobel Prize.",
+   "visuals": [
+    "firefighters night fire",
+    "fire truck old",
+    "hospital bed vintage",
+    "card:VASILY IGNATENKO|Firefighter"
+   ],
+   "onscreen": "The firefighters"
+  },
+  {
+   "text": "Next to the plant there was an entire city, Pripyat, with almost fifty thousand people. That morning, children went to school. There were weddings. People watched the glow from a bridge. Only the next day, thirty-six hours after the explosion, did hundreds of buses arrive. They were told it was for three days. To bring only what they needed. They never came back.",
+   "visuals": [
+    "wiki:Pripyat",
+    "abandoned city",
+    "old buses convoy",
+    "card:36 HOURS|To evacuate"
+   ],
+   "onscreen": "Pripyat"
+  },
+  {
+   "text": "Today, the most famous image of Pripyat is a rusty yellow Ferris wheel in an empty amusement park. The park was supposed to open a few days later, on May first. It never officially opened. The bumper cars are still there, forty years later, with trees growing between them.",
+   "visuals": [
+    "wiki:Pripyat Ferris wheel",
+    "abandoned amusement park",
+    "rusty ferris wheel",
+    "card:NEVER OPENED|Pripyat's park"
+   ],
+   "onscreen": "The Ferris wheel"
+  },
+  {
+   "text": "And the rest of the world? It knew nothing. The Soviet Union didn't say a word. Until Monday, more than a thousand kilometers away, at a nuclear plant in Sweden, Forsmark, the alarms went off. A worker had walked through the detector with radioactive particles on his shoes. They thought the leak was theirs. They checked everything. It wasn't theirs. The wind was carrying it from the Soviet Union.",
+   "visuals": [
+    "card:SWEDEN|The alarm that revealed it",
+    "wiki:Forsmark Nuclear Power Plant",
+    "radiation detector",
+    "wind clouds sky"
+   ],
+   "onscreen": "Forsmark, Sweden"
+  },
+  {
+   "text": "Only then, under pressure, did Soviet television read a twenty-second statement: there was an accident, a reactor is damaged, measures are being taken. Nothing more. And a few days later, in Kyiv, a hundred kilometers away, the May Day parade went ahead anyway, with thousands of people in the streets, while the radioactive cloud kept drifting.",
+   "visuals": [
+    "old television broadcast",
+    "soviet parade",
+    "crowd street flags",
+    "card:20 SECONDS|The official statement"
+   ],
+   "onscreen": "The silence"
+  },
+  {
+   "text": "Before we go on: if you like these stories that official history doesn't tell you, subscribe and hit the bell, because I upload a new one every day. And tell me in the comments if you watched the show, because now comes what they changed.",
+   "visuals": [
+    "card:SUBSCRIBE|A new story every day",
+    "radiation warning sign",
+    "abandoned city"
+   ],
+   "cta": true
+  },
+  {
+   "text": "The three divers. Beneath the reactor there were pools full of water, and if the molten core reached them, there could be another steam explosion. Someone had to open valves to drain them. Three plant workers, Alexei Ananenko, Valeri Bespalov and Boris Baranov, went into the flooded basements. They did it. And unlike what was told for years, they didn't die right away: Baranov died in 2005, and Ananenko was still alive decades later, giving interviews.",
+   "visuals": [
+    "card:THE 3 DIVERS|They survived",
+    "dark water underground",
+    "flashlight dark tunnel",
+    "valve pipes old"
+   ],
+   "onscreen": "The three divers"
+  },
+  {
+   "text": "Another: the scientist Ulana Khomyuk, who investigates everything in the show, never existed. She's an invented character who combines dozens of real scientists. And the famous bridge of death, where everyone who watched the fire supposedly died, was never verified. It's a legend told so many times it sounds like fact.",
+   "visuals": [
+    "card:SHE DIDN'T EXIST|Ulana Khomyuk",
+    "old bridge night",
+    "magnifying glass old documents",
+    "question mark dark"
+   ],
+   "onscreen": "What the show invented"
+  },
+  {
+   "text": "But the character Valery Legasov is real. He was the scientist who led the response. In 1986 he went to Vienna to explain to the world what had happened, and he told more than the Soviet Union wanted. He was sidelined. And on April twenty-seventh, 1988, two years and one day after the accident, he took his own life. He left tapes with everything he knew.",
+   "visuals": [
+    "wiki:Valery Legasov",
+    "old tape recorder",
+    "vienna city old",
+    "card:LEGASOV|1936 - 1988"
+   ],
+   "onscreen": "Valery Legasov"
+  },
+  {
+   "text": "Meanwhile, the core kept burning. The solution was to drop thousands of tonnes of sand, clay, lead and boron on it from helicopters. The pilots flew right over the open reactor, again and again. And in October of that year, a helicopter caught a rotor blade on a crane cable and crashed next to the reactor. All four crew members died. The scene was caught on film.",
+   "visuals": [
+    "helicopter flying smoke",
+    "sand bags",
+    "card:5,000 TONNES|From helicopters",
+    "crane industrial"
+   ],
+   "onscreen": "The helicopters"
+  },
+  {
+   "text": "And then came the miners. They had to dig a tunnel under the reactor to install a cooling system, for fear the molten core would reach the groundwater. They worked in terrible heat. In the show they appear naked: some accounts say they worked with almost no clothes because of the heat, though exactly how much is debated.",
+   "visuals": [
+    "miners tunnel",
+    "underground tunnel dark",
+    "sweat worker heat",
+    "card:THE MINERS|Under the reactor"
+   ],
+   "onscreen": "The miners"
+  },
+  {
+   "text": "To clean everything up they sent some six hundred thousand people: soldiers, miners, workers. The liquidators. Some went onto the reactor roof to shovel radioactive debris, because the robots broke down from the radiation. Each one got ninety seconds. That's why they were called bio-robots.",
+   "visuals": [
+    "card:600,000|Liquidators",
+    "soldiers shovels",
+    "industrial roof debris",
+    "robot old machine"
+   ],
+   "onscreen": "The liquidators"
+  },
+  {
+   "text": "How many died? This is the most controversial part. The official figure is thirty-one direct deaths. But UN agencies estimate that, over the years, there could be thousands of related cancer deaths, and some studies give much higher numbers. What is proven is the rise in thyroid cancer among children in the area, because they drank contaminated milk in those first days.",
+   "visuals": [
+    "card:31 OR THOUSANDS?|The disputed toll",
+    "graveyard fog",
+    "milk bottle glass",
+    "old archive files"
+   ],
+   "onscreen": "How many died?"
+  },
+  {
+   "text": "And there's one object that became famous: the elephant's foot. It's a mass of molten nuclear fuel mixed with sand and concrete, which solidified in a basement. When it was found, standing near it for a few minutes could be deadly. There's a famous photo of a worker next to it, and the image is blurry because of the radiation.",
+   "visuals": [
+    "card:THE ELEPHANT'S FOOT|The deadliest thing",
+    "dark basement concrete",
+    "lava rock close up",
+    "old photo blurry"
+   ],
+   "onscreen": "The elephant's foot"
+  },
+  {
+   "text": "And those responsible? In 1987 there was a trial. The deputy chief engineer, Anatoly Dyatlov, who ran the test that night, was sentenced to ten years in prison along with the plant director and the chief engineer. Dyatlov always said the problem was the reactor's design, something the Soviet state itself later acknowledged. He was released early, ill, and died in 1995.",
+   "visuals": [
+    "courtroom old",
+    "prison bars",
+    "card:10 YEARS|Anatoly Dyatlov",
+    "old archive files"
+   ],
+   "onscreen": "The trial"
+  },
+  {
+   "text": "Today, around the plant there's a thirty-kilometer exclusion zone. And something no one expected happened: without people, the animals came back. Wolves, elk, bears, wild horses. Some studies say there's more wildlife than before the accident. And in 2016 they finished placing a giant steel structure over the reactor, the New Safe Confinement, meant to last a hundred years.",
+   "visuals": [
+    "wolf forest",
+    "wild horses",
+    "wiki:Chernobyl New Safe Confinement",
+    "card:EXCLUSION ZONE|30 km"
+   ],
+   "onscreen": "The zone today"
+  },
+  {
+   "text": "So, what was Chernobyl? A reactor with a design flaw, a test run at the worst moment, and a government that chose to hide rather than warn. Mikhail Gorbachev, the last Soviet leader, went as far as writing that Chernobyl was perhaps the real cause of the Soviet Union's collapse. What do you think? Tell me in the comments. And if you like these real stories, subscribe to What History Hid, because the next one will surprise you even more.",
+   "visuals": [
+    "wiki:Mikhail Gorbachev",
+    "abandoned city",
+    "radiation warning sign",
+    "card:SUBSCRIBE|What History Hid"
+   ],
+   "cta": true
+  }
+ ],
+ "shorts": [
+  {
+   "title": "The 3 Chernobyl Divers Didn't Die",
+   "description": "In the show it looks like a suicide mission. In real life, the three divers lived for many more years.",
+   "hook": "THEY SURVIVED",
+   "segments": [
+    {
+     "text": "The three Chernobyl divers didn't die on their mission. And for years the opposite was told.",
+     "visuals": [
+      "card:THE 3 DIVERS|Did they die?",
+      "dark water underground",
+      "radiation warning sign"
+     ]
+    },
+    {
+     "text": "Beneath the reactor there were water pools. If the molten core reached them, there could be another explosion. Three workers went into the flooded basements to open the valves.",
+     "visuals": [
+      "flashlight dark tunnel",
+      "valve pipes old",
+      "dark water underground"
+     ]
+    },
+    {
+     "text": "If you like these stories, subscribe.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "abandoned city"
+     ],
+     "cta": true
+    },
+    {
+     "text": "They did it. Boris Baranov died in 2005, and Alexei Ananenko was still alive decades later, giving interviews. Television killed them off too soon.",
+     "visuals": [
+      "card:THEY SURVIVED|For decades",
+      "old tape recorder",
+      "sunrise light"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The World Learned of Chernobyl From a Swedish Alarm",
+   "description": "The Soviet Union said nothing. Until a Swedish worker walked through a detector with radiation on his shoes.",
+   "hook": "SWEDEN FOUND OUT",
+   "segments": [
+    {
+     "text": "The world found out about Chernobyl because of a Swedish worker's shoes.",
+     "visuals": [
+      "card:SWEDEN|1986",
+      "radiation detector",
+      "wiki:Forsmark Nuclear Power Plant"
+     ]
+    },
+    {
+     "text": "The Soviet Union warned no one. But two days later, at a nuclear plant in Sweden, more than a thousand kilometers away, the alarms went off: an employee had radioactive particles on his shoes.",
+     "visuals": [
+      "radiation detector",
+      "wind clouds sky",
+      "control room old buttons"
+     ]
+    },
+    {
+     "text": "Subscribe for more stories like this.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "radiation warning sign"
+     ],
+     "cta": true
+    },
+    {
+     "text": "They checked everything and the leak wasn't theirs: the wind was carrying it from the east. Only then, under pressure, did Soviet TV read a twenty-second statement.",
+     "visuals": [
+      "wind clouds sky",
+      "old television broadcast",
+      "card:20 SECONDS|The statement"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "They Got 90 Seconds on Chernobyl's Roof",
+   "description": "The robots broke down from the radiation. So they sent people, with shovels.",
+   "hook": "90 SECONDS",
+   "segments": [
+    {
+     "text": "At Chernobyl they sent people where robots couldn't survive.",
+     "visuals": [
+      "card:BIO-ROBOTS|Chernobyl 1986",
+      "robot old machine",
+      "industrial roof debris"
+     ]
+    },
+    {
+     "text": "On the reactor roof there was debris so radioactive the machines broke down. So soldiers went up with shovels.",
+     "visuals": [
+      "soldiers shovels",
+      "industrial roof debris",
+      "radiation warning sign"
+     ]
+    },
+    {
+     "text": "Subscribe for more history secrets.",
+     "visuals": [
+      "card:SUBSCRIBE|True stories",
+      "abandoned city"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Each one had about ninety seconds: run out, throw a few shovelfuls over the edge and come back down. They were called bio-robots. They were part of the six hundred thousand liquidators.",
+     "visuals": [
+      "card:90 SECONDS|Each",
+      "soldiers shovels",
+      "card:600,000|Liquidators"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+"""Lo Que Ocultó la Historia / What History Hid: Chernóbil, lo que la serie no te contó (largo + 3 Shorts). Datos reales."""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from tutankamon import ROOT, mk, seg  # noqa: E402
+
+LONG = [
+ seg("Un buzo baja al agua radiactiva, en la oscuridad, debajo de un reactor que acaba de explotar. En la serie Chernobyl, de HBO, esa escena parece una misión suicida. En la vida real, los hombres que bajaron vivieron muchos años más. Y no es lo único que la serie cambió. Hoy te cuento qué pasó de verdad en Chernóbil, qué inventó la televisión, qué escondió la Unión Soviética, y cómo se enteró el mundo: no fue por Moscú, fue por una alarma en Suecia.",
+     "A diver goes down into radioactive water, in the dark, beneath a reactor that just exploded. In HBO's series Chernobyl, that scene looks like a suicide mission. In real life, the men who went down lived for many more years. And that's not the only thing the show changed. Today I'll tell you what really happened at Chernobyl, what television invented, what the Soviet Union hid, and how the world found out: not from Moscow, but from an alarm in Sweden.",
+     ["card:CHERNÓBIL|Lo que la serie no te contó|CHERNOBYL|What the show didn't tell you", "wiki:Chernobyl nuclear power plant", "dark water underground", "radiation warning sign"],
+     ("Chernóbil, 1986", "Chernobyl, 1986")),
+ seg("Veintiséis de abril de 1986, una y veintitrés de la madrugada. Central nuclear de Chernóbil, en Ucrania, que entonces era parte de la Unión Soviética. En el reactor número cuatro están haciendo una prueba de seguridad que se había postergado varias veces. La idea era ver si, ante un corte de luz, las turbinas podían seguir dando energía unos segundos hasta que arrancaran los generadores de emergencia. Era de noche, el turno no era el que tenía que hacerla, y el reactor estaba en un estado muy inestable.",
+     "April twenty-sixth, 1986, one twenty-three in the morning. Chernobyl nuclear plant, in Ukraine, then part of the Soviet Union. At reactor number four they're running a safety test that had been postponed several times. The idea was to see whether, in a power cut, the turbines could keep supplying energy for a few seconds until the emergency generators started. It was night, it wasn't the shift that was supposed to do it, and the reactor was in a very unstable state.",
+     ["card:01:23|26 de abril de 1986|01:23|April 26, 1986", "nuclear power plant night", "control room old buttons", "clock night"],
+     ("26 de abril, 01:23", "April 26, 01:23")),
+ seg("Cuando apretaron el botón de apagado de emergencia, pasó lo impensado. Por un defecto en el diseño de las barras de control, en los primeros segundos la reacción en vez de frenar se aceleró. La potencia se disparó. Y el reactor explotó. La tapa de concreto y acero, que pesaba más de mil toneladas, voló por el aire. El núcleo quedó a cielo abierto, prendido fuego, largando radiación hacia la atmósfera.",
+     "When they pressed the emergency shutdown button, the unthinkable happened. Because of a design flaw in the control rods, in the first seconds the reaction sped up instead of slowing down. Power spiked. And the reactor exploded. The concrete and steel lid, weighing more than a thousand tonnes, was blown into the air. The core was left open to the sky, on fire, pouring radiation into the atmosphere.",
+     ["card:AZ-5|El botón que lo empeoró|AZ-5|The button that made it worse", "explosion fire night", "wiki:Chernobyl reactor 4 1986", "smoke fire industrial"],
+     ("La explosión", "The explosion")),
+ seg("Los primeros en llegar fueron los bomberos. Nadie les dijo qué era lo que estaba ardiendo. Subieron al techo a apagar el fuego, pisando pedazos de grafito del núcleo, sin ninguna protección. Muchos murieron en las semanas siguientes por el síndrome de radiación aguda. En la serie hay una escena con la esposa de uno de ellos, Vasili Ignatenko, en el hospital de Moscú. Esa historia es real, y salió del libro de Svetlana Alexiévich, que ganó el Premio Nobel.",
+     "The first to arrive were the firefighters. Nobody told them what was burning. They climbed onto the roof to put out the fire, stepping on chunks of graphite from the core, with no protection. Many died in the following weeks of acute radiation syndrome. The series has a scene with the wife of one of them, Vasily Ignatenko, at the Moscow hospital. That story is real, and it came from a book by Svetlana Alexievich, who won the Nobel Prize.",
+     ["firefighters night fire", "fire truck old", "hospital bed vintage", "card:VASILI IGNATENKO|Bombero|VASILY IGNATENKO|Firefighter"],
+     ("Los bomberos", "The firefighters")),
+ seg("Al lado de la central había una ciudad entera, Prípiat, con casi cincuenta mil habitantes. Esa mañana los chicos fueron a la escuela. Hubo casamientos. La gente miraba el resplandor desde un puente. Recién al día siguiente, treinta y seis horas después de la explosión, llegaron cientos de colectivos. Les dijeron que era por tres días. Que llevaran solo lo necesario. Nunca volvieron.",
+     "Next to the plant there was an entire city, Pripyat, with almost fifty thousand people. That morning, children went to school. There were weddings. People watched the glow from a bridge. Only the next day, thirty-six hours after the explosion, did hundreds of buses arrive. They were told it was for three days. To bring only what they needed. They never came back.",
+     ["wiki:Pripyat", "abandoned city", "old buses convoy", "card:36 HORAS|Para evacuar|36 HOURS|To evacuate"],
+     ("Prípiat", "Pripyat")),
+ seg("Hoy, la imagen más famosa de Prípiat es una vuelta al mundo amarilla, oxidada, en medio de un parque de diversiones vacío. El parque iba a inaugurarse unos días después, para el primero de mayo. Nunca se inauguró oficialmente. Los autitos chocadores siguen ahí, cuarenta años después, con árboles creciendo entre ellos.",
+     "Today, the most famous image of Pripyat is a rusty yellow Ferris wheel in an empty amusement park. The park was supposed to open a few days later, on May first. It never officially opened. The bumper cars are still there, forty years later, with trees growing between them.",
+     ["wiki:Pripyat Ferris wheel", "abandoned amusement park", "rusty ferris wheel", "card:NUNCA ABRIÓ|El parque de Prípiat|NEVER OPENED|Pripyat's park"],
+     ("La vuelta al mundo", "The Ferris wheel")),
+ seg("¿Y el resto del mundo? No sabía nada. La Unión Soviética no dijo una palabra. Hasta que el lunes, a más de mil kilómetros, en una central nuclear de Suecia, Forsmark, sonaron las alarmas. Un trabajador había pasado por el detector y tenía partículas radiactivas en las zapatillas. Pensaron que la fuga era de ellos. Revisaron todo. No era de ellos. El viento la traía desde la Unión Soviética.",
+     "And the rest of the world? It knew nothing. The Soviet Union didn't say a word. Until Monday, more than a thousand kilometers away, at a nuclear plant in Sweden, Forsmark, the alarms went off. A worker had walked through the detector with radioactive particles on his shoes. They thought the leak was theirs. They checked everything. It wasn't theirs. The wind was carrying it from the Soviet Union.",
+     ["card:SUECIA|La alarma que lo reveló|SWEDEN|The alarm that revealed it", "wiki:Forsmark Nuclear Power Plant", "radiation detector", "wind clouds sky"],
+     ("Forsmark, Suecia", "Forsmark, Sweden")),
+ seg("Recién entonces, presionada, la televisión soviética leyó un comunicado de veinte segundos: hubo un accidente, hay un reactor dañado, se están tomando medidas. Nada más. Y unos días después, en Kiev, a cien kilómetros, se hizo igual el desfile del primero de mayo, con miles de personas en la calle, mientras la nube radiactiva seguía dando vueltas.",
+     "Only then, under pressure, did Soviet television read a twenty-second statement: there was an accident, a reactor is damaged, measures are being taken. Nothing more. And a few days later, in Kyiv, a hundred kilometers away, the May Day parade went ahead anyway, with thousands of people in the streets, while the radioactive cloud kept drifting.",
+     ["old television broadcast", "soviet parade", "crowd street flags", "card:20 SEGUNDOS|El anuncio oficial|20 SECONDS|The official statement"],
+     ("El silencio", "The silence")),
+ seg("Antes de seguir: si te gustan estas historias que la historia oficial no te cuenta, suscribite y activá la campanita, que subo una nueva todos los días. Y contame en los comentarios si viste la serie, porque ahora viene lo que cambiaron.",
+     "Before we go on: if you like these stories that official history doesn't tell you, subscribe and hit the bell, because I upload a new one every day. And tell me in the comments if you watched the show, because now comes what they changed.",
+     ["card:SUSCRIBITE|Una historia nueva cada día|SUBSCRIBE|A new story every day", "radiation warning sign", "abandoned city"],
+     None, True),
+ seg("Los tres buzos. Debajo del reactor había piletas llenas de agua, y si el núcleo derretido llegaba hasta ahí, podía haber otra explosión de vapor. Había que abrir unas válvulas para vaciarlas. Tres trabajadores de la central, Alexéi Ananenko, Valeri Bespálov y Borís Baránov, se metieron en los sótanos inundados. Lo lograron. Y a diferencia de lo que se contó durante años, no murieron enseguida: Baránov murió en 2005, y Ananenko seguía vivo décadas después, dando entrevistas.",
+     "The three divers. Beneath the reactor there were pools full of water, and if the molten core reached them, there could be another steam explosion. Someone had to open valves to drain them. Three plant workers, Alexei Ananenko, Valeri Bespalov and Boris Baranov, went into the flooded basements. They did it. And unlike what was told for years, they didn't die right away: Baranov died in 2005, and Ananenko was still alive decades later, giving interviews.",
+     ["card:LOS 3 BUZOS|Sobrevivieron|THE 3 DIVERS|They survived", "dark water underground", "flashlight dark tunnel", "valve pipes old"],
+     ("Los tres buzos", "The three divers")),
+ seg("Otra: la científica Ulana Jomiuk, la que investiga todo en la serie, no existió. Es un personaje inventado que junta a decenas de científicos reales. Y el famoso puente de la muerte, donde supuestamente murieron todos los que miraron el incendio, nunca se pudo comprobar. Es una leyenda que se contó tantas veces que parece un hecho.",
+     "Another: the scientist Ulana Khomyuk, who investigates everything in the show, never existed. She's an invented character who combines dozens of real scientists. And the famous bridge of death, where everyone who watched the fire supposedly died, was never verified. It's a legend told so many times it sounds like fact.",
+     ["card:NO EXISTIÓ|Ulana Jomiuk|SHE DIDN'T EXIST|Ulana Khomyuk", "old bridge night", "magnifying glass old documents", "question mark dark"],
+     ("Lo que inventó la serie", "What the show invented")),
+ seg("Pero el personaje de Valeri Legásov sí es real. Era el científico que encabezó la respuesta. En 1986 fue a Viena a explicarle al mundo qué había pasado, y contó más de lo que la Unión Soviética quería. Lo dejaron de lado. Y el veintisiete de abril de 1988, dos años y un día después del accidente, se quitó la vida. Dejó grabaciones con todo lo que sabía.",
+     "But the character Valery Legasov is real. He was the scientist who led the response. In 1986 he went to Vienna to explain to the world what had happened, and he told more than the Soviet Union wanted. He was sidelined. And on April twenty-seventh, 1988, two years and one day after the accident, he took his own life. He left tapes with everything he knew.",
+     ["wiki:Valery Legasov", "old tape recorder", "vienna city old", "card:LEGÁSOV|1936 - 1988|LEGASOV|1936 - 1988"],
+     ("Valeri Legásov", "Valery Legasov")),
+ seg("Mientras tanto, el núcleo seguía ardiendo. La solución fue tirarle encima, desde helicópteros, miles de toneladas de arena, arcilla, plomo y boro. Los pilotos pasaban justo por arriba del reactor abierto, una y otra vez. Y en octubre de ese año, un helicóptero enganchó una de sus aspas con el cable de una grúa y se estrelló al lado del reactor. Murieron los cuatro tripulantes. La escena quedó filmada.",
+     "Meanwhile, the core kept burning. The solution was to drop thousands of tonnes of sand, clay, lead and boron on it from helicopters. The pilots flew right over the open reactor, again and again. And in October of that year, a helicopter caught a rotor blade on a crane cable and crashed next to the reactor. All four crew members died. The scene was caught on film.",
+     ["helicopter flying smoke", "sand bags", "card:5.000 TONELADAS|Desde helicópteros|5,000 TONNES|From helicopters", "crane industrial"],
+     ("Los helicópteros", "The helicopters")),
+ seg("Y después vinieron los mineros. Tenían que cavar un túnel por debajo del reactor para meter un sistema de enfriamiento, por miedo a que el núcleo derretido llegara a las napas de agua. Trabajaban con un calor terrible. En la serie aparecen desnudos: algunos testimonios dicen que trabajaban casi sin ropa por el calor, aunque cuánto exactamente es discutido.",
+     "And then came the miners. They had to dig a tunnel under the reactor to install a cooling system, for fear the molten core would reach the groundwater. They worked in terrible heat. In the show they appear naked: some accounts say they worked with almost no clothes because of the heat, though exactly how much is debated.",
+     ["miners tunnel", "underground tunnel dark", "sweat worker heat", "card:LOS MINEROS|Debajo del reactor|THE MINERS|Under the reactor"],
+     ("Los mineros", "The miners")),
+ seg("Para limpiar todo mandaron a unas seiscientas mil personas: soldados, mineros, obreros. Los liquidadores. Algunos subían al techo del reactor a sacar escombros radiactivos con palas, porque los robots se rompían por la radiación. Les daban noventa segundos cada uno. Por eso los llamaban biorrobots.",
+     "To clean everything up they sent some six hundred thousand people: soldiers, miners, workers. The liquidators. Some went onto the reactor roof to shovel radioactive debris, because the robots broke down from the radiation. Each one got ninety seconds. That's why they were called bio-robots.",
+     ["card:600.000|Liquidadores|600,000|Liquidators", "soldiers shovels", "industrial roof debris", "robot old machine"],
+     ("Los liquidadores", "The liquidators")),
+ seg("¿Cuántos murieron? Esta es la parte más polémica. La cifra oficial habla de treinta y una muertes directas. Pero los organismos de la ONU estiman que, a lo largo de los años, podría haber miles de muertes por cáncer relacionadas, y hay estudios que dan números mucho más altos. Lo que sí está comprobado es el aumento de cáncer de tiroides en chicos de la zona, porque tomaron leche contaminada en esos primeros días.",
+     "How many died? This is the most controversial part. The official figure is thirty-one direct deaths. But UN agencies estimate that, over the years, there could be thousands of related cancer deaths, and some studies give much higher numbers. What is proven is the rise in thyroid cancer among children in the area, because they drank contaminated milk in those first days.",
+     ["card:¿31 O MILES?|La cifra polémica|31 OR THOUSANDS?|The disputed toll", "graveyard fog", "milk bottle glass", "old archive files"],
+     ("¿Cuántos murieron?", "How many died?")),
+ seg("Y hay un objeto que se volvió famoso: la pata de elefante. Es una masa de combustible nuclear derretido mezclado con arena y concreto, que se solidificó en un sótano. Cuando la encontraron, estar cerca unos minutos podía ser mortal. Hay una foto famosa de un trabajador al lado, y la imagen sale borrosa por la radiación.",
+     "And there's one object that became famous: the elephant's foot. It's a mass of molten nuclear fuel mixed with sand and concrete, which solidified in a basement. When it was found, standing near it for a few minutes could be deadly. There's a famous photo of a worker next to it, and the image is blurry because of the radiation.",
+     ["card:LA PATA DE ELEFANTE|Lo más peligroso|THE ELEPHANT'S FOOT|The deadliest thing", "dark basement concrete", "lava rock close up", "old photo blurry"],
+     ("La pata de elefante", "The elephant's foot")),
+ seg("¿Y los responsables? En 1987 hubo un juicio. El subjefe de ingenieros, Anatoli Diátlov, el que dirigía la prueba esa noche, fue condenado a diez años de cárcel junto al director de la central y al ingeniero jefe. Diátlov siempre dijo que el problema era el diseño del reactor, algo que el propio Estado soviético terminó reconociendo después. Lo liberaron antes, enfermo, y murió en 1995.",
+     "And those responsible? In 1987 there was a trial. The deputy chief engineer, Anatoly Dyatlov, who ran the test that night, was sentenced to ten years in prison along with the plant director and the chief engineer. Dyatlov always said the problem was the reactor's design, something the Soviet state itself later acknowledged. He was released early, ill, and died in 1995.",
+     ["courtroom old", "prison bars", "card:10 AÑOS|Anatoli Diátlov|10 YEARS|Anatoly Dyatlov", "old archive files"],
+     ("El juicio", "The trial")),
+ seg("Hoy, alrededor de la central hay una zona de exclusión de treinta kilómetros. Y pasó algo que nadie esperaba: sin personas, volvieron los animales. Lobos, alces, osos, caballos salvajes. Algunos estudios dicen que hay más fauna que antes del accidente. Y en 2016 terminaron de poner encima del reactor una estructura de acero gigante, el Nuevo Confinamiento Seguro, para cien años.",
+     "Today, around the plant there's a thirty-kilometer exclusion zone. And something no one expected happened: without people, the animals came back. Wolves, elk, bears, wild horses. Some studies say there's more wildlife than before the accident. And in 2016 they finished placing a giant steel structure over the reactor, the New Safe Confinement, meant to last a hundred years.",
+     ["wolf forest", "wild horses", "wiki:Chernobyl New Safe Confinement", "card:ZONA DE EXCLUSIÓN|30 km|EXCLUSION ZONE|30 km"],
+     ("La zona hoy", "The zone today")),
+ seg("Entonces, ¿qué fue Chernóbil? Un reactor con un defecto de diseño, una prueba hecha en el peor momento, y un gobierno que prefirió ocultar antes que avisar. Mijaíl Gorbachov, el último líder soviético, llegó a escribir que Chernóbil fue quizás la verdadera causa del colapso de la Unión Soviética. Vos, ¿qué creés? Contame en los comentarios. Y si te gustan estas historias reales, suscribite a Lo Que Ocultó la Historia, que la próxima te va a sorprender todavía más.",
+     "So, what was Chernobyl? A reactor with a design flaw, a test run at the worst moment, and a government that chose to hide rather than warn. Mikhail Gorbachev, the last Soviet leader, went as far as writing that Chernobyl was perhaps the real cause of the Soviet Union's collapse. What do you think? Tell me in the comments. And if you like these real stories, subscribe to What History Hid, because the next one will surprise you even more.",
+     ["wiki:Mikhail Gorbachev", "abandoned city", "radiation warning sign", "card:SUSCRIBITE|Lo Que Ocultó la Historia|SUBSCRIBE|What History Hid"],
+     None, True),
+]
+
+SHORTS = [
+ dict(title=("Los 3 buzos de Chernóbil no murieron (la serie mintió)", "The 3 Chernobyl Divers Didn't Die"),
+      hook=("SOBREVIVIERON", "THEY SURVIVED"),
+      desc=("En la serie parece una misión suicida. En la vida real, los tres buzos vivieron muchos años más.",
+            "In the show it looks like a suicide mission. In real life, the three divers lived for many more years."),
+      segs=[
+       seg("Los tres buzos de Chernóbil no murieron en la misión. Y durante años se contó lo contrario.",
+           "The three Chernobyl divers didn't die on their mission. And for years the opposite was told.",
+           ["card:LOS 3 BUZOS|¿Murieron?|THE 3 DIVERS|Did they die?", "dark water underground", "radiation warning sign"]),
+       seg("Debajo del reactor había piletas de agua. Si el núcleo derretido llegaba ahí, podía haber otra explosión. Tres trabajadores bajaron a los sótanos inundados a abrir las válvulas.",
+           "Beneath the reactor there were water pools. If the molten core reached them, there could be another explosion. Three workers went into the flooded basements to open the valves.",
+           ["flashlight dark tunnel", "valve pipes old", "dark water underground"]),
+       seg("Si te gustan estas historias, suscribite.", "If you like these stories, subscribe.",
+           ["card:SUSCRIBITE|Historias reales|SUBSCRIBE|True stories", "abandoned city"], cta=True),
+       seg("Lo lograron. Borís Baránov murió en 2005, y Alexéi Ananenko seguía vivo décadas después, dando entrevistas. La televisión los mató antes de tiempo.",
+           "They did it. Boris Baranov died in 2005, and Alexei Ananenko was still alive decades later, giving interviews. Television killed them off too soon.",
+           ["card:SOBREVIVIERON|Décadas|THEY SURVIVED|For decades", "old tape recorder", "sunrise light"]),
+      ]),
+ dict(title=("El mundo se enteró de Chernóbil por una alarma en Suecia", "The World Learned of Chernobyl From a Swedish Alarm"),
+      hook=("LO DESCUBRIÓ SUECIA", "SWEDEN FOUND OUT"),
+      desc=("La Unión Soviética no dijo nada. Hasta que un trabajador sueco pasó por un detector con radiación en las zapatillas.",
+            "The Soviet Union said nothing. Until a Swedish worker walked through a detector with radiation on his shoes."),
+      segs=[
+       seg("El mundo se enteró de Chernóbil por las zapatillas de un trabajador sueco.",
+           "The world found out about Chernobyl because of a Swedish worker's shoes.",
+           ["card:SUECIA|1986|SWEDEN|1986", "radiation detector", "wiki:Forsmark Nuclear Power Plant"]),
+       seg("La Unión Soviética no avisó nada. Pero dos días después, en una central nuclear de Suecia, a más de mil kilómetros, sonaron las alarmas: un empleado tenía partículas radiactivas en el calzado.",
+           "The Soviet Union warned no one. But two days later, at a nuclear plant in Sweden, more than a thousand kilometers away, the alarms went off: an employee had radioactive particles on his shoes.",
+           ["radiation detector", "wind clouds sky", "control room old buttons"]),
+       seg("Suscribite para más historias así.", "Subscribe for more stories like this.",
+           ["card:SUSCRIBITE|Historias reales|SUBSCRIBE|True stories", "radiation warning sign"], cta=True),
+       seg("Revisaron todo y la fuga no era suya: el viento la traía del este. Recién ahí, presionada, la televisión soviética leyó un comunicado de veinte segundos.",
+           "They checked everything and the leak wasn't theirs: the wind was carrying it from the east. Only then, under pressure, did Soviet TV read a twenty-second statement.",
+           ["wind clouds sky", "old television broadcast", "card:20 SEGUNDOS|El anuncio|20 SECONDS|The statement"]),
+      ]),
+ dict(title=("Les daban 90 segundos en el techo de Chernóbil", "They Got 90 Seconds on Chernobyl's Roof"),
+      hook=("90 SEGUNDOS", "90 SECONDS"),
+      desc=("Los robots se rompían por la radiación. Así que mandaron personas, con palas.",
+            "The robots broke down from the radiation. So they sent people, with shovels."),
+      segs=[
+       seg("En Chernóbil mandaron personas a donde los robots no aguantaban.",
+           "At Chernobyl they sent people where robots couldn't survive.",
+           ["card:BIORROBOTS|Chernóbil 1986|BIO-ROBOTS|Chernobyl 1986", "robot old machine", "industrial roof debris"]),
+       seg("En el techo del reactor había escombros tan radiactivos que las máquinas se descomponían. Así que subieron soldados con palas.",
+           "On the reactor roof there was debris so radioactive the machines broke down. So soldiers went up with shovels.",
+           ["soldiers shovels", "industrial roof debris", "radiation warning sign"]),
+       seg("Suscribite para más secretos de la historia.", "Subscribe for more history secrets.",
+           ["card:SUSCRIBITE|Historias reales|SUBSCRIBE|True stories", "abandoned city"], cta=True),
+       seg("Cada uno tenía unos noventa segundos: corría, tiraba unas paladas por el borde y bajaba. Los llamaron biorrobots. Fueron parte de los seiscientos mil liquidadores.",
+           "Each one had about ninety seconds: run out, throw a few shovelfuls over the edge and come back down. They were called bio-robots. They were part of the six hundred thousand liquidators.",
+           ["card:90 SEGUNDOS|Cada uno|90 SECONDS|Each", "soldiers shovels", "card:600.000|Liquidadores|600,000|Liquidators"]),
+      ]),
+]
+
+META = {
+ "es": dict(channel="misterios-es", id="2026-12-19-a-chernobyl",
+            title="Chernóbil: lo que la serie de HBO no te contó",
+            desc=("La serie Chernobyl de HBO mostró la peor catástrofe nuclear de la historia, pero cambió varias cosas. "
+                  "Los tres buzos que sobrevivieron, la científica que nunca existió, la alarma en Suecia que reveló todo al mundo "
+                  "y lo que la Unión Soviética escondió.\n\n"
+                  "Fuentes: informes del OIEA y de la OMS sobre Chernóbil; S. Alexiévich, Voces de Chernóbil; entrevistas a A. Ananenko."),
+            thumb_text="LA SERIE MINTIÓ",
+            thumbs=[{"bg": "wiki:Chernobyl nuclear power plant", "inset": "wiki:Valery Legasov", "text": "*CHERNÓBIL* / LA VERDAD", "highlight": "#FFC107", "badge": "CASO REAL · 1986"},
+                    {"bg": "frame", "inset": "wiki:Pripyat", "text": "*SOBREVIVIERON* / LOS 3 BUZOS", "highlight": "#4CAF50", "badge": "CHERNÓBIL"},
+                    {"bg": "wiki:Pripyat", "text": "LO DESCUBRIÓ / *SUECIA*", "highlight": "#FF3B30", "badge": "1986"}],
+            hashtags=["#chernobyl", "#chernobil", "#hbo", "#misterios", "#historia", "#historiareal", "#curiosidades", "#datoscuriosos",
+                      "#urss", "#pripyat", "#desastrenuclear", "#series", "#documental", "#loqueocultolahistoria"],
+            tags=["chernobil", "chernobyl", "chernobyl hbo", "serie chernobyl", "lo que la serie chernobyl no conto", "accidente de chernobil",
+                  "chernobil 1986", "pripyat", "los tres buzos de chernobil", "valeri legasov", "pata de elefante", "liquidadores",
+                  "biorrobots", "zona de exclusion", "desastre nuclear", "union sovietica", "historia real", "misterios",
+                  "curiosidades de la historia", "datos curiosos", "documental historia", "lo que oculto la historia", "chernobyl hoy"]),
+ "en": dict(channel="misterios-en", id="2026-12-19-a-chernobyl",
+            title="Chernobyl: What the HBO Show Didn't Tell You",
+            desc=("HBO's Chernobyl showed the worst nuclear disaster in history, but it changed several things. "
+                  "The three divers who survived, the scientist who never existed, the Swedish alarm that revealed everything to the world, "
+                  "and what the Soviet Union hid.\n\n"
+                  "Sources: IAEA and WHO reports on Chernobyl; S. Alexievich, Voices from Chernobyl; interviews with A. Ananenko."),
+            thumb_text="THE SHOW LIED",
+            thumbs=[{"bg": "wiki:Chernobyl nuclear power plant", "inset": "wiki:Valery Legasov", "text": "*CHERNOBYL* / THE TRUTH", "highlight": "#FFC107", "badge": "TRUE STORY · 1986"},
+                    {"bg": "frame", "inset": "wiki:Pripyat", "text": "THE 3 DIVERS / *SURVIVED*", "highlight": "#4CAF50", "badge": "CHERNOBYL"},
+                    {"bg": "wiki:Pripyat", "text": "*SWEDEN* / FOUND OUT", "highlight": "#FF3B30", "badge": "1986"}],
+            hashtags=["#chernobyl", "#hbo", "#mystery", "#history", "#truestory", "#facts", "#funfacts", "#ussr", "#pripyat",
+                      "#nucleardisaster", "#tvseries", "#documentary", "#coldwar", "#whathistoryhid"],
+            tags=["chernobyl", "chernobyl hbo", "chernobyl series", "what chernobyl show got wrong", "chernobyl disaster", "chernobyl 1986",
+                  "pripyat", "chernobyl divers", "valery legasov", "elephants foot", "liquidators", "bio robots", "exclusion zone",
+                  "nuclear disaster", "soviet union", "true story", "history mysteries", "history facts", "fun facts",
+                  "history documentary", "what history hid", "chernobyl today", "forsmark"]),
+}
+
+
+def main():
+    for li, lang in enumerate(("es", "en")):
+        m = META[lang]
+        data = {"id": m["id"], "channel": m["channel"], "title": m["title"], "description": m["desc"],
+                "tags": m["tags"], "hashtags": m["hashtags"], "thumbnail_text": m["thumb_text"], "thumbnails": m["thumbs"],
+                "segments": [mk(s, li, lang) for s in LONG],
+                "shorts": [{"title": sh["title"][li], "description": sh["desc"][li], "hook": sh["hook"][li],
+                            "segments": [mk(s, li, lang) for s in sh["segs"]]} for sh in SHORTS]}
+        fn = ROOT / f"{m['channel']}-chernobyl.json"
+        fn.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(fn.name, sum(len(s["text"].split()) for s in data["segments"]), len(",".join(m["tags"])),
+              [sum(len(s["text"].split()) for s in sh["segments"]) for sh in data["shorts"]])
+
+
+if __name__ == "__main__":
+    main()
