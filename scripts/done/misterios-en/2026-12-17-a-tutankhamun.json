@@ -371,9 +371,14 @@
       ]
     }
   ],
-  "result_partial": {
-    "short_ids": [],
-    "rendered_at": "2026-12-17T06:10:34Z",
-    "duration": 442.032
+  "result": {
+    "short_ids": [
+      "F_z_QbUBL6k",
+      "tEtux_FGoK8",
+      "xeNMC6i6sEM"
+    ],
+    "rendered_at": "2026-12-17T17:01:01Z",
+    "duration": 442.032,
+    "video_id": "JPNVShC_wXk"
   }
 }
