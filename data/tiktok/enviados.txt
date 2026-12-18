@@ -41,3 +41,13 @@ stickman-es/2026-12-16-titanic/3
 stickman-es/2026-12-18-edad-media/1
 stickman-es/2026-12-18-edad-media/2
 stickman-es/2026-12-18-edad-media/3
+futbol-es/2026-12-19-b-messi-primer-gol/1
+futbol-es/2026-12-19-a-mbappe-posters/1
+futbol-es/2026-12-18-d-messi-mvp/1
+futbol-es/2026-12-18-cr7-1000/1
+misterios-es/2026-12-19-a-chernobyl/1
+misterios-es/2026-12-19-a-chernobyl/2
+misterios-es/2026-12-19-a-chernobyl/3
+stickman-es/2026-12-19-vikingos/1
+stickman-es/2026-12-19-vikingos/2
+stickman-es/2026-12-19-vikingos/3
