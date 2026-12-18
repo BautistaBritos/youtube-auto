@@ -44,3 +44,14 @@ renderice tiene que seguir esto.
   - `comment_q` en el guion (y en cada Short): la pregunta que encabeza la descripción. yt/build.py agrega
     solo el bloque de like/comentarios/suscripción y el link al canal del otro idioma.
 - Voz: la de español queda como está (es-MX-JorgeNeural); inglés AndrewMultilingual.
+
+## Lo que funciona en canales chicos (data/outliers/latest.md, se actualiza lunes y jueves)
+Leer antes de elegir temas: son videos de los últimos 30 días con +50 mil vistas en canales de menos de 10 mil subs.
+Patrones vistos (dic. 2026):
+- Fútbol: un dato/curiosidad concreta en 20-60 s ("La red del arco NO es para frenar la pelota", "¿Por qué se acuestan
+  detrás de la barrera?", "El origen de la Panenka", "La venganza más fría de la historia del fútbol", "Faltaban 72
+  segundos…") y debates de nombres grandes ("¿Será Cristiano el primero en llegar a 1.000 goles?" 1,3 M con 3 mil subs).
+- Misterios/historia: casos famosos sin resolver o resueltos (D.B. Cooper), ingeniería antigua sorprendente (el Coliseo
+  subía leones por el piso; los romanos armaban un fuerte cada noche), "fotos que nadie puede explicar".
+- Stickman: "¿Podrías sobrevivir a…?" con situación extrema concreta (eyectarte de un avión, despertar en un ataúd,
+  tormenta de arena, tsunami, un día en los 80, el espacio sin traje); formato "Elegí A o B" para que comenten.
