@@ -35,12 +35,15 @@ def main():
                     break
             vids = []
             for k in range(0, len(ids), 50):
-                r = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids[k:k + 50])).execute()
+                r = yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[k:k + 50])).execute()
                 for v in r.get("items", []):
                     st = v.get("statistics", {})
                     vids.append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
                                  "secs": _dur(v["contentDetails"]["duration"]), "views": int(st.get("viewCount", 0)),
-                                 "likes": int(st.get("likeCount", 0)), "comments": int(st.get("commentCount", 0))})
+                                 "likes": int(st.get("likeCount", 0)), "comments": int(st.get("commentCount", 0)),
+                                 "privacy": v["status"].get("privacyStatus"), "upload": v["status"].get("uploadStatus"),
+                                 "kids": v["status"].get("madeForKids"), "rejection": v["status"].get("rejectionReason"),
+                                 "region": v["contentDetails"].get("regionRestriction"), "lang": v["snippet"].get("defaultAudioLanguage")})
             vids.sort(key=lambda v: -v["views"])
             s = c["statistics"]
             out["channels"][ch["id"]] = {"subs": int(s.get("subscriberCount", 0)), "views": int(s.get("viewCount", 0)),
