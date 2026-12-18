@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-19-e-hindenburg",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive the Hindenburg? It Burned in 34 Seconds",
+  "hook": "JUMP OR STAY?",
+  "thumbnail_text": "JUMP OR STAY?",
+  "music": "carefree",
+  "comment_q": "Would you jump or stay inside?",
+  "description": "1937: the world's biggest airship burned in 34 seconds. And almost 2 out of 3 survived.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "hindenburg",
+    "airship",
+    "zeppelin",
+    "hindenburg disaster",
+    "could you survive the hindenburg",
+    "choose a or b",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive the Hindenburg? It Burned in 34 Seconds",
+      "hook": "JUMP OR STAY?",
+      "description": "1937: the world's biggest airship burned in 34 seconds. And almost 2 out of 3 survived.",
+      "comment_q": "Would you jump or stay inside?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "Could you survive the Hindenburg? 1937: the biggest airship in the world arrives in the US with ninety-seven people on board.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "COULD YOU SURVIVE THE HINDENBURG?"
+        },
+        {
+          "text": "It was filled with hydrogen, a gas that burns very easily. And just as it's landing, it catches fire.",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "FIRE!"
+        },
+        {
+          "text": "It burned from tail to nose in about thirty-four seconds. Your choice: do you jump or stay inside?",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "think",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "34 SECONDS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The incredible part: of the ninety-seven people, sixty-two survived. Many jumped when the airship was already close to the ground.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "62 SURVIVED!"
+        },
+        {
+          "text": "Would you jump or stay inside? Tell me in the comments.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "JUMP OR STAY?"
+        },
+        {
+          "text": "Would you survive? Tell me in the comments, hit like and subscribe: the full video is on the channel.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

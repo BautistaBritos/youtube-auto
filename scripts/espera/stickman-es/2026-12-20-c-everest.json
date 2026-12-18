@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-20-c-everest",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías en la zona de la muerte del Everest?",
+  "hook": "LA ZONA DE LA MUERTE",
+  "thumbnail_text": "LA ZONA DE LA MUERTE",
+  "music": "investigations",
+  "comment_q": "¿Subirías al Everest?",
+  "description": "Arriba de 8.000 m hay un tercio del oxígeno. Y en la montaña siguen unos 200 cuerpos.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "everest",
+    "zona de la muerte",
+    "monte everest",
+    "sobrevivirias en el everest",
+    "alpinismo",
+    "sherpas",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías en la zona de la muerte del Everest?",
+      "hook": "LA ZONA DE LA MUERTE",
+      "description": "Arriba de 8.000 m hay un tercio del oxígeno. Y en la montaña siguen unos 200 cuerpos.",
+      "comment_q": "¿Subirías al Everest?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías en la zona de la muerte del Everest? Arriba de los ocho mil metros, tu cuerpo empieza a morir.",
+          "ai": "steep snowy ridge near the summit of Mount Everest, line of climbers, strong wind, blue sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "LA ZONA DE LA MUERTE"
+        },
+        {
+          "text": "Hay más o menos un tercio del oxígeno que tenés a nivel del mar. Cada paso cuesta como si corrieras.",
+          "ai": "Everest high camp with yellow tents on snow at 8000 meters, thin blue sky, prayer flags",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "1/3 DEL OXÍGENO"
+        },
+        {
+          "text": "Por eso no se recomienda pasar más de cuarenta y ocho horas ahí arriba.",
+          "ai": "Everest high camp with yellow tents on snow at 8000 meters, thin blue sky, prayer flags",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "think",
+              "face": "cold"
+            }
+          ],
+          "pop": "MÁXIMO 48 HORAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Everest high camp with yellow tents on snow at 8000 meters, thin blue sky, prayer flags",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y lo más impresionante: en la montaña siguen alrededor de doscientos cuerpos. Algunos los usan los escaladores como referencia en el camino.",
+          "ai": "steep snowy ridge near the summit of Mount Everest, line of climbers, strong wind, blue sky",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "200 CUERPOS"
+        },
+        {
+          "text": "Bajar uno puede llevar a varios sherpas casi un día entero. ¿Vos subirías al Everest? Comentalo.",
+          "ai": "Everest high camp with yellow tents on snow at 8000 meters, thin blue sky, prayer flags",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "¿SUBIRÍAS?"
+        },
+        {
+          "text": "¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
+          "ai": "Everest high camp with yellow tents on snow at 8000 meters, thin blue sky, prayer flags",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E65100",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

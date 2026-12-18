@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-21-b-apolo-13",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías al Apolo 13? Se les acababa el aire",
+  "hook": "SE ACABABA EL AIRE",
+  "thumbnail_text": "SE ACABABA EL AIRE",
+  "music": "hyperfun",
+  "comment_q": "¿Qué hubieras usado vos para arreglar el filtro?",
+  "description": "1970: explota un tanque camino a la Luna. Lo arreglaron con cartón, cinta y una media. Historia real.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "apolo 13",
+    "nasa",
+    "espacio",
+    "sobrevivirias en el espacio",
+    "astronautas",
+    "houston tenemos un problema",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías al Apolo 13? Se les acababa el aire",
+      "hook": "SE ACABABA EL AIRE",
+      "description": "1970: explota un tanque camino a la Luna. Lo arreglaron con cartón, cinta y una media. Historia real.",
+      "comment_q": "¿Qué hubieras usado vos para arreglar el filtro?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías al Apolo 13? Abril de 1970, camino a la Luna, explota un tanque de oxígeno.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¿SOBREVIVIRÍAS AL APOLO 13?"
+        },
+        {
+          "text": "Los tres astronautas se pasan al módulo lunar, que usan como bote salvavidas. Pero estaba pensado para dos personas y dos días.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.3,
+              "do": "think",
+              "face": "scared"
+            },
+            {
+              "id": "a2",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.55,
+              "do": "shiver",
+              "face": "cold"
+            },
+            {
+              "id": "a3",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.8,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "PARA 2 PERSONAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#ECEFF1",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "El aire se llena de dióxido de carbono. Los filtros de repuesto eran cuadrados... y el hueco, redondo.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "CUADRADO EN REDONDO"
+        },
+        {
+          "text": "Desde la Tierra inventaron un arreglo con cartón, una bolsa, una manguera, cinta adhesiva y una media. Y funcionó.",
+          "ai": "cardboard, plastic bag, hose and grey duct tape on a spacecraft panel, close up, cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CINTA Y UNA MEDIA"
+        },
+        {
+          "text": "Pasaron frío como en una heladera para ahorrar energía, y volvieron los tres vivos. ¿Vos qué usabas para arreglar el filtro? Comentalo.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "¡VOLVIERON LOS 3!"
+        },
+        {
+          "text": "¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#ECEFF1",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

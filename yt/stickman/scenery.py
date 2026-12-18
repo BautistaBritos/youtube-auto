@@ -47,6 +47,7 @@ SCENES = {
     "iceberg": dict(sky="night", ground="#B07A48", dirt="#7A4F2C", far="sea", mid=None, fg=None, deck=True, keep=True,
                     iceberg=True),
     "sea": dict(sky="night", ground="#0E2440", dirt="#081628", far="sea", mid=None, fg="waterfront", sea=True, keep=True),
+    "moon": dict(sky="night", ground="#9EA3AA", dirt="#6F747B", far="none", mid=None, fg="rocks"),
     "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
 }
 

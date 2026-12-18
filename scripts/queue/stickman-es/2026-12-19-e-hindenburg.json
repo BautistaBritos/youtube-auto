@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-19-e-hindenburg",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías al Hindenburg? Ardió en 34 segundos",
+  "hook": "¿SALTÁS O TE QUEDÁS?",
+  "thumbnail_text": "¿SALTÁS O TE QUEDÁS?",
+  "music": "carefree",
+  "comment_q": "¿Saltabas o te quedabas adentro?",
+  "description": "1937: el dirigible más grande del mundo ardió en 34 segundos. Y casi 2 de cada 3 sobrevivieron.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "hindenburg",
+    "dirigible",
+    "zepelin",
+    "desastre del hindenburg",
+    "sobrevivirias al hindenburg",
+    "elegi a o b",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías al Hindenburg? Ardió en 34 segundos",
+      "hook": "¿SALTÁS O TE QUEDÁS?",
+      "description": "1937: el dirigible más grande del mundo ardió en 34 segundos. Y casi 2 de cada 3 sobrevivieron.",
+      "comment_q": "¿Saltabas o te quedabas adentro?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías al Hindenburg? 1937: el dirigible más grande del mundo llega a Estados Unidos con noventa y siete personas.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿SOBREVIVIRÍAS AL HINDENBURG?"
+        },
+        {
+          "text": "Estaba lleno de hidrógeno, un gas que arde muy fácil. Y justo al aterrizar, se prende fuego.",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¡FUEGO!"
+        },
+        {
+          "text": "Ardió de la cola a la punta en unos treinta y cuatro segundos. Elegí: ¿saltás o te quedás adentro?",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "think",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "34 SEGUNDOS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "giant zeppelin airship burning in the sky at dusk, flames and smoke, airfield below",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Lo increíble: de las noventa y siete personas, sobrevivieron sesenta y dos. Muchos saltaron cuando el dirigible ya estaba cerca del piso.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡SOBREVIVIERON 62!"
+        },
+        {
+          "text": "¿Vos saltabas o te quedabas adentro? Comentalo.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "¿SALTÁS O TE QUEDÁS?"
+        },
+        {
+          "text": "¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
+          "ai": "giant silver zeppelin airship over a New Jersey airfield at dusk in 1937, mooring mast, people on the ground",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "2026-12-21-b-apolo-13",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive Apollo 13? They Were Running Out of Air",
+  "hook": "RUNNING OUT OF AIR",
+  "thumbnail_text": "RUNNING OUT OF AIR",
+  "music": "hyperfun",
+  "comment_q": "What would you have used to fix the filter?",
+  "description": "1970: a tank explodes on the way to the Moon. They fixed it with cardboard, tape and a sock. True story.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "apollo 13",
+    "nasa",
+    "space",
+    "could you survive in space",
+    "astronauts",
+    "houston we have a problem",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive Apollo 13? They Were Running Out of Air",
+      "hook": "RUNNING OUT OF AIR",
+      "description": "1970: a tank explodes on the way to the Moon. They fixed it with cardboard, tape and a sock. True story.",
+      "comment_q": "What would you have used to fix the filter?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "Could you survive Apollo 13? April 1970, on the way to the Moon, an oxygen tank explodes.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "COULD YOU SURVIVE APOLLO 13?"
+        },
+        {
+          "text": "The three astronauts move into the lunar module and use it as a lifeboat. But it was built for two people and two days.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.3,
+              "do": "think",
+              "face": "scared"
+            },
+            {
+              "id": "a2",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.55,
+              "do": "shiver",
+              "face": "cold"
+            },
+            {
+              "id": "a3",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.8,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "pop": "BUILT FOR 2"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#ECEFF1",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The air fills with carbon dioxide. The spare filters were square... and the slot was round.",
+          "ai": "cramped 1970 spacecraft cabin interior with switches and small windows showing Earth, dim cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "SQUARE PEG, ROUND HOLE"
+        },
+        {
+          "text": "From Earth they invented a fix with cardboard, a bag, a hose, duct tape and a sock. And it worked.",
+          "ai": "cardboard, plastic bag, hose and grey duct tape on a spacecraft panel, close up, cold light",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "DUCT TAPE AND A SOCK"
+        },
+        {
+          "text": "They froze like in a fridge to save power, and all three made it home alive. What would you have used to fix the filter? Tell me in the comments.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "astro",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#ECEFF1",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "ALL 3 CAME HOME!"
+        },
+        {
+          "text": "Would you survive? Tell me in the comments, hit like and subscribe: the full video is on the channel.",
+          "ai": "small spacecraft floating in black space with the Moon far away, stars",
+          "scene": "moon",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#ECEFF1",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
