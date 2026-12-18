@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-18-h-tevez-cartel",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El City le hizo un cartel a Tevez para humillar al United",
+  "hook": "WELCOME TO MANCHESTER",
+  "thumbnail_text": "WELCOME TO MANCHESTER",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Tevez es más ídolo de Boca, del United o del City?",
+  "description": "2009: Tevez deja el United por el City y aparece el cartel 'Welcome to Manchester'. Este 20/12 se despide en la Bombonera.",
+  "hashtags": [
+    "#tevez",
+    "#carlostevez",
+    "#boca",
+    "#bombonera",
+    "#manchestercity",
+    "#manchesterunited",
+    "#ferguson",
+    "#messi",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "carlos tevez",
+    "despedida de tevez",
+    "tevez bombonera",
+    "welcome to manchester",
+    "tevez manchester city",
+    "tevez manchester united",
+    "ferguson tevez",
+    "messi despedida tevez",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El City le hizo un cartel a Tevez para humillar al United",
+      "hook": "WELCOME TO MANCHESTER",
+      "description": "2009: Tevez deja el United por el City y aparece el cartel 'Welcome to Manchester'. Este 20/12 se despide en la Bombonera.",
+      "comment_q": "¿Tevez es más ídolo de Boca, del United o del City?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "El Manchester City le hizo un cartel gigante a Tevez... solo para burlarse del United.",
+          "ai": "Manchester city center street in 2009 with a giant sky blue billboard on a building, people looking up, cloudy day",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "EL CARTEL"
+        },
+        {
+          "text": "2009. Tevez venía de ganar la Champions con el United, pero no le renovaron. Y se fue al rival de la ciudad, el City.",
+          "ai": "big English football stadium with red seats at night, floodlights, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DA291C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.4,
+              "do": "wave",
+              "face": "sad"
+            },
+            {
+              "id": "ferguson",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#212121",
+              "x": 0.75,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "time": "night",
+          "pop": "SE FUE AL RIVAL"
+        },
+        {
+          "text": "El City lo presentó con un cartel celeste enorme en el centro de Manchester. Decía: bienvenido a Manchester. Como diciendo que el United no era de Manchester.",
+          "ai": "Manchester city center street in 2009 with a giant sky blue billboard on a building, people looking up, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop_color": "#6CABDD",
+          "meter": 100,
+          "pop": "'WELCOME TO MANCHESTER'"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Manchester city center street in 2009 with a giant sky blue billboard on a building, people looking up, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ferguson, furioso, dijo que era algo muy pobre. Y los hinchas del United le respondieron con parodias.",
+          "ai": "big English football stadium with red seats at night, floodlights, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ferguson",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#212121",
+              "x": 0.4,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "time": "night",
+          "pop": "FERGUSON, FURIOSO"
+        },
+        {
+          "text": "Y la idea se copió: años después aparecieron Welcome to Vanchester por Van Gaal, y Welcome to Zlatan por Ibrahimovic.",
+          "ai": "Manchester city center street in 2009 with a giant sky blue billboard on a building, people looking up, cloudy day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "smug"
+            }
+          ],
+          "pop": "LO COPIARON"
+        },
+        {
+          "text": "Y este veinte de diciembre Tevez se despide en la Bombonera, con Messi entre los invitados. ¿Es más ídolo de Boca, del United o del City? Comentalo.",
+          "ai": "steep packed football stadium in Buenos Aires at night, blue and yellow crowd, confetti, floodlights",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#0B3D91",
+              "kit": {
+                "stripe": "#FFD100",
+                "shorts": "#0B3D91",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "wave",
+              "face": "happy"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "time": "night",
+          "fx": [
+            "flash"
+          ],
+          "pop": "DESPEDIDA EN LA BOMBONERA"
+        },
+        {
+          "text": "¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
+          "ai": "steep packed football stadium in Buenos Aires at night, blue and yellow crowd, confetti, floodlights",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "tevez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "32"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

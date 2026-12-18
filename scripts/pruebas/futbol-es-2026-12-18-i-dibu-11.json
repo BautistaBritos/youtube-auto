@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-18-i-dibu-11",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El Dibu atajó 11 tiros en la final del Mundial... y perdió",
+  "hook": "11 ATAJADAS",
+  "thumbnail_text": "11 ATAJADAS",
+  "music": "volatile-reaction",
+  "comment_q": "¿Fue la mejor actuación de un arquero en una final?",
+  "description": "Final 2026: récord de atajadas en una final, con un dedo fracturado. Y en el minuto 106, el gol de Ferran Torres.",
+  "hashtags": [
+    "#dibu",
+    "#dibumartinez",
+    "#argentina",
+    "#seleccionargentina",
+    "#mundial2026",
+    "#espana",
+    "#ferrantorres",
+    "#arquero",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "dibu martinez",
+    "dibu 11 atajadas",
+    "final mundial 2026",
+    "argentina españa final",
+    "ferran torres gol final",
+    "record atajadas final",
+    "dibu dedo fracturado",
+    "mundial 2026",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El Dibu atajó 11 tiros en la final del Mundial... y perdió",
+      "hook": "11 ATAJADAS",
+      "description": "Final 2026: récord de atajadas en una final, con un dedo fracturado. Y en el minuto 106, el gol de Ferran Torres.",
+      "comment_q": "¿Fue la mejor actuación de un arquero en una final?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "El Dibu Martínez atajó once tiros en la final del Mundial. Récord absoluto. Y perdió.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "11 ATAJADAS... Y PERDIÓ"
+        },
+        {
+          "text": "Final 2026, España contra Argentina. España atacaba y atacaba, y el Dibu sacaba todo. Y jugaba con un dedo fracturado.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "angry"
+            },
+            {
+              "id": "esp9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "9"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "CON UN DEDO FRACTURADO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Antes no había nada parecido: el récord en una final era de ocho atajadas, de Taffarel en 1994.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "RÉCORD: 11"
+        },
+        {
+          "text": "Pero en el alargue, en el minuto ciento seis, Ferran Torres hizo el uno a cero. España campeón. ¿Fue la mejor actuación de un arquero en una final? Comentalo.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.35,
+              "do": "sit",
+              "face": "sad"
+            },
+            {
+              "id": "esp7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "clock": "106:00",
+          "fx": [
+            "flash"
+          ],
+          "pop": "MINUTO 106"
+        },
+        {
+          "text": "¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

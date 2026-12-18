@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-18-i-dibu-11",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "He Made 11 Saves in a World Cup Final... and Still Lost",
+  "hook": "11 SAVES",
+  "thumbnail_text": "11 SAVES",
+  "music": "volatile-reaction",
+  "comment_q": "Best goalkeeping display ever in a final?",
+  "description": "2026 final: a record number of saves in a final, with a broken finger. Then Ferran Torres in the 106th minute.",
+  "hashtags": [
+    "#emimartinez",
+    "#argentina",
+    "#worldcup2026",
+    "#spain",
+    "#ferrantorres",
+    "#goalkeeper",
+    "#worldcupfinal",
+    "#saves",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "emi martinez",
+    "emiliano martinez 11 saves",
+    "world cup final 2026",
+    "spain argentina final",
+    "ferran torres goal",
+    "most saves world cup final",
+    "martinez broken finger",
+    "world cup 2026",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Made 11 Saves in a World Cup Final... and Still Lost",
+      "hook": "11 SAVES",
+      "description": "2026 final: a record number of saves in a final, with a broken finger. Then Ferran Torres in the 106th minute.",
+      "comment_q": "Best goalkeeping display ever in a final?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Emi Martínez made eleven saves in the World Cup final. An all-time record. And he lost.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "11 SAVES... AND LOST"
+        },
+        {
+          "text": "2026 final, Spain against Argentina. Spain attacked again and again, and Martínez stopped everything. With a fractured finger.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "angry"
+            },
+            {
+              "id": "esp9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "9"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "WITH A BROKEN FINGER"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Nothing came close before: the record in a final was eight saves, by Taffarel in 1994.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "RECORD: 11"
+        },
+        {
+          "text": "But in extra time, in the hundred and sixth minute, Ferran Torres made it one nil. Spain champions. Was it the best goalkeeping display in a final? Tell me in the comments.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.35,
+              "do": "sit",
+              "face": "sad"
+            },
+            {
+              "id": "esp7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "clock": "106:00",
+          "fx": [
+            "flash"
+          ],
+          "pop": "106TH MINUTE"
+        },
+        {
+          "text": "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dibu",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#2E7D32",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": "23"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
