@@ -4,6 +4,7 @@ Sirve para responder pedidos del público (p. ej. «hacé un video de X») con S
 """
 import datetime as dt
 import json
+import os
 
 from .config import ROOT, all_channels
 from .upload import client, credentials_for
@@ -27,6 +28,9 @@ def main():
         try:
             yt = client(cred)
             cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+            if os.environ.get("YT_API_KEY"):  # leer comentarios públicos no necesita permisos extra, sólo una clave
+                from googleapiclient.discovery import build
+                yt = build("youtube", "v3", developerKey=os.environ["YT_API_KEY"], cache_discovery=False)
             r = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=cid, maxResults=100,
                                          order="time", textFormat="plainText").execute()
             n = 0
