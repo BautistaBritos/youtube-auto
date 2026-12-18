@@ -1,0 +1,497 @@
+{
+  "id": "2026-12-19-vikingos-v2",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías como Vikingo? (lo que la serie no te mostró)",
+  "hook": "¿SOBREVIVIRÍAS COMO VIKINGO?",
+  "thumbnail_text": "¿SOBREVIVÍAS?",
+  "music": "volatile-reaction",
+  "voice_rate": "+2%",
+  "stick_thumb": {
+    "scene": "plains",
+    "text": [
+      "¿VIKINGO?",
+      "SIN CUERNOS"
+    ],
+    "actors": [
+      {
+        "id": "vikingo",
+        "type": "stickman",
+        "outfit": "tunic",
+        "band": "none",
+        "cloth": "#5D4037",
+        "x": 0.95,
+        "do": "roar",
+        "face": "angry",
+        "facing": "left",
+        "prop": "spear"
+      },
+      {
+        "id": "palito",
+        "type": "stickman",
+        "outfit": "tunic",
+        "cloth": "#8D6E4E",
+        "x": 0.6,
+        "do": "scared",
+        "face": "shock"
+      }
+    ]
+  },
+  "description": "Palito despierta en Noruega en el año 900: la casa larga, el baño de los sábados, los cascos sin cuernos, el drakkar, el saqueo de Lindisfarne, los berserkers, el grafiti vikingo en Santa Sofía y la llegada a América 500 años antes que Colón. Con los mitos de la serie Vikings aclarados.\n\n¿Qué hubieras sido: granjero, comerciante, explorador o berserker? Comentalo.",
+  "hashtags": [
+    "#stickman",
+    "#vikingos",
+    "#vikings",
+    "#ragnar",
+    "#historia",
+    "#mitos",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#berserker",
+    "#edadmedia",
+    "#nordicos",
+    "#sobrevivir",
+    "#animacion",
+    "#shorts"
+  ],
+  "tags": [
+    "stickman",
+    "vikingos",
+    "sobrevivirías como vikingo",
+    "vida de los vikingos",
+    "serie vikings",
+    "ragnar lothbrok",
+    "cascos con cuernos",
+    "mitos vikingos",
+    "drakkar",
+    "berserker",
+    "lindisfarne",
+    "leif erikson",
+    "vikingos en america",
+    "guardia varega",
+    "espadas ulfberht",
+    "althing",
+    "historia vikinga",
+    "edad media",
+    "curiosidades",
+    "datos curiosos",
+    "stickman vs la historia",
+    "animación",
+    "máquina del tiempo",
+    "historia nórdica",
+    "valhalla",
+    "ragnarok",
+    "ivar el deshuesado",
+    "odin y thor"
+  ],
+  "shorts": [
+    {
+      "title": "Los vikingos nunca usaron cascos con cuernos",
+      "hook": "LOS CUERNOS SON MENTIRA",
+      "description": "El único casco vikingo completo no tiene cuernos. Los inventó una ópera en 1876.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Los vikingos nunca usaron cascos con cuernos. Y te lo puedo probar.",
+          "ai": "misty battlefield with wooden round shields and spears on the ground, dark clouds",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "SIN CUERNOS"
+        },
+        {
+          "text": "El único casco vikingo casi completo que se encontró, en Noruega en 1943, es redondo y liso. Sin un solo cuerno.",
+          "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "hold",
+              "face": "normal",
+              "prop": "rock"
+            }
+          ],
+          "pop": "EL CASCO REAL"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Los cuernos los inventó un diseñador de vestuario en 1876, para una ópera de Wagner en Alemania. Y quedaron para siempre.",
+          "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "shock"
+            }
+          ],
+          "pop": "UNA ÓPERA, 1876"
+        },
+        {
+          "text": "Pensalo: unos cuernos en el casco serían un manijazo perfecto para que tu enemigo te agarre la cabeza.",
+          "ai": "misty battlefield with wooden round shields and spears on the ground, dark clouds",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.35,
+              "do": "scared",
+              "face": "shock"
+            },
+            {
+              "id": "vikingo",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.68,
+              "do": "point",
+              "face": "smug",
+              "facing": "left",
+              "prop": "spear"
+            }
+          ],
+          "pop": "PÉSIMA IDEA"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "misty battlefield with wooden round shields and spears on the ground, dark clouds",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "Los vikingos llegaron a América 500 años antes que Colón",
+      "hook": "ANTES QUE COLÓN",
+      "description": "Leif Erikson, Groenlandia y unas casas en Terranova fechadas en el año 1021.",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "Los vikingos llegaron a América quinientos años antes que Colón.",
+          "ai": "Greenland coast with icebergs and a small Viking turf house on the shore, cold blue light",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "pop": "GROENLANDIA"
+        },
+        {
+          "text": "Quinientos años antes que Colón. En los años sesenta encontraron sus casas en Canadá, en Terranova.",
+          "ai": "wild green coast of Newfoundland with grassy hills and a few turf huts by the sea, year 1000",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "500 AÑOS ANTES QUE COLÓN"
+        },
+        {
+          "text": "Y en 2021, estudiando la madera cortada ahí, pudieron fecharla con precisión: el año 1021.",
+          "ai": "wild green coast of Newfoundland with grassy hills and a few turf huts by the sea, year 1000",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "happy"
+            }
+          ],
+          "pop": "AÑO 1021"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "wild green coast of Newfoundland with grassy hills and a few turf huts by the sea, year 1000",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Llegaron a Constantinopla, la ciudad más rica del mundo. Y el emperador los contrató como guardaespaldas: la Guardia Varega.",
+          "ai": "inside the huge Hagia Sophia church in Constantinople with golden mosaics and marble columns, light beams",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "flex",
+              "face": "happy"
+            }
+          ],
+          "pop": "LA GUARDIA VAREGA"
+        },
+        {
+          "text": "Y en la gran iglesia de Santa Sofía, alguien grabó en runas en una baranda: Halfdan estuvo aquí. Un grafiti vikingo de mil años.",
+          "ai": "inside the huge Hagia Sophia church in Constantinople with golden mosaics and marble columns, light beams",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "icon": "idea"
+            }
+          ],
+          "pop": "'HALFDAN ESTUVO AQUÍ'"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "inside the huge Hagia Sophia church in Constantinople with golden mosaics and marble columns, light beams",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "Los vikingos se bañaban más que los ingleses",
+      "hook": "SE BAÑABAN LOS SÁBADOS",
+      "description": "Peines, pinzas, tinte rubio y un cronista inglés furioso. Los vikingos no eran sucios.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Los vikingos se bañaban más que los ingleses. Y a los ingleses les daba bronca.",
+          "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "icon": "?"
+            }
+          ],
+          "pop": "¿SUCIOS?"
+        },
+        {
+          "text": "En las excavaciones aparecen peines por todos lados, pinzas y hasta cucharitas para limpiarse las orejas.",
+          "ai": "Viking trading town with wooden houses and a busy harbor market with furs and silver, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "hold",
+              "face": "happy",
+              "prop": "stick"
+            }
+          ],
+          "pop": "PEINES Y PINZAS"
+        },
+        {
+          "text": "¡Suscribite para más videos y no te pierdas nada de este canal!",
+          "ai": "Viking trading town with wooden houses and a busy harbor market with furs and silver, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Un cronista inglés, Juan de Wallingford, se quejaba de que los daneses se bañaban todos los sábados y se peinaban para conquistar a las inglesas.",
+          "ai": "Viking trading town with wooden houses and a busy harbor market with furs and silver, daytime",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "¡SE BAÑABAN LOS SÁBADOS!"
+        },
+        {
+          "text": "Por eso, en los idiomas escandinavos, el sábado se llama 'día de lavarse': lördag, en sueco.",
+          "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "point",
+              "face": "happy",
+              "icon": "idea"
+            }
+          ],
+          "pop": "SÁBADO = LAVARSE"
+        },
+        {
+          "text": "Y algunos hombres se teñían el pelo y la barba de rubio con un jabón muy fuerte. Que de paso mataba los piojos.",
+          "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "RUBIOS TEÑIDOS"
+        },
+        {
+          "text": "¿Vos sobrevivías? ¡Dale like, compartilo y suscribite! El video completo está en el canal.",
+          "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

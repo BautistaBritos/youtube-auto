@@ -40,18 +40,25 @@ def main(argv):
     dest = ROOT / "tiktok"
     dest.mkdir(exist_ok=True)
     ya = enviados()
+    # TIKTOK_SOLO="canal/guion/n ...": rehace sólo esos (aunque ya se hayan mandado) y no manda borradores
+    solo = set(os.environ.get("TIKTOK_SOLO", "").split())
+    if solo:
+        ya = set()
     total = 0
     for ch in CANALES:
         if not tiktok.load_state(ch):
             print(f"–  {ch}: sin cuenta de TikTok conectada")
             continue
         n = 0
+        if solo:
+            maximo = 99
         for f in sorted((ROOT / "scripts" / "done" / ch).glob("*.json"), reverse=True):
             if n >= maximo:
                 break
             data = json.loads(f.read_text(encoding="utf-8"))
             k = len(data.get("shorts", []))
-            faltan = [j for j in range(k) if f"{ch}/{f.stem}/{j + 1}" not in ya]
+            faltan = [j for j in range(k) if f"{ch}/{f.stem}/{j + 1}" not in ya
+                      and (not solo or f"{ch}/{f.stem}/{j + 1}" in solo)]
             if not faltan:
                 continue
             tt, caps = variante(data)
@@ -66,6 +73,14 @@ def main(argv):
                     break
                 mp4 = ROOT / "out" / ch / tt["id"] / f"short_{j + 1}.mp4"
                 if not mp4.exists():
+                    continue
+                if solo:  # sólo el archivo, para subir a mano
+                    shutil.copy(mp4, dest / f"{ch}-{f.stem}-{j + 1}.mp4")
+                    with (dest / f"{ch}-textos-para-tiktok.txt").open("a", encoding="utf-8") as fh:
+                        fh.write(f"=== {f.stem} (short {j + 1}) ===\n{caps[j]}\n\n")
+                    print(f"✓  {ch}/{f.stem} short {j + 1}: rehecho")
+                    n += 1
+                    total += 1
                     continue
                 try:
                     pid = tiktok.publish(ch, mp4, caps[j])

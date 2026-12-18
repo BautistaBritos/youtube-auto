@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-18-d-messi-mvp-v2",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi tiene 39 años y volvió a ser el mejor de la liga",
+  "hook": "39 AÑOS Y MVP",
+  "description": "Tercer MVP seguido de la MLS con el Inter Miami: 26 goles y 17 asistencias.",
+  "hashtags": [
+    "#messi",
+    "#intermiami",
+    "#mls",
+    "#mvp",
+    "#leomessi",
+    "#argentina",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#goat",
+    "#record",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi mvp",
+    "messi mvp mls 2026",
+    "messi inter miami",
+    "messi 39 años",
+    "messi tercer mvp",
+    "goles de messi 2026",
+    "messi mls",
+    "messi goat",
+    "noticias de messi",
+    "messi record",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "intermiami",
+    "mls",
+    "mvp",
+    "leomessi",
+    "argentina",
+    "futbol",
+    "curiosidades",
+    "datoscuriosos",
+    "goat",
+    "record",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "Messi tiene 39 años y volvió a ser el mejor de la liga",
+      "hook": "39 AÑOS Y MVP",
+      "description": "Tercer MVP seguido de la MLS con el Inter Miami: 26 goles y 17 asistencias.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi tiene treinta y nueve años y lo acaban de elegir el mejor jugador de la liga. Otra vez.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "MVP OTRA VEZ"
+        },
+        {
+          "text": "Es el tercer año seguido que gana el premio al mejor jugador de la MLS con el Inter Miami.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "3 SEGUIDOS"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En la temporada regular hizo veintiséis goles y dio diecisiete asistencias.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball",
+              "to": 0.7
+            }
+          ],
+          "pop": "26 GOLES, 17 ASIST."
+        },
+        {
+          "text": "El Inter Miami quedó afuera en los playoffs. Pero a casi cuarenta años, el mejor de la liga sigue siendo él.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "A CASI 40"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

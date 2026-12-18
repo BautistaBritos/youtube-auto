@@ -9,6 +9,10 @@ on:
         description: "Máximo de borradores por cuenta"
         required: false
         default: "4"
+      solo:
+        description: "Rehacer sólo estos (canal/guion/n separados por espacio); no manda borradores"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -56,6 +60,7 @@ jobs:
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_MODE: inbox
           TIKTOK_MAX: ${{ inputs.maximo || '4' }}
+          TIKTOK_SOLO: ${{ inputs.solo }}
         run: |
           set -o pipefail
           python -m yt.tiktok_auto 2>&1 | tee -a $GITHUB_STEP_SUMMARY

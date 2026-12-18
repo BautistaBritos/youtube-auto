@@ -1,0 +1,326 @@
+{
+  "id": "2026-12-19-b-messi-primer-gol-v2",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El primer gol de Messi en el Barça se lo anularon",
+  "hook": "SE LO ANULARON",
+  "description": "Albacete 2005: Ronaldinho le dio el mismo pase dos veces. La primera fue offside, la segunda hizo historia.",
+  "hashtags": [
+    "#messi",
+    "#ronaldinho",
+    "#barcelona",
+    "#barça",
+    "#primergol",
+    "#futbol",
+    "#historiadelfutbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#leomessi",
+    "#argentina",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "primer gol de messi",
+    "messi albacete",
+    "messi ronaldinho",
+    "messi 2005",
+    "gol anulado messi",
+    "messi 17 años",
+    "messi barcelona",
+    "curiosidades de messi",
+    "historia de messi",
+    "ronaldinho messi a caballito",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "ronaldinho",
+    "barcelona",
+    "barça",
+    "primergol",
+    "futbol",
+    "historiadelfutbol",
+    "curiosidades",
+    "datoscuriosos",
+    "leomessi",
+    "argentina",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "El primer gol de Messi en el Barça se lo anularon",
+      "hook": "SE LO ANULARON",
+      "description": "Albacete 2005: Ronaldinho le dio el mismo pase dos veces. La primera fue offside, la segunda hizo historia.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "El primer gol de Messi en el Barcelona se lo anularon.",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¡ANULADO!"
+        },
+        {
+          "text": "Mayo de 2005, contra el Albacete. Messi tenía diecisiete años y entró en el final del partido.",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "to": 0.6
+            }
+          ],
+          "clock": "88:00",
+          "pop": "17 AÑOS"
+        },
+        {
+          "text": "Ronaldinho le tiró un pase por arriba, Messi la picó por encima del arquero... y el juez de línea levantó la bandera. Offside.",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "happy"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "OFFSIDE"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Un minuto después, Ronaldinho le volvió a hacer el mismo pase. Y Messi la volvió a picar igual.",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "smug"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.7,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball",
+              "facing": "left"
+            }
+          ],
+          "pop": "EL MISMO PASE"
+        },
+        {
+          "text": "Esta vez valió. Y Ronaldinho lo festejó cargándolo en la espalda.",
+          "ai": "big Barcelona football stadium at night in 2005, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.6,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡GOOOL!"
+        },
+        {
+          "text": "Fue el primero de más de seiscientos goles con el Barcelona.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "meter": 100,
+          "pop": "+600 GOLES"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

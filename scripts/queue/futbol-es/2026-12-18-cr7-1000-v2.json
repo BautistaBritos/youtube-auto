@@ -1,0 +1,279 @@
+{
+  "id": "2026-12-18-cr7-1000-v2",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Cristiano a 9 goles de los 1000: la historia que nadie cuenta",
+  "hook": "A 9 GOLES DE LOS 1000",
+  "thumbnail_text": "¡FALTAN 9!",
+  "music": "volatile-reaction",
+  "voice_rate": "+4%",
+  "stick_thumb": {
+    "scene": "stadium",
+    "text": [
+      "991",
+      "FALTAN 9"
+    ],
+    "actors": [
+      {
+        "id": "cr7",
+        "type": "stickman",
+        "outfit": "jersey",
+        "band": "none",
+        "cloth": "#FFD200",
+        "kit": {
+          "shorts": "#1C3F94",
+          "numcol": "#1C3F94",
+          "num": "7"
+        },
+        "x": 0.75,
+        "do": "flex",
+        "face": "smug"
+      }
+    ]
+  },
+  "description": "Cristiano Ronaldo llegó a 991 goles oficiales y está a 9 de algo que nadie logró. El chico llorón de Madeira, el corazón operado a los 15, el amistoso que lo llevó al United, los 450 goles en el Madrid, la chilena que aplaudió la Juve, la Euro dirigiendo desde afuera y la polémica de Pelé y Romário.\n\n¿Llega a los mil? Comentalo.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#1000goles",
+    "#futbol",
+    "#alnassr",
+    "#realmadrid",
+    "#manchesterunited",
+    "#portugal",
+    "#messi",
+    "#historiadelfutbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#futboloculto"
+  ],
+  "tags": [
+    "cristiano ronaldo",
+    "cristiano 1000 goles",
+    "cuantos goles tiene cristiano",
+    "cristiano 991 goles",
+    "cr7",
+    "cristiano al nassr",
+    "historia de cristiano ronaldo",
+    "cristiano real madrid",
+    "cristiano manchester united",
+    "cristiano juventus",
+    "chilena de cristiano",
+    "cristiano euro 2016",
+    "cristiano ali daei",
+    "cristiano mundial 2026",
+    "pele 1000 goles",
+    "romario 1000 goles",
+    "cristiano vs messi",
+    "maximo goleador de la historia",
+    "curiosidades de cristiano",
+    "futbol oculto"
+  ],
+  "shorts": [
+    {
+      "title": "Cristiano está a 9 goles de algo que nadie logró",
+      "hook": "A 9 GOLES DE LA HISTORIA",
+      "description": "991 goles oficiales. Pelé y Romário dicen que llegaron a mil, pero contando amistosos. La cuenta real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo tiene novecientos noventa y un goles oficiales. Le faltan nueve para algo que ningún jugador logró jamás: mil.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "991 GOLES"
+        },
+        {
+          "text": "Y en diciembre de 2026, con un doblete contra el Al Fayha, llegó a novecientos noventa y uno. Tiene casi cuarenta y dos años.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "991"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Pelé decía que había hecho más de mil doscientos goles. Y Romário festejó su gol mil en 2007.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "bra11",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "PELÉ Y ROMÁRIO"
+        },
+        {
+          "text": "Pero en esas cuentas entran amistosos, partidos de exhibición y hasta goles en juveniles. Contando solo partidos oficiales, nadie llegó a mil.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "SOLO OFICIALES"
+        },
+        {
+          "text": "Así que si Cristiano llega, va a ser el primero en hacer mil goles oficiales. Y le faltan nueve.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "FALTAN 9"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

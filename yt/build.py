@@ -101,6 +101,9 @@ def process(path: Path, do_upload: bool) -> bool:
         return False
     data = json.loads(path.read_text(encoding="utf-8"))
     ch = load_channel(data["channel"])
+    alt = ch.get("voices_alt")  # voces que se alternan por video (p. ej. Jorge y Paloma)
+    if alt and not data.get("voice"):
+        ch = {**ch, "voice": alt[sum(map(ord, data["id"])) % len(alt)]}
     for k in ("voice", "voice_pitch", "voice_rate_short", "music_volume"):  # el guion puede probar otra voz o volumen
         if data.get(k):
             ch = {**ch, k: data[k]}

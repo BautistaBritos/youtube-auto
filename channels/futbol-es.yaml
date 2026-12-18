@@ -5,9 +5,9 @@ tiktok: true   # publica los Shorts también en la cuenta de TikTok conectada
 ai_bg: true   # fondos ilustrados con IA (Cloudflare) por escena
 language: es
 niche: futbol
-voice: es-US-AlonsoNeural
-voice_rate: "+12%"
-voice_rate_short: "+22%"
+voice: es-MX-JorgeNeural
+voice_rate: "+14%"
+voice_rate_short: "+30%"
 voice_pitch: "+0Hz"
 meter_label: "POLÉMICA"
 tiktok_hashtags: "#futbol #messi #mundial #curiosidades #historia #polemica #animacion #parati"
