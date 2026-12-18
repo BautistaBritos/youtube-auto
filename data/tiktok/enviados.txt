@@ -51,3 +51,8 @@ misterios-es/2026-12-19-a-chernobyl/3
 stickman-es/2026-12-19-vikingos/1
 stickman-es/2026-12-19-vikingos/2
 stickman-es/2026-12-19-vikingos/3
+futbol-es/2026-12-19-g-elijah-just/1
+misterios-es/2026-12-19-f-troya-dinamita/1
+misterios-es/2026-12-19-e-papa-noel-huesos/1
+stickman-es/2026-12-19-vikingos-v2/1
+stickman-es/2026-12-19-vikingos-v2/2
