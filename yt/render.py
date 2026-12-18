@@ -198,7 +198,7 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
             _shot(kind, path, d, size, sp, grade, rnd.choice(MOVES))
             tb = acc + j * base
             if path and Path(path).name.startswith("card_") and all(abs(tb - h[0]) > 2.5 for h in hits if h[1] == "boom"):
-                hits.append((tb, "boom", 0.4))  # placa de dato: golpe grave al aparecer (no más de uno cada 2,5 s)
+                hits.append((tb, "boom", 0.3))  # placa de dato: golpe grave al aparecer (no más de uno cada 2,5 s)
             shots.append(sp)
             durs.append(d)
             if j > 0:
