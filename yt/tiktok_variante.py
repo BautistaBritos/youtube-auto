@@ -58,7 +58,9 @@ def variante(data):
         tags = [h for h in data.get("hashtags", []) if h.lower() not in ("#shorts",)][:6]
         tags += ["#fyp", "#parati"] if lang == "es" else ["#fyp", "#foryou"]
         more = "Video completo en YouTube (suscribite):" if lang == "es" else "Full video on YouTube (subscribe):"
-        captions.append(f"{sh['title']}\n{more} {handle}\n{' '.join(tags)}")
+        q = sh.get("comment_q") or data.get("comment_q")
+        follow = "👉 Seguinos para más historias así" if lang == "es" else "👉 Follow for more stories like this"
+        captions.append("\n".join(x for x in (sh["title"], f"💬 {q}" if q else "", follow, f"{more} {handle}", " ".join(tags)) if x))
     return out, captions
 
 
