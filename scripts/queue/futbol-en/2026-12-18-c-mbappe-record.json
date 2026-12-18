@@ -1,0 +1,247 @@
+{
+  "id": "2026-12-18-c-mbappe-record",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Mbappé Just Stole a Record From Messi and Ronaldo",
+  "hook": "STOLE THE RECORD",
+  "description": "78 Champions League goals before turning 28: more than Messi and Ronaldo at that age.",
+  "hashtags": [
+    "#mbappe",
+    "#realmadrid",
+    "#championsleague",
+    "#messi",
+    "#ronaldo",
+    "#record",
+    "#football",
+    "#soccer",
+    "#arsenal",
+    "#facts",
+    "#ucl",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe champions league record",
+    "mbappe beats messi record",
+    "mbappe 78 ucl goals",
+    "mbappe arsenal brace",
+    "mbappe 28th birthday",
+    "mbappe vs ronaldo",
+    "mbappe ucl goals",
+    "real madrid arsenal",
+    "messi record",
+    "mbappe real madrid",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "mbappe",
+    "realmadrid",
+    "championsleague",
+    "messi",
+    "ronaldo",
+    "record",
+    "football",
+    "soccer",
+    "arsenal",
+    "facts",
+    "ucl",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Mbappé Just Stole a Record From Messi and Ronaldo",
+      "hook": "STOLE THE RECORD",
+      "description": "78 Champions League goals before turning 28: more than Messi and Ronaldo at that age.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Mbappé just stole a record from Messi and Ronaldo.",
+          "ai": "huge football stadium at night with a giant starball banner on the pitch, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "STOLE THE RECORD"
+        },
+        {
+          "text": "With a brace against Arsenal, he reached seventy-eight Champions League goals... and he isn't twenty-eight yet.",
+          "ai": "huge football stadium at night with a giant starball banner on the pitch, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy"
+            },
+            {
+              "id": "ars",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#EF0107",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "78 GOALS"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "huge football stadium at night with a giant starball banner on the pitch, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Before turning twenty-eight, Messi had seventy-seven. Ronaldo, far fewer.",
+          "ai": "huge football stadium at night with a giant starball banner on the pitch, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "shrug",
+              "face": "sad"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "MESSI: 77"
+        },
+        {
+          "text": "And he did it days before his birthday, December twentieth. Now the question is different: can he pass Ronaldo's hundred and forty?",
+          "ai": "birthday cake with candles on a table in a dark room, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "happy"
+            }
+          ],
+          "meter": 100,
+          "pop": "CR7'S 140?"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "birthday cake with candles on a table in a dark room, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

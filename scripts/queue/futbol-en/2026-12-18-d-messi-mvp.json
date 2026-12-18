@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-18-d-messi-mvp",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi Is 39 and Still the League's Best Player",
+  "hook": "39 AND MVP",
+  "description": "Third straight MLS MVP with Inter Miami: 26 goals and 17 assists.",
+  "hashtags": [
+    "#messi",
+    "#intermiami",
+    "#mls",
+    "#mvp",
+    "#leomessi",
+    "#argentina",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#goat",
+    "#record",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi mvp",
+    "messi mls mvp 2026",
+    "messi inter miami",
+    "messi age 39",
+    "messi third mvp",
+    "messi goals 2026",
+    "messi mls",
+    "messi goat",
+    "messi news",
+    "messi record",
+    "football facts",
+    "football stories",
+    "football controversies",
+    "football uncovered",
+    "soccer facts",
+    "messi",
+    "intermiami",
+    "mls",
+    "mvp",
+    "leomessi",
+    "argentina",
+    "football",
+    "soccer",
+    "facts",
+    "goat",
+    "record",
+    "footballuncovered"
+  ],
+  "shorts": [
+    {
+      "title": "Messi Is 39 and Still the League's Best Player",
+      "hook": "39 AND MVP",
+      "description": "Third straight MLS MVP with Inter Miami: 26 goals and 17 assists.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi is thirty-nine and he was just named the league's best player. Again.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "MVP AGAIN"
+        },
+        {
+          "text": "It's the third straight year he's won MLS MVP with Inter Miami.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "3 IN A ROW"
+        },
+        {
+          "text": "Subscribe for more football secrets!",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "In the regular season he scored twenty-six goals and gave seventeen assists.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball",
+              "to": 0.7
+            }
+          ],
+          "pop": "26 GOALS, 17 ASSISTS"
+        },
+        {
+          "text": "Inter Miami went out in the playoffs. But at almost forty, the league's best is still him.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#F7B5CD",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "AT ALMOST 40"
+        },
+        {
+          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "ai": "football stadium in Miami at night with pink lights, palm trees outside, crowd in pink and black",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

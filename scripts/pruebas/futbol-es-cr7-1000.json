@@ -1,0 +1,1774 @@
+{
+  "id": "2026-12-18-cr7-1000",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Cristiano a 9 goles de los 1000: la historia que nadie cuenta",
+  "hook": "A 9 GOLES DE LOS 1000",
+  "thumbnail_text": "¡FALTAN 9!",
+  "music": "volatile-reaction",
+  "voice_rate": "+4%",
+  "stick_thumb": {
+    "scene": "stadium",
+    "text": [
+      "991",
+      "FALTAN 9"
+    ],
+    "actors": [
+      {
+        "id": "cr7",
+        "type": "stickman",
+        "outfit": "jersey",
+        "band": "none",
+        "cloth": "#FFD200",
+        "kit": {
+          "shorts": "#1C3F94",
+          "numcol": "#1C3F94",
+          "num": "7"
+        },
+        "x": 0.75,
+        "do": "flex",
+        "face": "smug"
+      }
+    ]
+  },
+  "description": "Cristiano Ronaldo llegó a 991 goles oficiales y está a 9 de algo que nadie logró. El chico llorón de Madeira, el corazón operado a los 15, el amistoso que lo llevó al United, los 450 goles en el Madrid, la chilena que aplaudió la Juve, la Euro dirigiendo desde afuera y la polémica de Pelé y Romário.\n\n¿Llega a los mil? Comentalo.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#1000goles",
+    "#futbol",
+    "#alnassr",
+    "#realmadrid",
+    "#manchesterunited",
+    "#portugal",
+    "#messi",
+    "#historiadelfutbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#futboloculto"
+  ],
+  "tags": [
+    "cristiano ronaldo",
+    "cristiano 1000 goles",
+    "cuantos goles tiene cristiano",
+    "cristiano 991 goles",
+    "cr7",
+    "cristiano al nassr",
+    "historia de cristiano ronaldo",
+    "cristiano real madrid",
+    "cristiano manchester united",
+    "cristiano juventus",
+    "chilena de cristiano",
+    "cristiano euro 2016",
+    "cristiano ali daei",
+    "cristiano mundial 2026",
+    "pele 1000 goles",
+    "romario 1000 goles",
+    "cristiano vs messi",
+    "maximo goleador de la historia",
+    "curiosidades de cristiano",
+    "futbol oculto"
+  ],
+  "segments": [
+    {
+      "text": "Cristiano Ronaldo tiene novecientos noventa y un goles oficiales. Le faltan nueve para algo que ningún jugador logró jamás: mil.",
+      "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+      "scene": "stadium",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFD200",
+          "kit": {
+            "shorts": "#1C3F94",
+            "numcol": "#1C3F94",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "991 GOLES"
+    },
+    {
+      "text": "Pero el camino hasta acá tiene cosas que casi nadie cuenta: un corazón que casi lo deja afuera, un amistoso que le cambió la vida y un gol de chilena que aplaudió el estadio rival.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "point",
+          "face": "happy"
+        }
+      ],
+      "pop": "LO QUE NADIE CUENTA"
+    },
+    {
+      "text": "Y quedate hasta el final, porque hay una polémica enorme: hay gente que dice que los mil goles ya los hicieron otros antes.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "¿YA LO HICIERON?"
+    },
+    {
+      "text": "Nació en 1985 en Madeira, una isla portuguesa en medio del océano Atlántico. Su familia era muy humilde.",
+      "ai": "small village on Madeira island with colorful houses on a green hill above the ocean, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E88E5",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy",
+          "size": 0.8
+        }
+      ],
+      "pop": "MADEIRA, 1985"
+    },
+    {
+      "text": "¿Y por qué se llama Ronaldo? Por Ronald Reagan, el actor que después fue presidente de Estados Unidos. Era el favorito de su papá.",
+      "ai": "small village on Madeira island with colorful houses on a green hill above the ocean, sunny day",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E88E5",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "shock",
+          "size": 0.8
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "POR RONALD REAGAN"
+    },
+    {
+      "text": "Jugaba en la calle todo el día. Era flaquito, rapidísimo, y cuando perdía o no le pasaban la pelota, lloraba. Lo apodaban llorón.",
+      "ai": "narrow street in a poor neighborhood of Funchal, Madeira, kids playing football, afternoon",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#1E88E5",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "sad",
+          "prop": "ball",
+          "size": 0.8
+        }
+      ],
+      "pop": "EL LLORÓN"
+    },
+    {
+      "text": "A los doce años se fue solo a Lisboa, a las inferiores del Sporting. Lejos de su familia, extrañaba tanto que llamaba llorando.",
+      "ai": "new football stadium in Lisbon in 2002, green seats, night, floodlights, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#00A651",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad",
+          "size": 0.85
+        }
+      ],
+      "pop": "SOLO, A LOS 12"
+    },
+    {
+      "text": "Y a los quince le encontraron un problema en el corazón: le latía demasiado rápido. Lo operaron con láser, y en pocos días volvió a entrenar.",
+      "ai": "new football stadium in Lisbon in 2002, green seats, night, floodlights, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#00A651",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "run",
+          "face": "happy",
+          "to": 0.7
+        }
+      ],
+      "meter": 80,
+      "pop": "EL CORAZÓN"
+    },
+    {
+      "text": "Octubre de 2002. Con diecisiete años, hace sus dos primeros goles oficiales, contra el Moreirense. Uno de ellos, gambeteando a medio equipo.",
+      "ai": "new football stadium in Lisbon in 2002, green seats, night, floodlights, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#00A651",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "28"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "GOLES 1 Y 2"
+    },
+    {
+      "text": "Agosto de 2003. El Sporting inaugura su estadio con un amistoso contra el Manchester United. Y Cristiano los destroza.",
+      "ai": "new football stadium in Lisbon in 2002, green seats, night, floodlights, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#00A651",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "28"
+          },
+          "x": 0.3,
+          "do": "run",
+          "face": "happy",
+          "to": 0.7
+        },
+        {
+          "id": "mun6",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "6"
+          },
+          "x": 0.6,
+          "do": "fall",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "LOS DESTROZÓ"
+    },
+    {
+      "text": "Los jugadores del United le insistieron a Ferguson para que lo comprara. Pagaron unos doce millones de libras, una fortuna por un chico de dieciocho.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ferguson",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#212121",
+          "x": 0.35,
+          "do": "point",
+          "face": "happy"
+        },
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.7,
+          "do": "hold",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "pop": "12 MILLONES"
+    },
+    {
+      "text": "Él pidió el veintiocho. Ferguson le dio el siete, el de Best, Cantona y Beckham. Así nació CR7.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "NACE CR7"
+    },
+    {
+      "text": "Al principio en Inglaterra se burlaban: decían que hacía demasiadas bicicletas y se tiraba mucho.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "pop": "SE BURLABAN"
+    },
+    {
+      "text": "Así que se metió al gimnasio. Ganó músculo, practicó tiros libres hasta de noche y se volvió una máquina.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "angry"
+        }
+      ],
+      "time": "night",
+      "pop": "UNA MÁQUINA"
+    },
+    {
+      "text": "En la temporada 2007-2008 hizo cuarenta y dos goles. Ganó la Premier, la Champions en Moscú bajo la lluvia, y su primer Balón de Oro.",
+      "ai": "big football stadium in Moscow in 2008 under heavy rain at night, floodlights, crowd",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 90,
+      "pop": "42 GOLES Y BALÓN DE ORO"
+    },
+    {
+      "text": "Y en 2009 el Real Madrid pagó por él ochenta millones de libras, el pase más caro del mundo en ese momento.",
+      "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "9"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "pop": "EL MÁS CARO DEL MUNDO"
+    },
+    {
+      "text": "En el Madrid pasó algo que no tiene sentido: hizo cuatrocientos cincuenta goles en cuatrocientos treinta y ocho partidos. Más de un gol por partido, durante nueve años.",
+      "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "450 GOLES EN 438"
+    },
+    {
+      "text": "Ganó cuatro Champions con el Madrid, y es el máximo goleador de la historia de la Champions, con ciento cuarenta goles.",
+      "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "140 EN CHAMPIONS"
+    },
+    {
+      "text": "¡Ey! Si te está gustando, suscribite a Fútbol Oculto y dale like: falta lo mejor, y la polémica de los mil.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.3,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Y en el Madrid apareció el rival de su vida: Messi, en el Barcelona. Durante nueve años, cada clásico era Cristiano contra Messi.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.35,
+          "do": "point",
+          "face": "angry"
+        },
+        {
+          "id": "messi",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.65,
+          "do": "point",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "meter": 100,
+      "pop": "CR7 VS MESSI"
+    },
+    {
+      "text": "Entre los dos se repartieron casi todos los Balones de Oro durante una década. Si uno metía tres goles, el otro contestaba con tres la semana siguiente.",
+      "ai": "dark trophy room with five golden balls on pedestals under spotlights",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.35,
+          "do": "hold",
+          "face": "smug",
+          "prop": "trophy"
+        },
+        {
+          "id": "messi",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.65,
+          "do": "hold",
+          "face": "smug",
+          "prop": "trophy",
+          "facing": "left"
+        }
+      ],
+      "pop": "UNA DÉCADA DE DUELO"
+    },
+    {
+      "text": "En 2012, en plena temporada, dijo en una conferencia que estaba triste. El mundo del fútbol no entendía nada: era el mejor pagado y el más famoso.",
+      "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "pop": "'ESTOY TRISTE'"
+    },
+    {
+      "text": "Y en 2013, en un amistoso de pretemporada, festejó por primera vez con un salto y un grito que hoy imita todo el planeta: el Siuuu.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop": "¡SIUUU!"
+    },
+    {
+      "text": "Y en 2018, en Turín, hizo un gol de chilena contra la Juventus. Y pasó algo rarísimo: los hinchas de la Juve, los rivales, lo aplaudieron de pie.",
+      "ai": "modern football stadium in Turin at night, black and white crowd, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop": "¡LA CHILENA!"
+    },
+    {
+      "text": "Ese mismo verano... se fue a jugar a la Juventus. El estadio que lo aplaudió terminó siendo su casa. Ahí hizo ciento un goles.",
+      "ai": "modern football stadium in Turin at night, black and white crowd, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "numcol": "#141414",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "pop": "101 EN LA JUVE"
+    },
+    {
+      "text": "Con Portugal le costó mucho más. Hasta que en 2016, en la final de la Euro contra Francia, en París, se lesionó a los veinticinco minutos y salió llorando.",
+      "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "meter": 40,
+      "pop": "SALIÓ LLORANDO"
+    },
+    {
+      "text": "Y lo que hizo después se volvió leyenda: se paró al lado del técnico, en el borde de la cancha, a gritar y dirigir como un entrenador más. Portugal ganó uno a cero.",
+      "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "santos",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#37474F",
+          "x": 0.3,
+          "do": "think",
+          "face": "normal"
+        },
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.65,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "DT POR UN RATO"
+    },
+    {
+      "text": "En 2021 superó el récord de goles con selecciones de Ali Daei. Y lo hizo con dos cabezazos contra Irlanda, en los últimos minutos, cuando Portugal perdía.",
+      "ai": "football stadium in Portugal at night, red and green crowd, rain, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "happy"
+        },
+        {
+          "id": "irl",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#169B62",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.8,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "clock": "90:00",
+      "pop": "2 CABEZAZOS AL FINAL"
+    },
+    {
+      "text": "En el Mundial 2018 le hizo tres goles a España. El último, de tiro libre en el minuto ochenta y ocho, para el tres a tres.",
+      "ai": "big football stadium in Moscow in 2008 under heavy rain at night, floodlights, crowd",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "clock": "88:00",
+      "fx": [
+        "flash"
+      ],
+      "pop": "HAT-TRICK A ESPAÑA"
+    },
+    {
+      "text": "Fue el primer jugador en marcar en cinco Eurocopas distintas. Y es el jugador con más partidos con su selección en la historia del fútbol masculino.",
+      "ai": "football stadium in Portugal at night, red and green crowd, rain, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "5 EUROCOPAS CON GOL"
+    },
+    {
+      "text": "Pero no todo fue bueno. En 2021 volvió al Manchester United, y un año después dio una entrevista criticando al club. A los pocos días, el contrato se terminó.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "angry"
+        }
+      ],
+      "time": "night",
+      "pop_color": "#FF3B30",
+      "pop": "LA ENTREVISTA"
+    },
+    {
+      "text": "Muchos pensaron que se retiraba. Tenía treinta y siete años y ningún gran club de Europa lo quería.",
+      "ai": "big English football stadium with red seats, rainy night, floodlights, crowd, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "time": "night",
+      "meter": 40,
+      "pop": "¿RETIRO?"
+    },
+    {
+      "text": "Y en 2026 se convirtió en el primer jugador en marcar en seis Mundiales distintos. Pero España lo eliminó en octavos y se despidió de los Mundiales llorando.",
+      "ai": "huge modern football stadium in Dallas at night in 2026, floodlights, crowd in red and green",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "6 MUNDIALES CON GOL"
+    },
+    {
+      "text": "En 2023, con treinta y siete años, se fue a Arabia Saudita, al Al Nassr. Muchos dijeron que era el final de su carrera.",
+      "ai": "modern football stadium in Riyadh at night, yellow and blue crowd, palm trees outside, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFD200",
+          "kit": {
+            "shorts": "#1C3F94",
+            "numcol": "#1C3F94",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "pop": "¿EL FINAL?"
+    },
+    {
+      "text": "No fue el final. Siguió haciendo goles todas las temporadas. El gol novecientos lo hizo en 2024, con Portugal, contra Croacia, y se tiró al piso llorando.",
+      "ai": "modern football stadium in Riyadh at night, yellow and blue crowd, palm trees outside, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "GOL 900"
+    },
+    {
+      "text": "Y en diciembre de 2026, con un doblete contra el Al Fayha, llegó a novecientos noventa y uno. Tiene casi cuarenta y dos años.",
+      "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFD200",
+          "kit": {
+            "shorts": "#1C3F94",
+            "numcol": "#1C3F94",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "991"
+    },
+    {
+      "text": "Y ahora la polémica. ¿Cristiano va a ser el primero en llegar a mil? Depende de a quién le preguntes.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "¿EL PRIMERO?"
+    },
+    {
+      "text": "Pelé decía que había hecho más de mil doscientos goles. Y Romário festejó su gol mil en 2007.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "bra11",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "11"
+          },
+          "x": 0.65,
+          "do": "cheer",
+          "face": "happy",
+          "facing": "left"
+        }
+      ],
+      "pop": "PELÉ Y ROMÁRIO"
+    },
+    {
+      "text": "Pero en esas cuentas entran amistosos, partidos de exhibición y hasta goles en juveniles. Contando solo partidos oficiales, nadie llegó a mil.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "ref",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "shorts": "#141414",
+            "numcol": "#FFFFFF",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "pop": "SOLO OFICIALES"
+    },
+    {
+      "text": "Así que si Cristiano llega, va a ser el primero en hacer mil goles oficiales. Y le faltan nueve.",
+      "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFD200",
+          "kit": {
+            "shorts": "#1C3F94",
+            "numcol": "#1C3F94",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "point",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "FALTAN 9"
+    },
+    {
+      "text": "Cinco Balones de Oro, cinco Champions, una Euro, dos Ligas de Naciones y casi mil goles. Y todo empezó con un chico llorón en una isla.",
+      "ai": "dark trophy room with five golden balls on pedestals under spotlights",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "pop": "TODO ESO"
+    },
+    {
+      "text": "¿Llega a los mil? ¿Y es el más grande de la historia o es Messi? Dejalo en los comentarios, que acá se arma.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.35,
+          "do": "flex",
+          "face": "smug"
+        },
+        {
+          "id": "arg10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.65,
+          "do": "shrug",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "¿CR7 O MESSI?"
+    },
+    {
+      "text": "¡Dale like, compartilo con tu amigo más fanático de Cristiano y suscribite a Fútbol Oculto: cuando llegue al gol mil, lo contamos acá!",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "cr7",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#C8102E",
+          "kit": {
+            "shorts": "#1E6B3A",
+            "numcol": "#FFD400",
+            "num": "7"
+          },
+          "x": 0.3,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Cristiano está a 9 goles de algo que nadie logró",
+      "hook": "A 9 GOLES DE LA HISTORIA",
+      "description": "991 goles oficiales. Pelé y Romário dicen que llegaron a mil, pero contando amistosos. La cuenta real.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo tiene novecientos noventa y un goles oficiales. Le faltan nueve para algo que ningún jugador logró jamás: mil.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "991 GOLES"
+        },
+        {
+          "text": "Y en diciembre de 2026, con un doblete contra el Al Fayha, llegó a novecientos noventa y uno. Tiene casi cuarenta y dos años.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "991"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Pelé decía que había hecho más de mil doscientos goles. Y Romário festejó su gol mil en 2007.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "bra11",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "PELÉ Y ROMÁRIO"
+        },
+        {
+          "text": "Pero en esas cuentas entran amistosos, partidos de exhibición y hasta goles en juveniles. Contando solo partidos oficiales, nadie llegó a mil.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "SOLO OFICIALES"
+        },
+        {
+          "text": "Así que si Cristiano llega, va a ser el primero en hacer mil goles oficiales. Y le faltan nueve.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "FALTAN 9"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "giant digital scoreboard in a stadium at night showing the number 991 in glowing yellow digits",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "Los hinchas rivales aplaudieron este gol de Cristiano",
+      "hook": "LO APLAUDIÓ EL RIVAL",
+      "description": "Turín, 2018: la chilena contra la Juventus. Y ese verano, se fue a la Juventus.",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "Los hinchas de la Juventus aplaudieron de pie un gol que les hizo Cristiano.",
+          "ai": "modern football stadium in Turin at night, black and white crowd, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¡LA CHILENA!"
+        },
+        {
+          "text": "Ese mismo verano... se fue a jugar a la Juventus. El estadio que lo aplaudió terminó siendo su casa. Ahí hizo ciento un goles.",
+          "ai": "modern football stadium in Turin at night, black and white crowd, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "101 EN LA JUVE"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "modern football stadium in Turin at night, black and white crowd, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En el Madrid pasó algo que no tiene sentido: hizo cuatrocientos cincuenta goles en cuatrocientos treinta y ocho partidos. Más de un gol por partido, durante nueve años.",
+          "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "450 GOLES EN 438"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "huge white football stadium in Madrid at night full of fans, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "Cristiano dirigió a Portugal desde afuera y ganaron",
+      "hook": "DT POR UNA NOCHE",
+      "description": "Final de la Euro 2016: se lesionó, salió llorando y terminó dirigiendo al lado del técnico.",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Cristiano se lesionó en una final y terminó dirigiendo a Portugal desde afuera.",
+          "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "meter": 40,
+          "pop": "SALIÓ LLORANDO"
+        },
+        {
+          "text": "¡Suscribite para más secretos del fútbol!",
+          "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y lo que hizo después se volvió leyenda: se paró al lado del técnico, en el borde de la cancha, a gritar y dirigir como un entrenador más. Portugal ganó uno a cero.",
+          "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "santos",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#37474F",
+              "x": 0.3,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "num": "7"
+              },
+              "x": 0.65,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "DT POR UN RATO"
+        },
+        {
+          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "ai": "big football stadium in Paris at night in 2016, crowd in red and green, fireworks smoke",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
