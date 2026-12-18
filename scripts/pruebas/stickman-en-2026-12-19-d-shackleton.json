@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-19-d-shackleton",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive Being Trapped in Antarctic Ice?",
+  "hook": "COULD YOU SURVIVE ANTARCTICA?",
+  "thumbnail_text": "COULD YOU SURVIVE ANTARCTICA?",
+  "music": "volatile-reaction",
+  "comment_q": "Would you have survived on the ice?",
+  "description": "1915: Shackleton's Endurance crushed by ice, 28 men and 1,300 km in a lifeboat. And they all survived.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "shackleton",
+    "endurance",
+    "antarctica",
+    "survival",
+    "could you survive antarctica",
+    "expedition",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive Being Trapped in Antarctic Ice?",
+      "hook": "COULD YOU SURVIVE ANTARCTICA?",
+      "description": "1915: Shackleton's Endurance crushed by ice, 28 men and 1,300 km in a lifeboat. And they all survived.",
+      "comment_q": "Would you have survived on the ice?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Could you survive Shackleton's expedition? 1915: his ship, the Endurance, gets trapped in the Antarctic ice.",
+          "ai": "ship trapped in thick Antarctic sea ice, white endless ice, cold blue sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "TRAPPED IN THE ICE"
+        },
+        {
+          "text": "The ice squeezes so hard it crushes the ship like paper. Twenty-eight men are left living on the ice, in tents.",
+          "ai": "wooden ship being crushed by pack ice in Antarctica, broken masts, grey sky",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "28 MEN ON THE ICE"
+        },
+        {
+          "text": "They spend months eating seals and penguins. When the ice breaks up, they escape in three boats to a deserted island.",
+          "ai": "small camp of tents on Antarctic ice floe, lifeboats on the ice, penguins nearby",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "eat",
+              "face": "eat"
+            }
+          ],
+          "pop": "SEALS AND PENGUINS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "small camp of tents on Antarctic ice floe, lifeboats on the ice, penguins nearby",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "There Shackleton takes a seven-meter boat and crosses about thirteen hundred kilometers of the roughest sea on Earth, to get help.",
+          "ai": "small wooden lifeboat in a huge stormy Southern Ocean, giant grey waves",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "shackleton",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "point",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "1,300 KM IN A BOAT"
+        },
+        {
+          "text": "He makes it, crosses snowy mountains on foot to a whaling station, and goes back to rescue them. All twenty-eight survived. Would you have made it? Tell me in the comments.",
+          "ai": "snowy mountains of South Georgia island with a whaling station in a bay below",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "shackleton",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "wave",
+              "face": "happy"
+            },
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ALL 28 SURVIVED!"
+        },
+        {
+          "text": "Would you survive? Tell me in the comments, hit like and subscribe: the full video is on the channel.",
+          "ai": "snowy mountains of South Georgia island with a whaling station in a bay below",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

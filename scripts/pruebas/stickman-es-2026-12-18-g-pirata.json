@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-18-g-pirata",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías un día como pirata? (no es como en las películas)",
+  "hook": "¿SOBREVIVIRÍAS COMO PIRATA?",
+  "thumbnail_text": "¿SOBREVIVIRÍAS COMO PIRATA?",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Vos durabas un día como pirata?",
+  "description": "Galletas con gusanos, votaciones, seguro por perder un brazo y Barbanegra con la barba prendida fuego. La vida pirata real.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "piratas",
+    "barbanegra",
+    "vida pirata",
+    "piratas del caribe",
+    "sobrevivirias como pirata",
+    "codigo pirata",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías un día como pirata? (no es como en las películas)",
+      "hook": "¿SOBREVIVIRÍAS COMO PIRATA?",
+      "description": "Galletas con gusanos, votaciones, seguro por perder un brazo y Barbanegra con la barba prendida fuego. La vida pirata real.",
+      "comment_q": "¿Vos durabas un día como pirata?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías un día como pirata? Primero, olvidate del tablón: casi no hay registros de piratas que obligaran a caminarlo.",
+          "ai": "wooden pirate ship deck in the Caribbean at sunset, sails and ropes, calm turquoise sea",
+          "scene": "deck",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿SOBREVIVIRÍAS COMO PIRATA?"
+        },
+        {
+          "text": "El desayuno: galleta dura, a veces con gusanos, y agua que se pudría en los barriles. Por eso tomaban tanto ron.",
+          "ai": "dark wooden ship hold with barrels and hard biscuits on a table, lantern light",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "eat",
+              "face": "eat"
+            }
+          ],
+          "pop": "GALLETA CON GUSANOS"
+        },
+        {
+          "text": "Pero había algo muy raro para la época: votaban. Elegían al capitán, y si no les gustaba, lo podían echar.",
+          "ai": "pirate crew gathered on a ship deck raising hands to vote, Caribbean sea, daytime",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.3,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "p2",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#1E4E8C",
+              "x": 0.55,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "cap",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.8,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "¡VOTABAN!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "pirate crew gathered on a ship deck raising hands to vote, Caribbean sea, daytime",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y tenían seguro: según los códigos piratas, si perdías el brazo derecho en combate, te pagaban seiscientas monedas de plata.",
+          "ai": "wooden pirate ship deck in the Caribbean at sunset, sails and ropes, calm turquoise sea",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "SEGURO PIRATA"
+        },
+        {
+          "text": "El más temido de todos, Barbanegra, se ponía mechas encendidas en la barba y el sombrero para parecer un demonio entre el humo.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "barbanegra",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.65,
+              "do": "point",
+              "face": "angry",
+              "facing": "left",
+              "prop": "torch"
+            },
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.3,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "BARBANEGRA"
+        },
+        {
+          "text": "Murió en 1718 peleando en cubierta: dicen que tenía cinco balazos y unas veinte heridas de espada. ¿Vos durabas un día? Comentalo.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "barbanegra",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.5,
+              "do": "lie",
+              "face": "dead"
+            }
+          ],
+          "pop": "5 BALAZOS Y 20 CORTES"
+        },
+        {
+          "text": "¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

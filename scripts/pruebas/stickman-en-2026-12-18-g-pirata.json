@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-18-g-pirata",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive a Day as a Pirate? (Not Like the Movies)",
+  "hook": "COULD YOU SURVIVE AS A PIRATE?",
+  "thumbnail_text": "COULD YOU SURVIVE AS A PIRATE?",
+  "music": "sneaky-snitch",
+  "comment_q": "Would you last a day as a pirate?",
+  "description": "Wormy biscuits, elections, insurance for losing an arm and Blackbeard with his beard on fire. Real pirate life.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "pirates",
+    "blackbeard",
+    "pirate life",
+    "pirates of the caribbean",
+    "could you survive as a pirate",
+    "pirate code",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive a Day as a Pirate? (Not Like the Movies)",
+      "hook": "COULD YOU SURVIVE AS A PIRATE?",
+      "description": "Wormy biscuits, elections, insurance for losing an arm and Blackbeard with his beard on fire. Real pirate life.",
+      "comment_q": "Would you last a day as a pirate?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Could you survive a day as a pirate? First, forget walking the plank: there are almost no records of pirates actually doing it.",
+          "ai": "wooden pirate ship deck in the Caribbean at sunset, sails and ropes, calm turquoise sea",
+          "scene": "deck",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "COULD YOU SURVIVE AS A PIRATE?"
+        },
+        {
+          "text": "Breakfast: hard biscuit, sometimes with weevils, and water that went bad in the barrels. That's why they drank so much rum.",
+          "ai": "dark wooden ship hold with barrels and hard biscuits on a table, lantern light",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "eat",
+              "face": "eat"
+            }
+          ],
+          "pop": "BISCUIT WITH WORMS"
+        },
+        {
+          "text": "But there was something very unusual for the time: they voted. They elected the captain, and if they didn't like him, they could kick him out.",
+          "ai": "pirate crew gathered on a ship deck raising hands to vote, Caribbean sea, daytime",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.3,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "p2",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#1E4E8C",
+              "x": 0.55,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "cap",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.8,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "THEY VOTED!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "pirate crew gathered on a ship deck raising hands to vote, Caribbean sea, daytime",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And they had insurance: under pirate codes, if you lost your right arm in battle, you got six hundred silver coins.",
+          "ai": "wooden pirate ship deck in the Caribbean at sunset, sails and ropes, calm turquoise sea",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "pop": "PIRATE INSURANCE"
+        },
+        {
+          "text": "The most feared of all, Blackbeard, put lit fuses in his beard and hat to look like a demon in the smoke.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "barbanegra",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.65,
+              "do": "point",
+              "face": "angry",
+              "facing": "left",
+              "prop": "torch"
+            },
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.3,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "BLACKBEARD"
+        },
+        {
+          "text": "He died in 1718 fighting on deck: reports say he had five gunshot wounds and about twenty sword cuts. Would you last a day? Tell me in the comments.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "barbanegra",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.5,
+              "do": "lie",
+              "face": "dead"
+            }
+          ],
+          "pop": "5 SHOTS, 20 CUTS"
+        },
+        {
+          "text": "Would you survive? Tell me in the comments, hit like and subscribe: the full video is on the channel.",
+          "ai": "dark stormy sea at night with a black pirate ship, smoke and fire, lightning",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F1F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

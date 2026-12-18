@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-19-d-shackleton",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías atrapado en el hielo de la Antártida?",
+  "hook": "¿AGUANTABAS EN LA ANTÁRTIDA?",
+  "thumbnail_text": "¿AGUANTABAS EN LA ANTÁRTIDA?",
+  "music": "volatile-reaction",
+  "comment_q": "¿Vos aguantabas en el hielo?",
+  "description": "1915: el Endurance de Shackleton aplastado por el hielo, 28 hombres y 1.300 km en un bote. Y sobrevivieron todos.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "shackleton",
+    "endurance",
+    "antartida",
+    "supervivencia",
+    "sobrevivirias en la antartida",
+    "expedicion",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías atrapado en el hielo de la Antártida?",
+      "hook": "¿AGUANTABAS EN LA ANTÁRTIDA?",
+      "description": "1915: el Endurance de Shackleton aplastado por el hielo, 28 hombres y 1.300 km en un bote. Y sobrevivieron todos.",
+      "comment_q": "¿Vos aguantabas en el hielo?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías al viaje de Shackleton? 1915: su barco, el Endurance, queda atrapado en el hielo de la Antártida.",
+          "ai": "ship trapped in thick Antarctic sea ice, white endless ice, cold blue sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ATRAPADOS EN EL HIELO"
+        },
+        {
+          "text": "El hielo aprieta tanto que aplasta el barco como si fuera de papel. Veintiocho hombres quedan viviendo arriba del hielo, en carpas.",
+          "ai": "wooden ship being crushed by pack ice in Antarctica, broken masts, grey sky",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "28 HOMBRES EN EL HIELO"
+        },
+        {
+          "text": "Pasan meses comiendo focas y pingüinos. Cuando el hielo se rompe, escapan en tres botes hasta una isla desierta.",
+          "ai": "small camp of tents on Antarctic ice floe, lifeboats on the ice, penguins nearby",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "eat",
+              "face": "eat"
+            }
+          ],
+          "pop": "FOCAS Y PINGÜINOS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "small camp of tents on Antarctic ice floe, lifeboats on the ice, penguins nearby",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ahí Shackleton toma un bote de siete metros y cruza unos mil trescientos kilómetros del mar más bravo del mundo, para pedir ayuda.",
+          "ai": "small wooden lifeboat in a huge stormy Southern Ocean, giant grey waves",
+          "scene": "sea",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "shackleton",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "point",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "1.300 KM EN UN BOTE"
+        },
+        {
+          "text": "Llega, cruza montañas nevadas a pie hasta una estación ballenera, y vuelve a rescatarlos. Sobrevivieron los veintiocho. ¿Vos aguantabas? Comentalo.",
+          "ai": "snowy mountains of South Georgia island with a whaling station in a bay below",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "shackleton",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "wave",
+              "face": "happy"
+            },
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.65,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡SOBREVIVIERON LOS 28!"
+        },
+        {
+          "text": "¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
+          "ai": "snowy mountains of South Georgia island with a whaling station in a bay below",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
