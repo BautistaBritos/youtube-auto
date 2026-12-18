@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-19-f-troya-dinamita",
+  "channel": "misterios-es",
+  "title": "Encontró la Troya de La Odisea y la destruyó con dinamita",
+  "description": "Heinrich Schliemann encontró Troya en Turquía y, buscando la de Homero, destruyó capas enteras. Historia real.",
+  "comment_q": "¿Creés que la guerra de Troya pasó de verdad?",
+  "tags": [
+    "troya",
+    "la odisea",
+    "heinrich schliemann",
+    "guerra de troya",
+    "homero",
+    "arqueologia",
+    "tesoro de priamo",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "LA DESTRUYÓ CON DINAMITA",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Encontró la Troya de La Odisea y la destruyó con dinamita",
+      "description": "Heinrich Schliemann encontró Troya en Turquía y, buscando la de Homero, destruyó capas enteras. Historia real.",
+      "hook": "LA DESTRUYÓ CON DINAMITA",
+      "comment_q": "¿Creés que la guerra de Troya pasó de verdad?",
+      "segments": [
+        {
+          "text": "El hombre que encontró la Troya de La Odisea... la destruyó con dinamita.",
+          "visuals": [
+            "card:TROYA|Existió",
+            "wiki:Troy archaeological site",
+            "ancient ruins turkey"
+          ]
+        },
+        {
+          "text": "Se llamaba Heinrich Schliemann. En 1870 empezó a excavar una colina en Turquía, convencido de que ahí estaba la ciudad de Homero.",
+          "visuals": [
+            "wiki:Heinrich Schliemann",
+            "archaeologist dig",
+            "card:1870|Turquía"
+          ]
+        },
+        {
+          "text": "Y tenía razón: había una ciudad. Pero creía que la Troya de la guerra era la más profunda, así que rompió todo lo de arriba para llegar. Hasta con dinamita.",
+          "visuals": [
+            "ancient ruins turkey",
+            "explosion dust",
+            "card:CON DINAMITA|Capas destruidas"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "ancient ruins turkey"
+          ],
+          "cta": true
+        },
+        {
+          "text": "El tesoro que encontró era siglos más viejo que la guerra de Troya, y lo sacó de contrabando del país. Encontró Troya, pero también la destruyó. ¿Creés que la guerra pasó de verdad? Comentalo.",
+          "visuals": [
+            "wiki:Priam's Treasure",
+            "gold ancient jewelry",
+            "wiki:Trojan Horse Canakkale"
+          ]
+        },
+        {
+          "text": "Dale like y suscribite: todos los días, una historia real que no te contaron.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "wiki:Trojan Horse Canakkale"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "zgSIrYtPqfI"
+    ],
+    "rendered_at": "2026-12-18T16:52:10Z"
+  }
+}
