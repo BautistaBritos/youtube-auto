@@ -846,6 +846,7 @@ def hud(pen: Pen, clock, meter, meter_prev, u, t, labels):
 # ---------------------------------------------------------------------------- llamado a la acción
 CTA_TXT = {"es": ("SUSCRIBITE", "SUSCRIPTO", "LIKE", "COMPARTÍ"), "en": ("SUBSCRIBE", "SUBSCRIBED", "LIKE", "SHARE"),
            "tt-es": ("SEGUINOS", "SIGUIENDO", "LIKE", "YOUTUBE"), "tt-en": ("FOLLOW", "FOLLOWING", "LIKE", "YOUTUBE")}
+CTA_COMMENT = {"es": "¡COMENTÁ!", "en": "COMMENT!", "tt-es": "¡COMENTÁ!", "tt-en": "COMMENT!"}
 
 
 def draw_cta(pen: Pen, tl, D, lang="es", y=430):
@@ -908,3 +909,18 @@ def draw_cta(pen: Pen, tl, D, lang="es", y=430):
                       lw=4, smooth=False)
         draw_sprite(c, text_sprite(label, 60, "#FFFFFF", "#141414", 8, shadow=False), 0, 108)
         c.restore()
+    # globo naranja "¡COMENTÁ!" abajo a la derecha, lejos de la cabeza (los comentarios ayudan mucho al alcance)
+    t0 = t_click + 0.5
+    if tl >= t0:
+        ss = ease_back(clamp((tl - t0) / 0.3)) * (1 + 0.04 * math.sin(tl * 8 + 2))
+        if ss > 0.02:
+            c.save()
+            c.translate(W * 0.79, y + 480)
+            c.rotate(-0.06 + 0.02 * math.sin(tl * 5))
+            c.scale(ss * 0.88, ss * 0.88)
+            bw, bh = 190, 50
+            pen.shape([(-bw, -bh), (bw, -bh), (bw, bh), (bw * 0.6, bh), (bw * 0.62, bh + 40), (bw * 0.35, bh),
+                       (-bw, bh)], hexrgb("#FB8C00"), lw=7, smooth=False)
+            draw_sprite(c, text_sprite(CTA_COMMENT.get(lang, CTA_COMMENT["en"]), 64, "#FFFFFF", "#141414", 0,
+                                       shadow=False), 0, 2)
+            c.restore()

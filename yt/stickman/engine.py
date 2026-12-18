@@ -468,6 +468,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             mix.add("bung", t0 + tc, 0.25)
             mix.add("pop", t0 + tc + 0.25, 0.22)
             mix.add("pop", t0 + tc + 0.7, 0.22)
+            mix.add("pop", t0 + tc + 0.5, 0.2)  # globo "¡COMENTÁ!"
         fxs = [f if isinstance(f, str) else f.get("k") for f in seg.get("fx", [])]
         if "lightning" in fxs:
             k = 0.0
