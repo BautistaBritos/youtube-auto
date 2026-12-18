@@ -18,6 +18,10 @@ def main():
     hist = dict(sorted(hist.items())[-90:])
     hp.write_text(json.dumps(hist, separators=(",", ":")), encoding="utf-8")
     st["history"] = hist
+    cp = ROOT / "data" / "comentarios" / "todos.json"
+    if cp.exists():  # los últimos comentarios del público, para el panel
+        com = sorted(json.loads(cp.read_text(encoding="utf-8")).values(), key=lambda c: c["fecha"], reverse=True)
+        st["comments"] = [{k: c[k] for k in ("canal", "video", "titulo", "texto", "likes", "fecha")} for c in com[:60]]
     (ROOT / "docs" / "stats.json").write_text(json.dumps(st, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print("docs/stats.json listo")
 

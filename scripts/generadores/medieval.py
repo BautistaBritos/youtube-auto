@@ -315,8 +315,8 @@ SITIO = [
 LONG = (LLEGADA + TRABAJO + COMIDA + MEDICINA + MITOS[:3] + [MIDCTA] + MITOS[3:] + CIUDAD + CASTILLO + JUSTICIA + FUTBOL
         + SITIO + PESTE[:5] + FLAGELANTES + PESTE[5:] + VEREDICTO)
 
-END_SHORT = ("¿Vos sobrevivías? Contámelo en los comentarios, dale like y suscribite: el video completo está en el canal.",
-             "Would you survive? Tell me in the comments, hit like and subscribe: the full video is on the channel.")
+END_SHORT = ("¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+             "Would you survive? Hit like, subscribe and comment which era you want to survive next.")
 MID_SHORT = ("Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
              "If you're enjoying this, hit like and subscribe, because the best part is coming.")
 

@@ -453,8 +453,8 @@ FINAL = [
 LONG = (HOOK + PELOTAS + CAJA + MARACANAZO + SANTIAGO_ + PICKLES + TARJETAS + [MIDCTA] + FANTASMA + KUWAIT + GUERRA
         + ROBO83 + RAPIDO + INDIA_ + ZIDANE + SUDAFRICA + MANO + FINAL)
 
-END_SHORT = ("¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
-             "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.")
+END_SHORT = ("¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+             "Did you know? Hit like, subscribe and tell me in the comments which player you want next.")
 MID_SHORT = ("Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
              "If you're enjoying this, hit like and subscribe, because the best part is coming.")
 

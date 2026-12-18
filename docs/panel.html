@@ -93,8 +93,12 @@ function table(list){let vs=list.flatMap(ch=>(D.channels[ch]?.videos||[]).map(v=
  ${vs.slice(0,300).map(v=>`<tr><td><span class="pill ${isShort(v)?"s":"l"}">${isShort(v)?"Short":"Largo"}</span><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">${v.title.replace(/</g,"&lt;")}</a>${v.privacy!=="public"?` <span class="warn">(${v.privacy})</span>`:""}<div class="bar" style="width:${Math.max(1,100*(v.views||0)/max)}%"></div></td>
  ${list.length>1?`<td class="mut">${NAMES[v.ch]}</td>`:""}<td class="mut">hace ${ago(v.published)}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.likes)}</td><td class="n">${fmt(v.comments)}</td></tr>`).join("")}
  </tbody></table>`}
+function comments(list){const cs=(D.comments||[]).filter(c=>list.includes(c.canal)).slice(0,20);
+ if(!cs.length)return"";const e=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+ return `<div class="filters"><b>Últimos comentarios</b><span class="mut">pedidos del público = ideas de Shorts</span></div>
+ <table><tbody>${cs.map(c=>`<tr><td>«${e(c.texto)}»<div class="mut">en <a href="https://youtu.be/${c.video}" target="_blank" rel="noopener">${e(c.titulo||c.video)}</a></div></td>${list.length>1?`<td class="mut">${NAMES[c.canal]}</td>`:""}<td class="mut">hace ${ago(c.fecha)}</td><td class="n">👍 ${c.likes}</td></tr>`).join("")}</tbody></table>`}
 function render(){tabs();const list=sel==="todos"?ORDER:[sel];
- document.getElementById("view").innerHTML=kpis(list)+(sel==="todos"?cards():"")+table(list)}
+ document.getElementById("view").innerHTML=kpis(list)+(sel==="todos"?cards():"")+comments(list)+table(list)}
 fetch("stats.json?t="+Date.now()).then(r=>r.json()).then(d=>{D=d;
  document.getElementById("upd").textContent="Actualizado hace "+ago(d.generated.replace(/Z?$/,"Z"))+" ("+new Date(d.generated.replace(/Z?$/,"Z")).toLocaleString("es-AR",{dateStyle:"short",timeStyle:"short"})+")";render()})
  .catch(e=>{document.getElementById("view").textContent="No se pudieron cargar los datos: "+e})

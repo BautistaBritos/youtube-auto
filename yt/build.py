@@ -39,11 +39,13 @@ def engagement(ch_id, lang, question=None):
     lines = [f"💬 {question}"] if question else []
     if lang == "es":
         lines += ["👍 Si te sorprendió, dale like y dejá tu opinión en los comentarios: los leemos todos.",
+                  "📝 ¿Qué historia querés que contemos? Pedila en los comentarios: las más pedidas las hacemos.",
                   f"🔔 Suscribite a {name}: https://www.youtube.com/{handle}?sub_confirmation=1"]
         if other[1]:
             lines.append(f"🌎 ¿Hablás inglés? Seguinos también en {other[0]}: https://www.youtube.com/{other[1]}")
     else:
         lines += ["👍 If this surprised you, hit like and tell us what you think in the comments: we read them all.",
+                  "📝 What story should we tell next? Ask in the comments: we make the most requested ones.",
                   f"🔔 Subscribe to {name}: https://www.youtube.com/{handle}?sub_confirmation=1"]
         if other[1]:
             lines.append(f"🌎 ¿Hablás español? Seguinos en {other[0]}: https://www.youtube.com/{other[1]}")

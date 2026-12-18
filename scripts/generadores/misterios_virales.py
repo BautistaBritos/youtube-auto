@@ -6,8 +6,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from tutankamon import ROOT, mk, seg  # noqa: E402
 
-END = ("Dale like y suscribite: todos los días, una historia real que no te contaron.",
-       "Hit like and subscribe: every day, a true story nobody told you.")
+END = ("Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+       "Hit like, subscribe and tell me in the comments which story you want next.")
 MID = ("Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
        "If you're enjoying this, hit like and subscribe, because the best part is coming.")
 

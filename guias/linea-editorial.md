@@ -61,3 +61,8 @@ Patrones vistos (dic. 2026):
 - Inglés: las de siempre (Ryan en fútbol, Andrew en misterios y stickman).
 - Ritmo ágil y entretenido, sobre todo en los Shorts: futbol-es +30 %, misterios-es +28 %, stickman-es +32 %. No bajarlo.
 - Música de fondo chill/divertida, bien bajita (ver `MUSIC_VOL` en yt/stickman/engine.py).
+
+## Pedidos del público (comentarios)
+- `python -m yt.comentarios` (corre con las estadísticas cada 2 h) deja los comentarios en `data/comentarios/latest.md` y en el panel.
+- Si alguien pide un jugador, tema o época concreta: hacer un **Short** rápido (no un video largo) y nombrar al que lo pidió de forma genérica («nos lo pidieron en los comentarios»). El público se queda, lo comparte y comenta más.
+- Cierre de Shorts y descripción: además de like y suscripción, invitar a **pedir el próximo tema en los comentarios**.
