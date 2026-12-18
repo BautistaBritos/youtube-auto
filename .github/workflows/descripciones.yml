@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 jobs:
-  borrar:
+  descripciones:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,7 +23,7 @@ jobs:
       - run: pip install -r requirements.txt
       - env:
           N: ${{ inputs.n }}
-                    YT_TOKEN_MISTERIOS_ES: ${{ secrets.YT_TOKEN_MISTERIOS_ES }}
+          YT_TOKEN_MISTERIOS_ES: ${{ secrets.YT_TOKEN_MISTERIOS_ES }}
           YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
           YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
           YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
