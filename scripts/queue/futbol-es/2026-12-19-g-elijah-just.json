@@ -1,0 +1,266 @@
+{
+  "id": "2026-12-19-g-elijah-just",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Nadie conocía a Elijah Just... hasta sus 3 goles en el Mundial",
+  "hook": "¿QUIÉN ES ELIJAH JUST?",
+  "thumbnail_text": "¿QUIÉN ES ELIJAH JUST?",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Lo conocías antes del Mundial?",
+  "description": "Nos lo pidieron en los comentarios: el neozelandés que le hizo 2 a Irán, quedó nominado a mejor gol del Mundial 2026 y le marcó a Bélgica.",
+  "hashtags": [
+    "#elijahjust",
+    "#nuevazelanda",
+    "#mundial2026",
+    "#irán",
+    "#golazo",
+    "#volea",
+    "#motherwell",
+    "#bélgica",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "elijah just",
+    "elijah just gol",
+    "nueva zelanda mundial 2026",
+    "nueva zelanda iran",
+    "mejor gol del mundial 2026",
+    "elijah just volea",
+    "chris wood",
+    "motherwell",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Nadie conocía a Elijah Just... hasta sus 3 goles en el Mundial",
+      "hook": "¿QUIÉN ES ELIJAH JUST?",
+      "description": "Nos lo pidieron en los comentarios: el neozelandés que le hizo 2 a Irán, quedó nominado a mejor gol del Mundial 2026 y le marcó a Bélgica.",
+      "comment_q": "¿Lo conocías antes del Mundial?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Me pidieron en los comentarios que hable de Elijah Just. Y tienen razón: casi nadie lo conocía... hasta el Mundial.",
+          "ai": "huge modern stadium at night during the 2026 World Cup, floodlights, crowd with white New Zealand flags, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ME LO PIDIERON"
+        },
+        {
+          "text": "Nació en Nueva Zelanda, un país donde el fútbol no es ni el deporte principal, y jugaba en clubes chicos de Dinamarca, Austria y Escocia.",
+          "ai": "small rainy Scottish football stadium, wet green pitch, grey sky, few fans in amber and claret scarves",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFB300",
+              "kit": {
+                "stripe": "#8B1E3F",
+                "shorts": "#8B1E3F",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "CLUBES CHICOS"
+        },
+        {
+          "text": "Mundial 2026, contra Irán: a los seis minutos la levanta y le pega de volea. Golazo. Y después hizo otro. Dos goles en un partido del Mundial.",
+          "ai": "football player hitting a spectacular volley, ball flying into the top corner of the net, stadium lights, motion blur",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "angry"
+            },
+            {
+              "id": "irn1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D32F2F",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡DOBLETE!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "football player hitting a spectacular volley, ball flying into the top corner of the net, stadium lights, motion blur",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Esa volea quedó nominada a mejor gol del Mundial. Ningún neozelandés lo había logrado nunca.",
+          "ai": "football player hitting a spectacular volley, ball flying into the top corner of the net, stadium lights, motion blur",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "NOMINADO A MEJOR GOL"
+        },
+        {
+          "text": "Y le hizo otro a Bélgica. Tres goles en un Mundial. ¿Lo conocías antes del Mundial? Comentalo.",
+          "ai": "huge modern stadium at night during the 2026 World Cup, floodlights, crowd with white New Zealand flags, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "flex",
+              "face": "smug"
+            },
+            {
+              "id": "bel7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#141414",
+                "num": "7"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "3 GOLES EN EL MUNDIAL"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge modern stadium at night during the 2026 World Cup, floodlights, crowd with white New Zealand flags, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "just",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
