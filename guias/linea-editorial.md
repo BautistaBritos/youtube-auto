@@ -55,3 +55,9 @@ Patrones vistos (dic. 2026):
   subía leones por el piso; los romanos armaban un fuerte cada noche), "fotos que nadie puede explicar".
 - Stickman: "¿Podrías sobrevivir a…?" con situación extrema concreta (eyectarte de un avión, despertar en un ataúd,
   tormenta de arena, tsunami, un día en los 80, el espacio sin traje); formato "Elegí A o B" para que comenten.
+
+## Voces (elegidas por el dueño, 18/12)
+- Español: **es-MX-JorgeNeural** en todos los canales. **es-US-PalomaNeural** se alterna con Jorge en misterios-es (`voices_alt` en el canal). No usar Alonso.
+- Inglés: las de siempre (Ryan en fútbol, Andrew en misterios y stickman).
+- Ritmo ágil y entretenido, sobre todo en los Shorts: futbol-es +30 %, misterios-es +28 %, stickman-es +32 %. No bajarlo.
+- Música de fondo chill/divertida, bien bajita (ver `MUSIC_VOL` en yt/stickman/engine.py).
