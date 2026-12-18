@@ -1,0 +1,1706 @@
+{
+  "id": "2026-12-18-perdieron-todo",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "They Were the Best in the World... Then Lost Everything",
+  "hook": "THEY LOST EVERYTHING",
+  "thumbnail_text": "JAILED!",
+  "music": "volatile-reaction",
+  "voice_rate": "+0%",
+  "comment_q": "Who was the most wasted talent in football history?",
+  "stick_thumb": {
+    "scene": "stadium",
+    "text": [
+      "BALLON D'OR",
+      "TO JAIL"
+    ],
+    "actors": [
+      {
+        "id": "dinho",
+        "type": "stickman",
+        "outfit": "suit",
+        "band": "none",
+        "cloth": "#FF8F00",
+        "x": 0.62,
+        "do": "scared",
+        "face": "shock"
+      },
+      {
+        "id": "cop",
+        "type": "stickman",
+        "outfit": "suit",
+        "band": "none",
+        "cloth": "#1A237E",
+        "x": 0.88,
+        "do": "point",
+        "face": "angry",
+        "facing": "left"
+      }
+    ]
+  },
+  "description": "Ronaldinho jailed in Paraguay, Adriano and the favela, Garrincha's crooked legs, George Best's liver, Maradona and the 1994 World Cup nurse, and Balotelli's bathroom fireworks. True stories of stars who had it all and lost it.",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#ronaldinho",
+    "#adriano",
+    "#maradona",
+    "#garrincha",
+    "#georgebest",
+    "#balotelli",
+    "#footballhistory",
+    "#facts",
+    "#brazil",
+    "#argentina",
+    "#funfacts",
+    "#footballuncovered"
+  ],
+  "tags": [
+    "ronaldinho jail",
+    "ronaldinho paraguay",
+    "ronaldinho prison",
+    "adriano emperor",
+    "adriano favela",
+    "adriano copa america 2004",
+    "garrincha",
+    "george best",
+    "maradona doping 1994",
+    "maradona nurse",
+    "maradona napoli",
+    "balotelli why always me",
+    "balotelli fireworks",
+    "footballers who lost everything",
+    "wasted talents",
+    "football stories",
+    "football facts",
+    "biggest wasted talent",
+    "football controversies",
+    "football uncovered"
+  ],
+  "segments": [
+    {
+      "text": "One won the Ballon d'Or and ended up in prison. Another was the most feared striker in the world and ended up hiding in a favela. And another won two World Cups and died with nothing.",
+      "ai": "dark empty football stadium at night with only one floodlight on, rain",
+      "scene": "stadium",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "sit",
+          "face": "sad"
+        },
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "THEY LOST EVERYTHING"
+    },
+    {
+      "text": "All of this really happened. These are the stories of stars who had it all... and lost it.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "garrincha",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "7"
+          },
+          "x": 0.35,
+          "do": "cheer",
+          "face": "happy"
+        },
+        {
+          "id": "best",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.65,
+          "do": "wave",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "pop": "ALL TRUE"
+    },
+    {
+      "text": "And stay until the end, because I'll ask you who was the most wasted talent in history. And it's not an easy answer.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#12A0D7",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "THE MOST WASTED?"
+    },
+    {
+      "text": "We start with Ronaldinho. In 2005 he was the best player on the planet: Ballon d'Or, Champions League with Barcelona, and always smiling.",
+      "ai": "huge football stadium in Barcelona at night, packed crowd waving blue and red flags, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "BEST IN THE WORLD"
+    },
+    {
+      "text": "That year something almost never seen happened: at the Bernabéu, Real Madrid's home, the rival fans gave him a standing ovation after he scored twice.",
+      "ai": "huge white football stadium in Madrid at night in 2005, crowd standing and clapping, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "wave",
+          "face": "happy"
+        },
+        {
+          "id": "rma4",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#1A237E",
+            "num": "4"
+          },
+          "x": 0.8,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "MADRID APPLAUDED"
+    },
+    {
+      "text": "But the party nights started to weigh more than training. In 2008 Barça sold him to Milan, at just twenty-eight.",
+      "ai": "huge football stadium in Barcelona at night, packed crowd waving blue and red flags, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "sad"
+        }
+      ],
+      "time": "night",
+      "pop": "SOLD"
+    },
+    {
+      "text": "Years later, in Brazil, he built a pier in a protected area of a lake. He didn't pay the fine, and in 2018 a court seized his passport.",
+      "ai": "lake shore in southern Brazil with a wooden pier under construction, cloudy day",
+      "scene": "coast",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "normal"
+        },
+        {
+          "id": "cop",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.8,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "pop": "NO PASSPORT"
+    },
+    {
+      "text": "And in March 2020 he entered Paraguay with his brother... using a fake Paraguayan passport. He was arrested at his hotel.",
+      "ai": "luxury hotel room with closed curtains and a police officer at the door, evening",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.4,
+          "do": "scared",
+          "face": "shock"
+        },
+        {
+          "id": "cop",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#1A237E",
+          "x": 0.75,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "FAKE PASSPORT"
+    },
+    {
+      "text": "The 2005 Ballon d'Or winner spent thirty-two days in a prison in Asunción. And inside, reports say, he played in a football tournament with the inmates.",
+      "ai": "grey prison corridor with metal bars and cell doors, cold light, Paraguay",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#FF8F00",
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "meter": 100,
+      "pop": "32 DAYS IN JAIL"
+    },
+    {
+      "text": "Then he spent months under arrest in a hotel, until in August he was allowed to go back to Brazil.",
+      "ai": "luxury hotel room with closed curtains and a police officer at the door, evening",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#FF8F00",
+          "x": 0.5,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "pop": "MONTHS DETAINED"
+    },
+    {
+      "text": "Adriano. At Inter Milan they called him the Emperor. Left-footed, huge, with a shot that ripped nets.",
+      "ai": "giant football stadium in Milan at night, blue and black crowd, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "THE EMPEROR"
+    },
+    {
+      "text": "In the 2004 Copa América final, Brazil was losing to Argentina in the last minute. And Adriano equalized. Brazil won on penalties.",
+      "ai": "football stadium in Lima in 2004 at night, crowd in yellow and white, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "7"
+          },
+          "x": 0.4,
+          "do": "jump",
+          "face": "happy"
+        },
+        {
+          "id": "arg2",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "2"
+          },
+          "x": 0.75,
+          "do": "facepalm",
+          "face": "sad",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "meter": 100,
+      "pop": "LAST-MINUTE EQUALIZER"
+    },
+    {
+      "text": "Days later he was told his father had died. He was twenty-two. And he himself said he was never the same after that.",
+      "ai": "dark empty football stadium at night with only one floodlight on, rain",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "meter": 30,
+      "pop": "NEVER THE SAME"
+    },
+    {
+      "text": "He started missing training, drinking, disappearing. Inter eventually let him go, and in Brazil he kept going back to his favela, Vila Cruzeiro.",
+      "ai": "colorful favela houses on a hill in Rio de Janeiro at dusk, narrow streets",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop": "BACK TO THE FAVELA"
+    },
+    {
+      "text": "In 2024 he wrote a letter that went around the world. He said, in his own words, that he was football's biggest waste.",
+      "ai": "colorful favela houses on a hill in Rio de Janeiro at dusk, narrow streets",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "'THE BIGGEST WASTE'"
+    },
+    {
+      "text": "If you're enjoying this, hit like and subscribe to Football Uncovered, because the next one is the saddest story of all.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Garrincha was born in Brazil with crooked legs, one shorter than the other. Doctors said he'd never be an athlete.",
+      "ai": "small Brazilian town in the 1940s with a dirt football field, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "garrincha",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#141414",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": ""
+          },
+          "x": 0.5,
+          "do": "stand",
+          "face": "normal"
+        }
+      ],
+      "pop": "CROOKED LEGS"
+    },
+    {
+      "text": "And he became one of the greatest dribblers ever. He won the 1958 World Cup with Pelé, and in 1962, with Pelé injured, Brazil won it with him as the star.",
+      "ai": "1960s football stadium in Santiago de Chile with the Andes mountains behind, crowd, sunny day",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "garrincha",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "run",
+          "face": "happy",
+          "to": 0.75
+        },
+        {
+          "id": "chi5",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#D52B1E",
+          "kit": {
+            "shorts": "#1A3C8F",
+            "num": "5"
+          },
+          "x": 0.85,
+          "do": "fall",
+          "face": "shock",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "2 WORLD CUPS"
+    },
+    {
+      "text": "They called him the Joy of the People. But off the pitch, alcohol slowly destroyed him.",
+      "ai": "football stadium in Sweden in 1958, crowd with hats, sunny day, green pitch",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "garrincha",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "pop": "JOY OF THE PEOPLE"
+    },
+    {
+      "text": "He died in 1983, at forty-nine, poor and ill. His grave reads: here rests in peace the one who was the joy of the people.",
+      "ai": "simple cemetery in a small Brazilian town at sunset, flowers on a grave",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "garrincha",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "lie",
+          "face": "sleep"
+        }
+      ],
+      "meter": 20,
+      "pop": "DIED WITH NOTHING"
+    },
+    {
+      "text": "George Best was football's first rock star. Long hair, fast cars, and a talent that drove Old Trafford crazy.",
+      "ai": "old English football stadium with red seats in the 1960s, foggy night, floodlights",
+      "scene": "pitch",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "best",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "time": "night",
+      "pop": "THE FIRST ROCKSTAR"
+    },
+    {
+      "text": "In 1968 he won the European Cup with Manchester United and the Ballon d'Or. He was twenty-two.",
+      "ai": "old English football stadium with red seats in the 1960s, foggy night, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "best",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "hold",
+          "face": "happy",
+          "prop": "trophy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "BALLON D'OR AT 22"
+    },
+    {
+      "text": "At twenty-seven he'd already left United. And he summed it up himself in a famous line: I spent a lot of money on booze, birds and fast cars. The rest I just squandered.",
+      "ai": "1970s nightclub entrance at night with neon lights and a red sports car parked outside",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "best",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "'THE REST I SQUANDERED'"
+    },
+    {
+      "text": "In 2002 he had a liver transplant. And in 2005 he died, aged fifty-nine.",
+      "ai": "hospital corridor at night, soft light, empty chairs",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "best",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#DA291C",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "7"
+          },
+          "x": 0.5,
+          "do": "lie",
+          "face": "sleep"
+        }
+      ],
+      "meter": 20,
+      "pop": "LIVER TRANSPLANT"
+    },
+    {
+      "text": "Diego Maradona. In Naples he was a god: he gave Napoli the only two league titles they had ever won up to then.",
+      "ai": "football stadium in Naples at night in the 1980s, light blue crowd, flares, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#12A0D7",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "A GOD IN NAPLES"
+    },
+    {
+      "text": "But in 1991 he tested positive for cocaine. He was banned for fifteen months, and he left Italy.",
+      "ai": "football stadium in Naples at night in the 1980s, light blue crowd, flares, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#12A0D7",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "facepalm",
+          "face": "sad"
+        }
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "15-MONTH BAN"
+    },
+    {
+      "text": "He came back for the 1994 World Cup in the USA. He scored a stunner against Greece and screamed into the camera with a face people still remember.",
+      "ai": "big American football stadium in Boston in 1994 on a sunny day, crowd in blue and white and green",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "jump",
+          "face": "angry"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop": "THE SCREAM"
+    },
+    {
+      "text": "After the match against Nigeria, a nurse came onto the pitch to take him to the doping test. He tested positive for ephedrine, and was thrown out of the World Cup.",
+      "ai": "side of a football pitch on a sunny day with a nurse in white walking next to a player, stadium behind",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.4,
+          "do": "wave",
+          "face": "happy"
+        },
+        {
+          "id": "nurse",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#FFFFFF",
+          "x": 0.7,
+          "do": "point",
+          "face": "normal",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "THROWN OUT"
+    },
+    {
+      "text": "And his line stayed forever: they cut off my legs.",
+      "ai": "dark empty football stadium at night with only one floodlight on, rain",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "sit",
+          "face": "sad"
+        }
+      ],
+      "meter": 30,
+      "pop": "'THEY CUT OFF MY LEGS'"
+    },
+    {
+      "text": "And a crazier one. October 2011: at Mario Balotelli's house, fireworks are set off inside the bathroom. The house catches fire and firefighters have to come.",
+      "ai": "brick terraced houses in Manchester at night, a house with smoke coming out of a window, fire truck",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "balo",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#6CABDD",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "45"
+          },
+          "x": 0.4,
+          "do": "scared",
+          "face": "shock"
+        },
+        {
+          "id": "bombero",
+          "type": "stickman",
+          "outfit": "suit",
+          "band": "none",
+          "cloth": "#C62828",
+          "x": 0.75,
+          "do": "point",
+          "face": "angry",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "pop": "BATHROOM FIRE"
+    },
+    {
+      "text": "Two days later, City play the derby at United's ground. Balotelli scores, lifts his shirt and underneath there's another one that says: why always me?",
+      "ai": "big English football stadium with red seats at night in 2011, light blue crowd section celebrating, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "balo",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#6CABDD",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "45"
+          },
+          "x": 0.5,
+          "do": "flex",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "meter": 100,
+      "pop": "WHY ALWAYS ME?"
+    },
+    {
+      "text": "City won six one. But Balotelli never became the star everyone expected, and he went through more than ten clubs.",
+      "ai": "big English football stadium with red seats at night in 2011, light blue crowd section celebrating, floodlights",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "balo",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#6CABDD",
+          "kit": {
+            "shorts": "#FFFFFF",
+            "numcol": "#FFFFFF",
+            "num": "45"
+          },
+          "x": 0.5,
+          "do": "shrug",
+          "face": "normal"
+        }
+      ],
+      "pop": "6-1"
+    },
+    {
+      "text": "Ronaldinho, Adriano, Garrincha, Best, Maradona, Balotelli. They all had the talent to be the best in the world. And some of them were.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "diego",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#75AADB",
+          "kit": {
+            "stripe": "#FFFFFF",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "stand",
+          "face": "normal"
+        },
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "stand",
+          "face": "normal"
+        }
+      ],
+      "pop": "THEY ALL HAD IT"
+    },
+    {
+      "text": "But talent isn't enough: you need a strong mind, people who look after you, and sometimes, simply, luck.",
+      "ai": "dark empty football stadium at night with only one floodlight on, rain",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.5,
+          "do": "think",
+          "face": "sad"
+        }
+      ],
+      "pop": "TALENT ISN'T ENOUGH"
+    },
+    {
+      "text": "Now you tell me: who was the most wasted talent in history? Drop it in the comments, this one gets heated.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "dinho",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#A50044",
+          "kit": {
+            "stripe": "#004D98",
+            "shorts": "#004D98",
+            "numcol": "#FFD400",
+            "num": "10"
+          },
+          "x": 0.3,
+          "do": "shrug",
+          "face": "smug"
+        },
+        {
+          "id": "adriano",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#0A3D91",
+          "kit": {
+            "stripe": "#141414",
+            "shorts": "#141414",
+            "num": "10"
+          },
+          "x": 0.7,
+          "do": "point",
+          "face": "smug",
+          "facing": "left"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "THE MOST WASTED?"
+    },
+    {
+      "text": "Hit like, share it with that friend who says Adriano was better than Ronaldo, and subscribe to Football Uncovered: every day, a story they never told you.",
+      "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+      "scene": "stadium",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "bra10",
+          "type": "stickman",
+          "outfit": "jersey",
+          "band": "none",
+          "cloth": "#FFDF00",
+          "kit": {
+            "shorts": "#1E4FC2",
+            "numcol": "#1E8C3A",
+            "num": "10"
+          },
+          "x": 0.4,
+          "do": "wave",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Ronaldinho Won the Ballon d'Or and Ended Up in Jail",
+      "hook": "FROM BALLON D'OR TO JAIL",
+      "description": "Paraguay, 2020: a fake passport, 32 days in jail and a football tournament with the inmates.",
+      "comment_q": "Did you know? Was it unfair or his own fault?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Ronaldinho won the Ballon d'Or and fifteen years later he was in jail in Paraguay.",
+          "ai": "huge football stadium in Barcelona at night, packed crowd waving blue and red flags, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "BEST IN THE WORLD"
+        },
+        {
+          "text": "Years later, in Brazil, he built a pier in a protected area of a lake. He didn't pay the fine, and in 2018 a court seized his passport.",
+          "ai": "lake shore in southern Brazil with a wooden pier under construction, cloudy day",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "cop",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.8,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "NO PASSPORT"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "lake shore in southern Brazil with a wooden pier under construction, cloudy day",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And in March 2020 he entered Paraguay with his brother... using a fake Paraguayan passport. He was arrested at his hotel.",
+          "ai": "luxury hotel room with closed curtains and a police officer at the door, evening",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "scared",
+              "face": "shock"
+            },
+            {
+              "id": "cop",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1A237E",
+              "x": 0.75,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "FAKE PASSPORT"
+        },
+        {
+          "text": "The 2005 Ballon d'Or winner spent thirty-two days in a prison in Asunción. And inside, reports say, he played in a football tournament with the inmates.",
+          "ai": "grey prison corridor with metal bars and cell doors, cold light, Paraguay",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#FF8F00",
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "meter": 100,
+          "pop": "32 DAYS IN JAIL"
+        },
+        {
+          "text": "Then he spent months under arrest in a hotel, until in August he was allowed to go back to Brazil.",
+          "ai": "luxury hotel room with closed curtains and a police officer at the door, evening",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#FF8F00",
+              "x": 0.5,
+              "do": "think",
+              "face": "sad"
+            }
+          ],
+          "pop": "MONTHS DETAINED"
+        },
+        {
+          "text": "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.",
+          "ai": "luxury hotel room with closed curtains and a police officer at the door, evening",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "dinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "He Broke Argentina's Hearts, Then Lost Everything",
+      "hook": "THE EMPEROR WHO LOST IT ALL",
+      "description": "Adriano, Copa América 2004: the last-minute goal, his father's death and his 2024 letter.",
+      "comment_q": "Could Adriano have been better than Ronaldo?",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "In the 2004 Copa América final, Brazil was losing to Argentina in the last minute. And Adriano equalized. Brazil won on penalties.",
+          "ai": "football stadium in Lima in 2004 at night, crowd in yellow and white, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "happy"
+            },
+            {
+              "id": "arg2",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "2"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "LAST-MINUTE EQUALIZER"
+        },
+        {
+          "text": "Days later he was told his father had died. He was twenty-two. And he himself said he was never the same after that.",
+          "ai": "dark empty football stadium at night with only one floodlight on, rain",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#0A3D91",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "meter": 30,
+          "pop": "NEVER THE SAME"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "dark empty football stadium at night with only one floodlight on, rain",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#0A3D91",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "He started missing training, drinking, disappearing. Inter eventually let him go, and in Brazil he kept going back to his favela, Vila Cruzeiro.",
+          "ai": "colorful favela houses on a hill in Rio de Janeiro at dusk, narrow streets",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "pop": "BACK TO THE FAVELA"
+        },
+        {
+          "text": "In 2024 he wrote a letter that went around the world. He said, in his own words, that he was football's biggest waste.",
+          "ai": "colorful favela houses on a hill in Rio de Janeiro at dusk, narrow streets",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "sad"
+            }
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "'THE BIGGEST WASTE'"
+        },
+        {
+          "text": "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.",
+          "ai": "colorful favela houses on a hill in Rio de Janeiro at dusk, narrow streets",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "adriano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#0A3D91",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    },
+    {
+      "title": "His House Caught Fire, 2 Days Later He Humiliated United",
+      "hook": "WHY ALWAYS ME?",
+      "description": "Balotelli, October 2011: fireworks in the bathroom, firefighters and the 6-1 at Old Trafford.",
+      "comment_q": "The craziest player ever?",
+      "music": "jaunty-gumption",
+      "segments": [
+        {
+          "text": "And a crazier one. October 2011: at Mario Balotelli's house, fireworks are set off inside the bathroom. The house catches fire and firefighters have to come.",
+          "ai": "brick terraced houses in Manchester at night, a house with smoke coming out of a window, fire truck",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "balo",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "45"
+              },
+              "x": 0.4,
+              "do": "scared",
+              "face": "shock"
+            },
+            {
+              "id": "bombero",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#C62828",
+              "x": 0.75,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "BATHROOM FIRE"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "brick terraced houses in Manchester at night, a house with smoke coming out of a window, fire truck",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "balo",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "45"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Two days later, City play the derby at United's ground. Balotelli scores, lifts his shirt and underneath there's another one that says: why always me?",
+          "ai": "big English football stadium with red seats at night in 2011, light blue crowd section celebrating, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "balo",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "45"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "WHY ALWAYS ME?"
+        },
+        {
+          "text": "City won six one. But Balotelli never became the star everyone expected, and he went through more than ten clubs.",
+          "ai": "big English football stadium with red seats at night in 2011, light blue crowd section celebrating, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "balo",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "45"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "normal"
+            }
+          ],
+          "pop": "6-1"
+        },
+        {
+          "text": "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.",
+          "ai": "big English football stadium with red seats at night in 2011, light blue crowd section celebrating, floodlights",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "balo",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#6CABDD",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "45"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
