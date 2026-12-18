@@ -1,0 +1,97 @@
+name: "Muestras: música chill + voces + Short de ejemplo"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: "Guion para el Short de ejemplo"
+        required: false
+        default: scripts/done/futbol-es/2026-12-19-b-messi-primer-gol.json
+      voces:
+        description: "Voces para el ejemplo (separadas por espacio)"
+        required: false
+        default: "es-US-AlonsoNeural es-AR-TomasNeural es-MX-DaliaNeural"
+
+permissions:
+  contents: write
+
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fonts-dejavu
+          pip install -r requirements.txt edge-tts
+      - name: Bajar música libre (Kevin MacLeod, CC BY 4.0)
+        run: |
+          d=assets/music/stickman
+          while IFS='|' read -r slug name; do
+            [ -s "$d/$slug.mp3" ] && continue
+            url="https://incompetech.com/music/royalty-free/mp3-royaltyfree/$(python -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$name").mp3"
+            if curl -fsSL -m 60 -o "$d/$slug.mp3" "$url"; then echo "✓ $name"; else rm -f "$d/$slug.mp3"; echo "✗ $name"; fi
+          done <<'EOF'
+          carefree|Carefree
+          wallpaper|Wallpaper
+          local-forecast-elevator|Local Forecast - Elevator
+          life-of-riley|Life of Riley
+          investigations|Investigations
+          hyperfun|Hyperfun
+          pixel-peeker-polka-faster|Pixel Peeker Polka - faster
+          easy-lemon|Easy Lemon
+          funky-chunk|Funky Chunk
+          bossa-antigua|Bossa Antigua
+          daily-beetle|Daily Beetle
+          cipher|Cipher
+          EOF
+          ls -la $d
+          git config user.name "render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add $d
+          git diff --cached --quiet || { git commit -q -m "Música chill libre (Kevin MacLeod, CC BY 4.0) [skip ci]"; \
+            for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done; }
+      - name: Muestras de voces
+        run: python -m yt.voices
+      - name: Short de ejemplo con cada voz
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GUION: ${{ inputs.guion }}
+          VOCES: ${{ inputs.voces }}
+        run: |
+          mkdir -p muestras
+          cp voice-samples/*.mp3 muestras/
+          for v in $VOCES; do
+            python - "$GUION" "$v" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          for k in ("result", "result_partial"):
+              d.pop(k, None)
+          d["voice"] = sys.argv[2]
+          d["id"] = d["id"] + "-" + sys.argv[2].split("-")[2].replace("Neural", "").lower()
+          d["segments"] = []
+          d["shorts"] = d["shorts"][:1]
+          json.dump(d, open("/tmp/guion.json", "w"), ensure_ascii=False)
+          print(d["id"])
+          PY
+            python -m yt.build --no-upload /tmp/guion.json || continue
+            id=$(python -c "import json;print(json.load(open('/tmp/guion.json'))['id'])")
+            ch=$(python -c "import json;print(json.load(open('/tmp/guion.json'))['channel'])")
+            cp out/$ch/$id/short_1.mp4 "muestras/ejemplo-$id.mp4"
+          done
+          ls -la muestras
+      - name: Publicar (Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "muestras-${{ github.run_number }}" muestras/* --title "Muestras de voces y música (${{ github.run_number }})" \
+            --notes "Voces simpáticas para elegir y un Short de ejemplo con la música nueva de fondo."

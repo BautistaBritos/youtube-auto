@@ -26,7 +26,18 @@ MUSIC_TITLES = {
     "monkeys-spinning-monkeys": "Monkeys Spinning Monkeys", "fluffing-a-duck": "Fluffing a Duck",
     "sneaky-snitch": "Sneaky Snitch", "jaunty-gumption": "Jaunty Gumption",
     "volatile-reaction": "Volatile Reaction", "meatball-parade": "Meatball Parade",
+    # chill / divertidas (las baja el flujo «Música: bajar temas libres»)
+    "carefree": "Carefree", "wallpaper": "Wallpaper", "local-forecast-elevator": "Local Forecast - Elevator",
+    "life-of-riley": "Life of Riley", "investigations": "Investigations", "hyperfun": "Hyperfun",
+    "pixel-peeker-polka-faster": "Pixel Peeker Polka - faster", "easy-lemon": "Easy Lemon", "funky-chunk": "Funky Chunk",
+    "bossa-antigua": "Bossa Antigua", "daily-beetle": "Daily Beetle", "cipher": "Cipher",
 }
+# temas tensos/graves que molestan de fondo: se cambian por uno más alegre o chill
+TENSE = {"volatile-reaction"}
+CHILL = ["carefree", "wallpaper", "local-forecast-elevator", "life-of-riley", "investigations", "hyperfun",
+         "pixel-peeker-polka-faster", "easy-lemon", "funky-chunk", "bossa-antigua", "daily-beetle",
+         "fluffing-a-duck", "monkeys-spinning-monkeys", "jaunty-gumption", "sneaky-snitch", "meatball-parade"]
+MUSIC_VOL = 0.14  # sobre la música normalizada a -20 LUFS: queda ~20 dB por debajo de la voz
 CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
 DEFAULT_SCALE = {"dog": 0.5, "stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "lion": 0.85, "ptero": 0.8}
 HEIGHT = {"dog": 330, "stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "lion": 340, "ptero": 120}
@@ -37,8 +48,8 @@ MOVES = {"walk", "run", "flee", "chase", "sneak"}
 
 
 # ============================================================================ audio
-def _load(path: Path) -> np.ndarray:
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"],
+def _load(path: Path, af: str | None = None) -> np.ndarray:
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), *(["-af", af] if af else []), "-f", "f32le", "-ac", "2", "-ar", str(SR), "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).copy()
 
@@ -424,16 +435,19 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     mix = Mixer(total)
     for i, arr in enumerate(voices):
         mix.add_array(arr, starts[i], 1.0)
-    music = sh.get("music") or rnd.choice(sorted(MUSIC_TITLES))
+    music = sh.get("music")
+    ok = [c for c in CHILL if (MUSIC_DIR / f"{c}.mp3").exists()]
+    if (not music or music in TENSE or not (MUSIC_DIR / f"{music}.mp3").exists()) and ok:
+        music = ok[sum(map(ord, str(sh.get("title", "")))) % len(ok)]
     mpath = MUSIC_DIR / f"{music}.mp3"
     credits = []
     if mpath.exists():
-        m = _load(mpath)
+        m = _load(mpath, "highpass=f=220,lowpass=f=9000,loudnorm=I=-20:TP=-2")  # sin graves, volumen parejo
         n = int(total * SR)
         m = np.tile(m, (int(math.ceil(n / len(m))), 1))[:n]
         f = int(2.5 * SR)
         m[-f:] *= np.linspace(1, 0, f, dtype=np.float32)[:, None]
-        mix.add_array(m, 0, sh.get("music_volume", 0.13))
+        mix.add_array(m, 0, sh.get("music_volume", channel.get("music_volume", MUSIC_VOL)))
         credits.append(f"Música: \"{MUSIC_TITLES.get(music, music)}\" Kevin MacLeod (incompetech.com), CC BY 4.0"
                        if lang == "es" else
                        f"Music: \"{MUSIC_TITLES.get(music, music)}\" Kevin MacLeod (incompetech.com), CC BY 4.0")

@@ -101,6 +101,9 @@ def process(path: Path, do_upload: bool) -> bool:
         return False
     data = json.loads(path.read_text(encoding="utf-8"))
     ch = load_channel(data["channel"])
+    for k in ("voice", "voice_pitch", "voice_rate_short", "music_volume"):  # el guion puede probar otra voz o volumen
+        if data.get(k):
+            ch = {**ch, k: data[k]}
     lang = ch.get("language", "es")
     accent = ch.get("style", {}).get("accent", "#FFD400")
     work = WORK_DIR / data["id"]
