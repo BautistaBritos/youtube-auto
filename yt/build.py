@@ -26,6 +26,29 @@ CREDITS_HDR = {"es": "Imágenes:", "en": "Image credits:"}
 FULL_VIDEO = {"es": "🎬 Video completo:", "en": "🎬 Full video:"}
 
 
+
+PAR = {"misterios-es": "misterios-en", "stickman-es": "stickman-en", "futbol-es": "futbol-en"}
+PAR.update({v: k for k, v in list(PAR.items())})
+
+
+def engagement(ch_id, lang, question=None):
+    """Bloque fijo de la descripción: pregunta para comentar + like + suscripción + el canal del otro idioma."""
+    from .tiktok_variante import YT
+    name, handle = YT.get(ch_id, ("", ""))
+    other = YT.get(PAR.get(ch_id, ""), ("", ""))
+    lines = [f"💬 {question}"] if question else []
+    if lang == "es":
+        lines += ["👍 Si te sorprendió, dale like y dejá tu opinión en los comentarios: los leemos todos.",
+                  f"🔔 Suscribite a {name}: https://www.youtube.com/{handle}?sub_confirmation=1"]
+        if other[1]:
+            lines.append(f"🌎 ¿Hablás inglés? Seguinos también en {other[0]}: https://www.youtube.com/{other[1]}")
+    else:
+        lines += ["👍 If this surprised you, hit like and tell us what you think in the comments: we read them all.",
+                  f"🔔 Subscribe to {name}: https://www.youtube.com/{handle}?sub_confirmation=1"]
+        if other[1]:
+            lines.append(f"🌎 ¿Hablás español? Seguinos en {other[0]}: https://www.youtube.com/{other[1]}")
+    return "\n".join(lines) if handle else ""
+
 def log(msg):
     print(msg, flush=True)
 
@@ -145,6 +168,9 @@ def process(path: Path, do_upload: bool) -> bool:
 
     hs = [h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])]
     description = data.get("description", "").strip()
+    eng = engagement(ch["id"], lang, data.get("comment_q"))
+    if eng:
+        description += "\n\n" + eng
     if hs:  # hasta 15 (más de 15 = YouTube ignora todos); los 3 primeros se ven arriba del título
         description += "\n\n" + " ".join(hs[:15])
     credits = sorted(set(info["credits"] + [c for *_, si in shorts for c in si["credits"]]))
@@ -174,6 +200,9 @@ def process(path: Path, do_upload: bool) -> bool:
             for j, sh, sp, si in shorts:
                 title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
                 desc = sh.get("description", "").strip()
+                eng = engagement(ch["id"], lang, sh.get("comment_q") or data.get("comment_q"))
+                if eng:
+                    desc += "\n\n" + eng
                 if long_id:
                     desc += f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{long_id}"
                 if data.get("engine") == "stickman" and si.get("credits"):

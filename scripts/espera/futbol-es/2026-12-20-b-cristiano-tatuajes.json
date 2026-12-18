@@ -149,7 +149,7 @@
           "pop": "DONA SANGRE"
         },
         {
-          "text": "¡Suscribite para más secretos del fútbol!",
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
           "ai": "clean blood donation room with a reclining chair and a blood bag, soft light",
           "scene": "plains",
           "cam": "close",
@@ -246,7 +246,7 @@
           "pop": "YA SABÉS POR QUÉ"
         },
         {
-          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "text": "¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
           "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
           "scene": "stadium",
           "cam": "close",
@@ -271,5 +271,6 @@
         }
       ]
     }
-  ]
+  ],
+  "comment_q": "¿Sabías por qué Cristiano no tiene tatuajes?"
 }

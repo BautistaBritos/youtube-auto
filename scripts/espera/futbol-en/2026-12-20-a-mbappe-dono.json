@@ -131,7 +131,7 @@
           "pop": "A FORTUNE"
         },
         {
-          "text": "Subscribe for more football secrets!",
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
           "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
           "scene": "stadium",
           "cam": "close",
@@ -228,7 +228,7 @@
           "pop": "AN HONOR"
         },
         {
-          "text": "Did you know? Hit like, share it and subscribe! The full video is on the channel.",
+          "text": "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.",
           "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
           "scene": "stadium",
           "cam": "close",
@@ -253,5 +253,6 @@
         }
       ]
     }
-  ]
+  ],
+  "comment_q": "Which player do you think is the most generous?"
 }

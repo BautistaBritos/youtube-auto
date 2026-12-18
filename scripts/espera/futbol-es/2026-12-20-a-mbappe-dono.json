@@ -131,7 +131,7 @@
           "pop": "UNA FORTUNA"
         },
         {
-          "text": "¡Suscribite para más secretos del fútbol!",
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
           "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
           "scene": "stadium",
           "cam": "close",
@@ -228,7 +228,7 @@
           "pop": "UN HONOR"
         },
         {
-          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "text": "¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
           "ai": "big football stadium in Moscow in 2018, night, floodlights, confetti, crowd in blue",
           "scene": "stadium",
           "cam": "close",
@@ -253,5 +253,6 @@
         }
       ]
     }
-  ]
+  ],
+  "comment_q": "¿Qué jugador te parece el más generoso?"
 }

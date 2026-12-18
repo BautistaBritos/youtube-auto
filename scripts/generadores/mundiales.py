@@ -453,9 +453,10 @@ FINAL = [
 LONG = (HOOK + PELOTAS + CAJA + MARACANAZO + SANTIAGO_ + PICKLES + TARJETAS + [MIDCTA] + FANTASMA + KUWAIT + GUERRA
         + ROBO83 + RAPIDO + INDIA_ + ZIDANE + SUDAFRICA + MANO + FINAL)
 
-END_SHORT = ("¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
-             "Did you know? Hit like, share it and subscribe! The full video is on the channel.")
-MID_SHORT = ("¡Suscribite para más secretos del fútbol!", "Subscribe for more football secrets!")
+END_SHORT = ("¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
+             "Did you know? Tell me in the comments, hit like and subscribe to Football Uncovered: a new story every day.")
+MID_SHORT = ("Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+             "If you're enjoying this, hit like and subscribe, because the best part is coming.")
 
 
 def short(items, mid_after, first=None):

@@ -38,5 +38,9 @@ renderice tiene que seguir esto.
 - Arranque brutal (primeros 15 s), loops abiertos, cambios de ángulo cada 60-90 s.
 - Shorts: aún más rápidos, gancho en la primera frase, remate que invite a re-ver.
 - **Siempre pedir la suscripción**: en los Shorts a la mitad (bloque `cta` con botón rojo
-  animado) y al final; en los largos al 30-40 % y al final. Natural, en una frase.
+  animado) y al final; en los largos al 30-40 % y al final. Natural, en una frase, con ganas.
+  - Mitad: like + suscripción («si te está gustando, dale like y suscribite, que lo mejor viene ahora»).
+  - Final: una PREGUNTA concreta para comentar (¿Messi o Cristiano? ¿vos sobrevivías?) + like + suscripción.
+  - `comment_q` en el guion (y en cada Short): la pregunta que encabeza la descripción. yt/build.py agrega
+    solo el bloque de like/comentarios/suscripción y el link al canal del otro idioma.
 - Voz: la de español queda como está (es-MX-JorgeNeural); inglés AndrewMultilingual.

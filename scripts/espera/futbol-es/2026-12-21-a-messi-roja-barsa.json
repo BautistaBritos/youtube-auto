@@ -157,7 +157,7 @@
           "pop": "SUPERCOPA 2021"
         },
         {
-          "text": "¡Suscribite para más secretos del fútbol!",
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
           "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
           "scene": "stadium",
           "cam": "close",
@@ -298,7 +298,7 @@
           "pop": "SOLO UNA"
         },
         {
-          "text": "¿Lo sabías? ¡Dale like, compartilo y suscribite a Fútbol Oculto! El video completo está en el canal.",
+          "text": "¿Lo sabías? Contámelo en los comentarios, dale like y suscribite a Fútbol Oculto: todos los días hay una historia nueva.",
           "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
           "scene": "stadium",
           "cam": "close",
@@ -323,5 +323,6 @@
         }
       ]
     }
-  ]
+  ],
+  "comment_q": "¿Fue justa esa roja a Messi?"
 }
