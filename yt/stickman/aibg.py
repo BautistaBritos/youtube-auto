@@ -24,6 +24,9 @@ def _key(prompt):
     return hashlib.sha1(prompt.encode()).hexdigest()[:16]
 
 
+_SIN_CUPO = []
+
+
 def generate(prompt, outdir: Path, log=print, seed=7):
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
     if not acc or not tok:
@@ -33,6 +36,8 @@ def generate(prompt, outdir: Path, log=print, seed=7):
     out = outdir / f"ai_{_key(full)}.jpg"
     if out.exists():
         return out
+    if _SIN_CUPO:  # ya se gastó el cupo diario gratis: no insistir en esta corrida
+        return None
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{MODEL}"
     body = {"prompt": full, "steps": 8}
     for attempt in range(3):
@@ -45,6 +50,9 @@ def generate(prompt, outdir: Path, log=print, seed=7):
                     return out
             log(f"   ! fondo IA: HTTP {r.status_code} {r.text[:160]}")
             if r.status_code in (400, 401, 403):
+                return None
+            if r.status_code == 429 and "daily free allocation" in r.text:
+                _SIN_CUPO.append(1)
                 return None
         except Exception as e:  # noqa: BLE001
             log(f"   ! fondo IA: {e}")

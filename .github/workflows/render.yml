@@ -33,6 +33,13 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Fondos IA ya generados (no gastar el cupo dos veces)
+        uses: actions/cache@v4
+        with:
+          path: work/_aibg
+          key: aibg-${{ matrix.channel }}-${{ github.run_id }}
+          restore-keys: aibg-${{ matrix.channel }}-
+
       - name: Instalar ffmpeg y dependencias
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
