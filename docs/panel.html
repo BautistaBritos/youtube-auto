@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panel de canales</title>
+<style>
+:root{--bg:#0f1115;--card:#181b21;--line:#262a33;--txt:#e9eaee;--mut:#8b93a3;--ok:#2EE06F;--warn:#FFB020;--acc:#4C8DFF}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+h1{font-size:20px;margin:0}.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.mut{color:var(--mut);font-size:12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:6px 12px;cursor:pointer;font-size:13px}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.k b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.k small{color:var(--mut)}
+.up{color:var(--ok);font-size:12px}.warn{color:var(--warn)}
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px;margin-top:12px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer}
+.ch h3{margin:0 0 8px;font-size:15px}.row{display:flex;justify-content:space-between;gap:8px;margin:3px 0}
+.row span:last-child{font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin-top:12px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:500;font-size:12px;cursor:pointer;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums}
+td a{color:var(--txt);text-decoration:none}td a:hover{text-decoration:underline}
+.pill{font-size:11px;border-radius:6px;padding:1px 6px;background:#2a2f3a;color:#c9cfdb;margin-right:6px}
+.pill.s{background:#3a2330;color:#ff8fb1}.pill.l{background:#1f3326;color:#7ee2a0}
+.bar{height:4px;background:var(--acc);border-radius:2px;margin-top:4px}
+.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}
+select{background:var(--card);color:var(--txt);border:1px solid var(--line);border-radius:8px;padding:5px 8px}
+.top3 td:first-child{font-weight:600}
+</style>
+</head>
+<body><div class="wrap">
+<div class="top"><h1>Panel de canales</h1><span class="mut" id="upd">Cargando…</span></div>
+<div class="tabs" id="tabs"></div>
+<div id="view"></div>
+<p class="mut" style="margin-top:18px">Datos públicos de YouTube, se actualizan solos cada 2 horas. Estado de la cola y límites: <a style="color:var(--acc)" href="estado.html">estado.html</a>. TikTok no está: su API no da estadísticas sin una app aprobada.</p>
+</div>
+<script>
+const NAMES={"futbol-es":"Fútbol Oculto","futbol-en":"Football Uncovered","misterios-es":"Lo Que Ocultó la Historia",
+ "misterios-en":"What History Hid","stickman-es":"Stickman vs la Historia","stickman-en":"Stickman vs History"};
+const ORDER=Object.keys(NAMES);
+let D=null, sel=localStorage.getItem("panel-ch")||"todos", sortKey="published", typeF="all";
+const fmt=n=>(n||0).toLocaleString("es-AR");
+function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(s<3600)return Math.max(1,Math.round(s/60))+" min";
+ if(s<86400)return Math.round(s/3600)+" h";return Math.round(s/86400)+" d"}
+const isShort=v=>(v.secs||0)<=180;
+function today(v){const d=new Date(v.published),n=new Date();return (n-d)<86400000}
+function delta(ch,key){const h=D.history||{};const days=Object.keys(h).sort();if(days.length<2)return null;
+ const a=h[days[days.length-2]][ch],b=h[days[days.length-1]][ch];return a&&b?b[key]-a[key]:null}
+function channelSummary(ch){const c=D.channels[ch];if(!c)return null;const vs=c.videos||[];
+ const sh=vs.filter(isShort),lg=vs.filter(v=>!isShort(v));const last=vs.reduce((m,v)=>!m||v.published>m.published?v:m,null);
+ const top=[...vs].sort((a,b)=>b.views-a.views)[0];
+ return {c,vs,sh,lg,last,top,today:vs.filter(today).length,likes:vs.reduce((s,v)=>s+(v.likes||0),0),coms:vs.reduce((s,v)=>s+(v.comments||0),0)}}
+function tabs(){const t=document.getElementById("tabs");t.innerHTML="";
+ [["todos","Todos"],...ORDER.map(c=>[c,NAMES[c]])].forEach(([k,l])=>{const b=document.createElement("button");
+  b.className="tab"+(sel===k?" on":"");b.textContent=l;b.onclick=()=>{sel=k;localStorage.setItem("panel-ch",k);render()};t.appendChild(b)})}
+function kpis(list){const S=list.map(channelSummary).filter(Boolean);
+ const sum=f=>S.reduce((s,x)=>s+f(x),0);const dv=list.map(c=>delta(c,"views")).filter(x=>x!==null);
+ const ds=list.map(c=>delta(c,"subs")).filter(x=>x!==null);
+ const last=S.map(x=>x.last).filter(Boolean).sort((a,b)=>b.published.localeCompare(a.published))[0];
+ return `<div class="grid">
+ <div class="k"><small>Vistas totales</small><b>${fmt(sum(x=>x.c.views))}</b>${dv.length?`<span class="up">+${fmt(dv.reduce((a,b)=>a+b,0))} desde ayer</span>`:""}</div>
+ <div class="k"><small>Suscriptores</small><b>${fmt(sum(x=>x.c.subs))}</b>${ds.length?`<span class="up">+${fmt(ds.reduce((a,b)=>a+b,0))} desde ayer</span>`:""}</div>
+ <div class="k"><small>Videos (Shorts / largos)</small><b>${fmt(sum(x=>x.vs.length))}</b><small>${fmt(sum(x=>x.sh.length))} / ${fmt(sum(x=>x.lg.length))}</small></div>
+ <div class="k"><small>Subidos en 24 h</small><b>${fmt(sum(x=>x.today))}</b><small>último hace ${last?ago(last.published):"—"}</small></div>
+ <div class="k"><small>Likes / comentarios</small><b>${fmt(sum(x=>x.likes))}</b><small>${fmt(sum(x=>x.coms))} comentarios</small></div>
+ <div class="k"><small>En cola / en espera</small><b>${fmt(sum(x=>x.c.queue||0))}</b><small>${fmt(sum(x=>x.c.waiting||0))} en espera</small></div>
+ </div>`}
+function cards(){return `<div class="chs">${ORDER.map(ch=>{const s=channelSummary(ch);if(!s)return"";
+ const dv=delta(ch,"views");return `<div class="ch" onclick="sel='${ch}';localStorage.setItem('panel-ch','${ch}');render()">
+ <h3>${NAMES[ch]} ${s.c.paused?'<span class="warn" title="YouTube frenó las subidas por hoy">⏸</span>':""}</h3>
+ <div class="row"><span>Vistas</span><span>${fmt(s.c.views)}${dv!==null?` <span class="up">+${fmt(dv)}</span>`:""}</span></div>
+ <div class="row"><span>Suscriptores</span><span>${fmt(s.c.subs)}</span></div>
+ <div class="row"><span>Videos</span><span>${s.vs.length} (${s.sh.length} Shorts, ${s.lg.length} largos)</span></div>
+ <div class="row"><span>Subidos en 24 h</span><span>${s.today} · último hace ${s.last?ago(s.last.published):"—"}</span></div>
+ <div class="row"><span>En cola / espera</span><span>${s.c.queue||0} / ${s.c.waiting||0}</span></div>
+ <div class="row mut"><span>Más visto</span><span>${s.top?fmt(s.top.views):"—"}</span></div>
+ <div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${s.top?s.top.title:""}</div></div>`}).join("")}</div>`}
+function table(list){let vs=list.flatMap(ch=>(D.channels[ch]?.videos||[]).map(v=>({...v,ch})));
+ if(typeF==="s")vs=vs.filter(isShort);if(typeF==="l")vs=vs.filter(v=>!isShort(v));
+ vs.sort((a,b)=>sortKey==="published"?b.published.localeCompare(a.published):(b[sortKey]||0)-(a[sortKey]||0));
+ const max=Math.max(1,...vs.map(v=>v.views||0));
+ return `<div class="filters"><b>Videos</b>
+ <select onchange="typeF=this.value;render()"><option value="all"${typeF==="all"?" selected":""}>Todos</option><option value="s"${typeF==="s"?" selected":""}>Shorts</option><option value="l"${typeF==="l"?" selected":""}>Largos</option></select>
+ <select onchange="sortKey=this.value;render()">${[["published","Más nuevos"],["views","Más vistos"],["likes","Más likes"],["comments","Más comentarios"]].map(([k,l])=>`<option value="${k}"${sortKey===k?" selected":""}>${l}</option>`).join("")}</select>
+ <span class="mut">${vs.length} videos</span></div>
+ <table><thead><tr><th>Video</th>${list.length>1?"<th>Canal</th>":""}<th>Subido</th><th style="text-align:right">Vistas</th><th style="text-align:right">Likes</th><th style="text-align:right">Coment.</th></tr></thead><tbody>
+ ${vs.slice(0,300).map(v=>`<tr><td><span class="pill ${isShort(v)?"s":"l"}">${isShort(v)?"Short":"Largo"}</span><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">${v.title.replace(/</g,"&lt;")}</a>${v.privacy!=="public"?` <span class="warn">(${v.privacy})</span>`:""}<div class="bar" style="width:${Math.max(1,100*(v.views||0)/max)}%"></div></td>
+ ${list.length>1?`<td class="mut">${NAMES[v.ch]}</td>`:""}<td class="mut">hace ${ago(v.published)}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.likes)}</td><td class="n">${fmt(v.comments)}</td></tr>`).join("")}
+ </tbody></table>`}
+function render(){tabs();const list=sel==="todos"?ORDER:[sel];
+ document.getElementById("view").innerHTML=kpis(list)+(sel==="todos"?cards():"")+table(list)}
+fetch("stats.json?t="+Date.now()).then(r=>r.json()).then(d=>{D=d;
+ document.getElementById("upd").textContent="Actualizado hace "+ago(d.generated.replace(/Z?$/,"Z"))+" ("+new Date(d.generated.replace(/Z?$/,"Z")).toLocaleString("es-AR",{dateStyle:"short",timeStyle:"short"})+")";render()})
+ .catch(e=>{document.getElementById("view").textContent="No se pudieron cargar los datos: "+e})
+</script>
+</body></html>

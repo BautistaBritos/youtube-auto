@@ -3,7 +3,7 @@ name: Estadísticas de los canales
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 15 * * *"
+    - cron: "17 */2 * * *"
 
 permissions:
   contents: write
@@ -26,10 +26,11 @@ jobs:
           YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
           YT_TOKEN_FUTBOL_EN: ${{ secrets.YT_TOKEN_FUTBOL_EN }}
         run: python -m yt.stats
+      - run: python -m yt.panel_datos
       - run: |
           git config user.name "render-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/stats
+          git add data/stats docs/stats.json docs/historial.json
           git diff --cached --quiet && exit 0
-          git commit -q -m "Estadísticas [skip ci]"
+          git commit -q -m "Estadísticas"
           for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
