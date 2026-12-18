@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-18-e-dos-bombas",
+  "channel": "misterios-es",
+  "title": "Sobrevivió a las dos bombas atómicas (y vivió hasta los 93)",
+  "description": "Tsutomu Yamaguchi estaba en Hiroshima el 6 de agosto de 1945. Volvió a su casa... en Nagasaki. Historia real.",
+  "comment_q": "¿Suerte o la peor mala suerte de la historia?",
+  "tags": [
+    "hiroshima",
+    "nagasaki",
+    "tsutomu yamaguchi",
+    "bomba atomica",
+    "segunda guerra mundial",
+    "sobreviviente",
+    "historia real",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "SOBREVIVIÓ A LAS DOS BOMBAS",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Sobrevivió a las dos bombas atómicas (y vivió hasta los 93)",
+      "description": "Tsutomu Yamaguchi estaba en Hiroshima el 6 de agosto de 1945. Volvió a su casa... en Nagasaki. Historia real.",
+      "hook": "SOBREVIVIÓ A LAS DOS BOMBAS",
+      "comment_q": "¿Suerte o la peor mala suerte de la historia?",
+      "segments": [
+        {
+          "text": "Este hombre sobrevivió a las dos bombas atómicas. Primero Hiroshima. Y tres días después, Nagasaki.",
+          "visuals": [
+            "card:2 BOMBAS|1 hombre",
+            "wiki:Atomic bombing of Hiroshima",
+            "nuclear explosion mushroom cloud"
+          ]
+        },
+        {
+          "text": "Se llamaba Tsutomu Yamaguchi. El seis de agosto de 1945 estaba en Hiroshima por trabajo, a unos tres kilómetros de donde cayó la bomba. Se quemó la cara y los brazos, y quedó casi sordo.",
+          "visuals": [
+            "wiki:Hiroshima after the bomb",
+            "old japanese city ruins",
+            "card:6 DE AGOSTO|Hiroshima"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "old japanese city ruins"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Al día siguiente, vendado, tomó un tren a su casa. ¿Su ciudad? Nagasaki. El nueve de agosto le estaba contando a su jefe lo de la bomba... cuando cayó la segunda.",
+          "visuals": [
+            "old steam train japan",
+            "card:9 DE AGOSTO|Nagasaki",
+            "wiki:Atomic bombing of Nagasaki"
+          ]
+        },
+        {
+          "text": "Sobrevivió otra vez. Japón lo reconoció oficialmente como sobreviviente de las dos bombas, y murió en 2010, con noventa y tres años. ¿Suerte, o la peor mala suerte de la historia? Comentalo.",
+          "visuals": [
+            "card:93 AÑOS|Sobrevivió a las dos",
+            "wiki:Nagasaki Peace Park",
+            "sunrise light"
+          ]
+        },
+        {
+          "text": "Dale like y suscribite: todos los días, una historia real que no te contaron.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "sunrise light"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "huQrMpVZOfE"
+    ],
+    "rendered_at": "2026-12-18T14:55:11Z"
+  }
+}

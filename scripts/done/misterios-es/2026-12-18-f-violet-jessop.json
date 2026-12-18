@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-18-f-violet-jessop",
+  "channel": "misterios-es",
+  "title": "Sobrevivió al Titanic... y a sus dos barcos gemelos",
+  "description": "Violet Jessop estuvo en el choque del Olympic, en el Titanic y en el hundimiento del Britannic. Historia real.",
+  "comment_q": "¿Vos te subías a un cuarto barco?",
+  "tags": [
+    "titanic",
+    "violet jessop",
+    "britannic",
+    "olympic",
+    "la mujer inhundible",
+    "historia real",
+    "naufragio",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "LA MUJER INHUNDIBLE",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Sobrevivió al Titanic... y a sus dos barcos gemelos",
+      "description": "Violet Jessop estuvo en el choque del Olympic, en el Titanic y en el hundimiento del Britannic. Historia real.",
+      "hook": "LA MUJER INHUNDIBLE",
+      "comment_q": "¿Vos te subías a un cuarto barco?",
+      "segments": [
+        {
+          "text": "Esta mujer estuvo en el Titanic. Y también en los otros dos barcos gemelos. Y sobrevivió a los tres desastres.",
+          "visuals": [
+            "card:3 BARCOS|3 desastres",
+            "wiki:Violet Jessop",
+            "wiki:RMS Titanic"
+          ]
+        },
+        {
+          "text": "Se llamaba Violet Jessop y era camarera. En 1911 trabajaba en el Olympic, el gemelo del Titanic, cuando chocó contra un buque de guerra. No se hundió.",
+          "visuals": [
+            "wiki:RMS Olympic",
+            "old ship collision",
+            "card:1911|El Olympic choca"
+          ]
+        },
+        {
+          "text": "Al año siguiente se subió al Titanic. Esa noche la mandaron a un bote salvavidas y le pusieron un bebé en los brazos para que lo cuidara.",
+          "visuals": [
+            "wiki:Titanic lifeboat 1912",
+            "night ocean waves dark",
+            "card:1912|Titanic"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "night ocean waves dark"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y en 1916, en plena guerra, era enfermera en el Britannic, el tercer gemelo. Chocó con una mina y se hundió. Ella saltó del bote, se golpeó la cabeza... y sobrevivió otra vez. ¿Vos te subías a un cuarto barco? Comentalo.",
+          "visuals": [
+            "wiki:HMHS Britannic",
+            "card:1916|Britannic",
+            "sunrise light"
+          ]
+        },
+        {
+          "text": "Dale like y suscribite: todos los días, una historia real que no te contaron.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "sunrise light"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "sPgBk4W7vgk"
+    ],
+    "rendered_at": "2026-12-18T14:57:02Z"
+  }
+}
