@@ -298,9 +298,10 @@
     }
   ],
   "result": {
-    "short_ids": [
+    "short_ids": [],
+    "rendered_at": "2026-12-18T16:57:53Z",
+    "borrados_por_duplicado": [
       "Bqfit8nE_yg"
-    ],
-    "rendered_at": "2026-12-18T16:57:53Z"
+    ]
   }
 }

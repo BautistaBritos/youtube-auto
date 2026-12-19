@@ -324,9 +324,10 @@
     }
   ],
   "result": {
-    "short_ids": [
+    "short_ids": [],
+    "rendered_at": "2026-12-18T16:58:44Z",
+    "borrados_por_duplicado": [
       "iV9zT3L0cDI"
-    ],
-    "rendered_at": "2026-12-18T16:58:44Z"
+    ]
   }
 }

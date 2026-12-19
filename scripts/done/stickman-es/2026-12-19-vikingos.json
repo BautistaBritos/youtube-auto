@@ -1812,13 +1812,14 @@
     }
   ],
   "result": {
-    "short_ids": [
+    "short_ids": [],
+    "rendered_at": "2026-12-18T05:31:50Z",
+    "duration": 486.93727083333334,
+    "video_id": "vwSBvjkZ-NM",
+    "borrados_por_duplicado": [
       "Od9t7HtFG14",
       "caUVJ7ZO744",
       "cv_D2i_cZgQ"
-    ],
-    "rendered_at": "2026-12-18T05:31:50Z",
-    "duration": 486.93727083333334,
-    "video_id": "vwSBvjkZ-NM"
+    ]
   }
 }

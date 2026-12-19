@@ -277,9 +277,10 @@
     }
   ],
   "result": {
-    "short_ids": [
+    "short_ids": [],
+    "rendered_at": "2026-12-18T16:56:04Z",
+    "borrados_por_duplicado": [
       "keC_N3SFGRg"
-    ],
-    "rendered_at": "2026-12-18T16:56:04Z"
+    ]
   }
 }
