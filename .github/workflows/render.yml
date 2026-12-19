@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: render
@@ -103,3 +104,9 @@ jobs:
             git commit -m "Videos procesados [skip ci]"
             for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
           fi
+
+      - name: Actualizar el panel con lo recién subido
+        if: always() && steps.q.outputs.go == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stats.yml --ref main -R ${{ github.repository }} || true

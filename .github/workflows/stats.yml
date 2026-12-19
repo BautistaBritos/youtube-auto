@@ -3,10 +3,14 @@ name: Estadísticas de los canales
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 * * * *"  # cada hora (GitHub a veces atrasa o saltea corridas); además lo dispara cada render
 
 permissions:
   contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
 
 jobs:
   stats:
