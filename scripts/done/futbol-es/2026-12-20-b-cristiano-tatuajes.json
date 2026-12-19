@@ -272,5 +272,11 @@
       ]
     }
   ],
-  "comment_q": "¿Sabías por qué Cristiano no tiene tatuajes?"
+  "comment_q": "¿Sabías por qué Cristiano no tiene tatuajes?",
+  "result": {
+    "short_ids": [
+      "T9HiwgSkWkY"
+    ],
+    "rendered_at": "2026-12-19T05:00:48Z"
+  }
 }
