@@ -254,5 +254,11 @@
       ]
     }
   ],
-  "comment_q": "Which player do you think is the most generous?"
+  "comment_q": "Which player do you think is the most generous?",
+  "result": {
+    "short_ids": [
+      "alkBz6n5ZF8"
+    ],
+    "rendered_at": "2026-12-19T04:59:06Z"
+  }
 }
