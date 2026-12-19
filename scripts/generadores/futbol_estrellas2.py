@@ -8,7 +8,7 @@ import mundiales as M  # noqa: E402
 from mundiales import J, MAN, S, build, short  # noqa: E402
 from futbol_estrellas import CAMPNOU, CR7, KID, MBAPPE, MESSI_BAR, ROOT  # noqa: E402
 
-M.TEAMS.update({
+M.add_teams({
     "rma": ("#FFFFFF", {"shorts": "#FFFFFF", "numcol": "#1A237E"}),
     "psg": ("#1A2A5A", {"stripe": "#C8102E", "shorts": "#1A2A5A", "numcol": "#FFFFFF"}),
     "alb": ("#FFFFFF", {"shorts": "#141414", "numcol": "#141414"}),

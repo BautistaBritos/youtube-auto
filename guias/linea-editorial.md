@@ -66,3 +66,14 @@ Patrones vistos (dic. 2026):
 - `python -m yt.comentarios` (corre con las estadísticas cada 2 h) deja los comentarios en `data/comentarios/latest.md` y en el panel.
 - Si alguien pide un jugador, tema o época concreta: hacer un **Short** rápido (no un video largo) y nombrar al que lo pidió de forma genérica («nos lo pidieron en los comentarios»). El público se queda, lo comparte y comenta más.
 - Cierre de Shorts y descripción: además de like y suscripción, invitar a **pedir el próximo tema en los comentarios**.
+
+## Muñecos de fútbol reconocibles (pedido del dueño, 19/12)
+- Cada jugador con la camiseta del equipo del que se habla (Messi en el Barça = azulgrana; en la selección = albiceleste; en Miami = rosa).
+- `TEAMS` en scripts/generadores/mundiales.py tiene el dibujo real: rayas, rayas horizontales (`hoops`), franja de Boca (`band`), banda de River (`sash`), franja del PSG (`center`), mangas y medias. Para sumar equipos usar `M.add_teams(...)` (no pisa los buenos).
+- `LOOKS` (mismo archivo) le pone pelo/peinado/barba según el `id` del muñeco (`messi`, `cr7`, `mbappe`, `diego`...). Si aparece un jugador nuevo, agregarlo ahí.
+
+## Qué suma suscriptores (análisis 19/12)
+- Fútbol Oculto pasó de 3 a 28 subs en un día con Shorts de Cristiano/Messi/Mbappé y el cierre pidiendo like + suscripción + qué jugador quieren. Football Uncovered +9.
+- Misterios en español: los Shorts de sobrevivientes y récords (dos bombas, Titanic) superan las 1.000 vistas.
+- Stickman en español: los mitos («Los vikingos nunca usaron cascos con cuernos») rinden más que «¿Sobrevivirías?».
+- Los videos largos casi no tienen vistas: priorizar Shorts; en fútbol, el largo semanal se mantiene.

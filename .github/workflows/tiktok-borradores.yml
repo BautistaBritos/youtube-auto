@@ -1,8 +1,7 @@
 name: "TikTok: borradores diarios"
 
 on:
-  schedule:
-    - cron: "47 19 * * *"
+  # sin horario: se corre a mano cuando el dueño pide los TikToks (así no gasta el cupo diario de fondos IA de YouTube)
   workflow_dispatch:
     inputs:
       maximo:

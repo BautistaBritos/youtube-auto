@@ -1,0 +1,217 @@
+{
+  "id": "2026-12-23-a-tregua-1914",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "In the Middle of a War, They Stopped to Play Football",
+  "hook": "THEY STOPPED THE WAR",
+  "thumbnail_text": "THEY STOPPED THE WAR",
+  "music": "bossa-antigua",
+  "comment_q": "Could something like this happen today?",
+  "description": "Christmas 1914: British and German soldiers made truces on the front and played improvised matches in no man's land.",
+  "hashtags": [
+    "#christmastruce",
+    "#christmas",
+    "#1914",
+    "#ww1",
+    "#history",
+    "#footballhistory",
+    "#christmas1914",
+    "#peace",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "christmas truce 1914",
+    "ww1 christmas football match",
+    "christmas in the trenches",
+    "football in the war",
+    "christmas truce football",
+    "christmas history",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "In the Middle of a War, They Stopped to Play Football",
+      "hook": "THEY STOPPED THE WAR",
+      "description": "Christmas 1914: British and German soldiers made truces on the front and played improvised matches in no man's land.",
+      "comment_q": "Could something like this happen today?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "In the middle of a war, soldiers put down their weapons... to play football.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.35,
+              "do": "wave",
+              "face": "happy"
+            },
+            {
+              "id": "aleman",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5E6B55",
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THEY STOPPED THE WAR"
+        },
+        {
+          "text": "Christmas 1914, World War One. British and German soldiers facing each other from the trenches.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.3,
+              "do": "crouch",
+              "face": "scared"
+            },
+            {
+              "id": "aleman",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5E6B55",
+              "x": 0.75,
+              "do": "crouch",
+              "face": "scared",
+              "facing": "left"
+            }
+          ],
+          "pop": "CHRISTMAS 1914"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And in several places along the front they made truces: they sang carols, swapped food and played improvised matches in no man's land.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "aleman",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5E6B55",
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "MATCHES IN NO MAN'S LAND"
+        },
+        {
+          "text": "Nobody agrees on the score: some say two-one to the British, others three-two to the Germans. Could something like this happen today? Tell me in the comments.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.5,
+              "do": "shrug",
+              "face": "happy"
+            }
+          ],
+          "pop": "2-1 OR 3-2?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "snowy World War I no man's land at Christmas 1914, trenches, barbed wire, soldiers playing football, misty morning",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "soldado",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#6D5D3B",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

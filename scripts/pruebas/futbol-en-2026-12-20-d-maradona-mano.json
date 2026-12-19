@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-20-d-maradona-mano",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Maradona Cheated... Then Scored the Goal of the Century",
+  "hook": "CHEAT AND GENIUS",
+  "thumbnail_text": "CHEAT AND GENIUS",
+  "music": "easy-lemon",
+  "comment_q": "Was the hand of God cheating or genius?",
+  "description": "Mexico 1986, Argentina vs England: the hand of God and, 4 minutes later, the goal of the century. Same game, same player.",
+  "hashtags": [
+    "#maradona",
+    "#handofgod",
+    "#goalofthecentury",
+    "#argentina",
+    "#england",
+    "#mexico86",
+    "#worldcup",
+    "#diego",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona hand of god",
+    "goal of the century maradona",
+    "argentina england 1986",
+    "maradona vs england",
+    "1986 world cup",
+    "hand of god goal",
+    "diego maradona",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona Cheated... Then Scored the Goal of the Century",
+      "hook": "CHEAT AND GENIUS",
+      "description": "Mexico 1986, Argentina vs England: the hand of God and, 4 minutes later, the goal of the century. Same game, same player.",
+      "comment_q": "Was the hand of God cheating or genius?",
+      "music": "easy-lemon",
+      "segments": [
+        {
+          "text": "Maradona cheated... and four minutes later he scored the goal of the century. In the same game.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CHEAT AND GENIUS"
+        },
+        {
+          "text": "Mexico 1986, quarter-final against England. Minute fifty-one: he jumps with the keeper and puts it in with his hand.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "WITH HIS HAND!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Afterwards he said it was a little with his head and a little with the hand of God.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "pop": "THE HAND OF GOD"
+        },
+        {
+          "text": "And four minutes later he picks up the ball in his own half and dribbles past half the England team. Voted goal of the century. Cheating or genius? Tell me in the comments.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "eng6",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "6"
+              },
+              "x": 0.6,
+              "do": "scared",
+              "face": "shock"
+            },
+            {
+              "id": "eng4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "4"
+              },
+              "x": 0.85,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "GOAL OF THE CENTURY"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

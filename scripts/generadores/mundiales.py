@@ -25,6 +25,61 @@ TEAMS = {
     "slv": ("#0F47AF", {"shorts": "#FFFFFF"}),
     "hon": ("#FFFFFF", {"shorts": "#0F47AF", "numcol": "#0F47AF"}),
     "ref": ("#141414", {"shorts": "#141414", "numcol": "#FFFFFF"}),
+    # clubes, con el dibujo real de la camiseta (pattern: stripes, hoops, band, sash, center)
+    "bar": ("#A50044", {"stripe": "#004D98", "shorts": "#004D98", "numcol": "#FFD400", "socks": "#004D98"}),
+    "rma": ("#FFFFFF", {"shorts": "#FFFFFF", "numcol": "#1A237E", "socks": "#FFFFFF"}),
+    "mia": ("#F7B5CD", {"shorts": "#141414", "numcol": "#141414", "socks": "#F7B5CD"}),
+    "ans": ("#FFD200", {"shorts": "#1C3F94", "numcol": "#1C3F94", "socks": "#FFD200"}),
+    "mun": ("#DA291C", {"shorts": "#FFFFFF", "numcol": "#FFFFFF", "socks": "#141414"}),
+    "mci": ("#6CABDD", {"shorts": "#FFFFFF", "numcol": "#FFFFFF", "socks": "#6CABDD"}),
+    "psg": ("#1A2A5A", {"stripe": "#C8102E", "pattern": "center", "shorts": "#1A2A5A", "numcol": "#FFFFFF"}),
+    "boc": ("#0B3D91", {"stripe": "#FFD100", "pattern": "band", "shorts": "#0B3D91", "numcol": "#FFD100", "socks": "#0B3D91"}),
+    "riv": ("#FFFFFF", {"stripe": "#E1001A", "pattern": "sash", "shorts": "#141414", "numcol": "#141414"}),
+    "juv": ("#FFFFFF", {"stripe": "#141414", "shorts": "#141414", "numcol": "#141414"}),
+    "mil": ("#D50000", {"stripe": "#141414", "shorts": "#FFFFFF", "numcol": "#FFFFFF"}),
+    "int": ("#0A3D91", {"stripe": "#141414", "shorts": "#141414", "numcol": "#FFFFFF"}),
+    "atm": ("#FFFFFF", {"stripe": "#CB3524", "shorts": "#1A2A5A", "numcol": "#1A2A5A"}),
+    "liv": ("#C8102E", {"shorts": "#C8102E", "numcol": "#FFFFFF", "socks": "#C8102E"}),
+    "che": ("#034694", {"shorts": "#034694", "numcol": "#FFFFFF", "socks": "#FFFFFF"}),
+    "ars": ("#EF0107", {"sleeves": "#FFFFFF", "shorts": "#FFFFFF", "numcol": "#FFFFFF", "socks": "#FFFFFF"}),
+    "bay": ("#DC052D", {"shorts": "#FFFFFF", "numcol": "#FFFFFF", "socks": "#DC052D"}),
+    "cel": ("#FFFFFF", {"stripe": "#0B8A3E", "pattern": "hoops", "shorts": "#FFFFFF"}),
+    "fla": ("#C8102E", {"stripe": "#141414", "pattern": "hoops", "shorts": "#FFFFFF", "numcol": "#FFFFFF"}),
+    "nap": ("#12A0D7", {"shorts": "#FFFFFF", "numcol": "#FFFFFF"}),
+    "por": ("#C8102E", {"shorts": "#1E6B3A", "numcol": "#FFD400", "socks": "#C8102E"}),
+    "esp": ("#C60B1E", {"shorts": "#1A237E", "numcol": "#FFD400", "socks": "#1A237E"}),
+}
+
+def add_teams(d):
+    """Suma equipos sin pisar los que ya tienen la camiseta bien dibujada."""
+    for k, v in d.items():
+        TEAMS.setdefault(k, v)
+
+
+# cómo se ve cada jugador (se aplica solo según el "id" del muñeco): pelo, peinado y barba
+LOOKS = {
+    "messi": {"hair": "#5D4037", "beard": "#5D4037"},
+    "cr7": {"hair": "#1B1B1B", "hairstyle": "slick"}, "cristiano": {"hair": "#1B1B1B", "hairstyle": "slick"},
+    "mbappe": {"hair": "#1B1B1B", "hairstyle": "buzz"},
+    "lamine": {"hair": "#1B1B1B", "hairstyle": "buzz"},
+    "neymar": {"hair": "#3E2723", "hairstyle": "slick", "beard": "#3E2723"},
+    "kane": {"hair": "#8D6E63"},
+    "haaland": {"hair": "#F2D16B", "hairstyle": "bun"},
+    "diego": {"hair": "#1B1B1B", "hairstyle": "curly"}, "maradona": {"hair": "#1B1B1B", "hairstyle": "curly"},
+    "ronaldinho": {"hair": "#1B1B1B", "hairstyle": "long"}, "dinho": {"hair": "#1B1B1B", "hairstyle": "long"},
+    "dibu": {"hair": "#3E2723", "beard": "#3E2723"},
+    "tevez": {"hair": "#1B1B1B"},
+    "zidane": {"hair": "#5D4037", "hairstyle": "bald"},
+    "pele": {"hair": "#1B1B1B", "hairstyle": "buzz"},
+    "adriano": {"hair": "#1B1B1B", "hairstyle": "buzz"},
+    "balo": {"hair": "#1B1B1B", "hairstyle": "slick"},
+    "garrincha": {"hair": "#1B1B1B", "hairstyle": "curly"},
+    "best": {"hair": "#3E2723", "hairstyle": "long"},
+    "just": {"hair": "#8D6E63"},
+    "hakan": {"hair": "#3E2723", "hairstyle": "buzz"},
+    "suarez": {"hair": "#1B1B1B", "beard": "#1B1B1B"},
+    "modric": {"hair": "#A1887F", "hairstyle": "long"},
+    "ferguson": {"hair": "#E0E0E0", "hairstyle": "buzz"},
 }
 
 
@@ -529,6 +584,9 @@ def build(items, li):
         s = {"text": (es, en)[li]}
         for kk, v in k.items():
             s[kk] = v[li] if kk == "pop" else copy.deepcopy(v)
+        for a in s.get("actors", []):  # cara reconocible de cada jugador
+            if a.get("id") in LOOKS and "look" not in a:
+                a["look"] = dict(LOOKS[a["id"]])
         out.append(s)
     return out
 

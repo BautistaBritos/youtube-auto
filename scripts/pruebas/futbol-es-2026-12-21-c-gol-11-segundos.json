@@ -1,0 +1,269 @@
+{
+  "id": "2026-12-21-c-gol-11-segundos",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El gol más rápido de los Mundiales fue a los 11 segundos",
+  "hook": "11 SEGUNDOS",
+  "thumbnail_text": "11 SEGUNDOS",
+  "music": "hyperfun",
+  "comment_q": "¿Cuál es el gol más rápido que viste?",
+  "description": "Hakan Şükür, Turquía-Corea del Sur, 2002: gol a los 11 segundos. Nadie lo superó, ni en 2026.",
+  "hashtags": [
+    "#hakansukur",
+    "#turquia",
+    "#corea",
+    "#mundial2002",
+    "#golmasrapido",
+    "#records",
+    "#mundial",
+    "#golazo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "gol mas rapido de los mundiales",
+    "hakan sukur 11 segundos",
+    "turquia corea 2002",
+    "record mundial gol rapido",
+    "gol mas rapido de la historia",
+    "mundial 2002",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El gol más rápido de los Mundiales fue a los 11 segundos",
+      "hook": "11 SEGUNDOS",
+      "description": "Hakan Şükür, Turquía-Corea del Sur, 2002: gol a los 11 segundos. Nadie lo superó, ni en 2026.",
+      "comment_q": "¿Cuál es el gol más rápido que viste?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "El gol más rápido de la historia de los Mundiales fue a los once segundos. Y nadie lo pudo superar.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "clock": "0:11",
+          "pop": "11 SEGUNDOS"
+        },
+        {
+          "text": "Corea dos mil dos, partido por el tercer puesto: Turquía contra Corea del Sur, el local.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "kor10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D32F2F",
+              "kit": {
+                "shorts": "#1A237E",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "stand",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "TURQUÍA VS COREA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Mueve Corea, un defensor se equivoca, Hakan Şükür se la roba y la mete. Once segundos.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "angry",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "kor4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D32F2F",
+              "kit": {
+                "shorts": "#1A237E",
+                "num": "4"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake",
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¡GOL!"
+        },
+        {
+          "text": "Le ganó al récord de quince segundos de mil novecientos sesenta y dos, y ni en el Mundial dos mil veintiséis lo superaron. ¿Cuál es el gol más rápido que viste? Comentalo.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "RÉCORD INTACTO"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Korean football stadium in 2002, World Cup third place match, red crowd, sunny day, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hakan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#E30A17",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

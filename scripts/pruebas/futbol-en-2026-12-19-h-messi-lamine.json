@@ -1,0 +1,304 @@
+{
+  "id": "2026-12-19-h-messi-lamine",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi Bathed Baby Lamine Yamal... 19 Years Later They Met",
+  "hook": "THAT BABY IS LAMINE",
+  "thumbnail_text": "THAT BABY IS LAMINE",
+  "music": "carefree",
+  "comment_q": "Will Lamine ever be better than Messi?",
+  "description": "2007: Messi bathed a baby for a UNICEF calendar. It was Lamine Yamal. In 2026 they met in the World Cup final.",
+  "hashtags": [
+    "#messi",
+    "#lamineyamal",
+    "#yamal",
+    "#barcelona",
+    "#unicef",
+    "#spain",
+    "#argentina",
+    "#worldcupfinal",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi lamine yamal photo",
+    "messi bathing baby lamine",
+    "lamine yamal baby photo",
+    "messi yamal unicef calendar",
+    "messi vs yamal world cup final",
+    "lamine yamal",
+    "lionel messi",
+    "barcelona",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi Bathed Baby Lamine Yamal... 19 Years Later They Met",
+      "hook": "THAT BABY IS LAMINE",
+      "description": "2007: Messi bathed a baby for a UNICEF calendar. It was Lamine Yamal. In 2026 they met in the World Cup final.",
+      "comment_q": "Will Lamine ever be better than Messi?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "This photo is real: Messi giving a baby a bath. That baby is Lamine Yamal.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THAT BABY IS LAMINE"
+        },
+        {
+          "text": "2007, a charity calendar for UNICEF and Barça. Lamine's family won the photo in a raffle. He was five months old.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.4,
+              "do": "hold",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "fotografo",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.78,
+              "do": "point",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "THEY WON A RAFFLE"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Nineteen years later they met in the World Cup final: Spain against Argentina.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "lamine",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "socks": "#1A237E",
+                "num": "19"
+              },
+              "x": 0.7,
+              "do": "flex",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "19 YEARS LATER"
+        },
+        {
+          "text": "And the baby from the bathtub won. Spain were champions. Will Lamine ever be better than Messi? Tell me in the comments.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "lamine",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "socks": "#1A237E",
+                "num": "19"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THE BABY WON"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

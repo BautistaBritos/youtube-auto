@@ -10,7 +10,7 @@ from mundiales import J, MAN, S, build, END_SHORT, MID_SHORT  # noqa: E402
 from futbol_estrellas import ROOT  # noqa: E402
 import futbol_estrellas2  # noqa: E402,F401
 
-M.TEAMS.update({
+M.add_teams({
     "int": ("#0A3D91", {"stripe": "#141414", "shorts": "#141414"}),
     "mci": ("#6CABDD", {"shorts": "#FFFFFF", "numcol": "#FFFFFF"}),
     "nap": ("#12A0D7", {"shorts": "#FFFFFF", "numcol": "#FFFFFF"}),

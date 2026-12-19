@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-19-i-kane-balon",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Kane hizo 73 goles y rompió una maldición inglesa de 25 años",
+  "hook": "73 GOLES",
+  "thumbnail_text": "73 GOLES",
+  "music": "funky-chunk",
+  "comment_q": "¿Lo merecía Kane, Mbappé o Lamine?",
+  "description": "Harry Kane, Balón de Oro 2026: el primer inglés desde Michael Owen en 2001. Y la web oficial lo publicó antes de la gala.",
+  "hashtags": [
+    "#kane",
+    "#harrykane",
+    "#balondeoro",
+    "#bayern",
+    "#inglaterra",
+    "#mbappe",
+    "#lamineyamal",
+    "#michaelowen",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "harry kane balon de oro",
+    "kane 73 goles",
+    "balon de oro 2026",
+    "kane bayern",
+    "primer ingles balon de oro",
+    "michael owen balon de oro",
+    "kane mbappe lamine",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Kane hizo 73 goles y rompió una maldición inglesa de 25 años",
+      "hook": "73 GOLES",
+      "description": "Harry Kane, Balón de Oro 2026: el primer inglés desde Michael Owen en 2001. Y la web oficial lo publicó antes de la gala.",
+      "comment_q": "¿Lo merecía Kane, Mbappé o Lamine?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Harry Kane hizo setenta y tres goles en un año y rompió una maldición inglesa de veinticinco años.",
+          "ai": "elegant London theatre stage at night with golden trophy on a pedestal, red curtains, spotlights, audience",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DC052D",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#DC052D",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            }
+          ],
+          "time": "night",
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "73 GOLES"
+        },
+        {
+          "text": "Ningún inglés ganaba el Balón de Oro desde Michael Owen, en dos mil uno. Y Kane encima nunca había ganado un título hasta irse al Bayern.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "sad",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            }
+          ],
+          "pop": "DESDE 2001"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DC052D",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#DC052D",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Setenta y tres goles y ocho asistencias en sesenta y cinco partidos. Le ganó a Mbappé y a Lamine Yamal.",
+          "ai": "football stadium at night with bright floodlights and crowd in the stands, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DC052D",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#DC052D",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            },
+            {
+              "id": "fra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.62,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            },
+            {
+              "id": "lamine",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "socks": "#1A237E",
+                "num": "19"
+              },
+              "x": 0.86,
+              "do": "shrug",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "LE GANÓ A MBAPPÉ"
+        },
+        {
+          "text": "Y lo más loco: la página oficial del Balón de Oro publicó notas con el ganador horas antes de la gala. ¿Lo merecía Kane, Mbappé o Lamine? Comentalo.",
+          "ai": "elegant London theatre stage at night with golden trophy on a pedestal, red curtains, spotlights, audience",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DC052D",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#DC052D",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "smug",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            }
+          ],
+          "time": "night",
+          "fx": [
+            "shake"
+          ],
+          "pop": "SE FILTRÓ ANTES"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "elegant London theatre stage at night with golden trophy on a pedestal, red curtains, spotlights, audience",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "kane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#DC052D",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#DC052D",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#8D6E63"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

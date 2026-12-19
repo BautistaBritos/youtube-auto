@@ -125,7 +125,8 @@ class ActorTrack:
         self.seed = rnd.uniform(0, 3)
         if self.type == "stickman":
             self.fig = Stickman(outfit=spec.get("outfit", "caveman"), band=spec.get("band", "#E53935"), cloth=spec.get("cloth"),
-                                color=spec.get("color", "#FFFFFF"), kit=spec.get("kit"))
+                                color=spec.get("color", "#FFFFFF"),
+                                kit={**(spec.get("kit") or {}), **(spec.get("look") or {})})
         else:
             self.fig = ANIMALS[self.type](**({"color": spec["color"]} if spec.get("color") else {}))
         f = spec.get("facing")

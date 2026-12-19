@@ -48,6 +48,15 @@ class Stickman:
         self.shorts = hexrgb(kit.get("shorts", "#1F2A44"))
         self.num = str(kit.get("num", "")) or None
         self.numcol = hexrgb(kit.get("numcol", "#141414" if not kit.get("dark") else "#FFFFFF"))
+        # dibujo de la camiseta: stripes (rayas verticales), hoops (horizontales), band (franja al pecho, Boca),
+        # sash (banda cruzada, River), center (franja central, PSG)
+        self.pattern = kit.get("pattern", "stripes")
+        self.sleeves = hexrgb(kit["sleeves"]) if kit.get("sleeves") else None
+        self.socks = hexrgb(kit["socks"]) if kit.get("socks") else None
+        # para que se reconozca al personaje: pelo (short, slick, long, buzz, curly, bun) y barba
+        self.hair = hexrgb(kit["hair"]) if kit.get("hair") else None
+        self.hairstyle = kit.get("hairstyle", "short")
+        self.beard = hexrgb(kit["beard"]) if kit.get("beard") else None
         self.band = hexrgb(band) if band and band != "none" else None
         self.color = hexrgb(color)
         self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A", "suit": "#2E3444",
@@ -140,7 +149,11 @@ class Stickman:
         pen.circle(hx, hy, hr, self.color, lw=LW)
         if self.band:
             self._band(pen, hx, hy, hr, t)
+        if self.beard:
+            self._beard(pen, hx, hy, hr)
         self._face(pen, hx, hy, hr, expr, t, look, blink_seed)
+        if self.hair:
+            self._hair(pen, hx, hy, hr)
         if sweat:
             ph = (t * 1.6) % 1
             pen.shape([(hx - hr * 0.9, hy - hr * 0.6 + ph * 40), (hx - hr * 1.02, hy - hr * 0.3 + ph * 40),
@@ -152,6 +165,34 @@ class Stickman:
         self._hand(pen, P["fe"], P["fh"], open_hands and not prop, t, 0.0)
         c.restore()
         return P
+
+    def _arcband(self, pen, hx, hy, r_out, r_in, a0, a1, col):
+        """Media luna entre dos radios (pelo o barba), en grados: 0 = derecha, 90 = abajo."""
+        n = 18
+        out = [(hx + math.cos(R(a0 + (a1 - a0) * i / n)) * r_out, hy + math.sin(R(a0 + (a1 - a0) * i / n)) * r_out) for i in range(n + 1)]
+        inn = [(hx + math.cos(R(a1 - (a1 - a0) * i / n)) * r_in, hy + math.sin(R(a1 - (a1 - a0) * i / n)) * r_in) for i in range(n + 1)]
+        pen.shape(out + inn, col, lw=4, smooth=False)
+
+    def _hair(self, pen, hx, hy, hr):
+        st, col = self.hairstyle, self.hair
+        if st == "bald":
+            return
+        thick = {"buzz": 0.16, "slick": 0.34, "long": 0.3, "curly": 0.36}.get(st, 0.26)
+        self._arcband(pen, hx, hy, hr * 1.06, hr * (1.0 - thick), 192, 348, col)
+        if st == "slick":  # jopo hacia adelante y arriba
+            pen.shape([(hx - hr * 0.2, hy - hr * 1.0), (hx + hr * 0.75, hy - hr * 1.12), (hx + hr * 0.95, hy - hr * 0.62),
+                       (hx + hr * 0.3, hy - hr * 0.8)], col, lw=4)
+        elif st == "long":  # pelo largo a los costados, hasta la mandíbula
+            self._arcband(pen, hx, hy, hr * 1.1, hr * 0.84, 150, 205, col)
+            self._arcband(pen, hx, hy, hr * 1.1, hr * 0.84, 335, 390, col)
+        elif st == "curly":
+            for a in range(195, 350, 26):
+                pen.circle(hx + math.cos(R(a)) * hr * 0.98, hy + math.sin(R(a)) * hr * 0.98, hr * 0.2, col, lw=3)
+        elif st == "bun":
+            pen.circle(hx - hr * 0.35, hy - hr * 1.12, hr * 0.28, col, lw=4)
+
+    def _beard(self, pen, hx, hy, hr):
+        self._arcband(pen, hx, hy, hr * 1.04, hr * 0.8, 22, 158, self.beard)
 
     def _hand(self, pen, elbow, hand, open_, t, ph):
         """Mano: puño redondo, o mano abierta con dedos (saludo, miedo, festejo)."""
@@ -202,6 +243,11 @@ class Stickman:
             kx, ky = P[leg]
             m = ((hx + kx) / 2, (hy + ky) / 2)
             pen.shape([at(hx, hy, -20, 8), at(hx, hy, 20, 8), (m[0] + 13, m[1]), (m[0] - 13, m[1])], self.shorts, lw=5)
+        if self.socks:  # medias: de la mitad de la canilla al pie
+            for kn, ft in (("bk", "bf"), ("fk", "ff")):
+                (kx, ky), (fx, fy) = P[kn], P[ft]
+                pen.line([(kx + (fx - kx) * 0.35, ky + (fy - ky) * 0.35), (kx + (fx - kx) * 0.92, ky + (fy - ky) * 0.92)],
+                         lw=9, color=self.socks, smooth=False)
         body = [at(sx, sy, -26, 0), at(sx, sy, 26, 0), at(hx, hy, 25, -2), at(hx, hy, -25, -2)]
         pen.shape(body, self.cloth, lw=6, smooth=False)
         if self.stripe:
@@ -213,8 +259,20 @@ class Stickman:
                 c.line_to(*q)
             c.close_path()
             c.clip()
-            for w in (-17, 0, 17):
-                pen.line([at(sx, sy, w, 4), at(hx, hy, w, -6)], lw=8, color=self.stripe, smooth=False)
+            if self.pattern == "hoops":
+                for f in (0.18, 0.46, 0.74):
+                    bx, by = sx + (hx - sx) * f, sy + (hy - sy) * f
+                    pen.line([at(bx, by, -30, 0), at(bx, by, 30, 0)], lw=11, color=self.stripe, smooth=False)
+            elif self.pattern == "band":
+                bx, by = sx + (hx - sx) * 0.42, sy + (hy - sy) * 0.42
+                pen.line([at(bx, by, -30, 0), at(bx, by, 30, 0)], lw=20, color=self.stripe, smooth=False)
+            elif self.pattern == "sash":
+                pen.line([at(sx, sy, -26, 4), at(hx, hy, 26, -2)], lw=15, color=self.stripe, smooth=False)
+            elif self.pattern == "center":
+                pen.line([at(sx, sy, 0, 4), at(hx, hy, 0, -6)], lw=18, color=self.stripe, smooth=False)
+            else:
+                for w in (-17, 0, 17):
+                    pen.line([at(sx, sy, w, 4), at(hx, hy, w, -6)], lw=8, color=self.stripe, smooth=False)
             c.restore()
             pen.line(body + [body[0]], lw=6, color=INK, smooth=False)
         # mangas cortas
@@ -222,7 +280,8 @@ class Stickman:
             ex, ey = P[el]
             a = (sx + (ex - sx) * 0.45, sy + (ey - sy) * 0.45)
             pen.line([(sx, sy), a], lw=26, color=INK, smooth=False)
-            pen.line([(sx, sy), a], lw=16, color=self.stripe or self.cloth, smooth=False)
+            sl = self.sleeves or (self.stripe if self.pattern == "stripes" else None) or self.cloth
+            pen.line([(sx, sy), a], lw=16, color=sl, smooth=False)
         pen.shape([at(sx, sy, -9, 1), at(sx, sy, 9, 1), at(sx, sy, 0, -12)], (1, 1, 1), lw=3, smooth=False)
         if self.num:
             from .gfx import text_sprite, draw_sprite

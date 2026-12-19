@@ -76,7 +76,11 @@
               },
               "x": 0.5,
               "do": "cheer",
-              "face": "happy"
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             }
           ],
           "fx": [
@@ -104,7 +108,11 @@
               },
               "x": 0.35,
               "do": "point",
-              "face": "angry"
+              "face": "angry",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             },
             {
               "id": "kor10",
@@ -143,7 +151,11 @@
               },
               "x": 0.5,
               "do": "cheer",
-              "face": "happy"
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             }
           ],
           "cta": true
@@ -167,7 +179,11 @@
               },
               "x": 0.4,
               "do": "jump",
-              "face": "angry"
+              "face": "angry",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             },
             {
               "id": "kor4",
@@ -211,7 +227,11 @@
               },
               "x": 0.5,
               "do": "flex",
-              "face": "smug"
+              "face": "smug",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             }
           ],
           "pop": "STILL THE RECORD"
@@ -235,7 +255,11 @@
               },
               "x": 0.5,
               "do": "wave",
-              "face": "happy"
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "buzz"
+              }
             }
           ],
           "cta": true

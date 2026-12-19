@@ -11,7 +11,7 @@ from futbol_estrellas import ROOT  # noqa: E402
 import futbol_estrellas2  # noqa: E402,F401
 import perdieron_todo  # noqa: E402,F401  (equipos mci, etc.)
 
-M.TEAMS.update({"gk": ("#2E7D32", {"shorts": "#141414", "numcol": "#FFFFFF"}),
+M.add_teams({"gk": ("#2E7D32", {"shorts": "#141414", "numcol": "#FFFFFF"}),
                 "boc": ("#0B3D91", {"stripe": "#FFD100", "shorts": "#0B3D91"})})
 
 MANC = "Manchester city center street in 2009 with a giant sky blue billboard on a building, people looking up, cloudy day"

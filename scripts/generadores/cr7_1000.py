@@ -9,7 +9,7 @@ from mundiales import J, MAN, S, build, short  # noqa: E402
 from futbol_estrellas import CR7, KID, ROOT  # noqa: E402
 import futbol_estrellas2  # noqa: E402,F401  (equipos rma/psg)
 
-M.TEAMS.update({
+M.add_teams({
     "juv": ("#FFFFFF", {"stripe": "#141414", "shorts": "#141414", "numcol": "#141414"}),
     "ans": ("#FFD200", {"shorts": "#1C3F94", "numcol": "#1C3F94"}),
     "and": ("#1E88E5", {"stripe": "#FFFFFF", "shorts": "#FFFFFF"}),

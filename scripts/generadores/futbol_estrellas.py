@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import mundiales as M  # noqa: E402
 from mundiales import J, MAN, REF, S, NIGHT, build, short  # noqa: E402
 
-M.TEAMS.update({
+M.add_teams({
     "por": ("#C8102E", {"shorts": "#1E6B3A", "numcol": "#FFD400"}),
     "mun": ("#DA291C", {"shorts": "#FFFFFF", "numcol": "#FFFFFF"}),
     "spo": ("#00A651", {"stripe": "#FFFFFF", "shorts": "#141414"}),

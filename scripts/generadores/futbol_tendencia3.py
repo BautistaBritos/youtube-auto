@@ -9,7 +9,7 @@ from mundiales import J, MAN, S, build  # noqa: E402
 from futbol_estrellas import ROOT  # noqa: E402
 from futbol_tendencia2 import short, BASE  # noqa: E402
 
-M.TEAMS.update({"bay": ("#DC052D", {"shorts": "#FFFFFF"})})
+M.add_teams({"bay": ("#DC052D", {"shorts": "#FFFFFF"})})
 
 NIGHT = M.NIGHT
 STUDIO = "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background"

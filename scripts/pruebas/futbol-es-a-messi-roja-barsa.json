@@ -1,0 +1,358 @@
+{
+  "id": "2026-12-21-a-messi-roja-barsa",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "La única roja de Messi en el Barcelona",
+  "hook": "750 PARTIDOS Y UNA ROJA",
+  "description": "Supercopa 2021 contra el Athletic: el manotazo, el VAR y la única expulsión de Messi con el Barça.",
+  "hashtags": [
+    "#messi",
+    "#barcelona",
+    "#barça",
+    "#tarjetaroja",
+    "#supercopa",
+    "#athletic",
+    "#futbol",
+    "#polemica",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#leomessi",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi roja barcelona",
+    "primera roja de messi",
+    "messi expulsado supercopa",
+    "messi athletic 2021",
+    "messi villalibre",
+    "messi 750 partidos",
+    "polemica messi",
+    "curiosidades de messi",
+    "messi barcelona",
+    "historia de messi",
+    "curiosidades del futbol",
+    "historias de futbol",
+    "polemicas del futbol",
+    "futbol oculto",
+    "datos del futbol",
+    "messi",
+    "barcelona",
+    "barça",
+    "tarjetaroja",
+    "supercopa",
+    "athletic",
+    "futbol",
+    "polemica",
+    "curiosidades",
+    "datoscuriosos",
+    "leomessi",
+    "futboloculto"
+  ],
+  "shorts": [
+    {
+      "title": "La única roja de Messi en el Barcelona",
+      "hook": "750 PARTIDOS Y UNA ROJA",
+      "description": "Supercopa 2021 contra el Athletic: el manotazo, el VAR y la única expulsión de Messi con el Barça.",
+      "music": "volatile-reaction",
+      "segments": [
+        {
+          "text": "Messi jugó setecientos cincuenta partidos en el Barcelona sin ver una sola roja.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "750 PARTIDOS SIN ROJA"
+        },
+        {
+          "text": "Le pegaban, lo agarraban, lo pateaban en todas las canchas. Y él nunca se iba expulsado.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "happy",
+              "prop": "ball",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "rma4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "4"
+              },
+              "x": 0.65,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "NUNCA"
+        },
+        {
+          "text": "Hasta enero de 2021. Final de la Supercopa de España, contra el Athletic de Bilbao, en Sevilla.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "clock": "120:00",
+          "pop": "SUPERCOPA 2021"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En el último minuto del alargue, perdiendo, le dio un manotazo a un rival que lo frenaba.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "ath",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#EE2523",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": ""
+              },
+              "x": 0.65,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡MANOTAZO!"
+        },
+        {
+          "text": "El árbitro miró el VAR... y le sacó la primera roja de su carrera en el Barcelona.",
+          "ai": "big football stadium in Seville at night, floodlights, crowd in red and white",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "angry",
+              "prop": "red"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop_color": "#FF3B30",
+          "pop": "PRIMERA ROJA"
+        },
+        {
+          "text": "Ese mismo año se fue del club, llorando, sin haber vuelto a ver otra roja con esa camiseta.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "meter": 100,
+          "pop": "SOLO UNA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge football stadium in Barcelona at night, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "arg10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ from mundiales import J, S, build  # noqa: E402
 from futbol_estrellas import ROOT  # noqa: E402
 from futbol_tendencia2 import short, BASE  # noqa: E402
 
-M.TEAMS.update({"nzl": ("#FFFFFF", {"shorts": "#141414", "numcol": "#141414"}),
+M.add_teams({"nzl": ("#FFFFFF", {"shorts": "#141414", "numcol": "#141414"}),
                 "irn": ("#D32F2F", {"shorts": "#FFFFFF"}),
                 "bel": ("#C8102E", {"shorts": "#141414"}),
                 "mot": ("#FFB300", {"stripe": "#8B1E3F", "shorts": "#8B1E3F"})})
