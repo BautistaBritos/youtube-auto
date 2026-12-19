@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-23-c-incendio-londres",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "13,200 Houses Burned... and Only 6 Deaths Were Recorded",
+  "hook": "ONLY 6?",
+  "thumbnail_text": "ONLY 6?",
+  "music": "investigations",
+  "comment_q": "How would you escape?",
+  "description": "The Great Fire of London, 1666: 13,200 houses and 87 churches burned, 100,000 homeless... and 6 recorded deaths.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "great fire of london",
+    "london 1666",
+    "historic fire",
+    "english history",
+    "could you survive",
+    "historic disasters",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "13,200 Houses Burned... and Only 6 Deaths Were Recorded",
+      "hook": "ONLY 6?",
+      "description": "The Great Fire of London, 1666: 13,200 houses and 87 churches burned, 100,000 homeless... and 6 recorded deaths.",
+      "comment_q": "How would you escape?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "In 1666, thirteen thousand houses burned in London. And officially... six people died.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "ONLY 6?"
+        },
+        {
+          "text": "The fire started in a bakery, and in a city of wooden houses packed together, the wind carried it everywhere for days.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "flee",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "WOODEN HOUSES!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Over thirteen thousand houses and eighty-seven churches burned. About a hundred thousand people were left homeless.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "100,000 HOMELESS"
+        },
+        {
+          "text": "But historians think many more died: the poor were barely recorded. How would you escape? Tell me in the comments.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "MANY MORE"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

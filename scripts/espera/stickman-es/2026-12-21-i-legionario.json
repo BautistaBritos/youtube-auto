@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-21-i-legionario",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías como legionario? Un fuerte cada noche",
+  "hook": "UN FUERTE CADA NOCHE",
+  "thumbnail_text": "UN FUERTE CADA NOCHE",
+  "music": "daily-beetle",
+  "comment_q": "¿Vos aguantabas la primera marcha?",
+  "description": "30 km en 5 horas cargando todo, y a la noche un campamento fortificado que a la mañana se desarmaba. La vida del legionario.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "legionario romano",
+    "ejercito romano",
+    "campamento romano",
+    "imperio romano",
+    "sobrevivirias en roma",
+    "roma antigua",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías como legionario? Un fuerte cada noche",
+      "hook": "UN FUERTE CADA NOCHE",
+      "description": "30 km en 5 horas cargando todo, y a la noche un campamento fortificado que a la mañana se desarmaba. La vida del legionario.",
+      "comment_q": "¿Vos aguantabas la primera marcha?",
+      "music": "daily-beetle",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías como legionario romano? Marchabas todo el día... y a la noche construías un fuerte.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "UN FUERTE CADA NOCHE"
+        },
+        {
+          "text": "El paso normal era de veinte millas romanas en cinco horas, unos treinta kilómetros, cargando armas, comida y herramientas.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "walk",
+              "face": "sad"
+            }
+          ],
+          "pop": "30 KM EN 5 HORAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y en territorio enemigo, cada noche cavaban una zanja, levantaban una empalizada y armaban un campamento fortificado. A la mañana, lo desarmaban.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "hold",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡Y A LA MAÑANA LO DESARMABAN!"
+        },
+        {
+          "text": "Al otro día, otra vez. ¿Vos aguantabas la primera marcha? Comentalo.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "¿AGUANTABAS?"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

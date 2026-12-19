@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-21-i-legionario",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive as a Roman Legionary? A Fort Every Night",
+  "hook": "A FORT EVERY NIGHT",
+  "thumbnail_text": "A FORT EVERY NIGHT",
+  "music": "daily-beetle",
+  "comment_q": "Would you survive the first march?",
+  "description": "18 miles in 5 hours carrying everything, then a fortified camp every night, taken down at dawn. Legionary life.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "roman legionary",
+    "roman army",
+    "roman fort every night",
+    "roman empire",
+    "could you survive in rome",
+    "ancient rome",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive as a Roman Legionary? A Fort Every Night",
+      "hook": "A FORT EVERY NIGHT",
+      "description": "18 miles in 5 hours carrying everything, then a fortified camp every night, taken down at dawn. Legionary life.",
+      "comment_q": "Would you survive the first march?",
+      "music": "daily-beetle",
+      "segments": [
+        {
+          "text": "Could you survive as a Roman legionary? You marched all day... and at night you built a fort.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A FORT EVERY NIGHT"
+        },
+        {
+          "text": "The standard pace was twenty Roman miles in five hours, about eighteen miles, carrying weapons, food and tools.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "walk",
+              "face": "sad"
+            }
+          ],
+          "pop": "18 MILES IN 5 HOURS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "column of Roman legionaries marching on a dirt road through green hills, shields and packs, morning",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And in enemy territory, every night they dug a ditch, built a palisade and set up a fortified camp. In the morning, they took it down.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "hold",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "AND TOOK IT DOWN AT DAWN!"
+        },
+        {
+          "text": "The next day, again. Would you survive the first march? Tell me in the comments.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "COULD YOU HANDLE IT?"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "ancient Roman army camp being built at dusk, wooden palisade, ditches, tents, soldiers digging",
+          "scene": "rome",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#C62828",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

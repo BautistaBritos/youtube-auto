@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-22-e-gran-muralla",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías construyendo la Gran Muralla china?",
+  "hook": "+21.000 KM",
+  "thumbnail_text": "+21.000 KM",
+  "music": "wallpaper",
+  "comment_q": "¿Pirámides o Gran Muralla: dónde durabas más?",
+  "description": "Más de 21.000 km, siglos de trabajo y un mortero hecho con arroz. Y no, no se ve desde el espacio.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "gran muralla china",
+    "muralla china",
+    "china antigua",
+    "mortero de arroz",
+    "se ve desde el espacio",
+    "maravillas del mundo",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías construyendo la Gran Muralla china?",
+      "hook": "+21.000 KM",
+      "description": "Más de 21.000 km, siglos de trabajo y un mortero hecho con arroz. Y no, no se ve desde el espacio.",
+      "comment_q": "¿Pirámides o Gran Muralla: dónde durabas más?",
+      "music": "wallpaper",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías construyendo la Gran Muralla china? Mide más de veintiún mil kilómetros.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "+21.000 KM"
+        },
+        {
+          "text": "La levantaron durante siglos, con soldados, campesinos y presos cargando piedras por montañas empinadas.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "hold",
+              "face": "sad"
+            }
+          ],
+          "pop": "SIGLOS DE TRABAJO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y en una época el pegamento era... arroz. Mezclaban arroz pegajoso con cal, y lo confirmaron en laboratorio.",
+          "ai": "ancient Chinese workers mixing sticky rice and lime mortar in big pots, bricks, wooden scaffolding",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "think",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "PEGAMENTO DE ARROZ"
+        },
+        {
+          "text": "Ah, y el mito: no, no se ve a simple vista desde el espacio. ¿Pirámides o Gran Muralla, dónde durabas más? Comentalo.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "NO SE VE DESDE EL ESPACIO"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

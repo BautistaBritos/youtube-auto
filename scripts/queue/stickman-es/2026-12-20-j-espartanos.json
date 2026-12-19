@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-20-j-espartanos",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "A los espartanos los entrenaban para robar desde los 7 años",
+  "hook": "¡A LOS 7 AÑOS!",
+  "thumbnail_text": "¡A LOS 7 AÑOS!",
+  "music": "funky-chunk",
+  "comment_q": "¿Hasta qué edad durabas vos?",
+  "description": "El agogé espartano: a los 7 años al Estado, una capa por año, descalzos y con poca comida. Robar valía, dejarse atrapar no.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "espartanos",
+    "esparta",
+    "agoge",
+    "entrenamiento espartano",
+    "300",
+    "antigua grecia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "A los espartanos los entrenaban para robar desde los 7 años",
+      "hook": "¡A LOS 7 AÑOS!",
+      "description": "El agogé espartano: a los 7 años al Estado, una capa por año, descalzos y con poca comida. Robar valía, dejarse atrapar no.",
+      "comment_q": "¿Hasta qué edad durabas vos?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "A los espartanos los sacaban de su casa a los siete años. Y les enseñaban a robar.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡A LOS 7 AÑOS!"
+        },
+        {
+          "text": "Pasaban al entrenamiento del Estado, el agogé. Una sola capa para todo el año, y descalzos, para endurecerse.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "pop": "UNA CAPA POR AÑO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Les daban poca comida a propósito. Robar comida estaba permitido... pero si te atrapaban, te castigaban. No por robar: por dejarte atrapar.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡NO TE DEJES ATRAPAR!"
+        },
+        {
+          "text": "Y así durante años, hasta ser soldados. ¿Hasta qué edad durabas vos? Comentalo.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "¿CUÁNTO DURABAS?"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

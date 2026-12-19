@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-22-e-gran-muralla",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive Building the Great Wall of China?",
+  "hook": "13,000+ MILES",
+  "thumbnail_text": "13,000+ MILES",
+  "music": "wallpaper",
+  "comment_q": "Pyramids or Great Wall: where would you last longer?",
+  "description": "Over 13,000 miles, centuries of work and a mortar made with rice. And no, you can't see it from space.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "great wall of china",
+    "great wall",
+    "ancient china",
+    "sticky rice mortar",
+    "visible from space myth",
+    "wonders of the world",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive Building the Great Wall of China?",
+      "hook": "13,000+ MILES",
+      "description": "Over 13,000 miles, centuries of work and a mortar made with rice. And no, you can't see it from space.",
+      "comment_q": "Pyramids or Great Wall: where would you last longer?",
+      "music": "wallpaper",
+      "segments": [
+        {
+          "text": "Could you survive building the Great Wall of China? It's over thirteen thousand miles long.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "13,000+ MILES"
+        },
+        {
+          "text": "It was built over centuries, by soldiers, farmers and prisoners carrying stones up steep mountains.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "hold",
+              "face": "sad"
+            }
+          ],
+          "pop": "CENTURIES OF WORK"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And at one point the glue was... rice. They mixed sticky rice with lime, and labs have confirmed it.",
+          "ai": "ancient Chinese workers mixing sticky rice and lime mortar in big pots, bricks, wooden scaffolding",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "think",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "RICE MORTAR"
+        },
+        {
+          "text": "Oh, and the myth: no, you can't see it with the naked eye from space. Pyramids or Great Wall, where would you last longer? Tell me in the comments.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "NOT VISIBLE FROM SPACE"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "Great Wall of China winding over green mountains, workers carrying stones, misty morning",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#5D4037",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

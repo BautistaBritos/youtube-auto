@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-20-j-espartanos",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Spartan Kids Were Trained to Steal From Age 7",
+  "hook": "AT AGE 7!",
+  "thumbnail_text": "AT AGE 7!",
+  "music": "funky-chunk",
+  "comment_q": "How long would you last?",
+  "description": "The Spartan agoge: taken at 7, one cloak a year, barefoot and underfed. Stealing was fine, getting caught wasn't.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "spartans",
+    "sparta",
+    "agoge",
+    "spartan training",
+    "300",
+    "ancient greece",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Spartan Kids Were Trained to Steal From Age 7",
+      "hook": "AT AGE 7!",
+      "description": "The Spartan agoge: taken at 7, one cloak a year, barefoot and underfed. Stealing was fine, getting caught wasn't.",
+      "comment_q": "How long would you last?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Spartan boys were taken from home at seven years old. And they were taught to steal.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "AT AGE 7!"
+        },
+        {
+          "text": "They entered the state training, the agoge. One cloak for the whole year, and barefoot, to toughen up.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "pop": "ONE CLOAK A YEAR"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "They were given little food on purpose. Stealing food was allowed... but if you got caught, you were punished. Not for stealing: for getting caught.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "DON'T GET CAUGHT!"
+        },
+        {
+          "text": "And it went on for years, until they became soldiers. How long would you last? Tell me in the comments.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "HOW LONG WOULD YOU LAST?"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#B71C1C",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

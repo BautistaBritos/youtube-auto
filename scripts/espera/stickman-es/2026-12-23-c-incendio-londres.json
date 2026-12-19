@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-23-c-incendio-londres",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Se quemaron 13.200 casas y solo se registraron 6 muertos",
+  "hook": "¿SOLO 6?",
+  "thumbnail_text": "¿SOLO 6?",
+  "music": "investigations",
+  "comment_q": "¿Vos cómo escapabas?",
+  "description": "El Gran Incendio de Londres, 1666: 13.200 casas y 87 iglesias quemadas, 100.000 sin techo... y 6 muertes registradas.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "gran incendio de londres",
+    "londres 1666",
+    "incendio historico",
+    "historia de inglaterra",
+    "sobrevivirias",
+    "desastres historicos",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Se quemaron 13.200 casas y solo se registraron 6 muertos",
+      "hook": "¿SOLO 6?",
+      "description": "El Gran Incendio de Londres, 1666: 13.200 casas y 87 iglesias quemadas, 100.000 sin techo... y 6 muertes registradas.",
+      "comment_q": "¿Vos cómo escapabas?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "En mil seiscientos sesenta y seis se quemaron trece mil casas en Londres. Y oficialmente murieron... seis personas.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¿SOLO 6?"
+        },
+        {
+          "text": "El fuego arrancó en una panadería y en una ciudad de casas de madera pegadas, el viento lo llevó por todos lados durante días.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "flee",
+              "face": "scared"
+            }
+          ],
+          "meter": 100,
+          "pop": "¡CASAS DE MADERA!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "London in 1666 burning at night, wooden houses in flames, people fleeing with carts along the Thames",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ardieron más de trece mil casas y ochenta y siete iglesias. Unas cien mil personas se quedaron sin techo.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "sit",
+              "face": "sad"
+            }
+          ],
+          "pop": "100.000 SIN CASA"
+        },
+        {
+          "text": "Pero los historiadores creen que murieron muchos más: a los pobres casi no se los registraba. ¿Vos cómo escapabas? Comentalo.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "MUCHOS MÁS"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "smoking ruins of old London after the great fire, St Paul's cathedral burned, grey sky",
+          "scene": "ashfall",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#37474F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
