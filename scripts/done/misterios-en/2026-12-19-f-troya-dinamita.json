@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-19-f-troya-dinamita",
+  "channel": "misterios-en",
+  "title": "He Found the Real Troy... Then Blew It Up With Dynamite",
+  "description": "Heinrich Schliemann found Troy in Turkey and, hunting for Homer's city, destroyed entire layers. True story.",
+  "comment_q": "Do you think the Trojan War really happened?",
+  "tags": [
+    "troy",
+    "the odyssey",
+    "heinrich schliemann",
+    "trojan war",
+    "homer",
+    "archaeology",
+    "priams treasure",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "BLEW IT UP",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Found the Real Troy... Then Blew It Up With Dynamite",
+      "description": "Heinrich Schliemann found Troy in Turkey and, hunting for Homer's city, destroyed entire layers. True story.",
+      "hook": "BLEW IT UP",
+      "comment_q": "Do you think the Trojan War really happened?",
+      "segments": [
+        {
+          "text": "The man who found the Troy of The Odyssey... blew it up with dynamite.",
+          "visuals": [
+            "card:TROY|Was real",
+            "wiki:Troy archaeological site",
+            "ancient ruins turkey"
+          ]
+        },
+        {
+          "text": "His name was Heinrich Schliemann. In 1870 he started digging a hill in Turkey, convinced Homer's city was there.",
+          "visuals": [
+            "wiki:Heinrich Schliemann",
+            "archaeologist dig",
+            "card:1870|Turkey"
+          ]
+        },
+        {
+          "text": "And he was right: there was a city. But he believed the Troy of the war was the deepest layer, so he smashed everything above to get there. Even with dynamite.",
+          "visuals": [
+            "ancient ruins turkey",
+            "explosion dust",
+            "card:WITH DYNAMITE|Layers destroyed"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "ancient ruins turkey"
+          ],
+          "cta": true
+        },
+        {
+          "text": "The treasure he found was centuries older than the Trojan War, and he smuggled it out of the country. He found Troy, but he also destroyed it. Do you think the war really happened? Tell me in the comments.",
+          "visuals": [
+            "wiki:Priam's Treasure",
+            "gold ancient jewelry",
+            "wiki:Trojan Horse Canakkale"
+          ]
+        },
+        {
+          "text": "Hit like and subscribe: every day, a true story nobody told you.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "wiki:Trojan Horse Canakkale"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "bm3caNW6w6Y"
+    ],
+    "rendered_at": "2026-12-19T05:04:58Z"
+  }
+}
