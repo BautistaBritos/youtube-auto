@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-20-d-maradona-mano",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Maradona hizo trampa y 4 minutos después, el gol del siglo",
+  "hook": "TRAMPA Y GOLAZO",
+  "thumbnail_text": "TRAMPA Y GOLAZO",
+  "music": "easy-lemon",
+  "comment_q": "¿La mano de Dios fue trampa o viveza?",
+  "description": "México 1986, Argentina-Inglaterra: la mano de Dios y, 4 minutos después, el gol del siglo. El mismo partido, el mismo jugador.",
+  "hashtags": [
+    "#maradona",
+    "#diegomaradona",
+    "#manodedios",
+    "#goldelsiglo",
+    "#argentina",
+    "#inglaterra",
+    "#mexico86",
+    "#mundial",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona mano de dios",
+    "gol del siglo maradona",
+    "argentina inglaterra 1986",
+    "maradona inglaterra",
+    "mundial mexico 86",
+    "la mano de dios",
+    "diego maradona",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona hizo trampa y 4 minutos después, el gol del siglo",
+      "hook": "TRAMPA Y GOLAZO",
+      "description": "México 1986, Argentina-Inglaterra: la mano de Dios y, 4 minutos después, el gol del siglo. El mismo partido, el mismo jugador.",
+      "comment_q": "¿La mano de Dios fue trampa o viveza?",
+      "music": "easy-lemon",
+      "segments": [
+        {
+          "text": "Maradona hizo trampa... y cuatro minutos después metió el gol del siglo. En el mismo partido.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "TRAMPA Y GOLAZO"
+        },
+        {
+          "text": "México ochenta y seis, cuartos de final contra Inglaterra. Minuto cincuenta y uno: salta con el arquero y la mete con la mano.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡CON LA MANO!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Después dijo que fue un poco con su cabeza y otro poco con la mano de Dios.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "LA MANO DE DIOS"
+        },
+        {
+          "text": "Y cuatro minutos más tarde agarra la pelota en su campo y deja atrás a medio equipo inglés. Elegido el gol del siglo. ¿Trampa o viveza? Comentalo.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "eng6",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "6"
+              },
+              "x": 0.6,
+              "do": "scared",
+              "face": "shock"
+            },
+            {
+              "id": "eng4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "4"
+              },
+              "x": 0.85,
+              "do": "facepalm",
+              "face": "sad"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "EL GOL DEL SIGLO"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge Mexico City football stadium in 1986, sunny afternoon, packed stands, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

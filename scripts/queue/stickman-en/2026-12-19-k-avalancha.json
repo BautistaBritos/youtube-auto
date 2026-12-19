@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-19-k-avalancha",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive an Avalanche? You Have 18 Minutes",
+  "hook": "A OR B?",
+  "thumbnail_text": "A OR B?",
+  "music": "local-forecast-elevator",
+  "comment_q": "Did you pick A or B?",
+  "description": "Choose A or B: what to do if an avalanche buries you. The first 18 minutes change everything.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "avalanche",
+    "could you survive an avalanche",
+    "choose a or b",
+    "what to do in an avalanche",
+    "skiing",
+    "survival",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive an Avalanche? You Have 18 Minutes",
+      "hook": "A OR B?",
+      "description": "Choose A or B: what to do if an avalanche buries you. The first 18 minutes change everything.",
+      "comment_q": "Did you pick A or B?",
+      "music": "local-forecast-elevator",
+      "segments": [
+        {
+          "text": "Could you survive an avalanche? You're buried under the snow. Choose: A, scream as loud as you can. B, make an air pocket in front of your face.",
+          "ai": "snowy mountain slope with a huge avalanche of white snow rushing down, skier in red jacket, blue sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "A OR B?"
+        },
+        {
+          "text": "If you picked B, good: that's what rescuers recommend. Screaming wastes air, and under the snow almost nobody can hear you.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "B!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Now, the clock: if they dig you out in the first eighteen minutes, more than ninety percent survive.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "think",
+              "face": "cold"
+            }
+          ],
+          "meter": 100,
+          "pop": "18 MINUTES"
+        },
+        {
+          "text": "But between nineteen and thirty-five minutes, only about a third. That's why skiers carry a beacon and a shovel: your friends are your rescue. Did you pick A or B? Tell me in the comments.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "ONLY A THIRD"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

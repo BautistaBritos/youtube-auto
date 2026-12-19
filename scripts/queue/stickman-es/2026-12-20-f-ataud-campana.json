@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-20-f-ataud-campana",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "En 1800 te enterraban con una campana por si estabas vivo",
+  "hook": "UNA CAMPANA",
+  "thumbnail_text": "UNA CAMPANA",
+  "music": "investigations",
+  "comment_q": "¿Vos pedirías la campana?",
+  "description": "Los ataúdes de seguridad del siglo XIX: cuerda, campana y hasta un tubo para respirar. ¿Cuántos se salvaron?",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "ataud de seguridad",
+    "enterrado vivo",
+    "campana en el ataud",
+    "siglo xix",
+    "historia rara",
+    "datos curiosos",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "En 1800 te enterraban con una campana por si estabas vivo",
+      "hook": "UNA CAMPANA",
+      "description": "Los ataúdes de seguridad del siglo XIX: cuerda, campana y hasta un tubo para respirar. ¿Cuántos se salvaron?",
+      "comment_q": "¿Vos pedirías la campana?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "En el mil ochocientos, a algunos los enterraban con una campana... por si estaban vivos.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "UNA CAMPANA"
+        },
+        {
+          "text": "El miedo a que te entierren vivo era tan común que se inventaron los ataúdes de seguridad. Solo en Alemania se patentaron más de treinta modelos.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "think",
+              "face": "scared"
+            }
+          ],
+          "pop": "ATAÚDES DE SEGURIDAD"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Uno de los más famosos, patentado en mil ochocientos sesenta y ocho, tenía una cuerda atada a la mano y una campana afuera. Algunos traían hasta un tubo para respirar.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "hold",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "CUERDA + CAMPANA"
+        },
+        {
+          "text": "¿Y cuántos se salvaron con uno? Que se sepa, ninguno. No hay ni un caso documentado. ¿Vos pedirías la campana? Comentalo.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¿CUÁNTOS SE SALVARON?"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "2026-12-20-f-ataud-campana",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "In the 1800s, Coffins Had Bells in Case You Were Alive",
+  "hook": "A BELL",
+  "thumbnail_text": "A BELL",
+  "music": "investigations",
+  "comment_q": "Would you ask for the bell?",
+  "description": "19th-century safety coffins: a rope, a bell and even a breathing tube. How many were saved?",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "safety coffin",
+    "buried alive",
+    "coffin bell",
+    "1800s",
+    "weird history",
+    "fun facts",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "In the 1800s, Coffins Had Bells in Case You Were Alive",
+      "hook": "A BELL",
+      "description": "19th-century safety coffins: a rope, a bell and even a breathing tube. How many were saved?",
+      "comment_q": "Would you ask for the bell?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "In the 1800s, some people were buried with a bell... in case they were still alive.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A BELL"
+        },
+        {
+          "text": "The fear of being buried alive was so common that people invented safety coffins. In Germany alone, more than thirty designs were patented.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "think",
+              "face": "scared"
+            }
+          ],
+          "pop": "SAFETY COFFINS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "One of the most famous, patented in 1868, had a rope tied to your hand and a bell above ground. Some even had a tube to breathe.",
+          "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "hold",
+              "face": "smug"
+            }
+          ],
+          "meter": 100,
+          "pop": "ROPE + BELL"
+        },
+        {
+          "text": "And how many were saved by one? As far as we know, none. Not a single documented case. Would you ask for the bell? Tell me in the comments.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "HOW MANY WERE SAVED?"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#212121",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

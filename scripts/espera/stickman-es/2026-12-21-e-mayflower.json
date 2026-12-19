@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-21-e-mayflower",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías al Mayflower? La mitad no pasó el invierno",
+  "hook": "CASI LA MITAD",
+  "thumbnail_text": "CASI LA MITAD",
+  "music": "pixel-peeker-polka-faster",
+  "comment_q": "¿Vos te subías al barco?",
+  "description": "1620: 102 pasajeros, más de dos meses en la bodega y un invierno brutal. Murieron 45 antes de la primavera.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "mayflower",
+    "sobrevivirias al mayflower",
+    "peregrinos",
+    "1620",
+    "historia de estados unidos",
+    "supervivencia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías al Mayflower? La mitad no pasó el invierno",
+      "hook": "CASI LA MITAD",
+      "description": "1620: 102 pasajeros, más de dos meses en la bodega y un invierno brutal. Murieron 45 antes de la primavera.",
+      "comment_q": "¿Vos te subías al barco?",
+      "music": "pixel-peeker-polka-faster",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías al viaje del Mayflower? Casi la mitad no llegó a la primavera.",
+          "ai": "old wooden sailing ship Mayflower on a stormy grey Atlantic ocean in 1620, huge waves",
+          "scene": "deck",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "CASI LA MITAD"
+        },
+        {
+          "text": "Mil seiscientos veinte: ciento dos pasajeros cruzan el Atlántico apretados en la bodega de un barco de carga, durante más de dos meses.",
+          "ai": "cramped dark lower deck of a 1620 wooden ship, families sitting on the floor, lanterns, wet wood",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "102 PASAJEROS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "cramped dark lower deck of a 1620 wooden ship, families sitting on the floor, lanterns, wet wood",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Llegan en pleno invierno, sin casas, con escorbuto y poca comida. Muchos siguen viviendo en el barco.",
+          "ai": "snowy 1620 New England coast in winter, small wooden huts, grey sky, sailing ship anchored in the bay",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "meter": 100,
+          "pop": "INVIERNO Y ESCORBUTO"
+        },
+        {
+          "text": "Para la primavera habían muerto cuarenta y cinco de los ciento dos. ¿Vos te subías al barco? Comentalo.",
+          "ai": "snowy 1620 New England coast in winter, small wooden huts, grey sky, sailing ship anchored in the bay",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "think",
+              "face": "sad"
+            }
+          ],
+          "pop": "45 DE 102"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "snowy 1620 New England coast in winter, small wooden huts, grey sky, sailing ship anchored in the bay",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#4E342E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

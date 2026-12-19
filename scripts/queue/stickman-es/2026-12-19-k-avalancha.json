@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-19-k-avalancha",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías a una avalancha? Tenés solo 18 minutos",
+  "hook": "¿A O B?",
+  "thumbnail_text": "¿A O B?",
+  "music": "local-forecast-elevator",
+  "comment_q": "¿Elegiste A o B?",
+  "description": "Elegí A o B: qué hacer si te entierra una avalancha. Los primeros 18 minutos lo cambian todo.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "avalancha",
+    "sobrevivirias a una avalancha",
+    "elegi a o b",
+    "que hacer en una avalancha",
+    "esqui",
+    "supervivencia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías a una avalancha? Tenés solo 18 minutos",
+      "hook": "¿A O B?",
+      "description": "Elegí A o B: qué hacer si te entierra una avalancha. Los primeros 18 minutos lo cambian todo.",
+      "comment_q": "¿Elegiste A o B?",
+      "music": "local-forecast-elevator",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías a una avalancha? Te quedás enterrado bajo la nieve. Elegí: A, gritar con todas tus fuerzas. B, hacerte un hueco de aire frente a la cara.",
+          "ai": "snowy mountain slope with a huge avalanche of white snow rushing down, skier in red jacket, blue sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¿A O B?"
+        },
+        {
+          "text": "Si elegiste B, bien: es lo que recomiendan los rescatistas. Gritar gasta aire, y bajo la nieve casi nadie te escucha.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "¡LA B!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ahora, el reloj: si te sacan en los primeros dieciocho minutos, sobrevive más del noventa por ciento.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "think",
+              "face": "cold"
+            }
+          ],
+          "meter": 100,
+          "pop": "18 MINUTOS"
+        },
+        {
+          "text": "Pero entre los diecinueve y los treinta y cinco minutos, solo un tercio. Por eso los esquiadores van con baliza y pala: tus amigos son tu rescate. ¿Elegiste A o B? Comentalo.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "shiver",
+              "face": "cold"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "SOLO UN TERCIO"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "person buried under deep white snow, only a hand visible, rescue dog and rescuers with probes, bright day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#D32F2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

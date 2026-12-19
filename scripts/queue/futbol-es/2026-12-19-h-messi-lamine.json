@@ -1,0 +1,265 @@
+{
+  "id": "2026-12-19-h-messi-lamine",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi bañó a Lamine Yamal de bebé (y 19 años después...)",
+  "hook": "ESE BEBÉ ES LAMINE",
+  "thumbnail_text": "ESE BEBÉ ES LAMINE",
+  "music": "carefree",
+  "comment_q": "¿Lamine va a superar a Messi?",
+  "description": "2007: Messi posó bañando a un bebé para un calendario de UNICEF. Era Lamine Yamal. En 2026 se cruzaron en la final del Mundial.",
+  "hashtags": [
+    "#messi",
+    "#lamineyamal",
+    "#lamine",
+    "#barcelona",
+    "#barça",
+    "#unicef",
+    "#españa",
+    "#argentina",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi lamine yamal foto",
+    "messi bañando a lamine",
+    "lamine yamal bebe",
+    "foto messi lamine unicef",
+    "messi lamine final mundial",
+    "lamine yamal",
+    "leo messi",
+    "barcelona",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi bañó a Lamine Yamal de bebé (y 19 años después...)",
+      "hook": "ESE BEBÉ ES LAMINE",
+      "description": "2007: Messi posó bañando a un bebé para un calendario de UNICEF. Era Lamine Yamal. En 2026 se cruzaron en la final del Mundial.",
+      "comment_q": "¿Lamine va a superar a Messi?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "Esta foto es real: Messi bañando a un bebé. Ese bebé es Lamine Yamal.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ESE BEBÉ ES LAMINE"
+        },
+        {
+          "text": "Dos mil siete, un calendario solidario de UNICEF y el Barça. La familia de Lamine ganó la foto en un sorteo. Tenía cinco meses.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.4,
+              "do": "hold",
+              "face": "happy"
+            },
+            {
+              "id": "fotografo",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.78,
+              "do": "point",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "GANARON UN SORTEO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "bright photo studio in 2007 with a small blue baby bathtub, soft lights, camera on tripod, white background",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Diecinueve años después se cruzaron en la final del Mundial: España contra Argentina.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "lamine",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "19"
+              },
+              "x": 0.7,
+              "do": "flex",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "19 AÑOS DESPUÉS"
+        },
+        {
+          "text": "Y ganó el bebé de la bañera. España campeón. ¿Lamine va a superar a Messi? Comentalo.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "lamine",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C60B1E",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#FFD400",
+                "num": "19"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "GANÓ EL BEBÉ"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge modern American football stadium at night in 2026 World Cup final, floodlights, crowd in blue and red",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

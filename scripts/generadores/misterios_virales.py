@@ -95,9 +95,11 @@ def main():
         for sh in SHORTS:
             tags = (sh["tags"] if lang == "es" else sh["tags_en"]) + (
                 ["historia", "misterios", "datos curiosos", "curiosidades de la historia", "lo que oculto la historia", "historias reales",
-                 "sabias que", "documental", "casos reales", "historia oculta"] if lang == "es" else
+                 "sabias que", "documental", "casos reales", "historia oculta", "misterios sin resolver", "historias increibles",
+                 "enigmas de la historia", "cosas que no sabias"] if lang == "es" else
                 ["history", "mysteries", "fun facts", "history facts", "what history hid", "true stories", "did you know",
-                 "documentary", "real cases", "hidden history"])
+                 "documentary", "real cases", "hidden history", "unsolved mysteries", "incredible true stories",
+                 "history mysteries", "things you didn't know", "strange history"])
             data = {"id": sh["id"], "channel": ch, "title": sh["title"][li], "description": sh["desc"][li],
                     "comment_q": sh["q"][li], "tags": tags, "hashtags": HASH_ES if lang == "es" else HASH_EN,
                     "thumbnail_text": sh["hook"][li], "segments": [],

@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-22-b-eyeccion",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Could You Survive Ejecting From a Fighter Jet?",
+  "hook": "EJECT!",
+  "thumbnail_text": "EJECT!",
+  "music": "hyperfun",
+  "comment_q": "Would you eject or try to land?",
+  "description": "A rocket under your seat fires you out in a second. Martin-Baker has saved over 7,800 pilots.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "ejection seat",
+    "ejecting from a fighter jet",
+    "fighter pilot",
+    "top gun",
+    "martin baker",
+    "survival",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Could You Survive Ejecting From a Fighter Jet?",
+      "hook": "EJECT!",
+      "description": "A rocket under your seat fires you out in a second. Martin-Baker has saved over 7,800 pilots.",
+      "comment_q": "Would you eject or try to land?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "Could you survive ejecting from a fighter jet? You have one second to decide.",
+          "ai": "grey fighter jet flying low over mountains, blue sky, contrail",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "EJECT!"
+        },
+        {
+          "text": "You pull the handle and a rocket under your seat fires you out of the jet, canopy flying off.",
+          "ai": "pilot ejecting from a fighter jet with a rocket seat, canopy flying off, smoke trail, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "A ROCKET IN YOUR SEAT"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "pilot ejecting from a fighter jet with a rocket seat, canopy flying off, smoke trail, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The first seats were so violent that back injuries were common. But they worked.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "BACK INJURIES"
+        },
+        {
+          "text": "One company alone, Martin-Baker, has saved more than seven thousand eight hundred pilots since 1949. Would you eject or try to land? Tell me in the comments.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "7,800+ SAVED"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

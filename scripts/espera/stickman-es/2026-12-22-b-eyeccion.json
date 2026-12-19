@@ -1,0 +1,184 @@
+{
+  "id": "2026-12-22-b-eyeccion",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías si te eyectás de un avión de combate?",
+  "hook": "¡EYECTATE!",
+  "thumbnail_text": "¡EYECTATE!",
+  "music": "hyperfun",
+  "comment_q": "¿Te eyectabas o intentabas aterrizar?",
+  "description": "Un cohete debajo del asiento te saca del avión en un segundo. Martin-Baker ya salvó más de 7.800 pilotos.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "asiento eyectable",
+    "eyectarse de un avion",
+    "piloto de combate",
+    "top gun",
+    "martin baker",
+    "supervivencia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías si te eyectás de un avión de combate?",
+      "hook": "¡EYECTATE!",
+      "description": "Un cohete debajo del asiento te saca del avión en un segundo. Martin-Baker ya salvó más de 7.800 pilotos.",
+      "comment_q": "¿Te eyectabas o intentabas aterrizar?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías si te eyectás de un avión de combate? Tenés un segundo para decidir.",
+          "ai": "grey fighter jet flying low over mountains, blue sky, contrail",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "¡EYECTATE!"
+        },
+        {
+          "text": "Tirás de la manija y un cohete debajo del asiento te dispara fuera del avión, con cabina y todo volando por el aire.",
+          "ai": "pilot ejecting from a fighter jet with a rocket seat, canopy flying off, smoke trail, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "UN COHETE EN EL ASIENTO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "pilot ejecting from a fighter jet with a rocket seat, canopy flying off, smoke trail, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Los primeros asientos eran tan bruscos que las lesiones de espalda eran comunes. Pero funcionaban.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "pop": "LESIONES DE ESPALDA"
+        },
+        {
+          "text": "Una sola empresa, Martin-Baker, ya salvó más de siete mil ochocientos pilotos desde mil novecientos cuarenta y nueve. ¿Te eyectabas o intentabas aterrizar? Comentalo.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "+7.800 SALVADOS"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "parachute with a pilot floating down over green fields, fighter jet crashing far away, blue sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#556B2F",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

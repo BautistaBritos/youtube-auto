@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-24-a-apolo-8",
+ "channel": "misterios-es",
+ "title": "En Nochebuena de 1968, mil millones escucharon a la Luna",
+ "description": "Apolo 8, 24 de diciembre de 1968: los primeros humanos en orbitar la Luna transmitieron en vivo en Nochebuena. Y sacaron la foto Earthrise.",
+ "comment_q": "¿Te animarías a pasar la Navidad en el espacio?",
+ "tags": [
+  "apolo 8",
+  "navidad en la luna",
+  "nochebuena 1968",
+  "earthrise",
+  "nasa",
+  "historia del espacio",
+  "navidad",
+  "historia",
+  "misterios",
+  "datos curiosos",
+  "curiosidades de la historia",
+  "lo que oculto la historia",
+  "historias reales",
+  "sabias que",
+  "documental",
+  "casos reales",
+  "historia oculta",
+  "misterios sin resolver",
+  "historias increibles",
+  "enigmas de la historia",
+  "cosas que no sabias"
+ ],
+ "hashtags": [
+  "#misterios",
+  "#historia",
+  "#historiareal",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#misterio",
+  "#documental",
+  "#casosreales",
+  "#loqueocultolahistoria",
+  "#shorts",
+  "#viral"
+ ],
+ "thumbnail_text": "NAVIDAD EN LA LUNA",
+ "segments": [],
+ "shorts": [
+  {
+   "title": "En Nochebuena de 1968, mil millones escucharon a la Luna",
+   "description": "Apolo 8, 24 de diciembre de 1968: los primeros humanos en orbitar la Luna transmitieron en vivo en Nochebuena. Y sacaron la foto Earthrise.",
+   "hook": "NAVIDAD EN LA LUNA",
+   "comment_q": "¿Te animarías a pasar la Navidad en el espacio?",
+   "segments": [
+    {
+     "text": "La Nochebuena de mil novecientos sesenta y ocho, hasta mil millones de personas escucharon un mensaje desde la Luna.",
+     "visuals": [
+      "card:NOCHEBUENA|1968",
+      "wiki:Earthrise",
+      "moon surface close"
+     ]
+    },
+    {
+     "text": "Eran los astronautas del Apolo 8: los primeros humanos en dar vueltas alrededor de la Luna.",
+     "visuals": [
+      "wiki:Apollo 8 crew",
+      "rocket launch",
+      "card:APOLO 8|Los primeros"
+     ]
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "visuals": [
+      "card:DALE LIKE|y suscribite",
+      "moon surface close"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Esa noche hicieron una transmisión en vivo para la Tierra, y la cerraron deseándole feliz Navidad a todos.",
+     "visuals": [
+      "old television 1960s family",
+      "card:EN VIVO|Desde la Luna",
+      "moon surface close"
+     ]
+    },
+    {
+     "text": "Y en ese viaje sacaron una de las fotos más famosas de la historia: la Tierra saliendo detrás de la Luna. ¿Te animarías a pasar la Navidad en el espacio? Comentalo.",
+     "visuals": [
+      "wiki:Earthrise",
+      "card:EARTHRISE|1968",
+      "christmas lights night"
+     ]
+    },
+    {
+     "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+     "visuals": [
+      "card:SUSCRIBITE|Una historia por día",
+      "christmas lights night"
+     ],
+     "cta": true
+    }
+   ]
+  }
+ ]
+}
