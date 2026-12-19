@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-22-a-jonbenet",
+  "channel": "misterios-en",
+  "title": "The Ransom Note Asked for His Exact Bonus: $118,000",
+  "description": "The JonBenét Ramsey case, Netflix's #1 series: 30 years unsolved and a ransom note with an unforgettable number.",
+  "comment_q": "Do you think it will ever be solved?",
+  "tags": [
+    "jonbenet ramsey",
+    "jonbenet case",
+    "netflix jonbenet series",
+    "ransom note",
+    "unsolved case",
+    "true crime",
+    "boulder colorado",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "$118,000",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "The Ransom Note Asked for His Exact Bonus: $118,000",
+      "description": "The JonBenét Ramsey case, Netflix's #1 series: 30 years unsolved and a ransom note with an unforgettable number.",
+      "hook": "$118,000",
+      "comment_q": "Do you think it will ever be solved?",
+      "segments": [
+        {
+          "text": "The ransom note asked for one hundred eighteen thousand dollars. Exactly the bonus her father had received.",
+          "visuals": [
+            "card:$118,000|The note",
+            "old handwritten letter paper",
+            "snowy house night colorado"
+          ]
+        },
+        {
+          "text": "Boulder, Colorado, December twenty-sixth, 1996. The Ramsey family finds a ransom note almost three pages long in their home.",
+          "visuals": [
+            "snowy house night colorado",
+            "card:12/26/1996|Boulder",
+            "old handwritten letter paper"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "snowy house night colorado"
+          ],
+          "cta": true
+        },
+        {
+          "text": "That same day their daughter JonBenét was found dead inside the house. Years later, unknown male DNA led prosecutors to clear the family.",
+          "visuals": [
+            "police tape night",
+            "card:UNKNOWN DNA|2008",
+            "dna laboratory"
+          ]
+        },
+        {
+          "text": "Thirty years later, no one has been convicted, and the series about the case is number one on Netflix. Do you think it will ever be solved? Tell me in the comments.",
+          "visuals": [
+            "dna laboratory",
+            "card:30 YEARS|Unsolved",
+            "snowy house night colorado"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "snowy house night colorado"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "K_fXSu2avHY"
+    ],
+    "rendered_at": "2026-12-19T16:59:20Z"
+  }
+}
