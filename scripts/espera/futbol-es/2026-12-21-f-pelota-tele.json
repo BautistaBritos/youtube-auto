@@ -1,0 +1,190 @@
+{
+  "id": "2026-12-21-f-pelota-tele",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "La pelota era blanca y negra por culpa de la televisión",
+  "hook": "POR LA TELE",
+  "thumbnail_text": "POR LA TELE",
+  "music": "easy-lemon",
+  "comment_q": "¿Cuál es la pelota de Mundial más linda?",
+  "description": "La Telstar de México 70: 12 pentágonos negros y 20 hexágonos blancos para que se viera en la tele en blanco y negro.",
+  "hashtags": [
+    "#pelota",
+    "#telstar",
+    "#mexico70",
+    "#mundial",
+    "#adidas",
+    "#historiadelfutbol",
+    "#sabiasque",
+    "#television",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "por que la pelota es blanca y negra",
+    "telstar 1970",
+    "pelota mundial mexico 70",
+    "historia de la pelota",
+    "pelotas de los mundiales",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La pelota era blanca y negra por culpa de la televisión",
+      "hook": "POR LA TELE",
+      "description": "La Telstar de México 70: 12 pentágonos negros y 20 hexágonos blancos para que se viera en la tele en blanco y negro.",
+      "comment_q": "¿Cuál es la pelota de Mundial más linda?",
+      "music": "easy-lemon",
+      "segments": [
+        {
+          "text": "La pelota de fútbol se hizo blanca y negra por culpa de la televisión.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "point",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "POR LA TELE"
+        },
+        {
+          "text": "México mil novecientos setenta: el primer Mundial transmitido en vivo a medio mundo. Pero casi todos tenían el televisor en blanco y negro.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "hincha2",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#7B1FA2",
+              "x": 0.7,
+              "do": "shrug",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "TELE EN BLANCO Y NEGRO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Una pelota de un solo color no se distinguía en la pantalla. La Telstar, con doce pentágonos negros y veinte hexágonos blancos, se veía perfecta.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "meter": 100,
+          "pop": "12 NEGROS + 20 BLANCOS"
+        },
+        {
+          "text": "El nombre venía de un satélite, y ese diseño quedó como la pelota de toda la vida. ¿Cuál es la pelota de Mundial más linda? Comentalo.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "shrug",
+              "face": "happy"
+            }
+          ],
+          "pop": "TELSTAR = SATÉLITE"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

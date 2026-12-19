@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-20-g-zidane-roja",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Zidane se despidió con una roja y aun así lo eligieron el mejor",
+  "hook": "ROJA Y PREMIO",
+  "thumbnail_text": "ROJA Y PREMIO",
+  "music": "funky-chunk",
+  "comment_q": "¿Vos le dabas el premio?",
+  "description": "Final 2006: el cabezazo a Materazzi, la roja sin VAR y el Balón de Oro del Mundial igual.",
+  "hashtags": [
+    "#zidane",
+    "#materazzi",
+    "#francia",
+    "#italia",
+    "#mundial2006",
+    "#cabezazo",
+    "#zizou",
+    "#finaldelmundial",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "zidane cabezazo materazzi",
+    "zidane roja final 2006",
+    "final mundial 2006",
+    "zidane balon de oro mundial",
+    "zidane despedida",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Zidane se despidió con una roja y aun así lo eligieron el mejor",
+      "hook": "ROJA Y PREMIO",
+      "description": "Final 2006: el cabezazo a Materazzi, la roja sin VAR y el Balón de Oro del Mundial igual.",
+      "comment_q": "¿Vos le dabas el premio?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Zidane se despidió del fútbol con una roja... y aun así lo eligieron el mejor jugador del Mundial.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ROJA EN SU DESPEDIDA"
+        },
+        {
+          "text": "Final del Mundial dos mil seis, Italia contra Francia, alargue. Materazzi le dice algo y Zidane le pega un cabezazo en el pecho.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "materazzi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E63C8",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E63C8",
+                "num": "23"
+              },
+              "x": 0.72,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡EL CABEZAZO!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "No había VAR: el árbitro no lo vio, pero lo expulsó por lo que le dijo su asistente por el auricular. Francia perdió por penales.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.78,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "SIN VAR"
+        },
+        {
+          "text": "Y el premio al mejor del Mundial fue igual para él, porque la prensa ya estaba votando durante la final. ¿Vos le dabas el premio? Comentalo.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "¿SE LO MERECÍA?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

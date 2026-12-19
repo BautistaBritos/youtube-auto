@@ -1,0 +1,281 @@
+{
+  "id": "2026-12-20-g-zidane-roja",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Zidane Got a Red Card in His Last Game... and Won Best Player",
+  "hook": "RED CARD AND AWARD",
+  "thumbnail_text": "RED CARD AND AWARD",
+  "music": "funky-chunk",
+  "comment_q": "Would you have given him the award?",
+  "description": "2006 final: the headbutt on Materazzi, the red card without VAR, and the World Cup Golden Ball anyway.",
+  "hashtags": [
+    "#zidane",
+    "#materazzi",
+    "#france",
+    "#italy",
+    "#worldcup2006",
+    "#headbutt",
+    "#zizou",
+    "#worldcupfinal",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "zidane headbutt materazzi",
+    "zidane red card 2006 final",
+    "world cup final 2006",
+    "zidane golden ball",
+    "zidane last game",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Zidane Got a Red Card in His Last Game... and Won Best Player",
+      "hook": "RED CARD AND AWARD",
+      "description": "2006 final: the headbutt on Materazzi, the red card without VAR, and the World Cup Golden Ball anyway.",
+      "comment_q": "Would you have given him the award?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Zidane said goodbye to football with a red card... and was still voted the best player of the World Cup.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "RED CARD IN HIS LAST GAME"
+        },
+        {
+          "text": "2006 World Cup final, Italy against France, extra time. Materazzi says something and Zidane headbutts him in the chest.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "materazzi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E63C8",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E63C8",
+                "num": "23"
+              },
+              "x": 0.72,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "THE HEADBUTT!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "There was no VAR: the referee didn't see it, but sent him off after his assistant told him through the earpiece. France lost on penalties.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.78,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "NO VAR"
+        },
+        {
+          "text": "And he still won the best player award, because the press was already voting during the final. Would you have given it to him? Tell me in the comments.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "DID HE DESERVE IT?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "Berlin Olympic stadium at night during the 2006 World Cup final, floodlights, packed crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#C8102E",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

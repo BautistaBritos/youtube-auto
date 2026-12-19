@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-20-h-inventor-penal",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "A Goalkeeper Invented the Penalty Kick and Died Penniless",
+  "hook": "THE PENALTY INVENTOR",
+  "thumbnail_text": "THE PENALTY INVENTOR",
+  "music": "bossa-antigua",
+  "comment_q": "Who's the best penalty taker ever?",
+  "description": "William McCrum, an Irish goalkeeper, invented the penalty in 1891. He lost everything and died broke.",
+  "hashtags": [
+    "#penalty",
+    "#footballhistory",
+    "#goalkeeper",
+    "#ireland",
+    "#origin",
+    "#footballrules",
+    "#williammccrum",
+    "#penalties",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "who invented the penalty kick",
+    "penalty kick origin",
+    "william mccrum",
+    "history of the penalty",
+    "football rules history",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "A Goalkeeper Invented the Penalty Kick and Died Penniless",
+      "hook": "THE PENALTY INVENTOR",
+      "description": "William McCrum, an Irish goalkeeper, invented the penalty in 1891. He lost everything and died broke.",
+      "comment_q": "Who's the best penalty taker ever?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "The penalty kick was invented by a goalkeeper. And he died penniless.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "normal",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THE PENALTY INVENTOR"
+        },
+        {
+          "text": "His name was William McCrum, a goalkeeper in Ireland. He was tired of defenders stopping goals by kicking people with no punishment.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "mfc4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "4"
+              },
+              "x": 0.72,
+              "do": "jump",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "SICK OF THE FOULS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "He proposed a free kick close to goal, and in 1891 it was approved. That same year the first penalty was taken in England.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "1891"
+        },
+        {
+          "text": "But McCrum lost his fortune to gambling and drink, and died broke. Today he has a statue in his hometown. Who's the best penalty taker ever? Tell me in the comments.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "DIED BROKE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

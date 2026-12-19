@@ -1,0 +1,275 @@
+{
+  "id": "2026-12-21-g-higuita-escorpion",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Higuita's Famous Scorpion Kick Didn't Even Count",
+  "hook": "IT DIDN'T COUNT!",
+  "thumbnail_text": "IT DIDN'T COUNT!",
+  "music": "hyperfun",
+  "comment_q": "Is he the craziest goalkeeper ever?",
+  "description": "Wembley 1995: René Higuita's scorpion kick. The flag was already up for offside.",
+  "hashtags": [
+    "#higuita",
+    "#scorpionkick",
+    "#colombia",
+    "#wembley",
+    "#goalkeeper",
+    "#renehiguita",
+    "#save",
+    "#england",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "higuita scorpion kick",
+    "rene higuita wembley",
+    "scorpion save",
+    "higuita offside",
+    "crazy goalkeepers",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Higuita's Famous Scorpion Kick Didn't Even Count",
+      "hook": "IT DIDN'T COUNT!",
+      "description": "Wembley 1995: René Higuita's scorpion kick. The flag was already up for offside.",
+      "comment_q": "Is he the craziest goalkeeper ever?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "Higuita's most famous save didn't even count. It was offside.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "IT DIDN'T COUNT!"
+        },
+        {
+          "text": "Wembley, 1995, England versus Colombia friendly. A cross comes in and Higuita dives forward and clears it with his heels. The scorpion kick.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.4,
+              "do": "lie",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "eng8",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "8"
+              },
+              "x": 0.75,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "THE SCORPION"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "But the linesman had already raised his flag for offside. It didn't matter how he cleared it: the play didn't count.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.8,
+              "do": "point",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "OFFSIDE"
+        },
+        {
+          "text": "Higuita said he'd been waiting years for a cross like that to try it. Is he the craziest goalkeeper ever? Tell me in the comments.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "pop": "THE CRAZIEST?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

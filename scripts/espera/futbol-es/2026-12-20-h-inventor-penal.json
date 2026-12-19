@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-20-h-inventor-penal",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El penal lo inventó un arquero y murió sin un peso",
+  "hook": "EL INVENTOR DEL PENAL",
+  "thumbnail_text": "EL INVENTOR DEL PENAL",
+  "music": "bossa-antigua",
+  "comment_q": "¿Quién es el mejor pateador de penales de la historia?",
+  "description": "William McCrum, arquero irlandés, inventó el penal en 1891. Perdió todo y murió en la ruina.",
+  "hashtags": [
+    "#penal",
+    "#historiadelfutbol",
+    "#arquero",
+    "#irlanda",
+    "#origen",
+    "#reglasdelfutbol",
+    "#williammccrum",
+    "#penales",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "quien invento el penal",
+    "origen del penal",
+    "william mccrum",
+    "historia del penal",
+    "reglas del futbol",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El penal lo inventó un arquero y murió sin un peso",
+      "hook": "EL INVENTOR DEL PENAL",
+      "description": "William McCrum, arquero irlandés, inventó el penal en 1891. Perdió todo y murió en la ruina.",
+      "comment_q": "¿Quién es el mejor pateador de penales de la historia?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "El penal lo inventó un arquero. Y murió sin un peso.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "normal",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "EL INVENTOR DEL PENAL"
+        },
+        {
+          "text": "Se llamaba William McCrum, arquero de un club de Irlanda. Estaba harto de que los defensores frenaran los goles a patadas sin castigo.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "mfc4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "4"
+              },
+              "x": 0.72,
+              "do": "jump",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "HARTO DE LAS PATADAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Propuso un tiro libre desde cerca del arco, y en mil ochocientos noventa y uno lo aprobaron. Ese mismo año se pateó el primer penal en Inglaterra.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "1891"
+        },
+        {
+          "text": "Pero McCrum perdió su fortuna con el juego y la bebida, y murió en la ruina. Hoy tiene una estatua en su pueblo. ¿Quién es el mejor pateador de penales de la historia? Comentalo.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "sit",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "MURIÓ EN LA RUINA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "muddy 1890 football field in Ireland, old wooden goal posts without nets, men in caps watching, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mccrum",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "pattern": "hoops",
+                "shorts": "#141414",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

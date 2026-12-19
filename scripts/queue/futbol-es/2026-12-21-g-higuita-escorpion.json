@@ -1,0 +1,274 @@
+{
+  "id": "2026-12-21-g-higuita-escorpion",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "La atajada más famosa de Higuita no valía: era offside",
+  "hook": "¡NO VALÍA!",
+  "thumbnail_text": "¡NO VALÍA!",
+  "music": "hyperfun",
+  "comment_q": "¿Es el arquero más loco de la historia?",
+  "description": "Wembley 1995: el escorpión de René Higuita. El banderín ya estaba levantado por offside.",
+  "hashtags": [
+    "#higuita",
+    "#escorpion",
+    "#colombia",
+    "#wembley",
+    "#arquero",
+    "#renehiguita",
+    "#atajada",
+    "#inglaterra",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "higuita escorpion",
+    "rene higuita wembley",
+    "atajada del escorpion",
+    "higuita offside",
+    "arqueros locos",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La atajada más famosa de Higuita no valía: era offside",
+      "hook": "¡NO VALÍA!",
+      "description": "Wembley 1995: el escorpión de René Higuita. El banderín ya estaba levantado por offside.",
+      "comment_q": "¿Es el arquero más loco de la historia?",
+      "music": "hyperfun",
+      "segments": [
+        {
+          "text": "La atajada más famosa de Higuita no valía. Era offside.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¡NO VALÍA!"
+        },
+        {
+          "text": "Wembley, mil novecientos noventa y cinco, amistoso Inglaterra contra Colombia. Le tiran un centro al arco y Higuita se tira de cabeza para adelante y la despeja con los talones. El escorpión.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.4,
+              "do": "lie",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "eng8",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "8"
+              },
+              "x": 0.75,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "EL ESCORPIÓN"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Pero el asistente ya había levantado el banderín por offside. Daba igual cómo la sacara: la jugada no contaba.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.8,
+              "do": "point",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "OFFSIDE"
+        },
+        {
+          "text": "Higuita dijo que hacía años que esperaba un centro así para hacerlo. ¿Es el arquero más loco de la historia? Comentalo.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "pop": "¿EL MÁS LOCO?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "old Wembley stadium in 1995 with twin towers, evening, crowd, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "higuita",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FCD116",
+              "kit": {
+                "shorts": "#003893",
+                "numcol": "#003893",
+                "socks": "#CE1126",
+                "num": "1"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

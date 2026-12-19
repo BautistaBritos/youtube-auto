@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-21-f-pelota-tele",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "The Football Was Black and White Because of TV",
+  "hook": "BECAUSE OF TV",
+  "thumbnail_text": "BECAUSE OF TV",
+  "music": "easy-lemon",
+  "comment_q": "What's the most beautiful World Cup ball?",
+  "description": "The 1970 Telstar: 12 black pentagons and 20 white hexagons so it could be seen on black and white TVs.",
+  "hashtags": [
+    "#football",
+    "#telstar",
+    "#mexico70",
+    "#worldcup",
+    "#adidas",
+    "#footballhistory",
+    "#didyouknow",
+    "#television",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "why is the football black and white",
+    "telstar 1970",
+    "1970 world cup ball",
+    "history of the football",
+    "world cup balls",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "The Football Was Black and White Because of TV",
+      "hook": "BECAUSE OF TV",
+      "description": "The 1970 Telstar: 12 black pentagons and 20 white hexagons so it could be seen on black and white TVs.",
+      "comment_q": "What's the most beautiful World Cup ball?",
+      "music": "easy-lemon",
+      "segments": [
+        {
+          "text": "The football became black and white because of TV.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "point",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "BECAUSE OF TV"
+        },
+        {
+          "text": "Mexico 1970: the first World Cup broadcast live around the world. But almost everyone had a black and white TV.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "think",
+              "face": "normal"
+            },
+            {
+              "id": "hincha2",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#7B1FA2",
+              "x": 0.7,
+              "do": "shrug",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "BLACK AND WHITE TV"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "A one-color ball was hard to see on screen. The Telstar, with twelve black pentagons and twenty white hexagons, stood out perfectly.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "meter": 100,
+          "pop": "12 BLACK + 20 WHITE"
+        },
+        {
+          "text": "The name came from a satellite, and that design became the classic football. What's the most beautiful World Cup ball? Tell me in the comments.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "shrug",
+              "face": "happy"
+            }
+          ],
+          "pop": "TELSTAR = SATELLITE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "1970 living room with an old black and white television showing a football match, family on the sofa, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "hincha",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

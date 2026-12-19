@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-22-c-messi-tratamiento",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi necesitaba inyecciones para crecer y las pagó el Barça",
+  "hook": "INYECCIONES PARA CRECER",
+  "thumbnail_text": "INYECCIONES PARA CRECER",
+  "music": "carefree",
+  "comment_q": "¿Qué hubiera pasado si el Barça no lo fichaba?",
+  "description": "De chico, Messi tenía un problema de hormona de crecimiento. El tratamiento costaba cerca de mil dólares por mes y lo pagó el Barça.",
+  "hashtags": [
+    "#messi",
+    "#leomessi",
+    "#barcelona",
+    "#barça",
+    "#rosario",
+    "#superacion",
+    "#historiadevida",
+    "#argentina",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi hormona de crecimiento",
+    "messi tratamiento barcelona",
+    "messi de chico",
+    "historia de messi",
+    "messi rosario",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi necesitaba inyecciones para crecer y las pagó el Barça",
+      "hook": "INYECCIONES PARA CRECER",
+      "description": "De chico, Messi tenía un problema de hormona de crecimiento. El tratamiento costaba cerca de mil dólares por mes y lo pagó el Barça.",
+      "comment_q": "¿Qué hubiera pasado si el Barça no lo fichaba?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "Messi necesitaba inyecciones para crecer. Y las terminó pagando el Barça.",
+          "ai": "small football pitch in Rosario Argentina in the 1990s, kids playing, sunny afternoon",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037"
+              },
+              "scale": 0.8
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "INYECCIONES PARA CRECER"
+        },
+        {
+          "text": "De chico, en Rosario, le detectaron un problema de hormona de crecimiento. El tratamiento costaba cerca de mil dólares por mes.",
+          "ai": "small football pitch in Rosario Argentina in the 1990s, kids playing, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "scared",
+              "face": "sad",
+              "look": {
+                "hair": "#5D4037"
+              },
+              "scale": 0.8
+            }
+          ],
+          "meter": 100,
+          "pop": "MIL DÓLARES POR MES"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "small football pitch in Rosario Argentina in the 1990s, kids playing, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "A los trece años viajó a Barcelona a probarse, y el club aceptó hacerse cargo del tratamiento.",
+          "ai": "Camp Nou stadium in Barcelona, sunny day, blue and red seats, green pitch",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037"
+              },
+              "scale": 0.8
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "EL BARÇA LO PAGÓ"
+        },
+        {
+          "text": "El resto es historia: el máximo goleador de la historia del Barcelona. ¿Qué hubiera pasado si el Barça no lo fichaba? Comentalo.",
+          "ai": "Camp Nou stadium in Barcelona, sunny day, blue and red seats, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "EL RESTO ES HISTORIA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Camp Nou stadium in Barcelona, sunny day, blue and red seats, green pitch",
+          "scene": "pitch",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "30"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
