@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-20-o-maria-antonieta",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Marie Antoinette Never Said 'Let Them Eat Cake'",
+  "hook": "SHE NEVER SAID IT",
+  "thumbnail_text": "SHE NEVER SAID IT",
+  "music": "life-of-riley",
+  "comment_q": "What famous quote do you think is fake?",
+  "description": "The line comes from Rousseau's Confessions, credited to «a great princess» when Marie Antoinette was a child. And it said brioche.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "marie antoinette",
+    "let them eat cake",
+    "fake history quotes",
+    "french revolution",
+    "history myths",
+    "rousseau",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Marie Antoinette Never Said 'Let Them Eat Cake'",
+      "hook": "SHE NEVER SAID IT",
+      "description": "The line comes from Rousseau's Confessions, credited to «a great princess» when Marie Antoinette was a child. And it said brioche.",
+      "comment_q": "What famous quote do you think is fake?",
+      "music": "life-of-riley",
+      "segments": [
+        {
+          "text": "Marie Antoinette never said «let them eat cake».",
+          "ai": "Palace of Versailles hall of mirrors, golden chandeliers, 1780s, bright",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "SHE NEVER SAID IT"
+        },
+        {
+          "text": "The line appears in a book by Rousseau, credited to «a great princess» with no name. When he wrote it, Marie Antoinette was a little girl in Austria.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "pop": "SHE WAS A KID"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And it didn't even say cake: it said brioche, a sweet bread. It was pinned on her only in 1843.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "IT WAS BRIOCHE!"
+        },
+        {
+          "text": "Revolutionary propaganda did the rest. What other famous quote do you think is fake? Tell me.",
+          "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "pop": "PROPAGANDA"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

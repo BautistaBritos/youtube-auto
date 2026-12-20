@@ -154,6 +154,7 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     vertical = size[1] > size[0]
     workdir.mkdir(parents=True, exist_ok=True)
     lib = MediaLibrary(media_cache, vertical, channel.get("style", {}).get("accent", "#FFD400"))
+    lib.rescue = True
     gap = 0.06 if vertical else 0.4
     shot_len = 2.2 if vertical else 4.2
     rate = channel.get("voice_rate_short") if vertical else channel.get("voice_rate")

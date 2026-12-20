@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-20-o-maria-antonieta",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "María Antonieta nunca dijo «que coman pasteles»",
+  "hook": "NUNCA LO DIJO",
+  "thumbnail_text": "NUNCA LO DIJO",
+  "music": "life-of-riley",
+  "comment_q": "¿Qué frase famosa creés que es falsa?",
+  "description": "La frase sale de las Confesiones de Rousseau, atribuida a «una gran princesa» cuando María Antonieta era una nena. Y decía brioche.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "maria antonieta",
+    "que coman pasteles",
+    "frases falsas de la historia",
+    "revolucion francesa",
+    "mitos de la historia",
+    "rousseau",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "María Antonieta nunca dijo «que coman pasteles»",
+      "hook": "NUNCA LO DIJO",
+      "description": "La frase sale de las Confesiones de Rousseau, atribuida a «una gran princesa» cuando María Antonieta era una nena. Y decía brioche.",
+      "comment_q": "¿Qué frase famosa creés que es falsa?",
+      "music": "life-of-riley",
+      "segments": [
+        {
+          "text": "María Antonieta nunca dijo «que coman pasteles».",
+          "ai": "Palace of Versailles hall of mirrors, golden chandeliers, 1780s, bright",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "NUNCA LO DIJO"
+        },
+        {
+          "text": "La frase aparece en un libro de Rousseau, atribuida a «una gran princesa» sin nombre. Cuando lo escribió, María Antonieta era una nena en Austria.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "pop": "ERA UNA NENA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y ni siquiera decía pasteles: decía brioche, un pan dulce. Se la atribuyeron a ella recién en mil ochocientos cuarenta y tres.",
+          "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡ERA BRIOCHE!"
+        },
+        {
+          "text": "La propaganda de la revolución hizo el resto. ¿Qué otra frase famosa creés que es falsa? Comentalo.",
+          "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "pop": "PROPAGANDA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F48FB1",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECEFF1",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

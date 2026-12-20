@@ -212,8 +212,8 @@ class MediaLibrary:
                     if item.get("credit"):
                         self.credits.append(item["credit"])
                     return self._keep(item["kind"], path)
-        # búsquedas más cortas (las muy específicas no devuelven nada)
-        for q in queries:
+        # búsquedas más cortas (las muy específicas no devuelven nada); sólo para el motor de imágenes
+        for q in (queries if self.rescue else []):
             if q.lower().startswith("card:"):
                 continue
             base = q[5:].strip() if q.lower().startswith("wiki:") else q
@@ -230,7 +230,7 @@ class MediaLibrary:
                         return self._keep(item["kind"], path)
         # ilustración IA de la escena (Cloudflare, gratis) antes que una pantalla vacía
         pics = [q[5:].strip() if q.lower().startswith("wiki:") else q for q in queries if not q.lower().startswith("card:")]
-        if pics:
+        if pics and self.rescue:
             try:
                 from .stickman import aibg
                 pr = pics[start % len(pics)]
@@ -246,9 +246,11 @@ class MediaLibrary:
                 if p.exists():
                     return item["kind"], p
         hist = getattr(self, "history", [])
-        if hist:  # repetir una imagen ya usada del video antes que un fondo negro
+        if hist and self.rescue:  # repetir una imagen ya usada del video antes que un fondo negro
             return hist[(start * 7 + len(hist)) % len(hist)]
         return "blank", None
+
+    rescue = False  # render.py lo activa: nunca dejar una toma vacía
 
     def _keep(self, kind, path):
         self.__dict__.setdefault("history", []).append((kind, path))

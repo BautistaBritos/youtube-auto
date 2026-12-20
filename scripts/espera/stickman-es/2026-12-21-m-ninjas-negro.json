@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-21-m-ninjas-negro",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Los ninjas no se vestían de negro: eso salió del teatro",
+  "hook": "NO IBAN DE NEGRO",
+  "thumbnail_text": "NO IBAN DE NEGRO",
+  "music": "investigations",
+  "comment_q": "¿Ninja o samurái?",
+  "description": "El ninja de negro viene de los ayudantes del teatro kabuki. Los ninjas reales usaban marrón o azul oscuro y se disfrazaban de gente común.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "ninjas",
+    "los ninjas no iban de negro",
+    "japon feudal",
+    "kabuki",
+    "mitos de la historia",
+    "ninja o samurai",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Los ninjas no se vestían de negro: eso salió del teatro",
+      "hook": "NO IBAN DE NEGRO",
+      "description": "El ninja de negro viene de los ayudantes del teatro kabuki. Los ninjas reales usaban marrón o azul oscuro y se disfrazaban de gente común.",
+      "comment_q": "¿Ninja o samurái?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Los ninjas no se vestían de negro. Eso salió del teatro.",
+          "ai": "Japanese castle in the 1500s, cherry blossoms, wooden walls, sunny day",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "NO IBAN DE NEGRO"
+        },
+        {
+          "text": "En el teatro kabuki, los ayudantes de escena se visten de negro para que el público haga de cuenta que no están.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "hold",
+              "face": "normal",
+              "band": "none"
+            }
+          ],
+          "pop": "TEATRO KABUKI"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Según los historiadores, cuando en las obras un ayudante de negro sacaba un cuchillo, el público pensaba: ¡un ninja! Y la imagen quedó.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "jump",
+              "face": "shock",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡UN NINJA!"
+        },
+        {
+          "text": "Los ninjas de verdad usaban marrón o azul oscuro, y casi siempre se disfrazaban de gente común para pasar desapercibidos. ¿Ninja o samurái? Comentalo.",
+          "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6D4C41",
+              "x": 0.45,
+              "do": "walk",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "DISFRAZADOS DE GENTE COMÚN"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

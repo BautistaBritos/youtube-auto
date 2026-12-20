@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-20-n-napoleon-bajito",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Napoleon Wasn't Short: The British Made That Up",
+  "hook": "HE WASN'T SHORT",
+  "thumbnail_text": "HE WASN'T SHORT",
+  "music": "investigations",
+  "comment_q": "What other history myth should we bust?",
+  "description": "Napoleon was around 5 ft 7: his «5 ft 2» was in French units. The myth came from James Gillray's British cartoons.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "napoleon wasnt short",
+    "napoleon height",
+    "history myths",
+    "napoleon bonaparte",
+    "napoleon complex",
+    "james gillray",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Napoleon Wasn't Short: The British Made That Up",
+      "hook": "HE WASN'T SHORT",
+      "description": "Napoleon was around 5 ft 7: his «5 ft 2» was in French units. The myth came from James Gillray's British cartoons.",
+      "comment_q": "What other history myth should we bust?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Napoleon wasn't short. And his enemies made that myth up.",
+          "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "HE WASN'T SHORT"
+        },
+        {
+          "text": "When he died, he was recorded at five feet two. But those were French inches, longer than English ones.",
+          "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "FRENCH INCHES"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "In reality he was around five foot seven. Average, or even a bit taller than the typical Frenchman of his time.",
+          "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "≈ 5 FT 7"
+        },
+        {
+          "text": "And the myth? An English cartoonist, James Gillray, drew him as a tiny, tantrum-throwing man. And it stuck forever. What other myth should we bust? Tell me.",
+          "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "gillray",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#B71C1C",
+              "look": {
+                "hair": "#5D4037"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "smug"
+            },
+            {
+              "id": "napoleon",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#1A3A7A",
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "angry",
+              "facing": "left",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "BRITISH PROPAGANDA"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

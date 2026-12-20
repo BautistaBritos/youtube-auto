@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-21-m-ninjas-negro",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Ninjas Didn't Wear Black: That Came From Theater",
+  "hook": "THEY DIDN'T WEAR BLACK",
+  "thumbnail_text": "THEY DIDN'T WEAR BLACK",
+  "music": "investigations",
+  "comment_q": "Ninja or samurai?",
+  "description": "The black ninja comes from kabuki stagehands. Real ninjas wore brown or dark blue and dressed as ordinary people.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "ninjas",
+    "ninjas didnt wear black",
+    "feudal japan",
+    "kabuki",
+    "history myths",
+    "ninja or samurai",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ninjas Didn't Wear Black: That Came From Theater",
+      "hook": "THEY DIDN'T WEAR BLACK",
+      "description": "The black ninja comes from kabuki stagehands. Real ninjas wore brown or dark blue and dressed as ordinary people.",
+      "comment_q": "Ninja or samurai?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Ninjas didn't wear black. That came from the theater.",
+          "ai": "Japanese castle in the 1500s, cherry blossoms, wooden walls, sunny day",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THEY DIDN'T WEAR BLACK"
+        },
+        {
+          "text": "In kabuki theater, stagehands dress in black so the audience pretends they aren't there.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "hold",
+              "face": "normal",
+              "band": "none"
+            }
+          ],
+          "pop": "KABUKI THEATER"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "According to historians, when a black-clad stagehand pulled a knife in a play, the audience thought: a ninja! And the image stuck.",
+          "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "jump",
+              "face": "shock",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "A NINJA!"
+        },
+        {
+          "text": "Real ninjas wore brown or dark blue, and usually dressed as ordinary people to blend in. Ninja or samurai? Tell me.",
+          "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6D4C41",
+              "x": 0.45,
+              "do": "walk",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "DRESSED AS ORDINARY PEOPLE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1B1B1B",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

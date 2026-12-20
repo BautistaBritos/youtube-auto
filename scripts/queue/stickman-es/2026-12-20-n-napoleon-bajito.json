@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-20-n-napoleon-bajito",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Napoleón no era bajito: el mito lo inventaron los ingleses",
+  "hook": "NO ERA BAJITO",
+  "thumbnail_text": "NO ERA BAJITO",
+  "music": "investigations",
+  "comment_q": "¿Qué otro mito de la historia querés que desmintamos?",
+  "description": "Napoleón medía alrededor de 1,68 m: las «5 pies 2 pulgadas» eran medidas francesas. El mito vino de las caricaturas inglesas de Gillray.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "napoleon no era bajito",
+    "altura de napoleon",
+    "mitos de la historia",
+    "napoleon bonaparte",
+    "complejo de napoleon",
+    "james gillray",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Napoleón no era bajito: el mito lo inventaron los ingleses",
+      "hook": "NO ERA BAJITO",
+      "description": "Napoleón medía alrededor de 1,68 m: las «5 pies 2 pulgadas» eran medidas francesas. El mito vino de las caricaturas inglesas de Gillray.",
+      "comment_q": "¿Qué otro mito de la historia querés que desmintamos?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Napoleón no era bajito. Y el mito lo inventaron sus enemigos.",
+          "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "NO ERA BAJITO"
+        },
+        {
+          "text": "Cuando murió, anotaron que medía cinco pies y dos pulgadas. Pero eran pulgadas francesas, más largas que las inglesas.",
+          "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "PULGADAS FRANCESAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En realidad medía alrededor de un metro sesenta y ocho. Normal, o hasta un poco más alto que el francés promedio de su época.",
+          "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "≈ 1,68 m"
+        },
+        {
+          "text": "¿Y el mito? Un caricaturista inglés, James Gillray, lo dibujaba enano y berrinchudo. Y le quedó para siempre. ¿Qué otro mito querés que desmintamos? Comentalo.",
+          "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "gillray",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#B71C1C",
+              "look": {
+                "hair": "#5D4037"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "smug"
+            },
+            {
+              "id": "napoleon",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#1A3A7A",
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "angry",
+              "facing": "left",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "PROPAGANDA INGLESA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1A3A7A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
