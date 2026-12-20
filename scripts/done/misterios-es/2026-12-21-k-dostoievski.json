@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-21-k-dostoievski",
+  "channel": "misterios-es",
+  "title": "Iban a fusilar a Dostoievski y lo frenaron en el último segundo",
+  "description": "22 de diciembre de 1849: Dostoievski frente al pelotón de fusilamiento. El perdón llegó en el último momento... y ya estaba decidido.",
+  "comment_q": "¿Qué es peor: el castigo o el simulacro?",
+  "tags": [
+    "dostoievski",
+    "crimen y castigo",
+    "fusilamiento",
+    "historia de rusia",
+    "siberia",
+    "escritores famosos",
+    "historia real",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta",
+    "misterios sin resolver",
+    "historias increibles",
+    "enigmas de la historia",
+    "cosas que no sabias"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "EL ÚLTIMO SEGUNDO",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Iban a fusilar a Dostoievski y lo frenaron en el último segundo",
+      "description": "22 de diciembre de 1849: Dostoievski frente al pelotón de fusilamiento. El perdón llegó en el último momento... y ya estaba decidido.",
+      "hook": "EL ÚLTIMO SEGUNDO",
+      "comment_q": "¿Qué es peor: el castigo o el simulacro?",
+      "segments": [
+        {
+          "text": "Iban a fusilar a Dostoievski. Y en el último segundo, alguien gritó que pararan.",
+          "visuals": [
+            "card:EL ÚLTIMO SEGUNDO|1849",
+            "wiki:Fyodor Dostoevsky 1847",
+            "snowy square st petersburg"
+          ]
+        },
+        {
+          "text": "Veintidós de diciembre de mil ochocientos cuarenta y nueve, San Petersburgo. Lo acusaban de participar en un grupo contra el zar. Lo llevan a una plaza helada con otros presos.",
+          "visuals": [
+            "snowy square st petersburg",
+            "card:22/12/1849|San Petersburgo",
+            "russian soldiers winter"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "snowy square st petersburg"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Él estaba en el segundo grupo de tres. Los soldados apuntan... y llega un mensajero con el perdón del zar. Pero era un engaño: el perdón ya estaba decidido. El simulacro era parte del castigo.",
+          "visuals": [
+            "russian soldiers winter",
+            "card:ERA UN ENGAÑO|El simulacro",
+            "old letter seal"
+          ]
+        },
+        {
+          "text": "Lo mandaron a Siberia a trabajos forzados, y años después escribió Crimen y castigo. ¿Qué es peor, el castigo o el simulacro? Comentalo.",
+          "visuals": [
+            "siberia snow forest",
+            "card:SIBERIA|Y después, un clásico",
+            "old books library"
+          ]
+        },
+        {
+          "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "old books library"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "_FyQ3d8vngQ"
+    ],
+    "rendered_at": "2026-12-20T00:35:58Z"
+  }
+}
