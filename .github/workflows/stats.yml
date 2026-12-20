@@ -2,6 +2,11 @@ name: Estadísticas de los canales
 
 on:
   workflow_dispatch:
+    inputs:
+      deduplicar:
+        description: "Borrar preguntas repetidas del canal"
+        type: boolean
+        default: false
   schedule:
     - cron: "17 * * * *"  # cada hora (GitHub a veces atrasa o saltea corridas); además lo dispara cada render
 
@@ -33,6 +38,7 @@ jobs:
         run: |
           python -m yt.stats
           python -m yt.comentarios || echo "no se pudieron leer los comentarios"
+          if [ "${{ inputs.deduplicar }}" = "true" ]; then python -m yt.comentar --deduplicar; fi
           python -m yt.comentar || echo "no se pudo comentar (faltan los tokens nuevos)"
       - run: python -m yt.panel_datos
       - run: |
@@ -41,4 +47,4 @@ jobs:
           git add data/stats data/comentarios docs/stats.json docs/historial.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Estadísticas"
-          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+          for i in 1 2 3 4; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*5)); done

@@ -19,6 +19,52 @@ CIERRE = {"es": "👇 Y comentá qué querés ver en el próximo video: los más
 MAX_RESP = 15
 
 
+def mios(yt, vid, cid):
+    """Comentarios principales del propio canal en un video (más viejo primero)."""
+    r = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=100, order="time").execute()
+    out = [it for it in r.get("items", [])
+           if it["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == cid]
+    return sorted(out, key=lambda it: it["snippet"]["topLevelComment"]["snippet"]["publishedAt"])
+
+
+def ya_comento(yt, vid, cid):
+    return bool(mios(yt, vid, cid))
+
+
+def deduplicar():
+    """Borra copias repetidas de NUESTRA pregunta (mismo texto) y deja la primera."""
+    hechos = json.loads((P / "hechos.json").read_text(encoding="utf-8"))
+    for ch in all_channels():
+        cred = credentials_for(ch)
+        if not cred:
+            continue
+        try:
+            yt = client(cred, comments=True)
+            cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+            ids = set(hechos["videos"]) & set(_videos_del_canal(ch))
+            borrados = 0
+            for vid in ids:
+                vistos = set()
+                for it in mios(yt, vid, cid):
+                    sn = it["snippet"]["topLevelComment"]["snippet"]
+                    txt = sn.get("textOriginal") or sn.get("textDisplay", "")
+                    if txt in vistos:
+                        yt.comments().delete(id=it["snippet"]["topLevelComment"]["id"]).execute()
+                        borrados += 1
+                    vistos.add(txt)
+            print(f"{ch['id']}: {borrados} copias borradas")
+        except Exception as e:  # noqa: BLE001
+            print(f"✗ {ch['id']}: {str(e)[:200]}")
+
+
+def _videos_del_canal(ch):
+    out = []
+    for f in (ROOT / "scripts" / "done" / ch["id"]).glob("*.json"):
+        r = json.loads(f.read_text(encoding="utf-8")).get("result") or {}
+        out += ([r["video_id"]] if r.get("video_id") else []) + list(r.get("short_ids") or [])
+    return out
+
+
 def main():
     P.mkdir(parents=True, exist_ok=True)
     hp = P / "hechos.json"
@@ -34,6 +80,7 @@ def main():
         lang = ch.get("language", "es")
         try:
             yt = client(cred, comments=True)
+            cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
             n = 0
             for f in sorted((ROOT / "scripts" / "done" / ch["id"]).glob("*.json")):
                 d = json.loads(f.read_text(encoding="utf-8"))
@@ -44,6 +91,9 @@ def main():
                 q = d.get("comment_q") or ((d.get("shorts") or [{}])[0].get("comment_q"))
                 for vid in ids:
                     if vid in hechos["videos"] or not q:
+                        continue
+                    if ya_comento(yt, vid, cid):  # control en YouTube mismo: nunca repetir
+                        hechos["videos"].append(vid)
                         continue
                     yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
                         "snippet": {"textOriginal": f"{q}\n{CIERRE[lang]}"}}}}).execute()
@@ -63,4 +113,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    deduplicar() if "--deduplicar" in sys.argv else main()
