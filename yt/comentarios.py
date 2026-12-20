@@ -28,11 +28,14 @@ def main():
         try:
             yt = client(cred)
             cid = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
-            if os.environ.get("YT_API_KEY"):  # leer comentarios públicos no necesita permisos extra, sólo una clave
-                from googleapiclient.discovery import build
-                yt = build("youtube", "v3", developerKey=os.environ["YT_API_KEY"], cache_discovery=False)
-            r = yt.commentThreads().list(part="snippet", allThreadsRelatedToChannelId=cid, maxResults=100,
-                                         order="time", textFormat="plainText").execute()
+            kw = dict(part="snippet", allThreadsRelatedToChannelId=cid, maxResults=100, order="time", textFormat="plainText")
+            try:  # token nuevo (con permiso de comentarios)
+                r = client(cred, comments=True).commentThreads().list(**kw).execute()
+            except Exception:  # noqa: BLE001
+                if not os.environ.get("YT_API_KEY"):
+                    raise
+                from googleapiclient.discovery import build  # o una clave de API: sólo lectura
+                r = build("youtube", "v3", developerKey=os.environ["YT_API_KEY"], cache_discovery=False).commentThreads().list(**kw).execute()
             n = 0
             for it in r.get("items", []):
                 s = it["snippet"]["topLevelComment"]["snippet"]

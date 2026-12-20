@@ -33,6 +33,7 @@ jobs:
         run: |
           python -m yt.stats
           python -m yt.comentarios || echo "no se pudieron leer los comentarios"
+          python -m yt.comentar || echo "no se pudo comentar (faltan los tokens nuevos)"
       - run: python -m yt.panel_datos
       - run: |
           git config user.name "render-bot"

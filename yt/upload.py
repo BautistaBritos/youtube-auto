@@ -10,6 +10,8 @@ import os
 import time
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"]
+# permiso extra para leer y escribir comentarios (los tokens nuevos de get_token lo piden)
+FORCE_SSL = "https://www.googleapis.com/auth/youtube.force-ssl"
 
 
 def credentials_for(channel: dict):
@@ -20,12 +22,12 @@ def credentials_for(channel: dict):
     return json.loads(raw)
 
 
-def client(cred: dict):
+def client(cred: dict, comments: bool = False):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
 
     creds = Credentials(None, refresh_token=cred["refresh_token"], token_uri="https://oauth2.googleapis.com/token",
-                        client_id=cred["client_id"], client_secret=cred["client_secret"], scopes=SCOPES)
+                        client_id=cred["client_id"], client_secret=cred["client_secret"], scopes=SCOPES + [FORCE_SSL] if comments else SCOPES)
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 

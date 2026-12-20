@@ -1,0 +1,36 @@
+name: Reloj del panel
+
+# Los "schedule" de GitHub se atrasan horas (o se saltean). Este flujo queda corriendo y pide
+# actualizar las estadísticas cada 40 minutos; antes de las 6 h (límite de GitHub) se relanza solo.
+# El cron de abajo sólo sirve para revivirlo si la cadena se corta.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */3 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: panel-reloj
+  cancel-in-progress: false
+
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Pedir estadísticas cada 40 minutos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 8); do
+            gh workflow run stats.yml --ref main -R ${{ github.repository }} || true
+            sleep 2400
+          done
+      - name: Relanzarse
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run panel-reloj.yml --ref main -R ${{ github.repository }}

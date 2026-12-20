@@ -12,12 +12,12 @@ import sys
 
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-from .upload import SCOPES
+from .upload import FORCE_SSL, SCOPES
 
 
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else "client_secret.json"
-    flow = InstalledAppFlow.from_client_secrets_file(path, SCOPES)
+    flow = InstalledAppFlow.from_client_secrets_file(path, SCOPES + [FORCE_SSL])
     creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
     print("\n===== COPIÁ ESTO COMO SECRETO EN GITHUB =====")
     print(json.dumps({"client_id": creds.client_id, "client_secret": creds.client_secret,
