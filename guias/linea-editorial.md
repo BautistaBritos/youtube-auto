@@ -77,3 +77,9 @@ Patrones vistos (dic. 2026):
 - Misterios en español: los Shorts de sobrevivientes y récords (dos bombas, Titanic) superan las 1.000 vistas.
 - Stickman en español: los mitos («Los vikingos nunca usaron cascos con cuernos») rinden más que «¿Sobrevivirías?».
 - Los videos largos casi no tienen vistas: priorizar Shorts; en fútbol, el largo semanal se mantiene.
+
+### Análisis 20/12
+- Fútbol sigue siendo el motor: cada Short nuevo de futbol-es saca ~900-1.200 vistas y futbol-en ~800. Suscriptores: futbol-es 35, futbol-en 25, misterios-es 25, stickman-es 14.
+- Misterios-es: los Shorts nuevos (Vuelo 19, Flannan, Dostoievski) quedaron en 19-262 vistas por tomas negras/vacías (búsquedas de imagen demasiado específicas o con «night/dark») e imágenes que no tenían nada que ver. Ya está arreglado en el render (búsquedas más cortas → imagen IA → repetir una imagen del video) y el tono es menos oscuro. Regla: búsquedas de 2-3 palabras, claras, y `wiki:` sólo para personas o lugares famosos.
+- Mitos de stickman: final propio («comentá qué mito querés que desmintamos»), sin barra de «supervivencia».
+- Los guiones con fecha (Navidad, aniversarios) llevan esa fecha en el nombre del archivo: dosificar no los sube antes del día anterior.
