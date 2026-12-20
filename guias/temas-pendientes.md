@@ -783,3 +783,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
   - Ojo: circula una teoría de que el avión fue derribado; la versión oficial es una bomba → usar la oficial. No mezclar con M16 el mismo día.
 - Por qué: récord + supervivencia extrema (el formato radar hq de «eyectarte», 1,2 M). Publicar el 23/12.
 - Pregunta: «¿Vos volverías a subirte a un avión?»
+
+### Pedidos del público (comentarios 20/12)
+- futbol-en: «Do Taremi from Iran» → Short de Mehdi Taremi (verificar datos). «Can you do Andy Najar» → Short de Andy Najar (verificar datos).
+- futbol-en: un comentario dice que Cristiano va 989 goles, no 991 → verificar en una fuente confiable antes del próximo Short de los 1000.
