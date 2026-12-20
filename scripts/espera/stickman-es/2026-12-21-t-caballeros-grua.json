@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-21-t-caballeros-grua",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Los caballeros no necesitaban grúa para subir al caballo",
+  "hook": "¿UNA GRÚA?",
+  "thumbnail_text": "¿UNA GRÚA?",
+  "music": "life-of-riley",
+  "comment_q": "¿Aguantarías un día con 25 kg de armadura?",
+  "description": "Una armadura de batalla pesaba 20-25 kg repartidos por el cuerpo. Los caballeros corrían y subían solos al caballo; la grúa es un mito del siglo XIX y del cine.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "caballeros medievales",
+    "armadura medieval",
+    "cuanto pesaba una armadura",
+    "edad media",
+    "mitos de la historia",
+    "caballeros grua",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Los caballeros no necesitaban grúa para subir al caballo",
+      "hook": "¿UNA GRÚA?",
+      "description": "Una armadura de batalla pesaba 20-25 kg repartidos por el cuerpo. Los caballeros corrían y subían solos al caballo; la grúa es un mito del siglo XIX y del cine.",
+      "comment_q": "¿Aguantarías un día con 25 kg de armadura?",
+      "music": "life-of-riley",
+      "segments": [
+        {
+          "text": "Los caballeros no necesitaban una grúa para subirse al caballo.",
+          "ai": "medieval castle courtyard with a horse and a stable, sunny day",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿UNA GRÚA?"
+        },
+        {
+          "text": "Una armadura completa de batalla pesaba unos veinte o veinticinco kilos, repartidos por todo el cuerpo. Menos de lo que carga un soldado de hoy.",
+          "ai": "medieval armory with suits of plate armor on stands, warm torch light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "20-25 KG"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "medieval armory with suits of plate armor on stands, warm torch light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Cada pieza estaba articulada: podían correr, agacharse, levantarse del piso y subir al caballo solos, de un salto.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "jump",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡DE UN SALTO!"
+        },
+        {
+          "text": "Lo de la grúa salió de libros del siglo diecinueve y de películas. ¿Vos aguantarías un día con veinticinco kilos encima? Comentalo.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "PURO CINE"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

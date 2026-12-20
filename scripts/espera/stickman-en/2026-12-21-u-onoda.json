@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21-u-onoda",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "He Kept Fighting WWII for 29 Years After It Ended",
+  "hook": "29 YEARS",
+  "thumbnail_text": "29 YEARS",
+  "music": "investigations",
+  "comment_q": "Could you have held out that long?",
+  "description": "Hiroo Onoda, a Japanese soldier, kept hiding on a Philippine island until 1974: he thought the end of the war was a trick.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "hiroo onoda",
+    "world war 2",
+    "japanese soldier",
+    "29 years in the jungle",
+    "incredible true stories",
+    "would you survive",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Kept Fighting WWII for 29 Years After It Ended",
+      "hook": "29 YEARS",
+      "description": "Hiroo Onoda, a Japanese soldier, kept hiding on a Philippine island until 1974: he thought the end of the war was a trick.",
+      "comment_q": "Could you have held out that long?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "A Japanese soldier kept fighting World War Two... for twenty-nine years after it ended.",
+          "ai": "dense tropical jungle on a Philippine island, mountains, humid, sunlight through trees",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "angry",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "29 YEARS"
+        },
+        {
+          "text": "His name was Hiroo Onoda. In 1944 he was sent to an island in the Philippines with one order: never surrender.",
+          "ai": "Japanese army camp in a jungle in 1944, palm trees, wooden huts",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "hold",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "NEVER SURRENDER"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Japanese army camp in a jungle in 1944, palm trees, wooden huts",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The war ended in 1945, but he thought the leaflets announcing it were enemy tricks. And he kept hiding in the jungle.",
+          "ai": "dense tropical jungle on a Philippine island, mountains, humid, sunlight through trees",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "think",
+              "face": "angry",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "A TRICK?"
+        },
+        {
+          "text": "He only surrendered in 1974, when his former commander flew to the island to give him the order in person. Could you have held out that long? Tell me.",
+          "ai": "jungle clearing in 1974, soldiers and a Japanese officer meeting, sunny day",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "stand",
+              "face": "sad",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "1974: HE SURRENDERED"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "jungle clearing in 1974, soldiers and a Japanese officer meeting, sunny day",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21-u-onoda",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Siguió peleando la guerra 29 años después de que terminó",
+  "hook": "29 AÑOS",
+  "thumbnail_text": "29 AÑOS",
+  "music": "investigations",
+  "comment_q": "¿Vos hubieras aguantado tanto?",
+  "description": "Hiroo Onoda, soldado japonés, siguió escondido en una isla de Filipinas hasta 1974: creía que el fin de la guerra era una trampa.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "hiroo onoda",
+    "segunda guerra mundial",
+    "soldado japones",
+    "29 años en la selva",
+    "historias increibles",
+    "sobrevivirias",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Siguió peleando la guerra 29 años después de que terminó",
+      "hook": "29 AÑOS",
+      "description": "Hiroo Onoda, soldado japonés, siguió escondido en una isla de Filipinas hasta 1974: creía que el fin de la guerra era una trampa.",
+      "comment_q": "¿Vos hubieras aguantado tanto?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Un soldado japonés siguió peleando la Segunda Guerra Mundial... veintinueve años después de que terminó.",
+          "ai": "dense tropical jungle on a Philippine island, mountains, humid, sunlight through trees",
+          "scene": "jungle",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "angry",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "29 AÑOS"
+        },
+        {
+          "text": "Se llamaba Hiroo Onoda. En mil novecientos cuarenta y cuatro lo mandaron a una isla de Filipinas con una orden: no rendirse nunca.",
+          "ai": "Japanese army camp in a jungle in 1944, palm trees, wooden huts",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "hold",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "NO RENDIRSE NUNCA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Japanese army camp in a jungle in 1944, palm trees, wooden huts",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "La guerra terminó en mil novecientos cuarenta y cinco, pero él pensó que los volantes que lo anunciaban eran trampas del enemigo. Y siguió escondido en la selva.",
+          "ai": "dense tropical jungle on a Philippine island, mountains, humid, sunlight through trees",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "think",
+              "face": "angry",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¿UNA TRAMPA?"
+        },
+        {
+          "text": "Recién en mil novecientos setenta y cuatro se rindió, cuando su antiguo comandante viajó a la isla a darle la orden en persona. ¿Vos hubieras aguantado tanto? Comentalo.",
+          "ai": "jungle clearing in 1974, soldiers and a Japanese officer meeting, sunny day",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "stand",
+              "face": "sad",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "1974: SE RINDIÓ"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "jungle clearing in 1974, soldiers and a Japanese officer meeting, sunny day",
+          "scene": "jungle",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#6B7B3A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

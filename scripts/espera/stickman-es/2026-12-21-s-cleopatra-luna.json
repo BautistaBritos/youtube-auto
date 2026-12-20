@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21-s-cleopatra-luna",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Cleopatra vivió más cerca de la Luna que de las pirámides",
+  "hook": "¿MÁS CERCA DE LA LUNA?",
+  "thumbnail_text": "¿MÁS CERCA DE LA LUNA?",
+  "music": "investigations",
+  "comment_q": "¿Qué dato de la historia te voló la cabeza?",
+  "description": "La Gran Pirámide: ~2560 a. C. Cleopatra murió en el 30 a. C. De ella a la llegada a la Luna (1969) pasaron menos años que de la pirámide a ella.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "cleopatra",
+    "piramides de egipto",
+    "llegada a la luna",
+    "datos que vuelan la cabeza",
+    "historia de egipto",
+    "mitos de la historia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Cleopatra vivió más cerca de la Luna que de las pirámides",
+      "hook": "¿MÁS CERCA DE LA LUNA?",
+      "description": "La Gran Pirámide: ~2560 a. C. Cleopatra murió en el 30 a. C. De ella a la llegada a la Luna (1969) pasaron menos años que de la pirámide a ella.",
+      "comment_q": "¿Qué dato de la historia te voló la cabeza?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de las pirámides.",
+          "ai": "lunar surface with an American flag and a lunar module, black sky, Earth in the distance",
+          "scene": "moon",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿MÁS CERCA DE LA LUNA?"
+        },
+        {
+          "text": "La Gran Pirámide se terminó hace unos cuatro mil quinientos años, cerca del dos mil quinientos sesenta antes de Cristo.",
+          "ai": "Great Pyramid of Giza under construction with workers and ramps, desert, bright sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "2560 a. C."
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Great Pyramid of Giza under construction with workers and ramps, desert, bright sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Cleopatra murió en el treinta antes de Cristo: dos mil quinientos años después de la pirámide. Y de ella a la Luna, en mil novecientos sesenta y nueve, hay unos dos mil.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "2.500 vs 2.000 AÑOS"
+        },
+        {
+          "text": "Y otro dato: no era egipcia de origen. Su familia venía de un general griego de Alejandro Magno. ¿Qué dato de la historia te voló la cabeza? Comentalo.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "¡NO ERA EGIPCIA!"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-21-t-caballeros-grua",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Knights Didn't Need a Crane to Get on Their Horses",
+  "hook": "A CRANE?",
+  "thumbnail_text": "A CRANE?",
+  "music": "life-of-riley",
+  "comment_q": "Could you last a day in 50 lb of armor?",
+  "description": "Battle armor weighed 45-55 lb spread over the body. Knights ran and mounted on their own; the crane is a 19th-century and movie myth.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "medieval knights",
+    "medieval armor",
+    "how heavy was armor",
+    "middle ages",
+    "history myths",
+    "knight crane myth",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Knights Didn't Need a Crane to Get on Their Horses",
+      "hook": "A CRANE?",
+      "description": "Battle armor weighed 45-55 lb spread over the body. Knights ran and mounted on their own; the crane is a 19th-century and movie myth.",
+      "comment_q": "Could you last a day in 50 lb of armor?",
+      "music": "life-of-riley",
+      "segments": [
+        {
+          "text": "Knights didn't need a crane to get on their horses.",
+          "ai": "medieval castle courtyard with a horse and a stable, sunny day",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A CRANE?"
+        },
+        {
+          "text": "A full suit of battle armor weighed about forty-five to fifty-five pounds, spread over the whole body. Less than a modern soldier carries.",
+          "ai": "medieval armory with suits of plate armor on stands, warm torch light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "flex",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "45-55 LB"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "medieval armory with suits of plate armor on stands, warm torch light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Every piece was jointed: they could run, crouch, get up off the ground and mount their horse on their own, in one jump.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "jump",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "IN ONE JUMP!"
+        },
+        {
+          "text": "The crane thing came from nineteenth-century books and movies. Could you last a day with fifty pounds of armor? Tell me.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "band": "none"
+            }
+          ],
+          "pop": "JUST MOVIES"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "medieval tournament field with tents and banners, sunny day, green grass",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#9EA7B0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

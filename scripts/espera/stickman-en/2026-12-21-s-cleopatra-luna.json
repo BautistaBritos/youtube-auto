@@ -1,0 +1,211 @@
+{
+  "id": "2026-12-21-s-cleopatra-luna",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids",
+  "hook": "CLOSER TO THE MOON?",
+  "thumbnail_text": "CLOSER TO THE MOON?",
+  "music": "investigations",
+  "comment_q": "What history fact blew your mind?",
+  "description": "The Great Pyramid: ~2560 BC. Cleopatra died in 30 BC. Fewer years separate her from the 1969 Moon landing than from the pyramid.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "cleopatra",
+    "pyramids of egypt",
+    "moon landing",
+    "mind blowing facts",
+    "ancient egypt",
+    "history myths",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Cleopatra Lived Closer to the Moon Landing Than the Pyramids",
+      "hook": "CLOSER TO THE MOON?",
+      "description": "The Great Pyramid: ~2560 BC. Cleopatra died in 30 BC. Fewer years separate her from the 1969 Moon landing than from the pyramid.",
+      "comment_q": "What history fact blew your mind?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Cleopatra lived closer in time to the Moon landing than to the building of the pyramids.",
+          "ai": "lunar surface with an American flag and a lunar module, black sky, Earth in the distance",
+          "scene": "moon",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CLOSER TO THE MOON?"
+        },
+        {
+          "text": "The Great Pyramid was finished about four and a half thousand years ago, around 2560 BC.",
+          "ai": "Great Pyramid of Giza under construction with workers and ramps, desert, bright sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "2560 BC"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Great Pyramid of Giza under construction with workers and ramps, desert, bright sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Cleopatra died in 30 BC: two and a half thousand years after the pyramid. And from her to the Moon landing in 1969, about two thousand.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "2,500 vs 2,000 YEARS"
+        },
+        {
+          "text": "And another fact: she wasn't Egyptian by origin. Her family descended from a Greek general of Alexander the Great. What history fact blew your mind? Tell me.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "SHE WASN'T EGYPTIAN!"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "ancient Alexandria palace by the sea with columns, bright sunny day, palm trees",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#F5E6B8",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#111111",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
