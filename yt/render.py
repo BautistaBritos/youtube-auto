@@ -11,7 +11,7 @@ from .tts import synthesize
 
 GRADES = {
     # tono oscuro/cinematográfico + grano de película
-    "dark": ",eq=contrast=1.08:brightness=-0.04:saturation=0.78,vignette=PI/4.5",
+    "dark": ",eq=contrast=1.08:brightness=0.01:saturation=0.92,vignette=PI/5.5",
     "neutral": ",eq=contrast=1.04:saturation=1.08",
 }
 # transiciones entre tomas dentro de un mismo bloque del guion

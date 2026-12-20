@@ -27,11 +27,11 @@ def _key(prompt):
 _SIN_CUPO = []
 
 
-def generate(prompt, outdir: Path, log=print, seed=7):
+def generate(prompt, outdir: Path, log=print, seed=7, style=None):
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
     if not acc or not tok:
         return None
-    full = f"{prompt.strip().rstrip('.')}. {STYLE}"
+    full = f"{prompt.strip().rstrip('.')}. {style or STYLE}"
     outdir.mkdir(parents=True, exist_ok=True)
     out = outdir / f"ai_{_key(full)}.jpg"
     if out.exists():

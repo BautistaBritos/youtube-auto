@@ -18,6 +18,8 @@ import requests
 UA = {"User-Agent": "youtube-auto-render/1.0 (https://github.com/BautistaBritos/youtube-auto) python-requests"}
 PIXABAY = "https://pixabay.com/api/"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
+PHOTO_STYLE = ("cinematic documentary still, realistic, dramatic but well lit, rich colors, sharp focus, "
+               "no text, no letters, no logos, no watermark")
 
 
 class MediaLibrary:
@@ -209,11 +211,45 @@ class MediaLibrary:
                 if path:
                     if item.get("credit"):
                         self.credits.append(item["credit"])
-                    return item["kind"], path
+                    return self._keep(item["kind"], path)
+        # búsquedas más cortas (las muy específicas no devuelven nada)
+        for q in queries:
+            if q.lower().startswith("card:"):
+                continue
+            base = q[5:].strip() if q.lower().startswith("wiki:") else q
+            words = base.split()
+            for short in ([" ".join(words[:2]), words[0]] if len(words) > 2 else ([words[0]] if len(words) > 1 else [])):
+                for item in self.search(short):
+                    if item["id"] in self.used or not item.get("url"):
+                        continue
+                    self.used.add(item["id"])
+                    path = self._download(item)
+                    if path:
+                        if item.get("credit"):
+                            self.credits.append(item["credit"])
+                        return self._keep(item["kind"], path)
+        # ilustración IA de la escena (Cloudflare, gratis) antes que una pantalla vacía
+        pics = [q[5:].strip() if q.lower().startswith("wiki:") else q for q in queries if not q.lower().startswith("card:")]
+        if pics:
+            try:
+                from .stickman import aibg
+                pr = pics[start % len(pics)]
+                p = aibg.generate(pr, self.cache / "_ai", seed=start, style=PHOTO_STYLE)
+                if p:
+                    return self._keep("image", p)
+            except Exception as e:  # noqa: BLE001
+                print(f"   [media] IA falló: {e}")
         # permitir repetir antes que quedarnos sin imagen
         for q in queries:
             for item in self.search(q):
                 p = self.cache / f"{item['id']}{'.mp4' if item['kind'] == 'video' else '.jpg'}"
                 if p.exists():
                     return item["kind"], p
+        hist = getattr(self, "history", [])
+        if hist:  # repetir una imagen ya usada del video antes que un fondo negro
+            return hist[(start * 7 + len(hist)) % len(hist)]
         return "blank", None
+
+    def _keep(self, kind, path):
+        self.__dict__.setdefault("history", []).append((kind, path))
+        return kind, path
