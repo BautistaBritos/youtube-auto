@@ -379,72 +379,72 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 - **futbol-es** 2026-12-20 · 👍0 · «¿Fue la mejor actuación de un arquero en una final?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Dibu atajó 11 tiros en la final del Mundial... y perdió #](https://youtu.be/QM3WyjFi7SE)
 - **futbol-en** 2026-12-20 · 👍0 · «What would you do to meet your idol?
-👇 And comment what you want to see next: we make the most requested ones.» — en [He Made a Messi Shirt From a Plastic Bag. Then He Met Messi ](https://youtu.be/-VUEIg5gUzE)
+👇 And comment what you want to see next: we make the most requested ones.» — en [-VUEIg5gUzE](https://youtu.be/-VUEIg5gUzE)
 - **futbol-es** 2026-12-20 · 👍0 · «¿Tevez es más ídolo de Boca, del United o del City?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El City le hizo un cartel a Tevez para humillar al United #s](https://youtu.be/TyJy37d0o5k)
 - **futbol-en** 2026-12-20 · 👍0 · «Will anyone ever beat Messi's 91?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
+👇 And comment what you want to see next: we make the most requested ones.» — en [ZKFWaA7YVm4](https://youtu.be/ZKFWaA7YVm4)
 - **futbol-en** 2026-12-20 · 👍0 · «Is he the craziest goalkeeper ever?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Higuita's Famous Scorpion Kick Didn't Even Count #shorts](https://youtu.be/8wbC6-5Rozo)
+👇 And comment what you want to see next: we make the most requested ones.» — en [8wbC6-5Rozo](https://youtu.be/8wbC6-5Rozo)
 - **futbol-en** 2026-12-20 · 👍0 · «What's the most beautiful World Cup ball?
-👇 And comment what you want to see next: we make the most requested ones.» — en [The Football Was Black and White Because of TV #shorts](https://youtu.be/9SKDF7MvQJM)
+👇 And comment what you want to see next: we make the most requested ones.» — en [9SKDF7MvQJM](https://youtu.be/9SKDF7MvQJM)
 - **futbol-en** 2026-12-20 · 👍1 · «What's the fastest goal you've ever seen?
-👇 And comment what you want to see next: we make the most requested ones.» — en [The Fastest Goal in World Cup History Took 11 Seconds #short](https://youtu.be/BiyhpwYF6oM)
+👇 And comment what you want to see next: we make the most requested ones.» — en [BiyhpwYF6oM](https://youtu.be/BiyhpwYF6oM)
 - **futbol-en** 2026-12-20 · 👍0 · «Will Mbappé end up better than Messi?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Was 19 When He Knocked Out Messi Like Pelé #shorts](https://youtu.be/1l5AK4WQQgo)
+👇 And comment what you want to see next: we make the most requested ones.» — en [1l5AK4WQQgo](https://youtu.be/1l5AK4WQQgo)
 - **futbol-en** 2026-12-20 · 👍0 · «Did Zlatan get it right or wrong?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Arsenal Wanted Zlatan on Trial. His Answer Was Legendary #sh](https://youtu.be/uXK4u4JXpyo)
+👇 And comment what you want to see next: we make the most requested ones.» — en [uXK4u4JXpyo](https://youtu.be/uXK4u4JXpyo)
 - **futbol-en** 2026-12-20 · 👍0 · «Haaland or Mbappé?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Haaland Scored 9 Goals in a Single World Cup Game #shorts](https://youtu.be/YwjT9SUCKGQ)
+👇 And comment what you want to see next: we make the most requested ones.» — en [YwjT9SUCKGQ](https://youtu.be/YwjT9SUCKGQ)
 - **futbol-en** 2026-12-20 · 👍0 · «Did you know this? What other Cristiano fact do you want?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Cristiano Ronaldo Was Named After a US President #shorts](https://youtu.be/3wUKNhsHg1Q)
+👇 And comment what you want to see next: we make the most requested ones.» — en [3wUKNhsHg1Q](https://youtu.be/3wUKNhsHg1Q)
 - **futbol-en** 2026-12-20 · 👍0 · «Who's the best penalty taker ever?
-👇 And comment what you want to see next: we make the most requested ones.» — en [A Goalkeeper Invented the Penalty Kick and Died Penniless #s](https://youtu.be/Yf-rZ0Brtns)
+👇 And comment what you want to see next: we make the most requested ones.» — en [Yf-rZ0Brtns](https://youtu.be/Yf-rZ0Brtns)
 - **futbol-en** 2026-12-20 · 👍0 · «Would you have given him the award?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Zidane Got a Red Card in His Last Game... and Won Best Playe](https://youtu.be/esXsGRlGoaY)
+👇 And comment what you want to see next: we make the most requested ones.» — en [esXsGRlGoaY](https://youtu.be/esXsGRlGoaY)
 - **futbol-en** 2026-12-20 · 👍0 · «Was the hand of God cheating or genius?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Maradona Cheated... Then Scored the Goal of the Century #sho](https://youtu.be/dxFZJyq0l5A)
+👇 And comment what you want to see next: we make the most requested ones.» — en [dxFZJyq0l5A](https://youtu.be/dxFZJyq0l5A)
 - **futbol-en** 2026-12-20 · 👍0 · «Did you know why Ronaldo has no tattoos?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Why Cristiano Ronaldo Has Zero Tattoos #shorts](https://youtu.be/9sypmo23994)
+👇 And comment what you want to see next: we make the most requested ones.» — en [9sypmo23994](https://youtu.be/9sypmo23994)
 - **futbol-en** 2026-12-20 · 👍0 · «Which player do you think is the most generous?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Won the World Cup and Gave Away His Pay #shorts](https://youtu.be/alkBz6n5ZF8)
+👇 And comment what you want to see next: we make the most requested ones.» — en [alkBz6n5ZF8](https://youtu.be/alkBz6n5ZF8)
 - **futbol-en** 2026-12-20 · 👍0 · «Did Kane, Mbappé or Lamine deserve it?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Kane Scored 73 Goals and Broke England's 25-Year Curse #shor](https://youtu.be/Fjc0HoZNvFI)
+👇 And comment what you want to see next: we make the most requested ones.» — en [Fjc0HoZNvFI](https://youtu.be/Fjc0HoZNvFI)
 - **futbol-en** 2026-12-20 · 👍0 · «Will Lamine ever be better than Messi?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Bathed Baby Lamine Yamal... 19 Years Later They Met #s](https://youtu.be/Y6VJorR5hqg)
+👇 And comment what you want to see next: we make the most requested ones.» — en [Y6VJorR5hqg](https://youtu.be/Y6VJorR5hqg)
 - **futbol-en** 2026-12-20 · 👍0 · «Did you know him before the World Cup?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
+👇 And comment what you want to see next: we make the most requested ones.» — en [VXBi8k11uqA](https://youtu.be/VXBi8k11uqA)
 - **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
-👇 And comment what you want to see next: we make the most requested ones.» — en [His House Caught Fire, 2 Days Later He Humiliated United #sh](https://youtu.be/UuaosrYO-ks)
+👇 And comment what you want to see next: we make the most requested ones.» — en [UuaosrYO-ks](https://youtu.be/UuaosrYO-ks)
 - **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
-👇 And comment what you want to see next: we make the most requested ones.» — en [He Broke Argentina's Hearts, Then Lost Everything #shorts](https://youtu.be/bZ6T1lig5R8)
+👇 And comment what you want to see next: we make the most requested ones.» — en [bZ6T1lig5R8](https://youtu.be/bZ6T1lig5R8)
 - **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldinho Won the Ballon d'Or and Ended Up in Jail #shorts](https://youtu.be/9sJZtGy0M4I)
+👇 And comment what you want to see next: we make the most requested ones.» — en [9sJZtGy0M4I](https://youtu.be/9sJZtGy0M4I)
 - **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
-👇 And comment what you want to see next: we make the most requested ones.» — en [They Were the Best in the World... Then Lost Everything](https://youtu.be/R1Hkuw-TF0U)
+👇 And comment what you want to see next: we make the most requested ones.» — en [R1Hkuw-TF0U](https://youtu.be/R1Hkuw-TF0U)
 - **futbol-en** 2026-12-20 · 👍0 · «Best goalkeeping display ever in a final?
-👇 And comment what you want to see next: we make the most requested ones.» — en [He Made 11 Saves in a World Cup Final... and Still Lost #sho](https://youtu.be/krLtEOzBm3c)
+👇 And comment what you want to see next: we make the most requested ones.» — en [krLtEOzBm3c](https://youtu.be/krLtEOzBm3c)
 - **futbol-en** 2026-12-20 · 👍0 · «Is Tevez a bigger idol at Boca, United or City?
-👇 And comment what you want to see next: we make the most requested ones.» — en [Man City Put Up a Billboard of Tevez Just to Mock United #sh](https://youtu.be/n0rCJVwZAoo)
-- **futbol-en** 2026-12-20 · 👍0 · «Let me tell you smt barca needed 121 years youst to win 5 champions league and Ronaldo needed only 10 years to win 5 times the champions league ronaldo is better» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
-- **futbol-en** 2026-12-20 · 👍0 · «Bruv» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
+👇 And comment what you want to see next: we make the most requested ones.» — en [n0rCJVwZAoo](https://youtu.be/n0rCJVwZAoo)
+- **futbol-en** 2026-12-20 · 👍0 · «Let me tell you smt barca needed 121 years youst to win 5 champions league and Ronaldo needed only 10 years to win 5 times the champions league ronaldo is better» — en [ZKFWaA7YVm4](https://youtu.be/ZKFWaA7YVm4)
+- **futbol-en** 2026-12-20 · 👍0 · «Bruv» — en [ZKFWaA7YVm4](https://youtu.be/ZKFWaA7YVm4)
 - **futbol-es** 2026-12-20 · 👍0 · «No fue un partido normal, yo no creo que cuente la gran actuación de Dibu Martinez. Cuando se hable de mundiales arreglados, hay que tener está final de 2026 a la cabeza de la lista.» — en [El Dibu atajó 11 tiros en la final del Mundial... y perdió #](https://youtu.be/QM3WyjFi7SE)
 - **futbol-es** 2026-12-20 · 👍0 · «» — en [Maradona hizo trampa y 4 minutos después, el gol del siglo #](https://youtu.be/BAScLSptSnI)
 - **futbol-es** 2026-12-20 · 👍0 · «El mejor pateador de penales es Cristiano Ronaldo» — en [El penal lo inventó un arquero y murió sin un peso #shorts](https://youtu.be/DMXL6efQkJ4)
 - **futbol-es** 2026-12-20 · 👍0 · «» — en [Se hizo la camiseta de Messi con una bolsa y Messi lo conoci](https://youtu.be/s8HaPuZra3Y)
-- **futbol-en** 2026-12-19 · 👍0 · «Nocee» — en [Messi's Only Red Card at Barcelona #shorts](https://youtu.be/aQGScIN7Drs)
-- **futbol-en** 2026-12-19 · 👍1 · «Do taremi from iran» — en [Why Cristiano Ronaldo Has Zero Tattoos #shorts](https://youtu.be/9sypmo23994)
+- **futbol-en** 2026-12-19 · 👍0 · «Nocee» — en [aQGScIN7Drs](https://youtu.be/aQGScIN7Drs)
+- **futbol-en** 2026-12-19 · 👍1 · «Do taremi from iran» — en [9sypmo23994](https://youtu.be/9sypmo23994)
 - **futbol-es** 2026-12-19 · 👍0 · «Asdfjbdjkkl» — en [Le empató a Argentina en el último minuto y días después lo ](https://youtu.be/YVoyALbKVl4)
 - **futbol-es** 2026-12-19 · 👍0 · «MBAPPE🎉» — en [Mbappé tenía la pieza llena de pósters de Cristiano #shorts](https://youtu.be/PQv8QQ5DrKU)
 - **futbol-es** 2026-12-19 · 👍0 · «No sé entiende tu historia 😂» — en [Mbappé tenía la pieza llena de pósters de Cristiano #shorts](https://youtu.be/PQv8QQ5DrKU)
-- **futbol-en** 2026-12-19 · 👍0 · «Bro he has 989» — en [Ronaldo Is 9 Goals From Something No One Has Done #shorts](https://youtu.be/zqWzYkGRdXM)
-- **futbol-en** 2026-12-19 · 👍0 · «Mbappé» — en [Mbappé's Room Was Full of Ronaldo Posters #shorts](https://youtu.be/TLXRL75wCdw)
+- **futbol-en** 2026-12-19 · 👍0 · «Bro he has 989» — en [zqWzYkGRdXM](https://youtu.be/zqWzYkGRdXM)
+- **futbol-en** 2026-12-19 · 👍0 · «Mbappé» — en [TLXRL75wCdw](https://youtu.be/TLXRL75wCdw)
 - **stickman-es** 2026-12-19 · 👍0 · «🎉🎉🎉🎉🎉🎉❤😮» — en [Los vikingos nunca usaron cascos con cuernos #shorts](https://youtu.be/2Jno4oaztuc)
-- **futbol-en** 2026-12-19 · 👍0 · «Cr7» — en [Ronaldo Is 9 Goals From Something No One Has Done #shorts](https://youtu.be/zqWzYkGRdXM)
+- **futbol-en** 2026-12-19 · 👍0 · «Cr7» — en [zqWzYkGRdXM](https://youtu.be/zqWzYkGRdXM)
 - **misterios-es** 2026-12-18 · 👍0 · «Ehhh me fijas plss  soy sub» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
-- **futbol-en** 2026-12-18 · 👍0 · «Can you do Andy Najar» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
-- **futbol-en** 2026-12-18 · 👍1 · «OMG THANKS IM SUBBING» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
-- **futbol-en** 2026-12-18 · 👍2 · «Do Elijah Just pls» — en [Ronaldo's Heart Almost Ended His Career at 15 #shorts](https://youtu.be/0HNVsNKrj_U)
+- **futbol-en** 2026-12-18 · 👍0 · «Can you do Andy Najar» — en [VXBi8k11uqA](https://youtu.be/VXBi8k11uqA)
+- **futbol-en** 2026-12-18 · 👍1 · «OMG THANKS IM SUBBING» — en [VXBi8k11uqA](https://youtu.be/VXBi8k11uqA)
+- **futbol-en** 2026-12-18 · 👍2 · «Do Elijah Just pls» — en [0HNVsNKrj_U](https://youtu.be/0HNVsNKrj_U)
 - **futbol-es** 2026-12-15 · 👍1 · «¿Qué otro dato les gustaría ver?» — en [El perro que encontró la Copa del Mundo #shorts](https://youtu.be/D416zF6YNGM)
 - **futbol-es** 2026-12-15 · 👍2 · «Para ustedes ¿QUIENES es EL MEJOR jugador DE LA HISTORIA? ¡Los leo!» — en [Cristiano y los 1000 goles: Pelé y Romário dicen que llegaro](https://youtu.be/OlPLr07q-e8)
 - **stickman-es** 2026-12-15 · 👍1 · «¿USTEDES podrían SOBREVIVIR?» — en [¿Sobrevivirías 24 horas durante la peste negra? #shorts](https://youtu.be/c4YeCll6fHs)
