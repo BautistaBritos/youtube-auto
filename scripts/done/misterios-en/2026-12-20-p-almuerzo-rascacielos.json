@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-22-d-almuerzo-rascacielos",
+  "channel": "misterios-en",
+  "title": "New York's Most Famous Photo... Nobody Knows Who They Are",
+  "description": "Lunch atop a Skyscraper, 1932: 11 workers on a steel beam. It's not the Empire State, and almost none were ever identified.",
+  "comment_q": "Would you sit up there?",
+  "tags": [
+    "lunch atop a skyscraper",
+    "famous photo",
+    "new york 1932",
+    "rockefeller center",
+    "story behind the photo",
+    "mystery",
+    "ironworkers",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "WHO ARE THEY?",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "New York's Most Famous Photo... Nobody Knows Who They Are",
+      "description": "Lunch atop a Skyscraper, 1932: 11 workers on a steel beam. It's not the Empire State, and almost none were ever identified.",
+      "hook": "WHO ARE THEY?",
+      "comment_q": "Would you sit up there?",
+      "segments": [
+        {
+          "text": "It's one of the most famous photos in history... and almost nobody knows who the men in it are.",
+          "visuals": [
+            "card:WHO ARE THEY?|1932",
+            "steel beam construction 1930s new york",
+            "new york skyline old"
+          ]
+        },
+        {
+          "text": "Eleven workers having lunch on a steel beam, hundreds of meters up, with no harness. New York, September 1932.",
+          "visuals": [
+            "steel beam construction 1930s new york",
+            "card:NO HARNESS|11 workers",
+            "skyscraper construction workers"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "new york skyline old"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Many think it's the Empire State Building, but no: it's the RCA Building at Rockefeller Center. And the photo was staged to promote the building.",
+          "visuals": [
+            "wiki:Rockefeller Center",
+            "card:NOT THE EMPIRE|It's the RCA",
+            "new york skyline old"
+          ]
+        },
+        {
+          "text": "Nobody even knows for sure who took it. Would you sit up there? Tell me in the comments.",
+          "visuals": [
+            "vintage camera",
+            "card:WOULD YOU SIT?|No harness",
+            "skyscraper construction workers"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "skyscraper construction workers"
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "0fUoNpmpWV8"
+    ],
+    "rendered_at": "2026-12-20T16:59:20Z"
+  }
+}
