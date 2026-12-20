@@ -2,6 +2,430 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-20 · 👍0 · «¿Te eyectabas o intentabas aterrizar?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías si te eyectás de un avión de combate? #shorts](https://youtu.be/Lg4tml37o4U)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Ninja o samurái?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los ninjas no se vestían de negro: eso salió del teatro #sho](https://youtu.be/DfegkAmQOkU)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué elegías ser en las Saturnales: amo o esclavo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías a la Navidad romana? Los esclavos mandaban #s](https://youtu.be/UzOb657f3MQ)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos aguantabas la primera marcha?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías como legionario? Un fuerte cada noche #shorts](https://youtu.be/fIX2vSWPgpw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos te subías al barco?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Mayflower? La mitad no pasó el invierno #s](https://youtu.be/kpKzEcdibpU)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué hubieras usado vos para arreglar el filtro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Apolo 13? Se les acababa el aire #shorts](https://youtu.be/WvV2rFIb8qY)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué frase famosa creés que es falsa?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [María Antonieta nunca dijo «que coman pasteles» #shorts](https://youtu.be/YW7bHRPOGgg)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué otro mito de la historia querés que desmintamos?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Napoleón no era bajito: el mito lo inventaron los ingleses #](https://youtu.be/kSvfuOggDnA)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Hasta qué edad durabas vos?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A los espartanos los entrenaban para robar desde los 7 años ](https://youtu.be/5C_iA_Tecyk)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos pedirías la campana?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [En 1800 te enterraban con una campana por si estabas vivo #s](https://youtu.be/aLz_6qvp54g)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Subirías al Everest?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías en la zona de la muerte del Everest? #shorts](https://youtu.be/DWFi8I58Icc)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Elegiste A o B?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías a una avalancha? Tenés solo 18 minutos #short](https://youtu.be/6gby0bDQCGw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Saltabas o te quedabas adentro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Hindenburg? Ardió en 34 segundos #shorts](https://youtu.be/MnU_xi6Qe8I)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos aguantabas en el hielo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías atrapado en el hielo de la Antártida? #shorts](https://youtu.be/GYQyMYvRhzw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos durabas un día como pirata?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías un día como pirata? (no es como en las pelícu](https://youtu.be/3CQsmFws-Ss)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you eject or try to land?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Ejecting From a Fighter Jet? #shorts](https://youtu.be/LKXm-Wu4_K8)
+- **stickman-en** 2026-12-20 · 👍0 · «Ninja or samurai?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ninjas Didn't Wear Black: That Came From Theater #shorts](https://youtu.be/bD5Tg57y2hY)
+- **stickman-en** 2026-12-20 · 👍0 · «Which would you be at Saturnalia: master or slave?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive a Roman Christmas? Slaves Were in Charge #](https://youtu.be/WNRJqwI96a0)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you survive the first march?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive as a Roman Legionary? A Fort Every Night #](https://youtu.be/HW3SgHJdq3o)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you get on the ship?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive the Mayflower? Half Didn't See Spring #sho](https://youtu.be/j5JwNUvkdbc)
+- **stickman-en** 2026-12-20 · 👍0 · «What would you have used to fix the filter?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Apollo 13? They Were Running Out of Air #s](https://youtu.be/31vQpjxIl7A)
+- **stickman-en** 2026-12-20 · 👍0 · «What famous quote do you think is fake?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Marie Antoinette Never Said 'Let Them Eat Cake' #shorts](https://youtu.be/EGppAlp7-us)
+- **stickman-en** 2026-12-20 · 👍0 · «What other history myth should we bust?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Napoleon Wasn't Short: The British Made That Up #shorts](https://youtu.be/KheXkcnUNS0)
+- **stickman-en** 2026-12-20 · 👍0 · «How long would you last?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Spartan Kids Were Trained to Steal From Age 7 #shorts](https://youtu.be/ADMVYby44BE)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you ask for the bell?
+👇 And comment what you want to see next: we make the most requested ones.» — en [In the 1800s, Coffins Had Bells in Case You Were Alive #shor](https://youtu.be/ZyJ2s6aypXY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you climb Everest?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Everest's Death Zone? (8,000 m) #shorts](https://youtu.be/aEp0xHM6fn0)
+- **stickman-en** 2026-12-20 · 👍0 · «Did you pick A or B?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive an Avalanche? You Have 18 Minutes #shorts](https://youtu.be/39p4jo44xww)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you jump or stay inside?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive the Hindenburg? It Burned in 34 Seconds #s](https://youtu.be/Rgb88g5ocrY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you have survived on the ice?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Being Trapped in Antarctic Ice? #shorts](https://youtu.be/J33O6WEgekY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you last a day as a pirate?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive a Day as a Pirate? (Not Like the Movies) #](https://youtu.be/Bl_XOxdWZgU)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés que algún día se resuelve?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La nota de rescate pedía justo el bono que había cobrado el ](https://youtu.be/IZDa6zjTkCA)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Por qué hoy no construimos así?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los romanos hacían un cemento que se reparaba solo #shorts](https://youtu.be/g_wdKWqvRIs)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué es peor: el castigo o el simulacro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Iban a fusilar a Dostoievski y lo frenaron en el último segu](https://youtu.be/_FyQ3d8vngQ)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Quién creés que lo mató?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Lo mataron hace 5.300 años y la flecha sigue en su espalda #](https://youtu.be/EPyHa9ocZu4)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué creés que les pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Desaparecieron 115 personas y solo dejaron una palabra #shor](https://youtu.be/LzFyDaM1V-s)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Vos te sentarías ahí?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La foto más famosa de Nueva York y nadie sabe quiénes son #s](https://youtu.be/-4dJg2TV7BY)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Sobrevivió al salto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Secuestró un avión, saltó con 200.000 dólares y desapareció ](https://youtu.be/yXemh3FwRD8)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés en el Triángulo de las Bermudas?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Desaparecieron 5 aviones y el que fue a buscarlos también #s](https://youtu.be/NXiO9IXQWgM)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué otro mito de la Navidad creías?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Coca-Cola no inventó a Papá Noel rojo (el mito que todos cre](https://youtu.be/m6-F4ERTu2s)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué creés que les pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [3 fareros desaparecieron de una isla y nadie sabe por qué #s](https://youtu.be/TZ5og4SQeNw)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés que la guerra de Troya pasó de verdad?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Encontró la Troya de La Odisea y la destruyó con dinamita #s](https://youtu.be/zgSIrYtPqfI)
+- **misterios-es** 2026-12-20 · 👍0 · «¿A qué edad te enteraste de lo de Papá Noel?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Papá Noel existió y 47 marineros le robaron los huesos #shor](https://youtu.be/eLjCRyeyVQg)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Espía o no? ¿Qué creés que le pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Murió en una playa sin nombre y lo identificaron 73 años des](https://youtu.be/v4daJcXPnOI)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Vos te subías a un cuarto barco?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sobrevivió al Titanic... y a sus dos barcos gemelos #shorts](https://youtu.be/sPgBk4W7vgk)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Suerte o la peor mala suerte de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you think it will ever be solved?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Ransom Note Asked for His Exact Bonus: $118,000 #shorts](https://youtu.be/K_fXSu2avHY)
+- **misterios-en** 2026-12-20 · 👍0 · «Why don't we build like this today?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Roman Concrete Could Heal Its Own Cracks (MIT Proved It) #sh](https://youtu.be/0wIvZGOQBng)
+- **misterios-en** 2026-12-20 · 👍0 · «What's worse: the punishment or the fake execution?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Dostoevsky Faced a Firing Squad... Then Came the Twist #shor](https://youtu.be/GCRo8jSzEO0)
+- **misterios-en** 2026-12-20 · 👍0 · «Who do you think killed him?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Murdered 5,300 Years Ago... the Arrow Is Still in Him #short](https://youtu.be/8u9J2gOtUjE)
+- **misterios-en** 2026-12-20 · 👍0 · «What do you think happened to them?
+👇 And comment what you want to see next: we make the most requested ones.» — en [115 Colonists Vanished and Left Only One Word Behind #shorts](https://youtu.be/xLQ3RJTF6TM)
+- **misterios-en** 2026-12-20 · 👍0 · «Would you sit up there?
+👇 And comment what you want to see next: we make the most requested ones.» — en [New York's Most Famous Photo... Nobody Knows Who They Are #s](https://youtu.be/0fUoNpmpWV8)
+- **misterios-en** 2026-12-20 · 👍0 · «Did he survive the jump?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Hijacked a Plane, Jumped With $200,000 and Vanished #shor](https://youtu.be/KECiSy2Mhi8)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you believe in the Bermuda Triangle?
+👇 And comment what you want to see next: we make the most requested ones.» — en [5 Planes Vanished... and the Rescue Plane Vanished Too #shor](https://youtu.be/HttsaenWa8M)
+- **misterios-en** 2026-12-20 · 👍0 · «What other Christmas myth did you believe?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Coca-Cola Did NOT Make Santa Red (The Myth Everyone Believes](https://youtu.be/Ki1SJSQzoCA)
+- **misterios-en** 2026-12-20 · 👍0 · «What do you think happened to them?
+👇 And comment what you want to see next: we make the most requested ones.» — en [3 Lighthouse Keepers Vanished From an Island in 1900 #shorts](https://youtu.be/WIVJG8ZTaMs)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you think the Trojan War really happened?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Found the Real Troy... Then Blew It Up With Dynamite #sho](https://youtu.be/bm3caNW6w6Y)
+- **misterios-en** 2026-12-20 · 👍0 · «How old were you when you found out about Santa?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Santa Was Real... and 47 Sailors Stole His Bones #shorts](https://youtu.be/gvDwpRiO0zc)
+- **misterios-en** 2026-12-20 · 👍0 · «Spy or not? What do you think happened?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Died Nameless on a Beach. 73 Years Later, They Knew #shor](https://youtu.be/6yjbAvwSamo)
+- **misterios-en** 2026-12-20 · 👍0 · «Would you board a fourth ship?
+👇 And comment what you want to see next: we make the most requested ones.» — en [She Survived the Titanic... and Both Its Sister Ships #short](https://youtu.be/lnCjVOM553c)
+- **misterios-en** 2026-12-20 · 👍0 · «Luckiest or unluckiest man in history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Survived Both Atomic Bombs (and Lived to 93) #shorts](https://youtu.be/Qvv6mp2uDyc)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Qué harías por conocer a tu ídolo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se hizo la camiseta de Messi con una bolsa y Messi lo conoci](https://youtu.be/s8HaPuZra3Y)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Alguien va a superar los 91 de Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi hizo 91 goles en un año y nadie pudo igualarlo #shorts](https://youtu.be/EGZVDmNjsTk)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Es el arquero más loco de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La atajada más famosa de Higuita no valía: era offside #shor](https://youtu.be/MWte5FeIkzI)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Cuál es la pelota de Mundial más linda?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La pelota era blanca y negra por culpa de la televisión #sho](https://youtu.be/iQI92BE5ixw)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Cuál es el gol más rápido que viste?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El gol más rápido de los Mundiales fue a los 11 segundos #sh](https://youtu.be/H-9YLiXakxU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Mbappé va a terminar mejor que Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé #short](https://youtu.be/XyGgUBJ380A)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Zlatan hizo bien o se equivocó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Arsenal le pidió una prueba a Zlatan y él dijo que no #sh](https://youtu.be/fG_oaslYcNg)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Haaland o Mbappé?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Haaland metió 9 goles en un solo partido de un Mundial #shor](https://youtu.be/iqAnzIYCWyU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Sabías esto? ¿Qué otro dato de Cristiano querés?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Cristiano le pusieron Ronaldo por un presidente de EE. UU.](https://youtu.be/6rhhpM61jXY)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién es el mejor pateador de penales de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El penal lo inventó un arquero y murió sin un peso #shorts](https://youtu.be/DMXL6efQkJ4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Vos le dabas el premio?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Zidane se despidió con una roja y aun así lo eligieron el me](https://youtu.be/04_uWP-vN60)
+- **futbol-es** 2026-12-20 · 👍0 · «¿La mano de Dios fue trampa o viveza?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Maradona hizo trampa y 4 minutos después, el gol del siglo #](https://youtu.be/BAScLSptSnI)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Sabías por qué Cristiano no tiene tatuajes?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Por qué Cristiano Ronaldo no tiene ni un tatuaje #shorts](https://youtu.be/T9HiwgSkWkY)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Qué jugador te parece el más generoso?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mbappé ganó el Mundial y donó todo lo que cobró #shorts](https://youtu.be/aujUhj9_Ggk)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lo merecía Kane, Mbappé o Lamine?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Kane hizo 73 goles y rompió una maldición inglesa de 25 años](https://youtu.be/oa6fHBS4tF4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lamine va a superar a Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi bañó a Lamine Yamal de bebé (y 19 años después...) #sh](https://youtu.be/sxWnlBf6qRU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lo conocías antes del Mundial?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Nadie conocía a Elijah Just... hasta sus 3 goles en el Mundi](https://youtu.be/tvBF2UWe7Rc)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se le prendió fuego la casa y 2 días después humilló al Unit](https://youtu.be/KKptoFWSelQ)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Le empató a Argentina en el último minuto y días después lo ](https://youtu.be/YVoyALbKVl4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Ronaldinho ganó el Balón de Oro y terminó preso #shorts](https://youtu.be/MSkZ_rLdRMM)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Eran los mejores del mundo... y lo perdieron todo](https://youtu.be/IMmUxqoRp68)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Fue la mejor actuación de un arquero en una final?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Dibu atajó 11 tiros en la final del Mundial... y perdió #](https://youtu.be/QM3WyjFi7SE)
+- **futbol-en** 2026-12-20 · 👍0 · «What would you do to meet your idol?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Made a Messi Shirt From a Plastic Bag. Then He Met Messi ](https://youtu.be/-VUEIg5gUzE)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Tevez es más ídolo de Boca, del United o del City?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El City le hizo un cartel a Tevez para humillar al United #s](https://youtu.be/TyJy37d0o5k)
+- **futbol-en** 2026-12-20 · 👍0 · «Will anyone ever beat Messi's 91?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
+- **futbol-en** 2026-12-20 · 👍0 · «Is he the craziest goalkeeper ever?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Higuita's Famous Scorpion Kick Didn't Even Count #shorts](https://youtu.be/8wbC6-5Rozo)
+- **futbol-en** 2026-12-20 · 👍0 · «What's the most beautiful World Cup ball?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Football Was Black and White Because of TV #shorts](https://youtu.be/9SKDF7MvQJM)
+- **futbol-en** 2026-12-20 · 👍1 · «What's the fastest goal you've ever seen?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Fastest Goal in World Cup History Took 11 Seconds #short](https://youtu.be/BiyhpwYF6oM)
+- **futbol-en** 2026-12-20 · 👍0 · «Will Mbappé end up better than Messi?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Was 19 When He Knocked Out Messi Like Pelé #shorts](https://youtu.be/1l5AK4WQQgo)
+- **futbol-en** 2026-12-20 · 👍0 · «Did Zlatan get it right or wrong?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Arsenal Wanted Zlatan on Trial. His Answer Was Legendary #sh](https://youtu.be/uXK4u4JXpyo)
+- **futbol-en** 2026-12-20 · 👍0 · «Haaland or Mbappé?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Haaland Scored 9 Goals in a Single World Cup Game #shorts](https://youtu.be/YwjT9SUCKGQ)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know this? What other Cristiano fact do you want?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Cristiano Ronaldo Was Named After a US President #shorts](https://youtu.be/3wUKNhsHg1Q)
+- **futbol-en** 2026-12-20 · 👍0 · «Who's the best penalty taker ever?
+👇 And comment what you want to see next: we make the most requested ones.» — en [A Goalkeeper Invented the Penalty Kick and Died Penniless #s](https://youtu.be/Yf-rZ0Brtns)
+- **futbol-en** 2026-12-20 · 👍0 · «Would you have given him the award?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Zidane Got a Red Card in His Last Game... and Won Best Playe](https://youtu.be/esXsGRlGoaY)
+- **futbol-en** 2026-12-20 · 👍0 · «Was the hand of God cheating or genius?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Maradona Cheated... Then Scored the Goal of the Century #sho](https://youtu.be/dxFZJyq0l5A)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know why Ronaldo has no tattoos?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Why Cristiano Ronaldo Has Zero Tattoos #shorts](https://youtu.be/9sypmo23994)
+- **futbol-en** 2026-12-20 · 👍0 · «Which player do you think is the most generous?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Won the World Cup and Gave Away His Pay #shorts](https://youtu.be/alkBz6n5ZF8)
+- **futbol-en** 2026-12-20 · 👍0 · «Did Kane, Mbappé or Lamine deserve it?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Kane Scored 73 Goals and Broke England's 25-Year Curse #shor](https://youtu.be/Fjc0HoZNvFI)
+- **futbol-en** 2026-12-20 · 👍0 · «Will Lamine ever be better than Messi?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Bathed Baby Lamine Yamal... 19 Years Later They Met #s](https://youtu.be/Y6VJorR5hqg)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know him before the World Cup?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [His House Caught Fire, 2 Days Later He Humiliated United #sh](https://youtu.be/UuaosrYO-ks)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Broke Argentina's Hearts, Then Lost Everything #shorts](https://youtu.be/bZ6T1lig5R8)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldinho Won the Ballon d'Or and Ended Up in Jail #shorts](https://youtu.be/9sJZtGy0M4I)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [They Were the Best in the World... Then Lost Everything](https://youtu.be/R1Hkuw-TF0U)
+- **futbol-en** 2026-12-20 · 👍0 · «Best goalkeeping display ever in a final?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Made 11 Saves in a World Cup Final... and Still Lost #sho](https://youtu.be/krLtEOzBm3c)
+- **futbol-en** 2026-12-20 · 👍0 · «Is Tevez a bigger idol at Boca, United or City?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Man City Put Up a Billboard of Tevez Just to Mock United #sh](https://youtu.be/n0rCJVwZAoo)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Te eyectabas o intentabas aterrizar?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías si te eyectás de un avión de combate? #shorts](https://youtu.be/Lg4tml37o4U)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Ninja o samurái?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los ninjas no se vestían de negro: eso salió del teatro #sho](https://youtu.be/DfegkAmQOkU)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué elegías ser en las Saturnales: amo o esclavo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías a la Navidad romana? Los esclavos mandaban #s](https://youtu.be/UzOb657f3MQ)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos aguantabas la primera marcha?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías como legionario? Un fuerte cada noche #shorts](https://youtu.be/fIX2vSWPgpw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos te subías al barco?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Mayflower? La mitad no pasó el invierno #s](https://youtu.be/kpKzEcdibpU)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué hubieras usado vos para arreglar el filtro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Apolo 13? Se les acababa el aire #shorts](https://youtu.be/WvV2rFIb8qY)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué frase famosa creés que es falsa?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [María Antonieta nunca dijo «que coman pasteles» #shorts](https://youtu.be/YW7bHRPOGgg)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Qué otro mito de la historia querés que desmintamos?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Napoleón no era bajito: el mito lo inventaron los ingleses #](https://youtu.be/kSvfuOggDnA)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Hasta qué edad durabas vos?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A los espartanos los entrenaban para robar desde los 7 años ](https://youtu.be/5C_iA_Tecyk)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos pedirías la campana?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [En 1800 te enterraban con una campana por si estabas vivo #s](https://youtu.be/aLz_6qvp54g)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Subirías al Everest?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías en la zona de la muerte del Everest? #shorts](https://youtu.be/DWFi8I58Icc)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Elegiste A o B?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías a una avalancha? Tenés solo 18 minutos #short](https://youtu.be/6gby0bDQCGw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Saltabas o te quedabas adentro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías al Hindenburg? Ardió en 34 segundos #shorts](https://youtu.be/MnU_xi6Qe8I)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos aguantabas en el hielo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías atrapado en el hielo de la Antártida? #shorts](https://youtu.be/GYQyMYvRhzw)
+- **stickman-es** 2026-12-20 · 👍0 · «¿Vos durabas un día como pirata?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías un día como pirata? (no es como en las pelícu](https://youtu.be/3CQsmFws-Ss)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you eject or try to land?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Ejecting From a Fighter Jet? #shorts](https://youtu.be/LKXm-Wu4_K8)
+- **stickman-en** 2026-12-20 · 👍0 · «Ninja or samurai?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ninjas Didn't Wear Black: That Came From Theater #shorts](https://youtu.be/bD5Tg57y2hY)
+- **stickman-en** 2026-12-20 · 👍0 · «Which would you be at Saturnalia: master or slave?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive a Roman Christmas? Slaves Were in Charge #](https://youtu.be/WNRJqwI96a0)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you survive the first march?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive as a Roman Legionary? A Fort Every Night #](https://youtu.be/HW3SgHJdq3o)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you get on the ship?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive the Mayflower? Half Didn't See Spring #sho](https://youtu.be/j5JwNUvkdbc)
+- **stickman-en** 2026-12-20 · 👍0 · «What would you have used to fix the filter?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Apollo 13? They Were Running Out of Air #s](https://youtu.be/31vQpjxIl7A)
+- **stickman-en** 2026-12-20 · 👍0 · «What famous quote do you think is fake?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Marie Antoinette Never Said 'Let Them Eat Cake' #shorts](https://youtu.be/EGppAlp7-us)
+- **stickman-en** 2026-12-20 · 👍0 · «What other history myth should we bust?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Napoleon Wasn't Short: The British Made That Up #shorts](https://youtu.be/KheXkcnUNS0)
+- **stickman-en** 2026-12-20 · 👍0 · «How long would you last?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Spartan Kids Were Trained to Steal From Age 7 #shorts](https://youtu.be/ADMVYby44BE)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you ask for the bell?
+👇 And comment what you want to see next: we make the most requested ones.» — en [In the 1800s, Coffins Had Bells in Case You Were Alive #shor](https://youtu.be/ZyJ2s6aypXY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you climb Everest?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Everest's Death Zone? (8,000 m) #shorts](https://youtu.be/aEp0xHM6fn0)
+- **stickman-en** 2026-12-20 · 👍0 · «Did you pick A or B?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive an Avalanche? You Have 18 Minutes #shorts](https://youtu.be/39p4jo44xww)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you jump or stay inside?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive the Hindenburg? It Burned in 34 Seconds #s](https://youtu.be/Rgb88g5ocrY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you have survived on the ice?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Being Trapped in Antarctic Ice? #shorts](https://youtu.be/J33O6WEgekY)
+- **stickman-en** 2026-12-20 · 👍0 · «Would you last a day as a pirate?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive a Day as a Pirate? (Not Like the Movies) #](https://youtu.be/Bl_XOxdWZgU)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés que algún día se resuelve?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La nota de rescate pedía justo el bono que había cobrado el ](https://youtu.be/IZDa6zjTkCA)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Por qué hoy no construimos así?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los romanos hacían un cemento que se reparaba solo #shorts](https://youtu.be/g_wdKWqvRIs)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué es peor: el castigo o el simulacro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Iban a fusilar a Dostoievski y lo frenaron en el último segu](https://youtu.be/_FyQ3d8vngQ)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Quién creés que lo mató?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Lo mataron hace 5.300 años y la flecha sigue en su espalda #](https://youtu.be/EPyHa9ocZu4)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué creés que les pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Desaparecieron 115 personas y solo dejaron una palabra #shor](https://youtu.be/LzFyDaM1V-s)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Vos te sentarías ahí?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La foto más famosa de Nueva York y nadie sabe quiénes son #s](https://youtu.be/-4dJg2TV7BY)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Sobrevivió al salto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Secuestró un avión, saltó con 200.000 dólares y desapareció ](https://youtu.be/yXemh3FwRD8)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés en el Triángulo de las Bermudas?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Desaparecieron 5 aviones y el que fue a buscarlos también #s](https://youtu.be/NXiO9IXQWgM)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué otro mito de la Navidad creías?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Coca-Cola no inventó a Papá Noel rojo (el mito que todos cre](https://youtu.be/m6-F4ERTu2s)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Qué creés que les pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [3 fareros desaparecieron de una isla y nadie sabe por qué #s](https://youtu.be/TZ5og4SQeNw)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Creés que la guerra de Troya pasó de verdad?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Encontró la Troya de La Odisea y la destruyó con dinamita #s](https://youtu.be/zgSIrYtPqfI)
+- **misterios-es** 2026-12-20 · 👍0 · «¿A qué edad te enteraste de lo de Papá Noel?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Papá Noel existió y 47 marineros le robaron los huesos #shor](https://youtu.be/eLjCRyeyVQg)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Espía o no? ¿Qué creés que le pasó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Murió en una playa sin nombre y lo identificaron 73 años des](https://youtu.be/v4daJcXPnOI)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Vos te subías a un cuarto barco?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sobrevivió al Titanic... y a sus dos barcos gemelos #shorts](https://youtu.be/sPgBk4W7vgk)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you think it will ever be solved?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Ransom Note Asked for His Exact Bonus: $118,000 #shorts](https://youtu.be/K_fXSu2avHY)
+- **misterios-es** 2026-12-20 · 👍0 · «¿Suerte o la peor mala suerte de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
+- **misterios-en** 2026-12-20 · 👍0 · «Why don't we build like this today?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Roman Concrete Could Heal Its Own Cracks (MIT Proved It) #sh](https://youtu.be/0wIvZGOQBng)
+- **misterios-en** 2026-12-20 · 👍0 · «What's worse: the punishment or the fake execution?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Dostoevsky Faced a Firing Squad... Then Came the Twist #shor](https://youtu.be/GCRo8jSzEO0)
+- **misterios-en** 2026-12-20 · 👍0 · «Who do you think killed him?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Murdered 5,300 Years Ago... the Arrow Is Still in Him #short](https://youtu.be/8u9J2gOtUjE)
+- **misterios-en** 2026-12-20 · 👍0 · «What do you think happened to them?
+👇 And comment what you want to see next: we make the most requested ones.» — en [115 Colonists Vanished and Left Only One Word Behind #shorts](https://youtu.be/xLQ3RJTF6TM)
+- **misterios-en** 2026-12-20 · 👍0 · «Would you sit up there?
+👇 And comment what you want to see next: we make the most requested ones.» — en [New York's Most Famous Photo... Nobody Knows Who They Are #s](https://youtu.be/0fUoNpmpWV8)
+- **misterios-en** 2026-12-20 · 👍0 · «Did he survive the jump?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Hijacked a Plane, Jumped With $200,000 and Vanished #shor](https://youtu.be/KECiSy2Mhi8)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you believe in the Bermuda Triangle?
+👇 And comment what you want to see next: we make the most requested ones.» — en [5 Planes Vanished... and the Rescue Plane Vanished Too #shor](https://youtu.be/HttsaenWa8M)
+- **misterios-en** 2026-12-20 · 👍0 · «What other Christmas myth did you believe?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Coca-Cola Did NOT Make Santa Red (The Myth Everyone Believes](https://youtu.be/Ki1SJSQzoCA)
+- **misterios-en** 2026-12-20 · 👍0 · «What do you think happened to them?
+👇 And comment what you want to see next: we make the most requested ones.» — en [3 Lighthouse Keepers Vanished From an Island in 1900 #shorts](https://youtu.be/WIVJG8ZTaMs)
+- **misterios-en** 2026-12-20 · 👍0 · «Do you think the Trojan War really happened?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Found the Real Troy... Then Blew It Up With Dynamite #sho](https://youtu.be/bm3caNW6w6Y)
+- **misterios-en** 2026-12-20 · 👍0 · «How old were you when you found out about Santa?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Santa Was Real... and 47 Sailors Stole His Bones #shorts](https://youtu.be/gvDwpRiO0zc)
+- **misterios-en** 2026-12-20 · 👍0 · «Spy or not? What do you think happened?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Died Nameless on a Beach. 73 Years Later, They Knew #shor](https://youtu.be/6yjbAvwSamo)
+- **misterios-en** 2026-12-20 · 👍0 · «Would you board a fourth ship?
+👇 And comment what you want to see next: we make the most requested ones.» — en [She Survived the Titanic... and Both Its Sister Ships #short](https://youtu.be/lnCjVOM553c)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Qué harías por conocer a tu ídolo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se hizo la camiseta de Messi con una bolsa y Messi lo conoci](https://youtu.be/s8HaPuZra3Y)
+- **misterios-en** 2026-12-20 · 👍0 · «Luckiest or unluckiest man in history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Survived Both Atomic Bombs (and Lived to 93) #shorts](https://youtu.be/Qvv6mp2uDyc)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Alguien va a superar los 91 de Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi hizo 91 goles en un año y nadie pudo igualarlo #shorts](https://youtu.be/EGZVDmNjsTk)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Es el arquero más loco de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La atajada más famosa de Higuita no valía: era offside #shor](https://youtu.be/MWte5FeIkzI)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Cuál es la pelota de Mundial más linda?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La pelota era blanca y negra por culpa de la televisión #sho](https://youtu.be/iQI92BE5ixw)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Cuál es el gol más rápido que viste?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El gol más rápido de los Mundiales fue a los 11 segundos #sh](https://youtu.be/H-9YLiXakxU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Mbappé va a terminar mejor que Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé #short](https://youtu.be/XyGgUBJ380A)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Zlatan hizo bien o se equivocó?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Arsenal le pidió una prueba a Zlatan y él dijo que no #sh](https://youtu.be/fG_oaslYcNg)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Haaland o Mbappé?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Haaland metió 9 goles en un solo partido de un Mundial #shor](https://youtu.be/iqAnzIYCWyU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Sabías esto? ¿Qué otro dato de Cristiano querés?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Cristiano le pusieron Ronaldo por un presidente de EE. UU.](https://youtu.be/6rhhpM61jXY)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién es el mejor pateador de penales de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El penal lo inventó un arquero y murió sin un peso #shorts](https://youtu.be/DMXL6efQkJ4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Vos le dabas el premio?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Zidane se despidió con una roja y aun así lo eligieron el me](https://youtu.be/04_uWP-vN60)
+- **futbol-es** 2026-12-20 · 👍0 · «¿La mano de Dios fue trampa o viveza?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Maradona hizo trampa y 4 minutos después, el gol del siglo #](https://youtu.be/BAScLSptSnI)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Sabías por qué Cristiano no tiene tatuajes?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Por qué Cristiano Ronaldo no tiene ni un tatuaje #shorts](https://youtu.be/T9HiwgSkWkY)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Qué jugador te parece el más generoso?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mbappé ganó el Mundial y donó todo lo que cobró #shorts](https://youtu.be/aujUhj9_Ggk)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lo merecía Kane, Mbappé o Lamine?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Kane hizo 73 goles y rompió una maldición inglesa de 25 años](https://youtu.be/oa6fHBS4tF4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lamine va a superar a Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi bañó a Lamine Yamal de bebé (y 19 años después...) #sh](https://youtu.be/sxWnlBf6qRU)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Lo conocías antes del Mundial?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Nadie conocía a Elijah Just... hasta sus 3 goles en el Mundi](https://youtu.be/tvBF2UWe7Rc)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se le prendió fuego la casa y 2 días después humilló al Unit](https://youtu.be/KKptoFWSelQ)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Le empató a Argentina en el último minuto y días después lo ](https://youtu.be/YVoyALbKVl4)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Ronaldinho ganó el Balón de Oro y terminó preso #shorts](https://youtu.be/MSkZ_rLdRMM)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Quién fue el talento más desperdiciado de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Eran los mejores del mundo... y lo perdieron todo](https://youtu.be/IMmUxqoRp68)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Fue la mejor actuación de un arquero en una final?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Dibu atajó 11 tiros en la final del Mundial... y perdió #](https://youtu.be/QM3WyjFi7SE)
+- **futbol-en** 2026-12-20 · 👍0 · «What would you do to meet your idol?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Made a Messi Shirt From a Plastic Bag. Then He Met Messi ](https://youtu.be/-VUEIg5gUzE)
+- **futbol-es** 2026-12-20 · 👍0 · «¿Tevez es más ídolo de Boca, del United o del City?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El City le hizo un cartel a Tevez para humillar al United #s](https://youtu.be/TyJy37d0o5k)
+- **futbol-en** 2026-12-20 · 👍0 · «Will anyone ever beat Messi's 91?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
+- **futbol-en** 2026-12-20 · 👍0 · «Is he the craziest goalkeeper ever?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Higuita's Famous Scorpion Kick Didn't Even Count #shorts](https://youtu.be/8wbC6-5Rozo)
+- **futbol-en** 2026-12-20 · 👍0 · «What's the most beautiful World Cup ball?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Football Was Black and White Because of TV #shorts](https://youtu.be/9SKDF7MvQJM)
+- **futbol-en** 2026-12-20 · 👍1 · «What's the fastest goal you've ever seen?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Fastest Goal in World Cup History Took 11 Seconds #short](https://youtu.be/BiyhpwYF6oM)
+- **futbol-en** 2026-12-20 · 👍0 · «Will Mbappé end up better than Messi?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Was 19 When He Knocked Out Messi Like Pelé #shorts](https://youtu.be/1l5AK4WQQgo)
+- **futbol-en** 2026-12-20 · 👍0 · «Did Zlatan get it right or wrong?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Arsenal Wanted Zlatan on Trial. His Answer Was Legendary #sh](https://youtu.be/uXK4u4JXpyo)
+- **futbol-en** 2026-12-20 · 👍0 · «Haaland or Mbappé?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Haaland Scored 9 Goals in a Single World Cup Game #shorts](https://youtu.be/YwjT9SUCKGQ)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know this? What other Cristiano fact do you want?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Cristiano Ronaldo Was Named After a US President #shorts](https://youtu.be/3wUKNhsHg1Q)
+- **futbol-en** 2026-12-20 · 👍0 · «Who's the best penalty taker ever?
+👇 And comment what you want to see next: we make the most requested ones.» — en [A Goalkeeper Invented the Penalty Kick and Died Penniless #s](https://youtu.be/Yf-rZ0Brtns)
+- **futbol-en** 2026-12-20 · 👍0 · «Would you have given him the award?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Zidane Got a Red Card in His Last Game... and Won Best Playe](https://youtu.be/esXsGRlGoaY)
+- **futbol-en** 2026-12-20 · 👍0 · «Was the hand of God cheating or genius?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Maradona Cheated... Then Scored the Goal of the Century #sho](https://youtu.be/dxFZJyq0l5A)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know why Ronaldo has no tattoos?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Why Cristiano Ronaldo Has Zero Tattoos #shorts](https://youtu.be/9sypmo23994)
+- **futbol-en** 2026-12-20 · 👍0 · «Which player do you think is the most generous?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Mbappé Won the World Cup and Gave Away His Pay #shorts](https://youtu.be/alkBz6n5ZF8)
+- **futbol-en** 2026-12-20 · 👍0 · «Did Kane, Mbappé or Lamine deserve it?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Kane Scored 73 Goals and Broke England's 25-Year Curse #shor](https://youtu.be/Fjc0HoZNvFI)
+- **futbol-en** 2026-12-20 · 👍0 · «Will Lamine ever be better than Messi?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Bathed Baby Lamine Yamal... 19 Years Later They Met #s](https://youtu.be/Y6VJorR5hqg)
+- **futbol-en** 2026-12-20 · 👍0 · «Did you know him before the World Cup?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [His House Caught Fire, 2 Days Later He Humiliated United #sh](https://youtu.be/UuaosrYO-ks)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Broke Argentina's Hearts, Then Lost Everything #shorts](https://youtu.be/bZ6T1lig5R8)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldinho Won the Ballon d'Or and Ended Up in Jail #shorts](https://youtu.be/9sJZtGy0M4I)
+- **futbol-en** 2026-12-20 · 👍0 · «Who was the most wasted talent in football history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [They Were the Best in the World... Then Lost Everything](https://youtu.be/R1Hkuw-TF0U)
+- **futbol-en** 2026-12-20 · 👍0 · «Best goalkeeping display ever in a final?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Made 11 Saves in a World Cup Final... and Still Lost #sho](https://youtu.be/krLtEOzBm3c)
+- **futbol-en** 2026-12-20 · 👍0 · «Is Tevez a bigger idol at Boca, United or City?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Man City Put Up a Billboard of Tevez Just to Mock United #sh](https://youtu.be/n0rCJVwZAoo)
 - **futbol-en** 2026-12-20 · 👍0 · «Let me tell you smt barca needed 121 years youst to win 5 champions league and Ronaldo needed only 10 years to win 5 times the champions league ronaldo is better» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
 - **futbol-en** 2026-12-20 · 👍0 · «Bruv» — en [Messi Scored 91 Goals in One Year. No One Has Come Close #sh](https://youtu.be/ZKFWaA7YVm4)
 - **futbol-es** 2026-12-20 · 👍0 · «No fue un partido normal, yo no creo que cuente la gran actuación de Dibu Martinez. Cuando se hable de mundiales arreglados, hay que tener está final de 2026 a la cabeza de la lista.» — en [El Dibu atajó 11 tiros en la final del Mundial... y perdió #](https://youtu.be/QM3WyjFi7SE)
