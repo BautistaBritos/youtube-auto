@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-23-e-vesna",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "She Fell 33,000 Feet Without a Parachute and Survived",
+  "hook": "33,000 FEET",
+  "thumbnail_text": "33,000 FEET",
+  "music": "investigations",
+  "comment_q": "Would you ever get on a plane again?",
+  "description": "Vesna Vulović, 1972: she fell 33,330 feet trapped in a plane's tail and survived. A Guinness record.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "vesna vulovic",
+    "fall without parachute",
+    "guinness world record",
+    "survived a fall",
+    "could you survive",
+    "incredible true stories",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "She Fell 33,000 Feet Without a Parachute and Survived",
+      "hook": "33,000 FEET",
+      "description": "Vesna Vulović, 1972: she fell 33,330 feet trapped in a plane's tail and survived. A Guinness record.",
+      "comment_q": "Would you ever get on a plane again?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "She fell thirty-three thousand feet without a parachute. And survived. It's a Guinness record.",
+          "ai": "airplane tail section falling through clouds over snowy forested mountains, dramatic sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "33,000 FEET"
+        },
+        {
+          "text": "1972. Vesna Vulović, a flight attendant, wasn't even supposed to be on that flight: they mixed her up with another attendant also named Vesna.",
+          "ai": "airliner cabin in 1972, flight attendant with cart, seats, small windows, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "SHE WASN'T EVEN SCHEDULED"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "airliner cabin in 1972, flight attendant with cart, seats, small windows, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Over Czechoslovakia, a bomb blows up the plane. She's trapped in the tail, which falls onto a snowy, wooded slope.",
+          "ai": "airplane tail section falling through clouds over snowy forested mountains, dramatic sky",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "TRAPPED IN THE TAIL"
+        },
+        {
+          "text": "She was the only survivor. Years later, Paul McCartney handed her the record certificate. Would you ever get on a plane again? Tell me in the comments.",
+          "ai": "snowy forested mountain slope with broken airplane tail among trees, rescuers arriving, winter day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "THE ONLY SURVIVOR"
+        },
+        {
+          "text": "Would you survive? Hit like, subscribe and comment which era you want to survive next.",
+          "ai": "snowy forested mountain slope with broken airplane tail among trees, rescuers arriving, winter day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

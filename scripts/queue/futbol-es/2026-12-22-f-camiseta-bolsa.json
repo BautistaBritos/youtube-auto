@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-22-f-camiseta-bolsa",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Se hizo la camiseta de Messi con una bolsa y Messi lo conoció",
+  "hook": "CAMISETA DE BOLSA",
+  "thumbnail_text": "CAMISETA DE BOLSA",
+  "music": "bossa-antigua",
+  "comment_q": "¿Qué harías por conocer a tu ídolo?",
+  "description": "Murtaza, 5 años, Afganistán: su camiseta de Messi hecha con una bolsa se hizo viral. En 2016 entró a la cancha de la mano de Messi.",
+  "hashtags": [
+    "#messi",
+    "#murtaza",
+    "#camisetadebolsa",
+    "#historiareal",
+    "#emocionante",
+    "#argentina",
+    "#barcelona",
+    "#idolo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "nene camiseta de bolsa messi",
+    "murtaza ahmadi",
+    "messi conoce al nene afgano",
+    "historia emocionante messi",
+    "messi doha 2016",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Se hizo la camiseta de Messi con una bolsa y Messi lo conoció",
+      "hook": "CAMISETA DE BOLSA",
+      "description": "Murtaza, 5 años, Afganistán: su camiseta de Messi hecha con una bolsa se hizo viral. En 2016 entró a la cancha de la mano de Messi.",
+      "comment_q": "¿Qué harías por conocer a tu ídolo?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "Un nene se hizo una camiseta de Messi con una bolsa de plástico. Y meses después, entró a la cancha de la mano de Messi.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CAMISETA DE BOLSA"
+        },
+        {
+          "text": "Se llamaba Murtaza, tenía cinco años y vivía en Afganistán. Su hermano le hizo la camiseta con una bolsa a rayas celeste y blanca, y le escribió Messi diez con marcador.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            },
+            {
+              "id": "hermano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": ""
+              },
+              "x": 0.75,
+              "do": "point",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "pop": "MESSI 10 CON MARCADOR"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "La foto dio la vuelta al mundo. Primero le llegó una camiseta firmada por Messi, y después lo invitaron a conocerlo.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "meter": 100,
+          "pop": "LE LLEGÓ LA FIRMADA"
+        },
+        {
+          "text": "En diciembre de dos mil dieciséis, en Doha, salió a la cancha de la mano de su ídolo. ¿Qué harías vos por conocer a tu ídolo? Comentalo.",
+          "ai": "modern football stadium in Doha at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.62,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "DE LA MANO DE MESSI"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "modern football stadium in Doha at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

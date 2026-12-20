@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-20-k-cristiano-reagan",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Cristiano Ronaldo Was Named After a US President",
+  "hook": "WHY RONALDO?",
+  "thumbnail_text": "WHY RONALDO?",
+  "music": "carefree",
+  "comment_q": "Did you know this? What other Cristiano fact do you want?",
+  "description": "Cristiano's dad chose «Ronaldo» after Ronald Reagan, his favorite actor, who was US president by 1985.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#ronaldo",
+    "#reagan",
+    "#portugal",
+    "#alnassr",
+    "#1000goals",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "why is cristiano called ronaldo",
+    "cristiano ronaldo reagan",
+    "cristiano ronaldo name origin",
+    "ronaldo 1000 goals",
+    "cristiano facts",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Cristiano Ronaldo Was Named After a US President",
+      "hook": "WHY RONALDO?",
+      "description": "Cristiano's dad chose «Ronaldo» after Ronald Reagan, his favorite actor, who was US president by 1985.",
+      "comment_q": "Did you know this? What other Cristiano fact do you want?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo is called Ronaldo... because of a US president.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "WHY RONALDO?"
+        },
+        {
+          "text": "His dad, José Dinis, was a huge fan of a cowboy movie actor: Ronald Reagan.",
+          "ai": "1980s living room with an old television showing an American cowboy movie, cozy, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "papa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.4,
+              "do": "point",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "A REAGAN FAN"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "1980s living room with an old television showing an American cowboy movie, cozy, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "When Cristiano was born in 1985, Reagan was already the US president. And his dad chose the name: Ronaldo.",
+          "ai": "small house on the hills of Madeira island in 1985, ocean view, sunny, flowers",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "papa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left",
+              "scale": 0.75,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "RONALD → RONALDO"
+        },
+        {
+          "text": "Cristiano told the story himself: his dad admired him. And today he's nine goals away from a thousand. Did you know this? Tell me what other Cristiano fact you want.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "socks": "#FFD200",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "9 FROM 1,000"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

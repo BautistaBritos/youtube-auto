@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-22-f-camiseta-bolsa",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "He Made a Messi Shirt From a Plastic Bag. Then He Met Messi",
+  "hook": "A PLASTIC BAG SHIRT",
+  "thumbnail_text": "A PLASTIC BAG SHIRT",
+  "music": "bossa-antigua",
+  "comment_q": "What would you do to meet your idol?",
+  "description": "Murtaza, 5, Afghanistan: his plastic bag Messi shirt went viral. In 2016 he walked out holding Messi's hand.",
+  "hashtags": [
+    "#messi",
+    "#murtaza",
+    "#plasticbagshirt",
+    "#truestory",
+    "#emotional",
+    "#argentina",
+    "#barcelona",
+    "#idol",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "plastic bag messi shirt boy",
+    "murtaza ahmadi",
+    "messi meets afghan boy",
+    "emotional messi story",
+    "messi doha 2016",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Made a Messi Shirt From a Plastic Bag. Then He Met Messi",
+      "hook": "A PLASTIC BAG SHIRT",
+      "description": "Murtaza, 5, Afghanistan: his plastic bag Messi shirt went viral. In 2016 he walked out holding Messi's hand.",
+      "comment_q": "What would you do to meet your idol?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "A little boy made a Messi shirt out of a plastic bag. And months later, he walked onto the pitch holding Messi's hand.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A PLASTIC BAG SHIRT"
+        },
+        {
+          "text": "His name was Murtaza, he was five and lived in Afghanistan. His brother made the shirt from a blue and white striped bag, and wrote Messi ten on it with a marker.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            },
+            {
+              "id": "hermano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": ""
+              },
+              "x": 0.75,
+              "do": "point",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "pop": "MESSI 10 IN MARKER"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The photo went around the world. First he got a shirt signed by Messi, and then he was invited to meet him.",
+          "ai": "small rural village in Afghanistan, dusty street, mountains in the background, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "meter": 100,
+          "pop": "A SIGNED SHIRT ARRIVED"
+        },
+        {
+          "text": "In December 2016, in Doha, he walked out onto the pitch holding his idol's hand. What would you do to meet your idol? Tell me in the comments.",
+          "ai": "modern football stadium in Doha at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "murtaza",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#9ED3F0",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5D4037",
+                "numcol": "#1565C0",
+                "num": "10"
+              },
+              "x": 0.62,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "scale": 0.7,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "HAND IN HAND WITH MESSI"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "modern football stadium in Doha at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "id": "2026-12-20-k-cristiano-reagan",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "A Cristiano le pusieron Ronaldo por un presidente de EE. UU.",
+  "hook": "¿POR QUÉ RONALDO?",
+  "thumbnail_text": "¿POR QUÉ RONALDO?",
+  "music": "carefree",
+  "comment_q": "¿Sabías esto? ¿Qué otro dato de Cristiano querés?",
+  "description": "El papá de Cristiano eligió «Ronaldo» por Ronald Reagan, su actor favorito, que en 1985 ya era presidente de EE. UU.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#ronaldo",
+    "#reagan",
+    "#portugal",
+    "#alnassr",
+    "#1000goles",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "por que cristiano se llama ronaldo",
+    "cristiano ronaldo reagan",
+    "nombre de cristiano ronaldo",
+    "cristiano 1000 goles",
+    "datos de cristiano",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "A Cristiano le pusieron Ronaldo por un presidente de EE. UU.",
+      "hook": "¿POR QUÉ RONALDO?",
+      "description": "El papá de Cristiano eligió «Ronaldo» por Ronald Reagan, su actor favorito, que en 1985 ya era presidente de EE. UU.",
+      "comment_q": "¿Sabías esto? ¿Qué otro dato de Cristiano querés?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "Cristiano Ronaldo se llama Ronaldo... por un presidente de Estados Unidos.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿POR QUÉ RONALDO?"
+        },
+        {
+          "text": "Su papá, José Dinis, era fanático de un actor de películas de vaqueros: Ronald Reagan.",
+          "ai": "1980s living room with an old television showing an American cowboy movie, cozy, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "papa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.4,
+              "do": "point",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "FAN DE REAGAN"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "1980s living room with an old television showing an American cowboy movie, cozy, warm light",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Cuando Cristiano nació, en mil novecientos ochenta y cinco, Reagan ya era presidente de Estados Unidos. Y el papá eligió el nombre: Ronaldo.",
+          "ai": "small house on the hills of Madeira island in 1985, ocean view, sunny, flowers",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "papa",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5D4037",
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left",
+              "scale": 0.75,
+              "look": {
+                "hair": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "RONALD → RONALDO"
+        },
+        {
+          "text": "El mismo Cristiano lo contó: su papá lo admiraba. Y hoy está a nueve goles de los mil. ¿Sabías esto? Contame qué otro dato de Cristiano querés.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFD200",
+              "kit": {
+                "shorts": "#1C3F94",
+                "numcol": "#1C3F94",
+                "socks": "#FFD200",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "A 9 DE LOS 1000"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge football stadium at night, Portugal national team colors red and green, floodlights, crowd",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

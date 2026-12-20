@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-21-j-messi-91",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi hizo 91 goles en un año y nadie pudo igualarlo",
+  "hook": "91 GOLES EN UN AÑO",
+  "thumbnail_text": "91 GOLES EN UN AÑO",
+  "music": "funky-chunk",
+  "comment_q": "¿Alguien va a superar los 91 de Messi?",
+  "description": "2012: 79 goles con el Barça y 12 con Argentina. Récord Guinness, superó a Gerd Müller. El 91 fue un 22 de diciembre.",
+  "hashtags": [
+    "#messi",
+    "#leomessi",
+    "#barcelona",
+    "#barça",
+    "#91goles",
+    "#records",
+    "#gerdmuller",
+    "#argentina",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi 91 goles",
+    "record de goles en un año",
+    "messi 2012",
+    "messi gerd muller",
+    "messi record guinness",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi hizo 91 goles en un año y nadie pudo igualarlo",
+      "hook": "91 GOLES EN UN AÑO",
+      "description": "2012: 79 goles con el Barça y 12 con Argentina. Récord Guinness, superó a Gerd Müller. El 91 fue un 22 de diciembre.",
+      "comment_q": "¿Alguien va a superar los 91 de Messi?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Messi hizo noventa y un goles en un solo año. Y nadie, nunca, se le acercó.",
+          "ai": "Camp Nou stadium in Barcelona at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "91 GOLES EN UN AÑO"
+        },
+        {
+          "text": "Dos mil doce. Setenta y nueve con el Barça y doce con Argentina, en sesenta y nueve partidos. Un gol cada sesenta y seis minutos.",
+          "ai": "Camp Nou stadium in Barcelona at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "messi-arg",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.75,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "79 + 12"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Camp Nou stadium in Barcelona at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ese año le hizo cinco goles al Leverkusen en un solo partido de Champions. Y rompió el récord de Gerd Müller: ochenta y cinco goles, que duraba desde mil novecientos setenta y dos.",
+          "ai": "Camp Nou stadium in Barcelona at night, floodlights, crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "CHAU GERD MÜLLER"
+        },
+        {
+          "text": "El gol noventa y uno lo hizo un veintidós de diciembre, en Valladolid. ¿Alguien va a superar los noventa y uno de Messi? Comentalo.",
+          "ai": "Spanish football stadium in Valladolid in December 2012, night, floodlights, crowd in purple",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "vll4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#5E2C83",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#5E2C83",
+                "numcol": "#FFFFFF",
+                "num": "4"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "22/12/2012"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Spanish football stadium in Valladolid in December 2012, night, floodlights, crowd in purple",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

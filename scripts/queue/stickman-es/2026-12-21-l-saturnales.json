@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-21-l-saturnales",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías a la Navidad romana? Los esclavos mandaban",
+  "hook": "¿AMO O ESCLAVO?",
+  "thumbnail_text": "¿AMO O ESCLAVO?",
+  "music": "life-of-riley",
+  "comment_q": "¿Qué elegías ser en las Saturnales: amo o esclavo?",
+  "description": "Las Saturnales: una semana de diciembre con banquetes, regalos y los roles al revés. La «Navidad» de los romanos.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "saturnales",
+    "navidad romana",
+    "saturnalia",
+    "roma antigua",
+    "origen de la navidad",
+    "elegi a o b",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías a la Navidad romana? Los esclavos mandaban",
+      "hook": "¿AMO O ESCLAVO?",
+      "description": "Las Saturnales: una semana de diciembre con banquetes, regalos y los roles al revés. La «Navidad» de los romanos.",
+      "comment_q": "¿Qué elegías ser en las Saturnales: amo o esclavo?",
+      "music": "life-of-riley",
+      "segments": [
+        {
+          "text": "¿Sobrevivirías a la Navidad romana? Durante una semana, los esclavos se sentaban en la mesa de sus amos. Elegí: ¿amo o esclavo?",
+          "ai": "ancient Roman banquet hall in December lit by oil lamps and candles, long tables with food, garlands, festive",
+          "scene": "roman",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "amo",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#6A1B9A",
+              "x": 0.3,
+              "do": "shrug",
+              "face": "smug"
+            },
+            {
+              "id": "esclavo",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8D6E4E",
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿AMO O ESCLAVO?"
+        },
+        {
+          "text": "Se llamaban Saturnales, en honor al dios Saturno. Arrancaban el diecisiete de diciembre y duraban una semana: banquetes, juegos de dados y regalos.",
+          "ai": "ancient Roman street at night during Saturnalia festival, people with felt caps celebrating, lamps, dice games",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "pop": "17 DE DICIEMBRE"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "ancient Roman street at night during Saturnalia festival, people with felt caps celebrating, lamps, dice games",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Todos usaban un gorrito de fieltro, el de los esclavos liberados. Y según algunos autores, hasta los amos servían la comida.",
+          "ai": "ancient Roman banquet hall in December lit by oil lamps and candles, long tables with food, garlands, festive",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "amo",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#6A1B9A",
+              "x": 0.3,
+              "do": "hold",
+              "face": "sad"
+            },
+            {
+              "id": "esclavo",
+              "type": "stickman",
+              "outfit": "tunic",
+              "band": "none",
+              "cloth": "#8D6E4E",
+              "x": 0.7,
+              "do": "flex",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡LOS AMOS SERVÍAN!"
+        },
+        {
+          "text": "Y el último día se regalaban velas y muñequitos de barro. Suena conocido, ¿no? ¿Vos qué elegías, amo o esclavo? Comentalo.",
+          "ai": "ancient Roman market stall with small clay figurines, candles and oil lamps as gifts, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "VELAS Y MUÑEQUITOS"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "ancient Roman market stall with small clay figurines, candles and oil lamps as gifts, warm light",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D6E4E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

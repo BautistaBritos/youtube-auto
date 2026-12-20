@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-23-e-vesna",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí",
+  "hook": "10.000 METROS",
+  "thumbnail_text": "10.000 METROS",
+  "music": "investigations",
+  "comment_q": "¿Vos volverías a subirte a un avión?",
+  "description": "Vesna Vulović, 1972: cayó 10.160 metros atrapada en la cola de un avión y sobrevivió. Récord Guinness.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "tags": [
+    "vesna vulovic",
+    "caida sin paracaidas",
+    "record guinness",
+    "sobrevivio a una caida",
+    "sobrevivirias",
+    "historias increibles",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí",
+      "hook": "10.000 METROS",
+      "description": "Vesna Vulović, 1972: cayó 10.160 metros atrapada en la cola de un avión y sobrevivió. Récord Guinness.",
+      "comment_q": "¿Vos volverías a subirte a un avión?",
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Cayó desde diez mil metros sin paracaídas. Y sobrevivió. Es récord Guinness.",
+          "ai": "airplane tail section falling through clouds over snowy forested mountains, dramatic sky",
+          "scene": "ice",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "scared",
+              "face": "shock"
+            }
+          ],
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "pop": "10.000 METROS"
+        },
+        {
+          "text": "Mil novecientos setenta y dos. Vesna Vulović, azafata, ni siquiera tenía que estar en ese vuelo: la confundieron con otra azafata que también se llamaba Vesna.",
+          "ai": "airliner cabin in 1972, flight attendant with cart, seats, small windows, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "pop": "NI SIQUIERA LE TOCABA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "airliner cabin in 1972, flight attendant with cart, seats, small windows, daylight",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Sobre Checoslovaquia, una bomba hace explotar el avión. Ella queda atrapada en la cola, que cae sobre una ladera nevada con árboles.",
+          "ai": "airplane tail section falling through clouds over snowy forested mountains, dramatic sky",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "crouch",
+              "face": "scared"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "ATRAPADA EN LA COLA"
+        },
+        {
+          "text": "Fue la única sobreviviente. Años después, Paul McCartney le entregó el certificado del récord. ¿Vos volverías a subirte a un avión? Comentalo.",
+          "ai": "snowy forested mountain slope with broken airplane tail among trees, rescuers arriving, winter day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal"
+            }
+          ],
+          "pop": "LA ÚNICA SOBREVIVIENTE"
+        },
+        {
+          "text": "¿Vos sobrevivías? Dale like, suscribite y comentá qué época querés sobrevivir en el próximo video.",
+          "ai": "snowy forested mountain slope with broken airplane tail among trees, rescuers arriving, winter day",
+          "scene": "ice",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#1565C0",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
