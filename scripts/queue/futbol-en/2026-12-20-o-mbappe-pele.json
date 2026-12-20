@@ -1,0 +1,291 @@
+{
+  "id": "2026-12-20-o-mbappe-pele",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Mbappé Was 19 When He Knocked Out Messi Like Pelé",
+  "hook": "AGE 19",
+  "thumbnail_text": "AGE 19",
+  "music": "funky-chunk",
+  "comment_q": "Will Mbappé end up better than Messi?",
+  "description": "2018 World Cup: France 4-3 Argentina, 2 Mbappé goals in 4 minutes. The first teenager with a World Cup brace since Pelé in 1958.",
+  "hashtags": [
+    "#mbappe",
+    "#messi",
+    "#pele",
+    "#france",
+    "#argentina",
+    "#worldcup2018",
+    "#realmadrid",
+    "#psg",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe messi 2018",
+    "france 4 3 argentina",
+    "mbappe pele record",
+    "mbappe age 19",
+    "mbappe better than messi",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Mbappé Was 19 When He Knocked Out Messi Like Pelé",
+      "hook": "AGE 19",
+      "description": "2018 World Cup: France 4-3 Argentina, 2 Mbappé goals in 4 minutes. The first teenager with a World Cup brace since Pelé in 1958.",
+      "comment_q": "Will Mbappé end up better than Messi?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Mbappé was nineteen when he knocked out Messi... and matched something only Pelé had done.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "AGE 19"
+        },
+        {
+          "text": "2018 World Cup, round of sixteen, France versus Argentina. Mbappé sprinted from deep and won a penalty.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "flee",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "chase",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "FRANCE vs ARGENTINA"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Then he scored twice in four minutes. France won four to three and Messi went home.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "2 GOALS IN 4 MINUTES"
+        },
+        {
+          "text": "He was the first teenager to score twice in a World Cup game since Pelé in 1958. Will Mbappé end up better than Messi? Tell me.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1E4FC2",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "LIKE PELÉ IN 1958"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

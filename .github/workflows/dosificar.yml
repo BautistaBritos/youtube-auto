@@ -24,6 +24,8 @@ jobs:
             n=0
             for f in $(ls "$d"*.json | sort); do
               [ $n -ge 2 ] && break
+              # los guiones con fecha (Navidad, aniversarios) esperan a su día
+              fd=$(basename "$f" | cut -c1-10); [[ "$fd" > "$(TZ=America/Argentina/Buenos_Aires date -d tomorrow +%F)" ]] && continue
               git mv "$f" "scripts/queue/$ch/$(basename "$f")"; echo "→ $ch: $(basename "$f")"; n=$((n+1))
             done
           done

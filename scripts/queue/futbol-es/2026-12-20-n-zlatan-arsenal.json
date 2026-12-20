@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-20-n-zlatan-arsenal",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El Arsenal le pidió una prueba a Zlatan y él dijo que no",
+  "hook": "ZLATAN NO HACE PRUEBAS",
+  "thumbnail_text": "ZLATAN NO HACE PRUEBAS",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Zlatan hizo bien o se equivocó?",
+  "description": "De adolescente en el Malmö, Wenger lo invitó a probarse en el Arsenal. Zlatan: «Zlatan no hace audiciones».",
+  "hashtags": [
+    "#zlatan",
+    "#ibrahimovic",
+    "#arsenal",
+    "#wenger",
+    "#ajax",
+    "#milan",
+    "#futbol",
+    "#leyenda",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "zlatan arsenal prueba",
+    "zlatan no hace pruebas",
+    "zlatan wenger",
+    "anecdotas de zlatan",
+    "ibrahimovic arsenal",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El Arsenal le pidió una prueba a Zlatan y él dijo que no",
+      "hook": "ZLATAN NO HACE PRUEBAS",
+      "description": "De adolescente en el Malmö, Wenger lo invitó a probarse en el Arsenal. Zlatan: «Zlatan no hace audiciones».",
+      "comment_q": "¿Zlatan hizo bien o se equivocó?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "El Arsenal le pidió una prueba a Zlatan. Y él dijo que no.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#7EC8F0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#7EC8F0",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ZLATAN NO HACE PRUEBAS"
+        },
+        {
+          "text": "Era un adolescente en el Malmö de Suecia. Arsène Wenger lo quería ver y lo invitó a probarse en Londres.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "wenger",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5A5A5A",
+              "x": 0.35,
+              "do": "point",
+              "face": "happy",
+              "look": {
+                "hair": "#BDBDBD"
+              }
+            },
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#7EC8F0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#7EC8F0",
+                "num": "9"
+              },
+              "x": 0.7,
+              "do": "think",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "LA INVITACIÓN"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#7EC8F0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#7EC8F0",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "La respuesta de Zlatan fue, más o menos: Zlatan no hace audiciones. Wenger contó que pensó que estaba loco.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#7EC8F0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#7EC8F0",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "wenger",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#5A5A5A",
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "shock",
+              "look": {
+                "hair": "#BDBDBD"
+              },
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¿«AUDICIONES»?"
+        },
+        {
+          "text": "Terminó en el Ajax y después en la Juve, el Inter, el Barça y el Milan. ¿Zlatan hizo bien o se equivocó? Comentalo.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "pattern": "center",
+                "stripe": "#D2122E",
+                "shorts": "#FFFFFF",
+                "numcol": "#141414",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "¿HIZO BIEN?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Arsenal style stadium in London, red seats, cloudy day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zlatan",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#7EC8F0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#7EC8F0",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

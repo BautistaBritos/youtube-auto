@@ -1,0 +1,290 @@
+{
+  "id": "2026-12-20-o-mbappe-pele",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé",
+  "hook": "19 AÑOS",
+  "thumbnail_text": "19 AÑOS",
+  "music": "funky-chunk",
+  "comment_q": "¿Mbappé va a terminar mejor que Messi?",
+  "description": "Mundial 2018: Francia 4-3 Argentina, 2 goles de Mbappé en 4 minutos. El primer adolescente con doblete en un Mundial desde Pelé en 1958.",
+  "hashtags": [
+    "#mbappe",
+    "#messi",
+    "#pele",
+    "#francia",
+    "#argentina",
+    "#mundial2018",
+    "#realmadrid",
+    "#psg",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "mbappe messi 2018",
+    "francia 4 3 argentina",
+    "mbappe pele record",
+    "mbappe 19 años",
+    "mbappe mejor que messi",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé",
+      "hook": "19 AÑOS",
+      "description": "Mundial 2018: Francia 4-3 Argentina, 2 goles de Mbappé en 4 minutos. El primer adolescente con doblete en un Mundial desde Pelé en 1958.",
+      "comment_q": "¿Mbappé va a terminar mejor que Messi?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Mbappé tenía diecinueve años cuando eliminó a Messi... e igualó algo que solo había hecho Pelé.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "19 AÑOS"
+        },
+        {
+          "text": "Mundial dos mil dieciocho, octavos de final, Francia contra Argentina. Mbappé arrancó desde atrás y provocó un penal.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "flee",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "chase",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "FRANCIA vs ARGENTINA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Después hizo dos goles en cuatro minutos. Francia ganó cuatro a tres y Messi se fue a casa.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#75AADB",
+              "kit": {
+                "stripe": "#FFFFFF",
+                "shorts": "#141414",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "2 GOLES EN 4 MINUTOS"
+        },
+        {
+          "text": "Fue el primer adolescente en hacer dos goles en un partido de Mundial desde Pelé en mil novecientos cincuenta y ocho. ¿Mbappé va a terminar mejor que Messi? Comentalo.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1E4FC2",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "COMO PELÉ EN 1958"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "modern World Cup stadium in Russia, sunny afternoon, crowd in blue and light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-21-k-ronaldo-98",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Ronaldo convulsionó horas antes de la final del 98... y jugó",
+  "hook": "UNA CONVULSIÓN",
+  "thumbnail_text": "UNA CONVULSIÓN",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Lo tendrían que haber hecho jugar?",
+  "description": "Final de Francia 98: Ronaldo tuvo una convulsión en el hotel, la primera planilla tenía a Edmundo... y jugó. Francia ganó 3-0.",
+  "hashtags": [
+    "#ronaldo",
+    "#ronaldonazario",
+    "#r9",
+    "#brasil",
+    "#francia98",
+    "#mundial",
+    "#misterio",
+    "#zidane",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "ronaldo final 98",
+    "ronaldo convulsion",
+    "misterio ronaldo 1998",
+    "brasil francia 1998",
+    "ronaldo nazario historia",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ronaldo convulsionó horas antes de la final del 98... y jugó",
+      "hook": "UNA CONVULSIÓN",
+      "description": "Final de Francia 98: Ronaldo tuvo una convulsión en el hotel, la primera planilla tenía a Edmundo... y jugó. Francia ganó 3-0.",
+      "comment_q": "¿Lo tendrían que haber hecho jugar?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Horas antes de la final del Mundial noventa y ocho, Ronaldo tuvo una convulsión. Y jugó igual.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "lie",
+              "face": "shock",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "UNA CONVULSIÓN"
+        },
+        {
+          "text": "Pasó en el hotel de Brasil, después del almuerzo. Sus compañeros se asustaron y los médicos lo dejaron afuera.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "lie",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            },
+            {
+              "id": "companero",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "LO DEJARON AFUERA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "La primera planilla que llegó a la FIFA tenía a Edmundo. Minutos después llegó otra... con Ronaldo titular.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "CAMBIARON LA PLANILLA"
+        },
+        {
+          "text": "Jugó perdido, Francia ganó tres a cero, y nunca se supo bien qué pasó. ¿Lo tendrían que haber hecho jugar? Comentalo.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            },
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "UN MISTERIO"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

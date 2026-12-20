@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-25-a-boxing-day-66",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "66 Goals in One Day: The Craziest Boxing Day Ever",
+  "hook": "66 GOALS IN ONE DAY",
+  "thumbnail_text": "66 GOALS IN ONE DAY",
+  "music": "carefree",
+  "comment_q": "What's the biggest thrashing you've ever seen?",
+  "description": "26/12/1963: 10 English top-flight games and 66 goals, a one-day record. Fulham 10-1 Ipswich. This year 7 Boxing Day games are back.",
+  "hashtags": [
+    "#boxingday",
+    "#premierleague",
+    "#christmas",
+    "#fulham",
+    "#ipswich",
+    "#englishfootball",
+    "#goals",
+    "#records",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "boxing day 1963",
+    "66 goals in one day",
+    "fulham 10 1 ipswich",
+    "boxing day premier league",
+    "football at christmas",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "66 Goals in One Day: The Craziest Boxing Day Ever",
+      "hook": "66 GOALS IN ONE DAY",
+      "description": "26/12/1963: 10 English top-flight games and 66 goals, a one-day record. Fulham 10-1 Ipswich. This year 7 Boxing Day games are back.",
+      "comment_q": "What's the biggest thrashing you've ever seen?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "On December twenty-sixth, 1963, there were sixty-six goals... in a single day.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "66 GOALS IN ONE DAY"
+        },
+        {
+          "text": "It was Boxing Day, and the English First Division played ten games. The all-time record for goals in one day.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "happy"
+            },
+            {
+              "id": "ips4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1C4BA0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1C4BA0",
+                "num": "4"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "10 GAMES"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Fulham beat Ipswich ten to one. And Ipswich, with almost the same players, had been English champions two years earlier.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy"
+            },
+            {
+              "id": "ips1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1C4BA0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1C4BA0",
+                "num": "1"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "FULHAM 10 - 1 IPSWICH"
+        },
+        {
+          "text": "And this year the Premier League has seven Boxing Day games again. What's the biggest thrashing you've ever seen? Tell me.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "7 GAMES THIS YEAR"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

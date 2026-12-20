@@ -1,0 +1,253 @@
+{
+  "id": "2026-12-21-l-maradona-barro",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Maradona Played in a Mud Field to Save a Sick Child",
+  "hook": "IN THE MUD",
+  "thumbnail_text": "IN THE MUD",
+  "music": "bossa-antigua",
+  "comment_q": "Which star today would do this?",
+  "description": "1985, Acerra: Maradona played a charity game on a mud pitch to pay for a boy's operation, even though Napoli opposed it.",
+  "hashtags": [
+    "#maradona",
+    "#diego",
+    "#napoli",
+    "#legend",
+    "#truestory",
+    "#emotional",
+    "#argentina",
+    "#idol",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona mud match",
+    "maradona charity game",
+    "maradona saved a child",
+    "maradona story",
+    "maradona napoli 1985",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona Played in a Mud Field to Save a Sick Child",
+      "hook": "IN THE MUD",
+      "description": "1985, Acerra: Maradona played a charity game on a mud pitch to pay for a boy's operation, even though Napoli opposed it.",
+      "comment_q": "Which star today would do this?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "Maradona played on a mud field, against his club's wishes, to save a little boy.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "IN THE MUD"
+        },
+        {
+          "text": "1985. A Napoli teammate told him a little boy in Acerra needed an operation his family couldn't afford.",
+          "ai": "Naples stadium in the 1980s, sunny, crowd in light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "sad",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "puzone",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "A SICK CHILD"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Naples stadium in the 1980s, sunny, crowd in light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Napoli said no: the insurance didn't cover a game like that. Diego went anyway, to a pitch that was pure mud.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "walk",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "THE CLUB SAID NO"
+        },
+        {
+          "text": "He played, did tricks in the mud and the money for the operation was raised. Which star today would do this? Tell me.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "meter": 100,
+          "pop": "THE MONEY WAS RAISED"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

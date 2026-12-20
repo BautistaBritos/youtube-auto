@@ -1,0 +1,277 @@
+{
+  "id": "2026-12-20-m-haaland-9",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Haaland metió 9 goles en un solo partido de un Mundial",
+  "hook": "9 GOLES",
+  "thumbnail_text": "9 GOLES",
+  "music": "funky-chunk",
+  "comment_q": "¿Haaland o Mbappé?",
+  "description": "Mundial Sub-20 2019: Noruega 12-0 Honduras, con 9 goles de Haaland. Y aun así quedaron afuera en la fase de grupos.",
+  "hashtags": [
+    "#haaland",
+    "#erlinghaaland",
+    "#noruega",
+    "#mundial",
+    "#sub20",
+    "#manchestercity",
+    "#goles",
+    "#records",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "haaland 9 goles",
+    "haaland honduras",
+    "noruega 12 0 honduras",
+    "record de goles mundial sub 20",
+    "haaland o mbappe",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Haaland metió 9 goles en un solo partido de un Mundial",
+      "hook": "9 GOLES",
+      "description": "Mundial Sub-20 2019: Noruega 12-0 Honduras, con 9 goles de Haaland. Y aun así quedaron afuera en la fase de grupos.",
+      "comment_q": "¿Haaland o Mbappé?",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Haaland metió nueve goles en un solo partido de un Mundial.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "flex",
+              "face": "smug",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "9 GOLES"
+        },
+        {
+          "text": "Fue en el Mundial sub veinte de dos mil diecinueve, en Polonia: Noruega contra Honduras. Cuatro en el primer tiempo, cinco en el segundo.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            },
+            {
+              "id": "hon1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": "1"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "4 + 5"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Noruega ganó doce a cero, la goleada más grande de la historia del torneo. Récord individual: nueve goles.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "12 - 0"
+        },
+        {
+          "text": "¿Y lo más loco? Noruega quedó eliminada en la fase de grupos igual. ¿Haaland o Mbappé? Comentalo.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "shrug",
+              "face": "shock",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            },
+            {
+              "id": "mbappe",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "point",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "Y QUEDARON AFUERA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "small modern football stadium in Poland, sunny day, few spectators, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "haaland",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D8202A",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1B2A5C",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#F2D16B",
+                "hairstyle": "bun"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

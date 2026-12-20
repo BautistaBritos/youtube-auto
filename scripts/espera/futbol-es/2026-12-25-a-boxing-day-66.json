@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-25-a-boxing-day-66",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Navidad de 1963: 66 goles en un día y un 10-1 histórico",
+  "hook": "66 GOLES EN UN DÍA",
+  "thumbnail_text": "66 GOLES EN UN DÍA",
+  "music": "carefree",
+  "comment_q": "¿Cuál fue la goleada más grande que viste?",
+  "description": "26/12/1963: 10 partidos de primera inglesa y 66 goles, récord en un día. Fulham 10-1 Ipswich. Este año vuelven los 7 partidos de Boxing Day.",
+  "hashtags": [
+    "#boxingday",
+    "#premierleague",
+    "#navidad",
+    "#fulham",
+    "#ipswich",
+    "#futbolingles",
+    "#goles",
+    "#records",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "boxing day 1963",
+    "66 goles en un dia",
+    "fulham 10 1 ipswich",
+    "boxing day premier league",
+    "futbol en navidad",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Navidad de 1963: 66 goles en un día y un 10-1 histórico",
+      "hook": "66 GOLES EN UN DÍA",
+      "description": "26/12/1963: 10 partidos de primera inglesa y 66 goles, récord en un día. Fulham 10-1 Ipswich. Este año vuelven los 7 partidos de Boxing Day.",
+      "comment_q": "¿Cuál fue la goleada más grande que viste?",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "El veintiséis de diciembre de mil novecientos sesenta y tres hubo sesenta y seis goles... en un solo día.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "66 GOLES EN UN DÍA"
+        },
+        {
+          "text": "Era Boxing Day, el día después de Navidad, y en la primera división inglesa se jugaron diez partidos. Récord absoluto de goles en un día.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "happy"
+            },
+            {
+              "id": "ips4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1C4BA0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1C4BA0",
+                "num": "4"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "10 PARTIDOS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Fulham le ganó diez a uno al Ipswich. Y el Ipswich, casi con los mismos jugadores, había sido campeón de Inglaterra dos años antes.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "jump",
+              "face": "happy"
+            },
+            {
+              "id": "ips1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1C4BA0",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1C4BA0",
+                "num": "1"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "FULHAM 10 - 1 IPSWICH"
+        },
+        {
+          "text": "Y este año la Premier vuelve a tener siete partidos en Boxing Day. ¿Cuál fue la goleada más grande que viste? Comentalo.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "point",
+              "face": "smug"
+            }
+          ],
+          "pop": "7 PARTIDOS ESTE AÑO"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ful9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

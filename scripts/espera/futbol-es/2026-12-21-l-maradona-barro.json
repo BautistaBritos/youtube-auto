@@ -1,0 +1,252 @@
+{
+  "id": "2026-12-21-l-maradona-barro",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Maradona jugó en el barro, contra su club, para salvar a un nene",
+  "hook": "EN EL BARRO",
+  "thumbnail_text": "EN EL BARRO",
+  "music": "bossa-antigua",
+  "comment_q": "¿Qué ídolo de hoy haría esto?",
+  "description": "1985, Acerra: Maradona jugó un partido benéfico en una cancha embarrada para pagar la operación de un nene, aunque el Napoli se oponía.",
+  "hashtags": [
+    "#maradona",
+    "#diego",
+    "#napoli",
+    "#d10s",
+    "#historiareal",
+    "#emocionante",
+    "#argentina",
+    "#idolo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona barro acerra",
+    "maradona partido benefico",
+    "maradona salvo a un nene",
+    "historia de maradona",
+    "maradona napoli 1985",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona jugó en el barro, contra su club, para salvar a un nene",
+      "hook": "EN EL BARRO",
+      "description": "1985, Acerra: Maradona jugó un partido benéfico en una cancha embarrada para pagar la operación de un nene, aunque el Napoli se oponía.",
+      "comment_q": "¿Qué ídolo de hoy haría esto?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "Maradona jugó en un potrero embarrado, contra la voluntad de su club, para salvar a un nene.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "EN EL BARRO"
+        },
+        {
+          "text": "Mil novecientos ochenta y cinco. Un compañero del Napoli le contó que un nene de Acerra necesitaba una operación que la familia no podía pagar.",
+          "ai": "Naples stadium in the 1980s, sunny, crowd in light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "sad",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            },
+            {
+              "id": "puzone",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "UN NENE ENFERMO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Naples stadium in the 1980s, sunny, crowd in light blue, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "El Napoli se oponía: el seguro no cubría un partido así. Diego fue igual, a una cancha que era puro barro.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "walk",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "EL CLUB DIJO QUE NO"
+        },
+        {
+          "text": "Jugó, hizo jueguitos en el barro y se juntó la plata para la operación. ¿Qué ídolo de hoy haría esto? Comentalo.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "meter": 100,
+          "pop": "SE JUNTÓ LA PLATA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "muddy rural football field in southern Italy in 1985, puddles, small crowd behind a fence, grey sky",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "diego",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#12A0D7",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

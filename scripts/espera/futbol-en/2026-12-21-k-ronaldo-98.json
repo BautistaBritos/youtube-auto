@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-21-k-ronaldo-98",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Ronaldo Had a Seizure Hours Before the World Cup Final",
+  "hook": "A SEIZURE",
+  "thumbnail_text": "A SEIZURE",
+  "music": "sneaky-snitch",
+  "comment_q": "Should he have played?",
+  "description": "France 98 final: Ronaldo had a seizure at the hotel, the first team sheet had Edmundo... and he played. France won 3-0.",
+  "hashtags": [
+    "#ronaldo",
+    "#ronaldonazario",
+    "#r9",
+    "#brazil",
+    "#france98",
+    "#worldcup",
+    "#mystery",
+    "#zidane",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "ronaldo 1998 final",
+    "ronaldo seizure",
+    "ronaldo 1998 mystery",
+    "brazil france 1998",
+    "ronaldo nazario story",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ronaldo Had a Seizure Hours Before the World Cup Final",
+      "hook": "A SEIZURE",
+      "description": "France 98 final: Ronaldo had a seizure at the hotel, the first team sheet had Edmundo... and he played. France won 3-0.",
+      "comment_q": "Should he have played?",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Hours before the 1998 World Cup final, Ronaldo had a seizure. And he played anyway.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "lie",
+              "face": "shock",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A SEIZURE"
+        },
+        {
+          "text": "It happened in Brazil's hotel, after lunch. His teammates panicked and the doctors left him out.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "lie",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            },
+            {
+              "id": "companero",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": ""
+              },
+              "x": 0.7,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "LEFT OUT"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The first team sheet handed to FIFA had Edmundo. Minutes later another one arrived... with Ronaldo starting.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "stand",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "THE TEAM SHEET CHANGED"
+        },
+        {
+          "text": "He looked lost, France won three to nil, and nobody ever fully explained what happened. Should he have played? Tell me.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            },
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "A MYSTERY"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "huge stadium near Paris at night in 1998, World Cup final, floodlights, crowd in yellow and blue",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

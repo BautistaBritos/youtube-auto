@@ -1,0 +1,254 @@
+{
+  "id": "2026-12-24-a-cristiano-balon",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Cristiano subastó su Balón de Oro para ayudar a chicos enfermos",
+  "hook": "VENDIÓ SU BALÓN DE ORO",
+  "thumbnail_text": "VENDIÓ SU BALÓN DE ORO",
+  "music": "bossa-antigua",
+  "comment_q": "¿Vos venderías tu Balón de Oro?",
+  "description": "2017: una copia oficial de su Balón de Oro 2013 se subastó en Londres por unos 600.000 € para Make-A-Wish. El original sigue en Madeira.",
+  "hashtags": [
+    "#cristiano",
+    "#cristianoronaldo",
+    "#cr7",
+    "#balondeoro",
+    "#navidad",
+    "#makeawish",
+    "#solidario",
+    "#1000goles",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano vendio su balon de oro",
+    "cristiano make a wish",
+    "balon de oro subasta",
+    "cristiano solidario",
+    "cristiano navidad",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Cristiano subastó su Balón de Oro para ayudar a chicos enfermos",
+      "hook": "VENDIÓ SU BALÓN DE ORO",
+      "description": "2017: una copia oficial de su Balón de Oro 2013 se subastó en Londres por unos 600.000 € para Make-A-Wish. El original sigue en Madeira.",
+      "comment_q": "¿Vos venderías tu Balón de Oro?",
+      "music": "bossa-antigua",
+      "segments": [
+        {
+          "text": "Cristiano vendió un Balón de Oro. Y no se quedó con un solo euro.",
+          "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "VENDIÓ SU BALÓN DE ORO"
+        },
+        {
+          "text": "En dos mil diecisiete pidió una copia oficial de su Balón de Oro de dos mil trece, para subastarla en una gala benéfica en Londres.",
+          "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            },
+            {
+              "id": "subastador",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#1B1B1B",
+              "x": 0.72,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "UNA SUBASTA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Un millonario lo compró por unos seiscientos mil euros. Y todo fue para Make-A-Wish, que cumple deseos de chicos con enfermedades graves.",
+          "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "600.000 €"
+        },
+        {
+          "text": "El original sigue en su museo de Madeira. ¿Vos venderías tu Balón de Oro? Comentalo.",
+          "ai": "football museum with golden trophies in glass cases, warm spotlights",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#C8102E",
+              "kit": {
+                "shorts": "#1E6B3A",
+                "numcol": "#FFD400",
+                "socks": "#C8102E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "¿VOS LO VENDERÍAS?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "football museum with golden trophies in glass cases, warm spotlights",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cr7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
