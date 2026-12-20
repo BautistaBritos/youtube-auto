@@ -331,9 +331,10 @@ def camera(seg, u, tl, D, focus, zmax=None):
         z = 1.0 + 0.08 * u
     if kind not in ("wide",):  # golpe de zoom al entrar a cada bloque
         z *= 1 + 0.09 * (1 - ease_out(clamp(tl / 0.3)))
-    if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'corte' a mitad del bloque: reencuadre más cerca
-        m = D * 0.52
-        z *= 1 + 0.13 * ease_out(clamp((tl - m) / 0.12))
+    if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'cortes' cada ~2,4 s: reencuadre seco (nunca plano quieto)
+        c, tc = cut_index(tl, D)
+        prev, cur = CUT_ZOOM[(c - 1) % len(CUT_ZOOM)] if c else 1.0, CUT_ZOOM[c % len(CUT_ZOOM)]
+        z *= lerp(prev, cur, ease_out(clamp(tc / 0.12)))
     if zmax:
         z = min(z, zmax)
     k = clamp((z - 1) * 2.2)
@@ -344,6 +345,20 @@ def camera(seg, u, tl, D, focus, zmax=None):
     half_h = H / 2 / z
     cy = clamp(cy, half_h - 100, H - half_h + 100)
     return z, cx, cy
+
+
+CUT_EVERY = 2.4
+CUT_ZOOM = (1.0, 1.14, 1.05, 1.2)
+
+
+def cut_index(tl, D):
+    """Número de 'corte' de cámara dentro de un bloque largo y tiempo desde ese corte."""
+    if D <= 2.6:
+        return 0, tl
+    n = max(2, round(D / CUT_EVERY))
+    L = D / n
+    c = min(n - 1, int(tl / L))
+    return c, tl - c * L
 
 
 def apply_cam(ctx, cam, depth, shake):
@@ -475,8 +490,10 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         t0, D = starts[i], durs[i]
         if i > 0:  # transición: soplido suave, casi imperceptible
             mix.add(rnd.choice(["whoosh1", "whoosh2"]), t0 - 0.15, 0.12)
-        if seg.get("pop") or (i == 0 and hook_title):
-            mix.add("pop", t0 + 0.05, 0.25)
+        if seg.get("pop") or (i == 0 and hook_title):  # el texto entra volando y choca contra la pantalla
+            first = i == 0
+            mix.add("whoosh2" if first else "whoosh1", t0, 0.3 if first else 0.16)
+            mix.add("hit_heavy" if first else "hit", t0 + POP_SLAM[0 if first else 1], 0.5 if first else 0.3)
         if seg.get("cta"):  # botón, clic, like y compartir: sonidos suaves
             tc = min(D * 0.45, 1.6)
             mix.add("pop", t0 + 0.05, 0.3)
@@ -585,11 +602,15 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     focus = (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
             zmax = None
             xs = [tr.x_at(tl) for tr in tracks[i]]
+            cut = cut_index(tl, D)[0] if seg.get("cam", "punch") not in ("pan_left", "pan_right", "wide") else 0
             if not fid and focus and len(xs) > 1 and max(xs) - min(xs) > W * 0.3:
-                # varios personajes separados: encuadrar a todos, no sólo a Palito
-                span = max(xs) - min(xs)
-                focus = ((max(xs) + min(xs)) / 2, focus[1])
-                zmax = max(1.0, W / (span + 420))
+                if cut % 2:  # plano / contraplano: en los cortes impares, primer plano de uno de ellos
+                    tr = tracks[i][(cut // 2) % len(tracks[i])]
+                    focus = (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
+                else:  # varios personajes separados: encuadrar a todos, no sólo a Palito
+                    span = max(xs) - min(xs)
+                    focus = ((max(xs) + min(xs)) / 2, focus[1])
+                    zmax = max(1.0, W / (span + 420))
             cam = camera(seg, u, tl, D, focus, zmax)
             fxs = [f if isinstance(f, str) else f.get("k") for f in seg.get("fx", [])]
             amp = 0.0
@@ -601,6 +622,9 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     amp = max(amp, 22 * clamp((uu - 0.12) / 0.1) * (1 - clamp((uu - 0.7) / 0.2)))
                 if tr.type in ("trex", "mammoth") and tr.do in MOVES and 0 < tr.progress(tl) < 1:
                     amp = max(amp, 6)
+            pop = seg.get("pop") or (hook_title if i == 0 else None)
+            if pop:
+                amp = max(amp, pop_impact(tl, i == 0))
             shake = (math.sin(t * 71) * amp, math.cos(t * 53) * amp)
             # cielo, capas con paralaje
             if i != last_i:  # nuevo bloque: guardo el cuadro anterior para fundir suave (sin corte seco)
@@ -727,20 +751,26 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             hud(pen, clocks[i], mval, mprev if mprev is not None else mval, u, t, labels)
             ctx.identity_matrix()
             # texto pop (gancho al inicio)
-            pop = seg.get("pop") or (hook_title if i == 0 else None)
             if pop:
                 hold = min(D, 2.6 if i else 3.2)
                 if tl < hold:
-                    k = ease_back(clamp(tl / 0.28))
-                    a = 1 - clamp((tl - hold + 0.25) / 0.25)
-                    spr = text_sprite(_wrap(pop.upper()), 104 if len(pop) < 18 else 92,
+                    first = i == 0
+                    k, a = pop_scale(tl, hold, first)
+                    big = 175 if first else 125
+                    spr = text_sprite(_wrap(pop.upper(), 12), big if len(pop) < 14 else int(big * 0.82),
                                       seg.get("pop_color", "#FFD400"), "#141414", 12)
-                    sw = spr.get_width()
-                    fit = min(1.0, (W - 90) / sw)
+                    sw, sh_ = spr.get_width(), spr.get_height()
+                    fit = min(1.0, (W - 110) / sw, (360 if first else 250) / sh_)
+                    py = 330 if first else 410
+                    if not land:  # que no tape el reloj / la barra de arriba
+                        top = 260 if (meters[i][1] is not None or clocks[i]) else 150
+                        py = max(py, top + sh_ * fit * 0.43)
                     if land:
                         fit = min(0.85, OW * 0.7 / sw)
-                    draw_sprite(ctx, spr, OW / 2, OH * 0.29 if land else 520, k * fit,
-                                math.sin(t * 3) * 0.03 - 0.03, a)
+                    plate = seg.get("pop_bg", "#E53935" if first else "#1E1E28")
+                    plate = tuple(int(plate.lstrip("#")[j:j + 2], 16) / 255 for j in (0, 2, 4)) if plate else None
+                    draw_pop(ctx, spr, OW / 2 + shake[0] * 0.4, (OH * 0.29 if land else py) + shake[1] * 0.4,
+                             k * fit, (-0.05 if first else 0.035) + math.sin(t * 3) * 0.012, a, plate)
             if seg.get("cta"):
                 if land:
                     ctx.translate(OW * 0.74 - W / 2 * 0.75, -150)
@@ -759,8 +789,10 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             if i > 0 and tl < FADE:
                 ctx.set_source_surface(snap, 0, 0)
                 ctx.paint_with_alpha(1 - ease(tl / FADE))
-            if "flash" in fxs and tl < 0.15:
-                ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - tl / 0.15))
+            # el destello del gancho va en el choque del título: el primer cuadro queda a todo color
+            f0 = POP_SLAM[0] if (i == 0 and pop) else 0.0
+            if "flash" in fxs and f0 <= tl < f0 + 0.15:
+                ctx.set_source_rgba(1, 1, 1, 0.8 * (1 - (tl - f0) / 0.15))
                 ctx.paint()
             surf.flush()
             if fi == clean_at:
@@ -843,3 +875,68 @@ def _projectile(pen, tr, tl, t):
     c.rotate((math.pi / 2) * tr.facing + (k - 0.5) * 0.8 * tr.facing)
     draw_prop(pen, tr.s.get("prop", "spear"), (0, 60), (0, 100), t)
     c.restore()
+
+
+# ============================================================================ textos "pop" (gancho)
+POP_SLAM = (0.2, 0.15)  # duración de la entrada (gancho, resto)
+
+
+def pop_scale(tl, hold, first):
+    """Escala/alfa del texto pop: entra desde enorme y 'golpea' la pantalla (con rebote), sale con un pop."""
+    slam = POP_SLAM[0] if first else POP_SLAM[1]
+    if tl < slam:
+        v = tl / slam
+        k = lerp(2.6 if first else 1.9, 1.0, v * v)  # acelera hacia la pantalla
+    else:
+        s = tl - slam
+        k = 1 - 0.14 * math.exp(-s * 11) * math.cos(s * 32)  # rebote elástico al chocar
+        k *= 1 + 0.025 * math.sin(tl * 5.5)  # late suave mientras está
+    a = 1.0 if first else clamp(tl / 0.06)  # el gancho ya se ve en el primer cuadro (el del feed)
+    out = clamp((tl - hold + 0.16) / 0.16)
+    if out > 0:
+        k *= 1 + 0.3 * out
+        a *= 1 - out
+    return k, a
+
+
+def pop_impact(tl, first):
+    """Sacudida de cámara justo cuando el texto choca (0 si ya pasó)."""
+    slam = POP_SLAM[0] if first else POP_SLAM[1]
+    s = tl - slam
+    if s < 0 or s > 0.4:
+        return 0.0
+    return (30 if first else 13) * (1 - s / 0.4) ** 2
+
+
+def draw_pop(ctx, spr, cx, cy, scale, rot, alpha, plate):
+    """Texto pop sobre una 'etiqueta' de color con contorno (se lee sobre cualquier fondo)."""
+    if scale <= 0.01 or alpha <= 0.005:
+        return
+    w, h = spr.get_width(), spr.get_height()
+    ctx.save()
+    ctx.translate(cx, cy)
+    ctx.rotate(rot)
+    ctx.scale(scale, scale)
+    if plate:
+        pw, ph, r = w * 0.96 + 20, h * 0.86, 26
+        for dx, dy, col, lw in ((10, 12, (0, 0, 0, 0.35 * alpha), 0), (0, 0, None, 9)):
+            ctx.new_path()
+            x0, y0 = -pw / 2 + dx, -ph / 2 + dy
+            ctx.arc(x0 + pw - r, y0 + r, r, -math.pi / 2, 0)
+            ctx.arc(x0 + pw - r, y0 + ph - r, r, 0, math.pi / 2)
+            ctx.arc(x0 + r, y0 + ph - r, r, math.pi / 2, math.pi)
+            ctx.arc(x0 + r, y0 + r, r, math.pi, 1.5 * math.pi)
+            ctx.close_path()
+            if col:
+                ctx.set_source_rgba(*col)
+                ctx.fill()
+            else:
+                pr, pg, pb = plate
+                ctx.set_source_rgba(pr, pg, pb, alpha)
+                ctx.fill_preserve()
+                ctx.set_source_rgba(0.08, 0.08, 0.1, alpha)
+                ctx.set_line_width(lw)
+                ctx.stroke()
+    ctx.set_source_surface(spr, -w / 2, -h / 2 + 4)
+    ctx.paint_with_alpha(alpha)
+    ctx.restore()
