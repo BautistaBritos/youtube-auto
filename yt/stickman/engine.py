@@ -4,6 +4,7 @@ Cada bloque del guion (segment) describe: texto narrado, escena, actores con acc
 reloj/medidor de supervivencia y un texto 'pop'. La duración de cada bloque la marca la voz.
 """
 import math
+import os
 import random
 import subprocess
 from pathlib import Path
@@ -42,6 +43,10 @@ CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
 DEFAULT_SCALE = {"dog": 0.5, "stickman": 1.0, "trex": 0.85, "longneck": 0.68, "mammoth": 0.72, "sabercat": 0.85, "lion": 0.85, "ptero": 0.8}
 HEIGHT = {"dog": 330, "stickman": 330, "trex": 560, "longneck": 790, "mammoth": 450, "sabercat": 320, "lion": 340, "ptero": 120}
 FADE = 0.16  # fundido entre bloques (corto: más ritmo)
+# Estilo "limpio" (por defecto): líneas vectoriales sin temblor, luz de cine que sigue al personaje,
+# planos cerrados y cámara que se desliza. STICK_STYLE=classic vuelve al look dibujado a mano.
+CLEAN = os.environ.get("STICK_STYLE", "classic") == "clean"  # se activa cuando el usuario apruebe el antes/después
+AMP = 0.0 if CLEAN else 1.6
 SKY_TOP = [150]  # altura mínima de vuelo (en apaisado se baja para que se vea)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
 MOVES = {"walk", "run", "flee", "chase", "sneak"}
@@ -330,14 +335,18 @@ def camera(seg, u, tl, D, focus, zmax=None):
     else:  # 'punch' (por defecto): acercamiento lento y constante para que nunca quede quieto
         z = 1.0 + 0.08 * u
     if kind not in ("wide",):  # golpe de zoom al entrar a cada bloque
-        z *= 1 + 0.09 * (1 - ease_out(clamp(tl / 0.3)))
+        z *= 1 + (0.05 if CLEAN else 0.09) * (1 - ease_out(clamp(tl / 0.3)))
     if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'cortes' cada ~2,4 s: reencuadre seco (nunca plano quieto)
         c, tc = cut_index(tl, D)
-        prev, cur = CUT_ZOOM[(c - 1) % len(CUT_ZOOM)] if c else 1.0, CUT_ZOOM[c % len(CUT_ZOOM)]
-        z *= lerp(prev, cur, ease_out(clamp(tc / 0.12)))
+        cz = CUT_ZOOM_CLEAN if CLEAN else CUT_ZOOM
+        prev, cur = cz[(c - 1) % len(cz)] if c else 1.0, cz[c % len(cz)]
+        # limpio: la cámara se desliza al nuevo encuadre (fluido); clásico: reencuadre seco
+        z *= lerp(prev, cur, ease(clamp(tc / 0.55)) if CLEAN else ease_out(clamp(tc / 0.12)))
     if zmax:
         z = min(z, zmax)
     k = clamp((z - 1) * 2.2)
+    if CLEAN:  # en los primeros planos, encuadrar la cara
+        fy -= 150 * clamp((z - 1.15) / 0.6)
     if kind not in ("pan_left", "pan_right"):
         cx = lerp(W / 2, fx, k)
     cy = lerp(H / 2, fy, k)
@@ -349,6 +358,7 @@ def camera(seg, u, tl, D, focus, zmax=None):
 
 CUT_EVERY = 2.4
 CUT_ZOOM = (1.0, 1.14, 1.05, 1.2)
+CUT_ZOOM_CLEAN = (1.0, 1.75, 1.25, 2.05)  # general, primer plano, medio, primerísimo
 
 
 def cut_index(tl, D):
@@ -565,7 +575,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH)
     snap = cairo.ImageSurface(cairo.FORMAT_ARGB32, OW, OH)  # último cuadro del bloque anterior (fundido)
-    grain = _grain_surface()
+    grain = _grain_surface(clean=CLEAN)
     mid_surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W + 2 * MID_M, H)
     mid_key = [None, -1]
     last_i = 0
@@ -591,7 +601,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             i = max(0, min(len(segs) - 1, int(np.searchsorted(starts, t, side="right") - 1)))
             seg, D, tl = segs[i], durs[i], t - starts[i]
             u = clamp(tl / D)
-            pen = Pen(ctx, boil=fi // 4)
+            pen = Pen(ctx, boil=fi // 4, amp=AMP)
             view(ctx)
             sc = scenes[i]
             # foco de cámara
@@ -680,7 +690,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     mc.paint()
                     mc.set_operator(cairo.OPERATOR_OVER)
                     mc.translate(MID_M, 0)
-                    sc.mid(Pen(mc, boil=fi // 4), t)
+                    sc.mid(Pen(mc, boil=fi // 4, amp=AMP), t)
                     mid_surf.flush()
                     mid_key[:] = [sc, fi // 4]
                 ctx.save()
@@ -742,6 +752,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                         ctx.restore()
                     else:
                         fx_overlay(pen, f, t, u)
+            if CLEAN:
+                light_pass(ctx, view, land, cam, focus, sc.cfg.get("sky", "day"), t, VS, OH)
             # HUD
             ctx.identity_matrix()
             if land:
@@ -820,10 +832,38 @@ def _bump(rate, k):
         return rate
 
 
-def _grain_surface():
-    """Grano/papel sutil y viñeta suave (se calcula una sola vez)."""
+def light_pass(ctx, view, land, cam, focus, sky, t, VS=1.0, OH=0):
+    """Luz de cine: un haz cálido sobre el personaje y los bordes en sombra (sigue a la cámara)."""
+    z, cx, cy = cam
+    fx, fy = focus if focus else (W / 2, GY - 250)
+    sx, sy = W / 2 + (fx - cx) * z, H / 2 + (fy - 160 - cy) * z
+    dark = {"night": 0.78, "cave": 0.78, "storm": 0.7, "sunset": 0.55}.get(sky, 0.42)
+    ctx.save()
+    view(ctx)
+    if land:
+        ctx.identity_matrix()
+        ctx.scale(VS, VS)
+        ctx.translate(0, -(H - OH / VS) / 2)
+    r = H * 0.78
+    g = cairo.RadialGradient(sx, sy, 0, sx, sy, r)
+    g.add_color_stop_rgba(0, 1, 0.93, 0.78, 0.26 + 0.03 * math.sin(t * 1.3))
+    g.add_color_stop_rgba(0.45, 1, 0.9, 0.72, 0.0)
+    ctx.set_operator(cairo.OPERATOR_ADD)
+    ctx.set_source(g)
+    ctx.paint()
+    ctx.set_operator(cairo.OPERATOR_OVER)
+    g = cairo.RadialGradient(sx, sy, r * 0.22, sx, sy, r * 0.95)
+    g.add_color_stop_rgba(0, 0.02, 0.02, 0.06, 0)
+    g.add_color_stop_rgba(1, 0.02, 0.02, 0.06, dark)
+    ctx.set_source(g)
+    ctx.paint()
+    ctx.restore()
+
+
+def _grain_surface(clean=False):
+    """Grano/papel sutil y viñeta suave (se calcula una sola vez). Limpio: sin grano."""
     rng = np.random.default_rng(7)
-    n = rng.normal(0, 1, (H // 2, W // 2)).astype(np.float32)
+    n = rng.normal(0, 1, (H // 2, W // 2)).astype(np.float32) * (0 if clean else 1)
     n = np.kron(n, np.ones((2, 2), dtype=np.float32))
     a = (np.clip(np.abs(n), 0, 3) * 6).astype(np.uint8)  # alfa 0..18
     v = np.where(n > 0, 255, 0).astype(np.uint16)
