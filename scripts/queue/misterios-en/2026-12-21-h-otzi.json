@@ -1,105 +1,109 @@
 {
- "id": "2026-12-21-h-otzi",
- "channel": "misterios-en",
- "title": "Murdered 5,300 Years Ago... the Arrow Is Still in Him",
- "description": "Ötzi the Iceman: found in the Alps in 1991, an X-ray revealed an arrowhead in his shoulder.",
- "comment_q": "Who do you think killed him?",
- "tags": [
-  "otzi",
-  "iceman",
-  "alps mummy",
-  "oldest murder",
-  "archaeology",
-  "mystery",
-  "ancient history",
-  "history",
-  "mysteries",
-  "fun facts",
-  "history facts",
-  "what history hid",
-  "true stories",
-  "did you know",
-  "documentary",
-  "real cases",
-  "hidden history",
-  "unsolved mysteries",
-  "incredible true stories",
-  "history mysteries",
-  "things you didn't know",
-  "strange history"
- ],
- "hashtags": [
-  "#mystery",
-  "#history",
-  "#truestory",
-  "#facts",
-  "#funfacts",
-  "#didyouknow",
-  "#mysteries",
-  "#documentary",
-  "#truecrime",
-  "#whathistoryhid",
-  "#shorts",
-  "#viral"
- ],
- "thumbnail_text": "THE OLDEST MURDER",
- "segments": [],
- "shorts": [
-  {
-   "title": "Murdered 5,300 Years Ago... the Arrow Is Still in Him",
-   "description": "Ötzi the Iceman: found in the Alps in 1991, an X-ray revealed an arrowhead in his shoulder.",
-   "hook": "THE OLDEST MURDER",
-   "comment_q": "Who do you think killed him?",
-   "segments": [
+  "id": "2026-12-21-h-otzi",
+  "channel": "misterios-en",
+  "title": "Murdered 5,300 Years Ago... the Arrow Is Still in Him",
+  "description": "Ötzi the Iceman: found in the Alps in 1991, an X-ray revealed an arrowhead in his shoulder.",
+  "comment_q": "Who do you think killed him?",
+  "tags": [
+    "otzi",
+    "iceman",
+    "alps mummy",
+    "oldest murder",
+    "archaeology",
+    "mystery",
+    "ancient history",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "THE OLDEST MURDER",
+  "segments": [],
+  "shorts": [
     {
-     "text": "He was murdered five thousand three hundred years ago. And the arrow is still inside his body.",
-     "visuals": [
-      "card:5,300 YEARS|Murdered",
-      "wiki:Ötzi the Iceman",
-      "snowy alps mountains"
-     ]
-    },
-    {
-     "text": "1991: two hikers find a frozen body in the Alps. They thought it was a lost climber. It was Ötzi, a man from the Copper Age.",
-     "visuals": [
-      "snowy alps mountains",
-      "card:1991|The Alps",
-      "glacier ice"
-     ]
-    },
-    {
-     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
-     "visuals": [
-      "card:HIT LIKE|and subscribe",
-      "snowy alps mountains"
-     ],
-     "cta": true
-    },
-    {
-     "text": "Ten years later, an X-ray revealed something nobody had noticed: a stone arrowhead lodged in his shoulder. It cut an artery and he bled to death.",
-     "visuals": [
-      "x ray scan",
-      "card:THE ARROW|In his shoulder",
-      "flint arrowhead"
-     ]
-    },
-    {
-     "text": "We even know his last meal: ibex meat, shortly before he died. Who do you think killed him? Tell me in the comments.",
-     "visuals": [
-      "mountain goat ibex",
-      "card:LAST MEAL|Ibex",
-      "wiki:Ötzi the Iceman"
-     ]
-    },
-    {
-     "text": "Hit like, subscribe and tell me in the comments which story you want next.",
-     "visuals": [
-      "card:SUBSCRIBE|A story every day",
-      "wiki:Ötzi the Iceman"
-     ],
-     "cta": true
+      "title": "Murdered 5,300 Years Ago... the Arrow Is Still in Him",
+      "description": "Ötzi the Iceman: found in the Alps in 1991, an X-ray revealed an arrowhead in his shoulder.",
+      "hook": "THE OLDEST MURDER",
+      "comment_q": "Who do you think killed him?",
+      "segments": [
+        {
+          "text": "He was murdered five thousand three hundred years ago. And the arrow is still inside his body.",
+          "visuals": [
+            "card:5,300 YEARS|Murdered",
+            "wiki:Ötzi the Iceman",
+            "snowy alps mountains"
+          ]
+        },
+        {
+          "text": "1991: two hikers find a frozen body in the Alps. They thought it was a lost climber. It was Ötzi, a man from the Copper Age.",
+          "visuals": [
+            "snowy alps mountains",
+            "card:1991|The Alps",
+            "glacier ice"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "snowy alps mountains"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ten years later, an X-ray revealed something nobody had noticed: a stone arrowhead lodged in his shoulder. It cut an artery and he bled to death.",
+          "visuals": [
+            "x ray scan",
+            "card:THE ARROW|In his shoulder",
+            "flint arrowhead"
+          ]
+        },
+        {
+          "text": "We even know his last meal: ibex meat, shortly before he died. Who do you think killed him? Tell me in the comments.",
+          "visuals": [
+            "mountain goat ibex",
+            "card:LAST MEAL|Ibex",
+            "wiki:Ötzi the Iceman"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "wiki:Ötzi the Iceman"
+          ],
+          "cta": true
+        }
+      ]
     }
-   ]
+  ],
+  "result_partial": {
+    "short_ids": [],
+    "rendered_at": "2026-12-20T00:58:47Z"
   }
- ]
 }
