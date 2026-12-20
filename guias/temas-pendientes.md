@@ -456,3 +456,330 @@ Reglas al usarlas:
 2. M3 Coca-Cola + M2 Papá Noel (largo) · S1 Navidad 1914 (largo, 22/12) · F8 tregua (23/12)
 3. M8 Apolo 8 (24/12) · M5 Flannan · M4 Troya
 4. El resto, por orden de cada sección.
+
+---
+
+## Tanda 2026-12-20
+
+Investigación del 20/12 (semana 20-27 dic.). Mismo criterio: nombres famosos + dato sorprendente verificable.
+Lo que rinde según `data/stats/latest.json` (19/12): en fútbol, los Shorts de Cristiano/Messi/Mbappé hacen 900-1.350 vistas;
+en misterios-es, sobrevivientes y récords (dos bombas, Titanic, Tutankamón) pasan las 1.000; en stickman-es, los mitos
+(«vikingos sin cuernos») y el Apolo 13 superan a los «¿Sobrevivirías?» genéricos. Por eso la tanda va cargada de
+**sobrevivientes**, **mitos que todos creen** y **efemérides de esta semana** (marcadas con la fecha límite de publicación).
+
+**Seguimiento Cristiano (20/12):** **991 goles oficiales** tras su doblete en el 4-2 de Al Nassr a Al Fayha (16/12), que fue el
+último partido de liga de Al Nassr en 2026 → le faltan **9**. Ojo: Opta le cuenta uno menos (990) porque el gol a Al Faisaly
+de octubre lo da como gol en contra, y algún contador dice 992; usar «991» y aclararlo si hace falta. Próximo partido: figura un
+Al Nassr-Al Kholood por la **Supercopa saudí el 20/12** (sin confirmar en fuentes oficiales); la liga vuelve en enero (fechas
+sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo día. —
+[beIN Sports](https://www.beinsports.com/en-us/soccer/articles/cristiano-ronaldo-scores-brace-in-al-nassr-s-final-league-game-of-2026-moves-within-nine-goals-of-1-000-2026-12-16),
+[ESPN](https://www.espn.com/soccer/story/_/id/50800918/cristiano-ronaldo-1000-goals-al-nassr-saudi-pro-league),
+[The National](https://www.thenationalnews.com/sport/2026/12/17/cristiano-ronaldo-into-the-990s-al-nassr-star-hits-home-straight-in-race-to-1000-goals/),
+[CR7 Counter](https://www.cr7counter.com/), [SportyTrader](https://www.sportytrader.com/en/results-live/al-nasr-al-khlood-8900905/)
+- Hoy (20/12) es la despedida de Tevez en La Bombonera con Messi confirmado (Cristiano, sin confirmar): si pasa algo viral, Short
+  rápido el 21/12. — [El Gráfico](https://elgrafico.com.ar/articulo/1053/104163/messi-jugara-en-la-despedida-de-tevez-en-la-bombonera-la-lista-de-estrellas-confirmadas)
+
+### Calendario de la tanda (fecha límite)
+| Fecha | Fútbol | Misterios | Stickman |
+|---|---|---|---|
+| 21-22/12 | F16 Messi 91 goles (22/12) | M22 Dostoievski (22/12) | S20 Saturnales (antes del 23/12) |
+| 23/12 | F15 Cristiano-Reagan | M19 Van Gogh (23/12) | S21 Vesna Vulović (10 años de su muerte) |
+| 24/12 | F23 Balón de Oro subastado | M16 Juliane Koepcke (24/12) · M23 Navidad prohibida | S15 María Antonieta |
+| 25-26/12 | F17 Boxing Day 1963 (26/12) · F18 niño de la bolsa | M18 Chaplin (25/12) · M17 Tilly (26/12) · M21 Curie (26/12) | S14 Napoleón |
+| 27-31/12 | F19-F22, F24 | M20 Rasputín (30/12) | S17-S19 |
+| hasta 5/1 | — | — | S16 Reyes Magos |
+
+### Fútbol
+
+### F15. A Cristiano le pusieron «Ronaldo» por Ronald Reagan — Short · TENDENCIA (Cristiano a 9 de los 1.000)
+- ES: «A Cristiano le pusieron Ronaldo por un presidente de EE. UU.» (60)
+- EN: «Cristiano Ronaldo Was Named After a US President» (48)
+- Datos:
+  - Su padre, José Dinis Aveiro, eligió «Ronaldo» por Ronald Reagan, que era su actor favorito (Cristiano nació en 1985, con Reagan ya presidente). — [Goal](https://www.goal.com/en/news/was-ronaldo-named-after-former-us-president-ronald-reagan/bltae639b0f002e4a8d), [Grunge](https://www.grunge.com/1114714/cristiano-ronaldos-name-has-an-unlikely-political-origin)
+  - Cristiano lo contó a GQ en 2016: «Mi padre lo admiraba». — [Goal](https://www.goal.com/en/news/was-ronaldo-named-after-former-us-president-ronald-reagan/bltae639b0f002e4a8d)
+  - Ojo: que la madre eligió «Cristiano» y el padre «Ronaldo» lo dicen varias fuentes, pero no todas → decir «su padre eligió Ronaldo».
+- Por qué: Cristiano es lo que más rinde y el nombre es un dato que casi nadie sabe. Muñeco: camiseta de Portugal + Reagan en placa (foto libre de Wikimedia).
+- Pregunta: «¿Sabías esto? ¿Qué otro dato de Cristiano querés?»
+
+### F16. Messi hizo 91 goles en un año y nadie lo pudo igualar — Short · ANIVERSARIO 22/12 (2012)
+- ES: «Messi hizo 91 goles en un año y nadie pudo igualarlo» (52)
+- EN: «Messi Scored 91 Goals in One Year. No One Has Come Close» (56)
+- Datos:
+  - Récord Guinness: 91 goles en partidos oficiales en 2012; el 91.º fue el **22/12/2012** contra el Valladolid, en el Zorrilla. Superó los 85 de Gerd Müller (1972). — [Guinness](https://www.guinnessworldrecords.com/world-records/106274-most-football-goals-scored-in-a-calendar-year)
+  - 79 con el Barça y 12 con Argentina, en 69 partidos (un gol cada 66 minutos). — [FC Barcelona](https://www.fcbarcelona.com/en/news/1670444/stat-of-the-day-91-messis-goals-in-a-calendar-year), [ESPN](https://www.espn.com/soccer/story/_/id/37387746/recapping-messi-record-breaking-2012)
+  - Ese año le hizo 5 goles al Leverkusen en un solo partido de Champions (récord). — [ESPN](https://www.espn.com/soccer/story/_/id/37387746/recapping-messi-record-breaking-2012)
+- Por qué: aniversario exacto + récord de Messi (formato «Mbappé le robó un récord», 1.052). Camiseta azulgrana 2012. Publicar el 21 o 22/12.
+- Pregunta: «¿Alguien va a superar los 91 de Messi?»
+
+### F17. El Boxing Day de los 66 goles en un solo día (1963) — Short · NAVIDAD (publicar 25-26/12)
+- ES: «Navidad de 1963: 66 goles en un día y un 10-1 histórico» (55)
+- EN: «Boxing Day 1963: 66 Goals in a Single Day» (41) → mejor: «66 Goals in One Day: The Craziest Boxing Day Ever» (49)
+- Datos:
+  - El 26/12/1963 se jugaron 10 partidos de Primera inglesa y hubo **66 goles**, récord para un día. — [ESPN](https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches), [National Football Museum](https://nationalfootballmuseum.com/stories/12-games-1963)
+  - Fulham 10-1 Ipswich: sigue siendo la mayor goleada del Fulham y la peor derrota del Ipswich, que casi con los mismos jugadores había sido campeón con Alf Ramsey. — [Wikipedia](https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League_First_Division), [Irish Times](https://www.irishtimes.com/sport/soccer/english-soccer/gung-ho-attacking-all-the-rage-when-old-top-flight-produced-a-festive-feast-1.1636924)
+  - West Ham 2-8 Blackburn (el líder) y dos días después, revancha: West Ham ganó 3-1 en Blackburn. — [Wikipedia](https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League_First_Division)
+  - Este año la Premier vuelve a tener **7 partidos** en Boxing Day (el año pasado hubo uno solo). — [Premier League](https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/)
+  - Ojo: los hat-tricks de ese día se cuentan como 6 o 7 según la fuente → no dar la cifra.
+- Por qué: dato concreto + Navidad + gancho del Boxing Day de este año. Fuerte en EN.
+- Pregunta: «¿Cuál fue la goleada más grande que viste?»
+
+### F18. El niño de la camiseta de bolsa que conoció a Messi — Short · NAVIDAD (emotivo)
+- ES: «Se hizo la camiseta de Messi con una bolsa y Messi lo conoció» (61)
+- EN: «He Made a Messi Shirt From a Plastic Bag. Then He Met Messi» (59)
+- Datos:
+  - Murtaza Ahmadi, un nene afgano de 5 años, se hizo viral en 2016 con una «camiseta» de Argentina hecha con una bolsa de plástico y «Messi 10» escrito a mano; se la hizo su hermano. — [NBC News](https://www.nbcnews.com/news/world/boy-who-wore-messi-jersey-made-plastic-bag-meets-his-n695561), [CBS](https://www.cbsnews.com/amp/news/afghan-boy-murtaza-ahmadi-meets-hero-lionel-messi-in-qatar)
+  - UNICEF le hizo llegar una camiseta firmada por Messi. — [NBC News](https://www.nbcnews.com/news/world/boy-who-wore-messi-jersey-made-plastic-bag-meets-his-n695561)
+  - El 13/12/2016 lo conoció en Doha y salió de la mano con Messi a la cancha en el amistoso Barça-Al Ahli (5-3). — [FIFA](https://inside.fifa.com/news/lionel-messi-makes-young-murtaza-s-dream-come-true-in-qatar-2860027), [NBC News](https://www.nbcnews.com/news/world/boy-who-wore-messi-jersey-made-plastic-bag-meets-his-n695561)
+  - Ojo: su vida después (amenazas, huida de la familia) aparece en notas posteriores; no usarlo sin verificar.
+- Por qué: historia emotiva de Messi para Navidad; muy compartible. Muñeco del nene con la bolsa celeste y blanca.
+- Pregunta: «¿Qué harías por conocer a tu ídolo?»
+
+### F19. Mbappé tenía 19 años y le ganó a Messi como Pelé — Short
+- ES: «Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé» (53)
+- EN: «Mbappé Was 19 When He Knocked Out Messi Like Pelé» (49)
+- Datos:
+  - Octavos del Mundial 2018 (Kazán, 30/6/2018): Francia 4-3 Argentina, con 2 goles de Mbappé en 4 minutos (además provocó un penal). — [Al Jazeera](https://www.aljazeera.com/sports/2018/6/30/mbappes-double-helps-france-knock-out-argentina), [ESPN](https://www.espn.com/soccer/report/_/gameId/498154)
+  - Fue el primer adolescente en hacer 2 goles en un partido de Mundial desde Pelé en 1958. — [Goal](https://www.goal.com/en-us/news/mbappe-makes-history-by-rivalling-pele-goal-feat-with-brace/1wmi2j93qt2gz157du6s0e98xa), [Fox Sports](https://foxsports.com/watch/play-67c3b48d2001282)
+  - Mbappé dijo después que Pelé estaba «en otro nivel». — [Dhaka Tribune](https://www.dhakatribune.com/sport/football/149382/mbappe-happy-but-says-pele-on-another-level)
+- Por qué: Mbappé + Messi + Pelé en un título. Muñecos: Francia azul vs Argentina albiceleste.
+- Pregunta: «¿Mbappé va a terminar mejor que Messi?»
+
+### F20. Ronaldo convulsionó horas antes de la final del 98 y jugó — Short (o largo «misterios del fútbol»)
+- ES: «Ronaldo convulsionó horas antes de la final del 98... y jugó» (60)
+- EN: «Ronaldo Had a Seizure Hours Before the World Cup Final» (54)
+- Datos:
+  - El día de la final (12/7/1998) Ronaldo tuvo una convulsión en el hotel de Brasil; los médicos al principio lo dejaron afuera. — [SI](https://www.si.com/soccer/2018/06/01/ronaldos-1998-seizure-world-cup-final-appearance-remains-one-footballs-greatest-mysteries), [Irish Times](https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639)
+  - La primera planilla entregada a la FIFA tenía a **Edmundo** en su lugar; menos de media hora después llegó otra con Ronaldo titular. — [The National](https://www.thenationalnews.com/sport/football/my-favourite-world-cup-moment-the-ronaldo-mystery-at-france-98-1.737445), [GB News](https://www.gbnews.com/sport/football/world-cup-ronaldo-1998-world-cup-final)
+  - Francia ganó 3-0. Edmundo acusó presión de Nike; Nike y la FIFA lo negaron. — [FourFourTwo](https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words)
+  - Ojo: nunca hubo un diagnóstico médico confirmado → presentarlo como misterio, sin afirmar la causa.
+- Por qué: «Ronaldo Nazario tragic story» hizo 1,1 M en outliers; misterio + Mundial. Camiseta amarilla de Brasil.
+- Pregunta: «¿Lo tendrían que haber hecho jugar?»
+
+### F21. Haaland metió 9 goles en un solo partido de Mundial — Short
+- ES: «Haaland metió 9 goles en un solo partido de un Mundial» (54)
+- EN: «Haaland Scored 9 Goals in a Single World Cup Game» (49)
+- Datos:
+  - Mundial Sub-20 2019 (Lublin, 30/5/2019): Noruega 12-0 Honduras con **9 goles de Haaland**, récord individual del torneo. — [FIFA](https://inside.fifa.com/news/nine-the-magic-number-for-norways-haland), [ESPN](https://global.espn.com/football/story/_/id/37573103/norway-haaland-scores-record-9-u20-wc-win)
+  - Hizo 4 en el primer tiempo y 5 en el segundo; el 12-0 es la mayor goleada de la historia del Sub-20 (antes, 10-0 de Brasil a Bélgica en 1997). — [CBS Sports](https://www.cbssports.com/soccer/news/norways-erling-haland-scores-nine-goals-in-one-game-against-honduras-in-fifa-u-20-world-cup), [ESPN](https://global.espn.com/football/story/_/id/37573103/norway-haaland-scores-record-9-u20-wc-win)
+  - Y aun así Noruega quedó eliminada en la fase de grupos. — [ESPN](https://global.espn.com/football/story/_/id/37573103/norway-haaland-scores-record-9-u20-wc-win)
+  - Ojo: era Sub-20 → decirlo en el video (el título dice «un Mundial», no «el Mundial»).
+- Por qué: dato concreto + giro final («y quedaron afuera»). Camiseta roja de Noruega.
+- Pregunta: «¿Haaland o Mbappé?»
+
+### F22. Zlatan le dijo que no al Arsenal: «Zlatan no hace pruebas» — Short
+- ES: «El Arsenal le pidió una prueba a Zlatan y él dijo que no» (56)
+- EN: «Arsenal Asked Zlatan for a Trial. He Said No» (44) → mejor: «Arsenal Wanted Zlatan on Trial. His Answer Was Legendary» (56)
+- Datos:
+  - De adolescente en el Malmö, Wenger lo invitó a probarse en el Arsenal y respondió: «Zlatan no hace audiciones». — [FourFourTwo](https://www.fourfourtwo.com/news/ibra-does-not-test-zlatan-rejected-arsenal-trial), [Goal](https://www.goal.com/en/news/ibrahimovic-says-move-to-arsenal-early-in-career-never-materialized-Arsene-Wenger/bltbcd9857879a7d331)
+  - Wenger confirmó la historia («pensé que estaba loco»). Zlatan terminó en el Ajax en 2001. — [Sportskeeda](https://sportskeeda.com/football/arsene-wenger-shocked-zlatan-ibrahimovic-snubbed-arsenal-trial)
+  - Ojo: la edad (17 o 19) y la frase exacta varían → «de adolescente» y frase aproximada.
+- Por qué: personaje enorme + frase viral (formato «la venganza más fría»).
+- Pregunta: «¿Zlatan hizo bien o se equivocó?»
+
+### F23. Cristiano subastó su Balón de Oro para ayudar a chicos enfermos — Short · NAVIDAD (24/12)
+- ES: «Cristiano subastó su Balón de Oro para ayudar a chicos enfermos» (63)
+- EN: «Ronaldo Sold His Ballon d'Or and Gave the Money Away» (52)
+- Datos:
+  - En 2017 se subastó en Londres (gala de Make-A-Wish, hotel Dorchester) una copia extra de su Balón de Oro 2013 que él pidió para eso; el original sigue en su museo de Madeira. — [Goal](https://www.goal.com/en/news/ronaldos-2013-ballon-dor-raises/bhr8dsfhra3j1m40030vcemft), [ESPN](https://africa.espn.com/football/story/_/id/37483503/cristiano-ronaldo-ballon-dor-sold-600000-charity-auction)
+  - Lo compró el multimillonario israelí Idan Ofer por unos **600.000 €**. — [FourFourTwo](https://www.fourfourtwo.com/news/ronaldo-raises-ps600k-charity-after-auctioning-2013-ballon-dor), [Bleacher Report](https://bleacherreport.com/articles/2736657-cristiano-ronaldos-ballon-dor-nets-eur600k-for-make-a-wish-charity-at-auction)
+  - Ojo: es una réplica oficial, NO el trofeo original → decirlo claro (título fiel: «su Balón de Oro» vale si en el video se aclara que era la copia que pidió para subastar). La cifra varía (600.000 € / 530.000 £ / 645.000 US$).
+- Por qué: Cristiano + gesto solidario (como «Mbappé donó todo», que funcionó). Publicar en Nochebuena.
+- Pregunta: «¿Vos venderías tu Balón de Oro?»
+
+### F24. Maradona jugó en un potrero embarrado para salvar a un nene — Short
+- ES: «Maradona jugó en el barro, contra su club, para salvar a un nene» (64)
+- EN: «Maradona Played in a Mud Field to Save a Sick Child» (51)
+- Datos:
+  - En 1985 Maradona jugó un partido benéfico en Acerra (cerca de Nápoles) para pagar la operación de un nene; lo había pedido su compañero Pietro Puzone. — [Big Issue](https://www.bigissue.com/news/watch-maradona-play-a-charity-match-in-a-potato-field-for-a-sick-child), [El Observador](https://www.elobservador.com.uy/nota/maradona-el-dia-que-el-astro-se-arriesgo-a-jugar-en-el-barro-para-salvar-la-vida-de-un-nino-202011279713/amp)
+  - El Napoli se oponía (el seguro no cubría un partido así) y la cancha era un barrial; se juntaron unos 20 millones de liras. — [Big Issue](https://www.bigissue.com/news/watch-maradona-play-a-charity-match-in-a-potato-field-for-a-sick-child), [La Capital](https://www.lacapital.com.ar/ovacion/el-dia-que-diego-maradona-se-rebelo-y-jugo-el-barro-ayudar-un-bebe-n10124290.html/amp)
+  - Ojo: la fecha varía (enero o marzo de 1985) y que Diego pagó el seguro de su bolsillo sale en pocas fuentes → decir «1985» y «según contaron sus compañeros».
+- Por qué: Maradona rinde («la mano», hecho) y es emotivo/navideño. Hay video real del partido (no usarlo; recrear con muñeco celeste del Napoli).
+- Pregunta: «¿Qué ídolo de hoy haría esto?»
+
+### F25. Los récords de Messi que nadie pudo romper — Largo (semanal) + 3 Shorts
+- ES: «Los récords de Messi que nadie pudo romper (y uno que perdió)» (61)
+- EN: «Messi's Records Nobody Has Broken (and One He Lost)» (51)
+- Base: F16 (91 goles en 2012) + 5 goles en un partido de Champions + 8 Balones de Oro (el último en 2023; después ganaron Rodri, Dembélé y Kane) + el récord que le «robó» Mbappé (ya hecho, reciclar). — [Guinness](https://www.guinnessworldrecords.com/world-records/106274-most-football-goals-scored-in-a-calendar-year), [ESPN](https://www.espn.com/soccer/story/_/id/37387746/recapping-messi-record-breaking-2012), [Wikipedia: Balón de Oro](https://en.wikipedia.org/wiki/Ballon_d%27Or)
+- Ojo: verificar cada récord extra antes de meterlo en el guion (no está todo acá).
+- Shorts: F16 + «5 goles en un partido de Champions» + «8 Balones de Oro: cuántos tiene Cristiano».
+- Pregunta: «¿Qué récord de Messi te parece imposible?»
+
+### F26. Navidad y fútbol: tregua, 66 goles y el partido en el barro — Largo (alternativa) + 3 Shorts
+- ES: «Las Navidades más locas del fútbol: tregua, 66 goles y barro» (60)
+- EN: «Football's Craziest Christmases: a Truce, 66 Goals and Mud» (58)
+- Base: F8 (tregua de 1914, ya en espera como Short) + F17 (Boxing Day 1963) + F24 (Maradona en Acerra) + la vuelta de los 7 partidos de Boxing Day 2026. Fuentes: las de F8, F17 y F24.
+- Por qué: largo temático para la semana de Navidad que reutiliza Shorts ya investigados; publicar el 24-26/12.
+- Pregunta: «¿Mirás fútbol en Navidad?»
+
+### Misterios / historia
+
+### M16. Cayó 3 km de un avión en Nochebuena y sobrevivió sola en la selva — Short · ANIVERSARIO 24/12 (1971)
+- ES: «Cayó 3 km de un avión en Nochebuena y sobrevivió 11 días» (56)
+- EN: «She Fell 2 Miles From a Plane on Christmas Eve and Survived» (59)
+- Datos:
+  - El 24/12/1971 el vuelo 508 de LANSA se partió en una tormenta sobre la selva peruana. Juliane Koepcke, de 17 años, cayó atada a su asiento unos **3.000 m** y fue la única sobreviviente. — [Wikipedia](https://en.wikipedia.org/wiki/Juliane_Koepcke), [HowStuffWorks](https://history.howstuffworks.com/historical-figures/juliane-koepcke.htm)
+  - Caminó **11 días** siguiendo un río (consejo de su padre, biólogo) con una clavícula rota y larvas de mosca en una herida, hasta encontrar un campamento de madereros. — [Irish Times](https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329), [Wikipedia](https://en.wikipedia.org/wiki/Juliane_Koepcke)
+  - Hoy es bióloga especialista en murciélagos. — [Wikipedia](https://en.wikipedia.org/wiki/Juliane_Koepcke)
+  - Ojo: el número de muertos varía (91 o 92) → decir «más de 90 personas».
+- Por qué: sobrevivientes = lo que más rinde en misterios-es (dos bombas, 1.022). Fecha exacta: publicar el 23 o 24/12.
+- Pregunta: «¿Vos hubieras aguantado 11 días?»
+
+### M17. Una nena de 10 años salvó una playa del tsunami por una clase de geografía — Short · ANIVERSARIO 26/12 (2004)
+- ES: «Una nena de 10 años salvó a 100 personas del tsunami de 2004» (60)
+- EN: «A 10-Year-Old Saved 100 People From the 2004 Tsunami» (52)
+- Datos:
+  - El 26/12/2004, en la playa Mai Khao (Phuket), Tilly Smith vio que el mar se retiraba y hacía espuma: lo había estudiado en geografía dos semanas antes. — [Wikipedia](https://en.wikipedia.org/wiki/Tilly_Smith), [UNDRR](https://www.undrr.org/news/british-schoolgirl-hero-meets-president-clinton-all-children-should-know-what-tsunami-and-how)
+  - Avisó a sus padres, que alertaron al hotel; la playa se evacuó minutos antes de las olas y fue de las pocas de Phuket sin muertos ni heridos graves. — [Fox News (AP)](https://www.foxnews.com/story/schoolgirl-saves-nearly-100-lives), [Irish Examiner](https://www.irishexaminer.com/world/arid-30182792.html)
+  - Después la recibió Bill Clinton como enviado de la ONU para el tsunami. — [UNDRR](https://www.undrr.org/news/british-schoolgirl-hero-meets-president-clinton-all-children-should-know-what-tsunami-and-how)
+  - Ojo: «unas 100 personas» es la cifra de prensa (aproximada); no inflarla.
+- Por qué: héroe inesperado + aniversario + lección útil (la señal del mar). Publicar el 25-26/12.
+- Pregunta: «¿Sabías esta señal de un tsunami?»
+
+### M18. Robaron el cadáver de Chaplin y pidieron rescate — Short · ANIVERSARIO 25/12 (murió en 1977)
+- ES: «Chaplin murió en Navidad y después robaron su cadáver» (53)
+- EN: «Charlie Chaplin Died on Christmas. Then His Body Was Stolen» (59)
+- Datos:
+  - Chaplin murió el **25/12/1977** en Suiza; a comienzos de marzo de 1978 robaron su ataúd del cementerio de Corsier-sur-Vevey. — [History.com](https://www.history.com/this-day-in-history/march-2/grave-robbers-steal-charlie-chaplins-body), [Smithsonian](https://www.smithsonianmag.com/smart-news/grave-robbers-once-held-charlie-chaplins-body-ransom-180954443/)
+  - Pidieron unos 600.000 dólares de rescate; la policía vigiló la línea de la viuda y unas 200 cabinas telefónicas. — [Smithsonian](https://www.smithsonianmag.com/smart-news/grave-robbers-once-held-charlie-chaplins-body-ransom-180954443/), [Museo Nacional Suizo](https://blog.nationalmuseum.ch/en/2023/06/when-chaplins-corpse-was-kidnapped/)
+  - Atraparon a los dos ladrones a los 76 días; el cuerpo estaba enterrado en un maizal y lo volvieron a sepultar bajo concreto. — [Museo Nacional Suizo](https://blog.nationalmuseum.ch/en/2023/06/when-chaplins-corpse-was-kidnapped/), [CrimeReads](https://crimereads.com/that-time-charlie-chaplins-body-was-stolen-from-his-grave/)
+  - Ojo: el rescate figura en dólares o en francos suizos según la fuente; «el maizal» verificarlo antes de usarlo (sale en varias notas, no en todas las de arriba).
+- Por qué: celebridad + crimen real + Navidad (formato «huesos de Papá Noel»). Foto libre de Chaplin (dominio público).
+- Pregunta: «¿Qué hubieras hecho vos: pagar o no?»
+
+### M19. Van Gogh no se cortó un pedacito: se cortó casi toda la oreja — Short · ANIVERSARIO 23/12 (1888)
+- ES: «Van Gogh se cortó casi toda la oreja y se la dio a una chica» (60)
+- EN: «Van Gogh Cut Off Almost His Whole Ear and Gave It Away» (54)
+- Datos:
+  - La noche del 23/12/1888, en Arlés, Van Gogh se cortó la oreja. — [El Universal](https://www.eluniversal.com.mx/articulo/cultura/artes-visuales/2016/07/20/revelan-quien-es-la-joven-la-que-van-gogh-entrego-su/), [Smithsonian](https://www.smithsonianmag.com/smart-news/van-gogh-cut-lot-more-his-earlobe-180959778/)
+  - Durante un siglo se dijo que fue solo el lóbulo; la investigadora Bernadette Murphy encontró en 2016 un dibujo del médico que lo atendió: fue **casi toda la oreja**. — [Smithsonian](https://www.smithsonianmag.com/smart-news/van-gogh-cut-lot-more-his-earlobe-180959778/), [Globe and Mail](https://www.theglobeandmail.com/arts/art-and-architecture/mystery-solved-van-gogh-sliced-off-nearly-entire-ear-historian-discovers/article30879903/)
+  - Se la entregó a Gabrielle Berlatier, una joven de 18 años que trabajaba en un burdel como limpiadora (no una prostituta, como se creía). — [The Art Newspaper](https://www.theartnewspaper.com/2016/07/20/name-of-mystery-woman-who-received-van-goghs-ear-revealed-for-first-time), [Hyperallergic](https://hyperallergic.com/he-wanted-to-give-her-this-gift-of-flesh-recipient-of-van-goghs-ear-identified)
+  - Ojo: no nombrar al médico (Dr. Rey) sin otra fuente; la edad de ella es 18 o 19 según la fuente.
+- Por qué: nombre archifamoso + «lo que no te contaron» + fecha exacta. Autorretrato con la oreja vendada (dominio público).
+- Pregunta: «¿Sabías que fue casi toda la oreja?»
+
+### M20. Rasputín: el «inmortal» que no envenenaron — Short · ANIVERSARIO 30/12 (1916)
+- ES: «Rasputín no sobrevivió al veneno: la autopsia lo desmiente» (58)
+- EN: «Rasputin 'Survived' Poison? His Autopsy Says Otherwise» (54)
+- Datos:
+  - La leyenda (del propio asesino, el príncipe Yusúpov) dice que lo envenenaron con cianuro, le dispararon, lo golpearon y lo tiraron vivo al río. — [Springer (revisión forense 2024)](https://link.springer.com/10.1007/s12024-024-00793-9), [National Geographic](https://www.nationalgeographic.com/premium/article/how-did-rasputin-die)
+  - La autopsia no encontró cianuro, y una foto post mortem muestra un disparo a quemarropa en la frente: probablemente ya estaba muerto antes de caer al agua. — [Springer](https://link.springer.com/10.1007/s12024-024-00793-9), [HowStuffWorks](https://history.howstuffworks.com/history-vs-myth/rasputin2.htm)
+  - El informe original de la autopsia se perdió en la época de Stalin. — [HowStuffWorks](https://history.howstuffworks.com/history-vs-myth/rasputin2.htm)
+  - Ojo: si tenía agua en los pulmones (o no) está discutido → no afirmarlo.
+- Por qué: mito que todos creen + personaje famoso (canción de Boney M., Anastasia). Publicar el 29-30/12.
+- Pregunta: «¿Rasputín era un místico o un estafador?»
+
+### M21. Los cuadernos de Marie Curie siguen siendo radiactivos — Short · ANIVERSARIO 26/12 (1898, anuncio del radio)
+- ES: «Los cuadernos de Marie Curie siguen siendo radiactivos hoy» (58)
+- EN: «Marie Curie's Notebooks Are Still Radioactive Today» (51)
+- Datos:
+  - El 26/12/1898 los Curie anunciaron el descubrimiento del radio. — [Futura Sciences](https://www.futura-sciences.com/en/in-december-1898-marie-and-pierre-curie-announced-a-new-element-radium-their-notebooks-are-still-radioactive-c1_904558/)
+  - Sus cuadernos, en la Biblioteca Nacional de Francia, están contaminados con radio-226 (vida media ~1.600 años) y se guardan en cajas con plomo. — [BnF](https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs), [CS Monitor](https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive)
+  - Pero mirarlos detrás del vidrio es inofensivo: 10 minutos = unos 2 nanosieverts, según la BnF; el riesgo es solo manipular los originales. — [BnF](https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs)
+  - Ojo: «firmar una exención para verlos» se repite mucho pero la BnF lo matiza → no decirlo; y «1.500 años» es la vida media, no «hasta que dejen de ser radiactivos».
+- Por qué: científica famosísima + dato «imposible» real. Combina con el éxito de Chernóbil en el canal.
+- Pregunta: «¿Te animarías a tocarlos?»
+
+### M22. Dostoievski frente al pelotón: lo perdonaron en el último segundo — Short · ANIVERSARIO 22/12 (1849)
+- ES: «Iban a fusilar a Dostoievski y lo frenaron en el último segundo» (63)
+- EN: «Dostoevsky Faced a Firing Squad... Then Came the Twist» (54)
+- Datos:
+  - El 22/12/1849 llevaron a Dostoievski y a otros presos a la plaza Semiónovski de San Petersburgo para fusilarlos; él estaba en el segundo grupo de tres. — [History.com](https://www.history.com/this-day-in-history/December-22/dostoevsky-reprieved-at-last-minute), [EBSCO](https://www.ebsco.com/research-starters/history/fyodor-dostoyevsky-escapes-firing-squad)
+  - En el último momento llegó el perdón del zar... que estaba decidido desde el día anterior: el simulacro era parte del castigo. — [Lit Hub](https://lithub.com/on-the-terrifying-hoax-execution-that-haunted-dostoevskys-writing), [Today I Found Out](https://www.todayifoundout.com/?p=39368)
+  - Lo mandaron a Siberia a trabajos forzados; después escribió *Crimen y castigo*. — [EBSCO](https://www.ebsco.com/research-starters/history/dostoevski-exiled-siberia)
+  - Ojo: «uno de los presos se volvió loco» y los años de condena varían según la fuente → no dar cifras.
+- Por qué: giro brutal + escritor famoso + fecha exacta. Publicar el 21-22/12.
+- Pregunta: «¿Qué es peor: el castigo o el simulacro?»
+
+### M23. Inglaterra prohibió la Navidad durante 13 años — Short · NAVIDAD (antes del 25/12)
+- ES: «Inglaterra prohibió la Navidad y mandó soldados a vigilar» (57)
+- EN: «England Banned Christmas, and Soldiers Enforced It» (50)
+- Datos:
+  - En junio de 1647 el Parlamento puritano abolió la fiesta de Navidad por ordenanza. — [National Army Museum](https://www.nam.ac.uk/explore/war-christmas), [National Geographic](https://www.nationalgeographic.com/premium/article/christmas-ban-england-puritans-cromwell)
+  - Soldados del New Model Army disolvían misas y festejos; hubo disturbios en Canterbury y Norwich. — [National Army Museum](https://www.nam.ac.uk/explore/war-christmas), [History Today](https://www.historytoday.com/archive/feature/christmas-under-puritans)
+  - La prohibición duró hasta la Restauración, en 1660. — [History.co.uk](https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas), [Country Life](https://www.countrylife.co.uk/luxury/curious-questions-did-oliver-cromwell-really-cancel-christmas-263246)
+  - Ojo: se suele culpar a Cromwell, pero fue el Parlamento → decir «el gobierno de Cromwell / los puritanos». Lo de Escocia (feriado recién en 1958) NO está verificado.
+- Por qué: mito/curiosidad navideña (Coca-Cola y Papá Noel funcionó en ES). Publicar el 23-24/12.
+- Pregunta: «¿Cumplirías una ley así?»
+
+### Stickman
+
+### S14. Napoleón no era bajito: fue propaganda británica — Short · MITO
+- ES: «Napoleón no era bajito: el mito lo inventaron los ingleses» (58)
+- EN: «Napoleon Wasn't Short: The British Made That Up» (47)
+- Datos:
+  - Medía «5 pies 2 pulgadas» en medidas **francesas**, que eran más largas: unos 1,67-1,69 m, normal o algo más que el promedio francés de su época. — [History.com](https://www.history.com/articles/napoleon-complex-short), [National Geographic](https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history)
+  - El caricaturista inglés James Gillray lo dibujó desde 1803 como «Little Boney», un Napoleón enano y berrinchudo, sin haberlo visto nunca. — [History.com](https://www.history.com/articles/napoleon-complex-short)
+  - Ojo: la altura exacta varía entre fuentes (1,65-1,70 m) → «alrededor de 1,68».
+- Por qué: formato «mitos que todos creen» (vikingos: 802 vistas, el mejor). Muñeco con bicornio.
+- Pregunta: «¿Qué otro mito de la historia querés que desmintamos?»
+
+### S15. María Antonieta nunca dijo «que coman pasteles» — Short · MITO
+- ES: «María Antonieta nunca dijo “que coman pasteles”» (47)
+- EN: «Marie Antoinette Never Said 'Let Them Eat Cake'» (47)
+- Datos:
+  - La frase aparece en las *Confesiones* de Rousseau, atribuida a «una gran princesa» sin nombre, cuando María Antonieta era una nena en Austria. — [Wikipedia](https://en.wikipedia.org/wiki/Let_them_eat_cake), [History.com](https://www.history.com/news/did-marie-antoinette-really-say-let-them-eat-cake)
+  - Ni siquiera decía «pasteles» sino *brioche*. Se le atribuyó a ella recién en 1843 (Alphonse Karr) y la propaganda revolucionaria la fijó. — [Wikipedia](https://en.wikipedia.org/wiki/Let_them_eat_cake)
+  - Ojo: la edad exacta de ella cuando Rousseau lo escribió (10-11 años) depende de la fecha que se tome → «era una nena».
+- Por qué: mito archiconocido + personaje de película. Muñeca con peluca alta.
+- Pregunta: «¿Qué frase famosa creés que es falsa?»
+
+### S16. La Biblia nunca dice que los Reyes Magos fueran 3 ni reyes — Short · NAVIDAD (publicar antes del 5/1)
+- ES: «Los Reyes Magos no eran 3 ni eran reyes (según la Biblia)» (57)
+- EN: «The Bible Never Says There Were Three Wise Men» (46)
+- Datos:
+  - El Evangelio de Mateo habla de «magos de Oriente», sin decir cuántos ni llamarlos reyes; el «3» sale de los tres regalos. — [National Geographic](https://www.nationalgeographic.com/history/article/who-were-the-magi-three-kings-wise-men-star-of-bethlehem-jesus-christmas-story-gospel-of-matthew), [Catholic Encyclopedia (New Advent)](https://www.newadvent.org/advent/cathen/09527a.htm)
+  - En tradiciones orientales (siríaca) llegaron a ser **12**. Los nombres Melchor, Gaspar y Baltasar aparecen siglos después. — [National Geographic](https://www.nationalgeographic.com/history/article/who-were-the-magi-three-kings-wise-men-star-of-bethlehem-jesus-christmas-story-gospel-of-matthew), [Wikipedia](https://en.wikipedia.org/wiki/Biblical_Magi)
+  - Ojo: tema religioso → tono curioso y respetuoso, sin burlarse; fechas del origen de los nombres varían.
+- Por qué: en LatAm y España el 6/1 es enorme; mito «que todos creen». Publicar entre el 2 y el 5/1.
+- Pregunta: «¿En tu casa vienen los Reyes o Papá Noel?»
+
+### S17. Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides — Short · MITO/DATO
+- ES: «Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides» (69, muy largo) → usar: «Cleopatra vivió más cerca del iPhone que de las pirámides» (57) (también es cierto: del 30 a. C. al iPhone de 2007 hay ~2.040 años; a la pirámide, ~2.530)
+- EN: «Cleopatra Lived Closer to the Moon Landing Than the Pyramids» (60)
+- Datos:
+  - La Gran Pirámide se terminó hacia el 2560 a. C.; Cleopatra murió en el 30 a. C. (unos 2.500 años después) y de ahí a 1969 pasaron unos 2.000. — [WorldAtlas](https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html), [IFLScience](https://www.iflscience.com/cleopatra-lived-closer-in-time-to-the-artemis-ii-launch-than-to-the-construction-of-the-pyramids-83380)
+  - Y no era egipcia de origen: venía de la dinastía griega macedonia de Ptolomeo, y fue la primera de su familia que se sabe que aprendió egipcio. — [World History Encyclopedia](https://www.worldhistory.org/Cleopatra_VII/), [Wikipedia](https://en.wikipedia.org/wiki/Ethnicity_of_Cleopatra)
+- Por qué: dato que vuela la cabeza + personaje famoso; sirve de remate «el mito: Cleopatra egipcia».
+- Pregunta: «¿Qué dato de la historia te voló la cabeza?»
+
+### S18. Los caballeros no necesitaban una grúa para subirse al caballo — Short · MITO
+- ES: «Los caballeros no necesitaban grúa para subir al caballo» (56)
+- EN: «Knights Didn't Need a Crane to Get on Their Horses» (50)
+- Datos:
+  - Una armadura de campo completa pesaba unos **20-25 kg**, repartidos por todo el cuerpo; el casco, 2-4 kg. — [The Met](https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions)
+  - El Met dice que la armadura de placas no impedía moverse: cada pieza estaba articulada para cada miembro. — [The Met](https://www.metmuseum.org/essays/arms-and-armor-common-misconceptions-and-frequently-asked-questions)
+  - Lo de la grúa viene de libros populares del siglo XIX y del cine; la primera escena filmada era en chiste. — [OpenEdition (estudio académico)](https://books.openedition.org/efr/28460?dir=next)
+- Por qué: mito visual ideal para stickman (muñeco colgando de una grúa vs. saltando al caballo).
+- Pregunta: «¿Aguantarías un día con 25 kg de armadura?»
+
+### S19. Los ninjas no se vestían de negro — Short · MITO
+- ES: «Los ninjas no se vestían de negro: eso salió del teatro» (55)
+- EN: «Ninjas Didn't Wear Black: That Came From Theater» (48)
+- Datos:
+  - En el teatro kabuki, los ayudantes de escena (kuroko) se visten de negro para «ser invisibles»; según el historiador Stephen Turnbull, de ahí salió el ninja de negro. — [Wikipedia: Kuroko](https://en.wikipedia.org/wiki/Kuroko), [Live Science](https://www.livescience.com/archaeology/what-did-ninjas-actually-wear)
+  - Los manuales de la época (Shōninki) hablan de marrón, caqui, azul oscuro y negro; y en la mayoría de los trabajos se vestían como gente común para pasar desapercibidos. — [Samurai Museum](https://samuraimuseum.de/en/?p=52622), [TheCollector](https://www.thecollector.com/pop-culture-myths-feudal-japanese-ninjas)
+  - Ojo: el origen kabuki es una hipótesis aceptada, no un hecho probado → «según los historiadores».
+- Por qué: mito + estética que encanta (Naruto, videojuegos). Muñeco que cambia de traje.
+- Pregunta: «¿Ninja o samurái?»
+
+### S20. ¿Sobrevivirías a las Saturnales, la «Navidad» romana? — Short · NAVIDAD (publicar antes del 23/12)
+- ES: «¿Sobrevivirías a la Navidad romana? Los esclavos mandaban» (57)
+- EN: «Could You Survive a Roman Christmas? Slaves Were in Charge» (58)
+- Datos:
+  - Las Saturnales arrancaban el 17 de diciembre y duraban una semana en honor a Saturno: banquetes, juegos y regalos. — [History.com](https://www.history.com/articles/saturnalia), [English Heritage](https://english-heritage.org.uk/members-area/kids/kids-christmas/saturnalia)
+  - Se invertían los roles: según algunas fuentes los amos servían a los esclavos (o al menos comían en la misma mesa) y se usaba el *pileus*, el gorro de los libertos. — [Getty](https://getty.edu/news/how-did-ancient-greeks-and-romans-celebrate-special-occasions), [Imperium Romanum](https://imperiumromanum.pl/en/roman-religion/roman-feasts/saturnalia/amp/)
+  - El último día (Sigillaria) se regalaban velas, lámparas y muñequitos de arcilla. — [Getty](https://getty.edu/news/how-did-ancient-greeks-and-romans-celebrate-special-occasions), [Ancient Rome Live](https://ancientromelive.org/?p=6998)
+  - Ojo: que los amos «servían» a los esclavos no es seguro → «según algunos autores».
+- Por qué: une el formato «¿Sobrevivirías?» con Navidad y Roma (el legionario y el Coliseo funcionaron). Elegí A o B: ¿amo o esclavo?
+- Pregunta: «¿Qué elegías ser en las Saturnales: amo o esclavo?»
+
+### S21. Cayó 10.000 metros sin paracaídas y sobrevivió — Short · RÉCORD · 10 AÑOS DE SU MUERTE (23/12/2016)
+- ES: «¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí» (54)
+- EN: «Could You Survive a 33,000 ft Fall? She Did» (43) → mejor: «She Fell 33,000 Feet Without a Parachute and Survived» (53)
+- Datos:
+  - Récord Guinness: Vesna Vulović, azafata, sobrevivió a una caída de **10.160 m** cuando explotó el vuelo 367 de JAT sobre Checoslovaquia (26/1/1972). — [Guinness](https://www.guinnessworldrecords.com/world-records/highest-fall-survived-without-parachute), [Wikipedia](https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87)
+  - Fue la única sobreviviente; quedó atrapada en la cola del avión, que cayó en una ladera con árboles. Ni siquiera tenía que estar en ese vuelo: la confundieron con otra azafata llamada Vesna. — [Guinness](https://www.guinnessworldrecords.com/news/2022/4/how-vesna-vulovic-survived-the-highest-fall-ever-with-no-parachute-697786), [IFLScience](https://www.iflscience.com/vesna-vulovic-the-woman-who-fell-over-10000-meters-and-miraculously-survived-80340)
+  - En 1985 Paul McCartney le entregó el certificado de Guinness. Murió el 23/12/2016 en Belgrado. — [Guinness](https://www.guinnessworldrecords.com/news/2022/4/how-vesna-vulovic-survived-the-highest-fall-ever-with-no-parachute-697786), [Wikipedia](https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87)
+  - Ojo: circula una teoría de que el avión fue derribado; la versión oficial es una bomba → usar la oficial. No mezclar con M16 el mismo día.
+- Por qué: récord + supervivencia extrema (el formato radar hq de «eyectarte», 1,2 M). Publicar el 23/12.
+- Pregunta: «¿Vos volverías a subirte a un avión?»
