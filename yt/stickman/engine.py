@@ -336,7 +336,9 @@ def camera(seg, u, tl, D, focus, zmax=None):
         z = 1.0 + 0.08 * u
     if kind not in ("wide",):  # golpe de zoom al entrar a cada bloque
         z *= 1 + (0.05 if CLEAN else 0.09) * (1 - ease_out(clamp(tl / 0.3)))
-    if D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'cortes' cada ~2,4 s: reencuadre seco (nunca plano quieto)
+    if CLEAN and D > 3.5 and kind not in ("pan_left", "pan_right", "wide") and not zmax:
+        z *= 1 + 0.22 * ease(clamp((tl - 0.6) / (D - 0.6)))  # un solo acercamiento lento al personaje
+    if not CLEAN and D > 2.6 and kind not in ("pan_left", "pan_right"):  # 'cortes' cada ~2,4 s: reencuadre seco (nunca plano quieto)
         c, tc = cut_index(tl, D)
         cz = CUT_ZOOM_CLEAN if CLEAN else CUT_ZOOM
         prev, cur = cz[(c - 1) % len(cz)] if c else 1.0, cz[c % len(cz)]
@@ -345,8 +347,6 @@ def camera(seg, u, tl, D, focus, zmax=None):
     if zmax:
         z = min(z, zmax)
     k = clamp((z - 1) * 2.2)
-    if CLEAN:  # en los primeros planos, encuadrar la cara
-        fy -= 150 * clamp((z - 1.15) / 0.6)
     if kind not in ("pan_left", "pan_right"):
         cx = lerp(W / 2, fx, k)
     cy = lerp(H / 2, fy, k)
@@ -359,6 +359,17 @@ def camera(seg, u, tl, D, focus, zmax=None):
 CUT_EVERY = 2.4
 CUT_ZOOM = (1.0, 1.14, 1.05, 1.2)
 CUT_ZOOM_CLEAN = (1.0, 1.75, 1.25, 2.05)  # general, primer plano, medio, primerísimo
+
+
+LYING = ("sleep", "lie", "die", "fall")
+
+
+def face_point(tr, tl):
+    """Punto a encuadrar: la cara del personaje (también si está acostado), un poco por debajo para que entre el cuerpo."""
+    hx, hy = tr.head_pos(tl)
+    if tr.do in LYING:
+        hx, hy = hx - 120 * tr.facing * tr.scale, GY - 160
+    return hx, hy + 110 * tr.scale
 
 
 def cut_index(tl, D):
@@ -609,12 +620,17 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             fid = seg.get("focus")
             for tr in tracks[i]:
                 if (fid and tr.id == fid) or (not fid and tr.type == "stickman" and focus is None):
-                    focus = (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
+                    focus = face_point(tr, tl) if CLEAN else (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
             zmax = None
             xs = [tr.x_at(tl) for tr in tracks[i]]
             cut = cut_index(tl, D)[0] if seg.get("cam", "punch") not in ("pan_left", "pan_right", "wide") else 0
             if not fid and focus and len(xs) > 1 and max(xs) - min(xs) > W * 0.3:
-                if cut % 2:  # plano / contraplano: en los cortes impares, primer plano de uno de ellos
+                if CLEAN:  # varios personajes: siempre encuadrar a todos, enteros (nada de zooms al vacío)
+                    ex = xs + [face_point(tr, tl)[0] for tr in tracks[i]]
+                    span = max(ex) - min(ex)
+                    focus = ((max(ex) + min(ex)) / 2, focus[1])
+                    zmax = max(1.0, W / (span + 560))
+                elif cut % 2:  # plano / contraplano: en los cortes impares, primer plano de uno de ellos
                     tr = tracks[i][(cut // 2) % len(tracks[i])]
                     focus = (tr.x_at(tl), GY - HEIGHT.get(tr.type, 300) * tr.scale * 0.55)
                 else:  # varios personajes separados: encuadrar a todos, no sólo a Palito
