@@ -83,3 +83,8 @@ Patrones vistos (dic. 2026):
 - Misterios-es: los Shorts nuevos (Vuelo 19, Flannan, Dostoievski) quedaron en 19-262 vistas por tomas negras/vacías (búsquedas de imagen demasiado específicas o con «night/dark») e imágenes que no tenían nada que ver. Ya está arreglado en el render (búsquedas más cortas → imagen IA → repetir una imagen del video) y el tono es menos oscuro. Regla: búsquedas de 2-3 palabras, claras, y `wiki:` sólo para personas o lugares famosos.
 - Mitos de stickman: final propio («comentá qué mito querés que desmintamos»), sin barra de «supervivencia».
 - Los guiones con fecha (Navidad, aniversarios) llevan esa fecha en el nombre del archivo: dosificar no los sube antes del día anterior.
+
+### Fondos y escenarios siempre en contexto (pedido del usuario, 21/12)
+- Todo tiene que ver con lo que se cuenta: un partido → estadio (`stadium`/`pitch`); hotel, casa, oficina → `room`; gala o palacio → `gala`; museo, teatro o armería → `museum`; selva, playa o montaña sólo si la historia pasa ahí.
+- El `ai` (fondo IA) describe el lugar real de la escena, y el `scene` (dibujado) es el respaldo cuando no hay IA: los dos tienen que coincidir. Nunca dejar el escenario por defecto (selva) en un video de fútbol.
+- Cámara: pocos zooms y con sentido, siempre al personaje del que se habla (estilo limpio).
