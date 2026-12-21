@@ -90,6 +90,8 @@ Patrones vistos (dic. 2026):
 - stickman-en casi no arranca (730 vistas en total): en inglés probar mitos y famosos (no «Could You Survive…» genérico) y pasarle los temas que mejor andan en español.
 - GitHub corre `dosificar` 1 vez por día aunque tenga 4 horarios: la tarea diaria lo relanza a mano si la cola está vacía, para no perder subidas.
 - Los pedidos de los comentarios (Taremi, Andy Najar) se hacen al día siguiente y se responde avisando.
+- Horario de subida (mediana de vistas por hora de publicación): lo que sale entre las 12 y las 21 UTC rinde mucho más; de noche y de madrugada casi nada (sobre todo misterios y stickman). Ventanas: ES 12-23 UTC (9-20 h de Argentina), EN 14-23 UTC (9-18 h de Nueva York). Fuera de la ventana el video se programa solo.
+- El cupo gratis de fondos IA (Cloudflare, 10.000 «neurons» por día) se terminó a la tarde: lo que se renderiza después usa los escenarios dibujados. No encolar de golpe más de ~20 Shorts con IA por día.
 
 ### Fondos y escenarios siempre en contexto (pedido del usuario, 21/12)
 - Todo tiene que ver con lo que se cuenta: un partido → estadio (`stadium`/`pitch`); hotel, casa, oficina → `room`; gala o palacio → `gala`; museo, teatro o armería → `museum`; selva, playa o montaña sólo si la historia pasa ahí.
