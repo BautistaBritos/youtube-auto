@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-21 · 👍0 · «¿Cuál de estos mitos te creías?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mitos de la historia que todos creen (y son mentira)](https://youtu.be/x1EclqFstLA)
+- **stickman-en** 2026-12-21 · 👍0 · «Which of these myths did you believe?
+👇 And comment what you want to see next: we make the most requested ones.» — en [History Myths Everyone Believes (That Are Totally False)](https://youtu.be/05YibfVayyg)
 - **futbol-en** 2026-12-21 · 👍0 · «Which of the eight secrets didn't you know?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Messi and Ronaldo: 8 Secrets Almost Nobody Knows](https://youtu.be/CYFKqqHVJeQ)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Cuál de los ocho secretos no sabías?
