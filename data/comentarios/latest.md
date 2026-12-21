@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-21 · 👍0 · «¿Hizo bien en elegir Honduras?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Llegó a EE.UU. de chico y a los 17 fue el mejor novato de la](https://youtu.be/MaazTXiIG38)
+- **futbol-es** 2026-12-21 · 👍0 · «¿Chilena de Taremi o rabona de Lamela?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Taremi hizo una chilena al 94' en la Champions y quedó afuer](https://youtu.be/guq9TKHo_6s)
 - **stickman-en** 2026-12-21 · 👍0 · «Could you last a day in 50 lb of armor?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Knights Didn't Need a Crane to Get on Their Horses #shorts](https://youtu.be/5iSeiZsuGfY)
 - **stickman-en** 2026-12-21 · 👍0 · «What history fact blew your mind?
