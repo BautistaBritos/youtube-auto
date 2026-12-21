@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-21 · 👍0 · «Which of the four verdicts felt the most unfair?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Whitebeard, Ace, Luffy and Goku: 4 Fights Fans Still Argue A](https://youtu.be/l9audWN6NBA)
 - **stickman-es** 2026-12-21 · 👍0 · «😮» — en [Los caballeros no necesitaban grúa para subir al caballo #sh](https://youtu.be/K6yP_6dS3uk)
 - **anime-en** 2026-12-21 · 👍0 · «Goku is Goku 
 Luffy is cooked» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](https://youtu.be/rwHLlzPe6zg)
