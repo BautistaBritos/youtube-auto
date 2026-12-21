@@ -2,6 +2,22 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-21 · 👍0 · «¿Vos cómo escapabas?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se quemaron 13.200 casas y solo se registraron 6 muertos #sh](https://youtu.be/a1TaQSYct6U)
+- **stickman-es** 2026-12-21 · 👍0 · «¿Pirámides o Gran Muralla: dónde durabas más?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías construyendo la Gran Muralla china? #shorts](https://youtu.be/1eIZNXsaD7w)
+- **stickman-en** 2026-12-21 · 👍0 · «How would you escape?
+👇 And comment what you want to see next: we make the most requested ones.» — en [13,200 Houses Burned... and Only 6 Deaths Were Recorded #sho](https://youtu.be/1MEFr-fPbUo)
+- **stickman-en** 2026-12-21 · 👍0 · «Pyramids or Great Wall: where would you last longer?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could You Survive Building the Great Wall of China? #shorts](https://youtu.be/YXK3ZLV1BYo)
+- **futbol-es** 2026-12-21 · 👍0 · «¿Qué ídolo de hoy haría esto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Maradona jugó en el barro, contra su club, para salvar a un ](https://youtu.be/_jSW5ccWsRI)
+- **futbol-es** 2026-12-21 · 👍0 · «¿Lo tendrían que haber hecho jugar?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Ronaldo convulsionó horas antes de la final del 98... y jugó](https://youtu.be/Vav3_wo1ABs)
+- **futbol-en** 2026-12-21 · 👍0 · «Which star today would do this?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Maradona Played in a Mud Field to Save a Sick Child #shorts](https://youtu.be/brFA1ivT97c)
+- **futbol-en** 2026-12-21 · 👍0 · «Should he have played?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldo Had a Seizure Hours Before the World Cup Final #shor](https://youtu.be/YOGPSmqPsPc)
 - **misterios-en** 2026-12-20 · 👍0 · «Good video!» — en [Chernobyl: What the HBO Show Didn't Tell You](https://youtu.be/ryxiNezxkvc)
 - **stickman-es** 2026-12-20 · 👍0 · «¿Te eyectabas o intentabas aterrizar?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías si te eyectás de un avión de combate? #shorts](https://youtu.be/Lg4tml37o4U)
