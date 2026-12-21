@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-21 · 👍0 · «¿Vos hubieras aguantado tanto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Siguió peleando la guerra 29 años después de que terminó #sh](https://youtu.be/QNszBYJo9Ss)
 - **futbol-en** 2026-12-21 · 👍0 · «Did he make the right choice?
 👇 And comment what you want to see next: we make the most requested ones.» — en [He Moved to the US as a Kid. At 17 He Was MLS's Best Rookie ](https://youtu.be/soTZhUi0M3I)
 - **futbol-en** 2026-12-21 · 👍0 · «Taremi's bicycle kick or Lamela's rabona?
