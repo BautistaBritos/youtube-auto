@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-21 · 👍0 · «What if Barça had never signed him?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Needed Growth Injections... Barcelona Paid for Them #s](https://youtu.be/GmQ8AbZbqdY)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Vos cómo escapabas?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Se quemaron 13.200 casas y solo se registraron 6 muertos #sh](https://youtu.be/a1TaQSYct6U)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Pirámides o Gran Muralla: dónde durabas más?
