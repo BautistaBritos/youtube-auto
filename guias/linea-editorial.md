@@ -93,6 +93,11 @@ Patrones vistos (dic. 2026):
 - Horario de subida (mediana de vistas por hora de publicación): lo que sale entre las 12 y las 21 UTC rinde mucho más; de noche y de madrugada casi nada (sobre todo misterios y stickman). Ventanas: ES 12-23 UTC (9-20 h de Argentina), EN 14-23 UTC (9-18 h de Nueva York). Fuera de la ventana el video se programa solo.
 - El cupo gratis de fondos IA (Cloudflare, 10.000 «neurons» por día) se terminó a la tarde: lo que se renderiza después usa los escenarios dibujados. No encolar de golpe más de ~20 Shorts con IA por día.
 
+### Temas: siempre famosos (pedido del usuario, 21/12)
+- Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
+- Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.
+- Videos LARGOS: al menos uno por semana en cada canal (también anime). Se pueden armar reusando los Shorts que más rindieron (`scripts/generadores/recopilar.py`, y en anime `anime_largo1.py` como modelo), siempre con temas famosos en el título.
+
 ### Fondos y escenarios siempre en contexto (pedido del usuario, 21/12)
 - Todo tiene que ver con lo que se cuenta: un partido → estadio (`stadium`/`pitch`); hotel, casa, oficina → `room`; gala o palacio → `gala`; museo, teatro o armería → `museum`; selva, playa o montaña sólo si la historia pasa ahí.
 - El `ai` (fondo IA) describe el lugar real de la escena, y el `scene` (dibujado) es el respaldo cuando no hay IA: los dos tienen que coincidir. Nunca dejar el escenario por defecto (selva) en un video de fútbol.
