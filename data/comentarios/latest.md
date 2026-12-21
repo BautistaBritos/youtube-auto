@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-21 · 👍0 · «Could you last a day in 50 lb of armor?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Knights Didn't Need a Crane to Get on Their Horses #shorts](https://youtu.be/5iSeiZsuGfY)
+- **stickman-en** 2026-12-21 · 👍0 · «What history fact blew your mind?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Cleopatra Lived Closer to the Moon Landing Than the Pyramids](https://youtu.be/ZrmGo5QGHls)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Aguantarías un día con 25 kg de armadura?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los caballeros no necesitaban grúa para subir al caballo #sh](https://youtu.be/K6yP_6dS3uk)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Qué dato de la historia te voló la cabeza?
