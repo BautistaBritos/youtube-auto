@@ -1,0 +1,291 @@
+{
+  "id": "2026-12-21-w-andy-najar",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Llegó a EE.UU. de chico y a los 17 fue el mejor novato de la MLS",
+  "hook": "A LOS 17 AÑOS",
+  "thumbnail_text": "A LOS 17 AÑOS",
+  "music": "carefree",
+  "comment_q": "¿Hizo bien en elegir Honduras?",
+  "description": "Andy Najar: de Honduras a Washington, novato del año de la MLS 2010 con el D.C. United, y eligió jugar para Honduras y no para Estados Unidos.",
+  "hashtags": [
+    "#andynajar",
+    "#najar",
+    "#honduras",
+    "#dcunited",
+    "#mls",
+    "#anderlecht",
+    "#historiareal",
+    "#latinos",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "andy najar",
+    "andy najar historia",
+    "najar dc united",
+    "novato del año mls",
+    "najar honduras",
+    "futbolistas hondureños",
+    "najar anderlecht",
+    "latinos en la mls",
+    "seleccion de honduras",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Llegó a EE.UU. de chico y a los 17 fue el mejor novato de la MLS",
+      "hook": "A LOS 17 AÑOS",
+      "description": "Andy Najar: de Honduras a Washington, novato del año de la MLS 2010 con el D.C. United, y eligió jugar para Honduras y no para Estados Unidos.",
+      "comment_q": "¿Hizo bien en elegir Honduras?",
+      "loop": "Y todo empezó así:",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "A los diecisiete años fue el mejor novato de toda la MLS.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "A LOS 17 AÑOS"
+        },
+        {
+          "text": "Es Andy Najar. Nació en Honduras y de chico se fue a vivir a Washington con su familia.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "walk",
+              "face": "normal",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "ANDY NAJAR"
+        },
+        {
+          "text": "Lo vieron jugar, entró a las inferiores del D.C. United y en dos mil diez ganó el premio al novato del año de la MLS.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "NOVATO DEL AÑO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En Estados Unidos querían que jugara para su selección. Pero él eligió Honduras, el país donde nació.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "usa10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1B2A5C",
+                "numcol": "#1B2A5C",
+                "socks": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "sad"
+            },
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": "14"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "ELIGIÓ HONDURAS"
+        },
+        {
+          "text": "Después jugó años en el Anderlecht de Bélgica y en la selección de Honduras. ¿Hizo bien en elegir Honduras? Comentalo.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "¿HIZO BIEN?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

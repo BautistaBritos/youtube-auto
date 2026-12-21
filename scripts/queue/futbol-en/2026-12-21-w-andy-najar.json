@@ -1,0 +1,292 @@
+{
+  "id": "2026-12-21-w-andy-najar",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "He Moved to the US as a Kid. At 17 He Was MLS's Best Rookie",
+  "hook": "AT 17",
+  "thumbnail_text": "AT 17",
+  "music": "carefree",
+  "comment_q": "Did he make the right choice?",
+  "description": "Andy Najar: from Honduras to Washington, 2010 MLS Rookie of the Year with D.C. United, and he chose Honduras over the USA.",
+  "hashtags": [
+    "#andynajar",
+    "#najar",
+    "#honduras",
+    "#dcunited",
+    "#mls",
+    "#anderlecht",
+    "#truestory",
+    "#usmnt",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "andy najar",
+    "andy najar story",
+    "najar dc united",
+    "mls rookie of the year 2010",
+    "najar honduras or usa",
+    "honduran footballers",
+    "najar anderlecht",
+    "latinos in mls",
+    "honduras national team",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Moved to the US as a Kid. At 17 He Was MLS's Best Rookie",
+      "hook": "AT 17",
+      "description": "Andy Najar: from Honduras to Washington, 2010 MLS Rookie of the Year with D.C. United, and he chose Honduras over the USA.",
+      "comment_q": "Did he make the right choice?",
+      "loop": "And it all started like this:",
+      "music": "carefree",
+      "segments": [
+        {
+          "text": "At seventeen, he was the best rookie in all of MLS.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "AT 17"
+        },
+        {
+          "text": "This is Andy Najar. Born in Honduras, he moved to Washington with his family as a kid.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": ""
+              },
+              "x": 0.5,
+              "do": "walk",
+              "face": "normal",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "ANDY NAJAR"
+        },
+        {
+          "text": "Scouts saw him play, he joined D.C. United's academy, and in 2010 he won MLS Rookie of the Year.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "ROOKIE OF THE YEAR"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "MLS stadium in Washington D.C., sunny evening, fans in black and red, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The US wanted him for their national team. But he chose Honduras, the country where he was born.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "usa10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1B2A5C",
+                "numcol": "#1B2A5C",
+                "socks": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.3,
+              "do": "point",
+              "face": "sad"
+            },
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": "14"
+              },
+              "x": 0.7,
+              "do": "shrug",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "HE CHOSE HONDURAS"
+        },
+        {
+          "text": "Later he spent years at Anderlecht in Belgium and played for Honduras. Did he make the right choice? Tell me.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#0F47AF",
+                "numcol": "#0F47AF",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "RIGHT CHOICE?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "Honduras national stadium full of fans in blue and white, sunny afternoon",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "najar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#D2122E",
+                "socks": "#141414",
+                "num": "14"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

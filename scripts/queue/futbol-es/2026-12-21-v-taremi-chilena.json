@@ -1,0 +1,338 @@
+{
+  "id": "2026-12-21-v-taremi-chilena",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Taremi hizo una chilena al 94' en la Champions y quedó afuera",
+  "hook": "CHILENA AL 94'",
+  "thumbnail_text": "CHILENA AL 94'",
+  "music": "funky-chunk",
+  "comment_q": "¿Chilena de Taremi o rabona de Lamela?",
+  "description": "Cuartos de la Champions 2021 en Sevilla: Porto 1-0 Chelsea con chilena de Taremi al 94'. No alcanzó (ida 0-2) y el Chelsea fue campeón. Finalista del Puskás 2021.",
+  "hashtags": [
+    "#taremi",
+    "#mehditaremi",
+    "#porto",
+    "#chelsea",
+    "#championsleague",
+    "#chilena",
+    "#puskas",
+    "#iran",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "taremi chilena chelsea",
+    "gol de taremi",
+    "porto chelsea 2021",
+    "premio puskas 2021",
+    "mehdi taremi",
+    "mejores chilenas de la historia",
+    "taremi inter",
+    "goles de chilena champions",
+    "porto champions 2021",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Taremi hizo una chilena al 94' en la Champions y quedó afuera",
+      "hook": "CHILENA AL 94'",
+      "description": "Cuartos de la Champions 2021 en Sevilla: Porto 1-0 Chelsea con chilena de Taremi al 94'. No alcanzó (ida 0-2) y el Chelsea fue campeón. Finalista del Puskás 2021.",
+      "comment_q": "¿Chilena de Taremi o rabona de Lamela?",
+      "loop": "Y lo más loco es que",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Taremi hizo una chilena al noventa y cuatro en la Champions... y quedó afuera.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "CHILENA AL 94'"
+        },
+        {
+          "text": "Cuartos de final de dos mil veintiuno, Porto contra Chelsea. Por la pandemia, los dos partidos se jugaron en Sevilla, sin público.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "normal",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "che7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "smug",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "pop": "PORTO vs CHELSEA"
+        },
+        {
+          "text": "El Chelsea había ganado la ida dos a cero. En la vuelta, en el último minuto, Taremi se tiró de espaldas y la clavó en el ángulo.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "mendy",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "¡GOLAZO!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Porto ganó uno a cero, pero no alcanzó: el Chelsea pasó y después fue campeón de Europa.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "che7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "Y QUEDÓ AFUERA"
+        },
+        {
+          "text": "Ese gol quedó entre los tres finalistas del premio Puskás, el del mejor gol del año. Ganó Lamela con una rabona. ¿Cuál era más lindo? Comentalo.",
+          "ai": "elegant football awards gala stage with screens, spotlights, audience in suits",
+          "scene": "gala",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D32F2F",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "pop": "FINALISTA DEL PUSKÁS"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "elegant football awards gala stage with screens, spotlights, audience in suits",
+          "scene": "gala",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

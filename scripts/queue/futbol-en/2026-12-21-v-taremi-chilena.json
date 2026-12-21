@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-21-v-taremi-chilena",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Taremi Scored a 94th-Minute Bicycle Kick... and Still Lost",
+  "hook": "BICYCLE KICK 94'",
+  "thumbnail_text": "BICYCLE KICK 94'",
+  "music": "funky-chunk",
+  "comment_q": "Taremi's bicycle kick or Lamela's rabona?",
+  "description": "2021 Champions League quarter-final in Seville: Porto 1-0 Chelsea, Taremi bicycle kick in the 94th. Not enough (0-2 first leg) and Chelsea won it all. 2021 Puskás finalist.",
+  "hashtags": [
+    "#taremi",
+    "#mehditaremi",
+    "#porto",
+    "#chelsea",
+    "#championsleague",
+    "#bicyclekick",
+    "#puskas",
+    "#iran",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "taremi bicycle kick chelsea",
+    "taremi goal",
+    "porto chelsea 2021",
+    "puskas award 2021",
+    "mehdi taremi",
+    "best bicycle kicks ever",
+    "taremi inter",
+    "champions league bicycle kick",
+    "porto champions league 2021",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Taremi Scored a 94th-Minute Bicycle Kick... and Still Lost",
+      "hook": "BICYCLE KICK 94'",
+      "description": "2021 Champions League quarter-final in Seville: Porto 1-0 Chelsea, Taremi bicycle kick in the 94th. Not enough (0-2 first leg) and Chelsea won it all. 2021 Puskás finalist.",
+      "comment_q": "Taremi's bicycle kick or Lamela's rabona?",
+      "loop": "And the craziest part is that",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Taremi scored a 94th-minute bicycle kick in the Champions League... and still went out.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "BICYCLE KICK 94'"
+        },
+        {
+          "text": "2021 quarter-final, Porto against Chelsea. Because of the pandemic, both legs were played in Seville, with no fans.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "normal",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "che7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "smug",
+              "face": "smug",
+              "facing": "left"
+            }
+          ],
+          "pop": "PORTO vs CHELSEA"
+        },
+        {
+          "text": "Chelsea had won the first leg two-nil. In the second leg, in the last minute, Taremi threw himself backwards and buried it in the top corner.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "mendy",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "meter": 100,
+          "pop": "WHAT A GOAL!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Porto won one-nil, but it wasn't enough: Chelsea went through and then won the whole thing.",
+          "ai": "Seville stadium at night in 2021, empty stands, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "facepalm",
+              "face": "sad",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "che7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#034694",
+              "kit": {
+                "shorts": "#034694",
+                "numcol": "#FFFFFF",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "AND HE WENT OUT"
+        },
+        {
+          "text": "That goal made the final three for the Puskás Award, the goal of the year. Lamela won with a rabona. Which one was better? Tell me.",
+          "ai": "elegant football awards gala stage with screens, spotlights, audience in suits",
+          "scene": "gala",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D32F2F",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "pop": "PUSKÁS FINALIST"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "elegant football awards gala stage with screens, spotlights, audience in suits",
+          "scene": "gala",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "taremi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#0047AB",
+                "shorts": "#0047AB",
+                "numcol": "#0047AB",
+                "socks": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
