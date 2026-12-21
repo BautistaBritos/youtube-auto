@@ -1,0 +1,290 @@
+{
+  "id": "2026-12-21-x-149-a-0",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "It Ended 149-0... and Every Goal Was an Own Goal",
+  "hook": "149 - 0",
+  "thumbnail_text": "149 - 0",
+  "music": "sneaky-snitch",
+  "comment_q": "What would you have done?",
+  "description": "Madagascar, 2002: SO l'Emyrne scored 149 own goals to protest a penalty. The biggest scoreline in football history.",
+  "hashtags": [
+    "#records",
+    "#footballrecords",
+    "#madagascar",
+    "#thrashing",
+    "#owngoal",
+    "#weirdfootball",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "149 0 match",
+    "biggest scoreline in football history",
+    "149 own goals",
+    "adema emyrne",
+    "biggest win ever",
+    "own goals on purpose",
+    "madagascar football",
+    "weirdest football match ever",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "It Ended 149-0... and Every Goal Was an Own Goal",
+      "hook": "149 - 0",
+      "description": "Madagascar, 2002: SO l'Emyrne scored 149 own goals to protest a penalty. The biggest scoreline in football history.",
+      "comment_q": "What would you have done?",
+      "loop": "And that's how",
+      "serie": {
+        "name": "Impossible Football Records",
+        "n": 1
+      },
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "A match ended 149 to nothing. All own goals.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "emy4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "4"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "149 - 0"
+        },
+        {
+          "text": "It happened in Madagascar in 2002. Stade Olympique l'Emyrne were furious about a penalty given against them the game before.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.7,
+              "do": "hold",
+              "face": "smug",
+              "prop": "red",
+              "facing": "left"
+            }
+          ],
+          "pop": "A DISPUTED PENALTY"
+        },
+        {
+          "text": "So, in protest, from kick-off they started kicking the ball into their own net. Over and over.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "kick",
+              "face": "angry"
+            },
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "OWN GOALS, ON PURPOSE"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "AS Adema won one hundred and forty-nine to nil without doing much at all. And the federation suspended the coach and several players.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "shrug",
+              "face": "happy"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.72,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "SUSPENDED"
+        },
+        {
+          "text": "It's the biggest scoreline in football history. What would you have done? Tell me.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "4"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "WORLD RECORD"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

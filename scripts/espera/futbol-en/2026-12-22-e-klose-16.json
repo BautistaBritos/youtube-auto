@@ -1,0 +1,322 @@
+{
+  "id": "2026-12-22-e-klose-16",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Klose Broke Ronaldo's Record in the 7-1 Against Brazil",
+  "hook": "16 GOALS",
+  "thumbnail_text": "16 GOALS",
+  "music": "sneaky-snitch",
+  "comment_q": "Can Messi or Mbappé beat Klose?",
+  "description": "Miroslav Klose, 16 World Cup goals: he passed Ronaldo (15) in the 2014 semi-final, Germany 7-1 Brazil, in Brazil.",
+  "hashtags": [
+    "#klose",
+    "#germany",
+    "#brazil",
+    "#7to1",
+    "#worldcup2014",
+    "#ronaldo",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "klose 16 goals",
+    "world cup all time top scorer",
+    "germany 7 1 brazil",
+    "klose ronaldo record",
+    "mineirazo",
+    "2014 world cup semi final",
+    "mbappe klose record",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Klose Broke Ronaldo's Record in the 7-1 Against Brazil",
+      "hook": "16 GOALS",
+      "description": "Miroslav Klose, 16 World Cup goals: he passed Ronaldo (15) in the 2014 semi-final, Germany 7-1 Brazil, in Brazil.",
+      "comment_q": "Can Messi or Mbappé beat Klose?",
+      "loop": "That's why they say",
+      "serie": {
+        "name": "Impossible Football Records",
+        "n": 3
+      },
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Klose stole Ronaldo's record in the seven-one against Brazil.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "16 GOALS"
+        },
+        {
+          "text": "It's Miroslav Klose. He played four World Cups for Germany and before 2014 he already had fifteen goals, level with Brazil's Ronaldo.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.72,
+              "do": "smug",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "15 vs 15"
+        },
+        {
+          "text": "A World Cup semi-final in Brazil. Germany scored five against Brazil in the first half. One was Klose's: goal number sixteen.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "bra1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "GOAL 16"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "He took the record from Ronaldo in Brazil, against Brazil, in their worst defeat ever: seven-one.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "7 - 1"
+        },
+        {
+          "text": "And his record still stands. Can Messi or Mbappé beat it? Tell me.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "WHO BEATS IT?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-22-d-archie-13",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "He Scored 13 Goals in One World Cup Qualifier",
+  "hook": "13 GOALS",
+  "thumbnail_text": "13 GOALS",
+  "music": "funky-chunk",
+  "comment_q": "How many goals have you scored in one game?",
+  "description": "April 2001: Australia 31-0 American Samoa, the biggest international win ever. Archie Thompson scored 13, a world record.",
+  "hashtags": [
+    "#australia",
+    "#archiethompson",
+    "#records",
+    "#thrashing",
+    "#qualifiers",
+    "#worldcup",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "australia 31 0 american samoa",
+    "archie thompson 13 goals",
+    "biggest international win",
+    "most goals in one game",
+    "american samoa football",
+    "2002 world cup qualifiers",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "He Scored 13 Goals in One World Cup Qualifier",
+      "hook": "13 GOALS",
+      "description": "April 2001: Australia 31-0 American Samoa, the biggest international win ever. Archie Thompson scored 13, a world record.",
+      "comment_q": "How many goals have you scored in one game?",
+      "loop": "All because of this:",
+      "serie": {
+        "name": "Impossible Football Records",
+        "n": 2
+      },
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "One player scored thirteen goals in a single World Cup qualifier.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "13 GOALS"
+        },
+        {
+          "text": "April 2001: Australia against American Samoa. Samoa had passport problems and played several eighteen-year-olds.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "asm1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1B2A5C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "1"
+              },
+              "x": 0.72,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "AUSTRALIA vs SAMOA"
+        },
+        {
+          "text": "It finished thirty-one to nil, the biggest win in international football history.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "asm1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1B2A5C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "1"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "31 - 0"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Archie Thompson scored thirteen of them: the world record for one player in an international match.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "WORLD RECORD"
+        },
+        {
+          "text": "The craziest part? The official count first said thirty-two to nil, and it had to be corrected. How many goals have you scored in one game? Tell me.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "HOW MANY HAVE YOU SCORED?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "id": "2026-12-22-d-archie-13",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Metió 13 goles en un partido de eliminatorias: 31 a 0",
+  "hook": "13 GOLES",
+  "thumbnail_text": "13 GOLES",
+  "music": "funky-chunk",
+  "comment_q": "¿Cuántos goles hiciste vos en un partido?",
+  "description": "Abril 2001: Australia 31-0 Samoa Americana, la goleada más grande entre selecciones. Archie Thompson hizo 13, récord mundial.",
+  "hashtags": [
+    "#australia",
+    "#archiethompson",
+    "#records",
+    "#goleada",
+    "#eliminatorias",
+    "#mundial",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "australia 31 0 samoa americana",
+    "archie thompson 13 goles",
+    "goleada mas grande de la historia",
+    "record de goles en un partido",
+    "samoa americana",
+    "eliminatorias mundial 2002",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Metió 13 goles en un partido de eliminatorias: 31 a 0",
+      "hook": "13 GOLES",
+      "description": "Abril 2001: Australia 31-0 Samoa Americana, la goleada más grande entre selecciones. Archie Thompson hizo 13, récord mundial.",
+      "comment_q": "¿Cuántos goles hiciste vos en un partido?",
+      "loop": "Y todo por esto:",
+      "serie": {
+        "name": "Récords imposibles del fútbol",
+        "n": 2
+      },
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Un jugador metió trece goles en un solo partido de eliminatorias para el Mundial.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "13 GOLES"
+        },
+        {
+          "text": "Abril de dos mil uno: Australia contra Samoa Americana. Samoa tenía problemas de pasaportes y jugó con varios chicos de dieciocho años.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "asm1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1B2A5C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "1"
+              },
+              "x": 0.72,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "AUSTRALIA vs SAMOA"
+        },
+        {
+          "text": "Terminó treinta y uno a cero, la goleada más grande de la historia en un partido internacional.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "asm1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1B2A5C",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "1"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "31 - 0"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Archie Thompson hizo trece de esos goles: récord mundial de goles de un jugador en un partido de selecciones.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "RÉCORD MUNDIAL"
+        },
+        {
+          "text": "¿Y lo más loco? La cuenta oficial primero decía treinta y dos a cero, y la tuvieron que corregir. ¿Cuántos goles hiciste vos en un partido? Comentalo.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "¿CUÁNTOS HICISTE VOS?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "football stadium in Australia in 2001, sunny day, almost empty stands, green pitch, scoreboard",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "thompson",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFCD00",
+              "kit": {
+                "shorts": "#00843D",
+                "numcol": "#00843D",
+                "socks": "#FFCD00",
+                "num": "9"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-22-e-klose-16",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Klose le robó el récord a Ronaldo en el 7 a 1 contra Brasil",
+  "hook": "16 GOLES",
+  "thumbnail_text": "16 GOLES",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Messi o Mbappé pueden pasar a Klose?",
+  "description": "Miroslav Klose, 16 goles en Mundiales: pasó a Ronaldo (15) en la semifinal de 2014, Alemania 7-1 Brasil, en Brasil.",
+  "hashtags": [
+    "#klose",
+    "#alemania",
+    "#brasil",
+    "#7a1",
+    "#mundial2014",
+    "#ronaldo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "klose 16 goles",
+    "maximo goleador de los mundiales",
+    "alemania 7 1 brasil",
+    "klose ronaldo record",
+    "mineirazo",
+    "mundial 2014 semifinal",
+    "mbappe record klose",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Klose le robó el récord a Ronaldo en el 7 a 1 contra Brasil",
+      "hook": "16 GOLES",
+      "description": "Miroslav Klose, 16 goles en Mundiales: pasó a Ronaldo (15) en la semifinal de 2014, Alemania 7-1 Brasil, en Brasil.",
+      "comment_q": "¿Messi o Mbappé pueden pasar a Klose?",
+      "loop": "Y por eso dicen que",
+      "serie": {
+        "name": "Récords imposibles del fútbol",
+        "n": 3
+      },
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Klose le sacó el récord a Ronaldo en el siete a uno.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "16 GOLES"
+        },
+        {
+          "text": "Es Miroslav Klose. Jugó cuatro Mundiales con Alemania y antes de dos mil catorce ya tenía quince goles, igual que el Ronaldo brasileño.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "ronaldo9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "9"
+              },
+              "x": 0.72,
+              "do": "smug",
+              "face": "smug",
+              "facing": "left",
+              "look": {
+                "hairstyle": "bald",
+                "hair": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "15 vs 15"
+        },
+        {
+          "text": "Semifinal del Mundial en Brasil. Alemania le hizo cinco goles a Brasil en el primer tiempo. Y uno fue de Klose: el gol dieciséis.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "bra1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "EL GOL 16"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Le sacó el récord a Ronaldo en Brasil, contra Brasil, en la peor derrota de su historia: siete a uno.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "bra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "sit",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "7 - 1"
+        },
+        {
+          "text": "Y su récord sigue en pie. ¿Messi o Mbappé lo pueden pasar? Comentalo.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "¿QUIÉN LO PASA?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "huge Brazilian World Cup stadium in 2014, crowd in yellow shirts crying, sunny evening, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "klose",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
