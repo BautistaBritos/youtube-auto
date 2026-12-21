@@ -11,6 +11,7 @@ voice_rate: "+14%"
 voice_rate_short: "+22%"
 voice_pitch: "+0Hz"
 meter_label: "POWER"
+brand: "Anime Uncovered"
 style:
   accent: "#FF3D6E"
 upload:

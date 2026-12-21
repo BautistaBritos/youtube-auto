@@ -25,6 +25,14 @@ def _check_segments(segs, where, errors, engine=None):
     for i, s in enumerate(segs):
         if not isinstance(s.get("text"), str) or len(s["text"].strip()) < 5:
             errors.append(f"{where}.segments[{i}]: falta 'text'")
+        if engine == "muneco":
+            from .muneco.chars import CHARS, POSES
+            for a in s.get("chars", []):
+                if a.get("c") not in CHARS:
+                    errors.append(f"{where}.segments[{i}]: muñeco desconocido {a.get('c')!r} (opciones: {sorted(CHARS)})")
+                if a.get("pose", "idle") not in POSES:
+                    errors.append(f"{where}.segments[{i}]: pose desconocida {a.get('pose')!r}")
+            continue
         if engine == "stickman":
             from .stickman.scenery import SCENES
             if s.get("scene") and s["scene"] not in SCENES:
@@ -118,7 +126,7 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
             except Exception:  # noqa: BLE001
                 pass
             secs = _words(sh["segments"]) / (WPM.get(lang, 160) * speed) * 60
-            limit = 85 if data.get("engine") == "stickman" else 58  # Shorts admiten hasta 3 min; stickman apunta a ~60s
+            limit = 85 if data.get("engine") in ("stickman", "muneco") else 58  # Shorts admiten hasta 3 min; stickman apunta a ~60s
             if secs > limit:
                 errors.append(f"{where}: ~{secs:.0f}s, este Short debe durar menos de {limit + 2}s")
     return errors, warnings

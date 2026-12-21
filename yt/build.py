@@ -41,8 +41,12 @@ def with_loop(sh, engine):
     if not text:  # sin frase puente igual se corta seco (sin fundido) para que el replay arranque con todo
         return {**sh, "loop_music": True}
     first = dict(segs[0])
-    for k in ("pop", "cta", "onscreen", "meter", "clock", "thumb"):
+    for k in ("pop", "cta", "onscreen", "meter", "clock", "thumb", "big", "sfx_text", "chip", "result", "props"):
         first.pop(k, None)
+    if engine == "muneco":
+        first["fx"] = []
+        first["shot"] = segs[0].get("shot", "full") if not isinstance(segs[0].get("shot"), list) else segs[0]["shot"][0]
+        first["shot"] = "full" if first["shot"] == "auto" else first["shot"]
     if engine == "stickman":
         first["fx"] = [f for f in first.get("fx", []) if f not in ("flash", "shake")]
         first["cam"] = "wide" if first.get("cam") in ("zoom_in", "zoom_out") else first.get("cam", "close")
@@ -174,7 +178,10 @@ def process(path: Path, do_upload: bool) -> bool:
             continue
         sh = with_loop(sh, data.get("engine"))
         sp = out / f"short_{j + 1}.mp4"
-        if data.get("engine") == "stickman":
+        if data.get("engine") == "muneco":
+            from .muneco.engine import render_short as render_mun
+            si = render_mun(sh, ch, SHORT_SIZE, work / f"short{j}", sp, log, hook_title=sh.get("hook") or sh["title"])
+        elif data.get("engine") == "stickman":
             from .stickman.engine import render_short
             si = render_short(sh, ch, SHORT_SIZE, work / f"short{j}", sp, log, hook_title=sh.get("hook") or sh["title"])
         else:
@@ -203,7 +210,7 @@ def process(path: Path, do_upload: bool) -> bool:
         description += "\n\n" + " ".join(hs[:15])
     credits = sorted(set(info["credits"] + [c for *_, si in shorts for c in si["credits"]]))
     if credits:
-        hdr = CREDITS_HDR.get(lang, 'Credits:') if data.get("engine") != "stickman" else ("Créditos:" if lang == "es" else "Credits:")
+        hdr = CREDITS_HDR.get(lang, 'Credits:') if data.get("engine") not in ("stickman", "muneco") else ("Créditos:" if lang == "es" else "Credits:")
         description += f"\n\n{hdr}\n" + "\n".join(f"• {c}" for c in credits[:25])
 
     result["rendered_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -214,7 +221,7 @@ def process(path: Path, do_upload: bool) -> bool:
         data["result_partial"] = result
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    cred = credentials_for(ch) if do_upload else None
+    cred = credentials_for(ch) if do_upload and not data.get("solo_render") else None  # solo_render: prueba, no se sube
     if cred:
         yt = client(cred)
         sched = ch.get("upload", {}).get("schedule_utc", {}) or {}
@@ -237,7 +244,7 @@ def process(path: Path, do_upload: bool) -> bool:
                 if _s:
                     desc = (f"📺 {_s['name']} #{_s.get('n', 1)} — " + ("mirá todos los capítulos en la lista del canal."
                             if lang == "es" else "watch every episode in the channel's playlist.")) + "\n\n" + desc
-                if data.get("engine") == "stickman" and si.get("credits"):
+                if data.get("engine") in ("stickman", "muneco") and si.get("credits"):
                     desc += "\n\n" + "\n".join(si["credits"])
                 if hs:
                     desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])

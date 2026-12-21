@@ -11,6 +11,7 @@ voice_rate: "+14%"
 voice_rate_short: "+28%"
 voice_pitch: "+0Hz"
 meter_label: "PODER"
+brand: "Anime Oculto"
 style:
   accent: "#FF3D6E"
 upload:
