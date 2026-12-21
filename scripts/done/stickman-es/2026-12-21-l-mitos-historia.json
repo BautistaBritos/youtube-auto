@@ -637,5 +637,11 @@
       "cta": true
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-21T19:28:06Z",
+    "duration": 171.25141666666664,
+    "video_id": "x1EclqFstLA"
+  }
 }
