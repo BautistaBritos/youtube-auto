@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-21 · 👍0 · «¿Cumplirías una ley así?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Inglaterra prohibió la Navidad y mandó soldados a vigilar #s](https://youtu.be/H6rUnQxUSDc)
+- **futbol-es** 2026-12-21 · 👍0 · «¿Qué hubiera pasado si el Barça no lo fichaba?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi necesitaba inyecciones para crecer y las pagó el Barça](https://youtu.be/ODGUKE0pk6A)
 - **futbol-en** 2026-12-21 · 👍0 · «What if Barça had never signed him?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Messi Needed Growth Injections... Barcelona Paid for Them #s](https://youtu.be/GmQ8AbZbqdY)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Vos cómo escapabas?
