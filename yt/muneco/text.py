@@ -98,6 +98,10 @@ def caption_groups(words, maxw=3):
     """Agrupa palabras de a 2-3 (cortando en puntuación) para subtítulos estilo karaoke."""
     groups, cur = [], []
     for w in words:
+        # si con esta palabra la línea queda muy larga (letra chica), cortar antes
+        if cur and len(" ".join(x[2] for x in cur + [w])) > 17:
+            groups.append(cur)
+            cur = []
         cur.append(w)
         if len(cur) >= maxw or w[2].rstrip().endswith((".", ",", "?", "!", ":", ";")):
             groups.append(cur)
