@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-21 · 👍0 · «¿Aguantarías un día con 25 kg de armadura?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Los caballeros no necesitaban grúa para subir al caballo #sh](https://youtu.be/K6yP_6dS3uk)
+- **stickman-es** 2026-12-21 · 👍0 · «¿Qué dato de la historia te voló la cabeza?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Cleopatra vivió más cerca de la Luna que de las pirámides #s](https://youtu.be/WD8LHwsv3O8)
+- **misterios-en** 2026-12-21 · 👍0 · «Would you obey a law like that?
+👇 And comment what you want to see next: we make the most requested ones.» — en [England Banned Christmas, and Soldiers Enforced It #shorts](https://youtu.be/L4RRlPvOG0Q)
 - **misterios-es** 2026-12-21 · 👍0 · «¿Cumplirías una ley así?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Inglaterra prohibió la Navidad y mandó soldados a vigilar #s](https://youtu.be/H6rUnQxUSDc)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Qué hubiera pasado si el Barça no lo fichaba?
