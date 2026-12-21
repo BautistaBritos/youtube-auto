@@ -1,0 +1,888 @@
+{
+  "id": "2026-12-21-l-versus-anime-1",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Barbablanca, Ace, Luffy y Goku: 4 versus que nadie resolvió",
+  "hook": "¿QUIÉN GANA?",
+  "thumbnail_text": "¿QUIÉN GANA?",
+  "music": "hyperfun",
+  "comment_q": "¿Cuál de los cuatro veredictos te pareció más injusto?",
+  "description": "Cuatro versus de One Piece y Dragon Ball, con datos del canon: Barbablanca en su prime contra Barbanegra, Ace contra Barbanegra, qué pasaba si Ace no moría en Marineford y Luffy en Gear 5 contra Goku.\n\n0:00 Presentación\nVersus 1: Barbablanca vs Barbanegra\nVersus 2: Ace vs Barbanegra\nVersus 3: ¿Y si Ace vivía?\nVersus 4: Luffy Gear 5 vs Goku",
+  "hashtags": [
+    "#onepiece",
+    "#dragonball",
+    "#goku",
+    "#luffy",
+    "#gear5",
+    "#barbablanca",
+    "#barbanegra",
+    "#ace",
+    "#versus",
+    "#anime",
+    "#animeoculto",
+    "#teoriasonepiece",
+    "#animeespañol",
+    "#marineford"
+  ],
+  "tags": [
+    "one piece",
+    "versus anime",
+    "quien gana",
+    "barbablanca vs barbanegra",
+    "ace vs barbanegra",
+    "luffy vs goku",
+    "gear 5 vs goku",
+    "que pasaria si ace no moria",
+    "teorias de one piece",
+    "marineford",
+    "dragon ball",
+    "anime oculto",
+    "curiosidades de anime",
+    "one piece español",
+    "anime en español",
+    "barbablanca en su prime",
+    "muerte de ace",
+    "nika",
+    "ultra instinto"
+  ],
+  "segments": [
+    {
+      "text": "Barbablanca, Ace, Barbanegra, Luffy y Goku. Cuatro peleas que los fans discuten hace años. Hoy las resolvemos.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.2,
+          "pose": "cross",
+          "face": "angry"
+        },
+        {
+          "c": "ace",
+          "x": 0.4,
+          "pose": "fight",
+          "face": "smirk"
+        },
+        {
+          "c": "luffy",
+          "x": 0.6,
+          "pose": "cheer",
+          "face": "grin",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        },
+        {
+          "c": "goku",
+          "x": 0.8,
+          "pose": "fight",
+          "face": "smirk",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "big": "¿QUIÉN GANA?",
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Quedate hasta el final, porque el último es el más polémico de todos.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Versus número 1. Barbablanca contra Barbanegra.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.32,
+          "pose": "cross",
+          "face": "angry"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.7,
+          "pose": "laugh",
+          "face": "gaps"
+        }
+      ],
+      "chip": "VERSUS 1",
+      "big": "BARBABLANCA CONTRA BARBANEGRA",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Ronda uno, fuerza. Barbablanca era el hombre más fuerte del mundo, y uno de los pocos que peleó de igual a igual con Roger.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "cross",
+          "face": "flat",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "chip": "RONDA 1 · FUERZA",
+      "big": "EL MÁS FUERTE",
+      "big_at": 0.3
+    },
+    {
+      "text": "Con la fruta del temblor partía el aire y levantaba maremotos de un solo golpe.",
+      "bg": "sea:storm",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "fx": [
+        "quake"
+      ],
+      "sfx_text": "¡BOOM!",
+      "sfx_at": 0.35,
+      "shot": "full"
+    },
+    {
+      "text": "Ronda dos, frutas. Barbanegra es el único con dos: la oscuridad, que anula cualquier poder...",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "hold",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "RONDA 2 · FRUTAS",
+      "fx": [
+        "dark"
+      ],
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.75,
+          "y": 0.42,
+          "s": 1.5,
+          "at": 0.25
+        }
+      ]
+    },
+    {
+      "text": "...y el temblor que le sacó a Barbablanca.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "laugh",
+          "face": "laugh",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.24,
+          "y": 0.3,
+          "s": 1.7
+        },
+        {
+          "i": "fruit_quake",
+          "x": 0.76,
+          "y": 0.3,
+          "s": 1.7,
+          "at": 0.2
+        }
+      ],
+      "big": "2 FRUTAS",
+      "big_at": 0.15,
+      "shot": "full"
+    },
+    {
+      "text": "Ronda tres, aguante. En Marineford, viejo y enfermo, Barbablanca recibió 267 cortes, 152 balazos y 46 cañonazos.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "idle",
+          "face": "angry"
+        }
+      ],
+      "chip": "RONDA 3 · AGUANTE",
+      "big": "267 CORTES",
+      "big_at": 0.4
+    },
+    {
+      "text": "Y murió de pie, sin una sola herida en la espalda.",
+      "bg": "dark:gold",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "idle",
+          "face": "flat"
+        }
+      ],
+      "shot": "close",
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Barbanegra, en cambio, no puede volverse intangible: la oscuridad lo atrae todo, hasta el dolor.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "big": "x2 DOLOR",
+      "big_at": 0.55
+    },
+    {
+      "text": "Ronda cuatro, cara a cara. En Marineford, Barbablanca, herido, lo agarró del cuello y lo aplastó contra el piso.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.3,
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#4FA3E8"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "RONDA 4 · CARA A CARA",
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "¡CRAC!",
+      "sfx_at": 0.55
+    },
+    {
+      "text": "Y Barbanegra tuvo que gritarle a toda su tripulación que disparara.",
+      "bg": "city:red",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "t1",
+          "x": 0.17,
+          "pose": "point",
+          "shadow": true,
+          "s": 0.8
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.5,
+          "pose": "scared",
+          "face": "o"
+        },
+        {
+          "c": "marine",
+          "id": "t2",
+          "x": 0.83,
+          "pose": "point_l",
+          "shadow": true,
+          "s": 0.8
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Veredicto: el Barbablanca del prime gana. Y Barbanegra lo sabía: por eso esperó años a que envejeciera.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "cross",
+          "face": "smirk",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "chip": "VEREDICTO",
+      "big": "GANA BARBABLANCA",
+      "big_at": 0.1,
+      "big_size": 120
+    },
+    {
+      "text": "Si te están gustando, dale like y suscribite: subimos versus nuevos todas las semanas.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "cheer",
+          "face": "grin"
+        }
+      ],
+      "cta": true,
+      "shot": "full"
+    },
+    {
+      "text": "Versus número 2. Ace contra Barbanegra.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.32,
+          "pose": "fight",
+          "face": "angry"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.7,
+          "pose": "laugh",
+          "face": "gaps"
+        }
+      ],
+      "chip": "VERSUS 2",
+      "big": "ACE CONTRA BARBANEGRA",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "¿Por qué Ace, con un fuego imparable, perdió contra Barbanegra?",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.28,
+          "pose": "fight",
+          "face": "angry",
+          "aura": "#F07A1A"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "laugh",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "big": "¿POR QUÉ PERDIÓ?",
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Todo empezó con una traición: Barbanegra mató a Thatch, su propio compañero, para robarle la fruta de la oscuridad.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "hold",
+          "face": "laugh",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "EL ORIGEN",
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.76,
+          "y": 0.4,
+          "s": 1.6,
+          "at": 0.4
+        }
+      ],
+      "fx": [
+        "dark"
+      ],
+      "shot": "medium"
+    },
+    {
+      "text": "Ace era su comandante, así que salió a cazarlo... aunque Barbablanca le dijo que no fuera.",
+      "bg": "sea:sunset",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.3,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "c": "barbablanca",
+          "x": 0.74,
+          "pose": "cross",
+          "face": "flat"
+        }
+      ]
+    },
+    {
+      "text": "Ronda uno, fuego. Ace comió la fruta del fuego: los golpes y las balas lo atraviesan sin hacerle nada.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "power",
+          "face": "smirk",
+          "aura": "#F07A1A"
+        }
+      ],
+      "chip": "RONDA 1 · FUEGO",
+      "props": [
+        {
+          "i": "fruit_fire",
+          "x": 0.78,
+          "y": 0.36,
+          "s": 1.5,
+          "at": 0.3
+        }
+      ],
+      "sfx_text": "¡FUEGO!",
+      "sfx_at": 0.55,
+      "shot": "medium"
+    },
+    {
+      "text": "Ronda dos, oscuridad. Pero la oscuridad de Barbanegra se traga todo... y anula el poder de cualquiera que toque.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "power",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "RONDA 2 · OSCURIDAD",
+      "fx": [
+        "dark"
+      ],
+      "big": "ANULA PODERES",
+      "big_at": 0.55
+    },
+    {
+      "text": "Cuando lo agarró, Ace ya no pudo volverse fuego. Y ahí fue golpe a golpe.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "x": 0.3,
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#7B3FC8"
+        },
+        {
+          "c": "ace",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "RONDA 3 · CUERPO A CUERPO",
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "¡CRAC!",
+      "sfx_at": 0.5
+    },
+    {
+      "text": "Barbanegra ganó y entregó a Ace a la Marina, a cambio de un puesto de Shichibukai.",
+      "bg": "city:purple",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "m1",
+          "x": 0.2,
+          "pose": "point",
+          "s": 0.85
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        {
+          "c": "marine",
+          "id": "m2",
+          "x": 0.84,
+          "pose": "hold",
+          "s": 0.85
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Y por esa captura estalló Marineford, la guerra donde Ace terminó muriendo.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "idle",
+          "face": "sad"
+        }
+      ],
+      "big": "MARINEFORD",
+      "big_at": 0.3,
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Veredicto: gana Barbanegra. No por fuerza: la oscuridad es la peor fruta posible contra un usuario de fuego.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "cross",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "VEREDICTO",
+      "big": "GANA BARBANEGRA",
+      "big_at": 0.1,
+      "big_size": 112
+    },
+    {
+      "text": "Versus número 3. ¿Y si Ace no moría?",
+      "bg": "rays:green",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.32,
+          "pose": "cheer",
+          "face": "grin"
+        },
+        {
+          "c": "luffy",
+          "x": 0.7,
+          "pose": "cheer",
+          "face": "grin"
+        }
+      ],
+      "chip": "VERSUS 3",
+      "big": "¿Y SI ACE NO MORÍA?",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "En la serie, Ace murió protegiendo a Luffy del puño de magma de Akainu.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "aka",
+          "x": 0.2,
+          "pose": "punch",
+          "shadow": true,
+          "s": 1.05
+        },
+        {
+          "c": "ace",
+          "x": 0.55,
+          "pose": "scared",
+          "face": "sad"
+        },
+        {
+          "c": "luffy",
+          "x": 0.85,
+          "pose": "scared",
+          "face": "o",
+          "s": 0.9
+        }
+      ],
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "¡NO!",
+      "sfx_at": 0.6,
+      "shot": "full"
+    },
+    {
+      "text": "Teoría uno: con Ace vivo, los piratas de Barbablanca seguían unidos, y a Barbanegra le costaba mucho más quedarse con su territorio.",
+      "bg": "sea:storm",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.3,
+          "pose": "fight",
+          "face": "angry",
+          "aura": "#F07A1A"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "TEORÍA 1"
+    },
+    {
+      "text": "Teoría dos: Sabo no tendría la fruta del fuego. En Dressrosa la ganó como premio de un torneo... porque era la de Ace.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "hold",
+          "face": "smirk"
+        }
+      ],
+      "chip": "TEORÍA 2",
+      "props": [
+        {
+          "i": "fruit_fire",
+          "x": 0.76,
+          "y": 0.38,
+          "s": 1.6,
+          "at": 0.35
+        }
+      ],
+      "big": "LA FRUTA DE ACE",
+      "big_at": 0.6,
+      "shot": "medium"
+    },
+    {
+      "text": "Teoría tres, la más fuerte: sin perder a Ace, Luffy quizás nunca separaba a su tripulación dos años para entrenar.",
+      "bg": "dark:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "sit",
+          "face": "sad"
+        }
+      ],
+      "chip": "TEORÍA 3",
+      "big": "2 AÑOS",
+      "big_at": 0.5
+    },
+    {
+      "text": "Por eso muchos fans dicen que la muerte de Ace fue lo que convirtió a Luffy en el que es hoy.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "power",
+          "face": "angry",
+          "aura": "#F4F4F4"
+        }
+      ],
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Versus número 4. Luffy en Gear 5 contra Goku.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "luffy",
+          "x": 0.32,
+          "pose": "laugh",
+          "face": "laugh",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        },
+        {
+          "c": "goku",
+          "x": 0.7,
+          "pose": "fight",
+          "face": "smirk",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "chip": "VERSUS 4",
+      "big": "LUFFY EN GEAR 5 CONTRA GOKU",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Dato real: Oda, el creador de One Piece, es fanático de Dragon Ball. Y en 2006 hizo un cómic juntos con Toriyama.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "luffy",
+          "x": 0.3,
+          "pose": "cheer",
+          "face": "grin"
+        },
+        {
+          "c": "goku",
+          "x": 0.72,
+          "pose": "cheer",
+          "face": "smile"
+        }
+      ],
+      "chip": "DATO REAL",
+      "big": "CROSS EPOCH",
+      "big_at": 0.6,
+      "shot": "full"
+    },
+    {
+      "text": "Ronda uno, poder. En Gear 5 Luffy es de goma... y vuelve de goma todo lo que toca, hasta el piso y los rayos.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "power",
+          "face": "laugh",
+          "aura": "#F4F4F4",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "RONDA 1 · PODER",
+      "sfx_text": "¡BOING!",
+      "sfx_at": 0.45
+    },
+    {
+      "text": "Pero Goku, desde Dragon Ball Z, pelea contra villanos que destruyen planetas enteros.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "goku",
+          "pose": "power",
+          "face": "angry",
+          "aura": "#F2C230",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "fx": [
+        "quake"
+      ],
+      "big": "PLANETAS",
+      "big_at": 0.55
+    },
+    {
+      "text": "Ronda dos, velocidad. Con el Ultra Instinto, el cuerpo de Goku esquiva solo, sin pensar.",
+      "bg": "dark:blue",
+      "chars": [
+        {
+          "c": "goku",
+          "pose": "fight",
+          "face": "flat",
+          "aura": "#CFE3FF",
+          "over": {
+            "hair_col": "#D9DEEA"
+          }
+        }
+      ],
+      "chip": "RONDA 2 · VELOCIDAD",
+      "fx": [
+        "speed"
+      ],
+      "sfx_text": "¡ZAS!",
+      "sfx_at": 0.6
+    },
+    {
+      "text": "Ronda tres, ingenio. Luffy pelea como un dibujito animado: se estira, se infla y deforma todo como quiere.",
+      "bg": "rays:green",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "cheer",
+          "face": "laugh",
+          "aura": "#F4F4F4",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "RONDA 3 · INGENIO",
+      "sfx_text": "¡JAJAJA!",
+      "sfx_at": 0.4
+    },
+    {
+      "text": "Veredicto: en poder puro gana Goku. Pero si la pelea es de imaginación, nadie le gana a Luffy.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "goku",
+          "x": 0.3,
+          "pose": "cross",
+          "face": "smirk",
+          "aura": "#F2C230",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        },
+        {
+          "c": "luffy",
+          "x": 0.73,
+          "pose": "laugh",
+          "face": "laugh",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "VEREDICTO",
+      "big": "GANA GOKU",
+      "big_at": 0.1,
+      "big_size": 120,
+      "shot": "full"
+    },
+    {
+      "text": "¿Cuál de los cuatro veredictos te pareció más injusto? Dale like, suscribite y comentá qué versus querés ver en el próximo video.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "hips",
+          "face": "grin"
+        }
+      ],
+      "cta": true,
+      "shot": "full"
+    }
+  ],
+  "shorts": []
+}

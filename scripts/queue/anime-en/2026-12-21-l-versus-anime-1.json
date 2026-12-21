@@ -1,0 +1,888 @@
+{
+  "id": "2026-12-21-l-versus-anime-1",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Whitebeard, Ace, Luffy and Goku: 4 Fights Fans Still Argue About",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Which of the four verdicts felt the most unfair?",
+  "description": "Four One Piece and Dragon Ball versus battles, using canon facts: prime Whitebeard against Blackbeard, Ace against Blackbeard, what if Ace survived Marineford, and Gear 5 Luffy against Goku.\n\n0:00 Intro\nVersus 1: Whitebeard vs Blackbeard\nVersus 2: Ace vs Blackbeard\nVersus 3: What if Ace lived?\nVersus 4: Gear 5 Luffy vs Goku",
+  "hashtags": [
+    "#onepiece",
+    "#dragonball",
+    "#goku",
+    "#luffy",
+    "#gear5",
+    "#whitebeard",
+    "#blackbeard",
+    "#ace",
+    "#versus",
+    "#anime",
+    "#animeuncovered",
+    "#onepiecetheory",
+    "#animetheory",
+    "#marineford"
+  ],
+  "tags": [
+    "one piece",
+    "anime versus",
+    "who would win",
+    "whitebeard vs blackbeard",
+    "ace vs blackbeard",
+    "luffy vs goku",
+    "gear 5 vs goku",
+    "what if ace survived",
+    "one piece theories",
+    "marineford",
+    "dragon ball",
+    "anime uncovered",
+    "anime facts",
+    "one piece explained",
+    "anime explained",
+    "prime whitebeard",
+    "ace death",
+    "nika",
+    "ultra instinct"
+  ],
+  "segments": [
+    {
+      "text": "Whitebeard, Ace, Blackbeard, Luffy and Goku. Four fights fans have argued about for years. Today we settle them.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.2,
+          "pose": "cross",
+          "face": "angry"
+        },
+        {
+          "c": "ace",
+          "x": 0.4,
+          "pose": "fight",
+          "face": "smirk"
+        },
+        {
+          "c": "luffy",
+          "x": 0.6,
+          "pose": "cheer",
+          "face": "grin",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        },
+        {
+          "c": "goku",
+          "x": 0.8,
+          "pose": "fight",
+          "face": "smirk",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "big": "WHO WINS?",
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Stay until the end, because the last one is the most controversial of all.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Versus number 1. Whitebeard against Blackbeard.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.32,
+          "pose": "cross",
+          "face": "angry"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.7,
+          "pose": "laugh",
+          "face": "gaps"
+        }
+      ],
+      "chip": "VERSUS 1",
+      "big": "WHITEBEARD AGAINST BLACKBEARD",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Round one, strength. Whitebeard was the strongest man in the world, one of the few who fought Roger as an equal.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "cross",
+          "face": "flat",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "chip": "ROUND 1 · STRENGTH",
+      "big": "THE STRONGEST",
+      "big_at": 0.3
+    },
+    {
+      "text": "With the Tremor Fruit he cracked the air and raised tidal waves with a single punch.",
+      "bg": "sea:storm",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "fx": [
+        "quake"
+      ],
+      "sfx_text": "BOOM!",
+      "sfx_at": 0.35,
+      "shot": "full"
+    },
+    {
+      "text": "Round two, devil fruits. Blackbeard is the only one with two: darkness, which cancels any power...",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "hold",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "ROUND 2 · FRUITS",
+      "fx": [
+        "dark"
+      ],
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.75,
+          "y": 0.42,
+          "s": 1.5,
+          "at": 0.25
+        }
+      ]
+    },
+    {
+      "text": "...and the tremor he took from Whitebeard.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "laugh",
+          "face": "laugh",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.24,
+          "y": 0.3,
+          "s": 1.7
+        },
+        {
+          "i": "fruit_quake",
+          "x": 0.76,
+          "y": 0.3,
+          "s": 1.7,
+          "at": 0.2
+        }
+      ],
+      "big": "2 FRUITS",
+      "big_at": 0.15,
+      "shot": "full"
+    },
+    {
+      "text": "Round three, endurance. At Marineford, old and sick, Whitebeard took 267 sword cuts, 152 bullets and 46 cannonballs.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "idle",
+          "face": "angry"
+        }
+      ],
+      "chip": "ROUND 3 · ENDURANCE",
+      "big": "267 CUTS",
+      "big_at": 0.4
+    },
+    {
+      "text": "And he died standing, without a single wound on his back.",
+      "bg": "dark:gold",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "idle",
+          "face": "flat"
+        }
+      ],
+      "shot": "close",
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Blackbeard, on the other hand, can't turn intangible: darkness pulls everything in, even pain.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "big": "x2 PAIN",
+      "big_at": 0.55
+    },
+    {
+      "text": "Round four, face to face. At Marineford, a wounded Whitebeard grabbed him by the throat and slammed him to the ground.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "x": 0.3,
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#4FA3E8"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "ROUND 4 · FACE TO FACE",
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "CRACK!",
+      "sfx_at": 0.55
+    },
+    {
+      "text": "And Blackbeard had to scream for his whole crew to open fire.",
+      "bg": "city:red",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "t1",
+          "x": 0.17,
+          "pose": "point",
+          "shadow": true,
+          "s": 0.8
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.5,
+          "pose": "scared",
+          "face": "o"
+        },
+        {
+          "c": "marine",
+          "id": "t2",
+          "x": 0.83,
+          "pose": "point_l",
+          "shadow": true,
+          "s": 0.8
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Verdict: prime Whitebeard wins. And Blackbeard knew it: that's why he waited years for him to grow old.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "barbablanca",
+          "pose": "cross",
+          "face": "smirk",
+          "aura": "#4FA3E8"
+        }
+      ],
+      "chip": "VERDICT",
+      "big": "WHITEBEARD WINS",
+      "big_at": 0.1,
+      "big_size": 120
+    },
+    {
+      "text": "If you're enjoying this, hit like and subscribe: we post new versus battles every week.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "cheer",
+          "face": "grin"
+        }
+      ],
+      "cta": true,
+      "shot": "full"
+    },
+    {
+      "text": "Versus number 2. Ace against Blackbeard.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.32,
+          "pose": "fight",
+          "face": "angry"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.7,
+          "pose": "laugh",
+          "face": "gaps"
+        }
+      ],
+      "chip": "VERSUS 2",
+      "big": "ACE AGAINST BLACKBEARD",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "Why did Ace, with unstoppable fire, lose to Blackbeard?",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.28,
+          "pose": "fight",
+          "face": "angry",
+          "aura": "#F07A1A"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "laugh",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "big": "WHY DID HE LOSE?",
+      "fx": [
+        "flash",
+        "shake"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "It all started with betrayal: Blackbeard killed Thatch, his own crewmate, to steal the Darkness Fruit.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "hold",
+          "face": "laugh",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "THE ORIGIN",
+      "props": [
+        {
+          "i": "fruit_dark",
+          "x": 0.76,
+          "y": 0.4,
+          "s": 1.6,
+          "at": 0.4
+        }
+      ],
+      "fx": [
+        "dark"
+      ],
+      "shot": "medium"
+    },
+    {
+      "text": "Ace was his commander, so he went to hunt him down... even though Whitebeard told him not to.",
+      "bg": "sea:sunset",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.3,
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "c": "barbablanca",
+          "x": 0.74,
+          "pose": "cross",
+          "face": "flat"
+        }
+      ]
+    },
+    {
+      "text": "Round one, fire. Ace ate the Flame Fruit: punches and bullets go right through him.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "power",
+          "face": "smirk",
+          "aura": "#F07A1A"
+        }
+      ],
+      "chip": "ROUND 1 · FIRE",
+      "props": [
+        {
+          "i": "fruit_fire",
+          "x": 0.78,
+          "y": 0.36,
+          "s": 1.5,
+          "at": 0.3
+        }
+      ],
+      "sfx_text": "FIRE!",
+      "sfx_at": 0.55,
+      "shot": "medium"
+    },
+    {
+      "text": "Round two, darkness. But Blackbeard's darkness swallows everything... and cancels the power of anyone he touches.",
+      "bg": "dark:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "power",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "ROUND 2 · DARKNESS",
+      "fx": [
+        "dark"
+      ],
+      "big": "CANCELS POWERS",
+      "big_at": 0.55
+    },
+    {
+      "text": "Once he grabbed him, Ace couldn't turn into fire anymore. From there it was blow for blow.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "x": 0.3,
+          "pose": "punch",
+          "face": "angry",
+          "aura": "#7B3FC8"
+        },
+        {
+          "c": "ace",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "ROUND 3 · HAND TO HAND",
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "CRACK!",
+      "sfx_at": 0.5
+    },
+    {
+      "text": "Blackbeard won and handed Ace over to the Navy, in exchange for a Warlord seat.",
+      "bg": "city:purple",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "m1",
+          "x": 0.2,
+          "pose": "point",
+          "s": 0.85
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        {
+          "c": "marine",
+          "id": "m2",
+          "x": 0.84,
+          "pose": "hold",
+          "s": 0.85
+        }
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "And that capture sparked Marineford, the war where Ace ended up dying.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "idle",
+          "face": "sad"
+        }
+      ],
+      "big": "MARINEFORD",
+      "big_at": 0.3,
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Verdict: Blackbeard wins. Not through strength: darkness is the worst possible fruit against a fire user.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "barbanegra",
+          "pose": "cross",
+          "face": "gaps",
+          "aura": "#7B3FC8"
+        }
+      ],
+      "chip": "VERDICT",
+      "big": "BLACKBEARD WINS",
+      "big_at": 0.1,
+      "big_size": 112
+    },
+    {
+      "text": "Versus number 3. What if Ace had lived?",
+      "bg": "rays:green",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.32,
+          "pose": "cheer",
+          "face": "grin"
+        },
+        {
+          "c": "luffy",
+          "x": 0.7,
+          "pose": "cheer",
+          "face": "grin"
+        }
+      ],
+      "chip": "VERSUS 3",
+      "big": "WHAT IF ACE HAD LIVED?",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "In the series, Ace died shielding Luffy from Akainu's magma fist.",
+      "bg": "battle:red",
+      "chars": [
+        {
+          "c": "marine",
+          "id": "aka",
+          "x": 0.2,
+          "pose": "punch",
+          "shadow": true,
+          "s": 1.05
+        },
+        {
+          "c": "ace",
+          "x": 0.55,
+          "pose": "scared",
+          "face": "sad"
+        },
+        {
+          "c": "luffy",
+          "x": 0.85,
+          "pose": "scared",
+          "face": "o",
+          "s": 0.9
+        }
+      ],
+      "fx": [
+        "impact"
+      ],
+      "sfx_text": "NO!",
+      "sfx_at": 0.6,
+      "shot": "full"
+    },
+    {
+      "text": "Theory one: with Ace alive, the Whitebeard Pirates stay united, and Blackbeard has a much harder time taking their territory.",
+      "bg": "sea:storm",
+      "chars": [
+        {
+          "c": "ace",
+          "x": 0.3,
+          "pose": "fight",
+          "face": "angry",
+          "aura": "#F07A1A"
+        },
+        {
+          "c": "barbanegra",
+          "x": 0.74,
+          "pose": "scared",
+          "face": "o"
+        }
+      ],
+      "chip": "THEORY 1"
+    },
+    {
+      "text": "Theory two: Sabo wouldn't have the Flame Fruit. In Dressrosa he won it as a tournament prize... because it was Ace's.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "ace",
+          "pose": "hold",
+          "face": "smirk"
+        }
+      ],
+      "chip": "THEORY 2",
+      "props": [
+        {
+          "i": "fruit_fire",
+          "x": 0.76,
+          "y": 0.38,
+          "s": 1.6,
+          "at": 0.35
+        }
+      ],
+      "big": "ACE'S FRUIT",
+      "big_at": 0.6,
+      "shot": "medium"
+    },
+    {
+      "text": "Theory three, the biggest one: without losing Ace, Luffy might never have split his crew for two years to train.",
+      "bg": "dark:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "sit",
+          "face": "sad"
+        }
+      ],
+      "chip": "THEORY 3",
+      "big": "2 YEARS",
+      "big_at": 0.5
+    },
+    {
+      "text": "That's why many fans say Ace's death is what turned Luffy into who he is today.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "power",
+          "face": "angry",
+          "aura": "#F4F4F4"
+        }
+      ],
+      "fx": [
+        "sparkle"
+      ]
+    },
+    {
+      "text": "Versus number 4. Gear 5 Luffy against Goku.",
+      "bg": "rays:red",
+      "chars": [
+        {
+          "c": "luffy",
+          "x": 0.32,
+          "pose": "laugh",
+          "face": "laugh",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        },
+        {
+          "c": "goku",
+          "x": 0.7,
+          "pose": "fight",
+          "face": "smirk",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "chip": "VERSUS 4",
+      "big": "GEAR 5 LUFFY AGAINST GOKU",
+      "big_at": 0.25,
+      "big_size": 96,
+      "fx": [
+        "flash"
+      ],
+      "shot": "full"
+    },
+    {
+      "text": "True fact: Oda, the creator of One Piece, is a huge Dragon Ball fan. And in 2006 he made a crossover comic with Toriyama.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "luffy",
+          "x": 0.3,
+          "pose": "cheer",
+          "face": "grin"
+        },
+        {
+          "c": "goku",
+          "x": 0.72,
+          "pose": "cheer",
+          "face": "smile"
+        }
+      ],
+      "chip": "TRUE FACT",
+      "big": "CROSS EPOCH",
+      "big_at": 0.6,
+      "shot": "full"
+    },
+    {
+      "text": "Round one, power. In Gear 5 Luffy is rubber... and turns everything he touches into rubber, even the ground and lightning.",
+      "bg": "rays:purple",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "power",
+          "face": "laugh",
+          "aura": "#F4F4F4",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "ROUND 1 · POWER",
+      "sfx_text": "BOING!",
+      "sfx_at": 0.45
+    },
+    {
+      "text": "But Goku, ever since Dragon Ball Z, fights villains who destroy entire planets.",
+      "bg": "rays:blue",
+      "chars": [
+        {
+          "c": "goku",
+          "pose": "power",
+          "face": "angry",
+          "aura": "#F2C230",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        }
+      ],
+      "fx": [
+        "quake"
+      ],
+      "big": "PLANETS",
+      "big_at": 0.55
+    },
+    {
+      "text": "Round two, speed. With Ultra Instinct, Goku's body dodges on its own, without thinking.",
+      "bg": "dark:blue",
+      "chars": [
+        {
+          "c": "goku",
+          "pose": "fight",
+          "face": "flat",
+          "aura": "#CFE3FF",
+          "over": {
+            "hair_col": "#D9DEEA"
+          }
+        }
+      ],
+      "chip": "ROUND 2 · SPEED",
+      "fx": [
+        "speed"
+      ],
+      "sfx_text": "WHOOSH!",
+      "sfx_at": 0.6
+    },
+    {
+      "text": "Round three, creativity. Luffy fights like a cartoon: he stretches, inflates and bends everything however he wants.",
+      "bg": "rays:green",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "cheer",
+          "face": "laugh",
+          "aura": "#F4F4F4",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "ROUND 3 · CREATIVITY",
+      "sfx_text": "HAHAHA!",
+      "sfx_at": 0.4
+    },
+    {
+      "text": "Verdict: in raw power, Goku wins. But if it's a battle of imagination, nobody beats Luffy.",
+      "bg": "rays:gold",
+      "chars": [
+        {
+          "c": "goku",
+          "x": 0.3,
+          "pose": "cross",
+          "face": "smirk",
+          "aura": "#F2C230",
+          "over": {
+            "hair_col": "#FFD23A"
+          }
+        },
+        {
+          "c": "luffy",
+          "x": 0.73,
+          "pose": "laugh",
+          "face": "laugh",
+          "over": {
+            "hair_col": "#F6F6F6",
+            "top_col": "#F6F6F6",
+            "bottom_col": "#EDEDED",
+            "sash": "#E6E6E6"
+          }
+        }
+      ],
+      "chip": "VERDICT",
+      "big": "GOKU WINS",
+      "big_at": 0.1,
+      "big_size": 120,
+      "shot": "full"
+    },
+    {
+      "text": "Which of the four verdicts felt the most unfair? Hit like, subscribe and comment which versus you want in the next video.",
+      "bg": "rays:orange",
+      "chars": [
+        {
+          "c": "luffy",
+          "pose": "hips",
+          "face": "grin"
+        }
+      ],
+      "cta": true,
+      "shot": "full"
+    }
+  ],
+  "shorts": []
+}
