@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-en** 2026-12-20 · 👍0 · «Good video!» — en [Chernobyl: What the HBO Show Didn't Tell You](https://youtu.be/ryxiNezxkvc)
 - **stickman-es** 2026-12-20 · 👍0 · «¿Te eyectabas o intentabas aterrizar?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías si te eyectás de un avión de combate? #shorts](https://youtu.be/Lg4tml37o4U)
 - **stickman-es** 2026-12-20 · 👍0 · «¿Ninja o samurái?
