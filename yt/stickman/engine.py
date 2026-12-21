@@ -45,7 +45,7 @@ HEIGHT = {"dog": 330, "stickman": 330, "trex": 560, "longneck": 790, "mammoth": 
 FADE = 0.16  # fundido entre bloques (corto: más ritmo)
 # Estilo "limpio" (por defecto): líneas vectoriales sin temblor, luz de cine que sigue al personaje,
 # planos cerrados y cámara que se desliza. STICK_STYLE=classic vuelve al look dibujado a mano.
-CLEAN = os.environ.get("STICK_STYLE", "classic") == "clean"  # se activa cuando el usuario apruebe el antes/después
+CLEAN = os.environ.get("STICK_STYLE", "clean") != "classic"  # aprobado por el usuario el 21/12
 AMP = 0.0 if CLEAN else 1.6
 SKY_TOP = [150]  # altura mínima de vuelo (en apaisado se baja para que se vea)
 WORLD_SCALE = 1.3  # todo más grande: en el celular se ve mejor
