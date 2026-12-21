@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-21 · 👍0 · «Did you want Ace to live?
+👇 And comment what you want to see next: we make the most requested ones.» — en [What If Ace Survived Marineford? (One Piece Theory) #shorts](https://youtu.be/i9CM-a7zgTw)
+- **anime-en** 2026-12-21 · 👍0 · «Gear 5 Luffy or Ultra Instinct Goku?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](https://youtu.be/rwHLlzPe6zg)
+- **anime-en** 2026-12-21 · 👍0 · «Would Ace beat Blackbeard with haki?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Why Did Ace Lose to Blackbeard? (One Piece Explained) #short](https://youtu.be/mMOIyhB28SU)
+- **anime-en** 2026-12-21 · 👍0 · «Who wins: prime Whitebeard or Blackbeard with both fruits?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Could Blackbeard Beat Prime Whitebeard? (One Piece) #shorts](https://youtu.be/aiE1bL-anO0)
 - **stickman-en** 2026-12-21 · 👍0 · «Could you have held out that long?
 👇 And comment what you want to see next: we make the most requested ones.» — en [He Kept Fighting WWII for 29 Years After It Ended #shorts](https://youtu.be/ZC7Zv0NclEc)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Vos hubieras aguantado tanto?
