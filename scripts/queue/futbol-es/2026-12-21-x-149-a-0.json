@@ -1,0 +1,289 @@
+{
+  "id": "2026-12-21-x-149-a-0",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Terminó 149 a 0... y todos los goles fueron en contra",
+  "hook": "149 - 0",
+  "thumbnail_text": "149 - 0",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Vos qué hubieras hecho?",
+  "description": "Madagascar, 2002: el SO l'Emyrne se hizo 149 goles en contra en protesta por un penal. El resultado más abultado de la historia.",
+  "hashtags": [
+    "#records",
+    "#recordsdelfutbol",
+    "#madagascar",
+    "#goleada",
+    "#autogol",
+    "#futbolraro",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "149 a 0",
+    "resultado mas abultado de la historia",
+    "149 goles en contra",
+    "adema emyrne",
+    "record de goleada",
+    "autogoles a proposito",
+    "futbol de madagascar",
+    "partido mas raro del futbol",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Terminó 149 a 0... y todos los goles fueron en contra",
+      "hook": "149 - 0",
+      "description": "Madagascar, 2002: el SO l'Emyrne se hizo 149 goles en contra en protesta por un penal. El resultado más abultado de la historia.",
+      "comment_q": "¿Vos qué hubieras hecho?",
+      "loop": "Y así fue como",
+      "serie": {
+        "name": "Récords imposibles del fútbol",
+        "n": 1
+      },
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Un partido terminó ciento cuarenta y nueve a cero. Y todos los goles fueron en contra.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "emy4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "4"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "angry"
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "149 - 0"
+        },
+        {
+          "text": "Fue en Madagascar, en dos mil dos. El Stade Olympique l'Emyrne estaba furioso por un penal que le cobraron en contra en el partido anterior.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "angry"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.7,
+              "do": "hold",
+              "face": "smug",
+              "prop": "red",
+              "facing": "left"
+            }
+          ],
+          "pop": "UN PENAL POLÉMICO"
+        },
+        {
+          "text": "Así que, en protesta, desde el saque inicial empezaron a patear la pelota contra su propio arco. Una y otra vez.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy9",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "9"
+              },
+              "x": 0.35,
+              "do": "kick",
+              "face": "angry"
+            },
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "EN CONTRA, A PROPÓSITO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "El AS Adema ganó ciento cuarenta y nueve a cero sin hacer casi nada. Y la federación suspendió al técnico y a varios jugadores.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "shrug",
+              "face": "happy"
+            },
+            {
+              "id": "arbitro",
+              "type": "stickman",
+              "outfit": "suit",
+              "band": "none",
+              "cloth": "#141414",
+              "x": 0.72,
+              "do": "point",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "SANCIONADOS"
+        },
+        {
+          "text": "Es el resultado más abultado de la historia del fútbol. ¿Vos qué hubieras hecho? Comentalo.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "emy4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#D2122E",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "socks": "#D2122E",
+                "num": "4"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug"
+            }
+          ],
+          "pop": "RÉCORD MUNDIAL"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "small football stadium in Madagascar in 2002, sunny afternoon, few spectators in concrete stands, dry green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ade7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E8E3E",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#FFFFFF",
+                "socks": "#1E8E3E",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy"
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
