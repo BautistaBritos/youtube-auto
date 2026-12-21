@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-21 · 👍0 · «Could you have held out that long?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Kept Fighting WWII for 29 Years After It Ended #shorts](https://youtu.be/ZC7Zv0NclEc)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Vos hubieras aguantado tanto?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Siguió peleando la guerra 29 años después de que terminó #sh](https://youtu.be/QNszBYJo9Ss)
 - **futbol-en** 2026-12-21 · 👍0 · «Did he make the right choice?
