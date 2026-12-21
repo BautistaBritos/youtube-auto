@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-21 · 👍0 · «Did he make the right choice?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Moved to the US as a Kid. At 17 He Was MLS's Best Rookie ](https://youtu.be/soTZhUi0M3I)
+- **futbol-en** 2026-12-21 · 👍0 · «Taremi's bicycle kick or Lamela's rabona?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Taremi Scored a 94th-Minute Bicycle Kick... and Still Lost #](https://youtu.be/v3ZPS7WGPLA)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Hizo bien en elegir Honduras?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Llegó a EE.UU. de chico y a los 17 fue el mejor novato de la](https://youtu.be/MaazTXiIG38)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Chilena de Taremi o rabona de Lamela?
