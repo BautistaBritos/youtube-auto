@@ -41,10 +41,59 @@ def add_to_series(yt, ch, serie, video_id, log=print):
             "snippet": {"title": name[:150], "description": DESC.get(lang, DESC["en"]), "defaultLanguage": lang},
             "status": {"privacyStatus": "public"}}).execute()["id"]
         log(f"   📺 lista nueva para la serie «{name}»: https://www.youtube.com/playlist?list={pid}")
-    yt.playlistItems().insert(part="snippet", body={"snippet": {
-        "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+    _insert(yt, pid, video_id)
     log(f"   📺 agregado a «{name}» (cap. {serie.get('n', '?')})")
     return pid
+
+
+def _in_playlist(yt, pid, video_id):
+    res = yt.playlistItems().list(part="id", playlistId=pid, videoId=video_id, maxResults=5).execute()
+    return bool(res.get("items"))
+
+
+def _insert(yt, pid, video_id):
+    """Una lista recién creada a veces responde 409 unos segundos: reintentar y no duplicar."""
+    import time
+    from googleapiclient.errors import HttpError
+    for wait in (0, 4, 10, 20):
+        time.sleep(wait)
+        try:
+            yt.playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+            return
+        except HttpError as e:
+            if e.resp.status != 409:
+                raise
+            try:
+                if _in_playlist(yt, pid, video_id):
+                    return
+            except HttpError:
+                pass
+    raise RuntimeError("la lista no aceptó el video después de varios intentos")
+
+
+def reparar(chids):
+    """Agrega a su lista los capítulos ya subidos que hayan quedado afuera."""
+    from .config import load_channel
+    from .upload import client, credentials_for
+    for chid in chids:
+        ch = load_channel(chid)
+        cred = credentials_for(ch)
+        if not cred:
+            print(f"{chid}: sin credenciales")
+            continue
+        yt = client(cred)
+        for f in sorted((ROOT / "scripts" / "done" / chid).glob("*.json")):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            ids = (d.get("result") or {}).get("short_ids") or []
+            for sh, vid in zip(d.get("shorts") or [], ids):
+                s = sh.get("serie") or d.get("serie")
+                if not s or not vid:
+                    continue
+                pid = _find_playlist(yt, s["name"])
+                if pid and _in_playlist(yt, pid, vid):
+                    continue
+                add_to_series(yt, ch, s, vid)
 
 
 def informe():
@@ -74,4 +123,7 @@ def informe():
 
 
 if __name__ == "__main__":
-    informe() if len(sys.argv) < 2 else print(__doc__)
+    if len(sys.argv) > 2 and sys.argv[1] == "--reparar":
+        reparar(sys.argv[2:])
+    else:
+        informe() if len(sys.argv) < 2 else print(__doc__)
