@@ -18,6 +18,8 @@ def _dur(s):
 
 def main():
     out = {"generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "channels": {}}
+    lp = ROOT / "data" / "stats" / "latest.json"
+    prev = json.loads(lp.read_text(encoding="utf-8")).get("channels", {}) if lp.exists() else {}
     for ch in all_channels():
         cred = credentials_for(ch)
         if not cred:
@@ -53,6 +55,8 @@ def main():
                 print(f"   {v['views']:>7}  {'S' if v['secs'] <= 180 else 'L'}  {v['title'][:70]}")
         except Exception as e:  # noqa: BLE001
             print(f"✗ {ch['id']}: {str(e)[:200]}")
+            if ch["id"] in prev:  # sin cuota o error de la API: dejar el último dato conocido (nunca "desaparecer" un canal)
+                out["channels"][ch["id"]] = {**prev[ch["id"]], "stale": True}
     p = ROOT / "data" / "stats"
     p.mkdir(parents=True, exist_ok=True)
     (p / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
