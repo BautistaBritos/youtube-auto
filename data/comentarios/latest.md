@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-21 · 👍0 · «¿Messi o Mbappé pueden pasar a Klose?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Klose le robó el récord a Ronaldo en el 7 a 1 contra Brasil ](https://youtu.be/1SVTpyuC0gI)
+- **futbol-es** 2026-12-21 · 👍0 · «¿Cuántos goles hiciste vos en un partido?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Metió 13 goles en un partido de eliminatorias: 31 a 0 #short](https://youtu.be/1DvYBDXYm_I)
 - **futbol-en** 2026-12-21 · 👍0 · «Can Messi or Mbappé beat Klose?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Klose Broke Ronaldo's Record in the 7-1 Against Brazil #shor](https://youtu.be/w7D-MXXPiHY)
 - **futbol-en** 2026-12-21 · 👍0 · «How many goals have you scored in one game?
