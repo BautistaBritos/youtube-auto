@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-21 · 👍0 · «¿Cuál de los cuatro veredictos te pareció más injusto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Barbablanca, Ace, Luffy y Goku: 4 versus que nadie resolvió](https://youtu.be/Z9b4xu6hH4Q)
 - **anime-en** 2026-12-21 · 👍0 · «Which of the four verdicts felt the most unfair?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Whitebeard, Ace, Luffy and Goku: 4 Fights Fans Still Argue A](https://youtu.be/l9audWN6NBA)
 - **stickman-es** 2026-12-21 · 👍0 · «😮» — en [Los caballeros no necesitaban grúa para subir al caballo #sh](https://youtu.be/K6yP_6dS3uk)
