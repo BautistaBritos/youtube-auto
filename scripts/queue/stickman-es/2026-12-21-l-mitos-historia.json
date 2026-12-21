@@ -1,0 +1,641 @@
+{
+  "id": "2026-12-21-l-mitos-historia",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Mitos de la historia que todos creen (y son mentira)",
+  "hook": "ES MENTIRA",
+  "thumbnail_text": "ES MENTIRA",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Cuál de estos mitos te creías?",
+  "description": "Los mitos de la historia más famosos, desmentidos: los cascos con cuernos de los vikingos, la altura de Napoleón, «que coman pasteles», los ninjas de negro, los espartanos y los ataúdes con campana.",
+  "hashtags": [
+    "#historia",
+    "#mitos",
+    "#vikingos",
+    "#napoleon",
+    "#mariaantonieta",
+    "#ninjas",
+    "#esparta",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiareal",
+    "#sabiasque",
+    "#stickman",
+    "#animacion"
+  ],
+  "tags": [
+    "mitos de la historia",
+    "mitos que todos creen",
+    "vikingos cascos con cuernos",
+    "napoleon era bajito",
+    "que coman pasteles",
+    "ninjas de negro",
+    "espartanos",
+    "enterrados vivos campana",
+    "curiosidades de la historia",
+    "datos curiosos",
+    "historia animada",
+    "stickman historia",
+    "mentiras de la historia"
+  ],
+  "segments": [
+    {
+      "text": "Los vikingos con cuernos, Napoleón bajito, los ninjas de negro. Todos lo creímos... y es mentira. Vamos uno por uno.",
+      "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+      "scene": "plains",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "normal",
+          "prop": "rock"
+        }
+      ],
+      "pop": "ES MENTIRA",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "text": "Número uno. Los vikingos nunca usaron cascos con cuernos. Y te lo puedo probar.",
+      "ai": "misty battlefield with wooden round shields and spears on the ground, dark clouds",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop_color": "#FF3B30",
+      "pop": "#1 · SIN CUERNOS"
+    },
+    {
+      "text": "El único casco vikingo casi completo que se encontró, en Noruega en 1943, es redondo y liso. Sin un solo cuerno.",
+      "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "hold",
+          "face": "normal",
+          "prop": "rock"
+        }
+      ],
+      "pop": "EL CASCO REAL"
+    },
+    {
+      "text": "Los cuernos los inventó un diseñador de vestuario en 1876, para una ópera de Wagner en Alemania. Y quedaron para siempre.",
+      "ai": "Norwegian fjord with steep green mountains and a small Viking village of wooden longhouses by the water, morning mist",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "facepalm",
+          "face": "shock"
+        }
+      ],
+      "pop": "UNA ÓPERA, 1876"
+    },
+    {
+      "text": "Pensalo: unos cuernos en el casco serían un manijazo perfecto para que tu enemigo te agarre la cabeza.",
+      "ai": "misty battlefield with wooden round shields and spears on the ground, dark clouds",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.35,
+          "do": "scared",
+          "face": "shock"
+        },
+        {
+          "id": "vikingo",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#5D4037",
+          "x": 0.68,
+          "do": "point",
+          "face": "smug",
+          "facing": "left",
+          "prop": "spear"
+        }
+      ],
+      "pop": "PÉSIMA IDEA"
+    },
+    {
+      "text": "Número dos. Napoleón no era bajito. Y el mito lo inventaron sus enemigos.",
+      "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+      "scene": "plains",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#2 · NO ERA BAJITO"
+    },
+    {
+      "text": "Cuando murió, anotaron que medía cinco pies y dos pulgadas. Pero eran pulgadas francesas, más largas que las inglesas.",
+      "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "pop": "PULGADAS FRANCESAS"
+    },
+    {
+      "text": "En realidad medía alrededor de un metro sesenta y ocho. Normal, o hasta un poco más alto que el francés promedio de su época.",
+      "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "≈ 1,68 m"
+    },
+    {
+      "text": "¿Y el mito? Un caricaturista inglés, James Gillray, lo dibujaba enano y berrinchudo. Y le quedó para siempre.",
+      "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "gillray",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#B71C1C",
+          "look": {
+            "hair": "#5D4037"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "smug"
+        },
+        {
+          "id": "napoleon",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#1A3A7A",
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "angry",
+          "facing": "left",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "pop": "PROPAGANDA INGLESA"
+    },
+    {
+      "text": "Número tres. María Antonieta nunca dijo «que coman pasteles».",
+      "ai": "Palace of Versailles hall of mirrors, golden chandeliers, 1780s, bright",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#3 · NUNCA LO DIJO"
+    },
+    {
+      "text": "La frase aparece en un libro de Rousseau, atribuida a «una gran princesa» sin nombre. Cuando lo escribió, María Antonieta era una nena en Austria.",
+      "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "pop": "ERA UNA NENA"
+    },
+    {
+      "text": "Y ni siquiera decía pasteles: decía brioche, un pan dulce. Se la atribuyeron a ella recién en mil ochocientos cuarenta y tres.",
+      "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "eat",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "¡ERA BRIOCHE!"
+    },
+    {
+      "text": "La propaganda de la revolución hizo el resto.",
+      "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "pop": "PROPAGANDA"
+    },
+    {
+      "text": "Si te está gustando, dale like y suscribite, que el último mito es el más loco.",
+      "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Número cuatro. Los ninjas no se vestían de negro. Eso salió del teatro.",
+      "ai": "Japanese castle in the 1500s, cherry blossoms, wooden walls, sunny day",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "crouch",
+          "face": "smug",
+          "band": "none"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#4 · NO IBAN DE NEGRO"
+    },
+    {
+      "text": "En el teatro kabuki, los ayudantes de escena se visten de negro para que el público haga de cuenta que no están.",
+      "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "hold",
+          "face": "normal",
+          "band": "none"
+        }
+      ],
+      "pop": "TEATRO KABUKI"
+    },
+    {
+      "text": "Según los historiadores, cuando en las obras un ayudante de negro sacaba un cuchillo, el público pensaba: ¡un ninja! Y la imagen quedó.",
+      "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "jump",
+          "face": "shock",
+          "band": "none"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "¡UN NINJA!"
+    },
+    {
+      "text": "Los ninjas de verdad usaban marrón o azul oscuro, y casi siempre se disfrazaban de gente común para pasar desapercibidos.",
+      "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#6D4C41",
+          "x": 0.45,
+          "do": "walk",
+          "face": "smug",
+          "band": "none"
+        }
+      ],
+      "pop": "DISFRAZADOS DE GENTE COMÚN"
+    },
+    {
+      "text": "Número cinco. A los espartanos los sacaban de su casa a los siete años. Y les enseñaban a robar.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#5 · ¡A LOS 7 AÑOS!"
+    },
+    {
+      "text": "Pasaban al entrenamiento del Estado, el agogé. Una sola capa para todo el año, y descalzos, para endurecerse.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "pop": "UNA CAPA POR AÑO"
+    },
+    {
+      "text": "Les daban poca comida a propósito. Robar comida estaba permitido... pero si te atrapaban, te castigaban. No por robar: por dejarte atrapar.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "crouch",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "meter": 100,
+      "pop": "¡NO TE DEJES ATRAPAR!"
+    },
+    {
+      "text": "Y así durante años, hasta ser soldados.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "¿CUÁNTO DURABAS?"
+    },
+    {
+      "text": "Número seis. En el mil ochocientos, a algunos los enterraban con una campana... por si estaban vivos.",
+      "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+      "scene": "night",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#6 · UNA CAMPANA"
+    },
+    {
+      "text": "El miedo a que te entierren vivo era tan común que se inventaron los ataúdes de seguridad. Solo en Alemania se patentaron más de treinta modelos.",
+      "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "think",
+          "face": "scared"
+        }
+      ],
+      "pop": "ATAÚDES DE SEGURIDAD"
+    },
+    {
+      "text": "Uno de los más famosos, patentado en mil ochocientos sesenta y ocho, tenía una cuerda atada a la mano y una campana afuera. Algunos traían hasta un tubo para respirar.",
+      "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "hold",
+          "face": "smug"
+        }
+      ],
+      "meter": 100,
+      "pop": "CUERDA + CAMPANA"
+    },
+    {
+      "text": "¿Y cuántos se salvaron con uno? Que se sepa, ninguno. No hay ni un caso documentado.",
+      "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "¿CUÁNTOS SE SALVARON?"
+    },
+    {
+      "text": "¿Cuál de estos mitos te creías? Dale like, suscribite y comentá qué otro mito querés que desmintamos.",
+      "ai": "Viking blacksmith forge with an anvil, glowing coals and swords hanging on the wall, dark",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#8D6E4E",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy"
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": []
+}

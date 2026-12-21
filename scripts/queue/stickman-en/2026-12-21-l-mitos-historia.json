@@ -1,0 +1,570 @@
+{
+  "id": "2026-12-21-l-mitos-historia",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "History Myths Everyone Believes (That Are Totally False)",
+  "hook": "IT'S A MYTH",
+  "thumbnail_text": "IT'S A MYTH",
+  "music": "sneaky-snitch",
+  "comment_q": "Which of these myths did you believe?",
+  "description": "The most famous history myths, busted: Viking horned helmets, Napoleon's height, \"let them eat cake\", ninjas in black, the Spartans and coffins with bells.",
+  "hashtags": [
+    "#history",
+    "#myths",
+    "#vikings",
+    "#napoleon",
+    "#marieantoinette",
+    "#ninjas",
+    "#sparta",
+    "#facts",
+    "#historyfacts",
+    "#truestory",
+    "#didyouknow",
+    "#stickman",
+    "#animation"
+  ],
+  "tags": [
+    "history myths",
+    "myths everyone believes",
+    "viking horned helmets",
+    "was napoleon short",
+    "let them eat cake",
+    "ninjas wearing black",
+    "spartans",
+    "buried alive bell",
+    "history facts",
+    "fun facts",
+    "animated history",
+    "stickman history",
+    "history lies",
+    "false history facts",
+    "history explained",
+    "things you learned wrong",
+    "amazing history facts"
+  ],
+  "segments": [
+    {
+      "text": "Short Napoleon, ninjas in black, Marie Antoinette and her cake. We all believed it... and it's false. Let's go one by one.",
+      "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "pop": "IT'S A MYTH",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "text": "Number one. Napoleon wasn't short. And his enemies made that myth up.",
+      "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+      "scene": "plains",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "flex",
+          "face": "smug",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#1 · HE WASN'T SHORT"
+    },
+    {
+      "text": "When he died, he was recorded at five feet two. But those were French inches, longer than English ones.",
+      "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "pop": "FRENCH INCHES"
+    },
+    {
+      "text": "In reality he was around five foot seven. Average, or even a bit taller than the typical Frenchman of his time.",
+      "ai": "Napoleonic army camp in 1805, tents, cannons, French flags, sunny morning, green hills",
+      "scene": "plains",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "≈ 5 FT 7"
+    },
+    {
+      "text": "And the myth? An English cartoonist, James Gillray, drew him as a tiny, tantrum-throwing man. And it stuck forever.",
+      "ai": "cartoonist's desk in London in 1803 with ink, quills and satirical drawings, candle light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "gillray",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#B71C1C",
+          "look": {
+            "hair": "#5D4037"
+          },
+          "x": 0.3,
+          "do": "point",
+          "face": "smug"
+        },
+        {
+          "id": "napoleon",
+          "type": "stickman",
+          "outfit": "tunic",
+          "band": "none",
+          "cloth": "#1A3A7A",
+          "x": 0.7,
+          "do": "facepalm",
+          "face": "angry",
+          "facing": "left",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "pop": "BRITISH PROPAGANDA"
+    },
+    {
+      "text": "Number two. Marie Antoinette never said «let them eat cake».",
+      "ai": "Palace of Versailles hall of mirrors, golden chandeliers, 1780s, bright",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#2 · SHE NEVER SAID IT"
+    },
+    {
+      "text": "The line appears in a book by Rousseau, credited to «a great princess» with no name. When he wrote it, Marie Antoinette was a little girl in Austria.",
+      "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "pop": "SHE WAS A KID"
+    },
+    {
+      "text": "And it didn't even say cake: it said brioche, a sweet bread. It was pinned on her only in 1843.",
+      "ai": "18th century writing desk with an open old book, quill and candle, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "eat",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "IT WAS BRIOCHE!"
+    },
+    {
+      "text": "Revolutionary propaganda did the rest.",
+      "ai": "angry crowd on a Paris street in 1789, revolution, French flags, smoke, daytime",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#F48FB1",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock",
+          "band": "none",
+          "look": {
+            "hair": "#ECEFF1",
+            "hairstyle": "bun"
+          }
+        }
+      ],
+      "pop": "PROPAGANDA"
+    },
+    {
+      "text": "If you're enjoying this, hit like and subscribe, the last myth is the craziest one.",
+      "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "cta": true
+    },
+    {
+      "text": "Number three. Ninjas didn't wear black. That came from the theater.",
+      "ai": "Japanese castle in the 1500s, cherry blossoms, wooden walls, sunny day",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "crouch",
+          "face": "smug",
+          "band": "none"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#3 · THEY DIDN'T WEAR BLACK"
+    },
+    {
+      "text": "In kabuki theater, stagehands dress in black so the audience pretends they aren't there.",
+      "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "hold",
+          "face": "normal",
+          "band": "none"
+        }
+      ],
+      "pop": "KABUKI THEATER"
+    },
+    {
+      "text": "According to historians, when a black-clad stagehand pulled a knife in a play, the audience thought: a ninja! And the image stuck.",
+      "ai": "traditional Japanese kabuki theater stage, wooden stage, painted backdrop, lanterns",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1B1B1B",
+          "x": 0.45,
+          "do": "jump",
+          "face": "shock",
+          "band": "none"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "A NINJA!"
+    },
+    {
+      "text": "Real ninjas wore brown or dark blue, and usually dressed as ordinary people to blend in.",
+      "ai": "Japanese village street in the 1500s, farmers and merchants, wooden houses, daytime",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#6D4C41",
+          "x": 0.45,
+          "do": "walk",
+          "face": "smug",
+          "band": "none"
+        }
+      ],
+      "pop": "DRESSED AS ORDINARY PEOPLE"
+    },
+    {
+      "text": "Number four. Spartan boys were taken from home at seven years old. And they were taught to steal.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#4 · AT AGE 7!"
+    },
+    {
+      "text": "They entered the state training, the agoge. One cloak for the whole year, and barefoot, to toughen up.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "shiver",
+          "face": "cold"
+        }
+      ],
+      "pop": "ONE CLOAK A YEAR"
+    },
+    {
+      "text": "They were given little food on purpose. Stealing food was allowed... but if you got caught, you were punished. Not for stealing: for getting caught.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "crouch",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "meter": 100,
+      "pop": "DON'T GET CAUGHT!"
+    },
+    {
+      "text": "And it went on for years, until they became soldiers.",
+      "ai": "ancient Sparta training ground with young boys and spears, dry hills, olive trees, harsh sunlight",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#B71C1C",
+          "x": 0.45,
+          "do": "think",
+          "face": "normal"
+        }
+      ],
+      "pop": "HOW LONG WOULD YOU LAST?"
+    },
+    {
+      "text": "Number five. In the 1800s, some people were buried with a bell... in case they were still alive.",
+      "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+      "scene": "night",
+      "cam": "zoom_in",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "scared",
+          "face": "shock"
+        }
+      ],
+      "fx": [
+        "flash"
+      ],
+      "pop": "#5 · A BELL"
+    },
+    {
+      "text": "The fear of being buried alive was so common that people invented safety coffins. In Germany alone, more than thirty designs were patented.",
+      "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "think",
+          "face": "scared"
+        }
+      ],
+      "pop": "SAFETY COFFINS"
+    },
+    {
+      "text": "One of the most famous, patented in 1868, had a rope tied to your hand and a bell above ground. Some even had a tube to breathe.",
+      "ai": "victorian safety coffin with a rope and bell, old patent drawing style, candlelight",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "hold",
+          "face": "smug"
+        }
+      ],
+      "meter": 100,
+      "pop": "ROPE + BELL"
+    },
+    {
+      "text": "And how many were saved by one? As far as we know, none. Not a single documented case.",
+      "ai": "old 1800s cemetery at night with a small bell on a post above a fresh grave, foggy, full moon",
+      "scene": "night",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#212121",
+          "x": 0.45,
+          "do": "shrug",
+          "face": "smug"
+        }
+      ],
+      "fx": [
+        "shake"
+      ],
+      "pop": "HOW MANY WERE SAVED?"
+    },
+    {
+      "text": "Which of these myths did you believe? Hit like, subscribe and comment which myth we should bust next.",
+      "ai": "old wooden measuring ruler and two antique rulers of different lengths on a table, close up, warm light",
+      "scene": "roman",
+      "cam": "close",
+      "actors": [
+        {
+          "id": "palito",
+          "type": "stickman",
+          "outfit": "tunic",
+          "cloth": "#1A3A7A",
+          "x": 0.45,
+          "do": "cheer",
+          "face": "happy",
+          "band": "none",
+          "look": {
+            "hair": "#2B1B12",
+            "hairstyle": "short"
+          }
+        }
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": []
+}
