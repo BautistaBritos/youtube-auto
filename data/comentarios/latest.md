@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-21 · 👍0 · «¿Vos qué hubieras hecho?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Terminó 149 a 0... y todos los goles fueron en contra #short](https://youtu.be/LpiAv2DXZnQ)
 - **anime-es** 2026-12-21 · 👍0 · «¿Vos querías que Ace viviera?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Qué pasaría si Ace no hubiera muerto en Marineford? #shorts](https://youtu.be/9-PrPUeKCOk)
 - **anime-es** 2026-12-21 · 👍0 · «¿Luffy en Gear 5 o Goku con Ultra Instinto?
