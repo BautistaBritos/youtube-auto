@@ -1,0 +1,53 @@
+name: "Prueba: renderizar guiones con voz real (sin subir)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guiones:
+        description: "Rutas de guiones separadas por espacio (p. ej. scripts/done/anime-es/x.json)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fonts-dejavu
+          pip install -r requirements.txt edge-tts
+      - name: Renderizar
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GUIONES: ${{ inputs.guiones }}
+        run: |
+          mkdir -p pruebas-out
+          for g in $GUIONES; do
+            python - "$g" <<'PY'
+          import json, sys
+          d = json.load(open(sys.argv[1]))
+          for k in ("result", "result_partial"):
+              d.pop(k, None)
+          json.dump(d, open("/tmp/guion.json", "w"), ensure_ascii=False)
+          PY
+            id=$(python -c "import json;print(json.load(open('/tmp/guion.json'))['id'])")
+            ch=$(python -c "import json;print(json.load(open('/tmp/guion.json'))['channel'])")
+            python -m yt.build --no-upload /tmp/guion.json || continue
+            for f in out/$ch/$id/*.mp4; do cp "$f" "pruebas-out/$ch-$id-$(basename $f)"; done
+          done
+          ls -la pruebas-out
+      - name: Publicar como borrador (no público)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "prueba-${{ github.run_number }}" pruebas-out/* --draft --title "Prueba ${{ github.run_number }}" --notes "Render de prueba (borrador)."
