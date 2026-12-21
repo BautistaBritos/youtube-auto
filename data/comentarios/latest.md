@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-21 · 👍0 · «😮» — en [Los caballeros no necesitaban grúa para subir al caballo #sh](https://youtu.be/K6yP_6dS3uk)
 - **anime-en** 2026-12-21 · 👍0 · «Goku is Goku 
 Luffy is cooked» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](https://youtu.be/rwHLlzPe6zg)
 - **futbol-en** 2026-12-21 · 👍0 · «What would you have done?
