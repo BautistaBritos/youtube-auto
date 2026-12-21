@@ -54,7 +54,8 @@ jobs:
       - name: Validar guiones
         if: steps.q.outputs.go == '1'
         # un guion inválido (p. ej. sin loop) se saltea solo en build.py: acá sólo se avisa, no frena al resto
-        run: python -m yt.validate scripts/queue/${{ matrix.channel }}/*.json || echo "::warning::hay guiones inválidos en ${{ matrix.channel }}: se saltean"
+        run: |
+          python -m yt.validate scripts/queue/${{ matrix.channel }}/*.json || echo "::warning::hay guiones inválidos en ${{ matrix.channel }} (se saltean)"
 
       - name: Renderizar y subir
         env:
