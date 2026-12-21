@@ -38,6 +38,16 @@ from .text import caption_groups, caption_sprite, sprite, title3d
 W, H = 1080, 1920
 GY = int(H * 0.87)  # piso en plano general
 BAR_Y = 92
+SY = 1.0  # escala vertical de la interfaz (1 en Shorts; 0,56 en videos largos 16:9)
+
+
+def _set_size(size):
+    """Shorts 1080x1920 o video largo 1920x1080: el mismo motor, con la interfaz acomodada."""
+    global W, H, GY, BAR_Y, SY
+    W, H = size or (1080, 1920)
+    GY = int(H * 0.87)
+    SY = H / 1920
+    BAR_Y = int(92 * SY) if W > H else 92
 
 
 def _shots(seg, D, words):
@@ -66,6 +76,7 @@ def _char_pos(ch, n, i):
 
 def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_title=None):
     workdir.mkdir(parents=True, exist_ok=True)
+    _set_size(size)
     segs = sh["segments"]
     lang = channel.get("language", "es")
     rate = sh.get("voice_rate") or channel.get("voice_rate_short") or channel.get("voice_rate")
@@ -216,11 +227,15 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 fig, sc = focus["fig"], focus["s"]
                 fx_, fy_ = focus["x"] * W, GY + fig.head_point(focus["pose"])[1] * sc
                 if kind == "close":  # cara + hombros, con aire arriba para el título
-                    z = clamp(330 / (fig.head_w * sc), 1.4, 3.0)
-                    cx, cy = fx_, fy_ - H * 0.05 / z
+                    if W > H:  # video largo: plano más abierto y la cara más abajo, para que no la tape el título
+                        z = clamp(210 / (fig.head_w * sc), 1.15, 2.0)
+                        cx, cy = fx_, fy_ + H * 0.05 / z  # cara al 45 % de la altura
+                    else:
+                        z = clamp(330 / (fig.head_w * sc), 1.4, 3.0)
+                        cx, cy = fx_, fy_ - H * 0.05 / z
                 else:
                     z = clamp(1.55 * (1.0 / max(0.8, sc)), 1.35, 2.1)
-                    cx, cy = fx_, fy_ + 240 / z
+                    cx, cy = fx_, fy_ + (H * 0.08 if W > H else 240) / z
             elif chars and len(chars) <= 2 and kind == "full":  # pies fuera de cuadro y cabeza bajo el título (como la referencia)
                 z, cy = 1.2, H * 0.477
             z *= 1 + 0.045 * (ts / max(0.5, s1 - s0))  # empuje lento
@@ -301,11 +316,11 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 _bar(ctx, icons, res, act, t)
             if brand:
                 s = sprite(brand, 44, "#FFFFFF", "#000000", 0, "title")
-                ctx.set_source_surface(s, W / 2 - s.get_width() / 2, (250 if icons else 70))
+                ctx.set_source_surface(s, W / 2 - s.get_width() / 2, (250 if icons else 70) * SY)
                 ctx.paint_with_alpha(0.32)
             if seg.get("chip"):
                 s = sprite(seg["chip"], 46, "#FFFFFF", "#000000", 0, "cap")
-                y = 330 if icons else 150
+                y = (330 if icons else 150) * SY
                 w = s.get_width() + 30
                 rr(ctx, W / 2 - w / 2, y, w, s.get_height() - 4, 26)
                 ctx.set_source_rgba(0.08, 0.06, 0.1, 0.78)
@@ -318,7 +333,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     spr = title3d(seg["big"], seg.get("big_size", 150))
                     k = ease_back(clamp(tb / 0.28)) if (i or tb > 0.0) else 1
                     k = max(k, 0.001)
-                    y = (470 if icons else 330) + math.sin(t * 2.6) * 6
+                    y = (470 if icons else 330) * max(SY, 0.72) + math.sin(t * 2.6) * 6
                     _sprite(ctx, spr, W / 2, y, k, -0.02 + math.sin(t * 1.8) * 0.01)
             if seg.get("sfx_text"):
                 tb = tl - D * seg.get("sfx_at", 0.3)
@@ -329,7 +344,10 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     _sprite(ctx, spr, W * seg.get("sfx_x", 0.42), H * seg.get("sfx_y", 0.36), k, -0.16, a)
             if seg.get("cta"):
                 ctx.save()
-                ctx.translate(0, 60)
+                if W > H:  # video largo: el botón (pensado para 1080 de ancho) centrado y más arriba
+                    ctx.translate((W - 1080) / 2, -230)
+                else:
+                    ctx.translate(0, 60)
                 draw_cta(Pen(ctx, 0, amp=0), tl, D, lang)
                 ctx.restore()
             # subtítulos palabra por palabra
@@ -340,7 +358,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 hi = max([k for k, w in enumerate(g) if t >= w[0]] or [0])
                 spr = caption_sprite(tuple(w[2] for w in g), hi)
                 kpop = 1 + 0.06 * (1 - ease_out(clamp((t - g[0][0]) / 0.12)))
-                _sprite(ctx, spr, W / 2, H * 0.735, kpop * min(1.0, (W - 80) / spr.get_width()))
+                _sprite(ctx, spr, W / 2, H * (0.86 if W > H else 0.735), kpop * min(1.0, (W - 80) / spr.get_width()))
             if "flash" in fx and tl < 0.14:
                 ctx.set_source_rgba(1, 1, 1, 0.85 * (1 - tl / 0.14))
                 ctx.paint()
