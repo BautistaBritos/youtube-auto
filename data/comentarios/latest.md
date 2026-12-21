@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-21 · 👍0 · «Which of the eight secrets didn't you know?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Messi and Ronaldo: 8 Secrets Almost Nobody Knows](https://youtu.be/CYFKqqHVJeQ)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Cuál de los ocho secretos no sabías?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Messi y Cristiano: 8 secretos que casi nadie conoce](https://youtu.be/Dd6z6dayTTw)
 - **anime-es** 2026-12-21 · 👍0 · «¿Cuál de los cuatro veredictos te pareció más injusto?
