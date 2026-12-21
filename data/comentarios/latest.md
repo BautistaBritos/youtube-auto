@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-21 · 👍0 · «Goku is Goku 
+Luffy is cooked» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](https://youtu.be/rwHLlzPe6zg)
+- **futbol-en** 2026-12-21 · 👍0 · «What would you have done?
+👇 And comment what you want to see next: we make the most requested ones.» — en [It Ended 149-0... and Every Goal Was an Own Goal #shorts](https://youtu.be/11byvfEzDFY)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Vos qué hubieras hecho?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Terminó 149 a 0... y todos los goles fueron en contra #short](https://youtu.be/LpiAv2DXZnQ)
 - **anime-es** 2026-12-21 · 👍0 · «¿Vos querías que Ace viviera?
