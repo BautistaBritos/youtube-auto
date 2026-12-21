@@ -335,5 +335,9 @@
       ]
     }
   ],
-  "solo_render": true
+  "solo_render": true,
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-21T17:03:54Z"
+  }
 }
