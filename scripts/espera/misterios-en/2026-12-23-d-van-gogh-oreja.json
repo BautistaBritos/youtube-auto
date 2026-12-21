@@ -1,105 +1,114 @@
 {
- "id": "2026-12-23-d-van-gogh-oreja",
- "channel": "misterios-en",
- "title": "Van Gogh Cut Off Almost His Whole Ear and Gave It Away",
- "description": "December 23, 1888, Arles: for a century people said it was just a piece. A doctor's drawing showed it was almost the whole ear.",
- "comment_q": "Did you know it was almost the whole ear?",
- "tags": [
-  "van gogh",
-  "van gogh ear",
-  "arles",
-  "famous painters",
-  "art history",
-  "fun facts",
-  "starry night",
-  "history",
-  "mysteries",
-  "fun facts",
-  "history facts",
-  "what history hid",
-  "true stories",
-  "did you know",
-  "documentary",
-  "real cases",
-  "hidden history",
-  "unsolved mysteries",
-  "incredible true stories",
-  "history mysteries",
-  "things you didn't know",
-  "strange history"
- ],
- "hashtags": [
-  "#mystery",
-  "#history",
-  "#truestory",
-  "#facts",
-  "#funfacts",
-  "#didyouknow",
-  "#mysteries",
-  "#documentary",
-  "#truecrime",
-  "#whathistoryhid",
-  "#shorts",
-  "#viral"
- ],
- "thumbnail_text": "ALMOST THE WHOLE EAR",
- "segments": [],
- "shorts": [
-  {
-   "title": "Van Gogh Cut Off Almost His Whole Ear and Gave It Away",
-   "description": "December 23, 1888, Arles: for a century people said it was just a piece. A doctor's drawing showed it was almost the whole ear.",
-   "hook": "ALMOST THE WHOLE EAR",
-   "comment_q": "Did you know it was almost the whole ear?",
-   "segments": [
+  "id": "2026-12-23-d-van-gogh-oreja",
+  "channel": "misterios-en",
+  "title": "Van Gogh Cut Off Almost His Whole Ear and Gave It Away",
+  "description": "December 23, 1888, Arles: for a century people said it was just a piece. A doctor's drawing showed it was almost the whole ear.",
+  "comment_q": "Did you know it was almost the whole ear?",
+  "tags": [
+    "van gogh",
+    "van gogh ear",
+    "arles",
+    "famous painters",
+    "art history",
+    "fun facts",
+    "starry night",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "ALMOST THE WHOLE EAR",
+  "segments": [],
+  "shorts": [
     {
-     "text": "Van Gogh didn't cut off a small piece of his ear. He cut off almost all of it. And then he gave it to a young woman.",
-     "visuals": [
-      "card:ALMOST ALL|The ear",
-      "wiki:Self-Portrait with Bandaged Ear",
-      "starry night sky village"
-     ]
-    },
-    {
-     "text": "December twenty-third, 1888, in Arles, France. After a fight with his friend, the painter Gauguin, Van Gogh cuts off his ear with a razor.",
-     "visuals": [
-      "wiki:Arles France old town",
-      "card:12/23/1888|Arles",
-      "old french street night"
-     ]
-    },
-    {
-     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
-     "visuals": [
-      "card:HIT LIKE|and subscribe",
-      "starry night sky village"
-     ],
-     "cta": true
-    },
-    {
-     "text": "For more than a hundred years people said it was just the earlobe. In 2016, a researcher found a drawing by the doctor who treated him: almost the whole ear was missing.",
-     "visuals": [
-      "old medical drawing",
-      "card:2016|The doctor's drawing",
-      "old archive documents"
-     ]
-    },
-    {
-     "text": "And he handed it to Gabrielle, a young woman who worked as a cleaner in a brothel. Did you know it was almost the whole ear? Tell me in the comments.",
-     "visuals": [
-      "wiki:Self-Portrait with Bandaged Ear",
-      "card:DID YOU KNOW?|Almost all",
-      "starry night sky village"
-     ]
-    },
-    {
-     "text": "Hit like, subscribe and tell me in the comments which story you want next.",
-     "visuals": [
-      "card:SUBSCRIBE|A story every day",
-      "starry night sky village"
-     ],
-     "cta": true
+      "title": "Van Gogh Cut Off Almost His Whole Ear and Gave It Away",
+      "description": "December 23, 1888, Arles: for a century people said it was just a piece. A doctor's drawing showed it was almost the whole ear.",
+      "hook": "ALMOST THE WHOLE EAR",
+      "comment_q": "Did you know it was almost the whole ear?",
+      "segments": [
+        {
+          "text": "Van Gogh didn't cut off a small piece of his ear.",
+          "visuals": [
+            "card:ALMOST ALL|The ear",
+            "wiki:Self-Portrait with Bandaged Ear",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "He cut off almost all of it. And then he gave it to a young woman.",
+          "visuals": [
+            "card:ALMOST ALL|The ear",
+            "wiki:Self-Portrait with Bandaged Ear",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "December twenty-third, 1888, in Arles, France. After a fight with his friend, the painter Gauguin, Van Gogh cuts off his ear with a razor.",
+          "visuals": [
+            "wiki:Arles France old town",
+            "card:12/23/1888|Arles",
+            "old french street night"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "starry night sky village"
+          ],
+          "cta": true
+        },
+        {
+          "text": "For more than a hundred years people said it was just the earlobe. In 2016, a researcher found a drawing by the doctor who treated him: almost the whole ear was missing.",
+          "visuals": [
+            "old medical drawing",
+            "card:2016|The doctor's drawing",
+            "old archive documents"
+          ]
+        },
+        {
+          "text": "And he handed it to Gabrielle, a young woman who worked as a cleaner in a brothel. Did you know it was almost the whole ear? Tell me in the comments.",
+          "visuals": [
+            "wiki:Self-Portrait with Bandaged Ear",
+            "card:DID YOU KNOW?|Almost all",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "starry night sky village"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "And the truth is"
     }
-   ]
-  }
- ]
+  ]
 }

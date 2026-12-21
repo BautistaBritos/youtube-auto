@@ -1,105 +1,114 @@
 {
- "id": "2026-12-26-a-tilly-tsunami",
- "channel": "misterios-en",
- "title": "A 10-Year-Old Saved 100 People From the 2004 Tsunami",
- "description": "12/26/2004, Phuket: Tilly Smith saw the sea pull back and froth. She'd learned it in geography class. Her warning cleared the beach before the waves.",
- "comment_q": "Did you know this tsunami warning sign?",
- "tags": [
-  "tilly smith",
-  "2004 tsunami",
-  "phuket",
-  "tsunami warning signs",
-  "heroes",
-  "true story",
-  "facts that save lives",
-  "history",
-  "mysteries",
-  "fun facts",
-  "history facts",
-  "what history hid",
-  "true stories",
-  "did you know",
-  "documentary",
-  "real cases",
-  "hidden history",
-  "unsolved mysteries",
-  "incredible true stories",
-  "history mysteries",
-  "things you didn't know",
-  "strange history"
- ],
- "hashtags": [
-  "#mystery",
-  "#history",
-  "#truestory",
-  "#facts",
-  "#funfacts",
-  "#didyouknow",
-  "#mysteries",
-  "#documentary",
-  "#truecrime",
-  "#whathistoryhid",
-  "#shorts",
-  "#viral"
- ],
- "thumbnail_text": "THE SEA'S WARNING",
- "segments": [],
- "shorts": [
-  {
-   "title": "A 10-Year-Old Saved 100 People From the 2004 Tsunami",
-   "description": "12/26/2004, Phuket: Tilly Smith saw the sea pull back and froth. She'd learned it in geography class. Her warning cleared the beach before the waves.",
-   "hook": "THE SEA'S WARNING",
-   "comment_q": "Did you know this tsunami warning sign?",
-   "segments": [
+  "id": "2026-12-26-a-tilly-tsunami",
+  "channel": "misterios-en",
+  "title": "A 10-Year-Old Saved 100 People From the 2004 Tsunami",
+  "description": "12/26/2004, Phuket: Tilly Smith saw the sea pull back and froth. She'd learned it in geography class. Her warning cleared the beach before the waves.",
+  "comment_q": "Did you know this tsunami warning sign?",
+  "tags": [
+    "tilly smith",
+    "2004 tsunami",
+    "phuket",
+    "tsunami warning signs",
+    "heroes",
+    "true story",
+    "facts that save lives",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "THE SEA'S WARNING",
+  "segments": [],
+  "shorts": [
     {
-     "text": "A ten-year-old girl saved around a hundred people from a tsunami. Because of something she'd learned at school.",
-     "visuals": [
-      "card:AGE 10|She saved a beach",
-      "tropical beach thailand",
-      "ocean waves"
-     ]
-    },
-    {
-     "text": "December twenty-sixth, 2004, Phuket, Thailand. Tilly Smith was on the beach with her family and saw something strange: the sea was pulling back and frothing.",
-     "visuals": [
-      "tropical beach thailand",
-      "card:12/26/2004|Phuket",
-      "sea foam beach"
-     ]
-    },
-    {
-     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
-     "visuals": [
-      "card:HIT LIKE|and subscribe",
-      "tropical beach thailand"
-     ],
-     "cta": true
-    },
-    {
-     "text": "Two weeks earlier she'd studied it in geography: it's the warning sign of a tsunami. She told her parents, they told the hotel, and the beach was evacuated minutes before the waves.",
-     "visuals": [
-      "school classroom",
-      "card:TSUNAMI!|They cleared the beach",
-      "ocean waves"
-     ]
-    },
-    {
-     "text": "It was one of the few beaches in Phuket with no casualties. If the sea suddenly pulls back, run to high ground. Did you know this sign? Tell me in the comments.",
-     "visuals": [
-      "hill view ocean",
-      "card:IF THE SEA PULLS BACK|Run to high ground",
-      "tropical beach thailand"
-     ]
-    },
-    {
-     "text": "Hit like, subscribe and tell me in the comments which story you want next.",
-     "visuals": [
-      "card:SUBSCRIBE|A story every day",
-      "tropical beach thailand"
-     ],
-     "cta": true
+      "title": "A 10-Year-Old Saved 100 People From the 2004 Tsunami",
+      "description": "12/26/2004, Phuket: Tilly Smith saw the sea pull back and froth. She'd learned it in geography class. Her warning cleared the beach before the waves.",
+      "hook": "THE SEA'S WARNING",
+      "comment_q": "Did you know this tsunami warning sign?",
+      "segments": [
+        {
+          "text": "A ten-year-old girl saved around a hundred people from a tsunami.",
+          "visuals": [
+            "card:AGE 10|She saved a beach",
+            "tropical beach thailand",
+            "ocean waves"
+          ]
+        },
+        {
+          "text": "Because of something she'd learned at school.",
+          "visuals": [
+            "card:AGE 10|She saved a beach",
+            "tropical beach thailand",
+            "ocean waves"
+          ]
+        },
+        {
+          "text": "December twenty-sixth, 2004, Phuket, Thailand. Tilly Smith was on the beach with her family and saw something strange: the sea was pulling back and frothing.",
+          "visuals": [
+            "tropical beach thailand",
+            "card:12/26/2004|Phuket",
+            "sea foam beach"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "tropical beach thailand"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Two weeks earlier she'd studied it in geography: it's the warning sign of a tsunami. She told her parents, they told the hotel, and the beach was evacuated minutes before the waves.",
+          "visuals": [
+            "school classroom",
+            "card:TSUNAMI!|They cleared the beach",
+            "ocean waves"
+          ]
+        },
+        {
+          "text": "It was one of the few beaches in Phuket with no casualties. If the sea suddenly pulls back, run to high ground. Did you know this sign? Tell me in the comments.",
+          "visuals": [
+            "hill view ocean",
+            "card:IF THE SEA PULLS BACK|Run to high ground",
+            "tropical beach thailand"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "tropical beach thailand"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "That's why they say"
     }
-   ]
-  }
- ]
+  ]
 }

@@ -7,6 +7,9 @@ description: Cómo escribir, armar y probar Shorts para los 8 canales (fútbol, 
 
 Leer antes `guias/linea-editorial.md` (títulos, hashtags, tags, fondos en contexto).
 
+**Obligatorio en TODOS los Shorts nuevos** (pedido del usuario, 21/12): gancho corto en el 1er bloque (≤16 palabras, ideal ≤12)
+y `loop`. Sin eso el validador da ERROR y build.py no lo sube. Temas siempre famosos (ver la guía).
+
 ## 1. Estructura de todo Short (50-60 s, 8-14 bloques)
 1. **Gancho en el 1er segundo**: la 1ª frase ≤ 12 palabras, con nombre famoso + pregunta o dato imposible
    ("Barbablanca en su prime contra el Barbanegra de hoy. ¿Quién gana?"). Título grande (`pop`/`big`) + `flash` desde el cuadro 0.

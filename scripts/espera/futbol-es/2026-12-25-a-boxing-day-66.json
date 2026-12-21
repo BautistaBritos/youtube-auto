@@ -56,7 +56,7 @@
       "music": "carefree",
       "segments": [
         {
-          "text": "El veintiséis de diciembre de mil novecientos sesenta y tres hubo sesenta y seis goles... en un solo día.",
+          "text": "El 26 de diciembre de 1963 hubo 66 goles... en un solo día.",
           "ai": "old English football stadium in 1963, foggy winter afternoon, terraces full of fans in coats and scarves, muddy pitch",
           "scene": "stadium",
           "cam": "zoom_in",
@@ -246,7 +246,8 @@
           ],
           "cta": true
         }
-      ]
+      ],
+      "loop": "Y no es un invento:"
     }
   ]
 }

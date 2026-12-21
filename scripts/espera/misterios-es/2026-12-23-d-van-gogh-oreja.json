@@ -1,104 +1,113 @@
 {
- "id": "2026-12-23-d-van-gogh-oreja",
- "channel": "misterios-es",
- "title": "Van Gogh se cortó casi toda la oreja y se la dio a una chica",
- "description": "23 de diciembre de 1888, Arlés: durante un siglo se dijo que fue un pedacito. Un dibujo del médico mostró que fue casi toda la oreja.",
- "comment_q": "¿Sabías que fue casi toda la oreja?",
- "tags": [
-  "van gogh",
-  "oreja de van gogh",
-  "arles",
-  "pintores famosos",
-  "historia del arte",
-  "datos curiosos",
-  "la noche estrellada",
-  "historia",
-  "misterios",
-  "datos curiosos",
-  "curiosidades de la historia",
-  "lo que oculto la historia",
-  "historias reales",
-  "sabias que",
-  "documental",
-  "casos reales",
-  "historia oculta",
-  "misterios sin resolver",
-  "historias increibles",
-  "enigmas de la historia",
-  "cosas que no sabias"
- ],
- "hashtags": [
-  "#misterios",
-  "#historia",
-  "#historiareal",
-  "#curiosidades",
-  "#datoscuriosos",
-  "#sabiasque",
-  "#misterio",
-  "#documental",
-  "#casosreales",
-  "#loqueocultolahistoria",
-  "#shorts",
-  "#viral"
- ],
- "thumbnail_text": "CASI TODA LA OREJA",
- "segments": [],
- "shorts": [
-  {
-   "title": "Van Gogh se cortó casi toda la oreja y se la dio a una chica",
-   "description": "23 de diciembre de 1888, Arlés: durante un siglo se dijo que fue un pedacito. Un dibujo del médico mostró que fue casi toda la oreja.",
-   "hook": "CASI TODA LA OREJA",
-   "comment_q": "¿Sabías que fue casi toda la oreja?",
-   "segments": [
+  "id": "2026-12-23-d-van-gogh-oreja",
+  "channel": "misterios-es",
+  "title": "Van Gogh se cortó casi toda la oreja y se la dio a una chica",
+  "description": "23 de diciembre de 1888, Arlés: durante un siglo se dijo que fue un pedacito. Un dibujo del médico mostró que fue casi toda la oreja.",
+  "comment_q": "¿Sabías que fue casi toda la oreja?",
+  "tags": [
+    "van gogh",
+    "oreja de van gogh",
+    "arles",
+    "pintores famosos",
+    "historia del arte",
+    "datos curiosos",
+    "la noche estrellada",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta",
+    "misterios sin resolver",
+    "historias increibles",
+    "enigmas de la historia",
+    "cosas que no sabias"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "CASI TODA LA OREJA",
+  "segments": [],
+  "shorts": [
     {
-     "text": "Van Gogh no se cortó un pedacito de oreja. Se cortó casi toda. Y después se la regaló a una chica.",
-     "visuals": [
-      "card:CASI TODA|La oreja",
-      "wiki:Self-Portrait with Bandaged Ear",
-      "starry night sky village"
-     ]
-    },
-    {
-     "text": "Veintitrés de diciembre de mil ochocientos ochenta y ocho, en Arlés, Francia. Después de una pelea con su amigo, el pintor Gauguin, Van Gogh se corta la oreja con una navaja.",
-     "visuals": [
-      "wiki:Arles France old town",
-      "card:23/12/1888|Arlés",
-      "old french street night"
-     ]
-    },
-    {
-     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
-     "visuals": [
-      "card:DALE LIKE|y suscribite",
-      "starry night sky village"
-     ],
-     "cta": true
-    },
-    {
-     "text": "Durante más de cien años se dijo que fue solo el lóbulo. En dos mil dieciséis, una investigadora encontró un dibujo del médico que lo atendió: faltaba casi toda la oreja.",
-     "visuals": [
-      "old medical drawing",
-      "card:2016|El dibujo del médico",
-      "old archive documents"
-     ]
-    },
-    {
-     "text": "Y se la entregó a Gabrielle, una joven que trabajaba limpiando en un burdel. ¿Sabías que fue casi toda la oreja? Comentalo.",
-     "visuals": [
-      "wiki:Self-Portrait with Bandaged Ear",
-      "card:¿LO SABÍAS?|Casi toda",
-      "starry night sky village"
-     ]
-    },
-    {
-     "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
-     "visuals": [
-      "card:SUSCRIBITE|Una historia por día",
-      "starry night sky village"
-     ],
-     "cta": true
+      "title": "Van Gogh se cortó casi toda la oreja y se la dio a una chica",
+      "description": "23 de diciembre de 1888, Arlés: durante un siglo se dijo que fue un pedacito. Un dibujo del médico mostró que fue casi toda la oreja.",
+      "hook": "CASI TODA LA OREJA",
+      "comment_q": "¿Sabías que fue casi toda la oreja?",
+      "segments": [
+        {
+          "text": "Van Gogh no se cortó un pedacito de oreja.",
+          "visuals": [
+            "card:CASI TODA|La oreja",
+            "wiki:Self-Portrait with Bandaged Ear",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "Se cortó casi toda. Y después se la regaló a una chica.",
+          "visuals": [
+            "card:CASI TODA|La oreja",
+            "wiki:Self-Portrait with Bandaged Ear",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "Veintitrés de diciembre de mil ochocientos ochenta y ocho, en Arlés, Francia. Después de una pelea con su amigo, el pintor Gauguin, Van Gogh se corta la oreja con una navaja.",
+          "visuals": [
+            "wiki:Arles France old town",
+            "card:23/12/1888|Arlés",
+            "old french street night"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "starry night sky village"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Durante más de cien años se dijo que fue solo el lóbulo. En dos mil dieciséis, una investigadora encontró un dibujo del médico que lo atendió: faltaba casi toda la oreja.",
+          "visuals": [
+            "old medical drawing",
+            "card:2016|El dibujo del médico",
+            "old archive documents"
+          ]
+        },
+        {
+          "text": "Y se la entregó a Gabrielle, una joven que trabajaba limpiando en un burdel. ¿Sabías que fue casi toda la oreja? Comentalo.",
+          "visuals": [
+            "wiki:Self-Portrait with Bandaged Ear",
+            "card:¿LO SABÍAS?|Casi toda",
+            "starry night sky village"
+          ]
+        },
+        {
+          "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "starry night sky village"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "Y la verdad es que"
     }
-   ]
-  }
- ]
+  ]
 }

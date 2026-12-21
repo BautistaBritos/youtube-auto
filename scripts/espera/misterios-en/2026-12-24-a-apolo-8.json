@@ -1,105 +1,106 @@
 {
- "id": "2026-12-24-a-apolo-8",
- "channel": "misterios-en",
- "title": "On Christmas Eve 1968, a Billion People Heard From the Moon",
- "description": "Apollo 8, December 24, 1968: the first humans to orbit the Moon broadcast live on Christmas Eve. And took the Earthrise photo.",
- "comment_q": "Would you spend Christmas in space?",
- "tags": [
-  "apollo 8",
-  "christmas at the moon",
-  "christmas eve 1968",
-  "earthrise",
-  "nasa",
-  "space history",
-  "christmas",
-  "history",
-  "mysteries",
-  "fun facts",
-  "history facts",
-  "what history hid",
-  "true stories",
-  "did you know",
-  "documentary",
-  "real cases",
-  "hidden history",
-  "unsolved mysteries",
-  "incredible true stories",
-  "history mysteries",
-  "things you didn't know",
-  "strange history"
- ],
- "hashtags": [
-  "#mystery",
-  "#history",
-  "#truestory",
-  "#facts",
-  "#funfacts",
-  "#didyouknow",
-  "#mysteries",
-  "#documentary",
-  "#truecrime",
-  "#whathistoryhid",
-  "#shorts",
-  "#viral"
- ],
- "thumbnail_text": "CHRISTMAS AT THE MOON",
- "segments": [],
- "shorts": [
-  {
-   "title": "On Christmas Eve 1968, a Billion People Heard From the Moon",
-   "description": "Apollo 8, December 24, 1968: the first humans to orbit the Moon broadcast live on Christmas Eve. And took the Earthrise photo.",
-   "hook": "CHRISTMAS AT THE MOON",
-   "comment_q": "Would you spend Christmas in space?",
-   "segments": [
+  "id": "2026-12-24-a-apolo-8",
+  "channel": "misterios-en",
+  "title": "On Christmas Eve 1968, a Billion People Heard From the Moon",
+  "description": "Apollo 8, December 24, 1968: the first humans to orbit the Moon broadcast live on Christmas Eve. And took the Earthrise photo.",
+  "comment_q": "Would you spend Christmas in space?",
+  "tags": [
+    "apollo 8",
+    "christmas at the moon",
+    "christmas eve 1968",
+    "earthrise",
+    "nasa",
+    "space history",
+    "christmas",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "CHRISTMAS AT THE MOON",
+  "segments": [],
+  "shorts": [
     {
-     "text": "On Christmas Eve 1968, up to a billion people heard a message from the Moon.",
-     "visuals": [
-      "card:CHRISTMAS EVE|1968",
-      "wiki:Earthrise",
-      "moon surface close"
-     ]
-    },
-    {
-     "text": "They were the Apollo 8 astronauts: the first humans ever to orbit the Moon.",
-     "visuals": [
-      "wiki:Apollo 8 crew",
-      "rocket launch",
-      "card:APOLLO 8|The first"
-     ]
-    },
-    {
-     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
-     "visuals": [
-      "card:HIT LIKE|and subscribe",
-      "moon surface close"
-     ],
-     "cta": true
-    },
-    {
-     "text": "That night they made a live broadcast to Earth, and ended it by wishing everyone a merry Christmas.",
-     "visuals": [
-      "old television 1960s family",
-      "card:LIVE|From the Moon",
-      "moon surface close"
-     ]
-    },
-    {
-     "text": "And on that trip they took one of the most famous photos in history: the Earth rising behind the Moon. Would you spend Christmas in space? Tell me in the comments.",
-     "visuals": [
-      "wiki:Earthrise",
-      "card:EARTHRISE|1968",
-      "christmas lights night"
-     ]
-    },
-    {
-     "text": "Hit like, subscribe and tell me in the comments which story you want next.",
-     "visuals": [
-      "card:SUBSCRIBE|A story every day",
-      "christmas lights night"
-     ],
-     "cta": true
+      "title": "On Christmas Eve 1968, a Billion People Heard From the Moon",
+      "description": "Apollo 8, December 24, 1968: the first humans to orbit the Moon broadcast live on Christmas Eve. And took the Earthrise photo.",
+      "hook": "CHRISTMAS AT THE MOON",
+      "comment_q": "Would you spend Christmas in space?",
+      "segments": [
+        {
+          "text": "On Christmas Eve 1968, up to a billion people heard a message from the Moon.",
+          "visuals": [
+            "card:CHRISTMAS EVE|1968",
+            "wiki:Earthrise",
+            "moon surface close"
+          ]
+        },
+        {
+          "text": "They were the Apollo 8 astronauts: the first humans ever to orbit the Moon.",
+          "visuals": [
+            "wiki:Apollo 8 crew",
+            "rocket launch",
+            "card:APOLLO 8|The first"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "moon surface close"
+          ],
+          "cta": true
+        },
+        {
+          "text": "That night they made a live broadcast to Earth, and ended it by wishing everyone a merry Christmas.",
+          "visuals": [
+            "old television 1960s family",
+            "card:LIVE|From the Moon",
+            "moon surface close"
+          ]
+        },
+        {
+          "text": "And on that trip they took one of the most famous photos in history: the Earth rising behind the Moon. Would you spend Christmas in space? Tell me in the comments.",
+          "visuals": [
+            "wiki:Earthrise",
+            "card:EARTHRISE|1968",
+            "christmas lights night"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "christmas lights night"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "And it all started like this:"
     }
-   ]
-  }
- ]
+  ]
 }
