@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T03:37Z",
+ "generated": "2026-12-21T04:18Z",
  "channels": {
   "futbol-en": {
    "subs": 28,
@@ -1397,7 +1397,7 @@
   },
   "misterios-en": {
    "subs": 4,
-   "views": 2338,
+   "views": 1569,
    "videos": [
     {
      "id": "8u9J2gOtUjE",
@@ -2130,7 +2130,7 @@
      "title": "Sobrevivió al Titanic... y a sus dos barcos gemelos #shorts",
      "published": "2026-12-18T14:57:33Z",
      "secs": 52,
-     "views": 791,
+     "views": 792,
      "likes": 12,
      "comments": 1,
      "privacy": "public",
@@ -2265,7 +2265,7 @@
      "title": "El Exorcista fue real: el caso de 1949 que lo inspiró",
      "published": "2026-12-16T00:40:31Z",
      "secs": 402,
-     "views": 102,
+     "views": 107,
      "likes": 4,
      "comments": 0,
      "privacy": "public",
@@ -2280,7 +2280,7 @@
      "title": "Lo mataron hace 5.300 años y la flecha sigue en su espalda #shorts",
      "published": "2026-12-20T00:58:12Z",
      "secs": 40,
-     "views": 97,
+     "views": 96,
      "likes": 0,
      "comments": 1,
      "privacy": "public",
@@ -2370,7 +2370,7 @@
      "title": "Sobrevivió al Titanic borracho (y sale en la película)",
      "published": "2026-12-14T22:53:01Z",
      "secs": 412,
-     "views": 57,
+     "views": 58,
      "likes": 4,
      "comments": 3,
      "privacy": "public",
@@ -2385,7 +2385,7 @@
      "title": "La maldición de Tutankamón: qué pasó de verdad",
      "published": "2026-12-17T05:59:31Z",
      "secs": 507,
-     "views": 21,
+     "views": 22,
      "likes": 2,
      "comments": 0,
      "privacy": "public",
@@ -2400,7 +2400,7 @@
      "title": "El experimento REAL detrás de Stranger Things",
      "published": "2026-12-14T23:11:40Z",
      "secs": 423,
-     "views": 17,
+     "views": 18,
      "likes": 1,
      "comments": 0,
      "privacy": "public",
@@ -2651,10 +2651,10 @@
      "lang": "es"
     },
     {
-     "id": "q2h5lJTA8-s",
-     "title": "¿El alcohol te salva del frío? La ciencia dice NO #shorts",
-     "published": "2026-12-14T22:53:04Z",
-     "secs": 39,
+     "id": "K3Jl4Nrvack",
+     "title": "Chernóbil: lo que la serie de HBO no te contó",
+     "published": "2026-12-18T05:24:02Z",
+     "secs": 515,
      "views": 1,
      "likes": 1,
      "comments": 0,
@@ -2666,12 +2666,12 @@
      "lang": "es"
     },
     {
-     "id": "K3Jl4Nrvack",
-     "title": "Chernóbil: lo que la serie de HBO no te contó",
-     "published": "2026-12-18T05:24:02Z",
-     "secs": 515,
-     "views": 0,
-     "likes": 0,
+     "id": "q2h5lJTA8-s",
+     "title": "¿El alcohol te salva del frío? La ciencia dice NO #shorts",
+     "published": "2026-12-14T22:53:04Z",
+     "secs": 39,
+     "views": 1,
+     "likes": 1,
      "comments": 0,
      "privacy": "public",
      "upload": "processed",
