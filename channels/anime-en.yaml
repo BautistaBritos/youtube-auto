@@ -21,3 +21,15 @@ upload:
   default_language: en
   made_for_kids: false
   publish_window_utc: ["15:00", "03:00"]  # 10 a 22 hs de Nueva York
+marca:
+  country: US
+  banner: assets/branding/banner-anime-uncovered.jpg
+  keywords: [anime, one piece, naruto, dragon ball, anime versus, who would win, what if, anime theories, anime uncovered, anime facts, one piece theory, anime shorts]
+  description: |
+    Who wins? What if...? We answer the questions every anime fan has asked at least once.
+
+    ⚔️ Impossible versus battles: characters at their prime, round by round.
+    🌀 What if...?: the moments that could have changed everything.
+    🔍 Theories and hidden details you missed in One Piece, Naruto, Dragon Ball and more.
+
+    New Shorts every day. Subscribe and comment which versus you want to see: we'll make it.
