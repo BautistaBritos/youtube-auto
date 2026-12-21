@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-21 · 👍0 · «Can Messi or Mbappé beat Klose?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Klose Broke Ronaldo's Record in the 7-1 Against Brazil #shor](https://youtu.be/w7D-MXXPiHY)
+- **futbol-en** 2026-12-21 · 👍0 · «How many goals have you scored in one game?
+👇 And comment what you want to see next: we make the most requested ones.» — en [He Scored 13 Goals in One World Cup Qualifier #shorts](https://youtu.be/fsJkLIOFuLY)
 - **stickman-es** 2026-12-21 · 👍0 · «¿Cuál de estos mitos te creías?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Mitos de la historia que todos creen (y son mentira)](https://youtu.be/x1EclqFstLA)
 - **stickman-en** 2026-12-21 · 👍0 · «Which of these myths did you believe?
