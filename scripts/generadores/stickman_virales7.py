@@ -44,7 +44,7 @@ CAB = [
    CASTLE, ("¿UNA GRÚA?", "A CRANE?"), do="facepalm", face="smug", pk=KN, scene="roman", cam="zoom_in", fx=["flash"]),
  S("Una armadura completa de batalla pesaba unos veinte o veinticinco kilos, repartidos por todo el cuerpo. Menos de lo que carga un soldado de hoy.",
    "A full suit of battle armor weighed about forty-five to fifty-five pounds, spread over the whole body. Less than a modern soldier carries.",
-   ARM, ("20-25 KG", "45-55 LB"), do="flex", face="smug", pk=KN, scene="roman"),
+   ARM, ("20-25 KG", "45-55 LB"), do="flex", face="smug", pk=KN, scene="museum"),
  S("Cada pieza estaba articulada: podían correr, agacharse, levantarse del piso y subir al caballo solos, de un salto.",
    "Every piece was jointed: they could run, crouch, get up off the ground and mount their horse on their own, in one jump.",
    FIELD, ("¡DE UN SALTO!", "IN ONE JUMP!"), do="jump", face="happy", pk=KN, scene="plains", fx=["shake"]),

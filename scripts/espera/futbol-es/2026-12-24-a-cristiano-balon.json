@@ -58,7 +58,7 @@
         {
           "text": "Cristiano vendió un Balón de Oro. Y no se quedó con un solo euro.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "zoom_in",
           "actors": [
             {
@@ -91,7 +91,7 @@
         {
           "text": "En dos mil diecisiete pidió una copia oficial de su Balón de Oro de dos mil trece, para subastarla en una gala benéfica en Londres.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -131,7 +131,7 @@
         {
           "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -160,7 +160,7 @@
         {
           "text": "Un millonario lo compró por unos seiscientos mil euros. Y todo fue para Make-A-Wish, que cumple deseos de chicos con enfermedades graves.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -193,7 +193,7 @@
         {
           "text": "El original sigue en su museo de Madeira. ¿Vos venderías tu Balón de Oro? Comentalo.",
           "ai": "football museum with golden trophies in glass cases, warm spotlights",
-          "scene": "night",
+          "scene": "museum",
           "cam": "close",
           "actors": [
             {
@@ -222,7 +222,7 @@
         {
           "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
           "ai": "football museum with golden trophies in glass cases, warm spotlights",
-          "scene": "night",
+          "scene": "museum",
           "cam": "close",
           "actors": [
             {

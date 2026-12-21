@@ -853,7 +853,7 @@ def light_pass(ctx, view, land, cam, focus, sky, t, VS=1.0, OH=0):
     z, cx, cy = cam
     fx, fy = focus if focus else (W / 2, GY - 250)
     sx, sy = W / 2 + (fx - cx) * z, H / 2 + (fy - 160 - cy) * z
-    dark = {"night": 0.78, "cave": 0.78, "storm": 0.7, "sunset": 0.55}.get(sky, 0.42)
+    dark = {"night": 0.78, "cave": 0.78, "storm": 0.7, "sunset": 0.55, "room": 0.62}.get(sky, 0.42)
     ctx.save()
     view(ctx)
     if land:

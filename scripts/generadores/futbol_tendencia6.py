@@ -74,10 +74,10 @@ MBA = [
 R98 = [
  S("Horas antes de la final del Mundial noventa y ocho, Ronaldo tuvo una convulsión. Y jugó igual.",
    "Hours before the 1998 World Cup final, Ronaldo had a seizure. And he played anyway.",
-   HOTEL, [RONALDO(0.5, "lie", "shock")], ("UNA CONVULSIÓN", "A SEIZURE"), scene="night", cam="zoom_in", fx=["flash"]),
+   HOTEL, [RONALDO(0.5, "lie", "shock")], ("UNA CONVULSIÓN", "A SEIZURE"), scene="room", cam="zoom_in", fx=["flash"]),
  S("Pasó en el hotel de Brasil, después del almuerzo. Sus compañeros se asustaron y los médicos lo dejaron afuera.",
    "It happened in Brazil's hotel, after lunch. His teammates panicked and the doctors left him out.",
-   HOTEL, [RONALDO(0.35, "lie", "sad"), {**J("bra", "", 0.7, "scared", "shock", facing="left"), "id": "companero"}], ("LO DEJARON AFUERA", "LEFT OUT"), scene="night"),
+   HOTEL, [RONALDO(0.35, "lie", "sad"), {**J("bra", "", 0.7, "scared", "shock", facing="left"), "id": "companero"}], ("LO DEJARON AFUERA", "LEFT OUT"), scene="room"),
  S("La primera planilla que llegó a la FIFA tenía a Edmundo. Minutos después llegó otra... con Ronaldo titular.",
    "The first team sheet handed to FIFA had Edmundo. Minutes later another one arrived... with Ronaldo starting.",
    PARIS, [RONALDO(0.5, "stand", "sad")], ("CAMBIARON LA PLANILLA", "THE TEAM SHEET CHANGED"), fx=["shake"]),
@@ -116,16 +116,16 @@ ZLA = [
 BAL = [
  S("Cristiano vendió un Balón de Oro. Y no se quedó con un solo euro.",
    "Cristiano sold a Ballon d'Or. And didn't keep a single euro.",
-   GALA, [CR(0.5, "hold", "happy", prop="trophy")], ("VENDIÓ SU BALÓN DE ORO", "HE SOLD HIS BALLON D'OR"), scene="night", cam="zoom_in", fx=["flash"]),
+   GALA, [CR(0.5, "hold", "happy", prop="trophy")], ("VENDIÓ SU BALÓN DE ORO", "HE SOLD HIS BALLON D'OR"), scene="gala", cam="zoom_in", fx=["flash"]),
  S("En dos mil diecisiete pidió una copia oficial de su Balón de Oro de dos mil trece, para subastarla en una gala benéfica en Londres.",
    "In 2017 he asked for an official copy of his 2013 Ballon d'Or, to auction it at a charity gala in London.",
-   GALA, [CR(0.4, "point", "happy"), MAN("#1B1B1B", 0.72, "cheer", "happy", i="subastador", facing="left")], ("UNA SUBASTA", "AN AUCTION"), scene="night"),
+   GALA, [CR(0.4, "point", "happy"), MAN("#1B1B1B", 0.72, "cheer", "happy", i="subastador", facing="left")], ("UNA SUBASTA", "AN AUCTION"), scene="gala"),
  S("Un millonario lo compró por unos seiscientos mil euros. Y todo fue para Make-A-Wish, que cumple deseos de chicos con enfermedades graves.",
    "A billionaire bought it for around six hundred thousand euros. And it all went to Make-A-Wish, which grants wishes to seriously ill kids.",
-   GALA, [CR(0.5, "cheer", "happy")], ("600.000 €", "€600,000"), scene="night", fx=["shake"], meter=100),
+   GALA, [CR(0.5, "cheer", "happy")], ("600.000 €", "€600,000"), scene="gala", fx=["shake"], meter=100),
  S("El original sigue en su museo de Madeira. ¿Vos venderías tu Balón de Oro? Comentalo.",
    "The original is still in his museum in Madeira. Would you sell your Ballon d'Or? Tell me.",
-   MADEIRA, [CR(0.5, "wave", "happy", t="por")], ("¿VOS LO VENDERÍAS?", "WOULD YOU SELL IT?"), scene="night"),
+   MADEIRA, [CR(0.5, "wave", "happy", t="por")], ("¿VOS LO VENDERÍAS?", "WOULD YOU SELL IT?"), scene="museum"),
 ]
 BAR = [
  S("Maradona jugó en un potrero embarrado, contra la voluntad de su club, para salvar a un nene.",

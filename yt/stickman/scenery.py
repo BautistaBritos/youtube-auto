@@ -48,6 +48,13 @@ SCENES = {
                     iceberg=True),
     "sea": dict(sky="night", ground="#0E2440", dirt="#081628", far="sea", mid=None, fg="waterfront", sea=True, keep=True),
     "moon": dict(sky="night", ground="#9EA3AA", dirt="#6F747B", far="none", mid=None, fg="rocks"),
+    # interiores (hoteles, casas, galas, museos): pared, ventana, lámpara colgante y piso de madera
+    "room": dict(sky="room", ground="#8A5A36", dirt="#6B4428", far="room", mid=None, fg=None, floor=True, keep=True,
+                 wall=("#3E5B54", "#2C443F"), lamp=True),
+    "gala": dict(sky="room", ground="#5A2E22", dirt="#3E1E16", far="room", mid=None, fg=None, floor=True, keep=True,
+                 wall=("#6E1E2A", "#4A1219"), lamp=True, chandelier=True),
+    "museum": dict(sky="room", ground="#B08A62", dirt="#8A6A48", far="room", mid=None, fg=None, floor=True, keep=True,
+                   wall=("#E8DCC6", "#CDBFA6"), frames=True),
     "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
 }
 
@@ -97,6 +104,11 @@ class Scene:
         sk = self.cfg["sky"]
         if sk == "cave":
             _grad(c, 0, H, "#1E140E", "#3A2A1F", "#4A3527")
+            c.paint()
+            return
+        if sk == "room":
+            w1, w2 = self.cfg.get("wall", ("#3E5B54", "#2C443F"))
+            _grad(c, 0, GY, w1, w2)
             c.paint()
             return
         # fondo estático (degradado + resplandor del sol): se dibuja una vez por escena y se reutiliza
@@ -197,6 +209,8 @@ class Scene:
                     by = vy - 380 - math.sin(u * math.pi) * 430
                     pen.soft(bx, by, 40, 40, (1, 0.6, 0.1), 0.6)
                     pen.circle(bx, by, 13, hexrgb("#FFB300"), lw=3)
+        elif kind == "room":
+            self.room(pen, t)
         elif kind == "stadium":  # tribunas de fútbol con público, torres de luz y carteles
             night = self.cfg["sky"] in ("night", "storm")
             top, bot = GY - 560, GY - 60
@@ -317,6 +331,64 @@ class Scene:
             pen.line([(x - 30, y - 20), (x + 40, y - 40)], lw=5, color=col, smooth=False)
 
     # ------------------------------------------------------------------ capa media
+    def room(self, pen: Pen, t):
+        """Interior: zócalo, ventana, cuadros y lámpara colgante con su halo de luz."""
+        cfg = self.cfg
+        w1, w2 = (hexrgb(x) for x in cfg.get("wall", ("#3E5B54", "#2C443F")))
+        light = sum(w1) > 2.0
+        # zócalo de madera con paneles
+        top = GY - 330
+        pen.shape([(-400, top), (W + 400, top), (W + 400, GY), (-400, GY)], shade(w2, -0.25), lw=0, smooth=False)
+        pen.line([(-400, top), (W + 400, top)], lw=8, color=shade(w2, -0.5), smooth=False)
+        for x in range(-380, W + 400, 250):
+            pen.shape([(x + 25, top + 40), (x + 225, top + 40), (x + 225, GY - 40), (x + 25, GY - 40)],
+                      shade(w2, -0.18), lw=4, smooth=False, ink=shade(w2, -0.55))
+        if cfg.get("frames"):  # museo: cuadros con marco dorado
+            for i, x in enumerate((90, 420, 750)):
+                y0 = GY - 860 + (i % 2) * 60
+                pen.shape([(x, y0), (x + 240, y0), (x + 240, y0 + 300), (x, y0 + 300)], hexrgb("#C9A24A"), lw=5, smooth=False)
+                pen.shape([(x + 22, y0 + 22), (x + 218, y0 + 22), (x + 218, y0 + 278), (x + 22, y0 + 278)],
+                          hexrgb(("#5C7FA3", "#A35C5C", "#6E8F4E")[i]), lw=3, smooth=False)
+                pen.soft(x + 120, y0 - 40, 200, 90, (1, 0.96, 0.85), 0.35)
+        else:  # ventana con cortinas y un cuadro redondo
+            wx, wy, ww, wh = 600, GY - 1000, 330, 430
+            sky_col = hexrgb("#1B2A4A") if not light else hexrgb("#9FD0F5")
+            pen.shape([(wx, wy), (wx + ww, wy), (wx + ww, wy + wh), (wx, wy + wh)], sky_col, lw=8, smooth=False)
+            pen.line([(wx + ww / 2, wy), (wx + ww / 2, wy + wh)], lw=8, smooth=False)
+            pen.line([(wx, wy + wh / 2), (wx + ww, wy + wh / 2)], lw=8, smooth=False)
+            for k in range(12):
+                pen.dot(wx + 30 + (k * 53) % (ww - 60), wy + 30 + (k * 37) % (wh / 2 - 40), 3, (1, 1, 0.9), alpha=0.8)
+            cur = hexrgb("#8E2B2B") if not cfg.get("chandelier") else hexrgb("#C9A24A")
+            pen.shape([(wx - 70, wy - 40), (wx + 10, wy - 40), (wx - 10, wy + wh + 40), (wx - 90, wy + wh + 40)], cur, lw=6)
+            pen.shape([(wx + ww - 10, wy - 40), (wx + ww + 70, wy - 40), (wx + ww + 90, wy + wh + 40), (wx + ww + 10, wy + wh + 40)], cur, lw=6)
+            pen.ellipse(230, GY - 760, 80, 100, hexrgb("#7A4A2A"), lw=6)
+            pen.ellipse(230, GY - 760, 58, 76, shade(w1, 0.25), lw=4)
+        if cfg.get("lamp") or cfg.get("chandelier"):  # lámpara colgante: el foco de luz de la escena
+            lx = W * 0.42
+            pen.line([(lx, -400), (lx, GY - 1180)], lw=4, color=INK, smooth=False)
+            flick = 0.04 * math.sin(t * 9) * math.sin(t * 2.3)
+            if cfg.get("chandelier"):
+                for k in range(-2, 3):
+                    pen.line([(lx, GY - 1180), (lx + k * 55, GY - 1120)], lw=4, color=hexrgb("#C9A24A"), smooth=False)
+                    pen.circle(lx + k * 55, GY - 1110, 14, hexrgb("#FFF3C4"), lw=3)
+            else:
+                pen.shape([(lx - 70, GY - 1120), (lx + 70, GY - 1120), (lx + 30, GY - 1185), (lx - 30, GY - 1185)],
+                          hexrgb("#2F3B36"), lw=5, smooth=False)
+                pen.circle(lx, GY - 1110, 20, hexrgb("#FFF6D0"), lw=3)
+            pen.soft(lx, GY - 1100, 420, 420, (1, 0.93, 0.7), 0.38 + flick)
+            # cono de luz hacia el piso
+            c = pen.c
+            g = cairo.LinearGradient(0, GY - 1110, 0, GY + 80)
+            g.add_color_stop_rgba(0, 1, 0.94, 0.75, 0.22 + flick)
+            g.add_color_stop_rgba(1, 1, 0.94, 0.75, 0.0)
+            c.move_to(lx - 60, GY - 1110)
+            c.line_to(lx + 60, GY - 1110)
+            c.line_to(lx + 420, GY + 80)
+            c.line_to(lx - 420, GY + 80)
+            c.close_path()
+            c.set_source(g)
+            c.fill()
+
     def mid(self, pen: Pen, t):
         kind = self.cfg["mid"]
         if not kind:
@@ -394,6 +466,17 @@ class Scene:
         g, d = hexrgb(self.cfg["ground"]), hexrgb(self.cfg["dirt"])
         if self.cfg.get("deck"):
             self.deck(pen, t, g, d)
+            return
+        if self.cfg.get("floor"):  # piso de madera en tablas
+            _grad(c, GY - 10, H, self.cfg["ground"], self.cfg["dirt"])
+            c.rectangle(-400, GY - 10, W + 800, H - GY + 410)
+            c.fill()
+            for k, y in enumerate((GY + 60, GY + 150, GY + 270, GY + 420, GY + 610)):
+                pen.line([(-400, y), (W + 400, y)], lw=3, color=shade(g, -0.35), alpha=0.6, smooth=False)
+                for x in range(-400 + (k % 2) * 170, W + 400, 340):
+                    pen.line([(x, y - 90 + k * 10), (x, y)], lw=3, color=shade(g, -0.35), alpha=0.45, smooth=False)
+            pen.line([(-400, GY - 10), (W + 400, GY - 10)], lw=6, color=INK, smooth=False)
+            pen.soft(W * 0.42, GY + 40, 380, 70, (1, 0.93, 0.7), 0.18)
             return
         if self.cfg.get("pitch"):  # césped cortado a franjas con la línea de cal
             _grad(c, GY - 10, H, *(("#3E9B4A", "#3A8F45", "#2C6E36") if self.cfg["sky"] != "night" else ("#2F7D3B", "#2A6F35", "#1E5428")))

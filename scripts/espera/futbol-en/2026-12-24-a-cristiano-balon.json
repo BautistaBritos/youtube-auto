@@ -59,7 +59,7 @@
         {
           "text": "Cristiano sold a Ballon d'Or. And didn't keep a single euro.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "zoom_in",
           "actors": [
             {
@@ -92,7 +92,7 @@
         {
           "text": "In 2017 he asked for an official copy of his 2013 Ballon d'Or, to auction it at a charity gala in London.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -132,7 +132,7 @@
         {
           "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -161,7 +161,7 @@
         {
           "text": "A billionaire bought it for around six hundred thousand euros. And it all went to Make-A-Wish, which grants wishes to seriously ill kids.",
           "ai": "elegant charity gala dinner in a luxury London hotel ballroom, chandeliers, round tables, warm golden light",
-          "scene": "night",
+          "scene": "gala",
           "cam": "close",
           "actors": [
             {
@@ -194,7 +194,7 @@
         {
           "text": "The original is still in his museum in Madeira. Would you sell your Ballon d'Or? Tell me.",
           "ai": "football museum with golden trophies in glass cases, warm spotlights",
-          "scene": "night",
+          "scene": "museum",
           "cam": "close",
           "actors": [
             {
@@ -223,7 +223,7 @@
         {
           "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
           "ai": "football museum with golden trophies in glass cases, warm spotlights",
-          "scene": "night",
+          "scene": "museum",
           "cam": "close",
           "actors": [
             {

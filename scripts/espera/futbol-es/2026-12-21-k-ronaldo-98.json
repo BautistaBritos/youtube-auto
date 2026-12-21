@@ -58,7 +58,7 @@
         {
           "text": "Horas antes de la final del Mundial noventa y ocho, Ronaldo tuvo una convulsión. Y jugó igual.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "zoom_in",
           "actors": [
             {
@@ -89,7 +89,7 @@
         {
           "text": "Pasó en el hotel de Brasil, después del almuerzo. Sus compañeros se asustaron y los médicos lo dejaron afuera.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "close",
           "actors": [
             {
@@ -133,7 +133,7 @@
         {
           "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "close",
           "actors": [
             {

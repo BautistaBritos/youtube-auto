@@ -59,7 +59,7 @@
         {
           "text": "Hours before the 1998 World Cup final, Ronaldo had a seizure. And he played anyway.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "zoom_in",
           "actors": [
             {
@@ -90,7 +90,7 @@
         {
           "text": "It happened in Brazil's hotel, after lunch. His teammates panicked and the doctors left him out.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "close",
           "actors": [
             {
@@ -134,7 +134,7 @@
         {
           "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
           "ai": "hotel room in France in 1998, afternoon light, bed, window, worried atmosphere",
-          "scene": "night",
+          "scene": "room",
           "cam": "close",
           "actors": [
             {
