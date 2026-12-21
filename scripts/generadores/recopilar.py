@@ -96,6 +96,9 @@ def make(name):
             if d.get("engine") != "stickman" or not d.get("shorts"):
                 continue
             segs = [copy.deepcopy(s) for s in d["shorts"][0]["segments"] if not s.get("loop_bridge")]
+            for s_ in segs:  # el reloj y el medidor de cada Short no tienen sentido en una recopilación
+                s_.pop("meter", None)
+                s_.pop("clock", None)
             cta_tpl = cta_tpl or next((s for s in segs if s.get("cta")), None)
             body = [s for s in segs if not s.get("cta")]
             body[-1]["text"] = clean_end(body[-1]["text"], lang)
