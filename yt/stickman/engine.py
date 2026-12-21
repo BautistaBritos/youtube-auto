@@ -465,7 +465,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     # 2b) fondos realistas (fotos / videos libres) por bloque
     from .photobg import Backgrounds, VideoStream, legibility, paint_bg
     use_real = sh.get("real_bg", channel.get("real_bg", True))
-    bgsrc = Backgrounds(log, (OW, OH), ai_default=sh.get("ai_bg", channel.get("ai_bg", False))) if use_real else None
+    bgsrc = Backgrounds(log, (OW, OH), ai_default=sh.get("ai_bg", channel.get("ai_bg", False)),
+                        ai_style=channel.get("ai_style")) if use_real else None
     bg_info = [bgsrc.resolve(seg) if bgsrc else None for seg in segs]
 
     # 3) sonido
@@ -482,7 +483,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         m = _load(mpath, "highpass=f=220,lowpass=f=9000,loudnorm=I=-20:TP=-2")  # sin graves, volumen parejo
         n = int(total * SR)
         m = np.tile(m, (int(math.ceil(n / len(m))), 1))[:n]
-        f = int(2.5 * SR)
+        f = int((0.08 if sh.get("loop_music") else 2.5) * SR)  # en loop la música no se apaga: empalma con el arranque
         m[-f:] *= np.linspace(1, 0, f, dtype=np.float32)[:, None]
         mix.add_array(m, 0, sh.get("music_volume", channel.get("music_volume", MUSIC_VOL)))
         credits.append(f"Música: \"{MUSIC_TITLES.get(music, music)}\" Kevin MacLeod (incompetech.com), CC BY 4.0"
@@ -736,6 +737,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 if tr.do in MOVES and tr.type == "stickman" and tr.do in ("run", "flee", "chase") \
                         and 0 < tr.progress(tl) < 1:
                     speedlines(pen, tr.x_at(tl), GY - 60, tr.facing, t)
+                if tr.s.get("aura"):
+                    aura(pen, tr, tl, t)
                 sw = SHADOW_W.get(tr.type, 0) * tr.scale
                 if sw:
                     pen.soft(tr.x_at(tl), GY + 8, sw, sw * 0.16, (0.1, 0.08, 0.05), 0.32)
@@ -838,6 +841,35 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
     if bgsrc and bgsrc.lib.credits:
         credits += list(dict.fromkeys(bgsrc.lib.credits))
     return {"duration": total, "credits": credits, "shots": len(segs), "clean_frame": clean}
+
+
+def aura(pen, tr, tl, t):
+    """Aura de poder (anime): resplandor + llamas suaves que suben ondulando, detrás del personaje."""
+    from .gfx import hexrgb
+    col = hexrgb(tr.s["aura"]) if isinstance(tr.s["aura"], str) else (1.0, 0.83, 0.15)
+    core = tuple(min(1, c * 0.45 + 0.6) for c in col)
+    x, (hx, hy) = tr.x_at(tl), tr.head_pos(tl)
+    k = tr.scale
+    top = hy - 70 * k
+    hgt = GY - top
+    mid = GY - hgt * 0.5
+    puls = 1 + 0.04 * math.sin(t * 8)
+    pen.soft(x, mid, 175 * k * puls, hgt * 0.66 * puls, col, 0.30)
+    for layer, (wk, hk, c_, al) in enumerate(((1.0, 1.0, col, 0.28), (0.55, 0.78, core, 0.30))):
+        for j in range(7):  # llamas: cuerpo ancho abajo, punta que se curva y titila
+            ph = t * (2.2 + 0.3 * j) + j * 1.7 + layer
+            ax = x + (j - 3) * 34 * k * wk
+            h = hgt * hk * (0.62 + 0.38 * (1 - abs(j - 3) / 3)) * (0.9 + 0.12 * math.sin(ph * 1.3))
+            w = 46 * k * wk
+            sway = math.sin(ph) * 16 * k
+            base = GY - 6
+            pts = [(ax - w, base), (ax - w * 0.85 + sway * 0.3, base - h * 0.35), (ax - w * 0.35 + sway * 0.8, base - h * 0.75),
+                   (ax + sway * 1.4, base - h), (ax + w * 0.35 + sway * 0.8, base - h * 0.72),
+                   (ax + w * 0.85 + sway * 0.3, base - h * 0.32), (ax + w, base)]
+            pen.shape(pts, c_, lw=0, alpha=al)
+    for j in range(7):  # chispas que suben
+        ph = (t * 0.8 + j * 0.19) % 1
+        pen.dot(x + math.sin(j * 4.3 + t * 1.5) * 95 * k, GY - ph * hgt * 1.05, 5 * (1 - ph) + 2, core, alpha=0.85 * (1 - ph))
 
 
 def _bump(rate, k):

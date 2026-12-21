@@ -17,3 +17,4 @@ upload:
   privacy: private                      # private | unlisted | public
   default_language: en
   made_for_kids: false
+  publish_window_utc: ["15:00", "03:00"]  # 10 a 22 hs de Nueva York: si sube fuera de horario, se programa

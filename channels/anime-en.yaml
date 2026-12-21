@@ -1,0 +1,22 @@
+# Canal: Anime Uncovered (inglés) — versus, what-ifs y teorías de anime (y algo de superhéroes / ciencia ficción).
+# Personajes y escenarios PROPIOS (stickman con estética anime): nunca dibujar personajes con derechos.
+id: anime-en
+enabled: true
+ai_bg: true
+ai_style: "anime background art, cel-shaded 2D animation style, vivid saturated colors, dramatic lighting, clean lineart, eye-level view, empty scene with no people, no characters, no text, no letters, no logos, flat open ground across the whole bottom 40 percent of the image, nothing big in the foreground"
+language: en
+niche: anime
+voice: en-US-BrianMultilingualNeural
+voice_rate: "+14%"
+voice_rate_short: "+22%"
+voice_pitch: "+0Hz"
+meter_label: "POWER"
+style:
+  accent: "#FF3D6E"
+upload:
+  token_secret: YT_TOKEN_ANIME_EN
+  category_id: "24"
+  privacy: public
+  default_language: en
+  made_for_kids: false
+  publish_window_utc: ["15:00", "03:00"]  # 10 a 22 hs de Nueva York

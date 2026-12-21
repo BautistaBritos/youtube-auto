@@ -43,6 +43,28 @@ def next_slot(hhmm: str | None) -> str | None:
     return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def window_slot(window, offset_min=0):
+    """Horario del público (p. ej. EE. UU. para los canales EN): window = ["14:00", "02:00"] en UTC.
+    Si ahora cae dentro de la ventana se publica ya (None); si no, se programa para la próxima apertura
+    (+offset_min, para no publicar dos videos en el mismo minuto)."""
+    if not window:
+        return None
+    (h1, m1), (h2, m2) = (map(int, w.split(":")) for w in window)
+    now = dt.datetime.now(dt.timezone.utc)
+    mins = now.hour * 60 + now.minute
+    a, b = h1 * 60 + m1, h2 * 60 + m2
+    inside = (a <= mins < b) if a < b else (mins >= a or mins < b)
+    if inside and not offset_min:
+        return None
+    import random  # varios videos del mismo lote no salen todos en el mismo minuto
+    slot = now.replace(hour=h1, minute=m1, second=0, microsecond=0) + dt.timedelta(minutes=offset_min + random.randint(0, 50))
+    if inside:  # ya abierta: el 2º, 3º... sale escalonado desde ahora
+        slot = now + dt.timedelta(minutes=offset_min + 20)
+    elif slot < now + dt.timedelta(minutes=20):
+        slot += dt.timedelta(days=1)
+    return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def _fit_tags(tags, limit=490):
     """YouTube rechaza el video si las tags suman más de 500 (las de varias palabras cuentan con comillas)."""
     out, n = [], 0

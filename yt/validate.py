@@ -101,6 +101,15 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         _check_segments(sh.get("segments"), where, errors, data.get("engine"))
         if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
             warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")
+        if not sh.get("loop"):
+            warnings.append(f"{where}: sin 'loop' (frase puente final que empalma con la primera: el replay suma retención)")
+        elif isinstance(sh.get("segments"), list) and sh["segments"]:
+            first = sh["segments"][0].get("text", "")
+            if len(first.split()) > 16:
+                warnings.append(f"{where}: el gancho (1ª frase) tiene {len(first.split())} palabras: que pegue en el 1er segundo (≤12)")
+        s_ = sh.get("serie") or data.get("serie")
+        if s_ and not (isinstance(s_, dict) and s_.get("name") and isinstance(s_.get("n"), int)):
+            errors.append(f"{where}: 'serie' debe ser {{\"name\": ..., \"n\": 1}}")
         if isinstance(sh.get("segments"), list):
             speed = 1.0
             try:

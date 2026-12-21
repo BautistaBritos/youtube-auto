@@ -56,6 +56,12 @@ SCENES = {
     "museum": dict(sky="room", ground="#B08A62", dirt="#8A6A48", far="room", mid=None, fg=None, floor=True, keep=True,
                    wall=("#E8DCC6", "#CDBFA6"), frames=True),
     "storm": dict(sky="storm", ground="#4A7338", dirt="#5A402E", far="mountains", mid="palms", fg="ferns"),
+    # anime / ciencia ficción (fondos propios, genéricos: nada de escenarios de una serie)
+    "wasteland": dict(sky="storm", ground="#8C7A62", dirt="#5E5040", far="mountains", mid="deadtrees", fg="rocks"),
+    "space": dict(sky="night", ground="#7E8794", dirt="#565D68", far="none", mid=None, fg="rocks"),
+    "dojo": dict(sky="room", ground="#A8783E", dirt="#7A5428", far="room", mid=None, fg=None, floor=True, keep=True,
+                 wall=("#D9C49A", "#B89E70"), lamp=True),
+    "city": dict(sky="sunset", ground="#5A5E66", dirt="#3E4148", far="mountains", mid=None, fg=None),
 }
 
 

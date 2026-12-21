@@ -73,6 +73,10 @@ def _ff_grade(g):
 
 # fondo ilustrado por defecto de cada escena (si el canal tiene ai_bg y el bloque no trae su "ai")
 SCENE_AI = {
+    "wasteland": ["rocky wasteland battlefield with craters, broken boulders and dust in the air under a dramatic stormy sky"],
+    "space": ["barren alien planet surface with craters, a huge planet and stars in a dark purple sky"],
+    "dojo": ["traditional wooden martial arts training hall with paper sliding doors and a polished wooden floor"],
+    "city": ["modern city street at sunset with tall buildings, shop signs without text and power lines"],
     "jungle": ["prehistoric jungle with giant ferns, palm trees and a smoking volcano in the distance, daylight"],
     "plains": ["prehistoric grassy plain with distant mountains and a few trees, daylight"],
     "river": ["prehistoric river bank with rocks, ferns and palm trees, daylight"],
@@ -99,8 +103,9 @@ SCENE_AI = {
 
 
 class Backgrounds:
-    def __init__(self, log=print, size=(W, H), ai_default=False):
+    def __init__(self, log=print, size=(W, H), ai_default=False, ai_style=None):
         self.ai_default = ai_default
+        self.ai_style = ai_style  # estilo del canal (p. ej. anime): si no, el de siempre
         self.n = 0
         self.size = size
         self.BW, self.BH = int(size[0] * HEAD) // 2 * 2, int(size[1] * HEAD) // 2 * 2
@@ -127,7 +132,7 @@ class Backgrounds:
             from .aibg import generate
             p = prompt
             if p not in self.picked:
-                path = generate(p, WORK_DIR / "_aibg", self.log)
+                path = generate(p, WORK_DIR / "_aibg", self.log, style=self.ai_style)
                 self.picked[p] = ("ai", path) if path else None
                 self.log(f"   fondo IA: {p[:60]!r} → {'ok' if path else 'falló, sigo con el de siempre'}")
             if self.picked[p]:

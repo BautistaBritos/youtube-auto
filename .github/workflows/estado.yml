@@ -33,6 +33,8 @@ jobs:
           YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
           YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
           YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
+          YT_TOKEN_ANIME_ES: ${{ secrets.YT_TOKEN_ANIME_ES }}
+          YT_TOKEN_ANIME_EN: ${{ secrets.YT_TOKEN_ANIME_EN }}
           YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
           YT_TOKEN_FUTBOL_EN: ${{ secrets.YT_TOKEN_FUTBOL_EN }}
         run: python -m yt.estado | tee -a $GITHUB_STEP_SUMMARY

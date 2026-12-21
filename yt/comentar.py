@@ -89,14 +89,23 @@ def main():
                     continue
                 ids = ([res["video_id"]] if res.get("video_id") else []) + list(res.get("short_ids") or [])
                 q = d.get("comment_q") or ((d.get("shorts") or [{}])[0].get("comment_q"))
+                ahora = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 for vid in ids:
                     if vid in hechos["videos"] or not q:
                         continue
-                    if ya_comento(yt, vid, cid):  # control en YouTube mismo: nunca repetir
-                        hechos["videos"].append(vid)
+                    if (res.get("publish_at") or {}).get(vid, "") > ahora:
+                        continue  # programado (todavía privado): la pregunta va cuando se publique
+                    try:
+                        if ya_comento(yt, vid, cid):  # control en YouTube mismo: nunca repetir
+                            hechos["videos"].append(vid)
+                            continue
+                        yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
+                            "snippet": {"textOriginal": f"{q}\n{CIERRE[lang]}"}}}}).execute()
+                    except Exception as e:  # noqa: BLE001
+                        if "quota" in str(e).lower():
+                            raise
+                        print(f"  {vid}: {str(e)[:120]}")
                         continue
-                    yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
-                        "snippet": {"textOriginal": f"{q}\n{CIERRE[lang]}"}}}}).execute()
                     hechos["videos"].append(vid)
                     n += 1
             m = 0

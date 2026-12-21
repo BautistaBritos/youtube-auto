@@ -19,7 +19,7 @@ from .config import ROOT, QUEUE_DIR, DONE_DIR, WORK_DIR, OUT_DIR, LONG_SIZE, SHO
 from .render import render
 from .miniatura import build_all
 from .thumbnail import make_thumbnail
-from .upload import client, credentials_for, next_slot, upload_video
+from .upload import client, credentials_for, next_slot, upload_video, window_slot
 from .validate import validate_script
 
 CREDITS_HDR = {"es": "Imágenes:", "en": "Image credits:"}
@@ -29,6 +29,25 @@ FULL_VIDEO = {"es": "🎬 Video completo:", "en": "🎬 Full video:"}
 
 PAR = {"misterios-es": "misterios-en", "stickman-es": "stickman-en", "futbol-es": "futbol-en"}
 PAR.update({v: k for k, v in list(PAR.items())})
+
+
+def with_loop(sh, engine):
+    """Short en loop: agrega al final una frase puente (campo `loop`) que lleva de vuelta a la primera frase,
+    con la MISMA escena del arranque y sin cortar la música: al repetirse, el video empalma y se mira dos veces."""
+    text = sh.get("loop")
+    segs = sh.get("segments") or []
+    if not segs or segs[-1].get("loop_bridge"):
+        return sh
+    if not text:  # sin frase puente igual se corta seco (sin fundido) para que el replay arranque con todo
+        return {**sh, "loop_music": True}
+    first = dict(segs[0])
+    for k in ("pop", "cta", "onscreen", "meter", "clock", "thumb"):
+        first.pop(k, None)
+    if engine == "stickman":
+        first["fx"] = [f for f in first.get("fx", []) if f not in ("flash", "shake")]
+        first["cam"] = "wide" if first.get("cam") in ("zoom_in", "zoom_out") else first.get("cam", "close")
+    first.update(text=text, loop_bridge=True)
+    return {**sh, "segments": segs + [first], "loop_music": True}
 
 
 def engagement(ch_id, lang, question=None):
@@ -153,13 +172,14 @@ def process(path: Path, do_upload: bool) -> bool:
     for j, sh in enumerate(data.get("shorts", []) or []):
         if j < len(result["short_ids"]) and result["short_ids"][j]:
             continue
+        sh = with_loop(sh, data.get("engine"))
         sp = out / f"short_{j + 1}.mp4"
         if data.get("engine") == "stickman":
             from .stickman.engine import render_short
             si = render_short(sh, ch, SHORT_SIZE, work / f"short{j}", sp, log, hook_title=sh.get("hook") or sh["title"])
         else:
             si = render(sh["segments"], ch, SHORT_SIZE, work / f"short{j}", sp, cache, log,
-                        hook_title=sh.get("hook") or sh["title"])
+                        hook_title=sh.get("hook") or sh["title"], loop_music=bool(sh.get("loop_music")))
         shorts.append((j, sh, sp, si))
         log(f"   short {j + 1}: {si['duration']:.0f}s")
 
@@ -213,15 +233,30 @@ def process(path: Path, do_upload: bool) -> bool:
                     desc += "\n\n" + eng
                 if long_id:
                     desc += f"\n\n{FULL_VIDEO.get(lang)} https://youtu.be/{long_id}"
+                _s = sh.get("serie") or data.get("serie")
+                if _s:
+                    desc = (f"📺 {_s['name']} #{_s.get('n', 1)} — " + ("mirá todos los capítulos en la lista del canal."
+                            if lang == "es" else "watch every episode in the channel's playlist.")) + "\n\n" + desc
                 if data.get("engine") == "stickman" and si.get("credits"):
                     desc += "\n\n" + "\n".join(si["credits"])
                 if hs:
                     desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])
-                sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None,
-                                   next_slot(times[j] if j < len(times) else None), log)
+                win = ch.get("upload", {}).get("publish_window_utc")
+                slot = next_slot(times[j] if j < len(times) else None) or window_slot(win, 45 * j if j else 0)
+                sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None, slot, log)
                 while len(result["short_ids"]) <= j:
                     result["short_ids"].append(None)
                 result["short_ids"][j] = sid
+                if slot:
+                    result.setdefault("publish_at", {})[sid] = slot
+                    log(f"   🕒 programado para {slot} (horario del público)")
+                serie = sh.get("serie") or data.get("serie")
+                if serie:
+                    try:
+                        from .series import add_to_series
+                        add_to_series(yt, ch, serie, sid, log)
+                    except Exception as e:  # noqa: BLE001
+                        log(f"   (no se pudo agregar a la lista de la serie: {str(e)[:150]})")
                 save_partial()
         except Exception as e:  # noqa: BLE001
             if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e) or "number of videos" in str(e):

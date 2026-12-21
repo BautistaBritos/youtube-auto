@@ -107,7 +107,7 @@ def _boom(workdir: Path) -> Path:
     return p
 
 
-def _sfx_track(boundaries, total, workdir: Path, ambience: bool, hits=()) -> Path:
+def _sfx_track(boundaries, total, workdir: Path, ambience: bool, hits=(), loop=False) -> Path:
     """Pista de efectos: 'whoosh' en cada cambio de bloque + golpes/pops puntuales (hits: [(t, wav, vol)])
     + (opcional) ambiente oscuro de fondo."""
     whoosh = workdir / "whoosh.wav"
@@ -130,7 +130,8 @@ def _sfx_track(boundaries, total, workdir: Path, ambience: bool, hits=()) -> Pat
                    "-f", "lavfi", "-i", f"sine=f=82.4:r=48000:d={total:.2f}",
                    "-f", "lavfi", "-i", f"anoisesrc=c=brown:r=48000:a=0.5:d={total:.2f}"]
         parts.append(f"[{n}:a][{n + 1}:a][{n + 2}:a]amix=inputs=3:normalize=0,lowpass=f=260,"
-                     f"tremolo=f=0.15:d=0.6,volume=0.07,afade=t=in:d=3,afade=t=out:st={max(total - 4, 0):.2f}:d=4,"
+                     f"tremolo=f=0.15:d=0.6,volume=0.07,afade=t=in:d={0.05 if loop else 3},"
+                     f"afade=t=out:st={max(total - (0.1 if loop else 4), 0):.2f}:d={0.1 if loop else 4},"
                      f"aformat=channel_layouts=stereo[amb]")
         mix.append("[amb]")
     parts.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first[s]")
@@ -150,7 +151,7 @@ CTA_LABEL = {"es": "SUSCRIBITE  +  LIKE", "en": "SUBSCRIBE  +  LIKE"}
 CTA_CHIP = {"es": "Y COMENTÁ", "en": "AND COMMENT"}
 
 
-def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print, hook_title=None):
+def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path, log=print, hook_title=None, loop_music=False):
     vertical = size[1] > size[0]
     workdir.mkdir(parents=True, exist_ok=True)
     lib = MediaLibrary(media_cache, vertical, channel.get("style", {}).get("accent", "#FFD400"))
@@ -242,15 +243,16 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     whooshes = sorted(boundaries + (cuts[::2] if vertical else []))
     boom = _boom(workdir)
     hits = [(t0, boom if w == "boom" else w, v) for t0, w, v in hits]
-    sfx = _sfx_track(whooshes, total, workdir, ambience=(grade == "dark" and style.get("ambience", True)), hits=hits)
+    sfx = _sfx_track(whooshes, total, workdir, ambience=(grade == "dark" and style.get("ambience", True)), hits=hits, loop=loop_music)
     music = _pick_music(channel)
     inputs = ["-i", visuals, "-i", voice, "-i", sfx]
     af = "[1:a]aresample=48000,aformat=channel_layouts=stereo[voz];[2:a]aresample=48000[fx]"
     mix = "[voz][fx]"
     if music:
         inputs += ["-stream_loop", "-1", "-i", music]
+        fo = 0.1 if loop_music else 3
         af += (f";[3:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.09,"
-               f"afade=t=out:st={max(total - 3, 0):.2f}:d=3[mus]")
+               f"afade=t=out:st={max(total - fo, 0):.2f}:d={fo}[mus]")
         mix += "[mus]"
     n_in = mix.count("[")
     af += f";{mix}amix=inputs={n_in}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"

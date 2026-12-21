@@ -57,6 +57,7 @@ class Stickman:
         self.hair = hexrgb(kit["hair"]) if kit.get("hair") else None
         self.hairstyle = kit.get("hairstyle", "short")
         self.beard = hexrgb(kit["beard"]) if kit.get("beard") else None
+        self.beardstyle = kit.get("beardstyle", "")
         self.band = hexrgb(band) if band and band != "none" else None
         self.color = hexrgb(color)
         self.cloth = hexrgb(cloth or {"toga": "#F4EEDC", "tunic": "#C9A46A", "suit": "#2E3444",
@@ -177,6 +178,25 @@ class Stickman:
         st, col = self.hairstyle, self.hair
         if st == "bald":
             return
+        if st in ("spiky", "spiky_tall", "spiky_side"):  # anime: mechas en punta (diseño propio), una sola silueta
+            tall = {"spiky": 1.0, "spiky_tall": 1.45, "spiky_side": 0.95}[st]
+            lean = 0.45 if st == "spiky_side" else 0.0
+            pts, n, a0, a1 = [], 7, 168, 372
+            for i in range(n * 2 + 1):  # contorno de afuera: punta, valle, punta...
+                a = R(a0 + (a1 - a0) * i / (n * 2))
+                if i % 2:
+                    mid = 1 - abs(i / (n * 2) - 0.5) * 2  # las del medio, más largas
+                    L = hr * (0.42 + 0.5 * mid) * tall
+                    r = hr * 1.02 + L
+                    pts.append((hx + math.cos(a) * r + lean * L, hy + math.sin(a) * r - 0.1 * L))
+                else:
+                    pts.append((hx + math.cos(a) * hr * 1.04, hy + math.sin(a) * hr * 1.04))
+            # contorno de adentro: patilla derecha, flequillo en zigzag sobre la frente, patilla izquierda
+            pts += [(hx + hr * 0.9, hy - hr * 0.05), (hx + hr * 0.62, hy - hr * 0.5), (hx + hr * 0.42, hy - hr * 0.22),
+                    (hx + hr * 0.18, hy - hr * 0.55), (hx - hr * 0.05, hy - hr * 0.3), (hx - hr * 0.3, hy - hr * 0.58),
+                    (hx - hr * 0.5, hy - hr * 0.24), (hx - hr * 0.7, hy - hr * 0.55), (hx - hr * 0.92, hy - hr * 0.02)]
+            pen.shape(pts, col, lw=4.5, smooth=False, sh=0.25)
+            return
         thick = {"buzz": 0.16, "slick": 0.34, "long": 0.3, "curly": 0.36}.get(st, 0.26)
         self._arcband(pen, hx, hy, hr * 1.06, hr * (1.0 - thick), 192, 348, col)
         if st == "slick":  # jopo hacia adelante y arriba
@@ -192,6 +212,9 @@ class Stickman:
             pen.circle(hx - hr * 0.35, hy - hr * 1.12, hr * 0.28, col, lw=4)
 
     def _beard(self, pen, hx, hy, hr):
+        if getattr(self, "beardstyle", "") == "big":  # barba tupida de capitán: cubre mandíbula y cae bajo el mentón
+            self._arcband(pen, hx, hy, hr * 1.2, hr * 0.66, 14, 166, self.beard)
+            return
         self._arcband(pen, hx, hy, hr * 1.04, hr * 0.8, 22, 158, self.beard)
 
     def _hand(self, pen, elbow, hand, open_, t, ph):

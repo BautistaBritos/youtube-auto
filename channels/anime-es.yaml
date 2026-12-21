@@ -1,0 +1,21 @@
+# Canal: Anime Oculto (español) — versus, "¿qué pasaría si...?" y teorías de anime (y algo de superhéroes / ciencia ficción).
+# Personajes y escenarios PROPIOS (stickman con estética anime): nunca dibujar personajes con derechos.
+id: anime-es
+enabled: true
+ai_bg: true
+ai_style: "anime background art, cel-shaded 2D animation style, vivid saturated colors, dramatic lighting, clean lineart, eye-level view, empty scene with no people, no characters, no text, no letters, no logos, flat open ground across the whole bottom 40 percent of the image, nothing big in the foreground"
+language: es
+niche: anime
+voice: es-MX-JorgeNeural
+voice_rate: "+14%"
+voice_rate_short: "+28%"
+voice_pitch: "+0Hz"
+meter_label: "PODER"
+style:
+  accent: "#FF3D6E"
+upload:
+  token_secret: YT_TOKEN_ANIME_ES
+  category_id: "24"
+  privacy: public
+  default_language: es
+  made_for_kids: false
