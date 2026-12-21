@@ -84,6 +84,13 @@ Patrones vistos (dic. 2026):
 - Mitos de stickman: final propio («comentá qué mito querés que desmintamos»), sin barra de «supervivencia».
 - Los guiones con fecha (Navidad, aniversarios) llevan esa fecha en el nombre del archivo: dosificar no los sube antes del día anterior.
 
+### Análisis 21/12
+- Total de los canales: ~95.600 vistas (meta 100.000 para el 22/12). Subs: futbol-es 46 (+11), futbol-en 30 (+5), misterios-es 25, stickman-es 18, misterios-en 4, stickman-en 2.
+- futbol-es sacó 12.300 vistas en 48 h con 12 Shorts: anécdotas cortas de Messi, Higuita y Maradona con un dato «prohibido» (gol anulado, roja, offside) rinden ~1.200 cada una.
+- stickman-en casi no arranca (730 vistas en total): en inglés probar mitos y famosos (no «Could You Survive…» genérico) y pasarle los temas que mejor andan en español.
+- GitHub corre `dosificar` 1 vez por día aunque tenga 4 horarios: la tarea diaria lo relanza a mano si la cola está vacía, para no perder subidas.
+- Los pedidos de los comentarios (Taremi, Andy Najar) se hacen al día siguiente y se responde avisando.
+
 ### Fondos y escenarios siempre en contexto (pedido del usuario, 21/12)
 - Todo tiene que ver con lo que se cuenta: un partido → estadio (`stadium`/`pitch`); hotel, casa, oficina → `room`; gala o palacio → `gala`; museo, teatro o armería → `museum`; selva, playa o montaña sólo si la historia pasa ahí.
 - El `ai` (fondo IA) describe el lugar real de la escena, y el `scene` (dibujado) es el respaldo cuando no hay IA: los dos tienen que coincidir. Nunca dejar el escenario por defecto (selva) en un video de fútbol.
