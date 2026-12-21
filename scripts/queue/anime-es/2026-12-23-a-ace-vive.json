@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-23-a-ace-vive",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "¿Qué pasaría si Ace no hubiera muerto en Marineford?",
+  "hook": "¿Y SI ACE VIVÍA?",
+  "thumbnail_text": "¿Y SI ACE VIVÍA?",
+  "music": "hyperfun",
+  "comment_q": "¿Vos querías que Ace viviera?",
+  "description": "Teorías de qué cambiaba en One Piece si Ace sobrevivía: los piratas de Barbablanca, la fruta de Sabo y los 2 años de Luffy.",
+  "hashtags": [
+    "#ace",
+    "#portgasdace",
+    "#sabo",
+    "#akainu",
+    "#marineford",
+    "#quepasariasi",
+    "#teoria",
+    "#onepiece",
+    "#anime",
+    "#animeoculto",
+    "#teoriasonepiece",
+    "#luffy",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "que pasaria si ace no moria",
+    "ace vive",
+    "muerte de ace",
+    "teoria de ace",
+    "sabo fruta mera mera",
+    "akainu",
+    "marineford",
+    "luffy 2 años",
+    "portgas d ace",
+    "one piece que pasaria si",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "one piece español",
+    "anime en español",
+    "versus anime",
+    "quien ganaria",
+    "one piece",
+    "luffy",
+    "datos de anime",
+    "anime shorts",
+    "teorias one piece",
+    "mugiwara"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Qué pasaría si Ace no hubiera muerto en Marineford?",
+      "hook": "¿Y SI ACE VIVÍA?",
+      "description": "Teorías de qué cambiaba en One Piece si Ace sobrevivía: los piratas de Barbablanca, la fruta de Sabo y los 2 años de Luffy.",
+      "comment_q": "¿Vos querías que Ace viviera?",
+      "music": "hyperfun",
+      "loop": "Y todo arranca con una sola pregunta:",
+      "serie": {
+        "name": "¿Qué pasaría si...? Anime",
+        "n": 1
+      },
+      "segments": [
+        {
+          "text": "¿Qué pasaría si Ace no hubiera muerto en Marineford?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "cheer",
+              "face": "grin",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "luffy",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "big": "¿Y SI ACE VIVÍA?",
+          "fx": [
+            "flash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "En la serie, Ace murió protegiendo a Luffy del puño de magma de Akainu.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "marine",
+              "id": "aka",
+              "x": 0.2,
+              "pose": "punch",
+              "shadow": true,
+              "s": 1.05
+            },
+            {
+              "c": "ace",
+              "x": 0.55,
+              "pose": "scared",
+              "face": "sad"
+            },
+            {
+              "c": "luffy",
+              "x": 0.85,
+              "pose": "scared",
+              "face": "o",
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "¡NO!",
+          "sfx_at": 0.6,
+          "shot": "full"
+        },
+        {
+          "text": "Si te gustan estas teorías, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Teoría uno: con Ace vivo, los piratas de Barbablanca seguían unidos, y a Barbanegra le costaba mucho más quedarse con su territorio.",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.74,
+              "pose": "scared",
+              "face": "o"
+            }
+          ],
+          "chip": "TEORÍA 1"
+        },
+        {
+          "text": "Teoría dos: Sabo no tendría la fruta del fuego. En Dressrosa la ganó como premio de un torneo... porque era la de Ace.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "hold",
+              "face": "smirk"
+            }
+          ],
+          "chip": "TEORÍA 2",
+          "props": [
+            {
+              "i": "fruit_fire",
+              "x": 0.76,
+              "y": 0.38,
+              "s": 1.6,
+              "at": 0.35
+            }
+          ],
+          "big": "LA FRUTA DE ACE",
+          "big_at": 0.6,
+          "shot": "medium"
+        },
+        {
+          "text": "Teoría tres, la más fuerte: sin perder a Ace, Luffy quizás nunca separaba a su tripulación dos años para entrenar.",
+          "bg": "dark:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "sit",
+              "face": "sad"
+            }
+          ],
+          "chip": "TEORÍA 3",
+          "big": "2 AÑOS",
+          "big_at": 0.5
+        },
+        {
+          "text": "Por eso muchos fans dicen que la muerte de Ace fue lo que convirtió a Luffy en el que es hoy.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ]
+        },
+        {
+          "text": "¿Vos querías que Ace viviera? Dale like, suscribite y comentá qué «qué pasaría si» querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}

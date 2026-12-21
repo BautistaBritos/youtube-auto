@@ -1,0 +1,312 @@
+{
+  "id": "2026-12-22-b-ace-barbanegra",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "¿Por qué Ace perdió contra Barbanegra? (One Piece)",
+  "hook": "¿POR QUÉ PERDIÓ?",
+  "thumbnail_text": "¿POR QUÉ PERDIÓ?",
+  "music": "hyperfun",
+  "comment_q": "¿Con haki, Ace le ganaba a Barbanegra?",
+  "description": "Ace, con la fruta del fuego, contra Barbanegra y su oscuridad: la pelea de la isla Banaro que terminó en Marineford.",
+  "hashtags": [
+    "#ace",
+    "#portgasdace",
+    "#barbanegra",
+    "#versus",
+    "#marineford",
+    "#yamiyami",
+    "#merameranomi",
+    "#onepiece",
+    "#anime",
+    "#animeoculto",
+    "#teoriasonepiece",
+    "#luffy",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "ace vs barbanegra",
+    "por que perdio ace",
+    "pelea isla banaro",
+    "fruta mera mera",
+    "fruta yami yami",
+    "muerte de ace",
+    "barbanegra shichibukai",
+    "thatch",
+    "portgas d ace",
+    "marineford",
+    "barbablanca",
+    "comandante de la segunda division",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "one piece español",
+    "anime en español",
+    "versus anime",
+    "quien ganaria",
+    "one piece",
+    "luffy",
+    "datos de anime",
+    "anime shorts",
+    "teorias one piece",
+    "mugiwara"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Por qué Ace perdió contra Barbanegra? (One Piece)",
+      "hook": "¿POR QUÉ PERDIÓ?",
+      "description": "Ace, con la fruta del fuego, contra Barbanegra y su oscuridad: la pelea de la isla Banaro que terminó en Marineford.",
+      "comment_q": "¿Con haki, Ace le ganaba a Barbanegra?",
+      "music": "hyperfun",
+      "loop": "Y por eso todos se siguen preguntando:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 2
+      },
+      "segments": [
+        {
+          "text": "¿Por qué Ace, con un fuego imparable, perdió contra Barbanegra?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.74,
+              "pose": "laugh",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "big": "¿POR QUÉ PERDIÓ?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Todo empezó con una traición: Barbanegra mató a Thatch, su propio compañero, para robarle la fruta de la oscuridad.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "hold",
+              "face": "laugh",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "EL ORIGEN",
+          "props": [
+            {
+              "i": "fruit_dark",
+              "x": 0.76,
+              "y": 0.4,
+              "s": 1.6,
+              "at": 0.4
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "shot": "medium"
+        },
+        {
+          "text": "Ace era su comandante, así que salió a cazarlo... aunque Barbablanca le dijo que no fuera.",
+          "bg": "sea:sunset",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "point",
+              "face": "angry"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.74,
+              "pose": "cross",
+              "face": "flat"
+            }
+          ]
+        },
+        {
+          "text": "Si te gustan estas peleas, dale like y suscribite, que se pone peor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, fuego. Ace comió la fruta del fuego: los golpes y las balas lo atraviesan sin hacerle nada.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            }
+          ],
+          "chip": "RONDA 1 · FUEGO",
+          "round": 0,
+          "props": [
+            {
+              "i": "fruit_fire",
+              "x": 0.78,
+              "y": 0.36,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "¡FUEGO!",
+          "sfx_at": 0.55,
+          "result": "#F07A1A",
+          "shot": "medium"
+        },
+        {
+          "text": "Ronda dos, oscuridad. Pero la oscuridad de Barbanegra se traga todo... y anula el poder de cualquiera que toque.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "power",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "RONDA 2 · OSCURIDAD",
+          "round": 1,
+          "fx": [
+            "dark"
+          ],
+          "big": "ANULA PODERES",
+          "big_at": 0.55,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "Cuando lo agarró, Ace ya no pudo volverse fuego. Y ahí fue golpe a golpe.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "x": 0.3,
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#7B3FC8"
+            },
+            {
+              "c": "ace",
+              "x": 0.74,
+              "pose": "scared",
+              "face": "o"
+            }
+          ],
+          "chip": "RONDA 3 · CUERPO A CUERPO",
+          "round": 2,
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "¡CRAC!",
+          "sfx_at": 0.5,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "Barbanegra ganó y entregó a Ace a la Marina, a cambio de un puesto de Shichibukai.",
+          "bg": "city:purple",
+          "chars": [
+            {
+              "c": "marine",
+              "id": "m1",
+              "x": 0.2,
+              "pose": "point",
+              "s": 0.85
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.52,
+              "pose": "laugh",
+              "face": "laugh"
+            },
+            {
+              "c": "marine",
+              "id": "m2",
+              "x": 0.84,
+              "pose": "hold",
+              "s": 0.85
+            }
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Y por esa captura estalló Marineford, la guerra donde Ace terminó muriendo.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "idle",
+              "face": "sad"
+            }
+          ],
+          "big": "MARINEFORD",
+          "big_at": 0.3,
+          "fx": [
+            "sparkle"
+          ]
+        },
+        {
+          "text": "Veredicto: gana Barbanegra. No por fuerza: la oscuridad es la peor fruta posible contra un usuario de fuego.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "cross",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA BARBANEGRA",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "¿Con haki, Ace le ganaba? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "flame",
+          "dark",
+          "fist",
+          "?"
+        ],
+        "from": 4
+      }
+    }
+  ]
+}

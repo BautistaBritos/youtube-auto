@@ -1,0 +1,287 @@
+{
+  "id": "2026-12-22-c-luffy-goku",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Gear 5 Luffy vs Goku: Who Actually Wins?",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Gear 5 Luffy or Ultra Instinct Goku?",
+  "description": "Gear 5 Luffy against Goku: power, speed and creativity. Plus a true fact: Oda and Toriyama made «Cross Epoch» together in 2006.",
+  "hashtags": [
+    "#goku",
+    "#dragonball",
+    "#gear5",
+    "#versus",
+    "#ultrainstinct",
+    "#nika",
+    "#toriyama",
+    "#onepiece",
+    "#anime",
+    "#animeuncovered",
+    "#onepiecetheory",
+    "#luffy",
+    "#animetheory",
+    "#animefacts",
+    "#shorts"
+  ],
+  "tags": [
+    "luffy vs goku",
+    "gear 5 vs goku",
+    "who would win luffy or goku",
+    "gear 5 luffy",
+    "ultra instinct goku",
+    "nika",
+    "dragon ball",
+    "cross epoch",
+    "oda and toriyama",
+    "dragon ball super",
+    "one piece vs dragon ball",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "one piece explained",
+    "anime explained",
+    "anime versus",
+    "who would win",
+    "one piece",
+    "luffy",
+    "anime trivia",
+    "anime shorts",
+    "one piece theories",
+    "straw hat pirates"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Gear 5 Luffy vs Goku: Who Actually Wins?",
+      "hook": "WHO WINS?",
+      "description": "Gear 5 Luffy against Goku: power, speed and creativity. Plus a true fact: Oda and Toriyama made «Cross Epoch» together in 2006.",
+      "comment_q": "Gear 5 Luffy or Ultra Instinct Goku?",
+      "music": "hyperfun",
+      "loop": "So the question is still:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 3
+      },
+      "segments": [
+        {
+          "text": "Gear 5 Luffy against Goku. Who wins?",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "luffy",
+              "x": 0.28,
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#F4F4F4",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            },
+            {
+              "c": "goku",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            }
+          ],
+          "big": "WHO WINS?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "True fact: Oda, the creator of One Piece, is a huge Dragon Ball fan. And in 2006 he made a crossover comic with Toriyama.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "luffy",
+              "x": 0.3,
+              "pose": "cheer",
+              "face": "grin"
+            },
+            {
+              "c": "goku",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "smile"
+            }
+          ],
+          "chip": "TRUE FACT",
+          "big": "CROSS EPOCH",
+          "big_at": 0.6,
+          "shot": "full"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round one, power. In Gear 5 Luffy is rubber... and turns everything he touches into rubber, even the ground and lightning.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "power",
+              "face": "laugh",
+              "aura": "#F4F4F4",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            }
+          ],
+          "chip": "ROUND 1 · POWER",
+          "round": 0,
+          "sfx_text": "BOING!",
+          "sfx_at": 0.45
+        },
+        {
+          "text": "But Goku, ever since Dragon Ball Z, fights villains who destroy entire planets.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "big": "PLANETS",
+          "big_at": 0.55,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Round two, speed. With Ultra Instinct, Goku's body dodges on its own, without thinking.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#CFE3FF",
+              "over": {
+                "hair_col": "#D9DEEA"
+              }
+            }
+          ],
+          "chip": "ROUND 2 · SPEED",
+          "round": 1,
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "WHOOSH!",
+          "sfx_at": 0.6,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Round three, creativity. Luffy fights like a cartoon: he stretches, inflates and bends everything however he wants.",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "laugh",
+              "aura": "#F4F4F4",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            }
+          ],
+          "chip": "ROUND 3 · CREATIVITY",
+          "round": 2,
+          "sfx_text": "HAHAHA!",
+          "sfx_at": 0.4,
+          "result": "#F4F4F4"
+        },
+        {
+          "text": "Verdict: in raw power, Goku wins. But if it's a battle of imagination, nobody beats Luffy.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "luffy",
+              "x": 0.73,
+              "pose": "laugh",
+              "face": "laugh",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "GOKU WINS",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "fist",
+          "star",
+          "question",
+          "?"
+        ],
+        "from": 3
+      }
+    }
+  ]
+}

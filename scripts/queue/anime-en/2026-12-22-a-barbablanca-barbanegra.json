@@ -1,62 +1,62 @@
 {
   "id": "2026-12-22-a-barbablanca-barbanegra",
-  "channel": "anime-es",
+  "channel": "anime-en",
   "engine": "muneco",
-  "title": "¿Podría Barbanegra ganarle a Barbablanca en su prime?",
-  "hook": "¿QUIÉN GANA?",
-  "thumbnail_text": "¿QUIÉN GANA?",
+  "title": "Could Blackbeard Beat Prime Whitebeard? (One Piece)",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
   "music": "hyperfun",
-  "comment_q": "¿Quién gana: Barbablanca en su prime o Barbanegra con las dos frutas?",
-  "description": "Barbablanca en su prime contra el Barbanegra de hoy, con sus dos frutas: fuerza, frutas, aguante y cara a cara. ¿Quién gana?",
+  "comment_q": "Who wins: prime Whitebeard or Blackbeard with both fruits?",
+  "description": "Prime Whitebeard against today's Blackbeard and his two fruits: strength, fruits, endurance and face to face. Who wins?",
   "hashtags": [
     "#onepiece",
-    "#barbablanca",
-    "#barbanegra",
+    "#whitebeard",
+    "#blackbeard",
     "#anime",
     "#versus",
-    "#animeoculto",
-    "#teoriasonepiece",
+    "#animeuncovered",
+    "#onepiecetheory",
     "#marineford",
-    "#animeespañol",
+    "#animetheory",
     "#luffy",
     "#yonko",
-    "#curiosidadesanime",
+    "#animefacts",
     "#shorts"
   ],
   "tags": [
     "one piece",
-    "barbablanca vs barbanegra",
-    "barbablanca en su prime",
-    "barbanegra",
-    "barbablanca",
+    "whitebeard vs blackbeard",
+    "prime whitebeard",
+    "blackbeard",
+    "whitebeard",
     "marineford",
-    "fruta gura gura",
-    "fruta yami yami",
-    "dos frutas del diablo",
+    "gura gura no mi",
+    "yami yami no mi",
+    "two devil fruits",
     "yonko",
-    "teorias de one piece",
-    "versus anime",
-    "quien gana",
-    "anime oculto",
-    "curiosidades de anime",
-    "one piece español",
+    "one piece theory",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "one piece explained",
     "marshall d teach",
     "edward newgate",
-    "muerte de barbablanca",
-    "el hombre mas fuerte del mundo",
+    "whitebeard death",
+    "strongest man in the world",
     "gol d roger"
   ],
   "segments": [],
   "shorts": [
     {
-      "title": "¿Podría Barbanegra ganarle a Barbablanca en su prime?",
-      "hook": "¿QUIÉN GANA?",
-      "description": "Barbablanca en su prime contra el Barbanegra de hoy, con sus dos frutas: fuerza, frutas, aguante y cara a cara. ¿Quién gana?",
-      "comment_q": "¿Quién gana: Barbablanca en su prime o Barbanegra con las dos frutas?",
+      "title": "Could Blackbeard Beat Prime Whitebeard? (One Piece)",
+      "hook": "WHO WINS?",
+      "description": "Prime Whitebeard against today's Blackbeard and his two fruits: strength, fruits, endurance and face to face. Who wins?",
+      "comment_q": "Who wins: prime Whitebeard or Blackbeard with both fruits?",
       "music": "hyperfun",
-      "loop": "Por eso la pregunta sigue siendo esta:",
+      "loop": "That's why the question is still this:",
       "serie": {
-        "name": "Versus imposibles del anime",
+        "name": "Impossible Anime Versus",
         "n": 1
       },
       "bar": {
@@ -71,7 +71,7 @@
       },
       "segments": [
         {
-          "text": "Barbablanca en su prime contra el Barbanegra de hoy. ¿Quién gana?",
+          "text": "Prime Whitebeard against today's Blackbeard. Who wins?",
           "bg": "rays:red",
           "chars": [
             {
@@ -89,7 +89,7 @@
               "aura": "#7B3FC8"
             }
           ],
-          "big": "¿QUIÉN GANA?",
+          "big": "WHO WINS?",
           "fx": [
             "flash",
             "shake"
@@ -97,7 +97,7 @@
           "shot": "full"
         },
         {
-          "text": "Ronda uno, fuerza. Barbablanca era el hombre más fuerte del mundo, y uno de los pocos que peleó de igual a igual con Roger.",
+          "text": "Round one, strength. Whitebeard was the strongest man in the world, one of the few who fought Roger as an equal.",
           "bg": "rays:blue",
           "chars": [
             {
@@ -107,13 +107,13 @@
               "aura": "#4FA3E8"
             }
           ],
-          "chip": "RONDA 1 · FUERZA",
+          "chip": "ROUND 1 · STRENGTH",
           "round": 0,
-          "big": "EL MÁS FUERTE",
+          "big": "THE STRONGEST",
           "big_at": 0.3
         },
         {
-          "text": "Con la fruta del temblor partía el aire y levantaba maremotos de un solo golpe.",
+          "text": "With the Tremor Fruit he cracked the air and raised tidal waves with a single punch.",
           "bg": "sea:storm",
           "chars": [
             {
@@ -126,13 +126,13 @@
           "fx": [
             "quake"
           ],
-          "sfx_text": "¡BOOM!",
+          "sfx_text": "BOOM!",
           "sfx_at": 0.35,
           "result": "#4FA3E8",
           "shot": "full"
         },
         {
-          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
           "bg": "rays:gold",
           "chars": [
             {
@@ -145,7 +145,7 @@
           "shot": "full"
         },
         {
-          "text": "Ronda dos, frutas. Barbanegra es el único con dos: la oscuridad, que anula cualquier poder...",
+          "text": "Round two, devil fruits. Blackbeard is the only one with two: darkness, which cancels any power...",
           "bg": "dark:purple",
           "chars": [
             {
@@ -155,7 +155,7 @@
               "aura": "#7B3FC8"
             }
           ],
-          "chip": "RONDA 2 · FRUTAS",
+          "chip": "ROUND 2 · FRUITS",
           "round": 1,
           "fx": [
             "dark"
@@ -171,7 +171,7 @@
           ]
         },
         {
-          "text": "...y el temblor que le sacó a Barbablanca.",
+          "text": "...and the tremor he took from Whitebeard.",
           "bg": "rays:purple",
           "chars": [
             {
@@ -196,13 +196,13 @@
               "at": 0.2
             }
           ],
-          "big": "2 FRUTAS",
+          "big": "2 FRUITS",
           "big_at": 0.15,
           "result": "#7B3FC8",
           "shot": "full"
         },
         {
-          "text": "Ronda tres, aguante. En Marineford, viejo y enfermo, Barbablanca recibió 267 cortes, 152 balazos y 46 cañonazos.",
+          "text": "Round three, endurance. At Marineford, old and sick, Whitebeard took 267 sword cuts, 152 bullets and 46 cannonballs.",
           "bg": "battle:red",
           "chars": [
             {
@@ -211,13 +211,13 @@
               "face": "angry"
             }
           ],
-          "chip": "RONDA 3 · AGUANTE",
+          "chip": "ROUND 3 · ENDURANCE",
           "round": 2,
-          "big": "267 CORTES",
+          "big": "267 CUTS",
           "big_at": 0.4
         },
         {
-          "text": "Y murió de pie, sin una sola herida en la espalda.",
+          "text": "And he died standing, without a single wound on his back.",
           "bg": "dark:gold",
           "chars": [
             {
@@ -232,7 +232,7 @@
           ]
         },
         {
-          "text": "Barbanegra, en cambio, no puede volverse intangible: la oscuridad lo atrae todo, hasta el dolor.",
+          "text": "Blackbeard, on the other hand, can't turn intangible: darkness pulls everything in, even pain.",
           "bg": "dark:purple",
           "chars": [
             {
@@ -241,12 +241,12 @@
               "face": "o"
             }
           ],
-          "big": "x2 DOLOR",
+          "big": "x2 PAIN",
           "big_at": 0.55,
           "result": "#4FA3E8"
         },
         {
-          "text": "Ronda cuatro, cara a cara. En Marineford, Barbablanca, herido, lo agarró del cuello y lo aplastó contra el piso.",
+          "text": "Round four, face to face. At Marineford, a wounded Whitebeard grabbed him by the throat and slammed him to the ground.",
           "bg": "rays:red",
           "chars": [
             {
@@ -263,16 +263,16 @@
               "face": "o"
             }
           ],
-          "chip": "RONDA 4 · CARA A CARA",
+          "chip": "ROUND 4 · FACE TO FACE",
           "round": 3,
           "fx": [
             "impact"
           ],
-          "sfx_text": "¡CRAC!",
+          "sfx_text": "CRACK!",
           "sfx_at": 0.55
         },
         {
-          "text": "Y Barbanegra tuvo que gritarle a toda su tripulación que disparara.",
+          "text": "And Blackbeard had to scream for his whole crew to open fire.",
           "bg": "city:red",
           "chars": [
             {
@@ -302,7 +302,7 @@
           "shot": "full"
         },
         {
-          "text": "Veredicto: el Barbablanca del prime gana. Y Barbanegra lo sabía: por eso esperó años a que envejeciera.",
+          "text": "Verdict: prime Whitebeard wins. And Blackbeard knew it: that's why he waited years for him to grow old.",
           "bg": "rays:gold",
           "chars": [
             {
@@ -312,15 +312,15 @@
               "aura": "#4FA3E8"
             }
           ],
-          "chip": "VEREDICTO",
+          "chip": "VERDICT",
           "round": 4,
-          "big": "GANA BARBABLANCA",
+          "big": "WHITEBEARD WINS",
           "big_at": 0.1,
           "big_size": 120,
           "result": "#4FA3E8"
         },
         {
-          "text": "¿Vos qué decís? Dale like, suscribite y comentá qué versus querés ver.",
+          "text": "What do you think? Hit like, subscribe and comment which versus you want next.",
           "bg": "rays:orange",
           "chars": [
             {
@@ -334,10 +334,5 @@
         }
       ]
     }
-  ],
-  "solo_render": true,
-  "result": {
-    "short_ids": [],
-    "rendered_at": "2026-12-21T17:03:54Z"
-  }
+  ]
 }

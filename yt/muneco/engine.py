@@ -105,12 +105,13 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         for j, ch in enumerate(chars):
             key = ch["c"]
             cid = ch.get("id", key)
-            if cid not in figs:
-                figs[cid] = Muneco(key, **ch.get("over", {}))
+            fk = (cid, tuple(sorted(ch.get("over", {}).items())))  # transformación (Gear 5, Super Saiyan...) = otro dibujo
+            if fk not in figs:
+                figs[fk] = Muneco(key, **ch.get("over", {}))
             pose = POSES.get(ch.get("pose", "idle"), POSES["idle"])
             pos = _char_pos(ch, len(chars), j)
             base = 1.0 if len(chars) == 1 else 0.84 if len(chars) == 2 else 0.66
-            fg = figs[cid]
+            fg = figs[fk]
             fit = (GY - H * 0.31) / (fg.leg + fg.torso + fg.head_h + 70)  # que la cabeza no quede bajo el título
             lst.append(dict(spec=ch, fig=fg, pose=pose, from_pose=prev_pose.get(cid, pose), x=pos[j] if isinstance(pos, list) else pos,
                             s=min(base, fit) * ch.get("s", 1.0), new=cid not in prev_pose))

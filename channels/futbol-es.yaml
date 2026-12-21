@@ -15,6 +15,7 @@ style:
   accent: "#2EE06F"
 upload:
   token_secret: YT_TOKEN_FUTBOL_ES
+  publish_window_utc: ["12:00", "23:00"]  # 9 a 20 hs de Argentina (de noche y de madrugada rindieron poco, análisis 21/12)
   category_id: "17"
   privacy: public
   default_language: es

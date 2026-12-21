@@ -1,0 +1,312 @@
+{
+  "id": "2026-12-22-b-ace-barbanegra",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Why Did Ace Lose to Blackbeard? (One Piece Explained)",
+  "hook": "WHY DID HE LOSE?",
+  "thumbnail_text": "WHY DID HE LOSE?",
+  "music": "hyperfun",
+  "comment_q": "Would Ace beat Blackbeard with haki?",
+  "description": "Ace and his Flame Fruit against Blackbeard's darkness: the Banaro Island fight that led to Marineford.",
+  "hashtags": [
+    "#ace",
+    "#portgasdace",
+    "#blackbeard",
+    "#versus",
+    "#marineford",
+    "#yamiyami",
+    "#merameranomi",
+    "#onepiece",
+    "#anime",
+    "#animeuncovered",
+    "#onepiecetheory",
+    "#luffy",
+    "#animetheory",
+    "#animefacts",
+    "#shorts"
+  ],
+  "tags": [
+    "ace vs blackbeard",
+    "why did ace lose",
+    "banaro island fight",
+    "mera mera no mi",
+    "yami yami no mi",
+    "ace death",
+    "blackbeard warlord",
+    "thatch",
+    "portgas d ace",
+    "marineford",
+    "whitebeard",
+    "second division commander",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "one piece explained",
+    "anime explained",
+    "anime versus",
+    "who would win",
+    "one piece",
+    "luffy",
+    "anime trivia",
+    "anime shorts",
+    "one piece theories",
+    "straw hat pirates"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Why Did Ace Lose to Blackbeard? (One Piece Explained)",
+      "hook": "WHY DID HE LOSE?",
+      "description": "Ace and his Flame Fruit against Blackbeard's darkness: the Banaro Island fight that led to Marineford.",
+      "comment_q": "Would Ace beat Blackbeard with haki?",
+      "music": "hyperfun",
+      "loop": "And that's why everyone still asks:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 2
+      },
+      "segments": [
+        {
+          "text": "Why did Ace, with unstoppable fire, lose to Blackbeard?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.74,
+              "pose": "laugh",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "big": "WHY DID HE LOSE?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "It all started with betrayal: Blackbeard killed Thatch, his own crewmate, to steal the Darkness Fruit.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "hold",
+              "face": "laugh",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "THE ORIGIN",
+          "props": [
+            {
+              "i": "fruit_dark",
+              "x": 0.76,
+              "y": 0.4,
+              "s": 1.6,
+              "at": 0.4
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "shot": "medium"
+        },
+        {
+          "text": "Ace was his commander, so he went to hunt him down... even though Whitebeard told him not to.",
+          "bg": "sea:sunset",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "point",
+              "face": "angry"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.74,
+              "pose": "cross",
+              "face": "flat"
+            }
+          ]
+        },
+        {
+          "text": "If you like these fights, hit like and subscribe, it gets worse.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round one, fire. Ace ate the Flame Fruit: punches and bullets go right through him.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            }
+          ],
+          "chip": "ROUND 1 · FIRE",
+          "round": 0,
+          "props": [
+            {
+              "i": "fruit_fire",
+              "x": 0.78,
+              "y": 0.36,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "FIRE!",
+          "sfx_at": 0.55,
+          "result": "#F07A1A",
+          "shot": "medium"
+        },
+        {
+          "text": "Round two, darkness. But Blackbeard's darkness swallows everything... and cancels the power of anyone he touches.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "power",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "ROUND 2 · DARKNESS",
+          "round": 1,
+          "fx": [
+            "dark"
+          ],
+          "big": "CANCELS POWERS",
+          "big_at": 0.55,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "Once he grabbed him, Ace couldn't turn into fire anymore. From there it was blow for blow.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "x": 0.3,
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#7B3FC8"
+            },
+            {
+              "c": "ace",
+              "x": 0.74,
+              "pose": "scared",
+              "face": "o"
+            }
+          ],
+          "chip": "ROUND 3 · HAND TO HAND",
+          "round": 2,
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "CRACK!",
+          "sfx_at": 0.5,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "Blackbeard won and handed Ace over to the Navy, in exchange for a Warlord seat.",
+          "bg": "city:purple",
+          "chars": [
+            {
+              "c": "marine",
+              "id": "m1",
+              "x": 0.2,
+              "pose": "point",
+              "s": 0.85
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.52,
+              "pose": "laugh",
+              "face": "laugh"
+            },
+            {
+              "c": "marine",
+              "id": "m2",
+              "x": 0.84,
+              "pose": "hold",
+              "s": 0.85
+            }
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "And that capture sparked Marineford, the war where Ace ended up dying.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "idle",
+              "face": "sad"
+            }
+          ],
+          "big": "MARINEFORD",
+          "big_at": 0.3,
+          "fx": [
+            "sparkle"
+          ]
+        },
+        {
+          "text": "Verdict: Blackbeard wins. Not through strength: darkness is the worst possible fruit against a fire user.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "barbanegra",
+              "pose": "cross",
+              "face": "gaps",
+              "aura": "#7B3FC8"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "BLACKBEARD WINS",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#7B3FC8"
+        },
+        {
+          "text": "Would Ace win with haki? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "flame",
+          "dark",
+          "fist",
+          "?"
+        ],
+        "from": 4
+      }
+    }
+  ]
+}

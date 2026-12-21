@@ -15,6 +15,7 @@ style:
   grade: dark           # dark | neutral  (tono de color de las imágenes)
 upload:
   token_secret: YT_TOKEN_MISTERIOS_ES   # nombre del secreto de GitHub con el refresh token
+  publish_window_utc: ["12:00", "23:00"]  # 9 a 20 hs de Argentina (de noche y de madrugada rindieron poco, análisis 21/12)
   category_id: "27"                     # 27 = Educación
   privacy: public                       # private | unlisted | public
   default_language: es

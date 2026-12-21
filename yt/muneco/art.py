@@ -301,7 +301,8 @@ def _coins(c, t):
 
 ICONS = {"fruit": _fruit, "quake": _quake, "dark": _dark, "haki": _haki, "fist": _fist, "crown": _crown, "skull": _skull,
          "flame": _flame, "sword": _sword, "question": _question, "hourglass": _hourglass, "star": _star, "shield": _shield,
-         "coins": _coins, "fruit_dark": lambda c, t: _fruit(c, t, "#3A2A5A"), "fruit_quake": lambda c, t: _fruit(c, t, "#E8E2C8")}
+         "coins": _coins, "fruit_dark": lambda c, t: _fruit(c, t, "#3A2A5A"), "fruit_quake": lambda c, t: _fruit(c, t, "#E8E2C8"),
+         "fruit_fire": lambda c, t: _fruit(c, t, "#F07A1A")}
 
 
 # ---------------------------------------------------------------- efectos

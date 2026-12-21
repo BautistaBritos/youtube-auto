@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-23-a-ace-vive",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "What If Ace Survived Marineford? (One Piece Theory)",
+  "hook": "WHAT IF ACE LIVED?",
+  "thumbnail_text": "WHAT IF ACE LIVED?",
+  "music": "hyperfun",
+  "comment_q": "Did you want Ace to live?",
+  "description": "Theories on what changes in One Piece if Ace survives: the Whitebeard Pirates, Sabo's fruit and Luffy's 2 years.",
+  "hashtags": [
+    "#ace",
+    "#portgasdace",
+    "#sabo",
+    "#akainu",
+    "#marineford",
+    "#whatif",
+    "#theory",
+    "#onepiece",
+    "#anime",
+    "#animeuncovered",
+    "#onepiecetheory",
+    "#luffy",
+    "#animetheory",
+    "#animefacts",
+    "#shorts"
+  ],
+  "tags": [
+    "what if ace survived",
+    "ace lives",
+    "ace death",
+    "ace theory",
+    "sabo mera mera no mi",
+    "akainu",
+    "marineford",
+    "luffy timeskip",
+    "portgas d ace",
+    "one piece what if",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "one piece explained",
+    "anime explained",
+    "anime versus",
+    "who would win",
+    "one piece",
+    "luffy",
+    "anime trivia",
+    "anime shorts",
+    "one piece theories",
+    "straw hat pirates"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "What If Ace Survived Marineford? (One Piece Theory)",
+      "hook": "WHAT IF ACE LIVED?",
+      "description": "Theories on what changes in One Piece if Ace survives: the Whitebeard Pirates, Sabo's fruit and Luffy's 2 years.",
+      "comment_q": "Did you want Ace to live?",
+      "music": "hyperfun",
+      "loop": "And it all starts with one question:",
+      "serie": {
+        "name": "Anime What If",
+        "n": 1
+      },
+      "segments": [
+        {
+          "text": "What if Ace hadn't died at Marineford?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "cheer",
+              "face": "grin",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "luffy",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "big": "WHAT IF ACE LIVED?",
+          "fx": [
+            "flash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "In the series, Ace died shielding Luffy from Akainu's magma fist.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "marine",
+              "id": "aka",
+              "x": 0.2,
+              "pose": "punch",
+              "shadow": true,
+              "s": 1.05
+            },
+            {
+              "c": "ace",
+              "x": 0.55,
+              "pose": "scared",
+              "face": "sad"
+            },
+            {
+              "c": "luffy",
+              "x": 0.85,
+              "pose": "scared",
+              "face": "o",
+              "s": 0.9
+            }
+          ],
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "NO!",
+          "sfx_at": 0.6,
+          "shot": "full"
+        },
+        {
+          "text": "If you like these theories, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Theory one: with Ace alive, the Whitebeard Pirates stay united, and Blackbeard has a much harder time taking their territory.",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "barbanegra",
+              "x": 0.74,
+              "pose": "scared",
+              "face": "o"
+            }
+          ],
+          "chip": "THEORY 1"
+        },
+        {
+          "text": "Theory two: Sabo wouldn't have the Flame Fruit. In Dressrosa he won it as a tournament prize... because it was Ace's.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "hold",
+              "face": "smirk"
+            }
+          ],
+          "chip": "THEORY 2",
+          "props": [
+            {
+              "i": "fruit_fire",
+              "x": 0.76,
+              "y": 0.38,
+              "s": 1.6,
+              "at": 0.35
+            }
+          ],
+          "big": "ACE'S FRUIT",
+          "big_at": 0.6,
+          "shot": "medium"
+        },
+        {
+          "text": "Theory three, the biggest one: without losing Ace, Luffy might never have split his crew for two years to train.",
+          "bg": "dark:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "sit",
+              "face": "sad"
+            }
+          ],
+          "chip": "THEORY 3",
+          "big": "2 YEARS",
+          "big_at": 0.5
+        },
+        {
+          "text": "That's why many fans say Ace's death is what turned Luffy into who he is today.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ]
+        },
+        {
+          "text": "Did you want Ace to live? Hit like, subscribe and comment which \"what if\" you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}
