@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-21 · 👍0 · «¿Vos querías que Ace viviera?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Qué pasaría si Ace no hubiera muerto en Marineford? #shorts](https://youtu.be/9-PrPUeKCOk)
+- **anime-es** 2026-12-21 · 👍0 · «¿Luffy en Gear 5 o Goku con Ultra Instinto?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Luffy Gear 5 vs Goku: ¿quién gana de verdad? #shorts](https://youtu.be/x1OWhQ_oiIg)
+- **anime-es** 2026-12-21 · 👍0 · «¿Con haki, Ace le ganaba a Barbanegra?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Por qué Ace perdió contra Barbanegra? (One Piece) #shorts](https://youtu.be/iWb5pm9cGAs)
+- **anime-es** 2026-12-21 · 👍0 · «¿Quién gana: Barbablanca en su prime o Barbanegra con las dos frutas?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Podría Barbanegra ganarle a Barbablanca en su prime? #short](https://youtu.be/Q4eVHfYAZsg)
 - **anime-en** 2026-12-21 · 👍0 · «Did you want Ace to live?
 👇 And comment what you want to see next: we make the most requested ones.» — en [What If Ace Survived Marineford? (One Piece Theory) #shorts](https://youtu.be/i9CM-a7zgTw)
 - **anime-en** 2026-12-21 · 👍0 · «Gear 5 Luffy or Ultra Instinct Goku?
