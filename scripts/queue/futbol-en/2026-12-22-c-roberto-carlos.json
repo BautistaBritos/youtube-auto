@@ -1,0 +1,338 @@
+{
+ "id": "2026-12-22-c-roberto-carlos",
+ "channel": "futbol-en",
+ "engine": "stickman",
+ "title": "Roberto Carlos' Free Kick That Science Had to Explain",
+ "hook": "HOW DID IT GO IN?",
+ "thumbnail_text": "HOW DID IT GO IN?",
+ "music": "funky-chunk",
+ "comment_q": "Is it the greatest free kick ever?",
+ "description": "Brazil vs France, Lyon 1997: Roberto Carlos' impossible free kick. In 2010, French physicists explained the spiral effect.",
+ "hashtags": [
+  "#robertocarlos",
+  "#brazil",
+  "#france",
+  "#freekick",
+  "#golazo",
+  "#science",
+  "#football",
+  "#soccer",
+  "#facts",
+  "#footballhistory",
+  "#footballuncovered",
+  "#shorts"
+ ],
+ "tags": [
+  "roberto carlos free kick",
+  "impossible free kick",
+  "roberto carlos vs france 1997",
+  "greatest free kick ever",
+  "magnus effect",
+  "barthez",
+  "banana kick",
+  "physics of football",
+  "football",
+  "soccer",
+  "football facts",
+  "football stories",
+  "fun facts",
+  "football controversies",
+  "football uncovered",
+  "football news",
+  "football trivia",
+  "amazing football stories",
+  "soccer facts you didn't know",
+  "did you know football",
+  "viral football",
+  "football shorts",
+  "soccer history",
+  "football legends"
+ ],
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Roberto Carlos' Free Kick That Science Had to Explain",
+   "hook": "HOW DID IT GO IN?",
+   "description": "Brazil vs France, Lyon 1997: Roberto Carlos' impossible free kick. In 2010, French physicists explained the spiral effect.",
+   "comment_q": "Is it the greatest free kick ever?",
+   "loop": "And everyone asked:",
+   "music": "funky-chunk",
+   "segments": [
+    {
+     "text": "This free kick was going wide... until it bent in mid-air.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "zoom_in",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.5,
+       "do": "kick",
+       "face": "angry",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "fx": [
+      "flash"
+     ],
+     "meter": 100,
+     "pop": "HOW DID IT GO IN?"
+    },
+    {
+     "text": "June 1997. Brazil against France, in Lyon. Roberto Carlos places the ball about thirty-five meters out.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.35,
+       "do": "think",
+       "face": "smug",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      },
+      {
+       "id": "fra4",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#1F3A93",
+       "kit": {
+        "shorts": "#FFFFFF",
+        "num": "4"
+       },
+       "x": 0.72,
+       "do": "stand",
+       "face": "shock",
+       "facing": "left"
+      }
+     ],
+     "pop": "35 METERS OUT"
+    },
+    {
+     "text": "He strikes it so hard, with so much spin, that the ball flies way wide. A ball boy next to the goal even ducks.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.3,
+       "do": "kick",
+       "face": "angry",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      },
+      {
+       "id": "alcanza",
+       "type": "stickman",
+       "x": 0.75,
+       "do": "scared",
+       "face": "shock",
+       "facing": "left"
+      }
+     ],
+     "pop": "IT'S GOING WIDE!"
+    },
+    {
+     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.5,
+       "do": "cheer",
+       "face": "happy",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "cta": true
+    },
+    {
+     "text": "But at the last moment it swerves, hits the post and goes in. Barthez, the goalkeeper, didn't even move.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.35,
+       "do": "cheer",
+       "face": "happy",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      },
+      {
+       "id": "barthez",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#1F3A93",
+       "kit": {
+        "shorts": "#FFFFFF",
+        "num": "16"
+       },
+       "x": 0.72,
+       "do": "facepalm",
+       "face": "shock",
+       "facing": "left",
+       "look": {
+        "hair": "#5D4037",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "fx": [
+      "shake"
+     ],
+     "pop": "GOLAZO!"
+    },
+    {
+     "text": "In 2010, French physicists explained it: the ball spins so fast that its curve keeps tightening like a spiral.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.5,
+       "do": "think",
+       "face": "happy",
+       "icon": "idea",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "pop": "THE SPIRAL EFFECT"
+    },
+    {
+     "text": "Is it the greatest free kick ever? Tell me.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.5,
+       "do": "shrug",
+       "face": "smug",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "pop": "THE GREATEST EVER?"
+    },
+    {
+     "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+     "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+     "scene": "stadium",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "rcarlos",
+       "type": "stickman",
+       "outfit": "jersey",
+       "band": "none",
+       "cloth": "#FFDF00",
+       "kit": {
+        "shorts": "#1E4FC2",
+        "numcol": "#1E8C3A",
+        "num": "6"
+       },
+       "x": 0.5,
+       "do": "wave",
+       "face": "happy",
+       "look": {
+        "hair": "#1B1B1B",
+        "hairstyle": "bald"
+       }
+      }
+     ],
+     "cta": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-22-d-neron-lira",
+ "channel": "stickman-es",
+ "engine": "stickman",
+ "title": "Nerón no tocó la lira mientras Roma ardía",
+ "hook": "¿TOCABA LA LIRA?",
+ "thumbnail_text": "¿TOCABA LA LIRA?",
+ "music": "investigations",
+ "comment_q": "¿Qué emperador romano te parece el peor?",
+ "description": "El incendio de Roma del año 64 empezó con Nerón en Antium. Según Tácito abrió sus jardines a los refugiados. Y el violín no existía.",
+ "hashtags": [
+  "#stickman",
+  "#sobrevivirias",
+  "#historia",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#animacion",
+  "#sabiasque",
+  "#historiareal",
+  "#supervivencia",
+  "#stickmanvslahistoria",
+  "#shorts",
+  "#viral",
+  "#mitos",
+  "#historiaoculta"
+ ],
+ "tags": [
+  "neron roma ardia",
+  "neron lira",
+  "incendio de roma",
+  "emperador neron",
+  "imperio romano",
+  "tacito",
+  "mitos de roma",
+  "stickman",
+  "stickman vs la historia",
+  "sobrevivirias",
+  "historia",
+  "curiosidades",
+  "datos curiosos",
+  "animacion",
+  "historia animada",
+  "maquina del tiempo",
+  "sabias que",
+  "historias reales",
+  "supervivencia",
+  "sobrevivirias",
+  "que harias",
+  "historia animada",
+  "stickman en español",
+  "historia para principiantes",
+  "datos que no sabias",
+  "curiosidades historicas",
+  "animacion",
+  "mitos que todos creen",
+  "mentiras de la historia"
+ ],
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Nerón no tocó la lira mientras Roma ardía",
+   "hook": "¿TOCABA LA LIRA?",
+   "description": "El incendio de Roma del año 64 empezó con Nerón en Antium. Según Tácito abrió sus jardines a los refugiados. Y el violín no existía.",
+   "comment_q": "¿Qué emperador romano te parece el peor?",
+   "loop": "Y sin embargo, todos creen que",
+   "serie": {
+    "name": "Mitos que todos creen",
+    "n": 3
+   },
+   "music": "investigations",
+   "segments": [
+    {
+     "text": "Nerón no tocó la lira mientras Roma se incendiaba.",
+     "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+     "scene": "night",
+     "cam": "zoom_in",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "shrug",
+       "face": "smug",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "fx": [
+      "flash"
+     ],
+     "pop": "¿TOCABA LA LIRA?"
+    },
+    {
+     "text": "El gran incendio empezó en julio del año sesenta y cuatro. Y Nerón ni siquiera estaba en Roma: estaba en su villa de Antium, junto al mar.",
+     "ai": "Roman seaside villa at Antium with columns, calm sea, sunset",
+     "scene": "coast",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "point",
+       "face": "shock",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "pop": "NI ESTABA AHÍ"
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "ai": "Roman seaside villa at Antium with columns, calm sea, sunset",
+     "scene": "coast",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "cheer",
+       "face": "happy",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "cta": true
+    },
+    {
+     "text": "Según el historiador Tácito, volvió corriendo y abrió sus propios jardines para refugiar a la gente que se había quedado sin casa.",
+     "ai": "Roman imperial gardens at night full of refugees with tents and torches, city glowing in the distance",
+     "scene": "night",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "wave",
+       "face": "sad",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "fx": [
+      "shake"
+     ],
+     "pop": "ABRIÓ SUS JARDINES"
+    },
+    {
+     "text": "Y en inglés se dice que tocaba el violín... pero el violín se inventó mil cuatrocientos años después.",
+     "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+     "scene": "night",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "facepalm",
+       "face": "smug",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "pop": "EL VIOLÍN NO EXISTÍA"
+    },
+    {
+     "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+     "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+     "scene": "night",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "wave",
+       "face": "happy",
+       "band": "none",
+       "look": {
+        "hair": "#B5651D",
+        "beard": "#B5651D"
+       }
+      }
+     ],
+     "cta": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-22-c-colon-tierra-plana",
+ "channel": "stickman-es",
+ "engine": "stickman",
+ "title": "Colón no demostró que la Tierra era redonda (ya se sabía)",
+ "hook": "¿TIERRA PLANA?",
+ "thumbnail_text": "¿TIERRA PLANA?",
+ "music": "investigations",
+ "comment_q": "¿Te enseñaron este mito en la escuela?",
+ "description": "Los griegos sabían que la Tierra era redonda y Eratóstenes la midió en el 240 a. C. Colón creía que era más chica. El mito es de 1828.",
+ "hashtags": [
+  "#stickman",
+  "#sobrevivirias",
+  "#historia",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#animacion",
+  "#sabiasque",
+  "#historiareal",
+  "#supervivencia",
+  "#stickmanvslahistoria",
+  "#shorts",
+  "#viral",
+  "#mitos",
+  "#historiaoculta"
+ ],
+ "tags": [
+  "colon tierra redonda",
+  "cristobal colon",
+  "tierra plana mito",
+  "eratostenes",
+  "1492",
+  "mitos de la historia",
+  "descubrimiento de america",
+  "stickman",
+  "stickman vs la historia",
+  "sobrevivirias",
+  "historia",
+  "curiosidades",
+  "datos curiosos",
+  "animacion",
+  "historia animada",
+  "maquina del tiempo",
+  "sabias que",
+  "historias reales",
+  "supervivencia",
+  "sobrevivirias",
+  "que harias",
+  "historia animada",
+  "stickman en español",
+  "historia para principiantes",
+  "datos que no sabias",
+  "curiosidades historicas",
+  "animacion",
+  "mitos que todos creen",
+  "mentiras de la historia"
+ ],
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Colón no demostró que la Tierra era redonda (ya se sabía)",
+   "hook": "¿TIERRA PLANA?",
+   "description": "Los griegos sabían que la Tierra era redonda y Eratóstenes la midió en el 240 a. C. Colón creía que era más chica. El mito es de 1828.",
+   "comment_q": "¿Te enseñaron este mito en la escuela?",
+   "loop": "Por eso, aunque lo repitan,",
+   "serie": {
+    "name": "Mitos que todos creen",
+    "n": 2
+   },
+   "music": "investigations",
+   "segments": [
+    {
+     "text": "Colón no demostró que la Tierra era redonda. Eso ya se sabía hace milenios.",
+     "ai": "Spanish port in 1492 with three wooden caravel ships, sunny morning, sea",
+     "scene": "coast",
+     "cam": "zoom_in",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "cloth": "#7B1F2A",
+       "x": 0.45,
+       "do": "shrug",
+       "face": "smug",
+       "band": "none",
+       "look": {
+        "hair": "#E0E0E0",
+        "hairstyle": "long"
+       }
+      }
+     ],
+     "fx": [
+      "flash"
+     ],
+     "pop": "¿TIERRA PLANA?"
+    },
+    {
+     "text": "Los griegos ya lo sabían. Y un sabio llamado Eratóstenes hasta calculó su tamaño con sombras, unos doscientos cuarenta años antes de Cristo.",
+     "ai": "ancient Greek library with scrolls and a globe, columns, bright daylight",
+     "scene": "roman",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "toga",
+       "cloth": "#F2EBDD",
+       "x": 0.45,
+       "do": "point",
+       "face": "happy",
+       "band": "none",
+       "look": {
+        "hair": "#9E9E9E",
+        "beard": "#9E9E9E"
+       }
+      }
+     ],
+     "pop": "240 a. C."
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "ai": "ancient Greek library with scrolls and a globe, columns, bright daylight",
+     "scene": "roman",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "cloth": "#7B1F2A",
+       "x": 0.45,
+       "do": "cheer",
+       "face": "happy",
+       "band": "none",
+       "look": {
+        "hair": "#E0E0E0",
+        "hairstyle": "long"
+       }
+      }
+     ],
+     "cta": true
+    },
+    {
+     "text": "La discusión con Colón era otra: él creía que la Tierra era mucho más chica. Y estaba equivocado.",
+     "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+     "scene": "deck",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "cloth": "#7B1F2A",
+       "x": 0.45,
+       "do": "think",
+       "face": "shock",
+       "band": "none",
+       "look": {
+        "hair": "#E0E0E0",
+        "hairstyle": "long"
+       }
+      }
+     ],
+     "fx": [
+      "shake"
+     ],
+     "pop": "ERA MÁS CHICA"
+    },
+    {
+     "text": "Si América no hubiera estado en el medio, se quedaba sin comida en pleno océano. El mito de la Tierra plana lo inventó un escritor en mil ochocientos veintiocho.",
+     "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+     "scene": "deck",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "cloth": "#7B1F2A",
+       "x": 0.45,
+       "do": "facepalm",
+       "face": "sad",
+       "band": "none",
+       "look": {
+        "hair": "#E0E0E0",
+        "hairstyle": "long"
+       }
+      }
+     ],
+     "pop": "MITO DE 1828"
+    },
+    {
+     "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+     "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+     "scene": "deck",
+     "cam": "close",
+     "actors": [
+      {
+       "id": "palito",
+       "type": "stickman",
+       "outfit": "tunic",
+       "cloth": "#7B1F2A",
+       "x": 0.45,
+       "do": "wave",
+       "face": "happy",
+       "band": "none",
+       "look": {
+        "hair": "#E0E0E0",
+        "hairstyle": "long"
+       }
+      }
+     ],
+     "cta": true
+    }
+   ]
+  }
+ ]
+}
