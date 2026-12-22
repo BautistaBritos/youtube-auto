@@ -365,5 +365,14 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "rWWWi4PqNGc"
+    ],
+    "rendered_at": "2026-12-22T08:39:17Z",
+    "publish_at": {
+      "rWWWi4PqNGc": "2026-12-22T12:09:00Z"
+    }
+  }
 }
