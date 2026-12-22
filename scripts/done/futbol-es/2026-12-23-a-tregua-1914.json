@@ -213,5 +213,14 @@
       ],
       "loop": "Por eso todavía se cuenta que"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "tHxJOuxG93M"
+    ],
+    "rendered_at": "2026-12-22T03:27:02Z",
+    "publish_at": {
+      "tHxJOuxG93M": "2026-12-22T12:03:00Z"
+    }
+  }
 }
