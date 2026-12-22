@@ -178,5 +178,14 @@
       ],
       "loop": "Y lo increíble es que"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "HwCXRn8xjDo"
+    ],
+    "rendered_at": "2026-12-22T03:21:20Z",
+    "publish_at": {
+      "HwCXRn8xjDo": "2026-12-22T12:06:00Z"
+    }
+  }
 }
