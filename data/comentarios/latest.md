@@ -2,6 +2,18 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-22 · 👍0 · «What other myth about geniuses did you believe?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Einstein Never Failed Math: Where the Myth Came From #shorts](https://youtu.be/E6JgiKRJjqo)
+- **misterios-en** 2026-12-22 · 👍0 · «Do you think it could be stolen today?
+👇 And comment what you want to see next: we make the most requested ones.» — en [They Stole the Mona Lisa and Nobody Noticed for a Day #short](https://youtu.be/LI0POg22VOM)
+- **misterios-en** 2026-12-22 · 👍0 · «Did you know it was almost the whole ear?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Van Gogh Cut Off Almost His Whole Ear and Gave It Away #shor](https://youtu.be/LrMoCKl9QwE)
+- **futbol-en** 2026-12-22 · 👍0 · «Could something like this happen today?
+👇 And comment what you want to see next: we make the most requested ones.» — en [In the Middle of a War, They Stopped to Play Football #short](https://youtu.be/7fyTMUlZh4g)
+- **anime-en** 2026-12-22 · 👍0 · «Would evil Goku beat Vegeta?
+👇 And comment what you want to see next: we make the most requested ones.» — en [What If Goku Never Hit His Head as a Baby? #shorts](https://youtu.be/hbK6LAT0DTg)
+- **anime-en** 2026-12-22 · 👍0 · «Naruto or Luffy?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Naruto vs Luffy: Who Actually Wins? #shorts](https://youtu.be/4sD5svnxTN4)
 - **stickman-en** 2026-12-22 · 👍0 · «Would you ever get on a plane again?
 👇 And comment what you want to see next: we make the most requested ones.» — en [She Fell 33,000 Feet Without a Parachute and Survived #short](https://youtu.be/Ap0dfUm-msY)
 - **futbol-en** 2026-12-22 · 👍0 · «Who was the bigger magician, Ronaldinho or Messi?
