@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-23-g-einstein-matematicas",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Einstein Never Failed Math: Where the Myth Came From",
+  "hook": "HE FAILED?",
+  "thumbnail_text": "HE FAILED?",
+  "music": "investigations",
+  "comment_q": "What other myth about geniuses did you believe?",
+  "description": "Einstein had mastered calculus before 15. The myth came from a 1935 clipping and his Swiss school's grading scale.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "einstein failed math",
+    "albert einstein",
+    "history myths",
+    "einstein myth",
+    "einstein school",
+    "geniuses in history",
+    "einstein facts",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Einstein Never Failed Math: Where the Myth Came From",
+      "hook": "HE FAILED?",
+      "description": "Einstein had mastered calculus before 15. The myth came from a 1935 clipping and his Swiss school's grading scale.",
+      "comment_q": "What other myth about geniuses did you believe?",
+      "loop": "And still everyone says",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 1
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Einstein never failed math. It's one of the most repeated myths in the world.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "HE FAILED?"
+        },
+        {
+          "text": "In 1935 someone showed him a clipping claiming he had failed. He answered: before fifteen I had already mastered calculus.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "CALCULUS AT 15"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "So where did it come from? At his school in Switzerland a six was the top grade... and in other countries a six looked terrible.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "6 = TOP GRADE"
+        },
+        {
+          "text": "What he did fail was the language part of an entrance exam, at sixteen. In math, his scores were outstanding.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "HE FAILED LANGUAGES"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

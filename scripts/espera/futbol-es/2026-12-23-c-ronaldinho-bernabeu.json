@@ -1,0 +1,369 @@
+{
+  "id": "2026-12-23-c-ronaldinho-bernabeu",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El Bernabéu aplaudió de pie a Ronaldinho: la historia completa",
+  "hook": "OVACIÓN",
+  "thumbnail_text": "OVACIÓN",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Quién fue más mago, Ronaldinho o Messi?",
+  "description": "19/11/2005: Real Madrid 0-3 Barcelona. Ronaldinho hizo dos golazos y la hinchada del Madrid lo aplaudió de pie, como a Maradona en 1983.",
+  "hashtags": [
+    "#ronaldinho",
+    "#barcelona",
+    "#realmadrid",
+    "#bernabeu",
+    "#elclasico",
+    "#maradona",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "ronaldinho bernabeu",
+    "ronaldinho ovacion",
+    "real madrid 0 3 barcelona",
+    "clasico 2005",
+    "aplausos del bernabeu",
+    "ronaldinho golazo",
+    "maradona bernabeu 1983",
+    "mejor clasico de la historia",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El Bernabéu aplaudió de pie a Ronaldinho: la historia completa",
+      "hook": "OVACIÓN",
+      "description": "19/11/2005: Real Madrid 0-3 Barcelona. Ronaldinho hizo dos golazos y la hinchada del Madrid lo aplaudió de pie, como a Maradona en 1983.",
+      "comment_q": "¿Quién fue más mago, Ronaldinho o Messi?",
+      "loop": "Por eso, aquel día,",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "El estadio del Real Madrid se paró a aplaudir a un jugador del Barcelona.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "OVACIÓN"
+        },
+        {
+          "text": "Diecinueve de noviembre de dos mil cinco. Clásico en el Bernabéu. Ronaldinho agarra la pelota cerca de la mitad de la cancha.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "run",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "rma4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "4"
+              },
+              "x": 0.72,
+              "do": "run",
+              "face": "angry",
+              "facing": "left"
+            }
+          ],
+          "pop": "EL CLÁSICO"
+        },
+        {
+          "text": "Deja atrás a Sergio Ramos, después a Helguera, y define ante Casillas. Golazo.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "kick",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "casillas",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.72,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#3E2723"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡GOLAZO!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Veinte minutos después hizo otro casi igual. Y ahí pasó lo impensado: la hinchada del Madrid lo aplaudió de pie.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "APLAUSOS DEL RIVAL"
+        },
+        {
+          "text": "Antes, solo Maradona había recibido algo así con la camiseta del Barça, en mil novecientos ochenta y tres.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "maradona",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "wave",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "curly"
+              }
+            }
+          ],
+          "pop": "COMO MARADONA"
+        },
+        {
+          "text": "Terminó tres a cero. ¿Quién fue más mago, Ronaldinho o Messi? Comentalo.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "¿DINHO O MESSI?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Santiago Bernabeu stadium in Madrid at night in 2005, packed white crowd standing and applauding, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

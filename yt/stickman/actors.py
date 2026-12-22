@@ -150,9 +150,13 @@ class Stickman:
         pen.circle(hx, hy, hr, self.color, lw=LW)
         if self.band:
             self._band(pen, hx, hy, hr, t)
-        if self.beard:
+        if self.beard and self.beardstyle != "stache":
             self._beard(pen, hx, hy, hr)
         self._face(pen, hx, hy, hr, expr, t, look, blink_seed)
+        if self.beard and self.beardstyle == "stache":  # bigote tupido sobre la boca
+            mx, my = hx + hr * 0.36 + look * 6, hy + hr * 0.27
+            pen.shape([(mx - hr * 0.42, my + hr * 0.1), (mx - hr * 0.3, my - hr * 0.08), (mx, my - hr * 0.04), (mx + hr * 0.3, my - hr * 0.08),
+                       (mx + hr * 0.42, my + hr * 0.1), (mx, my + hr * 0.06)], self.beard, lw=4)
         if self.hair:
             self._hair(pen, hx, hy, hr)
         if sweat:

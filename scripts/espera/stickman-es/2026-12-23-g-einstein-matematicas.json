@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-23-g-einstein-matematicas",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Einstein nunca reprobó matemáticas: de dónde salió el mito",
+  "hook": "¿REPROBÓ?",
+  "thumbnail_text": "¿REPROBÓ?",
+  "music": "investigations",
+  "comment_q": "¿Qué otro mito sobre genios creías?",
+  "description": "Einstein dominaba el cálculo antes de los 15. El mito nació de un recorte de 1935 y de la escala de notas de su escuela suiza.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "einstein reprobo matematicas",
+    "albert einstein",
+    "mitos de la historia",
+    "einstein mito",
+    "einstein escuela",
+    "genios de la historia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Einstein nunca reprobó matemáticas: de dónde salió el mito",
+      "hook": "¿REPROBÓ?",
+      "description": "Einstein dominaba el cálculo antes de los 15. El mito nació de un recorte de 1935 y de la escala de notas de su escuela suiza.",
+      "comment_q": "¿Qué otro mito sobre genios creías?",
+      "loop": "Y aun así todos dicen que",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 1
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Einstein nunca reprobó matemáticas. Es uno de los mitos más repetidos del mundo.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿REPROBÓ?"
+        },
+        {
+          "text": "En mil novecientos treinta y cinco le mostraron un recorte que decía que había reprobado. Y respondió: antes de los quince ya dominaba el cálculo.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "point",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "CÁLCULO A LOS 15"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Princeton professor office in 1935 with bookshelves and a chalkboard with equations, warm lamp light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "¿De dónde salió entonces? En su escuela de Suiza el seis era la mejor nota... y en otros países el seis parecía un desastre.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "6 = LA MEJOR NOTA"
+        },
+        {
+          "text": "Lo que sí reprobó fue la parte de idiomas de un examen de ingreso, a los dieciséis. En matemáticas, sacó notas altísimas.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "REPROBÓ IDIOMAS"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "old Swiss school classroom in 1895 with wooden desks and a blackboard full of equations, warm daylight",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#6D5A4A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#ECECEC",
+                "hairstyle": "curly",
+                "beard": "#ECECEC",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

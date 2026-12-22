@@ -256,6 +256,15 @@ class ActorTrack:
             expr = expr or "angry"
             if u > 0.42:
                 prop = None
+        elif do == "kick":  # patada con anticipación: lleva la pierna atrás, golpea, sigue el movimiento y vuelve
+            t0 = s.get("kick_at", 0.5)
+            k1 = ease(clamp((tl - t0) / 0.35))           # carga
+            k2 = ease_out(clamp((tl - t0 - 0.35) / 0.12))  # golpe
+            k3 = ease(clamp((tl - t0 - 1.3) / 0.5))       # vuelve a pararse
+            wind = dict(POSES["stand"], lean=-6, bs=-55, be=20, fs=50, fe=30, bh=-10, bk=0, fh=-38, fk=-75)
+            hit = dict(POSES["stand"], lean=-14, bs=-70, be=10, fs=70, fe=20, bh=-8, bk=0, fh=82, fk=-4)
+            pose = Stickman.blend(Stickman.blend(Stickman.blend(POSES["stand"], wind, k1), hit, k2), POSES["stand"], k3)
+            expr = expr or ("angry" if k2 < 1 else "happy")
         elif do == "wave":
             pose = dict(POSES["wave"])
             pose["fe"] += math.sin(t * 10) * 28
@@ -289,7 +298,7 @@ class ActorTrack:
         elif do in MOVES and moving and tl < 0.25:  # anticipación al arrancar
             pose = Stickman.blend(POSES["crouch"], pose, ease(tl / 0.25))
         # movimiento secundario en las poses quietas: brazos, codos y rodillas se mecen desfasados
-        if not (do in MOVES and moving) and do not in ("jump", "fall", "die", "trip", "lie", "sleep", "throw", "shiver"):
+        if not (do in MOVES and moving) and do not in ("jump", "fall", "die", "trip", "lie", "sleep", "throw", "shiver", "kick"):
             ph = t * 2.4 + self.seed
             pose = dict(pose)
             pose["bs"] += math.sin(ph + 0.6) * 4
@@ -311,6 +320,21 @@ class ActorTrack:
         open_hands = do in ("wave", "cheer", "scared", "jump", "shrug", "flee") or s.get("pose") in ("wave", "cheer", "scared", "shrug")
         self.fig.draw(pen, pose, expr, t=t, rot=rot, lift=lift, prop=prop, sweat=sweat or s.get("sweat", False),
                       look=look, blink_seed=self.seed, open_hands=open_hands, squash=squash)
+        if do == "kick" and s.get("ball", True):  # la pelota sale disparada después del golpe (con estela)
+            from .actors import football
+            fly = (tl - s.get("kick_at", 0.5) - 0.42) / 1.0
+            if fly < 0:
+                football(pen, 78, -28, 26, 0.0)
+            elif fly < 1.6:
+                for tr in (0.12, 0.06, 0.0):
+                    f = max(fly - tr, 0)
+                    bx, by = 78 + f * 760, -28 - math.sin(min(f, 1) * math.pi * 0.5) * 340 + max(f - 1, 0) * 300
+                    if tr:
+                        pen.c.arc(bx, by, 22, 0, 2 * math.pi)
+                        pen.c.set_source_rgba(1, 1, 1, 0.35 - tr)
+                        pen.c.fill()
+                    else:
+                        football(pen, bx, by, 26, t * 3, spin=t * 20)
 
 
 # ============================================================================ cámara

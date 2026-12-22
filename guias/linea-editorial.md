@@ -93,6 +93,10 @@ Patrones vistos (dic. 2026):
 - Horario de subida (mediana de vistas por hora de publicación): lo que sale entre las 12 y las 21 UTC rinde mucho más; de noche y de madrugada casi nada (sobre todo misterios y stickman). Ventanas: ES 12-23 UTC (9-20 h de Argentina), EN 14-23 UTC (9-18 h de Nueva York). Fuera de la ventana el video se programa solo.
 - El cupo gratis de fondos IA (Cloudflare, 10.000 «neurons» por día) se terminó a la tarde: lo que se renderiza después usa los escenarios dibujados. No encolar de golpe más de ~20 Shorts con IA por día.
 
+- 22/12 (00:20 UTC): ~108.800 vistas sumando los 8 canales: se pasó la meta de 100k. anime-en arrancó muy bien (~1.100 vistas por Short en horas) y anime-es casi nada (5-7 por Short): seguir con los dos, el algoritmo en español todavía está probando el canal.
+- Motor stickman: la acción `kick` ahora es una patada de verdad (carga, golpe y la pelota sale volando; `kick_at` = segundo del golpe, `ball: false` para patear sin pelota). Antes el muñeco quedaba quieto. Bigote: `look.beardstyle = "stache"`.
+- Motor muñecos: Naruto, Minato, Sasuke, Vegeta y Raditz; fondo `forest:day|sunset|night`; íconos `spiral`, `kunai`, `eye_red`.
+
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
 - Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.

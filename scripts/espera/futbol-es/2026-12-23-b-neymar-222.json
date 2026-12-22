@@ -1,0 +1,396 @@
+{
+  "id": "2026-12-23-b-neymar-222",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Neymar costó 222 millones y nadie pagó más desde entonces",
+  "hook": "222 MILLONES",
+  "thumbnail_text": "222 MILLONES",
+  "music": "funky-chunk",
+  "comment_q": "¿Fue mal negocio para el Barça o para el PSG?",
+  "description": "Agosto 2017: el PSG pagó la cláusula de Neymar al Barça. El pase más caro de la historia, más del doble del récord de Pogba.",
+  "hashtags": [
+    "#neymar",
+    "#psg",
+    "#barcelona",
+    "#messi",
+    "#fichajes",
+    "#msn",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "neymar 222 millones",
+    "fichaje mas caro de la historia",
+    "neymar psg",
+    "neymar barcelona",
+    "clausula de neymar",
+    "msn messi suarez neymar",
+    "dembele coutinho",
+    "record de fichajes",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Neymar costó 222 millones y nadie pagó más desde entonces",
+      "hook": "222 MILLONES",
+      "description": "Agosto 2017: el PSG pagó la cláusula de Neymar al Barça. El pase más caro de la historia, más del doble del récord de Pogba.",
+      "comment_q": "¿Fue mal negocio para el Barça o para el PSG?",
+      "loop": "Y por eso",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "El Barça vendió a Neymar por doscientos veintidós millones... y nadie pagó más desde entonces.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "222 MILLONES"
+        },
+        {
+          "text": "Agosto de dos mil diecisiete. Neymar formaba con Messi y Suárez la MSN, el tridente más temido del mundo.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd in blue and red, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.25,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            },
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "suarez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "9"
+              },
+              "x": 0.75,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "beard": "#1B1B1B"
+              }
+            }
+          ],
+          "pop": "LA MSN"
+        },
+        {
+          "text": "Pero quería salir de la sombra de Messi. Y el PSG pagó su cláusula completa, de un saque.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "CLÁUSULA PAGADA"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Fue el pase más caro de la historia: más del doble del récord anterior, el de Pogba.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "EL DOBLE DEL RÉCORD"
+        },
+        {
+          "text": "Con esa plata el Barça compró a Dembélé y a Coutinho... y ninguno pudo reemplazarlo.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd in blue and red, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "bar11",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "shrug",
+              "face": "sad"
+            },
+            {
+              "id": "bar7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "7"
+              },
+              "x": 0.68,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left"
+            }
+          ],
+          "pop": "DEMBÉLÉ + COUTINHO"
+        },
+        {
+          "text": "Casi diez años después, sigue siendo el récord. ¿Fue mal negocio para el Barça o para el PSG? Comentalo.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "¿QUIÉN PERDIÓ?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue, Eiffel tower lights in the distance, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
