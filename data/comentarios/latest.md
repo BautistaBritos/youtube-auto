@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-22 · 👍0 · «Which Roman emperor was the worst?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Nero Didn't Play While Rome Burned #shorts](https://youtu.be/8lq06rrrrN4)
+- **stickman-en** 2026-12-22 · 👍0 · «Were you taught this myth at school?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Columbus Didn't Prove the Earth Was Round #shorts](https://youtu.be/YeUOEviPWt0)
 - **misterios-es** 2026-12-22 · 👍0 · «¿Qué creés que le pasó a Amelia Earhart?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El último mensaje de Amelia Earhart antes de desaparecer #sh](https://youtu.be/xqS8fkM9HUY)
 - **misterios-es** 2026-12-22 · 👍0 · «¿Creés que se puede hablar con los muertos?
