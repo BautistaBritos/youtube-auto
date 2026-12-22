@@ -2,6 +2,18 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-22 · 👍0 · «¿Qué otro mito sobre genios creías?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Einstein nunca reprobó matemáticas: de dónde salió el mito #](https://youtu.be/hL4VjNMNsI8)
+- **stickman-es** 2026-12-22 · 👍0 · «¿Vos volverías a subirte a un avión?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí #shor](https://youtu.be/HwCXRn8xjDo)
+- **misterios-es** 2026-12-22 · 👍0 · «¿Sabías que fue casi toda la oreja?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Van Gogh se cortó casi toda la oreja y se la dio a una chica](https://youtu.be/eaF0STC_nCQ)
+- **futbol-es** 2026-12-22 · 👍0 · «¿Quién fue más mago, Ronaldinho o Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Bernabéu aplaudió de pie a Ronaldinho: la historia comple](https://youtu.be/rWWWi4PqNGc)
+- **futbol-es** 2026-12-22 · 👍0 · «¿Hoy pasaría algo así?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [En plena guerra, dejaron las armas para jugar al fútbol #sho](https://youtu.be/tHxJOuxG93M)
+- **anime-es** 2026-12-22 · 👍0 · «¿Naruto o Luffy?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Naruto vs Luffy: ¿quién gana de verdad? #shorts](https://youtu.be/vwSSomwPwGE)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Messi o Mbappé pueden pasar a Klose?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Klose le robó el récord a Ronaldo en el 7 a 1 contra Brasil ](https://youtu.be/1SVTpyuC0gI)
 - **futbol-es** 2026-12-21 · 👍0 · «¿Cuántos goles hiciste vos en un partido?
