@@ -242,5 +242,14 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "EWX13PRUlEQ"
+    ],
+    "rendered_at": "2026-12-22T08:39:47Z",
+    "publish_at": {
+      "EWX13PRUlEQ": "2026-12-22T12:27:00Z"
+    }
+  }
 }
