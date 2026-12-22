@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-22 · 👍0 · «¿Es el mejor tiro libre de la historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El tiro libre de Roberto Carlos que la ciencia tuvo que expl](https://youtu.be/UzJodFZzBQs)
 - **stickman-en** 2026-12-22 · 👍0 · «What other myth about geniuses did you believe?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Einstein Never Failed Math: Where the Myth Came From #shorts](https://youtu.be/E6JgiKRJjqo)
 - **misterios-en** 2026-12-22 · 👍0 · «Do you think it could be stolen today?
