@@ -1,0 +1,343 @@
+{
+  "id": "2026-12-22-c-roberto-carlos",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El tiro libre de Roberto Carlos que la ciencia tuvo que explicar",
+  "hook": "¿CÓMO ENTRÓ?",
+  "thumbnail_text": "¿CÓMO ENTRÓ?",
+  "music": "funky-chunk",
+  "comment_q": "¿Es el mejor tiro libre de la historia?",
+  "description": "Brasil vs Francia, Lyon 1997: el tiro libre imposible de Roberto Carlos. En 2010, físicos franceses explicaron el efecto espiral.",
+  "hashtags": [
+    "#robertocarlos",
+    "#brasil",
+    "#francia",
+    "#tirolibre",
+    "#golazo",
+    "#ciencia",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "roberto carlos tiro libre",
+    "tiro libre imposible",
+    "roberto carlos francia 1997",
+    "mejor tiro libre de la historia",
+    "efecto magnus",
+    "barthez",
+    "gol con efecto",
+    "fisica del futbol",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El tiro libre de Roberto Carlos que la ciencia tuvo que explicar",
+      "hook": "¿CÓMO ENTRÓ?",
+      "description": "Brasil vs Francia, Lyon 1997: el tiro libre imposible de Roberto Carlos. En 2010, físicos franceses explicaron el efecto espiral.",
+      "comment_q": "¿Es el mejor tiro libre de la historia?",
+      "loop": "Y todos se preguntaron:",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Este tiro libre se iba afuera... hasta que dobló en el aire.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿CÓMO ENTRÓ?"
+        },
+        {
+          "text": "Junio de mil novecientos noventa y siete. Brasil contra Francia, en Lyon. Roberto Carlos acomoda la pelota a unos treinta y cinco metros.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "fra4",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "4"
+              },
+              "x": 0.72,
+              "do": "stand",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "A 35 METROS"
+        },
+        {
+          "text": "Le pega con tanta fuerza y tanto efecto que la pelota sale muy abierta. Un alcanzapelotas al lado del arco hasta se agacha.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.3,
+              "do": "kick",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "alcanza",
+              "type": "stickman",
+              "x": 0.75,
+              "do": "scared",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "¡SE VA AFUERA!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Pero en el último tramo dobla de golpe, pega en el palo y entra. Barthez, el arquero, ni se movió.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "barthez",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "16"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡GOLAZO!"
+        },
+        {
+          "text": "En dos mil diez, unos físicos franceses lo explicaron: la pelota gira tan rápido que su curva se va cerrando como una espiral.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.5,
+              "do": "think",
+              "face": "happy",
+              "icon": "idea",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "EFECTO ESPIRAL"
+        },
+        {
+          "text": "¿Es el mejor tiro libre de la historia? Comentalo.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "¿EL MEJOR DE LA HISTORIA?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "French football stadium in Lyon in 1997, sunny evening, crowd, green pitch with a defensive wall of players",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "6"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "UzJodFZzBQs"
+    ],
+    "rendered_at": "2026-12-22T16:44:20Z"
+  }
+}
