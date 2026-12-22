@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-22 · 👍0 · «¿Qué creés que le pasó a Amelia Earhart?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El último mensaje de Amelia Earhart antes de desaparecer #sh](https://youtu.be/xqS8fkM9HUY)
+- **misterios-es** 2026-12-22 · 👍0 · «¿Creés que se puede hablar con los muertos?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Houdini murió por una trompada... y prometió volver #shorts](https://youtu.be/nPpBr2dlWbA)
 - **futbol-en** 2026-12-22 · 👍0 · «Is it the greatest free kick ever?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Roberto Carlos' Free Kick That Science Had to Explain #short](https://youtu.be/9V432jz9xXo)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Es el mejor tiro libre de la historia?
