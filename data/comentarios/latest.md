@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-22 · 👍0 · «Goku or Naruto?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
 - **stickman-es** 2026-12-22 · 👍0 · «¿Qué emperador romano te parece el peor?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Nerón no tocó la lira mientras Roma ardía #shorts](https://youtu.be/4nA_22xJM88)
 - **stickman-es** 2026-12-22 · 👍0 · «¿Te enseñaron este mito en la escuela?
