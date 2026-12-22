@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-en** 2026-12-22 · 👍0 · «What do you think happened to Amelia Earhart?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Amelia Earhart's Last Message Before She Vanished #shorts](https://youtu.be/aU55FlzpSqo)
+- **misterios-en** 2026-12-22 · 👍0 · «Do you believe anyone can talk to the dead?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Houdini Died After a Punch... and Promised to Come Back #sho](https://youtu.be/23hWeXWmyWU)
 - **stickman-en** 2026-12-22 · 👍0 · «Which Roman emperor was the worst?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Nero Didn't Play While Rome Burned #shorts](https://youtu.be/8lq06rrrrN4)
 - **stickman-en** 2026-12-22 · 👍0 · «Were you taught this myth at school?
