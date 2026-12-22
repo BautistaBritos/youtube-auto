@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-23-e-mona-lisa",
+  "channel": "misterios-en",
+  "title": "They Stole the Mona Lisa and Nobody Noticed for a Day",
+  "description": "August 1911: a former Louvre worker walked out with the Mona Lisa under his smock. Picasso was questioned. And the theft made it the world's most famous painting.",
+  "comment_q": "Do you think it could be stolen today?",
+  "tags": [
+    "mona lisa",
+    "mona lisa theft",
+    "la gioconda",
+    "louvre museum",
+    "picasso",
+    "leonardo da vinci",
+    "famous heists",
+    "history",
+    "mysteries",
+    "fun facts",
+    "history facts",
+    "what history hid",
+    "true stories",
+    "did you know",
+    "documentary",
+    "real cases",
+    "hidden history",
+    "unsolved mysteries",
+    "incredible true stories",
+    "history mysteries",
+    "things you didn't know",
+    "strange history"
+  ],
+  "hashtags": [
+    "#mystery",
+    "#history",
+    "#truestory",
+    "#facts",
+    "#funfacts",
+    "#didyouknow",
+    "#mysteries",
+    "#documentary",
+    "#truecrime",
+    "#whathistoryhid",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "THE MONA LISA WAS STOLEN",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "They Stole the Mona Lisa and Nobody Noticed for a Day",
+      "description": "August 1911: a former Louvre worker walked out with the Mona Lisa under his smock. Picasso was questioned. And the theft made it the world's most famous painting.",
+      "hook": "THE MONA LISA WAS STOLEN",
+      "comment_q": "Do you think it could be stolen today?",
+      "segments": [
+        {
+          "text": "Someone stole the Mona Lisa from the Louvre... and nobody noticed for over a day.",
+          "visuals": [
+            "card:STOLEN|1911",
+            "wiki:Mona Lisa",
+            "louvre museum gallery empty wall"
+          ]
+        },
+        {
+          "text": "August 1911. On a Monday, with the museum closed, a former Italian worker, Vincenzo Peruggia, takes the painting down and walks out with it hidden under his smock.",
+          "visuals": [
+            "wiki:Vincenzo Peruggia",
+            "card:08/21/1911|Museum closed",
+            "paris street 1911"
+          ]
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "visuals": [
+            "card:HIT LIKE|and subscribe",
+            "louvre museum gallery empty wall"
+          ],
+          "cta": true
+        },
+        {
+          "text": "Police arrested the poet Apollinaire and questioned a young painter: Pablo Picasso. Both were innocent. The painting stayed missing for more than two years.",
+          "visuals": [
+            "wiki:Pablo Picasso 1908",
+            "card:PICASSO?|Questioned",
+            "old police station paris"
+          ]
+        },
+        {
+          "text": "It turned up in Florence when Peruggia tried to sell it. And here's the incredible part: before the theft, it wasn't the world's most famous painting. The theft made it famous. Do you think it could be stolen today? Tell me.",
+          "visuals": [
+            "wiki:Mona Lisa",
+            "card:IT MADE HER FAMOUS|The theft",
+            "florence old city"
+          ]
+        },
+        {
+          "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+          "visuals": [
+            "card:SUBSCRIBE|A story every day",
+            "florence old city"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "And that's how"
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "LI0POg22VOM"
+    ],
+    "rendered_at": "2026-12-22T03:25:48Z",
+    "publish_at": {
+      "LI0POg22VOM": "2026-12-22T14:38:00Z"
+    }
+  }
+}
