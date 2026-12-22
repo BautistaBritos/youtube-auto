@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-23-a-zoro-sasuke",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Zoro vs Sasuke: ¿qué espadachín gana?",
+  "hook": "¿QUIÉN GANA?",
+  "thumbnail_text": "¿QUIÉN GANA?",
+  "music": "hyperfun",
+  "comment_q": "¿Zoro o Sasuke?",
+  "description": "Zoro y sus tres espadas contra Sasuke y su Sharingan: espada, ojos y voluntad. ¿Quién gana el duelo de espadachines?",
+  "hashtags": [
+    "#sasuke",
+    "#versus",
+    "#sharingan",
+    "#santoryu",
+    "#quienganaria",
+    "#onepiece",
+    "#zoro",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeoculto",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "zoro vs sasuke",
+    "quien gana zoro o sasuke",
+    "sasuke vs zoro",
+    "santoryu",
+    "sharingan",
+    "haki del rey",
+    "espadachines anime",
+    "one piece vs naruto",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Zoro vs Sasuke: ¿qué espadachín gana?",
+      "hook": "¿QUIÉN GANA?",
+      "description": "Zoro y sus tres espadas contra Sasuke y su Sharingan: espada, ojos y voluntad. ¿Quién gana el duelo de espadachines?",
+      "comment_q": "¿Zoro o Sasuke?",
+      "music": "hyperfun",
+      "loop": "Y la pregunta que divide a todos es:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 6
+      },
+      "segments": [
+        {
+          "text": "Zoro contra Sasuke. Los dos espadachines más fríos del anime. ¿Quién gana?",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#3FA45B"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "¿QUIÉN GANA?",
+          "fx": [
+            "flash",
+            "slash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, espada. Zoro pelea con tres espadas a la vez, una en la boca. En Wano cortó a un emperador del mar.",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#3FA45B"
+            }
+          ],
+          "chip": "RONDA 1 · ESPADA",
+          "round": 0,
+          "props": [
+            {
+              "i": "sword",
+              "x": 0.74,
+              "y": 0.38,
+              "s": 1.6,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "slash"
+          ],
+          "sfx_text": "¡SLASH!",
+          "sfx_at": 0.55,
+          "result": "#3FA45B",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "cross",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, ojos. Pero Sasuke tiene el Sharingan: copia y anticipa cada movimiento antes de que pase.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "RONDA 2 · OJOS",
+          "round": 1,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Ronda tres, voluntad. Zoro tiene el haki del rey: la misma voluntad de los futuros reyes piratas. Y nunca se rinde.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "RONDA 3 · VOLUNTAD",
+          "round": 2,
+          "fx": [
+            "quake"
+          ],
+          "big": "HAKI DEL REY",
+          "big_at": 0.5,
+          "big_size": 96,
+          "result": "#3FA45B"
+        },
+        {
+          "text": "Veredicto: por poco, gana Sasuke. El fuego negro y su guerrero gigante de chakra son demasiado... aunque Zoro lo haría sudar.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            },
+            {
+              "c": "zoro",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA SASUKE",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "hips",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "sword",
+          "eye_red",
+          "haki",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

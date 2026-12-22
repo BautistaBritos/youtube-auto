@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-25-d-stonehenge",
+ "channel": "misterios-es",
+ "title": "Las piedras de Stonehenge viajaron cientos de kilómetros",
+ "description": "Hace 5.000 años trajeron piedras desde Gales, a 225 km, y una de 6 toneladas desde Escocia, a más de 700 km. Sin ruedas ni caballos de tiro.",
+ "comment_q": "¿Cómo creés que movieron las piedras?",
+ "tags": [
+  "stonehenge",
+  "misterios de la historia",
+  "piedras de stonehenge",
+  "solsticio",
+  "inglaterra",
+  "arqueologia",
+  "construcciones antiguas",
+  "historia",
+  "misterios",
+  "datos curiosos",
+  "curiosidades de la historia",
+  "lo que oculto la historia",
+  "historias reales",
+  "sabias que",
+  "documental",
+  "casos reales",
+  "historia oculta",
+  "misterios sin resolver",
+  "historias increibles",
+  "enigmas de la historia",
+  "cosas que no sabias"
+ ],
+ "hashtags": [
+  "#misterios",
+  "#historia",
+  "#historiareal",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#misterio",
+  "#documental",
+  "#casosreales",
+  "#loqueocultolahistoria",
+  "#shorts",
+  "#viral"
+ ],
+ "thumbnail_text": "+700 KM",
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Las piedras de Stonehenge viajaron cientos de kilómetros",
+   "description": "Hace 5.000 años trajeron piedras desde Gales, a 225 km, y una de 6 toneladas desde Escocia, a más de 700 km. Sin ruedas ni caballos de tiro.",
+   "hook": "+700 KM",
+   "comment_q": "¿Cómo creés que movieron las piedras?",
+   "segments": [
+    {
+     "text": "Una piedra de Stonehenge viajó más de setecientos kilómetros. Hace cinco mil años.",
+     "visuals": [
+      "card:+700 KM|Hace 5.000 años",
+      "wiki:Stonehenge",
+      "stonehenge sunrise"
+     ]
+    },
+    {
+     "text": "Stonehenge se empezó a construir hace unos cinco mil años, antes que las grandes pirámides de Egipto. Y está alineado con el sol de los solsticios.",
+     "visuals": [
+      "stonehenge sunrise",
+      "card:SOLSTICIO|El sol entra justo",
+      "wiki:Stonehenge solstice"
+     ]
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "visuals": [
+      "card:DALE LIKE|y suscribite",
+      "stonehenge sunrise"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Las piedras más chicas, las azules, las trajeron desde unas colinas de Gales, a unos doscientos veinticinco kilómetros. Sin ruedas y sin caballos de tiro.",
+     "visuals": [
+      "wiki:Preseli Hills",
+      "card:225 KM|Desde Gales",
+      "green hills wales"
+     ]
+    },
+    {
+     "text": "Y en dos mil veinticuatro descubrieron que la Piedra del Altar, de unas seis toneladas, vino del norte de Escocia. ¿Cómo creés que la movieron? Comentalo.",
+     "visuals": [
+      "scottish highlands",
+      "card:6 TONELADAS|Desde Escocia",
+      "wiki:Stonehenge"
+     ]
+    },
+    {
+     "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+     "visuals": [
+      "card:SUSCRIBITE|Una historia por día",
+      "wiki:Stonehenge"
+     ],
+     "cta": true
+    }
+   ],
+   "loop": "Y la gran pregunta sigue siendo:"
+  }
+ ]
+}

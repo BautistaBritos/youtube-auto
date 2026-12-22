@@ -1,0 +1,327 @@
+{
+  "id": "2026-12-23-e-zidane-volea",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "La volea de Zidane: el gol más lindo de una final de Champions",
+  "hook": "LA VOLEA",
+  "thumbnail_text": "LA VOLEA",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Es el mejor gol de la historia de la Champions?",
+  "description": "Glasgow 2002: centro de Roberto Carlos y volea de zurda de Zidane al ángulo. Real Madrid 2-1 Leverkusen y la novena Copa de Europa.",
+  "hashtags": [
+    "#zidane",
+    "#realmadrid",
+    "#champions",
+    "#volea",
+    "#robertocarlos",
+    "#golazo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "volea de zidane",
+    "zidane glasgow 2002",
+    "final champions 2002",
+    "la novena real madrid",
+    "zidane leverkusen",
+    "mejor gol de la champions",
+    "roberto carlos centro",
+    "goles historicos",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La volea de Zidane: el gol más lindo de una final de Champions",
+      "hook": "LA VOLEA",
+      "description": "Glasgow 2002: centro de Roberto Carlos y volea de zurda de Zidane al ángulo. Real Madrid 2-1 Leverkusen y la novena Copa de Europa.",
+      "comment_q": "¿Es el mejor gol de la historia de la Champions?",
+      "loop": "Por eso todos recuerdan",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "El gol más lindo de una final de Champions lo hizo Zidane... de volea.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "LA VOLEA"
+        },
+        {
+          "text": "Quince de mayo de dos mil dos, Glasgow. Final de la Champions: Real Madrid contra el Bayer Leverkusen, uno a uno.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.35,
+              "do": "think",
+              "face": "normal",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            },
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "3"
+              },
+              "x": 0.7,
+              "do": "point",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "FINAL 2002"
+        },
+        {
+          "text": "Último minuto del primer tiempo. Roberto Carlos tira un centro altísimo, casi sin ángulo.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "rcarlos",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "3"
+              },
+              "x": 0.45,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.4,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "EL CENTRO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Zidane espera que baje y le pega de volea, con la zurda, su pierna menos hábil. Al ángulo.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.7,
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡CON LA ZURDA!"
+        },
+        {
+          "text": "Fue el dos a uno, y le dio al Real Madrid su novena Copa de Europa.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "LA NOVENA"
+        },
+        {
+          "text": "¿Es el mejor gol de la historia de la Champions? Comentalo.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "pop": "¿EL MEJOR DE LA HISTORIA?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Hampden Park stadium in Glasgow at night in 2002, Champions League final, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "zidane",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "5"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "bald"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

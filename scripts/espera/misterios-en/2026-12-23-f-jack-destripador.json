@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-23-f-jack-destripador",
+ "channel": "misterios-en",
+ "title": "Jack the Ripper Signed His Letters... and Was Never Caught",
+ "description": "London, 1888: five victims, signed letters and one with half a kidney. Over a hundred suspects and a 2014 DNA claim still disputed.",
+ "comment_q": "Who do you think Jack the Ripper was?",
+ "tags": [
+  "jack the ripper",
+  "whitechapel",
+  "london 1888",
+  "famous killers",
+  "unsolved mysteries",
+  "aaron kosminski",
+  "historic crimes",
+  "history",
+  "mysteries",
+  "fun facts",
+  "history facts",
+  "what history hid",
+  "true stories",
+  "did you know",
+  "documentary",
+  "real cases",
+  "hidden history",
+  "unsolved mysteries",
+  "incredible true stories",
+  "history mysteries",
+  "things you didn't know",
+  "strange history"
+ ],
+ "hashtags": [
+  "#mystery",
+  "#history",
+  "#truestory",
+  "#facts",
+  "#funfacts",
+  "#didyouknow",
+  "#mysteries",
+  "#documentary",
+  "#truecrime",
+  "#whathistoryhid",
+  "#shorts",
+  "#viral"
+ ],
+ "thumbnail_text": "NEVER CAUGHT",
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Jack the Ripper Signed His Letters... and Was Never Caught",
+   "description": "London, 1888: five victims, signed letters and one with half a kidney. Over a hundred suspects and a 2014 DNA claim still disputed.",
+   "hook": "NEVER CAUGHT",
+   "comment_q": "Who do you think Jack the Ripper was?",
+   "segments": [
+    {
+     "text": "Jack the Ripper sent letters to the police. And still, he was never caught.",
+     "visuals": [
+      "card:NEVER CAUGHT|1888",
+      "foggy victorian london street",
+      "wiki:Jack the Ripper letter"
+     ]
+    },
+    {
+     "text": "London, 1888, the Whitechapel district. Between August and November, five women are found murdered, always at night, in the fog.",
+     "visuals": [
+      "wiki:Whitechapel 1888",
+      "card:WHITECHAPEL|1888",
+      "gas lamp foggy alley"
+     ]
+    },
+    {
+     "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+     "visuals": [
+      "card:HIT LIKE|and subscribe",
+      "foggy victorian london street"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Letters arrived signed with that name. One claimed to come from hell, and it came with half a human kidney in a box.",
+     "visuals": [
+      "wiki:From Hell letter",
+      "card:FROM HELL|Half a kidney",
+      "old letter ink"
+     ]
+    },
+    {
+     "text": "There were more than a hundred suspects. In 2014, a DNA test pointed to a Polish barber, Aaron Kosminski, but many experts reject it. Who do you think he was? Tell me.",
+     "visuals": [
+      "old police files",
+      "card:100+ SUSPECTS|And no culprit",
+      "foggy victorian london street"
+     ]
+    },
+    {
+     "text": "Hit like, subscribe and tell me in the comments which story you want next.",
+     "visuals": [
+      "card:SUBSCRIBE|A story every day",
+      "foggy victorian london street"
+     ],
+     "cta": true
+    }
+   ],
+   "loop": "And that's why, to this day,"
+  }
+ ]
+}

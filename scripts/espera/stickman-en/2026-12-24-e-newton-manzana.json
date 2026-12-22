@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-24-e-newton-manzana",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "An Apple Never Hit Newton on the Head",
+  "hook": "ON HIS HEAD?",
+  "thumbnail_text": "ON HIS HEAD?",
+  "music": "investigations",
+  "comment_q": "What other scientist myth do you know?",
+  "description": "1666: with Cambridge closed by the plague, Newton watched an apple fall and wondered why it falls straight down. The head part is a myth. The tree is still alive.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "newton apple",
+    "isaac newton",
+    "gravity",
+    "history myths",
+    "newton apple tree",
+    "history of science",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "An Apple Never Hit Newton on the Head",
+      "hook": "ON HIS HEAD?",
+      "description": "1666: with Cambridge closed by the plague, Newton watched an apple fall and wondered why it falls straight down. The head part is a myth. The tree is still alive.",
+      "comment_q": "What other scientist myth do you know?",
+      "loop": "So even if they keep repeating it,",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 5
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "An apple never fell on Newton's head.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "ON HIS HEAD?"
+        },
+        {
+          "text": "1666: the plague shut down Cambridge University and Newton went back to his family's farm.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "1666 · THE PLAGUE"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "There he saw an apple fall from a tree and wondered: why does it always fall straight down, and never sideways?",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "WHY DOES IT FALL?"
+        },
+        {
+          "text": "That's how he told it himself, as an old man, to a friend. Not a word about his head. And the best part: that tree is still alive.",
+          "ai": "17th century scholar study with books, candles and astronomy instruments",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "THE TREE IS STILL ALIVE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "17th century scholar study with books, candles and astronomy instruments",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

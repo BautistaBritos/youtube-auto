@@ -1,0 +1,400 @@
+{
+  "id": "2026-12-23-d-remontada-6-1",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "They Needed 3 Goals in 7 Minutes: Barça 6-1 PSG",
+  "hook": "3 GOALS IN 7'",
+  "thumbnail_text": "3 GOALS IN 7'",
+  "music": "funky-chunk",
+  "comment_q": "Did you watch that game?",
+  "description": "2017 Champions League: PSG won the first leg 4-0 and Barça turned it around 6-1 with three late goals (two from Neymar, Sergi Roberto at 95'). The first comeback from 4-0.",
+  "hashtags": [
+    "#barcelona",
+    "#psg",
+    "#remontada",
+    "#neymar",
+    "#messi",
+    "#championsleague",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "barcelona 6 1 psg",
+    "la remontada",
+    "greatest comeback ever",
+    "sergi roberto goal",
+    "neymar barcelona psg",
+    "champions league 2017",
+    "biggest comeback in champions league",
+    "camp nou earthquake",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "They Needed 3 Goals in 7 Minutes: Barça 6-1 PSG",
+      "hook": "3 GOALS IN 7'",
+      "description": "2017 Champions League: PSG won the first leg 4-0 and Barça turned it around 6-1 with three late goals (two from Neymar, Sergi Roberto at 95'). The first comeback from 4-0.",
+      "comment_q": "Did you watch that game?",
+      "loop": "And it all went like this:",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Barcelona needed three goals in seven minutes against PSG. And they got them.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "sergiroberto",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "20"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "3 GOALS IN 7'"
+        },
+        {
+          "text": "Champions League 2017. In the first leg in Paris, PSG won four-nil. Nobody had ever overturned that in Champions League history.",
+          "ai": "Parc des Princes stadium in Paris at night, crowd in navy blue celebrating, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "psg7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.35,
+              "do": "cheer",
+              "face": "happy"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "4-0 FIRST LEG"
+        },
+        {
+          "text": "In the second leg Barça went three-nil up. But Cavani scored for PSG: now they needed three more.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cavani",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "9"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.4,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long",
+                "beard": "#1B1B1B"
+              }
+            },
+            {
+              "id": "bar1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "3 MORE NEEDED"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "sergiroberto",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "20"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Minute eighty-eight: Neymar free kick, what a goal. Minute ninety-one: Neymar penalty, goal.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "11"
+              },
+              "x": 0.45,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.6,
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "88' · 91'"
+        },
+        {
+          "text": "Minute ninety-five: Neymar crosses and Sergi Roberto puts it in. Six-one.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "sergiroberto",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "20"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "psg1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1A2A5A",
+              "kit": {
+                "stripe": "#C8102E",
+                "pattern": "center",
+                "shorts": "#1A2A5A",
+                "numcol": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "6-1!"
+        },
+        {
+          "text": "Camp Nou celebrated so hard that a nearby seismograph picked it up. Did you watch that game? Tell me.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "sergiroberto",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "20"
+              },
+              "x": 0.3,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            },
+            {
+              "id": "neymar",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "11"
+              },
+              "x": 0.7,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left",
+              "look": {
+                "hair": "#3E2723",
+                "hairstyle": "slick",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "pop": "EARTHQUAKE!"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd going wild, blue and red flags, bright floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "sergiroberto",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "20"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#3E2723",
+                "beard": "#3E2723"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ],
+      "serie": {
+        "name": "Impossible Football Records",
+        "n": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-22-f-goku-naruto",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Goku vs Naruto: ¿quién gana de verdad?",
+  "hook": "¿QUIÉN GANA?",
+  "thumbnail_text": "¿QUIÉN GANA?",
+  "music": "hyperfun",
+  "comment_q": "¿Goku o Naruto?",
+  "description": "Goku contra Naruto en tres rondas: Rasengan vs Kamehameha, velocidad y poder máximo. Y el dato real: Toriyama fue el ídolo de Kishimoto.",
+  "hashtags": [
+    "#goku",
+    "#dragonball",
+    "#versus",
+    "#kamehameha",
+    "#rasengan",
+    "#quienganaria",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeoculto",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "goku vs naruto",
+    "quien gana goku o naruto",
+    "naruto vs goku",
+    "kamehameha vs rasengan",
+    "ultra instinto",
+    "kurama",
+    "toriyama kishimoto",
+    "dragon ball vs naruto",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Goku vs Naruto: ¿quién gana de verdad?",
+      "hook": "¿QUIÉN GANA?",
+      "description": "Goku contra Naruto en tres rondas: Rasengan vs Kamehameha, velocidad y poder máximo. Y el dato real: Toriyama fue el ídolo de Kishimoto.",
+      "comment_q": "¿Goku o Naruto?",
+      "music": "hyperfun",
+      "loop": "Así que la gran pregunta sigue siendo:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 5
+      },
+      "segments": [
+        {
+          "text": "Goku contra Naruto. El héroe original contra el que creció mirándolo. ¿Quién gana?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "naruto",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "grin",
+              "aura": "#F05A1A"
+            }
+          ],
+          "big": "¿QUIÉN GANA?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Dato real: el creador de Naruto contó muchas veces que Dragon Ball fue su gran inspiración. Toriyama era su ídolo.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "smile"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "chip": "DATO REAL",
+          "big": "SU ÍDOLO",
+          "big_at": 0.6,
+          "shot": "full"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, ataque. El Rasengan contra el Kamehameha: los dos pueden borrar montañas enteras.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.28,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F05A1A"
+            },
+            {
+              "c": "goku",
+              "x": 0.74,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#7FD3FF"
+            }
+          ],
+          "chip": "RONDA 1 · ATAQUE",
+          "round": 0,
+          "props": [
+            {
+              "i": "spiral",
+              "x": 0.5,
+              "y": 0.42,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "¡BOOM!",
+          "sfx_at": 0.6,
+          "fx": [
+            "quake"
+          ],
+          "result": "#FFFFFF",
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, velocidad. Goku se teletransporta en un instante. Naruto, con el modo Sabio, siente el peligro antes de que llegue.",
+          "bg": "forest:sunset",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "punch",
+              "face": "smirk",
+              "aura": "#F2C230"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "flat",
+              "aura": "#FFE27A",
+              "over": {
+                "hair_col": "#FFE27A",
+                "top_col": "#F6C531",
+                "bottom_col": "#1E1E22"
+              }
+            }
+          ],
+          "chip": "RONDA 2 · VELOCIDAD",
+          "round": 1,
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "¡ZAS!",
+          "sfx_at": 0.4,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "Ronda tres, techo de poder. Pero Goku ya pelea contra dioses que destruyen universos... y con el Ultra Instinto esquiva sin pensar.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#CFE3FF",
+              "over": {
+                "hair_col": "#D9DEEA"
+              }
+            }
+          ],
+          "chip": "RONDA 3 · PODER MÁXIMO",
+          "round": 2,
+          "big": "NIVEL DIOS",
+          "big_at": 0.55,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Veredicto: gana Goku. Naruto pelea con el corazón... pero contra el que lo inspiró, todavía no le alcanza.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "naruto",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "grin"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA GOKU",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "spiral",
+          "star",
+          "crown",
+          "?"
+        ],
+        "from": 3
+      }
+    }
+  ]
+}

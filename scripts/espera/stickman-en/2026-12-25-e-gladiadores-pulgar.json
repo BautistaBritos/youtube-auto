@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-25-e-gladiadores-pulgar",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Thumbs Down Didn't Mean Death: The Gladiator Myth",
+  "hook": "THUMBS DOWN?",
+  "thumbnail_text": "THUMBS DOWN?",
+  "music": "investigations",
+  "comment_q": "Would you dare to be a gladiator?",
+  "description": "No Roman text says which way the thumb went. The image came from an 1872 painting and the movies. And many gladiators didn't die: they were worth a fortune.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "gladiators",
+    "thumbs down",
+    "roman colosseum",
+    "roman myths",
+    "pollice verso",
+    "roman empire",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Thumbs Down Didn't Mean Death: The Gladiator Myth",
+      "hook": "THUMBS DOWN?",
+      "description": "No Roman text says which way the thumb went. The image came from an 1872 painting and the movies. And many gladiators didn't die: they were worth a fortune.",
+      "comment_q": "Would you dare to be a gladiator?",
+      "loop": "And yet everyone believes",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 6
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Thumbs down in the Colosseum didn't mean «kill him».",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THUMBS DOWN?"
+        },
+        {
+          "text": "The Romans wrote «turned thumb», but no text says which way. Nobody really knows what the gesture was.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "WHICH WAY?"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The image we all have comes from an 1872 French painting. Then the movies copied it.",
+          "ai": "19th century art gallery with a large painting of a Roman arena in a golden frame",
+          "scene": "museum",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "AN 1872 PAINTING"
+        },
+        {
+          "text": "Plus, many fights didn't end in death: a trained gladiator cost a fortune, and nobody wanted to lose one.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "flex",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "WORTH A FORTUNE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

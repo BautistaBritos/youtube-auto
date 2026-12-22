@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-23-h-walt-disney-congelado",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Walt Disney no está congelado: así se inventó el mito",
+  "hook": "¿CONGELADO?",
+  "thumbnail_text": "¿CONGELADO?",
+  "music": "investigations",
+  "comment_q": "¿Vos te creías lo de Disney congelado?",
+  "description": "Walt Disney murió en 1966 y fue cremado. La primera criopreservación fue un mes después. El rumor salió de una revista francesa en 1969.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "walt disney congelado",
+    "walt disney",
+    "mitos de la historia",
+    "criogenia",
+    "mito de disney",
+    "leyendas urbanas",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Walt Disney no está congelado: así se inventó el mito",
+      "hook": "¿CONGELADO?",
+      "description": "Walt Disney murió en 1966 y fue cremado. La primera criopreservación fue un mes después. El rumor salió de una revista francesa en 1969.",
+      "comment_q": "¿Vos te creías lo de Disney congelado?",
+      "loop": "Y aun así muchos siguen diciendo:",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 4
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Walt Disney no está congelado esperando volver. Es puro mito.",
+          "ai": "cold 1960s laboratory with a large metal cryogenic tank and frost, blue light",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿CONGELADO?"
+        },
+        {
+          "text": "Murió el quince de diciembre de mil novecientos sesenta y seis. Dos días después lo cremaron, y sus cenizas están en un cementerio de California.",
+          "ai": "quiet green memorial park in California with trees and marble, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "CREMADO EN 1966"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "quiet green memorial park in California with trees and marble, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y hay un detalle que lo desarma: la primera persona congelada de la historia fue en enero de mil novecientos sesenta y siete. Un mes después de su muerte.",
+          "ai": "cold 1960s laboratory with a large metal cryogenic tank and frost, blue light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "1 MES DESPUÉS"
+        },
+        {
+          "text": "El rumor lo largó una revista francesa en mil novecientos sesenta y nueve, y nunca más murió.",
+          "ai": "1960s Hollywood animation studio office with drawing desks and cartoon sketches on the walls, warm light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "UNA REVISTA FRANCESA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "1960s Hollywood animation studio office with drawing desks and cartoon sketches on the walls, warm light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

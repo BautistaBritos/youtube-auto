@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-23-f-jack-destripador",
+ "channel": "misterios-es",
+ "title": "Jack el Destripador firmó sus cartas... y nunca lo atraparon",
+ "description": "Londres, 1888: cinco víctimas, cartas firmadas y una con medio riñón. Más de cien sospechosos y un ADN de 2014 que todavía se discute.",
+ "comment_q": "¿Quién creés que era Jack el Destripador?",
+ "tags": [
+  "jack el destripador",
+  "whitechapel",
+  "londres 1888",
+  "asesinos famosos",
+  "misterios sin resolver",
+  "aaron kosminski",
+  "crimenes historicos",
+  "historia",
+  "misterios",
+  "datos curiosos",
+  "curiosidades de la historia",
+  "lo que oculto la historia",
+  "historias reales",
+  "sabias que",
+  "documental",
+  "casos reales",
+  "historia oculta",
+  "misterios sin resolver",
+  "historias increibles",
+  "enigmas de la historia",
+  "cosas que no sabias"
+ ],
+ "hashtags": [
+  "#misterios",
+  "#historia",
+  "#historiareal",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#misterio",
+  "#documental",
+  "#casosreales",
+  "#loqueocultolahistoria",
+  "#shorts",
+  "#viral"
+ ],
+ "thumbnail_text": "NUNCA LO ATRAPARON",
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Jack el Destripador firmó sus cartas... y nunca lo atraparon",
+   "description": "Londres, 1888: cinco víctimas, cartas firmadas y una con medio riñón. Más de cien sospechosos y un ADN de 2014 que todavía se discute.",
+   "hook": "NUNCA LO ATRAPARON",
+   "comment_q": "¿Quién creés que era Jack el Destripador?",
+   "segments": [
+    {
+     "text": "Jack el Destripador le mandaba cartas a la policía. Y aun así, nunca lo atraparon.",
+     "visuals": [
+      "card:NUNCA LO ATRAPARON|1888",
+      "foggy victorian london street",
+      "wiki:Jack the Ripper letter"
+     ]
+    },
+    {
+     "text": "Londres, mil ochocientos ochenta y ocho, barrio de Whitechapel. Entre agosto y noviembre aparecen cinco mujeres asesinadas, siempre de noche y en la niebla.",
+     "visuals": [
+      "wiki:Whitechapel 1888",
+      "card:WHITECHAPEL|1888",
+      "gas lamp foggy alley"
+     ]
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "visuals": [
+      "card:DALE LIKE|y suscribite",
+      "foggy victorian london street"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Llegaron cartas firmadas con ese nombre. Una decía venir desde el infierno, y traía medio riñón humano adentro de una caja.",
+     "visuals": [
+      "wiki:From Hell letter",
+      "card:DESDE EL INFIERNO|Medio riñón",
+      "old letter ink"
+     ]
+    },
+    {
+     "text": "Hubo más de cien sospechosos. En dos mil catorce, un análisis de ADN apuntó a un barbero polaco, Aaron Kosminski, pero muchos expertos no lo aceptan. ¿Quién creés que era? Comentalo.",
+     "visuals": [
+      "old police files",
+      "card:+100 SOSPECHOSOS|Y ningún culpable",
+      "foggy victorian london street"
+     ]
+    },
+    {
+     "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+     "visuals": [
+      "card:SUSCRIBITE|Una historia por día",
+      "foggy victorian london street"
+     ],
+     "cta": true
+    }
+   ],
+   "loop": "Y por eso, hasta hoy,"
+  }
+ ]
+}

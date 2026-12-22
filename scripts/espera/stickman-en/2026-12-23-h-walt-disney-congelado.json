@@ -1,0 +1,230 @@
+{
+  "id": "2026-12-23-h-walt-disney-congelado",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Walt Disney Isn't Frozen: How the Myth Started",
+  "hook": "FROZEN?",
+  "thumbnail_text": "FROZEN?",
+  "music": "investigations",
+  "comment_q": "Did you believe the frozen Disney story?",
+  "description": "Walt Disney died in 1966 and was cremated. The first cryopreservation happened a month later. The rumor came from a French magazine in 1969.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "walt disney frozen",
+    "walt disney",
+    "history myths",
+    "cryonics",
+    "disney myth",
+    "urban legends",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Walt Disney Isn't Frozen: How the Myth Started",
+      "hook": "FROZEN?",
+      "description": "Walt Disney died in 1966 and was cremated. The first cryopreservation happened a month later. The rumor came from a French magazine in 1969.",
+      "comment_q": "Did you believe the frozen Disney story?",
+      "loop": "And yet many people still say:",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 4
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Walt Disney is not frozen waiting to come back. It's a total myth.",
+          "ai": "cold 1960s laboratory with a large metal cryogenic tank and frost, blue light",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "FROZEN?"
+        },
+        {
+          "text": "He died on December fifteenth, 1966. Two days later he was cremated, and his ashes rest in a cemetery in California.",
+          "ai": "quiet green memorial park in California with trees and marble, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "CREMATED IN 1966"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "quiet green memorial park in California with trees and marble, sunny afternoon",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "And one detail destroys it: the first person ever frozen was in January 1967. A month after he died.",
+          "ai": "cold 1960s laboratory with a large metal cryogenic tank and frost, blue light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "1 MONTH LATER"
+        },
+        {
+          "text": "The rumor was started by a French magazine in 1969, and it never died.",
+          "ai": "1960s Hollywood animation studio office with drawing desks and cartoon sketches on the walls, warm light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "pop": "A FRENCH MAGAZINE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "1960s Hollywood animation studio office with drawing desks and cartoon sketches on the walls, warm light",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#4A4E57",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#4E342E",
+                "hairstyle": "slick",
+                "beard": "#4E342E",
+                "beardstyle": "stache"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

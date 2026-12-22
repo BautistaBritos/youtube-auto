@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-24-e-newton-manzana",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "A Newton nunca le cayó una manzana en la cabeza",
+  "hook": "¿EN LA CABEZA?",
+  "thumbnail_text": "¿EN LA CABEZA?",
+  "music": "investigations",
+  "comment_q": "¿Qué otro mito de científicos conocés?",
+  "description": "1666: con Cambridge cerrada por la peste, Newton vio caer una manzana y se preguntó por qué cae derecho. Lo de la cabeza es un mito. El árbol sigue vivo.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "newton manzana",
+    "isaac newton",
+    "gravedad",
+    "mitos de la historia",
+    "manzana de newton",
+    "historia de la ciencia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "A Newton nunca le cayó una manzana en la cabeza",
+      "hook": "¿EN LA CABEZA?",
+      "description": "1666: con Cambridge cerrada por la peste, Newton vio caer una manzana y se preguntó por qué cae derecho. Lo de la cabeza es un mito. El árbol sigue vivo.",
+      "comment_q": "¿Qué otro mito de científicos conocés?",
+      "loop": "Por eso, aunque lo repitan,",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 5
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "A Newton nunca le cayó una manzana en la cabeza.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿EN LA CABEZA?"
+        },
+        {
+          "text": "Mil seiscientos sesenta y seis: la peste cerró la universidad de Cambridge y Newton volvió a la granja de su familia.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "1666 · LA PESTE"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Ahí vio caer una manzana de un árbol y se preguntó: ¿por qué siempre cae derecho al piso, y nunca para el costado?",
+          "ai": "English countryside farm in 1666 with an apple tree full of red apples, stone farmhouse, sunny day",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¿POR QUÉ CAE?"
+        },
+        {
+          "text": "Así lo contó él mismo, ya viejo, a un amigo. De la cabeza, ni una palabra. Y lo mejor: ese árbol todavía está vivo.",
+          "ai": "17th century scholar study with books, candles and astronomy instruments",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "EL ÁRBOL SIGUE VIVO"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "17th century scholar study with books, candles and astronomy instruments",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#3E3A36",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

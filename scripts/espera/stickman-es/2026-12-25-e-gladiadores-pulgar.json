@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-25-e-gladiadores-pulgar",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "El pulgar abajo no era «que muera»: el mito de los gladiadores",
+  "hook": "¿PULGAR ABAJO?",
+  "thumbnail_text": "¿PULGAR ABAJO?",
+  "music": "investigations",
+  "comment_q": "¿Vos te animarías a ser gladiador?",
+  "description": "Ningún texto romano dice hacia dónde iba el pulgar. La imagen salió de un cuadro de 1872 y del cine. Y muchos gladiadores no morían: valían una fortuna.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "gladiadores",
+    "pulgar abajo",
+    "coliseo romano",
+    "mitos de roma",
+    "pollice verso",
+    "imperio romano",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El pulgar abajo no era «que muera»: el mito de los gladiadores",
+      "hook": "¿PULGAR ABAJO?",
+      "description": "Ningún texto romano dice hacia dónde iba el pulgar. La imagen salió de un cuadro de 1872 y del cine. Y muchos gladiadores no morían: valían una fortuna.",
+      "comment_q": "¿Vos te animarías a ser gladiador?",
+      "loop": "Y sin embargo todos creen que",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 6
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "El pulgar abajo en el Coliseo no significaba «que muera».",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿PULGAR ABAJO?"
+        },
+        {
+          "text": "Los romanos escribían «pulgar girado», pero ningún texto dice hacia dónde. Nadie sabe bien cuál era el gesto.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "¿HACIA DÓNDE?"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "La imagen que todos tenemos sale de un cuadro francés de mil ochocientos setenta y dos. Y después la copiaron las películas.",
+          "ai": "19th century art gallery with a large painting of a Roman arena in a golden frame",
+          "scene": "museum",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "point",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "UN CUADRO DE 1872"
+        },
+        {
+          "text": "Además, muchas peleas no terminaban en muerte: un gladiador entrenado costaba una fortuna, y nadie quería perderlo.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "flex",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "pop": "VALÍAN UNA FORTUNA"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "Roman Colosseum arena full of cheering crowd, sand floor, bright sun",
+          "scene": "arena",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#8D2A2A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#2B1B12",
+                "hairstyle": "buzz",
+                "beard": "#2B1B12"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

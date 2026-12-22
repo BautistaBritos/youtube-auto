@@ -74,6 +74,9 @@ def _char_pos(ch, n, i):
     return [0.5] if n == 1 else [0.3, 0.72] if n == 2 else [0.2, 0.5, 0.8]
 
 
+IMPACT_LEN = 0.09  # ~3 cuadros a 30 fps
+
+
 def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_title=None):
     workdir.mkdir(parents=True, exist_ok=True)
     _set_size(size)
@@ -241,10 +244,17 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             z *= 1 + 0.045 * (ts / max(0.5, s1 - s0))  # empuje lento
             punch = 0.07 * (1 - ease_out(clamp(ts / 0.22))) if (si or i) else 0
             z *= 1 + punch
+            # golpe con onomatopeya: zoom seco + temblor justo en el impacto (y «impact frame» más abajo)
+            hit = tl - D * seg.get("sfx_at", 0.3) if seg.get("sfx_text") else -1
+            if 0 <= hit < 0.35:
+                z *= 1 + 0.12 * (1 - ease_out(clamp(hit / 0.35)))
             shake = (0, 0)
             if ("shake" in fx or "quake" in fx or "impact" in fx) and tl < 0.5:
                 k = (1 - tl / 0.5) * 18
                 shake = (math.sin(t * 90) * k, math.cos(t * 77) * k)
+            if 0 <= hit < 0.3:
+                k = (1 - hit / 0.3) * 22
+                shake = (shake[0] + math.sin(t * 95) * k, shake[1] + math.cos(t * 81) * k)
             # mundo
             ctx.identity_matrix()
             art.background(ctx, W, H, GY, seg.get("bg", "rays:orange"), t)
@@ -335,6 +345,28 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                     k = max(k, 0.001)
                     y = (470 if icons else 330) * max(SY, 0.72) + math.sin(t * 2.6) * 6
                     _sprite(ctx, spr, W / 2, y, k, -0.02 + math.sin(t * 1.8) * 0.01)
+            if 0 <= hit < IMPACT_LEN:  # «impact frame» de anime: colores invertidos + líneas de impacto, 2-3 cuadros
+                ctx.identity_matrix()
+                ctx.set_operator(cairo.OPERATOR_DIFFERENCE)
+                ctx.set_source_rgb(1, 1, 1)
+                ctx.paint()
+                ctx.set_operator(cairo.OPERATOR_HSL_SATURATION)  # negativo en blanco y negro
+                ctx.set_source_rgb(0.5, 0.5, 0.5)
+                ctx.paint()
+                ctx.set_operator(cairo.OPERATOR_OVERLAY)  # más contraste
+                ctx.paint_with_alpha(1.0)
+                ctx.set_operator(cairo.OPERATOR_OVER)
+                hx, hy = W * seg.get("sfx_x", 0.42), H * seg.get("sfx_y", 0.36)
+                rnd = random.Random(int(t * FPS))
+                for _ in range(34):
+                    a = rnd.uniform(0, 2 * math.pi)
+                    r0, w0 = rnd.uniform(0.18, 0.32) * H, rnd.uniform(0.012, 0.03)
+                    ctx.move_to(hx + math.cos(a) * r0, hy + math.sin(a) * r0)
+                    ctx.line_to(hx + math.cos(a - w0) * H * 1.2, hy + math.sin(a - w0) * H * 1.2)
+                    ctx.line_to(hx + math.cos(a + w0) * H * 1.2, hy + math.sin(a + w0) * H * 1.2)
+                    ctx.close_path()
+                ctx.set_source_rgba(0, 0, 0, 0.85)
+                ctx.fill()
             if seg.get("sfx_text"):
                 tb = tl - D * seg.get("sfx_at", 0.3)
                 if 0 <= tb < 1.3:

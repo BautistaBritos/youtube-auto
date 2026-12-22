@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-23-a-zoro-sasuke",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Zoro vs Sasuke: Which Swordsman Wins?",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Zoro or Sasuke?",
+  "description": "Zoro and his three swords against Sasuke and his Sharingan: swords, eyes and willpower. Who wins the swordsman duel?",
+  "hashtags": [
+    "#sasuke",
+    "#versus",
+    "#sharingan",
+    "#santoryu",
+    "#whowouldwin",
+    "#onepiece",
+    "#zoro",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeuncovered",
+    "#animefacts",
+    "#animetheory",
+    "#shorts"
+  ],
+  "tags": [
+    "zoro vs sasuke",
+    "who would win zoro or sasuke",
+    "sasuke vs zoro",
+    "santoryu",
+    "sharingan",
+    "conquerors haki",
+    "anime swordsmen",
+    "one piece vs naruto",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Zoro vs Sasuke: Which Swordsman Wins?",
+      "hook": "WHO WINS?",
+      "description": "Zoro and his three swords against Sasuke and his Sharingan: swords, eyes and willpower. Who wins the swordsman duel?",
+      "comment_q": "Zoro or Sasuke?",
+      "music": "hyperfun",
+      "loop": "And the question that splits everyone is:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 6
+      },
+      "segments": [
+        {
+          "text": "Zoro against Sasuke. The two coldest swordsmen in anime. Who wins?",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#3FA45B"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "WHO WINS?",
+          "fx": [
+            "flash",
+            "slash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Round one, swords. Zoro fights with three swords at once, one in his mouth. In Wano he cut down an Emperor of the Sea.",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#3FA45B"
+            }
+          ],
+          "chip": "ROUND 1 · SWORDS",
+          "round": 0,
+          "props": [
+            {
+              "i": "sword",
+              "x": 0.74,
+              "y": 0.38,
+              "s": 1.6,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "slash"
+          ],
+          "sfx_text": "SLASH!",
+          "sfx_at": 0.55,
+          "result": "#3FA45B",
+          "shot": "medium"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "cross",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round two, eyes. But Sasuke has the Sharingan: he copies and predicts every move before it happens.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "ROUND 2 · EYES",
+          "round": 1,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Round three, willpower. Zoro has Conqueror's Haki: the same will as future Pirate Kings. And he never gives up.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "ROUND 3 · WILLPOWER",
+          "round": 2,
+          "fx": [
+            "quake"
+          ],
+          "big": "CONQUEROR'S HAKI",
+          "big_at": 0.5,
+          "big_size": 96,
+          "result": "#3FA45B"
+        },
+        {
+          "text": "Verdict: barely, Sasuke wins. His black flames and giant chakra warrior are too much... though Zoro would make him sweat.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            },
+            {
+              "c": "zoro",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "SASUKE WINS",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:green",
+          "chars": [
+            {
+              "c": "zoro",
+              "pose": "hips",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "sword",
+          "eye_red",
+          "haki",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

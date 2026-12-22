@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-24-a-vegeta-sasuke",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Vegeta vs Sasuke: Which Eternal Rival Wins?",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Vegeta or Sasuke?",
+  "description": "Anime's two eternal rivals face to face: pride, technique and raw power. Vegeta against Sasuke.",
+  "hashtags": [
+    "#vegeta",
+    "#sasuke",
+    "#versus",
+    "#rivals",
+    "#whowouldwin",
+    "#dragonball",
+    "#goku",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeuncovered",
+    "#animefacts",
+    "#animetheory",
+    "#shorts"
+  ],
+  "tags": [
+    "vegeta vs sasuke",
+    "who would win vegeta or sasuke",
+    "sasuke vs vegeta",
+    "eternal rivals",
+    "super saiyan blue",
+    "chidori",
+    "dragon ball vs naruto",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Vegeta vs Sasuke: Which Eternal Rival Wins?",
+      "hook": "WHO WINS?",
+      "description": "Anime's two eternal rivals face to face: pride, technique and raw power. Vegeta against Sasuke.",
+      "comment_q": "Vegeta or Sasuke?",
+      "music": "hyperfun",
+      "loop": "So the question remains:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 7
+      },
+      "segments": [
+        {
+          "text": "Vegeta against Sasuke. Anime's two eternal rivals. Who wins?",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "vegeta",
+              "x": 0.28,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "WHO WINS?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "They have everything in common: pride, envy of the hero... and both started out as villains.",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "vegeta",
+              "x": 0.3,
+              "pose": "point",
+              "face": "angry"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "flat"
+            }
+          ],
+          "chip": "ETERNAL RIVALS",
+          "fx": [
+            "dark"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "cross",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round one, pride. Vegeta is the prince of all Saiyans and trains nonstop just to surpass Goku.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#3FA9F5",
+              "over": {
+                "hair_col": "#3FA9F5"
+              }
+            }
+          ],
+          "chip": "ROUND 1 · PRIDE",
+          "round": 0,
+          "big": "SAIYAN PRINCE",
+          "big_at": 0.5,
+          "big_size": 96,
+          "result": "#2E4FB0",
+          "shot": "medium"
+        },
+        {
+          "text": "Round two, technique. Sasuke combines lightning, black flames that never go out and eyes that control space.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "ROUND 2 · TECHNIQUE",
+          "round": 1,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.4,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "CHIDORI!",
+          "sfx_at": 0.55,
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Round three, raw power. But Super Saiyan Blue Vegeta destroys planets... while Sasuke fights at the scale of mountains and moons.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#3FA9F5",
+              "over": {
+                "hair_col": "#3FA9F5"
+              }
+            }
+          ],
+          "chip": "ROUND 3 · POWER",
+          "round": 2,
+          "fx": [
+            "quake",
+            "impact"
+          ],
+          "sfx_text": "BOOM!",
+          "sfx_at": 0.6,
+          "result": "#2E4FB0"
+        },
+        {
+          "text": "Verdict: Vegeta wins. Sasuke has more tricks, but in raw power the prince is on another level.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "vegeta",
+              "x": 0.3,
+              "pose": "laugh",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "sasuke",
+              "x": 0.73,
+              "pose": "cross",
+              "face": "angry"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "VEGETA WINS",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#2E4FB0",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "hips",
+              "face": "smirk"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "crown",
+          "eye_red",
+          "fist",
+          "?"
+        ],
+        "from": 3
+      }
+    }
+  ]
+}
