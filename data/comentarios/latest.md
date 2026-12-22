@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-22 · 👍0 · «¿Vos creés que hoy se podría robar?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Robaron la Mona Lisa y tardaron un día en darse cuenta #shor](https://youtu.be/ybVEP8ShoNg)
+- **futbol-es** 2026-12-22 · 👍0 · «¿Fue mal negocio para el Barça o para el PSG?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Neymar costó 222 millones y nadie pagó más desde entonces #s](https://youtu.be/ElOxFaP46ag)
+- **anime-es** 2026-12-22 · 👍0 · «¿Te hizo llorar el encuentro de Naruto y Minato?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Por qué Minato encerró al Nueve Colas en Naruto? #shorts](https://youtu.be/EWX13PRUlEQ)
+- **anime-es** 2026-12-22 · 👍0 · «¿Goku malo le ganaba a Vegeta?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Qué pasaría si Goku no se golpeaba la cabeza de bebé? #shor](https://youtu.be/UlrByxoGDmY)
 - **stickman-es** 2026-12-22 · 👍0 · «¿Qué otro mito sobre genios creías?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Einstein nunca reprobó matemáticas: de dónde salió el mito #](https://youtu.be/hL4VjNMNsI8)
 - **stickman-es** 2026-12-22 · 👍0 · «¿Vos volverías a subirte a un avión?
