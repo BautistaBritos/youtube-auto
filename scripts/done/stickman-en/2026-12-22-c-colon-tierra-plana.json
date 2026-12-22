@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-22-c-colon-tierra-plana",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Columbus Didn't Prove the Earth Was Round",
+  "hook": "FLAT EARTH?",
+  "thumbnail_text": "FLAT EARTH?",
+  "music": "investigations",
+  "comment_q": "Were you taught this myth at school?",
+  "description": "The Greeks knew the Earth was round and Eratosthenes measured it around 240 BC. Columbus thought it was smaller. The myth is from 1828.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "columbus round earth",
+    "christopher columbus",
+    "flat earth myth",
+    "eratosthenes",
+    "1492",
+    "history myths",
+    "discovery of america",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Columbus Didn't Prove the Earth Was Round",
+      "hook": "FLAT EARTH?",
+      "description": "The Greeks knew the Earth was round and Eratosthenes measured it around 240 BC. Columbus thought it was smaller. The myth is from 1828.",
+      "comment_q": "Were you taught this myth at school?",
+      "loop": "So even if they keep saying it,",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 2
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Columbus didn't prove the Earth was round. People had known that for almost two thousand years.",
+          "ai": "Spanish port in 1492 with three wooden caravel ships, sunny morning, sea",
+          "scene": "coast",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F2A",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#E0E0E0",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "FLAT EARTH?"
+        },
+        {
+          "text": "The ancient Greeks knew it. And a scholar named Eratosthenes even calculated its size using shadows, around 240 BC.",
+          "ai": "ancient Greek library with scrolls and a globe, columns, bright daylight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "point",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#9E9E9E",
+                "beard": "#9E9E9E"
+              }
+            }
+          ],
+          "pop": "240 BC"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "ancient Greek library with scrolls and a globe, columns, bright daylight",
+          "scene": "roman",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F2A",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#E0E0E0",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "The real argument with Columbus was different: he thought the Earth was much smaller. And he was wrong.",
+          "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F2A",
+              "x": 0.45,
+              "do": "think",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#E0E0E0",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "IT WAS SMALLER"
+        },
+        {
+          "text": "If America hadn't been in the way, he'd have run out of food mid-ocean. The flat Earth story was invented by a writer in 1828.",
+          "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F2A",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "sad",
+              "band": "none",
+              "look": {
+                "hair": "#E0E0E0",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "AN 1828 MYTH"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "wooden caravel ship sailing on the open Atlantic ocean in 1492, blue sky",
+          "scene": "deck",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7B1F2A",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#E0E0E0",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "YeUOEviPWt0"
+    ],
+    "rendered_at": "2026-12-22T16:45:52Z"
+  }
+}

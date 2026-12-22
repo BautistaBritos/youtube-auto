@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-22-d-neron-lira",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Nero Didn't Play While Rome Burned",
+  "hook": "PLAYING WHILE IT BURNED?",
+  "thumbnail_text": "PLAYING WHILE IT BURNED?",
+  "music": "investigations",
+  "comment_q": "Which Roman emperor was the worst?",
+  "description": "The fire of Rome in 64 AD started while Nero was in Antium. Tacitus says he opened his gardens to refugees. And violins didn't exist.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "nero fiddled while rome burned",
+    "nero lyre",
+    "great fire of rome",
+    "emperor nero",
+    "roman empire",
+    "tacitus",
+    "roman myths",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Nero Didn't Play While Rome Burned",
+      "hook": "PLAYING WHILE IT BURNED?",
+      "description": "The fire of Rome in 64 AD started while Nero was in Antium. Tacitus says he opened his gardens to refugees. And violins didn't exist.",
+      "comment_q": "Which Roman emperor was the worst?",
+      "loop": "And yet everyone believes",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 3
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Nero didn't play the lyre while Rome burned.",
+          "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+          "scene": "night",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "PLAYING WHILE IT BURNED?"
+        },
+        {
+          "text": "The great fire started in July of the year 64. And Nero wasn't even in Rome: he was at his villa in Antium, by the sea.",
+          "ai": "Roman seaside villa at Antium with columns, calm sea, sunset",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "pop": "HE WASN'T THERE"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Roman seaside villa at Antium with columns, calm sea, sunset",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "According to the historian Tacitus, he rushed back and opened his own gardens to shelter people who had lost their homes.",
+          "ai": "Roman imperial gardens at night full of refugees with tents and torches, city glowing in the distance",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "wave",
+              "face": "sad",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "HE OPENED HIS GARDENS"
+        },
+        {
+          "text": "And in English they say he fiddled... but the violin wasn't invented until fourteen hundred years later.",
+          "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "pop": "NO VIOLINS YET"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "ancient Rome burning at night in the year 64, flames over the city and temples, smoke, orange sky",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "toga",
+              "cloth": "#F2EBDD",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#B5651D",
+                "beard": "#B5651D"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "8lq06rrrrN4"
+    ],
+    "rendered_at": "2026-12-22T16:48:05Z"
+  }
+}
