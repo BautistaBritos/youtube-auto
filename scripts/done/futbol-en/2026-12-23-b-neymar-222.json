@@ -393,5 +393,14 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "KQrKV3Bxgao"
+    ],
+    "rendered_at": "2026-12-22T03:22:24Z",
+    "publish_at": {
+      "KQrKV3Bxgao": "2026-12-22T14:05:00Z"
+    }
+  }
 }
