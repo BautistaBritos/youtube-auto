@@ -159,6 +159,21 @@ CHARS = {
                   bottom="pants", bottom_col="#F0A62A", feet="boots", feet_col="#3A2A20", mouth="grin", build=(1.08, 1.05)),
     "goku": dict(skin="#F3C9A0", hair="spiky_up", hair_col="#16161A", top="gi", top_col="#F07A1A", under="#2A4FA8", sash="#2A4FA8",
                  bottom="pants", bottom_col="#F07A1A", feet="boots", feet_col="#2A4FA8", wrist="#2A4FA8", mouth="smile", chest="abs", build=(1.0, 1.0)),
+    "vegeta": dict(skin="#F1C9A2", hair="spiky_up", hair_col="#16161A", top="gi", top_col="#2E4FB0", under="#F4F4F4", sash="#F4F4F4",
+                   bottom="pants", bottom_col="#2E4FB0", feet="boots", feet_col="#F4F4F4", wrist="#F4F4F4", mouth="smirk", chest="abs",
+                   brows="heavy", build=(0.92, 0.92)),
+    "raditz": dict(skin="#EDC39A", hair="spiky_up", hair_col="#1C1A22", top="gi", top_col="#5A4636", under="#2B2B2E", sash="#2B2B2E",
+                   bottom="pants", bottom_col="#2B2B2E", feet="boots", feet_col="#5A4636", wrist="#C62828", mouth="smirk", chest="abs",
+                   brows="heavy", mane=True, build=(1.12, 1.08)),
+    "naruto": dict(skin="#F3C9A0", hair="spiky_mid", hair_col="#F6C531", hat="headband", whiskers=True, top="gi", top_col="#F07A1A",
+                   under="#1E1E22", sash="#1E1E22", bottom="pants", bottom_col="#F07A1A", feet="sandals", mouth="grin", chest="abs",
+                   build=(0.95, 0.95)),
+    "minato": dict(skin="#F1C49A", hair="spiky_up", hair_col="#F7DE6A", bangs=True, hat="headband", top="gi", top_col="#3E6B3A", under="#1E2A4A",
+                   sash="#1E2A4A", cape="#F4F4F4", cape_in="#E8452E", collar=True, bottom="pants", bottom_col="#1E2A4A", feet="sandals",
+                   mouth="smile", chest="abs", build=(1.05, 1.05)),
+    "sasuke": dict(skin="#F1D2B4", hair="short_spiky", hair_col="#1C1F2E", hat="headband", top="robe_open", top_col="#F2F2F2",
+                   chest="abs", sash="#6A3FA0", bottom="pants", bottom_col="#3A3F55", feet="sandals", mouth="flat",
+                   build=(0.98, 1.0)),
     "host": dict(skin="#F3C9A0", hair="short_spiky", hair_col="#2A2440", top="hoodie", top_col="#FF3D6E", bottom="pants", bottom_col="#2B2E3A",
                  feet="shoes", feet_col="#F2F2F2", mouth="smile", build=(0.95, 0.95)),
     "marine": dict(skin="#EBC39B", hair="short", hair_col="#3A2A20", top="suit", top_col="#F4F4F4", bottom="pants", bottom_col="#2E3B57",
@@ -194,6 +209,19 @@ class Muneco:
         # capa (atrás de todo)
         if d.get("cape"):
             self._cape(c, top_y, hip_y)
+        if d.get("mane"):  # melena larga en puntas hasta la cintura, detrás del cuerpo
+            w, h = self.head_w, self.head_h
+            y0 = top_y - 4 - h - 26 + h * 0.4
+            pts = [(-w * 0.5, y0)]
+            n, step = 8, (hip_y - y0) / 8
+            for i in range(n + 1):
+                pts.append((-max(w * 0.62, self.sh_w * 0.5 * min(1, i / 2) + 26) - 16 * (i % 2), y0 + i * step))
+            pts += [(-w * 0.3, hip_y + 30), (0, hip_y + 10), (w * 0.3, hip_y + 30)]
+            for i in range(n, -1, -1):
+                pts.append((max(w * 0.62, self.sh_w * 0.5 * min(1, i / 2) + 26) + 16 * (i % 2), y0 + i * step))
+            pts.append((w * 0.5, y0))
+            poly(c, pts)
+            paint(c, d.get("hair_col"), lw=4.5, grad=0.15)
         # piernas
         for side, a in ((-1, pose.get("l1", 4)), (1, pose.get("l2", 4))):
             self._leg(c, side, a, hip_y)
@@ -503,6 +531,11 @@ class Muneco:
                     c.arc(s * w * 0.22 + (k - 1) * 9 + lx, ey + 30 + (k % 2) * 6, 2.6, 0, 2 * math.pi)
                     c.set_source_rgba(0.55, 0.3, 0.2, 0.8)
                     c.fill()
+        if d.get("whiskers"):  # tres marcas finas en cada mejilla
+            for sgn in (-1, 1):
+                for k in range(3):
+                    x0 = sgn * w * 0.2 + lx
+                    line(c, [(x0, ey + 26 + k * 11), (x0 + sgn * w * 0.2, ey + 22 + k * 13)], 3.2, shade(self.skin, -0.55))
         if d.get("scar") == "eye":  # cicatriz con puntos bajo el ojo
             sx = -w * 0.2 + lx
             line(c, [(sx - 14, ey + 30), (sx + 14, ey + 30)], 3.5)
@@ -634,8 +667,13 @@ class Muneco:
             smooth(c, [(-w * 0.45, top + h * 0.3), (-w * 0.2, top - 6), (w * 0.2, top - 6), (w * 0.45, top + h * 0.3), (0, top + h * 0.16)], k=0.15)
             paint(c, cc, grad=0.2)
             return
-        if st in ("short_spiky", "spiky_up", "short"):
-            tall = {"short_spiky": 0.42, "spiky_up": 1.25, "short": 0.18}[st]
+        if d.get("bangs"):  # dos mechones largos que enmarcan la cara (hasta la mandíbula)
+            for sg in (-1, 1):
+                smooth(c, [(sg * w * 0.3, top + h * 0.1), (sg * w * 0.56, top + h * 0.3), (sg * w * 0.6, top + h * 0.72),
+                           (sg * w * 0.5, top + h * 0.86), (sg * w * 0.46, top + h * 0.5), (sg * w * 0.32, top + h * 0.3)], k=0.15)
+                paint(c, cc, lw=4, grad=0.2)
+        if st in ("short_spiky", "spiky_up", "short", "spiky_mid"):
+            tall = {"short_spiky": 0.42, "spiky_up": 1.25, "short": 0.18, "spiky_mid": 0.72}[st]
             n = 7 if st != "spiky_up" else 6
             pts = [(-w / 2 - 4, top + h * 0.42)]
             for i in range(n * 2 + 1):
@@ -653,6 +691,20 @@ class Muneco:
 
     def _hat(self, c, top, w, h):
         d = self.d
+        if d["hat"] == "headband":
+            by = top + h * 0.13
+            for sgn in (-1, 1):  # puntas de la tela atrás
+                smooth(c, [(sgn * w * 0.5, by + 4), (sgn * w * 0.78, by + 30), (sgn * w * 0.7, by + 50), (sgn * w * 0.48, by + 30)], k=0.2)
+                paint(c, d.get("band_col", "#22305A"), lw=4, grad=0.15)
+            rr(c, -w * 0.53, by, w * 1.06, 40, 10)
+            paint(c, d.get("band_col", "#22305A"), lw=4.5, grad=0.15)
+            rr(c, -w * 0.25, by - 4, w * 0.5, 48, 8)
+            paint(c, "#C9CED6", lw=4.5, grad=0.35)
+            for k in (-1, 1):
+                c.arc(k * w * 0.19, by + 20, 3.5, 0, 2 * math.pi)
+                c.set_source_rgba(0.35, 0.37, 0.42, 1)
+                c.fill()
+            return
         if d["hat"] == "straw":
             by = top + h * 0.12
             # copa

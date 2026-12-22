@@ -141,6 +141,37 @@ def city(c, W, H, gy, t=0.0, kind="dark"):
             c.fill()
 
 
+def forest(c, W, H, gy, t=0.0, mood="day"):
+    """Bosque en capas: cielo, árboles lejanos y cercanos que se mecen, pasto con luz."""
+    top, bot = {"day": ("#8FD3F0", "#D8F1E0"), "night": ("#1B2448", "#3A4A6E"), "sunset": ("#F7A35C", "#FBE0A8")}.get(mood, ("#8FD3F0", "#D8F1E0"))
+    g = cairo.LinearGradient(0, 0, 0, gy)
+    g.add_color_stop_rgb(0, *col(top))
+    g.add_color_stop_rgb(1, *col(bot))
+    c.rectangle(0, 0, W, H)
+    c.set_source(g)
+    c.fill()
+    dk = 0.55 if mood == "night" else 0.0
+    for layer, (n, base, hgt, tone) in enumerate(((7, gy - 120, 560, "#4F9A5A"), (5, gy - 40, 820, "#2F7A3E"))):
+        for k in range(n):
+            x = (k + 0.5) * W / n + ((k * 97 + layer * 53) % 120) - 60
+            sway = math.sin(t * 1.1 + k * 1.7 + layer) * (6 + layer * 6)
+            tw = W / n * 0.16
+            c.rectangle(x - tw / 2, base - hgt * 0.45, tw, hgt * 0.45 + 60)
+            paint(c, shade(col("#7A5232"), -0.2 * layer - dk), lw=3)
+            for j, (dx, dy, r) in enumerate(((0, -0.62, 0.34), (-0.22, -0.48, 0.26), (0.22, -0.5, 0.27), (0, -0.82, 0.24))):
+                c.arc(x + dx * hgt * 0.5 + sway * (1 + j * 0.3), base + dy * hgt, r * hgt * 0.5, 0, 2 * math.pi)
+                paint(c, shade(col(tone), 0.08 * (j % 2) - dk + (0.22 if layer == 0 else 0)), lw=3.5 - layer * 0 if layer else 2.5, grad=0.18)
+    ground(c, W, H, gy, "#5E9E48" if mood != "night" else "#2E4A30")
+    for k in range(14):  # rayos de luz entre las hojas
+        if mood == "night":
+            break
+        a = 0.06 + 0.04 * math.sin(t * 0.8 + k)
+        x = (k * 173) % W
+        poly(c, [(x, 0), (x + 60, 0), (x + 260, gy), (x + 180, gy)])
+        c.set_source_rgba(1, 1, 0.85, a)
+        c.fill()
+
+
 def background(c, W, H, gy, spec, t):
     """spec: "rays:orange", "dark:green", "sea:sunset", "deck:night", "battle:red", "city:purple"."""
     kind, _, arg = (spec or "rays:orange").partition(":")
@@ -157,6 +188,8 @@ def background(c, W, H, gy, spec, t):
         battlefield(c, W, H, gy, t, arg or "red")
     elif kind == "city":
         city(c, W, H, gy, t, arg or "dark")
+    elif kind == "forest":
+        forest(c, W, H, gy, t, arg or "day")
     else:
         rays(c, W, H, "orange", t)
 
@@ -284,6 +317,45 @@ def _star(c, t):
     paint(c, "#FFD400", grad=0.15)
 
 
+def _spiral(c, t):  # esfera de energía azul que gira
+    for r, a in ((56, 0.25), (44, 0.55), (32, 0.9)):
+        c.arc(0, 0, r, 0, 2 * math.pi)
+        c.set_source_rgba(0.45, 0.75, 1, a)
+        c.fill()
+    for k in range(4):
+        a0 = t * 9 + k * math.pi / 2
+        pts = [(math.cos(a0 + i * 0.35) * (8 + i * 6), math.sin(a0 + i * 0.35) * (8 + i * 6)) for i in range(8)]
+        line(c, pts, 4, "#FFFFFF", 0.85)
+    c.arc(0, 0, 56, 0, 2 * math.pi)
+    c.set_source_rgba(0.1, 0.2, 0.4, 1)
+    c.set_line_width(3)
+    c.stroke()
+
+
+def _kunai(c, t):
+    c.rotate(math.radians(-35))
+    poly(c, [(0, -62), (16, -16), (0, -8), (-16, -16)])
+    paint(c, "#C9CED6", grad=0.35)
+    rr(c, -6, -10, 12, 46, 3)
+    paint(c, "#2A2A30", lw=3)
+    c.arc(0, 46, 11, 0, 2 * math.pi)
+    paint(c, "#2A2A30", lw=3)
+
+
+def _eye_red(c, t):
+    smooth(c, [(-62, 0), (0, -30), (62, 0), (0, 30)], k=0.22)
+    paint(c, "#FFFFFF", lw=4)
+    c.arc(0, 0, 26, 0, 2 * math.pi)
+    paint(c, "#D3222A", lw=3)
+    c.arc(0, 0, 8, 0, 2 * math.pi)
+    c.set_source_rgb(0.05, 0.05, 0.05)
+    c.fill()
+    for k in range(3):
+        a = t * 2 + k * 2 * math.pi / 3
+        c.arc(math.cos(a) * 16, math.sin(a) * 16, 4.5, 0, 2 * math.pi)
+        c.fill()
+
+
 def _shield(c, t):
     smooth(c, [(-38, -40), (38, -40), (36, 6), (0, 46), (-36, 6)], k=0.12)
     paint(c, "#7FA8D8", grad=0.15)
@@ -302,7 +374,7 @@ def _coins(c, t):
 ICONS = {"fruit": _fruit, "quake": _quake, "dark": _dark, "haki": _haki, "fist": _fist, "crown": _crown, "skull": _skull,
          "flame": _flame, "sword": _sword, "question": _question, "hourglass": _hourglass, "star": _star, "shield": _shield,
          "coins": _coins, "fruit_dark": lambda c, t: _fruit(c, t, "#3A2A5A"), "fruit_quake": lambda c, t: _fruit(c, t, "#E8E2C8"),
-         "fruit_fire": lambda c, t: _fruit(c, t, "#F07A1A")}
+         "fruit_fire": lambda c, t: _fruit(c, t, "#F07A1A"), "spiral": _spiral, "kunai": _kunai, "eye_red": _eye_red}
 
 
 # ---------------------------------------------------------------- efectos

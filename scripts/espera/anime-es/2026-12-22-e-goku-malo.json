@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-22-e-goku-malo",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "¿Qué pasaría si Goku no se golpeaba la cabeza de bebé?",
+  "hook": "¿GOKU MALO?",
+  "thumbnail_text": "¿GOKU MALO?",
+  "music": "hyperfun",
+  "comment_q": "¿Goku malo le ganaba a Vegeta?",
+  "description": "Goku fue enviado a la Tierra para conquistarla. Un golpe en la cabeza lo cambió todo. ¿Qué pasaba con Raditz, Vegeta y Freezer si eso no ocurría?",
+  "hashtags": [
+    "#vegeta",
+    "#raditz",
+    "#saiyajin",
+    "#quepasariasi",
+    "#teoria",
+    "#dragonballz",
+    "#dragonball",
+    "#goku",
+    "#anime",
+    "#animeoculto",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "que pasaria si goku",
+    "goku malo",
+    "goku se golpeo la cabeza",
+    "kakaroto",
+    "raditz",
+    "vegeta",
+    "saiyajin",
+    "freezer",
+    "dragon ball z",
+    "teoria dragon ball",
+    "goku de bebe",
+    "abuelo gohan",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Qué pasaría si Goku no se golpeaba la cabeza de bebé?",
+      "hook": "¿GOKU MALO?",
+      "description": "Goku fue enviado a la Tierra para conquistarla. Un golpe en la cabeza lo cambió todo. ¿Qué pasaba con Raditz, Vegeta y Freezer si eso no ocurría?",
+      "comment_q": "¿Goku malo le ganaba a Vegeta?",
+      "music": "hyperfun",
+      "loop": "Y todo depende de una sola pregunta:",
+      "serie": {
+        "name": "¿Qué pasaría si...? Anime",
+        "n": 2
+      },
+      "segments": [
+        {
+          "text": "¿Qué pasaría si Goku nunca se hubiera golpeado la cabeza de bebé?",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#C62828"
+            }
+          ],
+          "big": "¿GOKU MALO?",
+          "fx": [
+            "flash",
+            "dark"
+          ],
+          "shot": "medium"
+        },
+        {
+          "text": "Goku no llegó a la Tierra por casualidad: los saiyajin lo mandaron de bebé para conquistarla.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "raditz",
+              "x": 0.3,
+              "pose": "point",
+              "face": "smirk"
+            },
+            {
+              "c": "goku",
+              "x": 0.72,
+              "pose": "idle",
+              "face": "flat",
+              "s": 0.6
+            }
+          ],
+          "chip": "CANON",
+          "big": "MISIÓN: CONQUISTAR",
+          "big_at": 0.55,
+          "big_size": 96,
+          "shot": "full"
+        },
+        {
+          "text": "De chiquito era violento. Hasta que se cayó a un barranco, se golpeó la cabeza... y se volvió el Goku bueno que conocemos.",
+          "bg": "forest:day",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "scared",
+              "face": "o",
+              "s": 0.7
+            }
+          ],
+          "sfx_text": "¡PUM!",
+          "sfx_at": 0.5,
+          "fx": [
+            "impact"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Si te gustan estas teorías, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Teoría uno: cuando llegaba Raditz, su hermano, Goku se iba con él en vez de pelearle.",
+          "bg": "forest:sunset",
+          "chars": [
+            {
+              "c": "raditz",
+              "x": 0.3,
+              "pose": "laugh",
+              "face": "smirk"
+            },
+            {
+              "c": "goku",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#C62828"
+            }
+          ],
+          "chip": "TEORÍA 1",
+          "shot": "full"
+        },
+        {
+          "text": "Teoría dos: sin Goku no hay guerreros Z, y nadie frenaba a Vegeta cuando vino por las esferas.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "TEORÍA 2",
+          "fx": [
+            "quake"
+          ],
+          "big": "NADIE LO FRENA",
+          "big_at": 0.55,
+          "shot": "medium"
+        },
+        {
+          "text": "Teoría tres, la más oscura: la Tierra terminaba siendo un planeta más del imperio de Freezer.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "angry",
+              "aura": "#C62828"
+            },
+            {
+              "c": "vegeta",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "smirk"
+            }
+          ],
+          "chip": "TEORÍA 3",
+          "fx": [
+            "dark"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "O sea que un simple golpe en la cabeza salvó a todo el planeta.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#F2C230"
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "big": "UN GOLPE",
+          "big_at": 0.4
+        },
+        {
+          "text": "¿Goku malo le ganaba a Vegeta? Dale like, suscribite y comentá qué «qué pasaría si» querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}

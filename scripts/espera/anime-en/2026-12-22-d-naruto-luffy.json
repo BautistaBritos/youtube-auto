@@ -1,0 +1,278 @@
+{
+  "id": "2026-12-22-d-naruto-luffy",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Naruto vs Luffy: Who Actually Wins?",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Naruto or Luffy?",
+  "description": "Naruto against Luffy in three rounds: shadow clones, Kurama's power and Gear 5 rubber. Plus the real story of their Shōnen Jump rivalry.",
+  "hashtags": [
+    "#luffy",
+    "#onepiece",
+    "#versus",
+    "#kurama",
+    "#gear5",
+    "#whowouldwin",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeuncovered",
+    "#animefacts",
+    "#animetheory",
+    "#shorts"
+  ],
+  "tags": [
+    "naruto vs luffy",
+    "who would win naruto or luffy",
+    "naruto against luffy",
+    "kurama",
+    "shadow clones",
+    "gear 5 luffy",
+    "one piece vs naruto",
+    "shonen jump",
+    "anime versus",
+    "who would win",
+    "naruto",
+    "luffy",
+    "one piece",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Naruto vs Luffy: Who Actually Wins?",
+      "hook": "WHO WINS?",
+      "description": "Naruto against Luffy in three rounds: shadow clones, Kurama's power and Gear 5 rubber. Plus the real story of their Shōnen Jump rivalry.",
+      "comment_q": "Naruto or Luffy?",
+      "music": "hyperfun",
+      "loop": "So the big question is still:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 4
+      },
+      "segments": [
+        {
+          "text": "Naruto against Luffy. Anime's two most famous heroes. Who wins?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "grin",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "luffy",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "grin",
+              "aura": "#D8322E"
+            }
+          ],
+          "big": "WHO WINS?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "True fact: they ran in the same magazine. One Piece started in 1997, Naruto in 1999, and they were sales rivals for fifteen years.",
+          "bg": "city:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.3,
+              "pose": "point",
+              "face": "smirk"
+            },
+            {
+              "c": "luffy",
+              "x": 0.72,
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "chip": "TRUE FACT",
+          "big": "15 YEARS OF RIVALRY",
+          "big_at": 0.6,
+          "big_size": 96,
+          "shot": "full"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round one, numbers. Naruto can make hundreds of shadow clones... and every one fights like him.",
+          "bg": "forest:day",
+          "chars": [
+            {
+              "c": "naruto",
+              "id": "n1",
+              "x": 0.2,
+              "pose": "fight",
+              "face": "grin",
+              "s": 0.8
+            },
+            {
+              "c": "naruto",
+              "id": "n2",
+              "x": 0.5,
+              "pose": "punch",
+              "face": "angry"
+            },
+            {
+              "c": "naruto",
+              "id": "n3",
+              "x": 0.8,
+              "pose": "fight",
+              "face": "grin",
+              "s": 0.8
+            }
+          ],
+          "chip": "ROUND 1 · NUMBERS",
+          "round": 0,
+          "sfx_text": "POOF!",
+          "sfx_at": 0.4,
+          "result": "#F07A1A",
+          "shot": "full"
+        },
+        {
+          "text": "Round two, power. With Kurama, the nine-tailed fox, Naruto fires energy bombs that wipe out mountains.",
+          "bg": "dark:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F05A1A"
+            }
+          ],
+          "chip": "ROUND 2 · POWER",
+          "round": 1,
+          "props": [
+            {
+              "i": "spiral",
+              "x": 0.7,
+              "y": 0.3,
+              "s": 1.6,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "big": "NINE TAILS",
+          "big_at": 0.55,
+          "result": "#F07A1A",
+          "shot": "medium"
+        },
+        {
+          "text": "Round three, toughness. But Luffy is rubber, takes hits that would kill anyone, and in Gear 5 he bends even the ground.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#F4F4F4",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            }
+          ],
+          "chip": "ROUND 3 · TOUGHNESS",
+          "round": 2,
+          "sfx_text": "BOING!",
+          "sfx_at": 0.5,
+          "result": "#F4F4F4"
+        },
+        {
+          "text": "Verdict: barely, Naruto wins. The clones and Kurama give him the edge... though you should never count Luffy out.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "luffy",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "smile",
+              "over": {
+                "hair_col": "#F6F6F6",
+                "top_col": "#F6F6F6",
+                "bottom_col": "#EDEDED",
+                "sash": "#E6E6E6"
+              }
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "NARUTO WINS",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#F07A1A",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "fist",
+          "spiral",
+          "shield",
+          "?"
+        ],
+        "from": 3
+      }
+    }
+  ]
+}

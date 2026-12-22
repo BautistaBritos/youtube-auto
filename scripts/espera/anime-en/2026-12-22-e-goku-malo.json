@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-22-e-goku-malo",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "What If Goku Never Hit His Head as a Baby?",
+  "hook": "EVIL GOKU?",
+  "thumbnail_text": "EVIL GOKU?",
+  "music": "hyperfun",
+  "comment_q": "Would evil Goku beat Vegeta?",
+  "description": "Goku was sent to Earth to conquer it. One bump on the head changed everything. What happens with Raditz, Vegeta and Frieza if it never did?",
+  "hashtags": [
+    "#vegeta",
+    "#raditz",
+    "#saiyan",
+    "#whatif",
+    "#theory",
+    "#dragonballz",
+    "#dragonball",
+    "#goku",
+    "#anime",
+    "#animeuncovered",
+    "#animefacts",
+    "#animetheory",
+    "#shorts"
+  ],
+  "tags": [
+    "what if goku",
+    "evil goku",
+    "goku hit his head",
+    "kakarot",
+    "raditz",
+    "vegeta",
+    "saiyan",
+    "frieza",
+    "dragon ball z",
+    "dragon ball theory",
+    "baby goku",
+    "grandpa gohan",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "What If Goku Never Hit His Head as a Baby?",
+      "hook": "EVIL GOKU?",
+      "description": "Goku was sent to Earth to conquer it. One bump on the head changed everything. What happens with Raditz, Vegeta and Frieza if it never did?",
+      "comment_q": "Would evil Goku beat Vegeta?",
+      "music": "hyperfun",
+      "loop": "And it all comes down to one question:",
+      "serie": {
+        "name": "Anime What If",
+        "n": 2
+      },
+      "segments": [
+        {
+          "text": "What if Goku had never hit his head as a baby?",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#C62828"
+            }
+          ],
+          "big": "EVIL GOKU?",
+          "fx": [
+            "flash",
+            "dark"
+          ],
+          "shot": "medium"
+        },
+        {
+          "text": "Goku didn't land on Earth by accident: the Saiyans sent him as a baby to conquer it.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "raditz",
+              "x": 0.3,
+              "pose": "point",
+              "face": "smirk"
+            },
+            {
+              "c": "goku",
+              "x": 0.72,
+              "pose": "idle",
+              "face": "flat",
+              "s": 0.6
+            }
+          ],
+          "chip": "CANON",
+          "big": "MISSION: CONQUER",
+          "big_at": 0.55,
+          "big_size": 96,
+          "shot": "full"
+        },
+        {
+          "text": "As a kid he was violent. Until he fell into a ravine, hit his head... and became the kind Goku we know.",
+          "bg": "forest:day",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "scared",
+              "face": "o",
+              "s": 0.7
+            }
+          ],
+          "sfx_text": "BONK!",
+          "sfx_at": 0.5,
+          "fx": [
+            "impact"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "If you like these theories, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Theory one: when his brother Raditz arrived, Goku would have left with him instead of fighting him.",
+          "bg": "forest:sunset",
+          "chars": [
+            {
+              "c": "raditz",
+              "x": 0.3,
+              "pose": "laugh",
+              "face": "smirk"
+            },
+            {
+              "c": "goku",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#C62828"
+            }
+          ],
+          "chip": "THEORY 1",
+          "shot": "full"
+        },
+        {
+          "text": "Theory two: without Goku there are no Z Fighters, and nobody stops Vegeta when he comes for the Dragon Balls.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "THEORY 2",
+          "fx": [
+            "quake"
+          ],
+          "big": "NOBODY STOPS HIM",
+          "big_at": 0.55,
+          "shot": "medium"
+        },
+        {
+          "text": "Theory three, the darkest one: Earth would end up as just another planet in Frieza's empire.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "angry",
+              "aura": "#C62828"
+            },
+            {
+              "c": "vegeta",
+              "x": 0.72,
+              "pose": "cross",
+              "face": "smirk"
+            }
+          ],
+          "chip": "THEORY 3",
+          "fx": [
+            "dark"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "So a simple bump on the head saved the entire planet.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#F2C230"
+            }
+          ],
+          "fx": [
+            "sparkle"
+          ],
+          "big": "ONE BUMP",
+          "big_at": 0.4
+        },
+        {
+          "text": "Would evil Goku beat Vegeta? Hit like, subscribe and comment which \"what if\" you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}

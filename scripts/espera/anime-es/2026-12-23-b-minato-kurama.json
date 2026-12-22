@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-23-b-minato-kurama",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "¿Por qué Minato encerró al Nueve Colas en Naruto?",
+  "hook": "¿POR QUÉ?",
+  "thumbnail_text": "¿POR QUÉ?",
+  "music": "hyperfun",
+  "comment_q": "¿Te hizo llorar el encuentro de Naruto y Minato?",
+  "description": "La noche en que nació Naruto, Kurama atacó la aldea. Por qué su papá, el Cuarto Hokage, lo selló en su propio hijo.",
+  "hashtags": [
+    "#minato",
+    "#kurama",
+    "#nuevecolas",
+    "#hokage",
+    "#kushina",
+    "#pain",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeoculto",
+    "#animeespañol",
+    "#curiosidadesanime",
+    "#shorts"
+  ],
+  "tags": [
+    "minato",
+    "por que minato sello a kurama",
+    "kurama",
+    "nueve colas",
+    "cuarto hokage",
+    "kushina",
+    "naruto y minato",
+    "naruto conoce a su padre",
+    "pain",
+    "jinchuriki",
+    "naruto shippuden",
+    "historia de naruto",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Por qué Minato encerró al Nueve Colas en Naruto?",
+      "hook": "¿POR QUÉ?",
+      "description": "La noche en que nació Naruto, Kurama atacó la aldea. Por qué su papá, el Cuarto Hokage, lo selló en su propio hijo.",
+      "comment_q": "¿Te hizo llorar el encuentro de Naruto y Minato?",
+      "music": "hyperfun",
+      "loop": "Y la respuesta empieza con esta pregunta:",
+      "serie": {
+        "name": "Secretos del anime",
+        "n": 1
+      },
+      "segments": [
+        {
+          "text": "¿Por qué el papá de Naruto le encerró adentro al zorro de nueve colas?",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "sad"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "idle",
+              "face": "flat",
+              "s": 0.85
+            }
+          ],
+          "big": "¿POR QUÉ?",
+          "fx": [
+            "flash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "La noche en que nació Naruto, un enmascarado liberó a Kurama, el Nueve Colas, y lo soltó contra la aldea.",
+          "bg": "forest:night",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "fight",
+              "face": "angry"
+            }
+          ],
+          "chip": "LA NOCHE DEL ATAQUE",
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "¡GRRR!",
+          "sfx_at": 0.6,
+          "shot": "medium"
+        },
+        {
+          "text": "Minato, el Cuarto Hokage, era el ninja más rápido del mundo. Pero no podía matar a una bestia así.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#F2D24A"
+            }
+          ],
+          "props": [
+            {
+              "i": "kunai",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "speed"
+          ],
+          "big": "EL MÁS RÁPIDO",
+          "big_at": 0.5,
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan estas historias, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Entonces usó un sello que le costaba la vida: se llevó la mitad del zorro con él, y la otra mitad la selló en su hijo recién nacido.",
+          "bg": "dark:gold",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "hold",
+              "face": "sad",
+              "aura": "#F2D24A"
+            }
+          ],
+          "chip": "EL SELLO",
+          "fx": [
+            "sparkle"
+          ],
+          "big": "LA MITAD EN NARUTO",
+          "big_at": 0.6,
+          "big_size": 96
+        },
+        {
+          "text": "¿Por qué a él? Porque confiaba en que algún día Naruto iba a usar ese poder para proteger a todos.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "point",
+              "face": "smile"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F05A1A"
+            }
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Minato y su esposa Kushina murieron cubriendo a su bebé. Y Naruto creció solo, sin saber quién era su papá.",
+          "bg": "forest:night",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "sit",
+              "face": "sad",
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "dark"
+          ]
+        },
+        {
+          "text": "Lo conoció recién dieciséis años después, en plena pelea contra Pain... y le dijo: creo en vos.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "smile"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "big": "CREO EN VOS",
+          "big_at": 0.6,
+          "fx": [
+            "sparkle"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "¿Te hizo llorar esa escena? Dale like, suscribite y comentá qué historia de anime querés que contemos.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}

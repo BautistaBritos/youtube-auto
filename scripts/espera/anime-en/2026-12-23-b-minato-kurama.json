@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-23-b-minato-kurama",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Why Did Minato Seal the Nine-Tails Inside Naruto?",
+  "hook": "WHY?",
+  "thumbnail_text": "WHY?",
+  "music": "hyperfun",
+  "comment_q": "Did Naruto meeting Minato make you cry?",
+  "description": "The night Naruto was born, Kurama attacked the village. Why his father, the Fourth Hokage, sealed it inside his own son.",
+  "hashtags": [
+    "#minato",
+    "#kurama",
+    "#ninetails",
+    "#hokage",
+    "#kushina",
+    "#pain",
+    "#naruto",
+    "#narutoshippuden",
+    "#anime",
+    "#animeuncovered",
+    "#animefacts",
+    "#animetheory",
+    "#shorts"
+  ],
+  "tags": [
+    "minato",
+    "why did minato seal kurama",
+    "kurama",
+    "nine tails",
+    "fourth hokage",
+    "kushina",
+    "naruto meets minato",
+    "naruto meets his father",
+    "pain",
+    "jinchuriki",
+    "naruto shippuden",
+    "naruto story",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Why Did Minato Seal the Nine-Tails Inside Naruto?",
+      "hook": "WHY?",
+      "description": "The night Naruto was born, Kurama attacked the village. Why his father, the Fourth Hokage, sealed it inside his own son.",
+      "comment_q": "Did Naruto meeting Minato make you cry?",
+      "music": "hyperfun",
+      "loop": "And the answer starts with this question:",
+      "serie": {
+        "name": "Anime Secrets",
+        "n": 1
+      },
+      "segments": [
+        {
+          "text": "Why did Naruto's dad seal the Nine-Tailed Fox inside him?",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "hold",
+              "face": "sad"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "idle",
+              "face": "flat",
+              "s": 0.85
+            }
+          ],
+          "big": "WHY?",
+          "fx": [
+            "flash"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "The night Naruto was born, a masked man freed Kurama, the Nine-Tails, and unleashed it on the village.",
+          "bg": "forest:night",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "fight",
+              "face": "angry"
+            }
+          ],
+          "chip": "THE NIGHT OF THE ATTACK",
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "GRRR!",
+          "sfx_at": 0.6,
+          "shot": "medium"
+        },
+        {
+          "text": "Minato, the Fourth Hokage, was the fastest ninja in the world. But he couldn't kill a beast like that.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#F2D24A"
+            }
+          ],
+          "props": [
+            {
+              "i": "kunai",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "speed"
+          ],
+          "big": "THE FASTEST",
+          "big_at": 0.5,
+          "shot": "medium"
+        },
+        {
+          "text": "If you like these stories, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "So he used a seal that cost him his life: he took half the fox with him, and sealed the other half inside his newborn son.",
+          "bg": "dark:gold",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "hold",
+              "face": "sad",
+              "aura": "#F2D24A"
+            }
+          ],
+          "chip": "THE SEAL",
+          "fx": [
+            "sparkle"
+          ],
+          "big": "HALF IN NARUTO",
+          "big_at": 0.6,
+          "big_size": 96
+        },
+        {
+          "text": "Why him? Because he believed that one day Naruto would use that power to protect everyone.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "point",
+              "face": "smile"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F05A1A"
+            }
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Minato and his wife Kushina died shielding their baby. And Naruto grew up alone, not knowing who his father was.",
+          "bg": "forest:night",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "sit",
+              "face": "sad",
+              "s": 0.8
+            }
+          ],
+          "fx": [
+            "dark"
+          ]
+        },
+        {
+          "text": "He finally met him sixteen years later, in the middle of the fight against Pain... and his dad said: I believe in you.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.3,
+              "pose": "hips",
+              "face": "smile"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "big": "I BELIEVE IN YOU",
+          "big_at": 0.6,
+          "fx": [
+            "sparkle"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Did that scene make you cry? Hit like, subscribe and comment which anime story you want us to tell.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ]
+    }
+  ]
+}
