@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-23-e-mona-lisa",
+  "channel": "misterios-es",
+  "title": "Robaron la Mona Lisa y tardaron un día en darse cuenta",
+  "description": "Agosto de 1911: un ex empleado del Louvre se llevó la Mona Lisa bajo la ropa. Interrogaron a Picasso. Y el robo la hizo el cuadro más famoso del mundo.",
+  "comment_q": "¿Vos creés que hoy se podría robar?",
+  "tags": [
+    "mona lisa",
+    "robo de la mona lisa",
+    "la gioconda",
+    "museo del louvre",
+    "picasso",
+    "leonardo da vinci",
+    "robos famosos",
+    "historia",
+    "misterios",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "lo que oculto la historia",
+    "historias reales",
+    "sabias que",
+    "documental",
+    "casos reales",
+    "historia oculta",
+    "misterios sin resolver",
+    "historias increibles",
+    "enigmas de la historia",
+    "cosas que no sabias"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#historiareal",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#misterio",
+    "#documental",
+    "#casosreales",
+    "#loqueocultolahistoria",
+    "#shorts",
+    "#viral"
+  ],
+  "thumbnail_text": "ROBARON LA MONA LISA",
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Robaron la Mona Lisa y tardaron un día en darse cuenta",
+      "description": "Agosto de 1911: un ex empleado del Louvre se llevó la Mona Lisa bajo la ropa. Interrogaron a Picasso. Y el robo la hizo el cuadro más famoso del mundo.",
+      "hook": "ROBARON LA MONA LISA",
+      "comment_q": "¿Vos creés que hoy se podría robar?",
+      "segments": [
+        {
+          "text": "Robaron la Mona Lisa del Louvre... y nadie se dio cuenta por más de un día.",
+          "visuals": [
+            "card:ROBADA|1911",
+            "wiki:Mona Lisa",
+            "louvre museum gallery empty wall"
+          ]
+        },
+        {
+          "text": "Agosto de mil novecientos once. Un lunes, con el museo cerrado, un ex empleado italiano, Vincenzo Peruggia, descuelga el cuadro y sale caminando con él escondido bajo la ropa.",
+          "visuals": [
+            "wiki:Vincenzo Peruggia",
+            "card:21/08/1911|Museo cerrado",
+            "paris street 1911"
+          ]
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "visuals": [
+            "card:DALE LIKE|y suscribite",
+            "louvre museum gallery empty wall"
+          ],
+          "cta": true
+        },
+        {
+          "text": "La policía arrestó al poeta Apollinaire e interrogó a un joven pintor: Pablo Picasso. Los dos eran inocentes. El cuadro estuvo desaparecido más de dos años.",
+          "visuals": [
+            "wiki:Pablo Picasso 1908",
+            "card:¿PICASSO?|Interrogado",
+            "old police station paris"
+          ]
+        },
+        {
+          "text": "Apareció en Florencia cuando Peruggia intentó venderlo. Y ahí está lo increíble: antes del robo no era el cuadro más famoso del mundo. El robo la volvió famosa. ¿Vos creés que hoy se podría robar? Comentalo.",
+          "visuals": [
+            "wiki:Mona Lisa",
+            "card:LA HIZO FAMOSA|El robo",
+            "florence old city"
+          ]
+        },
+        {
+          "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+          "visuals": [
+            "card:SUSCRIBITE|Una historia por día",
+            "florence old city"
+          ],
+          "cta": true
+        }
+      ],
+      "loop": "Y así fue como"
+    }
+  ],
+  "result": {
+    "short_ids": [
+      "ybVEP8ShoNg"
+    ],
+    "rendered_at": "2026-12-22T03:23:16Z",
+    "publish_at": {
+      "ybVEP8ShoNg": "2026-12-22T12:44:00Z"
+    }
+  }
+}

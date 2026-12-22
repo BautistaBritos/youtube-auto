@@ -109,5 +109,14 @@
       ],
       "loop": "Y la verdad es que"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "eaF0STC_nCQ"
+    ],
+    "rendered_at": "2026-12-22T03:21:21Z",
+    "publish_at": {
+      "eaF0STC_nCQ": "2026-12-22T12:15:00Z"
+    }
+  }
 }
