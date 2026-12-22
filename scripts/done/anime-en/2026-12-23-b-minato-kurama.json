@@ -242,5 +242,14 @@
         }
       ]
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "q2JLCIBATb8"
+    ],
+    "rendered_at": "2026-12-22T08:39:08Z",
+    "publish_at": {
+      "q2JLCIBATb8": "2026-12-22T14:11:00Z"
+    }
+  }
 }
