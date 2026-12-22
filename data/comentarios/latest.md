@@ -2,6 +2,11 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-22 · 👍0 · «Zoro one-shots.» — en [Zoro vs Sasuke: Which Swordsman Wins? #shorts](https://youtu.be/nYtPzI4KusE)
+- **misterios-en** 2026-12-22 · 👍0 · «Who do you think Jack the Ripper was?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Jack the Ripper Signed His Letters... and Was Never Caught #](https://youtu.be/B1CCh1LEOHU)
+- **anime-en** 2026-12-22 · 👍0 · «Zoro or Sasuke?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Zoro vs Sasuke: Which Swordsman Wins? #shorts](https://youtu.be/nYtPzI4KusE)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Es el mejor gol de la historia de la Champions?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La volea de Zidane: el gol más lindo de una final de Champio](https://youtu.be/a43LqQNHykQ)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Viste ese partido?
