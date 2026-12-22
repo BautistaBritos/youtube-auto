@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-22 · 👍0 · «¿Qué emperador romano te parece el peor?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Nerón no tocó la lira mientras Roma ardía #shorts](https://youtu.be/4nA_22xJM88)
+- **stickman-es** 2026-12-22 · 👍0 · «¿Te enseñaron este mito en la escuela?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Colón no demostró que la Tierra era redonda (ya se sabía) #s](https://youtu.be/qiErZ2aD8LA)
 - **misterios-en** 2026-12-22 · 👍0 · «What do you think happened to Amelia Earhart?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Amelia Earhart's Last Message Before She Vanished #shorts](https://youtu.be/aU55FlzpSqo)
 - **misterios-en** 2026-12-22 · 👍0 · «Do you believe anyone can talk to the dead?
