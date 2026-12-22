@@ -7,7 +7,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 👇 And comment what you want to see next: we make the most requested ones.» — en [Jack the Ripper Signed His Letters... and Was Never Caught #](https://youtu.be/B1CCh1LEOHU)
 - **anime-en** 2026-12-22 · 👍0 · «Zoro or Sasuke?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Zoro vs Sasuke: Which Swordsman Wins? #shorts](https://youtu.be/nYtPzI4KusE)
-- **futbol-es** 2026-12-22 · 👍0 · «¿Es el mejor gol de la historia de la Champions?
+- **futbol-es** 2026-12-22 · 👍1 · «¿Es el mejor gol de la historia de la Champions?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La volea de Zidane: el gol más lindo de una final de Champio](https://youtu.be/a43LqQNHykQ)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Viste ese partido?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Necesitaban 3 goles en 7 minutos: el 6-1 del Barça al PSG #s](https://youtu.be/XjzLZ_sMw8Y)
