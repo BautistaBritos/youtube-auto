@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-22 · 👍0 · «¿Vos te creías lo de Disney congelado?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Walt Disney no está congelado: así se inventó el mito #short](https://youtu.be/zvL7I1Cg8i8)
+- **futbol-en** 2026-12-22 · 👍0 · «Is it the greatest Champions League goal ever?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Zidane's Volley: The Best Goal Ever in a Champions League Fi](https://youtu.be/H4nKQF8KFhA)
+- **futbol-en** 2026-12-22 · 👍0 · «Did you watch that game?
+👇 And comment what you want to see next: we make the most requested ones.» — en [They Needed 3 Goals in 7 Minutes: Barça 6-1 PSG #shorts](https://youtu.be/g2wLJbEyCoI)
+- **anime-es** 2026-12-22 · 👍0 · «¿Zoro o Sasuke?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Zoro vs Sasuke: ¿qué espadachín gana? #shorts](https://youtu.be/8u-q9aGCTqU)
 - **misterios-es** 2026-12-22 · 👍0 · «¿Quién creés que era Jack el Destripador?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Jack el Destripador firmó sus cartas... y nunca lo atraparon](https://youtu.be/HaGNWWZI7_c)
 - **stickman-es** 2026-12-22 · 👍1 · «.» — en [¿Sobrevivirías 24 horas durante la peste negra? #shorts](https://youtu.be/c4YeCll6fHs)
