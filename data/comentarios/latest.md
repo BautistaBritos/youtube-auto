@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-23 · 👍0 · «¿Qué otro secreto creés que esconde el Titanic?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Encontraron el Titanic durante una misión secreta de la Mari](https://youtu.be/Zt8e4PNiiLk)
 - **stickman-en** 2026-12-23 · 👍0 · «What other scientist myth do you know?
 👇 And comment what you want to see next: we make the most requested ones.» — en [An Apple Never Hit Newton on the Head #shorts](https://youtu.be/HaFsDLGGgCA)
 - **misterios-en** 2026-12-23 · 👍0 · «Would you spend Christmas in space?
