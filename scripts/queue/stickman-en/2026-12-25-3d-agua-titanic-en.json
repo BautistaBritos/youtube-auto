@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-25-3d-agua-titanic-en",
+  "channel": "stickman-en",
+  "engine": "tres",
+  "title": "How long would you last in the Titanic's freezing water?",
+  "description": "On the night of the Titanic, the sea was 28 degrees. Minute by minute, this is what that water does to your body, plus the story of the baker who swore he lasted two hours in it.",
+  "comment_q": "Which disaster do we survive next: Pompeii, Everest or Mars?",
+  "hashtags": [
+    "#titanic",
+    "#survival",
+    "#howlongwouldyoulast",
+    "#history",
+    "#titanic1912",
+    "#facts",
+    "#didyouknow",
+    "#hypothermia",
+    "#iceberg",
+    "#science",
+    "#3danimation",
+    "#historyfacts",
+    "#ocean",
+    "#stickmanvshistory",
+    "#shorts"
+  ],
+  "tags": [
+    "titanic",
+    "titanic water",
+    "how long would you survive",
+    "could you survive the titanic",
+    "surviving the titanic",
+    "charles joughin",
+    "titanic baker",
+    "titanic water temperature",
+    "hypothermia",
+    "titanic 1912",
+    "titanic sinking",
+    "titanic history",
+    "titanic facts",
+    "history animation",
+    "science facts",
+    "stickman vs history",
+    "titanic 3d",
+    "titanic survivors"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "How long would you last in the Titanic's freezing water?",
+      "hook": "HOW LONG WOULD YOU LAST?",
+      "description": "On the night of the Titanic, the sea was 28 degrees. Minute by minute, this is what that water does to your body, plus the story of the baker who swore he lasted two hours in it.",
+      "comment_q": "Which disaster do we survive next: Pompeii, Everest or Mars?",
+      "escena": "agua_titanic",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+10%"
+      ],
+      "lineas": [
+        "How long would you last in the Titanic's water?",
+        "That night, the sea was twenty-eight degrees. So salty, it didn't even freeze.",
+        "First minute: the cold takes your breath away.",
+        "Ten minutes: your arms and legs stop responding.",
+        "Half an hour: your eyes start to close.",
+        "That's why almost nobody survived in the water. And almost no lifeboat went back for them.",
+        "But the ship's baker, Charles Joughin, swore he lasted two hours. And he lived to tell it.",
+        "Subscribe and choose: which disaster do we survive next?",
+        "And now, be honest:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "How Long Would You Last?",
+    "n": 2
+  },
+  "publish_at": "2026-12-25T21:00:00Z"
+}

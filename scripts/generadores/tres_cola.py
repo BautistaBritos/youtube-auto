@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 
-def encolar(id_, fecha, hook, desc, q, hs, tg, hora=None, titulo=None, carpeta="queue"):
+def encolar(id_, fecha, hook, desc, q, hs, tg, hora=None, titulo=None, carpeta="queue", serie=None):
     d = json.loads(Path(f"scripts/tres/{id_}.json").read_text(encoding="utf-8"))
     titulo, n, tags = titulo or d["title"], 0, []
     for t in (x.strip() for x in tg.split(",")):
@@ -21,6 +21,8 @@ def encolar(id_, fecha, hook, desc, q, hs, tg, hora=None, titulo=None, carpeta="
     o = {"id": f"{fecha}-3d-{id_}", "channel": d["channel"], "engine": "tres", "title": titulo, "description": desc, "comment_q": q, "hashtags": hs, "tags": tags,
          "segments": [], "shorts": [{"title": titulo, "hook": hook, "description": desc, "comment_q": q, "escena": d["escena"], "voz": d["voces"][0],
                                      "lineas": d["lineas"], "credits": [], **({"plan": d["plan"]} if d.get("plan") else {})}]}
+    if serie:  # (nombre, número): lista de reproducción propia, para que pasen de un capítulo al otro
+        o["serie"] = {"name": serie[0], "n": serie[1]}
     if hora:
         o["publish_at"] = f"{fecha}T{hora}:00Z"
     p = Path(f"scripts/{carpeta}/{d['channel']}/{o['id']}.json")

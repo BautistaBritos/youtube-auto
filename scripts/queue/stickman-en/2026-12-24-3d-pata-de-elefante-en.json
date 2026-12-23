@@ -67,5 +67,9 @@
       "credits": []
     }
   ],
-  "publish_at": "2026-12-24T21:10:00Z"
+  "publish_at": "2026-12-24T21:10:00Z",
+  "serie": {
+    "name": "How Long Would You Last?",
+    "n": 1
+  }
 }
