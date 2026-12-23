@@ -51,6 +51,13 @@ jobs:
         run: |
           if ls scripts/queue/${{ matrix.channel }}/*.json >/dev/null 2>&1; then echo "go=1" >> $GITHUB_OUTPUT; fi
 
+      - name: Motor 3D (solo si algún guion lo usa)
+        if: steps.q.outputs.go == '1'
+        run: |
+          grep -qE '"engine": *"tres"' scripts/queue/${{ matrix.channel }}/*.json || exit 0
+          npm install --no-save --no-package-lock --silent three@0.188.0 playwright@1.63.0
+          npx playwright install --with-deps chromium
+
       - name: Validar guiones
         if: steps.q.outputs.go == '1'
         # un guion inválido (p. ej. sin loop) se saltea solo en build.py: acá sólo se avisa, no frena al resto

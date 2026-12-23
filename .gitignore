@@ -8,3 +8,4 @@ token*.json
 tiktok-subir/
 .claude/worktrees/
 tiktok-hoy/
+node_modules/

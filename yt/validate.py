@@ -46,6 +46,21 @@ def _check_segments(segs, where, errors, engine=None):
             errors.append(f"{where}.segments[{i}]: 'visuals' debe ser lista de búsquedas (strings)")
 
 
+def _check_tres(sh, where, errors, warnings):
+    """Motor 3D: escena existente + líneas habladas; la última línea es el puente que empalma con la primera."""
+    esc = Path(__file__).parent / "tres" / "escenas" / f"{sh.get('escena')}.mjs"
+    if str(sh.get("escena", "_")).startswith("_") or not esc.exists():
+        errors.append(f"{where}: escena 3D desconocida {sh.get('escena')!r} (ver yt/tres/escenas)")
+    ls = sh.get("lineas")
+    if not isinstance(ls, list) or len(ls) < 4 or not all(isinstance(x, str) and x.strip() for x in ls):
+        errors.append(f"{where}: 'lineas' debe ser una lista de frases")
+        return
+    if len(ls[0].split()) > 12:
+        errors.append(f"{where}: el gancho tiene {len(ls[0].split())} palabras (máximo 12)")
+    if ls[-1].rstrip().endswith((".", "!", "?")):
+        warnings.append(f"{where}: la última línea debería quedar abierta para empalmar con la primera")
+
+
 def validate_script(path: Path) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
     try:
@@ -106,6 +121,9 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         where = f"shorts[{j}]"
         if not isinstance(sh.get("title"), str) or not sh["title"].strip():
             errors.append(f"{where}: falta 'title'")
+        if data.get("engine") == "tres":
+            _check_tres(sh, where, errors, warnings)
+            continue
         _check_segments(sh.get("segments"), where, errors, data.get("engine"))
         if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
             warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")

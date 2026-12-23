@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Anton;src:url(/assets/fonts/Anton-Regular.ttf)}
+@font-face{font-family:Montserrat;src:url(/assets/fonts/Montserrat-Var.ttf);font-weight:100 900}
+@font-face{font-family:Lilita;src:url(/assets/fonts/LilitaOne-Regular.ttf)}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<script type="module">
+await Promise.all(['900 40px Anton','900 40px Montserrat','40px Lilita'].map(f=>document.fonts.load(f,'AÑ1')));
+const q=new URLSearchParams(location.search);const m=await import('/yt/tres/escenas/'+q.get('e')+'.mjs');
+window.iniciar=async(voz,W,H)=>{window.E=await m.crear(voz,W,H);return{dur:E.dur,sonidos:E.sonidos||[],musica:E.musica}};
+window.cuadro=(t,cal)=>{E.dibujar(t);return E.motor.c.toDataURL('image/jpeg',cal||.94)};window.listo=1;
+</script>

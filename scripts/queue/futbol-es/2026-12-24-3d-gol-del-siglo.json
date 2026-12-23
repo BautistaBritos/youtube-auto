@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-24-3d-gol-del-siglo",
+  "channel": "futbol-es",
+  "engine": "tres",
+  "title": "Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3D",
+  "description": "México 86: Maradona contra Inglaterra, recreado en 3D desde adentro de la cancha. Y la historia de la camiseta azul que después se vendió por más de 9 millones de dólares.",
+  "comment_q": "¿Es el mejor gol de la historia o hay uno mejor?",
+  "hashtags": [
+    "#maradona",
+    "#goldelsiglo",
+    "#argentina",
+    "#mexico86",
+    "#futbol",
+    "#inglaterra",
+    "#diegomaradona",
+    "#mundial",
+    "#seleccionargentina",
+    "#historiadelfutbol",
+    "#golazo",
+    "#animacion3d",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona",
+    "gol del siglo",
+    "maradona vs inglaterra",
+    "maradona a los ingleses",
+    "mexico 86",
+    "mundial 1986",
+    "gol de maradona en 3d",
+    "camiseta de maradona",
+    "argentina inglaterra 1986",
+    "shilton",
+    "diego maradona",
+    "mejores goles de la historia",
+    "seleccion argentina",
+    "historias del futbol",
+    "futbol en 3d",
+    "curiosidades del futbol",
+    "futbol oculto",
+    "goles historicos",
+    "mundial de futbol",
+    "futbol argentino"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3D",
+      "hook": "EL GOL DEL SIGLO",
+      "description": "México 86: Maradona contra Inglaterra, recreado en 3D desde adentro de la cancha. Y la historia de la camiseta azul que después se vendió por más de 9 millones de dólares.",
+      "comment_q": "¿Es el mejor gol de la historia o hay uno mejor?",
+      "escena": "gol_del_siglo",
+      "voz": [
+        "es-AR-TomasNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "Cinco ingleses, diez segundos... y un solo Maradona.",
+        "México ochenta y seis. La recibe en su propio campo, de espaldas... y gira.",
+        "Beardsley y Reid quedan mirando.",
+        "Butcher sale a cortarlo. ¡Pasa de largo!",
+        "Fenwick lo quiere frenar. ¡Tampoco puede!",
+        "Queda Shilton, el arquero. Amaga, lo deja en el piso...",
+        "¡y es el gol del siglo!",
+        "¿Y esa camiseta azul? La compraron días antes en un negocio de México, y los números eran de fútbol americano.",
+        "En dos mil veintidós se vendió por más de nueve millones de dólares.",
+        "¿Por qué vale tanto? Por esto:"
+      ],
+      "credits": []
+    }
+  ]
+}

@@ -36,7 +36,7 @@ def with_loop(sh, engine):
     con la MISMA escena del arranque y sin cortar la música: al repetirse, el video empalma y se mira dos veces."""
     text = sh.get("loop")
     segs = sh.get("segments") or []
-    if not segs or segs[-1].get("loop_bridge"):
+    if engine == "tres" or not segs or segs[-1].get("loop_bridge"):  # en 3D la última línea del guion ya empalma
         return sh
     if not text:  # sin frase puente igual se corta seco (sin fundido) para que el replay arranque con todo
         return {**sh, "loop_music": True}
@@ -183,7 +183,10 @@ def process(path: Path, do_upload: bool) -> bool:
             continue
         sh = with_loop(sh, data.get("engine"))
         sp = out / f"short_{j + 1}.mp4"
-        if data.get("engine") == "muneco":
+        if data.get("engine") == "tres":
+            from .tres.corto import render_short as render_tres
+            si = render_tres(sh, ch, work / f"short{j}", sp, log)
+        elif data.get("engine") == "muneco":
             from .muneco.engine import render_short as render_mun
             si = render_mun(sh, ch, SHORT_SIZE, work / f"short{j}", sp, log, hook_title=sh.get("hook") or sh["title"])
         elif data.get("engine") == "stickman":
