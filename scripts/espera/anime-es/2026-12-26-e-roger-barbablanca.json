@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-26-e-roger-barbablanca",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Roger vs Barbablanca: ¿quién era de verdad el más fuerte?",
+  "hook": "¿QUIÉN ERA MÁS FUERTE?",
+  "thumbnail_text": "¿QUIÉN ERA MÁS FUERTE?",
+  "music": "hyperfun",
+  "comment_q": "¿Roger o Barbablanca?",
+  "description": "Las dos recompensas más altas de One Piece: Roger 5.564.800.000 berries y Barbablanca 5.046.000.000 (cap. 957). Recompensa, poder y ambición.",
+  "hashtags": [
+    "#roger",
+    "#barbablanca",
+    "#versus",
+    "#onepiece",
+    "#reydelospiratas",
+    "#luffy",
+    "#quienganaria",
+    "#anime",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "roger vs barbablanca",
+    "quien era mas fuerte roger o barbablanca",
+    "recompensa de roger",
+    "gol d roger",
+    "barbablanca",
+    "one piece 957",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Roger vs Barbablanca: ¿quién era de verdad el más fuerte?",
+      "hook": "¿QUIÉN ERA MÁS FUERTE?",
+      "description": "Las dos recompensas más altas de One Piece: Roger 5.564.800.000 berries y Barbablanca 5.046.000.000 (cap. 957). Recompensa, poder y ambición.",
+      "comment_q": "¿Roger o Barbablanca?",
+      "music": "hyperfun",
+      "loop": "Así que la gran duda sigue siendo:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 12
+      },
+      "segments": [
+        {
+          "text": "Roger contra Barbablanca: las dos recompensas más altas de One Piece. ¿Quién era más fuerte?",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "grin",
+              "aura": "#C62828"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.74,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "big": "¿QUIÉN ERA MÁS FUERTE?",
+          "big_size": 96,
+          "fx": [
+            "flash",
+            "quake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, recompensa. Roger valía más de cinco mil quinientos millones de berries. Barbablanca, poco más de cinco mil millones.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "roger",
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#C62828"
+            }
+          ],
+          "chip": "RONDA 1 · RECOMPENSA",
+          "round": 0,
+          "props": [
+            {
+              "i": "coins",
+              "x": 0.68,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "big": "5.564.800.000",
+          "big_at": 0.4,
+          "big_size": 92,
+          "result": "#C62828",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, poder. Barbablanca tiene la fruta de los terremotos. Y cuando Roger murió, el mundo lo llamó el hombre más fuerte.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "RONDA 2 · PODER",
+          "round": 1,
+          "props": [
+            {
+              "i": "fruit_quake",
+              "x": 0.68,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "¡CRAC!",
+          "sfx_at": 0.55,
+          "result": "#F4F4F4",
+          "shot": "medium"
+        },
+        {
+          "text": "Ronda tres, ambición. Roger llegó al final del mar y encontró el tesoro. Barbablanca nunca lo quiso: decía que su tesoro era su familia.",
+          "bg": "sea:sunset",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.3,
+              "pose": "point",
+              "face": "grin"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.73,
+              "pose": "cross",
+              "face": "smile"
+            }
+          ],
+          "chip": "RONDA 3 · AMBICIÓN",
+          "round": 2,
+          "props": [
+            {
+              "i": "crown",
+              "x": 0.5,
+              "y": 0.3,
+              "s": 1.3,
+              "at": 0.3
+            }
+          ],
+          "result": "#C62828",
+          "shot": "full"
+        },
+        {
+          "text": "Veredicto: por recompensa y por llegar al final, gana Roger. Pero por muy poquito.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "grin",
+              "aura": "#C62828"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.73,
+              "pose": "laugh",
+              "face": "laugh"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA ROGER",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#C62828",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "coins",
+          "fruit_quake",
+          "crown",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "id": "2026-12-25-a-10-misterios-famosos",
+  "channel": "misterios-en",
+  "title": "10 Famous Mysteries Nobody Solved (The Last One Is the Worst)",
+  "description": "Ötzi, Roanoke, D. B. Cooper, Flight 19, Jack the Ripper, Amelia Earhart, the Mona Lisa theft, Van Gogh's ear, Houdini and New York's most famous photo: ten real mysteries, what we know and what we don't. Chapters in the video bar.",
+  "comment_q": "Which of the ten was the strangest?",
+  "tags": [
+    "unsolved mysteries",
+    "history mysteries",
+    "jack the ripper",
+    "amelia earhart",
+    "mona lisa theft",
+    "houdini",
+    "lost colony of roanoke",
+    "db cooper",
+    "flight 19",
+    "bermuda triangle",
+    "otzi the iceman",
+    "lunch atop a skyscraper",
+    "true stories",
+    "famous mysteries",
+    "hidden history",
+    "mystery documentary",
+    "van gogh ear",
+    "creepy history facts",
+    "mysteries that were never solved"
+  ],
+  "hashtags": [
+    "#mysteries",
+    "#history",
+    "#unsolvedmysteries",
+    "#jacktheripper",
+    "#ameliaearhart",
+    "#monalisa",
+    "#houdini",
+    "#roanoke",
+    "#dbcooper",
+    "#bermudatriangle",
+    "#otzi",
+    "#vangogh",
+    "#truestory",
+    "#whathistoryhid"
+  ],
+  "thumbnail_text": "10 MYSTERIES",
+  "thumbnails": [
+    {
+      "bg": "wiki:Jack the Ripper",
+      "inset": "wiki:Amelia Earhart",
+      "text": "*10 MYSTERIES* / UNSOLVED",
+      "highlight": "#FFC107",
+      "badge": "10 TRUE CASES"
+    },
+    {
+      "bg": "wiki:Mona Lisa",
+      "inset": "wiki:Harry Houdini",
+      "text": "LAST ONE / *IS THE WORST*",
+      "highlight": "#FF3B30",
+      "badge": "10 TRUE CASES"
+    }
+  ],
+  "segments": [
+    {
+      "text": "A man murdered five thousand years ago, a whole colony that vanished, a hijacker who jumped from a plane and was never found. Here are ten famous mysteries nobody has fully solved. Stay until the end, because the last one is the strangest.",
+      "visuals": [
+        "card:10 MYSTERIES|10 TRUE CASES",
+        "wiki:Ötzi",
+        "wiki:Jack the Ripper",
+        "wiki:Amelia Earhart"
+      ]
+    },
+    {
+      "text": "Number one. He was murdered five thousand three hundred years ago. And the arrow is still inside his body.",
+      "visuals": [
+        "card:5,300 YEARS|Murdered",
+        "wiki:Ötzi the Iceman",
+        "snowy alps mountains"
+      ]
+    },
+    {
+      "text": "1991: two hikers find a frozen body in the Alps. They thought it was a lost climber. It was Ötzi, a man from the Copper Age.",
+      "visuals": [
+        "snowy alps mountains",
+        "card:1991|The Alps",
+        "glacier ice"
+      ]
+    },
+    {
+      "text": "Ten years later, an X-ray revealed something nobody had noticed: a stone arrowhead lodged in his shoulder. It cut an artery and he bled to death.",
+      "visuals": [
+        "x ray scan",
+        "card:THE ARROW|In his shoulder",
+        "flint arrowhead"
+      ]
+    },
+    {
+      "text": "We even know his last meal: ibex meat, shortly before he died.",
+      "visuals": [
+        "mountain goat ibex",
+        "card:LAST MEAL|Ibex",
+        "wiki:Ötzi the Iceman"
+      ]
+    },
+    {
+      "text": "Number two. It's one of the most famous photos in history... and almost nobody knows who the men in it are.",
+      "visuals": [
+        "card:WHO ARE THEY?|1932",
+        "steel beam construction 1930s new york",
+        "new york skyline old"
+      ]
+    },
+    {
+      "text": "Eleven workers having lunch on a steel beam, hundreds of meters up, with no harness. New York, September 1932.",
+      "visuals": [
+        "steel beam construction 1930s new york",
+        "card:NO HARNESS|11 workers",
+        "skyscraper construction workers"
+      ]
+    },
+    {
+      "text": "Many think it's the Empire State Building, but no: it's the RCA Building at Rockefeller Center. And the photo was staged to promote the building.",
+      "visuals": [
+        "wiki:Rockefeller Center",
+        "card:NOT THE EMPIRE|It's the RCA",
+        "new york skyline old"
+      ]
+    },
+    {
+      "text": "Nobody even knows for sure who took it.",
+      "visuals": [
+        "vintage camera",
+        "card:WOULD YOU SIT?|No harness",
+        "skyscraper construction workers"
+      ]
+    },
+    {
+      "text": "Number three. Over a hundred people vanished, and all they left behind was one word carved into wood.",
+      "visuals": [
+        "card:115 PEOPLE|Vanished",
+        "wiki:Croatoan Roanoke",
+        "old wooden palisade forest"
+      ]
+    },
+    {
+      "text": "Roanoke, 1587: about a hundred and fifteen English colonists settle in what's now North Carolina. Their governor, John White, sails to England for supplies.",
+      "visuals": [
+        "wiki:Roanoke Colony",
+        "old sailing ship atlantic",
+        "card:1587|Roanoke"
+      ]
+    },
+    {
+      "text": "Because of a war in Europe, it takes him three years to return. When he arrives, in 1590, the village is empty. No bodies, no signs of a fight.",
+      "visuals": [
+        "empty forest village",
+        "card:1590|Empty",
+        "foggy forest"
+      ]
+    },
+    {
+      "text": "He only finds the letters C R O on a tree, and the word Croatoan carved on a post. A storm stopped him from searching.",
+      "visuals": [
+        "wiki:Croatoan Roanoke",
+        "card:CROATOAN|The only clue",
+        "storm sea ship"
+      ]
+    },
+    {
+      "text": "Number four. He hijacked a plane, parachuted out with two hundred thousand dollars... and was never found.",
+      "visuals": [
+        "card:$200,000|And a jump",
+        "wiki:D. B. Cooper sketch",
+        "airplane night clouds"
+      ]
+    },
+    {
+      "text": "1971. A man in a suit calling himself Dan Cooper shows a flight attendant what looks like a bomb, and demands two hundred thousand dollars and four parachutes.",
+      "visuals": [
+        "vintage airplane cabin",
+        "card:4 PARACHUTES|1971",
+        "wiki:D. B. Cooper sketch"
+      ]
+    },
+    {
+      "text": "They give him everything in Seattle, the plane takes off again, and in the middle of the night, in the rain, he opens the rear door and jumps. He was never seen again.",
+      "visuals": [
+        "rainy night forest",
+        "card:HE JUMPED|In the night",
+        "parachute sky"
+      ]
+    },
+    {
+      "text": "Nine years later, a kid found almost six thousand dollars of the ransom buried on a riverbank. The FBI closed the case without knowing who he was.",
+      "visuals": [
+        "river bank sand",
+        "card:FBI|Case closed",
+        "old dollar bills"
+      ]
+    },
+    {
+      "text": "Number five. Five planes vanished... and the plane sent to find them vanished too.",
+      "visuals": [
+        "card:5 PLANES|Vanished",
+        "wiki:TBM Avenger formation",
+        "ocean storm clouds"
+      ]
+    },
+    {
+      "text": "December fifth, 1945. Five US Navy bombers take off from Florida on a training flight. Fourteen men.",
+      "visuals": [
+        "wiki:TBM Avenger formation",
+        "vintage airfield florida",
+        "card:FLIGHT 19|1945"
+      ]
+    },
+    {
+      "text": "The leader gets lost, the compasses seem to fail, and they never come back. That night a seaplane goes out to search with thirteen crew. It doesn't come back either.",
+      "visuals": [
+        "wiki:PBM Mariner",
+        "night ocean dark",
+        "card:27 MEN|None returned"
+      ]
+    },
+    {
+      "text": "The most likely explanation: they got lost and ran out of fuel, and the seaplane probably exploded in the air. But that's how the Bermuda Triangle legend was born.",
+      "visuals": [
+        "bermuda triangle map",
+        "card:THE TRIANGLE?|Legend",
+        "ocean storm clouds"
+      ]
+    },
+    {
+      "text": "If you're enjoying these mysteries, hit like and subscribe: we post cases like this every day. Now, the next one.",
+      "visuals": [
+        "card:LIKE|+ SUBSCRIBE",
+        "wiki:Mona Lisa"
+      ],
+      "cta": true
+    },
+    {
+      "text": "Number six. Jack the Ripper sent letters to the police. And still, he was never caught.",
+      "visuals": [
+        "card:NEVER CAUGHT|1888",
+        "foggy victorian london street",
+        "wiki:Jack the Ripper letter"
+      ]
+    },
+    {
+      "text": "London, 1888, the Whitechapel district. Between August and November, five women are found murdered, always at night, in the fog.",
+      "visuals": [
+        "wiki:Whitechapel 1888",
+        "card:WHITECHAPEL|1888",
+        "gas lamp foggy alley"
+      ]
+    },
+    {
+      "text": "Letters arrived signed with that name. One claimed to come from hell, and it came with half a human kidney in a box.",
+      "visuals": [
+        "wiki:From Hell letter",
+        "card:FROM HELL|Half a kidney",
+        "old letter ink"
+      ]
+    },
+    {
+      "text": "There were more than a hundred suspects. In 2014, a DNA test pointed to a Polish barber, Aaron Kosminski, but many experts reject it.",
+      "visuals": [
+        "old police files",
+        "card:100+ SUSPECTS|And no culprit",
+        "foggy victorian london street"
+      ]
+    },
+    {
+      "text": "Number seven. Her last message was: we must be on you, but we cannot see you. Then, silence.",
+      "visuals": [
+        "card:THE LAST MESSAGE|1937",
+        "wiki:Amelia Earhart",
+        "vintage airplane over pacific ocean"
+      ]
+    },
+    {
+      "text": "July second, 1937. Amelia Earhart, the most famous aviator in the world, was trying to fly around the planet with her navigator, Fred Noonan.",
+      "visuals": [
+        "wiki:Amelia Earhart Lockheed Electra",
+        "card:07/02/1937|Around the world",
+        "vintage airfield 1930s"
+      ]
+    },
+    {
+      "text": "They were looking for a tiny island in the middle of the Pacific, Howland. By radio they said they were low on fuel... and they were never heard from again, despite a huge Navy search.",
+      "visuals": [
+        "tiny island pacific ocean aerial",
+        "card:HOWLAND|A tiny island",
+        "old navy ship searching sea"
+      ]
+    },
+    {
+      "text": "In 1940, bones turned up on another island, Nikumaroro. A 2018 study said they closely match Earhart's. But it's not confirmed.",
+      "visuals": [
+        "deserted tropical island beach",
+        "card:THE BONES?|Nikumaroro",
+        "wiki:Amelia Earhart"
+      ]
+    },
+    {
+      "text": "Number eight. Someone stole the Mona Lisa from the Louvre... and nobody noticed for over a day.",
+      "visuals": [
+        "card:STOLEN|1911",
+        "wiki:Mona Lisa",
+        "louvre museum gallery empty wall"
+      ]
+    },
+    {
+      "text": "August 1911. On a Monday, with the museum closed, a former Italian worker, Vincenzo Peruggia, takes the painting down and walks out with it hidden under his smock.",
+      "visuals": [
+        "wiki:Vincenzo Peruggia",
+        "card:08/21/1911|Museum closed",
+        "paris street 1911"
+      ]
+    },
+    {
+      "text": "Police arrested the poet Apollinaire and questioned a young painter: Pablo Picasso. Both were innocent. The painting stayed missing for more than two years.",
+      "visuals": [
+        "wiki:Pablo Picasso 1908",
+        "card:PICASSO?|Questioned",
+        "old police station paris"
+      ]
+    },
+    {
+      "text": "It turned up in Florence when Peruggia tried to sell it. And here's the incredible part: before the theft, it wasn't the world's most famous painting. The theft made it famous.",
+      "visuals": [
+        "wiki:Mona Lisa",
+        "card:IT MADE HER FAMOUS|The theft",
+        "florence old city"
+      ]
+    },
+    {
+      "text": "Number nine. Van Gogh didn't cut off a small piece of his ear.",
+      "visuals": [
+        "card:ALMOST ALL|The ear",
+        "wiki:Self-Portrait with Bandaged Ear",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "He cut off almost all of it. And then he gave it to a young woman.",
+      "visuals": [
+        "card:ALMOST ALL|The ear",
+        "wiki:Self-Portrait with Bandaged Ear",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "December twenty-third, 1888, in Arles, France. After a fight with his friend, the painter Gauguin, Van Gogh cuts off his ear with a razor.",
+      "visuals": [
+        "wiki:Arles France old town",
+        "card:12/23/1888|Arles",
+        "old french street night"
+      ]
+    },
+    {
+      "text": "For more than a hundred years people said it was just the earlobe. In 2016, a researcher found a drawing by the doctor who treated him: almost the whole ear was missing.",
+      "visuals": [
+        "old medical drawing",
+        "card:2016|The doctor's drawing",
+        "old archive documents"
+      ]
+    },
+    {
+      "text": "And he handed it to Gabrielle, a young woman who worked as a cleaner in a brothel.",
+      "visuals": [
+        "wiki:Self-Portrait with Bandaged Ear",
+        "card:DID YOU KNOW?|Almost all",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "Number ten. The world's most famous magician died from a punch. And promised to return.",
+      "visuals": [
+        "card:HE PROMISED|Houdini",
+        "wiki:Harry Houdini",
+        "old theater stage spotlight"
+      ]
+    },
+    {
+      "text": "October 1926, Montreal. A student asks him if it's true he can take any punch to the stomach... and hits him several times before he can brace himself.",
+      "visuals": [
+        "vintage dressing room theater",
+        "card:MONTREAL|1926",
+        "wiki:Harry Houdini"
+      ]
+    },
+    {
+      "text": "He kept performing in pain, but his appendix had burst. He died on October thirty-first: Halloween.",
+      "visuals": [
+        "old hospital room 1920s",
+        "card:OCTOBER 31|Halloween",
+        "halloween pumpkins night"
+      ]
+    },
+    {
+      "text": "Before he died he agreed on a secret code with his wife Bess: if there was life after death, he would send it. She waited for him at séances every Halloween for ten years. The message never came.",
+      "visuals": [
+        "candle seance table dark",
+        "card:THE SECRET CODE|10 years waiting",
+        "wiki:Bess Houdini"
+      ]
+    },
+    {
+      "text": "Those were ten mysteries people still argue about. Which one was the strangest? Hit like, subscribe and comment which mystery you want us to dig into next.",
+      "visuals": [
+        "card:WHICH ONE IS WORST?|Comment",
+        "wiki:Harry Houdini"
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": []
+}

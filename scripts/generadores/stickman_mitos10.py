@@ -39,13 +39,13 @@ EDISON = [
    LAB, ("¿EDISON?", "EDISON?"), do="shrug", face="smug", pk=EDI, scene="room", cam="zoom_in", fx=["flash"]),
  S("Décadas antes, otros ya habían hecho luz con electricidad. Y en Inglaterra, Joseph Swan mostró su lamparita en mil ochocientos setenta y nueve.",
    "Decades earlier, others had already made light with electricity. And in England, Joseph Swan showed off his bulb in 1879.",
-   LONDON, ("SWAN, 1879", "SWAN, 1879"), do="point", face="shock", pk=EDI, scene="night"),
+   LONDON, ("SWAN, 1879", "SWAN, 1879"), do="point", face="shock", pk=EDI, scene="room"),
  S("Lo que hizo Edison fue mejorarla: probó miles de materiales hasta encontrar un filamento que duraba más de mil horas.",
    "What Edison did was improve it: he tested thousands of materials until he found a filament that lasted over a thousand hours.",
    LAB, ("+1.000 HORAS", "1,000+ HOURS"), do="think", face="normal", pk=EDI, scene="room", fx=["shake"]),
  S("Y al final, Edison y Swan terminaron armando una empresa juntos.",
    "And in the end, Edison and Swan started a company together.",
-   LONDON, ("SOCIOS", "PARTNERS"), do="cheer", face="happy", pk=EDI, scene="night"),
+   LONDON, ("SOCIOS", "PARTNERS"), do="cheer", face="happy", pk=EDI, scene="room"),
 ]
 PIRAMIDES = [
  S("Las pirámides de Egipto no las construyeron esclavos.",

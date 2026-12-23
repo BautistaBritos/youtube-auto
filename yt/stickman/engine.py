@@ -289,6 +289,8 @@ class ActorTrack:
         elif do in MOVES:  # ya llegó
             pose = dict(POSES[s.get("then", "stand")]) if s.get("then") in POSES else pose
         expr = expr or "normal"
+        if CLEAN and getattr(self, "speaker", False) and do in TALK_DOS and s.get("pose", "stand") in TALK_DOS:
+            pose = talk_gesture(pose, do, tl, self.D, self.seed)
         squash = 0.0
         if do == "jump":
             hops = s.get("hops", 2)
@@ -378,6 +380,28 @@ def camera(seg, u, tl, D, focus, zmax=None):
     half_h = H / 2 / z
     cy = clamp(cy, half_h - 100, H - half_h + 100)
     return z, cx, cy
+
+
+# gestos al hablar: en los bloques largos el que narra mueve un brazo cada ~1,7 s (explica, enfatiza, abre las manos),
+# así el plano nunca parece una foto quieta. Sólo en poses tranquilas; el brazo que señala o sostiene algo no se toca.
+TALK_DOS = ("stand", "idle", "point", "think")
+TALK_GEST = (dict(fs=62, fe=58), dict(fs=105, fe=28), dict(bs=-58, be=-62, fs=58, fe=62), dict(fs=35, fe=95))
+TALK_BACK = (dict(bs=-100, be=-30), dict(bs=-60, be=-85))  # para «point»: gesticula con el otro brazo
+
+
+def talk_gesture(pose, do, tl, D, seed):
+    if D < 3.2 or tl < 1.0 or tl > D - 0.5:
+        return pose
+    beat = 1.7
+    n, ph = divmod(tl - 1.0, beat)
+    w = ease(clamp(ph / 0.28)) * (1 - ease(clamp((ph - 0.95) / 0.4)))
+    if w <= 0:
+        return pose
+    k = int(n + seed * 3)
+    g = (TALK_BACK if do == "point" else TALK_GEST)[k % (2 if do == "point" else len(TALK_GEST))]
+    out = Stickman.blend(pose, {**pose, **g}, 0.85 * w)
+    out["lean"] = out.get("lean", 0) + 2.5 * w * (1 if k % 2 else -1)  # el cuerpo acompaña el gesto
+    return out
 
 
 CUT_EVERY = 2.4
@@ -473,6 +497,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
                 a = {**{k: v for k, v in kinds[aid].items() if k in ("type", "color", "band", "outfit", "cloth", "kit")}, **a}
             kinds[aid] = {**kinds.get(aid, {}), **a}
             tr = ActorTrack(a, last_x.get(a.get("id", a.get("type"))), durs[i], rnd, prev=last_tr.get(aid))
+            tr.speaker = tr.type == "stickman" and not any(r.type == "stickman" for r in trs) and a.get("talk", True)
             if land:
                 tr.scale *= 0.48
             trs.append(tr)

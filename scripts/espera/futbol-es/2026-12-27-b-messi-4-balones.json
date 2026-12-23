@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-27-b-messi-4-balones",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Messi ganó 4 Balones de Oro seguidos y nadie volvió a hacerlo",
+  "hook": "4 SEGUIDOS",
+  "thumbnail_text": "4 SEGUIDOS",
+  "music": "sneaky-snitch",
+  "comment_q": "¿Alguien va a ganar 4 seguidos otra vez?",
+  "description": "2009, 2010, 2011 y 2012: Messi ganó cuatro Balones de Oro seguidos. El récord anterior era tres, de Platini. Hoy tiene ocho.",
+  "hashtags": [
+    "#messi",
+    "#balondeoro",
+    "#record",
+    "#barcelona",
+    "#argentina",
+    "#futbol",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "messi 4 balones de oro seguidos",
+    "balon de oro messi",
+    "record balon de oro",
+    "platini 3 balones de oro",
+    "messi 8 balones de oro",
+    "messi 91 goles",
+    "records del futbol",
+    "messi barcelona",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi ganó 4 Balones de Oro seguidos y nadie volvió a hacerlo",
+      "hook": "4 SEGUIDOS",
+      "description": "2009, 2010, 2011 y 2012: Messi ganó cuatro Balones de Oro seguidos. El récord anterior era tres, de Platini. Hoy tiene ocho.",
+      "comment_q": "¿Alguien va a ganar 4 seguidos otra vez?",
+      "loop": "Y por eso hasta hoy",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Messi ganó cuatro Balones de Oro seguidos. Nadie más lo logró.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "4 SEGUIDOS"
+        },
+        {
+          "text": "Antes, el récord era tres seguidos, de Michel Platini, en los años ochenta. Parecía imposible de superar.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "fra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cross",
+              "face": "smug"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "PLATINI: 3"
+        },
+        {
+          "text": "Messi ganó en dos mil nueve, dos mil diez, dos mil once... y en dos mil doce, el año de los noventa y un goles.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.42,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "91 GOLES"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "El cuarto se lo dieron en enero de dos mil trece, en Zúrich. Y con los años llegó a ocho en total.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "8 EN TOTAL"
+        },
+        {
+          "text": "¿Alguien va a ganar cuatro seguidos otra vez? Comentalo.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "¿ALGUIEN MÁS?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ],
+      "serie": {
+        "name": "Récords imposibles del fútbol",
+        "n": 6
+      }
+    }
+  ]
+}

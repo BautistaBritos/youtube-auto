@@ -1,0 +1,242 @@
+{
+  "id": "2026-12-25-g-naruto-sasuke",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Naruto vs Sasuke: ¿quién ganó de verdad en el Valle del Fin?",
+  "hook": "¿QUIÉN GANÓ?",
+  "thumbnail_text": "¿QUIÉN GANÓ?",
+  "music": "hyperfun",
+  "comment_q": "¿Naruto o Sasuke?",
+  "description": "Pelearon dos veces en el Valle del Fin: la primera la ganó Sasuke; en la última los dos perdieron un brazo y Sasuke admitió la derrota.",
+  "hashtags": [
+    "#naruto",
+    "#sasuke",
+    "#versus",
+    "#valledelfin",
+    "#boruto",
+    "#narutoshippuden",
+    "#quienganaria",
+    "#anime",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "naruto vs sasuke",
+    "quien gano naruto o sasuke",
+    "valle del fin",
+    "pelea final naruto sasuke",
+    "rasengan vs chidori",
+    "naruto shippuden",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Naruto vs Sasuke: ¿quién ganó de verdad en el Valle del Fin?",
+      "hook": "¿QUIÉN GANÓ?",
+      "description": "Pelearon dos veces en el Valle del Fin: la primera la ganó Sasuke; en la última los dos perdieron un brazo y Sasuke admitió la derrota.",
+      "comment_q": "¿Naruto o Sasuke?",
+      "music": "hyperfun",
+      "loop": "Por eso la pregunta sigue siendo:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 11
+      },
+      "segments": [
+        {
+          "text": "Naruto y Sasuke pelearon dos veces en el mismo lugar. ¿Quién ganó de verdad?",
+          "bg": "forest:sunset",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "¿QUIÉN GANÓ?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, la primera pelea en el Valle del Fin. Gana Sasuke: deja a Naruto tirado bajo la lluvia y se va de la aldea.",
+          "bg": "forest:night",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "RONDA 1 · VALLE DEL FIN",
+          "round": 0,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.4,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "¡CHIDORI!",
+          "sfx_at": 0.45,
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, años después, en el mismo valle. El Rasengan contra el Chidori. El choque es tan fuerte que los dos pierden un brazo.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.3,
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.72,
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "chip": "RONDA 2 · PELEA FINAL",
+          "round": 1,
+          "props": [
+            {
+              "i": "spiral",
+              "x": 0.5,
+              "y": 0.3,
+              "s": 1.5,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "¡BOOM!",
+          "sfx_at": 0.55,
+          "result": "#9E9E9E",
+          "shot": "full"
+        },
+        {
+          "text": "Ronda tres, la verdad. Tirados en el piso, Sasuke lo dice él mismo: perdió. Y vuelve a la aldea.",
+          "bg": "forest:day",
+          "chars": [
+            {
+              "c": "sasuke",
+              "x": 0.3,
+              "pose": "idle",
+              "face": "flat"
+            },
+            {
+              "c": "naruto",
+              "x": 0.72,
+              "pose": "laugh",
+              "face": "grin"
+            }
+          ],
+          "chip": "RONDA 3 · LA VERDAD",
+          "round": 2,
+          "big": "«PERDÍ»",
+          "big_at": 0.5,
+          "result": "#F07A1A",
+          "shot": "full"
+        },
+        {
+          "text": "Veredicto: uno a uno en peleas. Pero la última la ganó Naruto, y lo admitió el propio Sasuke.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.73,
+              "pose": "hips",
+              "face": "flat"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA NARUTO",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#F07A1A",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "eye_red",
+          "spiral",
+          "star",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

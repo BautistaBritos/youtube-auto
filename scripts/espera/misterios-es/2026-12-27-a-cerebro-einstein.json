@@ -1,0 +1,105 @@
+{
+ "id": "2026-12-27-a-cerebro-einstein",
+ "channel": "misterios-es",
+ "title": "Robaron el cerebro de Einstein y lo guardaron en frascos",
+ "description": "1955: el médico de la autopsia se llevó el cerebro de Einstein sin permiso. En 1978 lo encontraron en frascos, dentro de una caja de sidra.",
+ "comment_q": "¿Para qué querría alguien el cerebro de Einstein?",
+ "tags": [
+  "cerebro de einstein",
+  "einstein",
+  "albert einstein",
+  "thomas harvey",
+  "historias reales",
+  "misterios de la ciencia",
+  "curiosidades de einstein",
+  "historia",
+  "misterios",
+  "datos curiosos",
+  "curiosidades de la historia",
+  "lo que oculto la historia",
+  "historias reales",
+  "sabias que",
+  "documental",
+  "casos reales",
+  "historia oculta",
+  "misterios sin resolver",
+  "historias increibles",
+  "enigmas de la historia",
+  "cosas que no sabias"
+ ],
+ "hashtags": [
+  "#misterios",
+  "#historia",
+  "#historiareal",
+  "#curiosidades",
+  "#datoscuriosos",
+  "#sabiasque",
+  "#misterio",
+  "#documental",
+  "#casosreales",
+  "#loqueocultolahistoria",
+  "#shorts",
+  "#viral"
+ ],
+ "thumbnail_text": "EL CEREBRO DE EINSTEIN",
+ "segments": [],
+ "shorts": [
+  {
+   "title": "Robaron el cerebro de Einstein y lo guardaron en frascos",
+   "description": "1955: el médico de la autopsia se llevó el cerebro de Einstein sin permiso. En 1978 lo encontraron en frascos, dentro de una caja de sidra.",
+   "hook": "EL CEREBRO DE EINSTEIN",
+   "comment_q": "¿Para qué querría alguien el cerebro de Einstein?",
+   "segments": [
+    {
+     "text": "El médico que hizo la autopsia de Einstein se llevó su cerebro a su casa.",
+     "visuals": [
+      "card:SE LO LLEVÓ|1955",
+      "wiki:Albert Einstein",
+      "old hospital"
+     ]
+    },
+    {
+     "text": "Einstein murió en mil novecientos cincuenta y cinco, en Princeton. El patólogo Thomas Harvey le sacó el cerebro en la autopsia, sin pedirle permiso a nadie.",
+     "visuals": [
+      "wiki:Princeton Hospital",
+      "card:SIN PERMISO|WITHOUT PERMISSION",
+      "wiki:Albert Einstein"
+     ]
+    },
+    {
+     "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+     "visuals": [
+      "card:DALE LIKE|y suscribite",
+      "wiki:Albert Einstein"
+     ],
+     "cta": true
+    },
+    {
+     "text": "Lo cortó en pedacitos y lo guardó en frascos. Quería descubrir por qué Einstein era un genio.",
+     "visuals": [
+      "glass jars laboratory",
+      "card:EN FRASCOS|IN JARS",
+      "brain science"
+     ]
+    },
+    {
+     "text": "En mil novecientos setenta y ocho un periodista lo encontró en su casa, adentro de una caja de sidra. ¿Para qué querría alguien el cerebro de Einstein? Comentalo.",
+     "visuals": [
+      "cardboard box",
+      "card:UNA CAJA DE SIDRA|A CIDER BOX",
+      "wiki:Albert Einstein"
+     ]
+    },
+    {
+     "text": "Dale like, suscribite y pedime en los comentarios qué historia querés que cuente.",
+     "visuals": [
+      "card:SUSCRIBITE|Una historia por día",
+      "wiki:Albert Einstein"
+     ],
+     "cta": true
+    }
+   ],
+   "loop": "Y así fue como"
+  }
+ ]
+}

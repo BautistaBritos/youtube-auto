@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-27-a-goku-vegeta",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Goku vs Vegeta: ¿cuántas veces le ganó Vegeta de verdad?",
+  "hook": "¿CUÁNTAS VECES?",
+  "thumbnail_text": "¿CUÁNTAS VECES?",
+  "music": "hyperfun",
+  "comment_q": "¿Goku o Vegeta?",
+  "description": "Saga Saiyajin, saga de Buu y la confesión de Vegeta: «Kakarotto, tú eres el número uno». ¿Cuántas veces le ganó de verdad?",
+  "hashtags": [
+    "#goku",
+    "#vegeta",
+    "#versus",
+    "#dragonball",
+    "#dragonballz",
+    "#majinvegeta",
+    "#quienganaria",
+    "#anime",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "goku vs vegeta",
+    "cuantas veces vegeta le gano a goku",
+    "majin vegeta",
+    "kakarotto eres el numero uno",
+    "dragon ball z",
+    "saga de buu",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Goku vs Vegeta: ¿cuántas veces le ganó Vegeta de verdad?",
+      "hook": "¿CUÁNTAS VECES?",
+      "description": "Saga Saiyajin, saga de Buu y la confesión de Vegeta: «Kakarotto, tú eres el número uno». ¿Cuántas veces le ganó de verdad?",
+      "comment_q": "¿Goku o Vegeta?",
+      "music": "hyperfun",
+      "loop": "Y la pregunta que todos se hacen es:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 13
+      },
+      "segments": [
+        {
+          "text": "¿Cuántas veces le ganó Vegeta a Goku? La respuesta te va a sorprender.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "vegeta",
+              "x": 0.28,
+              "pose": "cross",
+              "face": "angry",
+              "aura": "#2F73E0"
+            },
+            {
+              "c": "goku",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230"
+            }
+          ],
+          "big": "¿CUÁNTAS VECES?",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, la saga Saiyajin. Goku le gana, con ayuda de sus amigos, y Vegeta se escapa en su nave.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F2C230"
+            }
+          ],
+          "chip": "RONDA 1 · SAIYAJIN",
+          "round": 0,
+          "props": [
+            {
+              "i": "fist",
+              "x": 0.68,
+              "y": 0.32,
+              "s": 1.4,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "¡PUM!",
+          "sfx_at": 0.45,
+          "result": "#F2C230",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, la saga de Buu. Vegeta por fin lo noquea... pero de un golpe por la espalda, para pelear solo contra Buu.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "vegeta",
+              "x": 0.4,
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "goku",
+              "x": 0.76,
+              "pose": "scared",
+              "face": "o"
+            }
+          ],
+          "chip": "RONDA 2 · BUU",
+          "round": 1,
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "¡ZAS!",
+          "sfx_at": 0.6,
+          "result": "#2F73E0",
+          "shot": "full"
+        },
+        {
+          "text": "Ronda tres, la confesión. Mirando pelear a Goku contra Buu, Vegeta lo admite: Kakarotto, tú eres el número uno.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "vegeta",
+              "pose": "idle",
+              "face": "flat"
+            }
+          ],
+          "chip": "RONDA 3 · CONFESIÓN",
+          "round": 2,
+          "big": "«TÚ ERES EL N.º 1»",
+          "big_at": 0.55,
+          "big_size": 90,
+          "result": "#F2C230",
+          "shot": "medium"
+        },
+        {
+          "text": "Veredicto: Vegeta le ganó una sola vez, y fue con trampa. Pero nunca dejó de intentarlo.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "vegeta",
+              "x": 0.73,
+              "pose": "cross",
+              "face": "angry"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA GOKU",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "fist",
+          "star",
+          "crown",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

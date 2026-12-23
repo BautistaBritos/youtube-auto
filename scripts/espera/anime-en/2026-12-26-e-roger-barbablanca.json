@@ -1,0 +1,243 @@
+{
+  "id": "2026-12-26-e-roger-barbablanca",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Roger vs Whitebeard: Who Was Really the Strongest Pirate?",
+  "hook": "WHO WAS STRONGER?",
+  "thumbnail_text": "WHO WAS STRONGER?",
+  "music": "hyperfun",
+  "comment_q": "Roger or Whitebeard?",
+  "description": "One Piece's two highest bounties: Roger 5,564,800,000 berries and Whitebeard 5,046,000,000 (ch. 957). Bounty, power and ambition.",
+  "hashtags": [
+    "#roger",
+    "#whitebeard",
+    "#versus",
+    "#onepiece",
+    "#pirateking",
+    "#luffy",
+    "#whowouldwin",
+    "#anime",
+    "#animeuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "roger vs whitebeard",
+    "who was stronger roger or whitebeard",
+    "roger bounty",
+    "gol d roger",
+    "whitebeard",
+    "one piece chapter 957",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Roger vs Whitebeard: Who Was Really the Strongest Pirate?",
+      "hook": "WHO WAS STRONGER?",
+      "description": "One Piece's two highest bounties: Roger 5,564,800,000 berries and Whitebeard 5,046,000,000 (ch. 957). Bounty, power and ambition.",
+      "comment_q": "Roger or Whitebeard?",
+      "music": "hyperfun",
+      "loop": "So the big question remains:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 12
+      },
+      "segments": [
+        {
+          "text": "Roger against Whitebeard: the two highest bounties in One Piece. Who was stronger?",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "grin",
+              "aura": "#C62828"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.74,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "big": "WHO WAS STRONGER?",
+          "big_size": 96,
+          "fx": [
+            "flash",
+            "quake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Round one, bounty. Roger was worth over five and a half billion berries. Whitebeard, just over five billion.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "roger",
+              "pose": "laugh",
+              "face": "laugh",
+              "aura": "#C62828"
+            }
+          ],
+          "chip": "ROUND 1 · BOUNTY",
+          "round": 0,
+          "props": [
+            {
+              "i": "coins",
+              "x": 0.68,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "big": "5,564,800,000",
+          "big_at": 0.4,
+          "big_size": 92,
+          "result": "#C62828",
+          "shot": "medium"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round two, power. Whitebeard has the Tremor Fruit. And when Roger died, the world called him the strongest man alive.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "ROUND 2 · POWER",
+          "round": 1,
+          "props": [
+            {
+              "i": "fruit_quake",
+              "x": 0.68,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "CRACK!",
+          "sfx_at": 0.55,
+          "result": "#F4F4F4",
+          "shot": "medium"
+        },
+        {
+          "text": "Round three, ambition. Roger reached the end of the sea and found the treasure. Whitebeard never wanted it: he said his family was his treasure.",
+          "bg": "sea:sunset",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.3,
+              "pose": "point",
+              "face": "grin"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.73,
+              "pose": "cross",
+              "face": "smile"
+            }
+          ],
+          "chip": "ROUND 3 · AMBITION",
+          "round": 2,
+          "props": [
+            {
+              "i": "crown",
+              "x": 0.5,
+              "y": 0.3,
+              "s": 1.3,
+              "at": 0.3
+            }
+          ],
+          "result": "#C62828",
+          "shot": "full"
+        },
+        {
+          "text": "Verdict: by bounty and by reaching the end, Roger wins. But only just.",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "roger",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "grin",
+              "aura": "#C62828"
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.73,
+              "pose": "laugh",
+              "face": "laugh"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "ROGER WINS",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#C62828",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "coins",
+          "fruit_quake",
+          "crown",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

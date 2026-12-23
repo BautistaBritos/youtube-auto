@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-27-b-messi-4-balones",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Messi Won 4 Ballon d'Ors in a Row. No One Else Ever Has",
+  "hook": "4 IN A ROW",
+  "thumbnail_text": "4 IN A ROW",
+  "music": "sneaky-snitch",
+  "comment_q": "Will anyone win 4 in a row again?",
+  "description": "2009, 2010, 2011 and 2012: Messi won four Ballon d'Ors in a row. The previous record was three, by Platini. He now has eight.",
+  "hashtags": [
+    "#messi",
+    "#ballondor",
+    "#record",
+    "#barcelona",
+    "#argentina",
+    "#football",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "messi 4 ballon dor in a row",
+    "messi ballon dor",
+    "ballon dor record",
+    "platini three ballon dor",
+    "messi 8 ballon dor",
+    "messi 91 goals",
+    "football records",
+    "messi barcelona",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi Won 4 Ballon d'Ors in a Row. No One Else Ever Has",
+      "hook": "4 IN A ROW",
+      "description": "2009, 2010, 2011 and 2012: Messi won four Ballon d'Ors in a row. The previous record was three, by Platini. He now has eight.",
+      "comment_q": "Will anyone win 4 in a row again?",
+      "loop": "And that's why to this day",
+      "music": "sneaky-snitch",
+      "segments": [
+        {
+          "text": "Messi won four Ballon d'Ors in a row. Nobody else has ever done it.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "4 IN A ROW"
+        },
+        {
+          "text": "Before that, the record was three in a row, by Michel Platini, in the eighties. It looked impossible to beat.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "fra10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1F3A93",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "10"
+              },
+              "x": 0.35,
+              "do": "cross",
+              "face": "smug"
+            },
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.7,
+              "do": "think",
+              "face": "normal",
+              "facing": "left",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "PLATINI: 3"
+        },
+        {
+          "text": "Messi won in 2009, 2010, 2011... and in 2012, the year of his ninety-one goals.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.42,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "91 GOALS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Camp Nou stadium in Barcelona at night, packed crowd, floodlights, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "He got the fourth one in January 2013, in Zurich. And over the years he reached eight in total.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "8 IN TOTAL"
+        },
+        {
+          "text": "Will anyone ever win four in a row again? Tell me.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "ANYONE ELSE?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "elegant awards gala hall in Zurich with golden lights, red carpet and a stage with a golden ball trophy",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "messi",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#A50044",
+              "kit": {
+                "stripe": "#004D98",
+                "shorts": "#004D98",
+                "numcol": "#FFD400",
+                "socks": "#004D98",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#5D4037",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ],
+      "serie": {
+        "name": "Impossible Football Records",
+        "n": 6
+      }
+    }
+  ]
+}

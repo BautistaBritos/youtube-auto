@@ -1,0 +1,414 @@
+{
+  "id": "2026-12-25-a-10-misterios-famosos",
+  "channel": "misterios-es",
+  "title": "10 misterios famosos sin resolver (y el último es el peor)",
+  "description": "Ötzi, Roanoke, D. B. Cooper, el Vuelo 19, Jack el Destripador, Amelia Earhart, el robo de la Mona Lisa, la oreja de Van Gogh, Houdini y la foto más famosa de Nueva York: diez misterios reales, con lo que se sabe y lo que no. Capítulos en la barra del video.",
+  "comment_q": "¿Cuál de los diez te pareció el más raro?",
+  "tags": [
+    "misterios sin resolver",
+    "misterios de la historia",
+    "jack el destripador",
+    "amelia earhart",
+    "robo de la mona lisa",
+    "houdini",
+    "colonia perdida de roanoke",
+    "db cooper",
+    "vuelo 19",
+    "triangulo de las bermudas",
+    "otzi el hombre de hielo",
+    "almuerzo en el rascacielos",
+    "casos reales",
+    "misterios famosos",
+    "historia oculta",
+    "documental de misterios"
+  ],
+  "hashtags": [
+    "#misterios",
+    "#historia",
+    "#misteriossinresolver",
+    "#jackeldestripador",
+    "#ameliaearhart",
+    "#monalisa",
+    "#houdini",
+    "#roanoke",
+    "#dbcooper",
+    "#triangulodelasbermudas",
+    "#otzi",
+    "#vangogh",
+    "#casosreales",
+    "#loqueoculto"
+  ],
+  "thumbnail_text": "10 MISTERIOS",
+  "thumbnails": [
+    {
+      "bg": "wiki:Jack the Ripper",
+      "inset": "wiki:Amelia Earhart",
+      "text": "*10 MISTERIOS* / SIN RESOLVER",
+      "highlight": "#FFC107",
+      "badge": "10 CASOS REALES"
+    },
+    {
+      "bg": "wiki:Mona Lisa",
+      "inset": "wiki:Harry Houdini",
+      "text": "EL ÚLTIMO / *ES EL PEOR*",
+      "highlight": "#FF3B30",
+      "badge": "10 CASOS REALES"
+    }
+  ],
+  "segments": [
+    {
+      "text": "Un hombre asesinado hace cinco mil años, una colonia entera que desaparece, un secuestrador que salta de un avión y nunca aparece. Acá van diez misterios famosos que nadie pudo resolver del todo. Quedate hasta el final, que el último es el más raro.",
+      "visuals": [
+        "card:10 MISTERIOS|10 CASOS REALES",
+        "wiki:Ötzi",
+        "wiki:Jack the Ripper",
+        "wiki:Amelia Earhart"
+      ]
+    },
+    {
+      "text": "Número uno. Lo asesinaron hace cinco mil trescientos años. Y la flecha todavía está adentro de su cuerpo.",
+      "visuals": [
+        "card:5.300 AÑOS|Asesinado",
+        "wiki:Ötzi the Iceman",
+        "snowy alps mountains"
+      ]
+    },
+    {
+      "text": "Mil novecientos noventa y uno: dos turistas encuentran un cuerpo congelado en los Alpes. Pensaron que era un alpinista. Era Ötzi, un hombre de la Edad del Cobre.",
+      "visuals": [
+        "snowy alps mountains",
+        "card:1991|Los Alpes",
+        "glacier ice"
+      ]
+    },
+    {
+      "text": "Diez años después, una radiografía mostró algo que nadie había visto: una punta de flecha de piedra clavada en el hombro. Le cortó una arteria y murió desangrado.",
+      "visuals": [
+        "x ray scan",
+        "card:LA FLECHA|En el hombro",
+        "flint arrowhead"
+      ]
+    },
+    {
+      "text": "Y hasta se sabe su última comida: carne de cabra montés, poco antes de morir.",
+      "visuals": [
+        "mountain goat ibex",
+        "card:ÚLTIMA COMIDA|Cabra montés",
+        "wiki:Ötzi the Iceman"
+      ]
+    },
+    {
+      "text": "Número dos. Es una de las fotos más famosas de la historia... y casi nadie sabe quiénes son los hombres que aparecen.",
+      "visuals": [
+        "card:¿QUIÉNES SON?|1932",
+        "steel beam construction 1930s new york",
+        "new york skyline old"
+      ]
+    },
+    {
+      "text": "Once obreros almorzando sentados en una viga, a cientos de metros de altura, sin ningún arnés. Nueva York, septiembre de mil novecientos treinta y dos.",
+      "visuals": [
+        "steel beam construction 1930s new york",
+        "card:SIN ARNÉS|11 obreros",
+        "skyscraper construction workers"
+      ]
+    },
+    {
+      "text": "Muchos creen que es el Empire State, pero no: es el edificio RCA, en el Rockefeller Center. Y la foto fue preparada para promocionar el edificio.",
+      "visuals": [
+        "wiki:Rockefeller Center",
+        "card:NO ES EL EMPIRE|Es el RCA",
+        "new york skyline old"
+      ]
+    },
+    {
+      "text": "Ni siquiera se sabe con seguridad quién la sacó.",
+      "visuals": [
+        "vintage camera",
+        "card:¿TE SENTÁS?|Sin arnés",
+        "skyscraper construction workers"
+      ]
+    },
+    {
+      "text": "Número tres. Desaparecieron más de cien personas, y lo único que dejaron fue una palabra tallada en madera.",
+      "visuals": [
+        "card:115 PERSONAS|Desaparecidas",
+        "wiki:Croatoan Roanoke",
+        "old wooden palisade forest"
+      ]
+    },
+    {
+      "text": "Roanoke, mil quinientos ochenta y siete: unos ciento quince colonos ingleses se instalan en lo que hoy es Carolina del Norte. Su gobernador, John White, viaja a Inglaterra a buscar provisiones.",
+      "visuals": [
+        "wiki:Roanoke Colony",
+        "old sailing ship atlantic",
+        "card:1587|Roanoke"
+      ]
+    },
+    {
+      "text": "Por una guerra en Europa tarda tres años en volver. Cuando llega, en mil quinientos noventa, el pueblo está vacío. Sin cuerpos, sin señales de pelea.",
+      "visuals": [
+        "empty forest village",
+        "card:1590|Vacío",
+        "foggy forest"
+      ]
+    },
+    {
+      "text": "Solo encuentra las letras C R O en un árbol, y la palabra Croatoan tallada en un poste. Una tormenta no lo dejó seguir buscando.",
+      "visuals": [
+        "wiki:Croatoan Roanoke",
+        "card:CROATOAN|La única pista",
+        "storm sea ship"
+      ]
+    },
+    {
+      "text": "Número cuatro. Secuestró un avión, saltó en paracaídas con doscientos mil dólares... y nunca más lo encontraron.",
+      "visuals": [
+        "card:200.000 DÓLARES|Y un salto",
+        "wiki:D. B. Cooper sketch",
+        "airplane night clouds"
+      ]
+    },
+    {
+      "text": "Mil novecientos setenta y uno. Un hombre de traje que se hacía llamar Dan Cooper le muestra a una azafata lo que parece una bomba, y pide doscientos mil dólares y cuatro paracaídas.",
+      "visuals": [
+        "vintage airplane cabin",
+        "card:4 PARACAÍDAS|1971",
+        "wiki:D. B. Cooper sketch"
+      ]
+    },
+    {
+      "text": "Le dan todo en Seattle, el avión vuelve a despegar, y en plena noche, bajo la lluvia, abre la puerta trasera y salta. Nunca apareció.",
+      "visuals": [
+        "rainy night forest",
+        "card:SALTÓ|En plena noche",
+        "parachute sky"
+      ]
+    },
+    {
+      "text": "Nueve años después, un nene encontró casi seis mil dólares del rescate enterrados en la orilla de un río. El FBI cerró el caso sin saber quién era.",
+      "visuals": [
+        "river bank sand",
+        "card:FBI|Caso cerrado",
+        "old dollar bills"
+      ]
+    },
+    {
+      "text": "Número cinco. Desaparecieron cinco aviones... y el avión que salió a buscarlos también desapareció.",
+      "visuals": [
+        "card:5 AVIONES|Desaparecidos",
+        "wiki:TBM Avenger formation",
+        "ocean storm clouds"
+      ]
+    },
+    {
+      "text": "Cinco de diciembre de mil novecientos cuarenta y cinco. Cinco bombarderos de la Marina de Estados Unidos despegan de Florida en un vuelo de práctica. Catorce hombres.",
+      "visuals": [
+        "wiki:TBM Avenger formation",
+        "vintage airfield florida",
+        "card:VUELO 19|1945"
+      ]
+    },
+    {
+      "text": "El líder se desorienta, las brújulas parecen fallar, y nunca vuelven. Esa noche sale un hidroavión a buscarlos con trece tripulantes. Tampoco vuelve.",
+      "visuals": [
+        "wiki:PBM Mariner",
+        "night ocean dark",
+        "card:27 HOMBRES|Ninguno volvió"
+      ]
+    },
+    {
+      "text": "La explicación más probable: se perdieron y se quedaron sin combustible, y el hidroavión habría explotado en el aire. Pero así nació la leyenda del Triángulo de las Bermudas.",
+      "visuals": [
+        "bermuda triangle map",
+        "card:¿EL TRIÁNGULO?|Leyenda",
+        "ocean storm clouds"
+      ]
+    },
+    {
+      "text": "Si te están gustando estos misterios, dale like y suscribite: subimos casos así todos los días. Y ahora, el siguiente.",
+      "visuals": [
+        "card:LIKE|+ SUSCRIBITE",
+        "wiki:Mona Lisa"
+      ],
+      "cta": true
+    },
+    {
+      "text": "Número seis. Jack el Destripador le mandaba cartas a la policía. Y aun así, nunca lo atraparon.",
+      "visuals": [
+        "card:NUNCA LO ATRAPARON|1888",
+        "foggy victorian london street",
+        "wiki:Jack the Ripper letter"
+      ]
+    },
+    {
+      "text": "Londres, mil ochocientos ochenta y ocho, barrio de Whitechapel. Entre agosto y noviembre aparecen cinco mujeres asesinadas, siempre de noche y en la niebla.",
+      "visuals": [
+        "wiki:Whitechapel 1888",
+        "card:WHITECHAPEL|1888",
+        "gas lamp foggy alley"
+      ]
+    },
+    {
+      "text": "Llegaron cartas firmadas con ese nombre. Una decía venir desde el infierno, y traía medio riñón humano adentro de una caja.",
+      "visuals": [
+        "wiki:From Hell letter",
+        "card:DESDE EL INFIERNO|Medio riñón",
+        "old letter ink"
+      ]
+    },
+    {
+      "text": "Hubo más de cien sospechosos. En dos mil catorce, un análisis de ADN apuntó a un barbero polaco, Aaron Kosminski, pero muchos expertos no lo aceptan.",
+      "visuals": [
+        "old police files",
+        "card:+100 SOSPECHOSOS|Y ningún culpable",
+        "foggy victorian london street"
+      ]
+    },
+    {
+      "text": "Número siete. Su último mensaje fue: debemos estar sobre ustedes, pero no los vemos. Después, silencio.",
+      "visuals": [
+        "card:EL ÚLTIMO MENSAJE|1937",
+        "wiki:Amelia Earhart",
+        "vintage airplane over pacific ocean"
+      ]
+    },
+    {
+      "text": "Dos de julio de mil novecientos treinta y siete. Amelia Earhart, la aviadora más famosa del mundo, intentaba dar la vuelta al planeta junto a su navegante, Fred Noonan.",
+      "visuals": [
+        "wiki:Amelia Earhart Lockheed Electra",
+        "card:02/07/1937|La vuelta al mundo",
+        "vintage airfield 1930s"
+      ]
+    },
+    {
+      "text": "Buscaban una isla diminuta en medio del Pacífico, Howland. Por radio dijeron que les quedaba poco combustible... y nunca más se supo de ellos, pese a una búsqueda enorme de la Marina.",
+      "visuals": [
+        "tiny island pacific ocean aerial",
+        "card:HOWLAND|Una isla diminuta",
+        "old navy ship searching sea"
+      ]
+    },
+    {
+      "text": "En mil novecientos cuarenta aparecieron huesos en otra isla, Nikumaroro. Un estudio de dos mil dieciocho dijo que se parecen mucho a los de Earhart. Pero no está confirmado.",
+      "visuals": [
+        "deserted tropical island beach",
+        "card:¿LOS HUESOS?|Nikumaroro",
+        "wiki:Amelia Earhart"
+      ]
+    },
+    {
+      "text": "Número ocho. Robaron la Mona Lisa del Louvre... y nadie se dio cuenta por más de un día.",
+      "visuals": [
+        "card:ROBADA|1911",
+        "wiki:Mona Lisa",
+        "louvre museum gallery empty wall"
+      ]
+    },
+    {
+      "text": "Agosto de mil novecientos once. Un lunes, con el museo cerrado, un ex empleado italiano, Vincenzo Peruggia, descuelga el cuadro y sale caminando con él escondido bajo la ropa.",
+      "visuals": [
+        "wiki:Vincenzo Peruggia",
+        "card:21/08/1911|Museo cerrado",
+        "paris street 1911"
+      ]
+    },
+    {
+      "text": "La policía arrestó al poeta Apollinaire e interrogó a un joven pintor: Pablo Picasso. Los dos eran inocentes. El cuadro estuvo desaparecido más de dos años.",
+      "visuals": [
+        "wiki:Pablo Picasso 1908",
+        "card:¿PICASSO?|Interrogado",
+        "old police station paris"
+      ]
+    },
+    {
+      "text": "Apareció en Florencia cuando Peruggia intentó venderlo. Y ahí está lo increíble: antes del robo no era el cuadro más famoso del mundo. El robo la volvió famosa.",
+      "visuals": [
+        "wiki:Mona Lisa",
+        "card:LA HIZO FAMOSA|El robo",
+        "florence old city"
+      ]
+    },
+    {
+      "text": "Número nueve. Van Gogh no se cortó un pedacito de oreja.",
+      "visuals": [
+        "card:CASI TODA|La oreja",
+        "wiki:Self-Portrait with Bandaged Ear",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "Se cortó casi toda. Y después se la regaló a una chica.",
+      "visuals": [
+        "card:CASI TODA|La oreja",
+        "wiki:Self-Portrait with Bandaged Ear",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "Veintitrés de diciembre de mil ochocientos ochenta y ocho, en Arlés, Francia. Después de una pelea con su amigo, el pintor Gauguin, Van Gogh se corta la oreja con una navaja.",
+      "visuals": [
+        "wiki:Arles France old town",
+        "card:23/12/1888|Arlés",
+        "old french street night"
+      ]
+    },
+    {
+      "text": "Durante más de cien años se dijo que fue solo el lóbulo. En dos mil dieciséis, una investigadora encontró un dibujo del médico que lo atendió: faltaba casi toda la oreja.",
+      "visuals": [
+        "old medical drawing",
+        "card:2016|El dibujo del médico",
+        "old archive documents"
+      ]
+    },
+    {
+      "text": "Y se la entregó a Gabrielle, una joven que trabajaba limpiando en un burdel.",
+      "visuals": [
+        "wiki:Self-Portrait with Bandaged Ear",
+        "card:¿LO SABÍAS?|Casi toda",
+        "starry night sky village"
+      ]
+    },
+    {
+      "text": "Número diez. El mago más famoso del mundo murió por una trompada. Y prometió volver del más allá.",
+      "visuals": [
+        "card:PROMETIÓ VOLVER|Houdini",
+        "wiki:Harry Houdini",
+        "old theater stage spotlight"
+      ]
+    },
+    {
+      "text": "Octubre de mil novecientos veintiséis, Montreal. Un estudiante le pregunta si es verdad que aguanta cualquier golpe en el estómago... y le pega varias veces antes de que se pueda preparar.",
+      "visuals": [
+        "vintage dressing room theater",
+        "card:MONTREAL|1926",
+        "wiki:Harry Houdini"
+      ]
+    },
+    {
+      "text": "Siguió actuando con dolor, pero tenía el apéndice reventado. Murió el treinta y uno de octubre: en Halloween.",
+      "visuals": [
+        "old hospital room 1920s",
+        "card:31 DE OCTUBRE|Halloween",
+        "halloween pumpkins night"
+      ]
+    },
+    {
+      "text": "Antes de morir acordó un código secreto con su esposa Bess: si había vida después de la muerte, se lo iba a mandar. Ella lo esperó en sesiones espiritistas cada Halloween, durante diez años. El mensaje nunca llegó.",
+      "visuals": [
+        "candle seance table dark",
+        "card:EL CÓDIGO SECRETO|10 años esperando",
+        "wiki:Bess Houdini"
+      ]
+    },
+    {
+      "text": "Esos fueron diez misterios que todavía se discuten. ¿Cuál te pareció el más raro? Dale like, suscribite y comentá qué misterio querés que investiguemos en el próximo video.",
+      "visuals": [
+        "card:¿CUÁL ES EL PEOR?|Comentá",
+        "wiki:Harry Houdini"
+      ],
+      "cta": true
+    }
+  ],
+  "shorts": []
+}

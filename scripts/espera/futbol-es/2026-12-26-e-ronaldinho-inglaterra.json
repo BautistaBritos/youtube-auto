@@ -1,0 +1,317 @@
+{
+  "id": "2026-12-26-e-ronaldinho-inglaterra",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "Ronaldinho eliminó a Inglaterra de tiro libre... y lo echaron",
+  "hook": "¿A PROPÓSITO?",
+  "thumbnail_text": "¿A PROPÓSITO?",
+  "music": "funky-chunk",
+  "comment_q": "¿Centro o golazo?",
+  "description": "Mundial 2002: tiro libre de Ronaldinho desde 35 metros por encima de Seaman, 2-1 a Inglaterra, roja 7 minutos después y Brasil campeón. ¿Centro o golazo?",
+  "hashtags": [
+    "#ronaldinho",
+    "#brasil",
+    "#mundial2002",
+    "#inglaterra",
+    "#tirolibre",
+    "#golazo",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "ronaldinho inglaterra 2002",
+    "tiro libre de ronaldinho",
+    "ronaldinho seaman",
+    "brasil inglaterra mundial 2002",
+    "ronaldinho roja",
+    "brasil campeon 2002",
+    "centro o gol ronaldinho",
+    "goles de ronaldinho",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ronaldinho eliminó a Inglaterra de tiro libre... y lo echaron",
+      "hook": "¿A PROPÓSITO?",
+      "description": "Mundial 2002: tiro libre de Ronaldinho desde 35 metros por encima de Seaman, 2-1 a Inglaterra, roja 7 minutos después y Brasil campeón. ¿Centro o golazo?",
+      "comment_q": "¿Centro o golazo?",
+      "loop": "Y hasta hoy se discute",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "¿Ronaldinho le hizo este gol a Inglaterra a propósito? Nadie lo sabe.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "happy",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "¿A PROPÓSITO?"
+        },
+        {
+          "text": "Mundial dos mil dos, cuartos de final. Inglaterra ganaba uno a cero, y empató Rivaldo después de una jugada de Ronaldinho.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "1-1"
+        },
+        {
+          "text": "Minuto cincuenta: tiro libre desde unos treinta y cinco metros. Ronaldinho le pega por arriba del arquero Seaman... y se mete.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡GOL! 2-1"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Siete minutos después lo echaron por una plancha. Brasil jugó con diez... y terminó campeón del mundo.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "smug",
+              "prop": "red"
+            },
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "ROJA"
+        },
+        {
+          "text": "Él dijo que la quiso tirar por arriba. Beckham jura que fue un centro. ¿Vos qué decís: centro o golazo? Comentalo.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "¿CENTRO O GOLAZO?"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

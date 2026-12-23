@@ -1,0 +1,318 @@
+{
+  "id": "2026-12-26-e-ronaldinho-inglaterra",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Ronaldinho Knocked Out England With a Free Kick... Then a Red",
+  "hook": "ON PURPOSE?",
+  "thumbnail_text": "ON PURPOSE?",
+  "music": "funky-chunk",
+  "comment_q": "Cross or wonder goal?",
+  "description": "2002 World Cup: Ronaldinho's 35-meter free kick over Seaman, 2-1 against England, a red card seven minutes later and Brazil won it all. Cross or wonder goal?",
+  "hashtags": [
+    "#ronaldinho",
+    "#brazil",
+    "#worldcup2002",
+    "#england",
+    "#freekick",
+    "#golazo",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "ronaldinho england 2002",
+    "ronaldinho free kick",
+    "ronaldinho seaman",
+    "brazil vs england 2002 world cup",
+    "ronaldinho red card",
+    "brazil 2002 champions",
+    "ronaldinho cross or shot",
+    "ronaldinho goals",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ronaldinho Knocked Out England With a Free Kick... Then a Red",
+      "hook": "ON PURPOSE?",
+      "description": "2002 World Cup: Ronaldinho's 35-meter free kick over Seaman, 2-1 against England, a red card seven minutes later and Brazil won it all. Cross or wonder goal?",
+      "comment_q": "Cross or wonder goal?",
+      "loop": "And people still argue",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Ronaldinho scored against England at a World Cup... and nobody knows if he meant it.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "kick",
+              "face": "happy",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "ON PURPOSE?"
+        },
+        {
+          "text": "World Cup 2002, quarterfinal. England were up one-nil, and Rivaldo equalized after a run by Ronaldinho.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.35,
+              "do": "run",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "facepalm",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "pop": "1-1"
+        },
+        {
+          "text": "Minute fifty: a free kick from about thirty-five meters. Ronaldinho lifts it over goalkeeper Seaman... and it goes in.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            },
+            {
+              "id": "eng1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#1A237E",
+                "numcol": "#1A237E",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "GOAL! 2-1"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Seven minutes later he was sent off for a reckless tackle. Brazil played with ten... and went on to win the World Cup.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ref",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#141414",
+              "kit": {
+                "shorts": "#141414",
+                "numcol": "#FFFFFF",
+                "num": ""
+              },
+              "x": 0.35,
+              "do": "hold",
+              "face": "smug",
+              "prop": "red"
+            },
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.7,
+              "do": "facepalm",
+              "face": "sad",
+              "facing": "left",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "RED CARD"
+        },
+        {
+          "text": "He said he meant to go over the keeper. Beckham swears it was a cross. What do you think: cross or wonder goal? Tell me.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "shrug",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "pop": "CROSS OR GOLAZO?"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "Shizuoka stadium in Japan in 2002 World Cup, sunny afternoon, crowd in yellow and white, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "ronaldinho",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "11"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "long"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}
