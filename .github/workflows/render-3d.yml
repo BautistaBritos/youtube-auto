@@ -1,0 +1,50 @@
+name: "Short 3D de prueba (no sube a YouTube)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: "Guion en scripts/tres/"
+        default: scripts/tres/gol-del-siglo.json
+      voz:
+        description: "Voz (una de las del guion)"
+        default: es-AR-TomasNeural
+      fps:
+        default: "60"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts numpy
+          npm install --no-save --silent three playwright
+          npx playwright install --with-deps chromium
+      - env:
+          GUION: ${{ inputs.guion }}
+          VOZ: ${{ inputs.voz }}
+          FPS: ${{ inputs.fps }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m yt.tres.voz "$GUION"
+          id=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$GUION")
+          esc=$(python -c "import json,sys;print(json.load(open(sys.argv[1]))['escena'])" "$GUION")
+          mkdir -p salida
+          python -m yt.tres.audio voz "previews/tres/voz/$id/$VOZ.mp3" "previews/tres/voz/$id/$VOZ.json" "salida/$id"
+          node yt/tres/render.mjs "$esc" "salida/$id.json" "salida/$id-mudo.mp4" --fps "$FPS" --crf 20
+          python -m yt.tres.audio mezcla "salida/$id.wav" "salida/$id-mudo.info.json" "salida/$id-mudo.mp4" "salida/$id.mp4"
+          gh release create "tres-${{ github.run_number }}" "salida/$id.mp4" --prerelease --title "Prueba 3D: $id" --notes "Prueba del motor 3D. No está publicada en YouTube."

@@ -1,0 +1,362 @@
+"""Sonido del motor 3D: ajusta silencios de la voz, sintetiza ambiente/efectos/música y mezcla todo.
+
+python -m yt.tres.audio voz base.mp3 base.json salida      -> salida.wav + salida.json (sin silencios muertos)
+python -m yt.tres.audio mezcla voz.wav info.json video.mp4 final.mp4
+"""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+
+SR = 48000
+SFX = Path(__file__).resolve().parents[2] / "assets/sfx"
+
+
+def leer(p, ch=1):
+    r = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(p), "-f", "f32le", "-ac", str(ch), "-ar", str(SR), "-"], capture_output=True, check=True)
+    a = np.frombuffer(r.stdout, np.float32)
+    return a.reshape(-1, ch) if ch > 1 else a
+
+
+def escribir(p, a):
+    a = np.asarray(a, np.float32)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2" if a.ndim > 1 else "1", "-i", "-", str(p)], input=a.tobytes(), check=True)
+
+
+def ajustar_voz(mp3, js, sal, pausa=.26, entre=.3):
+    """Recorta los silencios largos entre frases (las voces dejan ~0,8 s) y corre los tiempos de las palabras."""
+    a, d = leer(mp3), json.loads(Path(js).read_text(encoding="utf-8"))
+    fin_linea = {ln[-1][0] for ln in d["lineas"]}
+    w, cortes = d["palabras"], []
+    if w[0][0] > .06:
+        cortes.append((0, w[0][0] - .06))
+    for p, q in zip(w, w[1:]):
+        mx = entre if p[0] in fin_linea else pausa
+        if q[0] - p[1] > mx + .04:
+            ini = p[1] + mx * .62
+            cortes.append((ini, q[0] - mx * .38))
+    out, pos, f = [], 0, int(.012 * SR)
+    for i, z in cortes + [(w[-1][1] + .16, len(a) / SR)]:
+        s = a[int(pos * SR):int(i * SR)].copy()
+        if len(s) > 2 * f:
+            s[:f] *= np.linspace(0, 1, f)
+            s[-f:] *= np.linspace(1, 0, f)
+        out.append(s)
+        pos = z
+    mover = lambda t: round(t - sum(min(max(t - i, 0), z - i) for i, z in cortes), 3)
+    fx = lambda ws: [[mover(x[0]), mover(x[1]), x[2]] for x in ws]
+    escribir(sal + ".wav", np.concatenate(out))
+    Path(sal + ".json").write_text(json.dumps({"palabras": fx(w), "lineas": [fx(x) for x in d["lineas"]]}, ensure_ascii=False), encoding="utf-8")
+
+
+rng = np.random.default_rng(7)
+T = lambda s: np.arange(int(s * SR)) / SR
+
+
+def ruido(s, lo, hi, forma=1.):
+    n = int(s * SR)
+    f = np.fft.rfftfreq(n, 1 / SR)
+    m = 1 / (1 + (lo / np.maximum(f, 1)) ** 4) / (1 + (f / hi) ** 4) / np.maximum(f, 40) ** (forma * .5)
+    x = np.fft.irfft(np.fft.rfft(rng.standard_normal(n)) * m, n)
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def paso(x, lo, hi):
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    return np.fft.irfft(np.fft.rfft(x) / (1 + (lo / np.maximum(f, 1)) ** 4) / (1 + (f / hi) ** 4), len(x))
+
+
+def env(s, a, d):
+    t = T(s)
+    return np.minimum(1, t / max(a, 1e-4)) * np.exp(-np.maximum(0, t - a) / d)
+
+
+def lento(s, vel):
+    n = int(s * vel) + 3
+    return np.interp(T(s) * vel, np.arange(n), rng.random(n))
+
+
+def gente(s):
+    """Murmullo de estadio: muchas 'voces' de ruido con formantes que suben y bajan."""
+    x = sum(ruido(s, lo, lo * 1.7, .4) * (.35 + .65 * lento(s, v)) * g for lo, v, g in ((260, 1.1, 1), (430, 1.7, .9), (700, 2.3, .8), (1150, 3.1, .5), (1900, 4, .25)))
+    return x / np.abs(x).max()
+
+
+def tono(f, s, arm=(1, .5, .25), det=0.):
+    t = T(s)
+    return sum(a * np.sin(2 * np.pi * f * (k + 1) * t * (1 + det) + k) for k, a in enumerate(arm))
+
+
+def archivo(n):
+    return lambda: leer(SFX / f"{n}.wav").astype(np.float64)
+
+
+def _grave():
+    t = T(1.1)
+    return np.sin(2 * np.pi * (38 * t + 60 * (1 - np.exp(-t * 14)) / 14)) * env(1.1, .003, .3) + .5 * ruido(1.1, 60, 900) * env(1.1, .001, .05)
+
+
+def _patada():
+    t = T(.35)
+    return np.sin(2 * np.pi * (75 * t + 190 * (1 - np.exp(-t * 40)) / 40)) * env(.35, .001, .07) + .7 * ruido(.35, 700, 4500) * env(.35, .001, .018)
+
+
+def _toque():
+    return .8 * _patada()[:int(.16 * SR)] * np.linspace(1, 0, int(.16 * SR))
+
+
+def _zas(s=.42, lo=500):
+    n = ruido(s, lo, 5200, .2)
+    return n * np.exp(-((T(s) - s * .5) / (s * .17)) ** 2)
+
+
+def _subida(s):
+    t = T(s)
+    e = (t / s) ** 2.6
+    f = 160 * 2 ** (2.4 * (t / s) ** 1.6)
+    return (.55 * ruido(s, 500, 9000, .2) + .3 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * e
+
+
+def _ohh():
+    return gente(1.7) * env(1.7, .22, .5)
+
+
+def _rugido():
+    x = gente(6) + .6 * ruido(6, 900, 4200, .3) * (.6 + .4 * lento(6, 7))
+    return x * env(6, .16, 2.6)
+
+
+def _latido():
+    x = np.zeros(int(1.5 * SR))
+    for t0, g in ((0, 1), (.2, .7), (.78, 1), (.98, .7)):
+        i, k = int(t0 * SR), T(.25)
+        x[i:i + len(k)] += g * np.sin(2 * np.pi * (46 * k + 1.2 * (1 - np.exp(-k * 30)))) * env(.25, .006, .07)
+    return x
+
+
+def _red():
+    return ruido(.7, 1800, 8500, .1) * env(.7, .03, .13) * (.6 + .4 * lento(.7, 40))
+
+
+def _barrida():
+    return ruido(.75, 300, 3600, .5) * env(.75, .05, .2) * (.6 + .4 * lento(.75, 45))
+
+
+def _tachado():
+    return _zas(.16, 1800) * .7 + np.pad(_patada() * .45, (0, 0))[:int(.16 * SR)]
+
+
+def _brillo():
+    return sum(np.pad(tono(f, 1.3, (1, .2)) * env(1.3, .002, .4), (int(i * .055 * SR), 0))[:int(1.3 * SR)] for i, f in enumerate((1047, 1319, 1568, 2093))) * .3
+
+
+def _camara():
+    return ruido(.12, 1500, 9000, .1) * (env(.12, .001, .008) + np.roll(env(.12, .001, .012), int(.055 * SR)))
+
+
+def _martillo():
+    return (tono(210, .5, (1, .6, .5, .3)) * env(.5, .001, .045) + .6 * ruido(.5, 400, 3500) * env(.5, .001, .02))
+
+
+def _aplauso():
+    x, n = np.zeros(int(2.6 * SR)), T(.05)
+    for t0 in rng.random(420) * 2.4:
+        i = int(t0 * SR)
+        k = ruido(.05, 700 + rng.random() * 900, 4500, .1) * env(.05, .001, .012)
+        x[i:i + len(k)] += k[:len(x) - i] * (.3 + rng.random())
+    return x * env(2.6, .15, 1)
+
+
+def _crujido():
+    x = np.zeros(int(3 * SR))
+    for t0 in np.sort(rng.random(60)) * 2.6:
+        s = .1 + rng.random() * .3
+        k = ruido(s, 90 + 300 * rng.random(), 1500, .6) * env(s, .004, s * .3)
+        i = int(t0 * SR)
+        x[i:i + len(k)] += k[:len(x) - i] * (.3 + .7 * rng.random())
+    f = 70 + 25 * lento(3, 3)
+    return x + .55 * np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * paso(ruido(3, 80, 500), 60, 420) * env(3, .1, 1.1)
+
+
+def _campana():
+    return sum(g * np.sin(2 * np.pi * 620 * r * T(2.2)) * env(2.2, .001, d) for r, g, d in ((1, 1, .8), (2.01, .6, .5), (2.99, .5, .35), (4.2, .3, .2), (5.4, .2, .1)))
+
+
+def _bocina():
+    t = T(3.4)
+    return sum(np.tanh(2.2 * np.sin(2 * np.pi * f * t + .3 * np.sin(2 * np.pi * 4.2 * t))) * g for f, g in ((87, 1), (110, .8), (131, .6))) * np.minimum(1, t / .25) * np.minimum(1, (3.4 - t) / .7)
+
+
+def _llave():
+    return sum(np.pad(tono(f, .6, (1, .5, .35)) * env(.6, .001, .09), (int(d * SR), 0))[:int(.6 * SR)] for f, d in ((3150, 0), (4270, .05), (3680, .13), (5100, .19))) * .4
+
+
+def _viento(s):
+    return ruido(s, 180, 700, .6) * (.35 + .65 * lento(s, .7))
+
+
+def _mar(s):
+    return ruido(s, 90, 1100, 1) * (.4 + .6 * lento(s, .45)) + .5 * _viento(s)
+
+
+FX = {"golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
+      "ohh": _ohh, "rugido_estadio": _rugido, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "martillo": _martillo, "aplauso": _aplauso,
+      "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones")}
+AMB = {"estadio": gente, "mar": _mar, "viento": _viento}
+
+
+def musica(tipo, dur, c):
+    """Música propia por secciones. c = tiempos de corte que manda la escena."""
+    n = int(dur * SR) + SR * 4
+    x = np.zeros((n, 2))
+    H = lambda m: 440 * 2 ** ((m - 69) / 12)
+
+    def pon(t, s, g=1., pan=0.):
+        i = int(t * SR)
+        if i < 0 or i >= n:
+            return
+        s = s[:n - i]
+        x[i:i + len(s), 0] += s * g * (1 - max(0, pan))
+        x[i:i + len(s), 1] += s * g * (1 + min(0, pan))
+
+    def cuerda(notas, s, br=1300):
+        t = T(s)
+        y = sum(((t * H(m) * (1 + d)) % 1 - .5) for m in notas for d in (-.0035, .0028, .0004))
+        return paso(y, 70, br) / len(notas) * np.minimum(1, t / .25) * np.minimum(1, (s - t) / .3)
+
+    def pulso(m, s=.17, br=900):
+        t = T(s)
+        return paso(np.sign(np.sin(2 * np.pi * H(m) * t)) + ((t * H(m) * 1.004) % 1 - .5), 50, br) * env(s, .004, .07)
+
+    def taiko(g=1):
+        t = T(.7)
+        return g * (np.sin(2 * np.pi * (52 * t + 70 * (1 - np.exp(-t * 22)) / 22)) * env(.7, .002, .17) + .3 * ruido(.7, 150, 1800) * env(.7, .001, .03))
+    plato = lambda: ruido(.07, 5500, 14000, 0) * env(.07, .001, .016)
+    campanita = lambda m: tono(H(m), 1.6, (1, .12, .28)) * env(1.6, .003, .45)
+    if tipo == "epica":  # c: inicio, jugada, 3º rival, arquero, gol, camiseta, subasta, fin
+        b = 60 / 124
+        ac = [(50, 57, 62, 65), (46, 53, 58, 65), (53, 57, 60, 65), (48, 55, 60, 64)]
+        t = 0.
+        k = 0
+        while t < c[4] - .3:
+            A = ac[(k // 16) % 4]
+            fuerza = .55 if t < c[1] else .5 if t < c[2] else .75 if t < c[3] else .95
+            callar = c[4] - .75 < t
+            if not callar:
+                pon(t, pulso(A[0] - 12 + (12 if k % 4 == 2 else 0), br=500 + 1400 * fuerza), .22 * fuerza, .15 * (-1) ** k)
+                if k % 16 == 0:
+                    pon(t, cuerda(A, min(4 * b, c[4] - .7 - t) + .01), .34 * fuerza)
+                if k % 8 in (0, 3, 6) or (t > c[2] and k % 8 == 5):
+                    pon(t, taiko(), .62 * fuerza)
+                if k % 2 and t > c[1]:
+                    pon(t, plato(), .10 * fuerza, .3)
+                if k % 8 == 4:
+                    pon(t, ruido(.2, 900, 6500, .2) * env(.2, .001, .05), .34 * fuerza)
+            t += b / 4
+            k += 1
+        t = c[4]
+        k = 0
+        mel = [74, 77, 81, 86, 84, 81, 77, 81]
+        while t < c[5]:  # festejo
+            A = [(46, 53, 58, 62), (53, 57, 60, 65), (48, 55, 60, 64), (50, 57, 62, 66)][(k // 8) % 4]
+            if k % 8 == 0:
+                pon(t, cuerda(A, min(2 * b, c[5] - t + .3), 3200), .5)
+            pon(t, pulso(A[0] - 12, br=2000), .22)
+            if k % 4 == 0:
+                pon(t, taiko(), .7)
+            if k % 2 == 0:
+                pon(t, campanita(mel[(k // 2) % 8]), .16)
+            pon(t, plato(), .1)
+            t += b / 4
+            k += 1
+        t, k = c[5], 0
+        arp = [62, 69, 74, 77, 76, 74, 69, 65]
+        while t < c[7]:  # vitrina: arpegio suave que crece y vuelve al pulso del principio
+            u = (t - c[5]) / (c[7] - c[5])
+            A = [(50, 57, 65), (46, 58, 65), (53, 60, 69), (48, 60, 67)][(k // 16) % 4]
+            if k % 16 == 0:
+                pon(t, cuerda(A, 4 * b + .2, 700 + 900 * u), .3)
+            if k % 2 == 0:
+                pon(t, campanita(arp[(k // 2) % 8] + (A[0] - 50 if k % 16 else 0) * 0), .10, .4 * (-1) ** (k // 2))
+            if t > c[6]:
+                pon(t, pulso(A[0] - 12, br=500 + 700 * u), .15 * u)
+                if k % 8 == 0:
+                    pon(t, taiko(), .4)
+            t += b / 4
+            k += 1
+    else:  # misterio: c: inicio, relato, mar, iceberg, choque, juicio, fin
+        b = 60 / 84
+        t, k = 0., 0
+        ac = [(45, 52, 57, 60), (41, 53, 57, 60), (50, 53, 57, 62), (40, 52, 56, 59)]
+        mel = [76, 72, 69, 72, 77, 72, 69, 72, 74, 69, 65, 69, 76, 71, 68, 71]
+        while t < c[-1]:
+            i = (k // 16) % 4
+            A = ac[i]
+            fase = sum(t >= q for q in c) - 1
+            if k % 16 == 0:
+                pon(t, cuerda(A, 4 * b + .4, 600 if fase < 3 else 1500 if fase == 3 else 850), .42 if fase != 3 else .6)
+                pon(t, np.sin(2 * np.pi * H(A[0] - 12) * T(4 * b)) * env(4 * b, .1, 1.8), .3)
+            if fase != 3 and k % 2 == 0:
+                pon(t, campanita(mel[(i * 4 + (k // 2) % 4) % 16]), .15 if fase != 2 else .07, .35 * (-1) ** (k // 2))
+            if fase == 3:
+                pon(t, pulso(A[0], br=1300), .3)
+                if k % 4 in (0, 3):
+                    pon(t, taiko(), .8)
+            elif k % 8 == 0 and fase != 2:
+                pon(t, taiko(), .32)
+            t += b / 4
+            k += 1
+    # sala: dos ecos cortos y uno largo
+    r = np.zeros_like(x)
+    for d, g in ((.031, .3), (.047, .26), (.083, .2), (.19, .12), (.37, .08)):
+        i = int(d * SR)
+        r[i:] += x[:-i, ::-1] * g
+    x = (x + r)[:int(dur * SR)]
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def mezclar(voz, info, video, final):
+    info = json.loads(Path(info).read_text())
+    dur = info["dur"]
+    n = int(dur * SR)
+    fx, amb, cache = np.zeros((n, 2)), np.zeros((n, 2)), {}
+    for e in info["sonidos"]:
+        if e["v"] <= 0:
+            continue
+        if e["f"] in AMB:
+            t, z = max(0, e["t"]), min(e.get("hasta", dur), dur)
+            s = AMB[e["f"]](z - t)
+            k = min(int(.3 * SR), len(s) // 3)
+            if t > 0:
+                s[:k] *= np.linspace(0, 1, k)
+            if z < dur:
+                s[-k:] *= np.linspace(1, 0, k)
+            i = int(t * SR)
+            s = s[:n - i]
+            o = np.roll(s, SR // 7)
+            amb[i:i + len(s)] += np.stack([s + .4 * o, o + .4 * s], 1) * e["v"] * .7
+            continue
+        s = cache.get(e["f"])
+        if s is None:
+            s = FX[e["f"]]()
+            s = cache[e["f"]] = s / (np.abs(s).max() + 1e-9)
+        i = max(0, int(e["t"] * SR))
+        s = s[:max(0, n - i)]
+        fx[i:i + len(s)] += (s * e["v"])[:, None]
+    tmp = Path(final).with_suffix("")
+    mu = info["musica"]
+    escribir(f"{tmp}.mus.wav", musica(mu["tipo"], dur, mu["cortes"]) * mu.get("v", .5) + amb * .5)
+    escribir(f"{tmp}.fx.wav", np.tanh(fx * .75))
+    filtro = ("[1:a]aresample=48000,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.1:g=2.5,treble=g=2:f=9000,"
+              "acompressor=threshold=-20dB:ratio=3.2:attack=6:release=110:makeup=5dB,aformat=channel_layouts=stereo,apad,asplit[v][k];"
+              "[2:a]volume=0.62[m];[m][k]sidechaincompress=threshold=0.045:ratio=5:attack=12:release=260[md];"
+              "[3:a]volume=0.55[f];[v]volume=1.15[vv];[vv][md][f]amix=inputs=3:normalize=0:duration=shortest,"
+              "loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", voz, "-i", f"{tmp}.mus.wav", "-i", f"{tmp}.fx.wav", "-filter_complex", filtro, "-map", "0:v", "-map", "[a]",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.3f}", "-movflags", "+faststart", final], check=True)
+
+
+if __name__ == "__main__":
+    {"voz": ajustar_voz, "mezcla": mezclar}[sys.argv[1]](*sys.argv[2:])
