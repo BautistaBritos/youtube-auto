@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-26-e-piramides-esclavos",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Slaves Didn't Build the Pyramids: What They Found in 1990",
+  "hook": "SLAVES?",
+  "thumbnail_text": "SLAVES?",
+  "music": "investigations",
+  "comment_q": "Did you think they were slaves?",
+  "description": "In 1990 the tombs of the pyramid workers were found at Giza: buried with honors, with bread, beer and doctors. The slave story is Hollywood.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "pyramids of egypt",
+    "who built the pyramids",
+    "pyramid slaves myth",
+    "giza",
+    "history myths",
+    "ancient egypt",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Slaves Didn't Build the Pyramids: What They Found in 1990",
+      "hook": "SLAVES?",
+      "description": "In 1990 the tombs of the pyramid workers were found at Giza: buried with honors, with bread, beer and doctors. The slave story is Hollywood.",
+      "comment_q": "Did you think they were slaves?",
+      "loop": "And still, in every movie,",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 8
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "The pyramids of Egypt were not built by slaves.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "SLAVES?"
+        },
+        {
+          "text": "In 1990, right next to the pyramids, archaeologists found the workers' tombs. They had been buried with honors, near the pharaoh.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "THEIR TOMBS"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "They ate bread and drank beer every day. And they had doctors: there are skeletons with broken bones that healed.",
+          "ai": "ancient Egyptian workers village near the pyramids with mud brick houses, bread ovens and jars of beer",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "BREAD AND BEER"
+        },
+        {
+          "text": "They were Egyptian workers, some paid and some doing shifts. The slaves part came from a Greek historian and Hollywood.",
+          "ai": "old Hollywood movie set of ancient Egypt with cameras and lights",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "HOLLYWOOD"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "old Hollywood movie set of ancient Egypt with cameras and lights",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

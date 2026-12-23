@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-26-e-piramides-esclavos",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Las pirámides no las hicieron esclavos: lo que hallaron en 1990",
+  "hook": "¿ESCLAVOS?",
+  "thumbnail_text": "¿ESCLAVOS?",
+  "music": "investigations",
+  "comment_q": "¿Vos creías que eran esclavos?",
+  "description": "En 1990 aparecieron en Giza las tumbas de los obreros de las pirámides: enterrados con honores, con pan, cerveza y médicos. Lo de los esclavos es de Hollywood.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "piramides de egipto",
+    "quien construyo las piramides",
+    "esclavos piramides",
+    "giza",
+    "mitos de la historia",
+    "antiguo egipto",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Las pirámides no las hicieron esclavos: lo que hallaron en 1990",
+      "hook": "¿ESCLAVOS?",
+      "description": "En 1990 aparecieron en Giza las tumbas de los obreros de las pirámides: enterrados con honores, con pan, cerveza y médicos. Lo de los esclavos es de Hollywood.",
+      "comment_q": "¿Vos creías que eran esclavos?",
+      "loop": "Y aun así, en todas las películas,",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 8
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Las pirámides de Egipto no las construyeron esclavos.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿ESCLAVOS?"
+        },
+        {
+          "text": "En mil novecientos noventa encontraron, al lado de las pirámides, las tumbas de los obreros. Los habían enterrado con honores, cerca del faraón.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "SUS TUMBAS"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Giza pyramids in the desert under a bright sun, sand dunes, blue sky",
+          "scene": "sunset",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Comían pan y tomaban cerveza todos los días. Y tenían médicos: hay esqueletos con huesos rotos que se curaron.",
+          "ai": "ancient Egyptian workers village near the pyramids with mud brick houses, bread ovens and jars of beer",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "PAN Y CERVEZA"
+        },
+        {
+          "text": "Eran trabajadores egipcios, unos pagados y otros por turnos. Lo de los esclavos lo inventaron un historiador griego y Hollywood.",
+          "ai": "old Hollywood movie set of ancient Egypt with cameras and lights",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "HOLLYWOOD"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "old Hollywood movie set of ancient Egypt with cameras and lights",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#E8DDBF",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

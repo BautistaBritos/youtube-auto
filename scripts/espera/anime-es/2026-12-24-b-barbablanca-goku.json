@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-24-b-barbablanca-goku",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Barbablanca vs Goku: el hombre más fuerte contra un Saiyan",
+  "hook": "¿QUIÉN GANA?",
+  "thumbnail_text": "¿QUIÉN GANA?",
+  "music": "hyperfun",
+  "comment_q": "¿Barbablanca o Goku?",
+  "description": "El hombre más fuerte de One Piece contra Goku: fuerza, aguante y poder. Y el dato real: Barbablanca murió de pie con 267 cortes, 152 balazos y 46 cañonazos.",
+  "hashtags": [
+    "#barbablanca",
+    "#goku",
+    "#versus",
+    "#onepiece",
+    "#dragonball",
+    "#marineford",
+    "#quienganaria",
+    "#anime",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "barbablanca vs goku",
+    "quien gana barbablanca o goku",
+    "goku vs barbablanca",
+    "gura gura no mi",
+    "muerte de barbablanca",
+    "marineford",
+    "one piece vs dragon ball",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Barbablanca vs Goku: el hombre más fuerte contra un Saiyan",
+      "hook": "¿QUIÉN GANA?",
+      "description": "El hombre más fuerte de One Piece contra Goku: fuerza, aguante y poder. Y el dato real: Barbablanca murió de pie con 267 cortes, 152 balazos y 46 cañonazos.",
+      "comment_q": "¿Barbablanca o Goku?",
+      "music": "hyperfun",
+      "loop": "Así que la pregunta sigue siendo:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 8
+      },
+      "segments": [
+        {
+          "text": "Barbablanca, el hombre más fuerte de One Piece, contra Goku. ¿Quién gana?",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "x": 0.3,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            },
+            {
+              "c": "goku",
+              "x": 0.75,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            }
+          ],
+          "big": "¿QUIÉN GANA?",
+          "fx": [
+            "flash",
+            "quake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, fuerza. Barbablanca comió la fruta de los terremotos: con un golpe rompe el aire y levanta tsunamis.",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "RONDA 1 · FUERZA",
+          "round": 0,
+          "props": [
+            {
+              "i": "fruit_quake",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "¡CRAC!",
+          "sfx_at": 0.55,
+          "result": "#F4F4F4",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, aguante. En Marineford siguió peleando con doscientos sesenta y siete cortes, ciento cincuenta y dos balazos y cuarenta y seis cañonazos. Y murió de pie.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "idle",
+              "face": "flat",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "RONDA 2 · AGUANTE",
+          "round": 1,
+          "big": "MURIÓ DE PIE",
+          "big_at": 0.6,
+          "fx": [
+            "sparkle"
+          ],
+          "result": "#F4F4F4"
+        },
+        {
+          "text": "Ronda tres, poder. Pero Goku pelea contra villanos que destruyen planetas, y con el Ultra Instinto esquiva sin pensar.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#CFE3FF",
+              "over": {
+                "hair_col": "#D9DEEA"
+              }
+            }
+          ],
+          "chip": "RONDA 3 · PODER",
+          "round": 2,
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "¡ZAS!",
+          "sfx_at": 0.5,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Veredicto: gana Goku. Pero nadie en el anime murió con más honor que Barbablanca.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.75,
+              "pose": "laugh",
+              "face": "laugh"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA GOKU",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "fruit_quake",
+          "shield",
+          "star",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

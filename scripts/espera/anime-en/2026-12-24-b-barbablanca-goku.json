@@ -1,0 +1,233 @@
+{
+  "id": "2026-12-24-b-barbablanca-goku",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Whitebeard vs Goku: The Strongest Man vs a Saiyan",
+  "hook": "WHO WINS?",
+  "thumbnail_text": "WHO WINS?",
+  "music": "hyperfun",
+  "comment_q": "Whitebeard or Goku?",
+  "description": "One Piece's strongest man against Goku: strength, endurance and power. Plus the real stat: Whitebeard died standing after 267 sword wounds, 152 gunshots and 46 cannonballs.",
+  "hashtags": [
+    "#whitebeard",
+    "#goku",
+    "#versus",
+    "#onepiece",
+    "#dragonball",
+    "#marineford",
+    "#whowouldwin",
+    "#anime",
+    "#animeuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "whitebeard vs goku",
+    "who would win whitebeard or goku",
+    "goku vs whitebeard",
+    "gura gura no mi",
+    "whitebeard death",
+    "marineford",
+    "one piece vs dragon ball",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Whitebeard vs Goku: The Strongest Man vs a Saiyan",
+      "hook": "WHO WINS?",
+      "description": "One Piece's strongest man against Goku: strength, endurance and power. Plus the real stat: Whitebeard died standing after 267 sword wounds, 152 gunshots and 46 cannonballs.",
+      "comment_q": "Whitebeard or Goku?",
+      "music": "hyperfun",
+      "loop": "So the question is still:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 8
+      },
+      "segments": [
+        {
+          "text": "Whitebeard, the strongest man in One Piece, against Goku. Who wins?",
+          "bg": "rays:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "x": 0.3,
+              "pose": "power",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            },
+            {
+              "c": "goku",
+              "x": 0.75,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            }
+          ],
+          "big": "WHO WINS?",
+          "fx": [
+            "flash",
+            "quake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Round one, strength. Whitebeard ate the Tremor Fruit: one punch cracks the air and raises tsunamis.",
+          "bg": "sea:storm",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "ROUND 1 · STRENGTH",
+          "round": 0,
+          "props": [
+            {
+              "i": "fruit_quake",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "quake"
+          ],
+          "sfx_text": "CRACK!",
+          "sfx_at": 0.55,
+          "result": "#F4F4F4",
+          "shot": "medium"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round two, endurance. At Marineford he kept fighting with 267 sword wounds, 152 gunshots and 46 cannonball hits. And he died standing.",
+          "bg": "battle:red",
+          "chars": [
+            {
+              "c": "barbablanca",
+              "pose": "idle",
+              "face": "flat",
+              "aura": "#F4F4F4"
+            }
+          ],
+          "chip": "ROUND 2 · ENDURANCE",
+          "round": 1,
+          "big": "DIED STANDING",
+          "big_at": 0.6,
+          "fx": [
+            "sparkle"
+          ],
+          "result": "#F4F4F4"
+        },
+        {
+          "text": "Round three, power. But Goku fights villains who destroy planets, and with Ultra Instinct he dodges without thinking.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#CFE3FF",
+              "over": {
+                "hair_col": "#D9DEEA"
+              }
+            }
+          ],
+          "chip": "ROUND 3 · POWER",
+          "round": 2,
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "WHOOSH!",
+          "sfx_at": 0.5,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Verdict: Goku wins. But nobody in anime died with more honor than Whitebeard.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230",
+              "over": {
+                "hair_col": "#FFD23A"
+              }
+            },
+            {
+              "c": "barbablanca",
+              "x": 0.75,
+              "pose": "laugh",
+              "face": "laugh"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "GOKU WINS",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "luffy",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "fruit_quake",
+          "shield",
+          "star",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

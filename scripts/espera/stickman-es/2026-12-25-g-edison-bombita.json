@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-25-g-edison-bombita",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Edison no inventó la bombita de luz: lo que nadie te contó",
+  "hook": "¿EDISON?",
+  "thumbnail_text": "¿EDISON?",
+  "music": "investigations",
+  "comment_q": "¿Sabías lo de Edison?",
+  "description": "Antes de Edison ya había luz eléctrica, y Joseph Swan mostró su lamparita en 1879. Edison la hizo durar más de mil horas. Terminaron siendo socios.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "edison bombilla",
+    "quien invento la bombita",
+    "thomas edison",
+    "joseph swan",
+    "mitos de la historia",
+    "inventos famosos",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Edison no inventó la bombita de luz: lo que nadie te contó",
+      "hook": "¿EDISON?",
+      "description": "Antes de Edison ya había luz eléctrica, y Joseph Swan mostró su lamparita en 1879. Edison la hizo durar más de mil horas. Terminaron siendo socios.",
+      "comment_q": "¿Sabías lo de Edison?",
+      "loop": "Por eso, aunque lo diga el libro,",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 7
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Thomas Edison no inventó la bombita de luz. Es un mito.",
+          "ai": "19th century inventor laboratory with glass light bulbs, wires and wooden workbenches, warm glow",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿EDISON?"
+        },
+        {
+          "text": "Décadas antes, otros ya habían hecho luz con electricidad. Y en Inglaterra, Joseph Swan mostró su lamparita en mil ochocientos setenta y nueve.",
+          "ai": "Victorian England street at night lit by early electric lamps",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "SWAN, 1879"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Victorian England street at night lit by early electric lamps",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Lo que hizo Edison fue mejorarla: probó miles de materiales hasta encontrar un filamento que duraba más de mil horas.",
+          "ai": "19th century inventor laboratory with glass light bulbs, wires and wooden workbenches, warm glow",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "think",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "+1.000 HORAS"
+        },
+        {
+          "text": "Y al final, Edison y Swan terminaron armando una empresa juntos.",
+          "ai": "Victorian England street at night lit by early electric lamps",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "pop": "SOCIOS"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "Victorian England street at night lit by early electric lamps",
+          "scene": "night",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "suit",
+              "cloth": "#2F2F33",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#D9D9D9",
+                "hairstyle": "short"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

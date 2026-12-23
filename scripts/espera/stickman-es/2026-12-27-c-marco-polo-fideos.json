@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-27-c-marco-polo-fideos",
+  "channel": "stickman-es",
+  "engine": "stickman",
+  "title": "Marco Polo no trajo los fideos de China: el mito de 1929",
+  "hook": "¿LOS FIDEOS?",
+  "thumbnail_text": "¿LOS FIDEOS?",
+  "music": "investigations",
+  "comment_q": "¿Qué otro mito de comida conocés?",
+  "description": "Marco Polo volvió en 1295, pero en Génova ya había macarrones en 1279. El mito lo difundió una revista de pasta de EE.UU. en 1929.",
+  "hashtags": [
+    "#stickman",
+    "#sobrevivirias",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#animacion",
+    "#sabiasque",
+    "#historiareal",
+    "#supervivencia",
+    "#stickmanvslahistoria",
+    "#shorts",
+    "#viral",
+    "#mitos",
+    "#historiaoculta"
+  ],
+  "tags": [
+    "marco polo fideos",
+    "origen de la pasta",
+    "marco polo",
+    "historia de los fideos",
+    "mitos de la historia",
+    "italia",
+    "stickman",
+    "stickman vs la historia",
+    "sobrevivirias",
+    "historia",
+    "curiosidades",
+    "datos curiosos",
+    "animacion",
+    "historia animada",
+    "maquina del tiempo",
+    "sabias que",
+    "historias reales",
+    "supervivencia",
+    "sobrevivirias",
+    "que harias",
+    "historia animada",
+    "stickman en español",
+    "historia para principiantes",
+    "datos que no sabias",
+    "curiosidades historicas",
+    "animacion",
+    "mitos que todos creen",
+    "mentiras de la historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Marco Polo no trajo los fideos de China: el mito de 1929",
+      "hook": "¿LOS FIDEOS?",
+      "description": "Marco Polo volvió en 1295, pero en Génova ya había macarrones en 1279. El mito lo difundió una revista de pasta de EE.UU. en 1929.",
+      "comment_q": "¿Qué otro mito de comida conocés?",
+      "loop": "Y así fue como todos terminamos creyendo que",
+      "serie": {
+        "name": "Mitos que todos creen",
+        "n": 9
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Marco Polo no trajo los fideos de China a Italia.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "¿LOS FIDEOS?"
+        },
+        {
+          "text": "Volvió de su viaje en mil doscientos noventa y cinco. Pero en Génova, dieciséis años antes, ya había un papel que hablaba de una canasta llena de macarrones.",
+          "ai": "medieval Venice harbor with wooden ships returning from a long voyage, 13th century",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "1279: MACARRONES"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "medieval Venice harbor with wooden ships returning from a long voyage, 13th century",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "En China sí había fideos hace miles de años. Pero en Italia ya tenían los suyos.",
+          "ai": "ancient Chinese market with silk and noodles, red lanterns",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "YA LOS TENÍAN"
+        },
+        {
+          "text": "El mito lo difundió en mil novecientos veintinueve una revista de fábricas de pasta de Estados Unidos, para vender más.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "MARKETING DE 1929"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y comentá qué mito querés que desmintamos en el próximo video.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

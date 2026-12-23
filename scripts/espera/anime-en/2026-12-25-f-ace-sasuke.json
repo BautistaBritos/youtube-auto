@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-25-f-ace-sasuke",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Ace vs Sasuke: Fire Against Black Fire, Who Wins?",
+  "hook": "FIRE vs FIRE",
+  "thumbnail_text": "FIRE vs FIRE",
+  "music": "hyperfun",
+  "comment_q": "Ace or Sasuke?",
+  "description": "Ace, One Piece's man of fire, against Sasuke and his black-flame Amaterasu. Can a man made of fire burn? (fan theory)",
+  "hashtags": [
+    "#ace",
+    "#sasuke",
+    "#versus",
+    "#amaterasu",
+    "#onepiece",
+    "#naruto",
+    "#whowouldwin",
+    "#anime",
+    "#animeuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "ace vs sasuke",
+    "who would win ace or sasuke",
+    "sasuke vs ace",
+    "amaterasu",
+    "mera mera no mi",
+    "fire fist ace",
+    "one piece vs naruto",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ace vs Sasuke: Fire Against Black Fire, Who Wins?",
+      "hook": "FIRE vs FIRE",
+      "description": "Ace, One Piece's man of fire, against Sasuke and his black-flame Amaterasu. Can a man made of fire burn? (fan theory)",
+      "comment_q": "Ace or Sasuke?",
+      "music": "hyperfun",
+      "loop": "And the question nobody can answer is:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 9
+      },
+      "segments": [
+        {
+          "text": "Ace against Sasuke. Fire against fire. Who wins?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.28,
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "FIRE vs FIRE",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Round one, fire. Ace is pure fire: attacks pass right through him and his Fire Fist burns whole ships.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F07A1A"
+            }
+          ],
+          "chip": "ROUND 1 · FIRE",
+          "round": 0,
+          "props": [
+            {
+              "i": "flame",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.6,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "FIRE!",
+          "sfx_at": 0.55,
+          "result": "#F07A1A",
+          "shot": "medium"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round two, eyes. Sasuke has Amaterasu: black flames that won't go out until they burn whatever he looks at.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "ROUND 2 · BLACK FIRE",
+          "round": 1,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.4,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Fan theory: if black flames can burn even fire, Ace would be the first man of fire to get burned.",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "scared",
+              "face": "o",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.72,
+              "pose": "point",
+              "face": "flat",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "THEORY",
+          "round": 2,
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "FSSS!",
+          "sfx_at": 0.6,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "Verdict: Sasuke wins. But if Ace used haki, the fight could flip. We'll never know.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            },
+            {
+              "c": "ace",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "SASUKE WINS",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "flame",
+          "eye_red",
+          "question",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

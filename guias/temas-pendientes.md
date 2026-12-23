@@ -787,3 +787,407 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 ### Pedidos del público (comentarios 20/12)
 - futbol-en: «Do Taremi from Iran» → Short de Mehdi Taremi (verificar datos). «Can you do Andy Najar» → Short de Andy Najar (verificar datos).
 - futbol-en: un comentario dice que Cristiano va 989 goles, no 991 → verificar en una fuente confiable antes del próximo Short de los 1000.
+
+---
+
+## Ideas 23/12 (investigación)
+
+Criterios (stats 22/12 16:50 UTC + `python -m yt.series` + outliers 21/12):
+- Fútbol rinde con clásicos de nombres gigantes y récords: «Récords imposibles del fútbol» promedia 967 en futbol-es (SEGUIR; en futbol-en, 367 → probar 1 más). Próximo capítulo libre: **#6** (#4 remontada 6-1 y #5 Pelé 3 Mundiales, en espera).
+- anime-en: «Impossible Anime Versus» ~1.150 por capítulo; los «What If» se cortan. Próximo capítulo libre: **#11** (#5 Goku-Naruto en cola; #6-#10 en espera: Zoro-Sasuke, Vegeta-Sasuke, Barbablanca-Goku, Ace-Sasuke, Minato-Goku). anime-es casi sin vistas: mismos versus, sin gastar de más.
+- stickman-es: «Mitos que todos creen» 653 → SEGUIR. Próximo libre: **#10** (#4-#6 en espera; #7-#9 en scripts/pruebas: Edison, pirámides, Marco Polo). En stickman-en la serie da 0: probar 2 capítulos con los mitos más fuertes (Thor/Marvel y la Gran Muralla) antes de cortarla.
+- Misterios: lo que pasó las 1.000 vistas fue Chernóbil, Troya, Tutankamón, las dos bombas y el Titanic (cosa súper famosa + dato que choca). Lo que cayó (Mona Lisa, Van Gogh, Houdini, Earhart) tenía títulos «correctos» pero sin choque. Abajo: famoso + «secreto/mentira/robo/era falso» en el título.
+- Todo lo de abajo se cruzó con `scripts/done`, `queue`, `espera` y `pruebas` (nombres y títulos) y con las ideas anteriores de este archivo. Mientras se investigaba aparecieron Barbablanca-Goku, Ace-Sasuke, Minato-Goku, Edison, pirámides y Pelé 3 Mundiales: se sacaron de esta lista.
+
+Tendencias y fechas (dic. 2026 / ene. 2027):
+- **Avengers: Doomsday** (estreno 18/12) hizo el mayor estreno de la historia en EE. UU.: ~US$365 M (≈975 M en el mundo). → Thor/Loki para stickman. [Disney](https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/)
+- **Jump Festa 2027** (19-20/12): Kishimoto vuelve con el manga *Naruto: Shadow Rising* (2027, con Naruto, Sasuke y Sakura). → versus de Naruto/Sasuke ahora. [LevelUp](https://www.levelup.com/noticias/naruto-shadow-rising-revelo-su-fecha-y-su-historia-en-jump-festa-2027-masashi-kishimoto-anuncio-un-nuevo-videojuego-un-tcg-y-mas-novedades-de-la-saga/)
+- **One Piece**: el anime está en pausa desde el ep. 1180 (27/9) y vuelve en 2027; película *One Piece Film: God Valley* en el verano de 2027 (el incidente de God Valley, donde aparecen Roger y Garp jóvenes). [ANN](https://www.animenewsnetwork.com/news/2026-08-23/one-piece-announces-2-new-anime-films/.240878)
+- **Mundial 2026**: campeón España (1-0 a Argentina, gol de Ferran Torres al 106'); Mbappé quedó como máximo goleador histórico de los Mundiales y Cristiano marcó en su 6.º Mundial.
+- Fechas: 29/12 Pelé (4 años de su muerte) · 7/1 Messi 4.º Balón de Oro seguido (2013) · 10/1 César cruza el Rubicón (49 a. C.) · 12/1 el grito de Cristiano en la gala (2015) · 25/1 Al Capone (80 años de su muerte, 1947). Siguen pendientes de antes: Rasputín (30/12) y Reyes Magos (S16, publicar 2-5/1).
+
+### Fútbol (futbol-es / futbol-en)
+
+### F27. Mbappé ya es el máximo goleador de la historia de los Mundiales — Short · RÉCORD · «Récords imposibles del fútbol #6»
+- ES: «Mbappé ya tiene más goles en Mundiales que Messi y Pelé» (55) · EN: «Mbappé Now Has More World Cup Goals Than Messi or Pelé» (54)
+- Gancho: «Tiene 27 años y ya les ganó a Messi, Pelé y Klose.»
+- Datos:
+  - Llegó a **22 goles** en 3 Mundiales (2018, 2022, 2026); el récord era de Klose, con 16 desde 2014.
+  - Lo rompió el 18/7/2026, en el partido por el 3.er puesto contra Inglaterra.
+  - Messi quedó segundo con 21 (no marcó en la final que Argentina perdió 1-0 con España). Pelé tiene 12.
+  - Ojo: algunas notas dan otra cifra para Messi → decir «Messi quedó a un gol», y revisar la tabla de la FIFA antes de renderizar.
+- Fuente: [Fox Sports MX](https://www.foxsports.com.mx/2026/07/18/kylian-mbappe-ya-es-maximo-anotador-en-mundiales-llego-a-22-goles-a-la-espera-de-messi-en-la-final/)
+- Pregunta: «¿Mbappé termina con más goles en Mundiales que nadie para siempre?»
+
+### F28. Cristiano, el único que marcó en 6 Mundiales — Short · RÉCORD · «Récords imposibles del fútbol #7»
+- ES: «Cristiano marcó en 6 Mundiales: ni Messi ni Pelé lo lograron» (60) · EN: «Ronaldo Scored in 6 World Cups: Not Even Messi Did That» (55)
+- Gancho: «2006, 2010, 2014, 2018, 2022, 2026: gol en todos.»
+- Datos:
+  - El 23/6/2026, contra Uzbekistán en Houston, hizo un gol al minuto 6 y fue el primero en marcar en 6 Mundiales distintos.
+  - Tenía 41 años: el segundo más veterano en marcar en un Mundial, detrás de Roger Milla.
+  - Messi también jugó 6 Mundiales, pero en Sudáfrica 2010 no hizo goles.
+- Fuente: [Telemundo](https://www.telemundo.com/deportes/copa-mundial-de-la-fifa-2026/cr7-y-lo-imposible-gol-en-seis-mundiales-y-record-para-portugal-rcna351425)
+- Pregunta: «¿Quién llega primero a 7 Mundiales: Cristiano o Messi?»
+
+### F29. Messi ganó 4 Balones de Oro seguidos — Short · ANIVERSARIO 7/1 (2013) · «Récords imposibles del fútbol #8»
+- ES: «Messi ganó 4 Balones de Oro seguidos y nadie volvió a hacerlo» (61) · EN: «Messi Won 4 Ballon d'Ors in a Row. No One Else Ever Has» (55)
+- Gancho: «Platini ganó 3 seguidos. Messi, 4. Y nadie más.»
+- Datos:
+  - El 7/1/2013, en Zúrich, ganó su 4.º Balón de Oro seguido (2009-2012): nadie había llegado a 4 seguidos.
+  - El récord era de 3 seguidos: Platini (1983-85) y el propio Messi. Esa noche les ganó a Cristiano e Iniesta.
+  - Venía del año de los 91 goles (el Short ya hecho, F16: enlazarlo en la descripción). Hoy tiene 8 en total.
+- Fuente: [UEFA](https://uefa.com/uefachampionsleague/news/0205-0e82d2d62e2b-0be3d86e0eec-1000--messi-makes-it-four-fifa-ballon-d-or-wins-in-a-row)
+- Pregunta: «¿Alguien va a ganar 4 seguidos otra vez?»
+
+### F30. El grito de Cristiano en la gala del Balón de Oro — Short · ANIVERSARIO 12/1 (2015)
+- ES: «Cristiano gritó en plena gala del Balón de Oro y se hizo meme» (61) · EN: «Ronaldo Screamed on Stage at the Ballon d'Or and Went Viral» (59)
+- Gancho: «Ganó el Balón de Oro y terminó el discurso gritando.»
+- Datos:
+  - El 12/1/2015, en Zúrich, ganó su 3.er Balón de Oro (el de 2014), por delante de Messi y Neuer.
+  - Subió al escenario con su hijo y terminó el discurso con un grito que se volvió meme en minutos.
+  - Ojo: las fuentes no citan la palabra exacta del grito → no decir que fue «Siuuu» en el guion; mostrarlo como «su grito de guerra».
+- Fuente: [Bleacher Report](https://bleacherreport.com/articles/2327564-internet-has-way-too-much-fun-with-cristiano-ronaldos-awkward-yell)
+- Pregunta: «¿Cuál es el mejor festejo de Cristiano?»
+
+### F31. Zidane, 3 Champions seguidas como técnico — Short · RÉCORD · «Récords imposibles del fútbol #9»
+- ES: «Zidane ganó 3 Champions seguidas como DT: nadie lo había hecho» (62) · EN: «Zidane Won 3 Champions Leagues in a Row as a Coach» (50)
+- Gancho: «Agarró al Madrid sin experiencia y ganó tres seguidas.»
+- Datos:
+  - Récord Guinness: el técnico con más Champions seguidas, 3 (2016, 2017 y 2018 con el Real Madrid).
+  - Nadie ganaba dos seguidas desde el Milan de Sacchi (1989 y 1990).
+  - La tercera fue el 3-1 al Liverpool en Kiev; con 3 títulos igualó a Paisley y Ancelotti (en ese momento).
+- Fuente: [Guinness World Records](https://www.guinnessworldrecords.com/world-records/778001-most-consecutive-wins-of-the-uefa-champions-league-by-a-manager)
+- Pregunta: «¿Zidane, mejor como jugador o como técnico?» (no mezclar el mismo día con la volea de Zidane, en espera)
+
+### F32. Pelé se llamaba Edson por Thomas Edison — Short · ANIVERSARIO 29/12 (murió en 2022)
+- ES: «Pelé se llamaba Edson por Thomas Edison (y odiaba su apodo)» (59) · EN: «Pelé Was Named After Thomas Edison (and Hated His Nickname)» (59)
+- Gancho: «El Rey del fútbol tiene el nombre de un inventor.»
+- Datos:
+  - Los padres lo llamaron así por el inventor Thomas Edison, le sacaron la «i»… y en la partida de nacimiento salió «Edison».
+  - En la familia le decían «Dico».
+  - «Pelé» habría salido de cómo pronunciaba mal «Bilé», un arquero del Vasco da Gama; él mismo decía que nunca estuvo 100 % seguro.
+- Fuente: [CBS Sports](https://www.cbssports.com/soccer/news/how-did-pele-get-his-nickname-two-childhood-tales-told-by-o-rei-who-was-named-after-american-thomas-edison)
+- Pregunta: «¿Pelé, Maradona o Messi?» (no el mismo día que «Pelé 3 Mundiales», en espera para el 24/12)
+
+### F33. ¿Pelé paró una guerra? — Short · MITO/LEYENDA (publicar después de F32)
+- ES: «¿Pelé paró una guerra? La historia que nadie pudo comprobar» (59) · EN: «Did Pelé Really Stop a War? Nobody Has Ever Proved It» (53)
+- Gancho: «CNN, Time y The Guardian lo contaron. ¿Pasó de verdad?»
+- Datos:
+  - El Santos sí jugó en Nigeria, en plena guerra de Biafra: el 4/2/1969 ganó 2-1 en Benin City.
+  - La famosa «tregua de 48 horas» la repitieron CNN, Time, The Guardian y Goal, pero los diarios nigerianos de 1969 no dicen nada.
+  - Pelé no la contó en su autobiografía de 1977; sí en la de 2007.
+  - Marcar como LEYENDA sin pruebas: formato «¿mito o verdad?».
+- Fuente: [Global Voices](https://globalvoices.org/2015/10/16/did-pele-stop-the-bloodiest-civil-war-in-nigerias-history-for-48-hours/)
+- Pregunta: «¿Vos le creés a la leyenda?»
+
+### F34. El tiro libre de Ronaldinho a Inglaterra y la roja — Short · CLÁSICO
+- ES: «Ronaldinho eliminó a Inglaterra de tiro libre... y lo echaron» (61) · EN: «Ronaldinho Knocked Out England With a Free Kick... Then a Red» (61)
+- Gancho: «¿Fue un centro o la quiso poner ahí? Nadie se pone de acuerdo.»
+- Datos:
+  - Cuartos de final de 2002: tiro libre de ~35 m al minuto 50, por encima de Seaman; Brasil ganó 2-1.
+  - Ronaldinho: «Quise tirarla por encima y tuve suerte». Rivaldo jura que fue a propósito; Beckham dice que fue un centro.
+  - Minutos después lo echaron por una plancha a Danny Mills: Brasil jugó 32 minutos con 10… y terminó campeón del mundo.
+- Fuente: [FIFA](https://inside.fifa.com/en/news/wonder-goal-or-fluke-ronaldinho-s-2002-strike-remembered-2887509)
+- Pregunta: «¿Centro o golazo?» (debate que garantiza comentarios)
+
+### F35. Estambul 2005: el Milan ganaba 3-0 y perdió la final — Short · CLÁSICO CHAMPIONS
+- ES: «El Milan ganaba 3-0 la final de la Champions... y la perdió» (59) · EN: «Milan Led the Champions League Final 3-0... and Lost» (52)
+- Gancho: «3-0 al entretiempo. Seis minutos después, 3-3.»
+- Datos:
+  - 25/5/2005 en Estambul: Maldini hizo el 1-0 en el primer minuto y el Milan se fue 3-0 al descanso.
+  - El Liverpool empató en 6 minutos (Gerrard, Šmicer y Xabi Alonso, entre el 54' y el 60').
+  - En los penales, Dudek le atajó a Pirlo y a Shevchenko.
+- Fuente: [Wikipedia](https://en.wikipedia.org/wiki/2005_UEFA_Champions_League_final)
+- Pregunta: «¿Remontada más grande: Estambul o el 6-1 del Barça?» (separarlo unos días del 6-1, en espera)
+
+### F36. Maradona le dio al Napoli su primer título — Short · CLÁSICO
+- ES: «Maradona hizo campeón al Napoli y lo festejaron en el cementerio» (64) · EN: «Maradona Won Napoli's First Title and Fans Wrote on a Cemetery» (62)
+- Gancho: «El Napoli nunca había ganado nada. Llegó Maradona.»
+- Datos:
+  - El 10/5/1987, con un 1-1 ante la Fiorentina, el Napoli ganó su primer Scudetto con Maradona.
+  - Los hinchas pusieron en el cementerio de Nápoles: «¡No saben lo que se perdieron!» (para los muertos), e hicieron funerales en broma para la Juventus.
+  - Ojo: el texto exacto del cartel varía según la fuente → usar la traducción.
+- Fuente: [Goal](https://www.goal.com/en/news/rise-underdog-maradona-miracle-scudetto-napoli/hmxskx2svcdr1xui1r91od2ng)
+- Pregunta: «¿Maradona en el Napoli o Messi en el Barça?»
+
+### Misterios / historia (misterios-es / misterios-en) — ganchos más fuertes
+
+### M24. Encontraron el Titanic durante una misión secreta — Short · TITANIC
+- ES: «Encontraron el Titanic durante una misión secreta de la Marina» (62) · EN: «The Titanic Was Found During a Secret Navy Mission» (50)
+- Gancho: «Buscaban dos submarinos nucleares… y apareció el Titanic.»
+- Datos:
+  - En 1985 la Marina de EE. UU. le pagó a Robert Ballard para inspeccionar en secreto los submarinos nucleares Thresher (1963) y Scorpion (1968).
+  - Le dejaron buscar el Titanic sólo con el tiempo que sobrara: tenía 12 días.
+  - Lo encontró siguiendo el rastro de escombros, el truco que aprendió con los submarinos. Lo contó recién en 2008.
+- Fuente: [National Geographic](https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)
+- Pregunta: «¿Qué otro secreto creés que esconde el Titanic?»
+
+### M25. La llave de los binoculares del Titanic — Short · TITANIC (no el mismo día que M24)
+- ES: «Una llave olvidada dejó al Titanic sin binoculares» (50) · EN: «A Forgotten Key Left the Titanic Without Binoculars» (51)
+- Gancho: «El oficial se bajó del barco con la llave en el bolsillo.»
+- Datos:
+  - El segundo oficial David Blair fue sacado de la tripulación a último momento y se llevó sin querer la llave del armario de los binoculares del vigía.
+  - Esa llave se subastó en 2007 por £90.000.
+  - Ojo, teoría: no está probado que con binoculares hubieran evitado el choque → «¿lo habrían visto a tiempo?».
+- Fuente: [Wikipedia: David Blair](https://en.wikipedia.org/wiki/David_Blair_(mariner))
+- Pregunta: «¿Con binoculares se salvaba el Titanic?»
+
+### M26. Robaron el cerebro de Einstein — Short · EINSTEIN
+- ES: «Robaron el cerebro de Einstein y lo guardaron 40 años en frascos» (64) · EN: «Einstein's Brain Was Stolen and Kept in Jars for Decades» (56)
+- Gancho: «El médico de la autopsia se llevó el cerebro a su casa.»
+- Datos:
+  - En 1955, el patólogo Thomas Harvey le sacó el cerebro en la autopsia **sin permiso**.
+  - Lo cortó y guardó los pedazos en frascos con formol en el sótano de su casa.
+  - En 1978 un periodista lo encontró en dos frascos dentro de una caja de sidra; Harvey lo devolvió a Princeton recién en los 90 (hacia 1998).
+- Fuente: [NPR](https://www.npr.org/2005/04/18/4602913/the-long-strange-journey-of-einsteins-brain)
+- Pregunta: «¿Para qué querría alguien el cerebro de Einstein?» (sirve de cruce con el mito de Einstein de stickman, que rindió 653)
+
+### M27. La foto del monstruo del Lago Ness era un juguete — Short · CASO RESUELTO
+- ES: «La foto más famosa del monstruo del Lago Ness era un juguete» (60) · EN: «The Most Famous Loch Ness Photo Was a Toy Submarine» (51)
+- Gancho: «60 años engañó al mundo. Era un submarino de juguete.»
+- Datos:
+  - La «foto del cirujano» (1934) es la imagen más famosa de Nessie.
+  - En 1994, Christian Spurling, de 93 años, confesó que armó el «monstruo» pegando un cuello de masilla a un submarino de juguete.
+  - Fue una venganza contra un diario que se había burlado de su padrastro. Algunos dudan de la confesión → mencionarlo.
+- Fuente: [PBS NOVA](https://www.pbs.org/wgbh/nova/lochness/legend3.html)
+- Pregunta: «¿Creés que hay algo en el Lago Ness?»
+
+### M28. El ovni de Roswell era un globo espía — Short · CASO FAMOSO
+- ES: «El ovni de Roswell era un globo espía (lo admitió EE. UU.)» (58) · EN: «The Roswell UFO Was a Secret Spy Balloon (the US Admitted It)» (61)
+- Gancho: «Los "extraterrestres" de Roswell eran muñecos de prueba.»
+- Datos:
+  - En 1947 el ejército anunció que había recuperado un «disco volador»; al día siguiente dijo que era un globo meteorológico.
+  - En 1994 la Fuerza Aérea reconoció que era un globo del Proyecto Mogul, secreto, para detectar pruebas nucleares soviéticas.
+  - En 1997 («Case Closed»): los «alienígenas» que vio la gente eran muñecos de prueba tirados desde globos. Los creyentes siguen sin aceptarlo (teoría vs. versión oficial).
+- Fuente: [U.S. Air Force](https://www.af.mil/The-Roswell-Report/)
+- Pregunta: «¿Le creés a la versión oficial?»
+
+### M29. El ADN de Pompeya cambió la historia de la «madre» — Short · ROMA/POMPEYA
+- ES: «El ADN reveló que la «madre» de Pompeya era un hombre» (53) · EN: «DNA Revealed the Pompeii "Mother" Was Actually a Man» (52)
+- Gancho: «2.000 años creyendo que era una madre. Era un hombre.»
+- Datos:
+  - Estudio de 2024 (Current Biology) con ADN de 14 de los moldes de yeso de Pompeya.
+  - El adulto con pulsera que tenía a un chico en brazos, la «madre», era un hombre sin parentesco con el chico.
+  - La pareja de «hermanas abrazadas» incluía al menos un hombre; muchos venían del Mediterráneo oriental.
+- Fuente: [Harvard Medical School](https://hms.harvard.edu/news/ancient-dna-challenges-stories-told-about-pompeii-victims)
+- Pregunta: «¿Qué otra historia de Pompeya será mentira?»
+
+### M30. Unos piratas secuestraron a Julio César — Short · ROMA · fecha útil 10/1 (Rubicón)
+- ES: «Piratas secuestraron a Julio César y él pidió más rescate» (57) · EN: «Pirates Kidnapped Julius Caesar... He Demanded a Bigger Ransom» (62)
+- Gancho: «Le pidieron 20 de oro. Él dijo: "valgo 50".»
+- Datos:
+  - De joven (hacia el 75 a. C.) lo capturaron piratas cilicios que pedían 20 talentos; él se rió y les dijo que pidieran 50.
+  - Durante el cautiverio les prometió que los iba a crucificar; ellos creían que era un chiste.
+  - Cuando lo liberaron armó barcos, los atrapó y cumplió. Ojo: lo cuentan Plutarco y Suetonio un siglo después → «según los historiadores romanos».
+- Fuente: [History.com](https://www.history.com/articles/julius-caesar-pirate-kidnap-legend)
+- Pregunta: «¿Vos qué hacías en el lugar de César?»
+
+### M31. La «pata de elefante» de Chernóbil — Short · CHERNÓBIL (lo que mejor rinde)
+- ES: «La «pata de elefante» de Chernóbil te mataba en 5 minutos» (57) · EN: «Chernobyl's "Elephant's Foot" Could Kill You in 5 Minutes» (57)
+- Gancho: «Es el objeto más peligroso del mundo y está en Chernóbil.»
+- Datos:
+  - Es una masa de combustible nuclear derretido que se solidificó debajo del reactor 4.
+  - Con las mediciones de 1986, 300 segundos al lado alcanzaban para una dosis letal.
+  - Era tan dura que para sacar muestras le dispararon con un Kalashnikov. La foto famosa es de 1996 (Artur Korneyev).
+- Fuente: [Nautilus](https://nautil.us/chernobyls-hot-mess-the-elephants-foot-is-still-lethal-234678)
+- Pregunta: «¿Entrarías a Chernóbil hoy?»
+
+### M32. Al Capone cayó por no pagar impuestos — Short · ANIVERSARIO 25/1 (80 años de su muerte)
+- ES: «Al Capone era intocable... y cayó por no pagar impuestos» (56) · EN: «Al Capone Was Untouchable... Until He Skipped His Taxes» (55)
+- Gancho: «El mafioso más famoso no cayó por asesino: cayó por impuestos.»
+- Datos:
+  - En octubre de 1931 lo condenaron por evasión de impuestos: 11 años de cárcel y US$50.000 de multa.
+  - Cumplió en Atlanta y en Alcatraz; salió en 1939, ya muy enfermo.
+  - Murió en 1947 (el 25/1, según Wikipedia) en Florida.
+- Fuente: [FBI](https://www.fbi.gov/history/famous-cases/al-capone)
+- Pregunta: «¿Qué mafioso famoso querés que contemos?»
+
+### M33. La máquina de Indiana Jones existe — Short · CRUCE CON PELÍCULA
+- ES: «Indiana Jones buscaba esta máquina y existe: tiene 2.000 años» (61) · EN: «Indiana Jones Chased This Machine... and It's Real» (50)
+- Gancho: «La "computadora" más antigua del mundo salió del fondo del mar.»
+- Datos:
+  - Unos buzos la encontraron en 1901 en un naufragio frente a la isla griega de Anticitera.
+  - Calculaba los ciclos del Sol, la Luna y los planetas; hoy está en el Museo Arqueológico de Atenas.
+  - En la película es «el dial de Arquímedes» y sirve para viajar en el tiempo: lo de Arquímedes es especulación y lo del tiempo, ficción.
+- Fuente: [Smithsonian](https://www.smithsonianmag.com/history/the-real-history-behind-archimedes-dial-in-indiana-jones-and-the-dial-of-destiny-180982435/)
+- Pregunta: «¿Qué objeto de película te gustaría que fuera real?»
+
+### Stickman (stickman-es / stickman-en) — «Mitos que todos creen #10» en adelante
+
+### S22. Thor no era rubio y Loki no era su hermano — Short · TENDENCIA (Avengers: Doomsday) · «Mitos que todos creen #10»
+- ES: «Thor no era rubio y Loki no era su hermano: el mito de Marvel» (61) · EN: «Thor Wasn't Blond and Loki Wasn't His Brother (Marvel Lied)» (59)
+- Gancho: «Marvel te mintió sobre Thor: era pelirrojo.»
+- Datos:
+  - En los mitos nórdicos a Thor lo describen pelirrojo y con barba roja.
+  - Loki era hijo del gigante Fárbauti y de Laufey: no era hermano de Thor; en la Edda era «hermano de sangre» de Odín.
+  - Los hermanos adoptivos son un invento del cómic. Sacarlo mientras Doomsday está en cines.
+- Fuente: [World History Encyclopedia](https://www.worldhistory.org/Thor/)
+- Pregunta: «¿Thor rubio o pelirrojo?» (muñeco que cambia de pelo; usar como 1.er capítulo de prueba en stickman-en)
+
+### S23. La Gran Muralla no se ve desde el espacio — Short · MITO · «Mitos que todos creen #11»
+- ES: «La Gran Muralla no se ve desde el espacio (lo dijo un chino)» (60) · EN: «You Can't See the Great Wall of China From Space» (48)
+- Gancho: «El primer astronauta chino la buscó y no la vio.»
+- Datos:
+  - La NASA dice que desde órbita baja a simple vista casi nunca se distingue, y desde la Luna, imposible.
+  - Yang Liwei, el primer astronauta chino (2003): «La Tierra se veía hermosa, pero no vi nuestra Gran Muralla».
+  - Con teleobjetivo sí se puede fotografiar, y algún astronauta dice haberla visto con luz rasante → «casi nunca», no «nunca».
+- Fuente: [NASA (PDF)](https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf)
+- Pregunta: «¿Qué otro mito del espacio te enseñaron en la escuela?» (el Short «Gran Muralla» de supervivencia rindió 1.015)
+
+### S24. Julio César no nació por cesárea — Short · MITO · fecha útil 10/1 (Rubicón) · «Mitos que todos creen #12»
+- ES: «Julio César no nació por cesárea (y nunca fue emperador)» (56) · EN: «Julius Caesar Wasn't Born by C-Section (or an Emperor)» (54)
+- Gancho: «Dos cosas que te enseñaron de César y son mentira.»
+- Datos:
+  - Su madre, Aurelia, vivió hasta el 54 a. C., casi 50 años después del parto; en Roma la cesárea se hacía en madres muertas o moribundas.
+  - El mito viene de Plinio, que hablaba de un antepasado de la familia «César».
+  - Nunca fue emperador: fue dictador; el primer emperador fue Augusto, su sobrino nieto.
+- Fuente: [History.com](https://www.history.com/articles/5-things-you-might-not-know-about-julius-caesar)
+- Pregunta: «¿Qué mito de Roma querés que desmintamos?»
+
+### S25. Los romanos no tenían un cuarto para vomitar — Short · MITO · «Mitos que todos creen #13»
+- ES: «Los romanos no tenían un cuarto para vomitar: el vomitorio» (58) · EN: «Romans Didn't Have Vomit Rooms: The Vomitorium Myth» (51)
+- Gancho: «El "vomitorio" existía, pero no era para vomitar.»
+- Datos:
+  - El *vomitorium* era el pasillo de salida de un anfiteatro como el Coliseo: «escupía» a la multitud hacia afuera.
+  - La palabra aparece por primera vez en Macrobio (siglo IV), siempre como pasillo.
+  - En algún banquete vomitaban, sí, pero no había un cuarto para eso; la confusión es moderna.
+- Fuente: [Scientific American](https://scientificamerican.com/article/purging-the-myth-of-the-vomitorium)
+- Pregunta: «¿Qué mito de los romanos te creías?» (muñecos saliendo del Coliseo en tropel)
+
+### S26. Los velocirraptores eran del tamaño de un pavo — Short · MITO · cruce con Jurassic Park · «Mitos que todos creen #14»
+- ES: «Los velocirraptores de Jurassic Park eran del tamaño de un pavo» (63) · EN: «Jurassic Park Lied: Velociraptors Were the Size of a Turkey» (59)
+- Gancho: «El monstruo de Jurassic Park era del tamaño de un pavo.»
+- Datos:
+  - El velocirraptor real era más o menos del tamaño de un pavo.
+  - Tenía plumas: en 2007 encontraron en su antebrazo las marcas donde se pegan las plumas.
+  - Los de la película estaban basados en el Deinonychus, mucho más grande. Y no volaba.
+- Fuente: [Natural History Museum](https://www.nhm.ac.uk/discover/velociraptor-facts.html)
+- Pregunta: «¿Le ganabas a un velocirraptor real?» (el Short de dinosaurios fue de lo mejor en stickman-en)
+
+### S27. Salieri no mató a Mozart — Short · MITO · «Mitos que todos creen #15»
+- ES: «Salieri no mató a Mozart: hasta compusieron una canción juntos» (62) · EN: «Salieri Didn't Kill Mozart. They Even Wrote a Song Together» (59)
+- Gancho: «La película Amadeus lo hizo villano. No lo era.»
+- Datos:
+  - El rumor del envenenamiento nació después de la muerte de Mozart y lo hicieron famoso una obra de Pushkin y la película *Amadeus* (1984).
+  - Salieri fue maestro de Beethoven, Schubert y Liszt.
+  - En 2016 se presentó una cantata que compusieron juntos Salieri y Mozart, que estaba perdida.
+- Fuente: [Britannica](https://www.britannica.com/biography/Antonio-Salieri)
+- Pregunta: «¿Qué villano de la historia era inocente?» (revisar el dato de la cantata en una segunda fuente antes de renderizar)
+
+### S28. No usamos sólo el 10 % del cerebro — Short · MITO · cruce con la película *Lucy* (Scarlett Johansson, la Black Widow de Marvel) · «Mitos que todos creen #16»
+- ES: «No usamos sólo el 10 % del cerebro: el mito de la película Lucy» (63) · EN: «You Don't Use Only 10% of Your Brain: The Lucy Myth» (51)
+- Gancho: «Una película te hizo creer que usás el 10 % del cerebro.»
+- Datos:
+  - Las imágenes del cerebro (resonancia, PET) muestran actividad en todas las zonas, incluso durmiendo.
+  - El cerebro es ~2 % del peso del cuerpo y gasta ~20 % de la energía: no habría evolucionado algo tan caro para usar un 10 %.
+  - Una lesión en casi cualquier zona del cerebro tiene consecuencias: no hay un «90 % de repuesto».
+- Fuente: [Scientific American](https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/)
+- Pregunta: «¿Qué mito de la ciencia te creías?»
+
+### Anime (anime-en / anime-es) — sobre todo «Versus imposibles del anime / Impossible Anime Versus #11» en adelante
+
+### A1. Naruto vs Sasuke — Short · TENDENCIA (Naruto: Shadow Rising) · «Versus imposibles del anime #11»
+- ES: «Naruto vs Sasuke: ¿quién ganó de verdad en el Valle del Fin?» (60) · EN: «Naruto vs Sasuke: Who Really Won at the Valley of the End?» (58)
+- Gancho: «Pelearon dos veces en el mismo lugar. Los dos perdieron algo.»
+- Datos:
+  - Primera pelea en el Valle del Fin (parte 1): gana Sasuke y se va de la aldea.
+  - Pelea final del manga (cap. 698-699): los dos pierden un brazo (Naruto el derecho, Sasuke el izquierdo) y Sasuke admite la derrota.
+  - Kishimoto anunció en la Jump Festa (19/12/2026) *Naruto: Shadow Rising*, con Naruto, Sasuke y Sakura juntos de nuevo (2027).
+- Fuente: [LevelUp](https://www.levelup.com/noticias/naruto-shadow-rising-revelo-su-fecha-y-su-historia-en-jump-festa-2027-masashi-kishimoto-anuncio-un-nuevo-videojuego-un-tcg-y-mas-novedades-de-la-saga/)
+- Motor: naruto + sasuke, fondo `forest:sunset` (cascada si hay).
+
+### A2. Roger vs Barbablanca — Short · TENDENCIA (película God Valley 2027) · «Versus imposibles del anime #12»
+- ES: «Roger vs Barbablanca: ¿quién era de verdad el más fuerte?» (57) · EN: «Roger vs Whitebeard: Who Was Really the Strongest Pirate?» (57)
+- Gancho: «Las dos recompensas más altas de la historia de One Piece.»
+- Datos:
+  - Recompensas reveladas en el cap. 957: Roger 5.564.800.000 berries; Barbablanca 5.046.000.000.
+  - Después de la muerte de Roger, a Barbablanca lo llamaban «el hombre más fuerte del mundo».
+  - Barbablanca nunca quiso el One Piece: decía que su tesoro era su «familia».
+- Fuente: [ComicBook.com](https://comicbook.com/anime/news/one-piece-whitebeard-gol-d-roger-bounties-chapter-957)
+- Motor: roger + barbablanca (Barbablanca ya rindió 1.159 en anime-en).
+
+### A3. Goku vs Vegeta — Short · «Versus imposibles del anime #13»
+- ES: «Goku vs Vegeta: ¿cuántas veces le ganó Vegeta de verdad?» (56) · EN: «Goku vs Vegeta: How Many Times Did Vegeta Actually Win?» (55)
+- Gancho: «Vegeta lo noqueó una sola vez… y fue con trampa.»
+- Datos:
+  - Saga Saiyajin: Goku le gana (con ayuda) y Vegeta escapa.
+  - Saga de Buu: Majin Vegeta pelea contra Goku y después lo noquea por la espalda para enfrentar solo a Buu.
+  - Más tarde Vegeta lo reconoce: «Kakarotto, tú eres el número uno».
+- Fuente: [Dragon Ball Wiki: Vegeta](https://dragonball.fandom.com/wiki/Vegeta)
+- Motor: goku + vegeta, impact frames.
+
+### A4. Roger vs Minato: los papás legendarios — Short · «Versus imposibles del anime #14»
+- ES: «Roger vs Minato: el duelo de los papás más legendarios del anime» (64) · EN: «Roger vs Minato: Anime's Most Legendary Dads Face Off» (53)
+- Gancho: «Los dos murieron sin ver crecer a su hijo.»
+- Datos:
+  - Roger fue ejecutado en Loguetown antes de que naciera Ace; Rouge lo tuvo 20 meses en la panza para esconderlo de la Marina.
+  - Minato murió la misma noche que nació Naruto, sellando en él al Nueve Colas.
+  - Los dos les dejaron a sus hijos una herencia que cambió su historia.
+- Fuente: [One Piece Wiki: Portgas D. Rouge](https://onepiece.fandom.com/wiki/Portgas_D._Rouge)
+- Motor: roger + minato. Pregunta emotiva: «¿Qué papá del anime es el mejor?»
+
+### A5. Barbanegra vs Naruto — Short · TEORÍA (cruce no canónico) · «Versus imposibles del anime #15»
+- ES: «Barbanegra vs Naruto: ¿podría robarle el poder del Nueve Colas?» (63) · EN: «Blackbeard vs Naruto: Could He Steal the Nine-Tails' Power?» (59)
+- Gancho: «Barbanegra le roba poderes a cualquiera. ¿También a Naruto?»
+- Datos:
+  - Barbanegra es el único con dos frutas: la Yami Yami y la Gura Gura de Barbablanca.
+  - La Yami Yami anula las habilidades de frutas del diablo al tocar al rival.
+  - Naruto no tiene fruta: su poder es chakra → ¿le sirve? Es teoría de fans: decirlo como debate. Recompensa de Barbanegra: 3.996.000.000.
+- Fuente: [One Piece Wiki: Marshall D. Teach](https://onepiece.fandom.com/wiki/Marshall_D._Teach)
+- Motor: barbanegra + naruto (Barbanegra ya rindió en dos capítulos).
+
+### A6. Luffy vs Raditz — Short · «Versus imposibles del anime #16»
+- ES: «Luffy vs Raditz: ¿le ganaría al villano que mató a Goku?» (56) · EN: «Luffy vs Raditz: Could He Beat the Villain Who Killed Goku?» (59)
+- Gancho: «El primer villano de Dragon Ball Z contra el Rey de los Piratas.»
+- Datos:
+  - Raditz, el hermano de Goku, tenía un poder de pelea de 1.500.
+  - Goku murió agarrándolo para que Piccolo los atravesara a los dos con el Makankosappo.
+  - Luffy es de goma: los golpes y las balas no le hacen nada… pero el ki no es un golpe (debate).
+- Fuente: [Dragon Ball Wiki: Raditz](https://dragonball.fandom.com/wiki/Raditz)
+- Motor: luffy + raditz.
+
+### A7. Luffy vs Barbanegra — Short · «Versus imposibles del anime #17»
+- ES: «Luffy vs Barbanegra: la pelea que One Piece todavía no mostró» (61) · EN: «Luffy vs Blackbeard: The Fight One Piece Still Hasn't Shown» (59)
+- Gancho: «Los dos quieren ser Rey de los Piratas. Sólo uno puede.»
+- Datos:
+  - Después de Wano, las recompensas: Luffy 3.000.000.000 y Barbanegra 3.996.000.000.
+  - Se cruzaron por primera vez en Mock Town (Jaya) sin saber quién era el otro; ahí Barbanegra dice que «los sueños de la gente nunca terminan».
+  - Barbanegra tiene dos frutas (Yami Yami y Gura Gura); Luffy despertó la suya, la de Nika.
+- Fuente: [Sportskeeda (recompensas)](https://sportskeeda.com/anime/one-piece-chapter-1058-every-bounty-higher-1-billion-beri)
+- Motor: luffy + barbanegra (Barbanegra = los dos capítulos que más rindieron).
+
+### A8. Roger vs Goku — Short · «Versus imposibles del anime #18»
+- ES: «Roger vs Goku: ¿el Rey de los Piratas aguanta a un saiyajin?» (60) · EN: «Roger vs Goku: Could the Pirate King Handle a Saiyan?» (53)
+- Gancho: «Llegó al final del mundo estando enfermo. ¿Y contra Goku?»
+- Datos:
+  - Roger tiene la recompensa más alta de One Piece: 5.564.800.000 berries.
+  - Llegó a Laugh Tale sabiendo que tenía una enfermedad incurable (Crocus lo mantenía con vida) y se entregó él mismo.
+  - Podía «escuchar la voz de todas las cosas» y usaba el Haki del Rey; Goku, con el Ultra Instinto, esquiva sin pensar.
+- Fuente: [One Piece Wiki: Gol D. Roger](https://onepiece.fandom.com/wiki/Gol_D._Roger)
+- Motor: roger + goku.
+
+### A9. Naruto vs Vegeta — Short · «Versus imposibles del anime #19»
+- ES: «Naruto vs Vegeta: ¿Kurama aguanta un Final Flash?» (49) · EN: «Naruto vs Vegeta: Can Kurama Survive a Final Flash?» (51)
+- Gancho: «El príncipe de los saiyajin contra el Séptimo Hokage.»
+- Datos:
+  - Con el Final Flash, Vegeta le voló medio cuerpo a Cell Perfecto (que se regeneró).
+  - En la Cuarta Gran Guerra, Naruto llegó a tener chakra de los nueve bijū y, con Sasuke, selló a Kaguya.
+  - Vegeta es el eterno segundo de Goku; Naruto pasó de ser el peor de la clase a Hokage.
+- Fuente: [Dragon Ball Wiki: Final Flash](https://dragonball.fandom.com/wiki/Final_Flash)
+- Motor: naruto + vegeta (fondo `forest:night`).
+
+### A10. Vegeta nunca dijo «más de 9000» — Short · DATO · «Secretos del anime #2 / Anime Secrets #2»
+- ES: «El «más de 9000» de Vegeta en realidad era 8000» (47) · EN: «Vegeta Never Said "Over 9000": It Was Actually 8000» (51)
+- Gancho: «El meme más famoso de Dragon Ball tiene un error.»
+- Datos:
+  - En japonés, Vegeta dice «¡Es de más de 8000!».
+  - El «9000» salió del doblaje en inglés de Ocean; no está claro si fue error del actor o cambio a propósito.
+  - La mayoría de los otros doblajes dejan 8000, y el doblaje en inglés de *Kai* volvió a 8000.
+- Fuente: [Wikipedia: It's Over 9000!](https://en.wikipedia.org/wiki/It%27s_Over_9000!)
+- Motor: vegeta + goku con el rastreador; la serie «Secretos» está en «probar 1 más».
+
+### Las 3 mejores por canal (orden sugerido)
+- Fútbol: F27 Mbappé 22 goles · F34 Ronaldinho a Inglaterra (debate) · F29 Messi 4 Balones (7/1).
+- Misterios: M24 Titanic misión secreta · M31 pata de elefante de Chernóbil · M26 cerebro de Einstein.
+- Stickman: S22 Thor/Loki (Doomsday en cines) · S23 Gran Muralla · S24 Julio César.
+- Anime: A1 Naruto vs Sasuke (Shadow Rising) · A2 Roger vs Barbablanca · A3 Goku vs Vegeta.

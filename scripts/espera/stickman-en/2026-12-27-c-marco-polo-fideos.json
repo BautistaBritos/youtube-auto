@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-27-c-marco-polo-fideos",
+  "channel": "stickman-en",
+  "engine": "stickman",
+  "title": "Marco Polo Didn't Bring Pasta From China: A 1929 Myth",
+  "hook": "THE NOODLES?",
+  "thumbnail_text": "THE NOODLES?",
+  "music": "investigations",
+  "comment_q": "What other food myth do you know?",
+  "description": "Marco Polo returned in 1295, but Genoa already had macaroni in 1279. The myth was spread by a US pasta magazine in 1929.",
+  "hashtags": [
+    "#stickman",
+    "#couldyousurvive",
+    "#history",
+    "#facts",
+    "#funfacts",
+    "#animation",
+    "#didyouknow",
+    "#truestory",
+    "#survival",
+    "#stickmanvshistory",
+    "#shorts",
+    "#viral",
+    "#myths",
+    "#hiddenhistory"
+  ],
+  "tags": [
+    "marco polo pasta",
+    "origin of pasta",
+    "marco polo",
+    "history of noodles",
+    "history myths",
+    "italy",
+    "stickman",
+    "stickman vs history",
+    "could you survive",
+    "history",
+    "fun facts",
+    "history facts",
+    "animation",
+    "animated history",
+    "time machine",
+    "did you know",
+    "true stories",
+    "survival",
+    "would you survive",
+    "what would you do",
+    "animated history",
+    "stickman animation",
+    "history explained",
+    "facts you didn't know",
+    "history facts",
+    "animation",
+    "myths everyone believes",
+    "history lies"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Marco Polo Didn't Bring Pasta From China: A 1929 Myth",
+      "hook": "THE NOODLES?",
+      "description": "Marco Polo returned in 1295, but Genoa already had macaroni in 1279. The myth was spread by a US pasta magazine in 1929.",
+      "comment_q": "What other food myth do you know?",
+      "loop": "And that's how we all ended up believing",
+      "serie": {
+        "name": "Myths Everyone Believes",
+        "n": 9
+      },
+      "music": "investigations",
+      "segments": [
+        {
+          "text": "Marco Polo didn't bring noodles from China to Italy.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "shrug",
+              "face": "smug",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "pop": "THE NOODLES?"
+        },
+        {
+          "text": "He came back from his trip in 1295. But in Genoa, sixteen years earlier, a document already mentioned a basket full of macaroni.",
+          "ai": "medieval Venice harbor with wooden ships returning from a long voyage, 13th century",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "point",
+              "face": "shock",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "1279: MACARONI"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "medieval Venice harbor with wooden ships returning from a long voyage, 13th century",
+          "scene": "coast",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "cheer",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "China did have noodles thousands of years ago. But Italy already had its own.",
+          "ai": "ancient Chinese market with silk and noodles, red lanterns",
+          "scene": "plains",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "eat",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "pop": "ALREADY HAD THEM"
+        },
+        {
+          "text": "The myth was spread in 1929 by an American pasta industry magazine, to sell more.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "facepalm",
+              "face": "normal",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "1929 MARKETING"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and comment which myth we should bust next.",
+          "ai": "medieval Italian kitchen with fresh pasta drying on wooden racks, 13th century",
+          "scene": "room",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "palito",
+              "type": "stickman",
+              "outfit": "tunic",
+              "cloth": "#7A2E2E",
+              "x": 0.45,
+              "do": "wave",
+              "face": "happy",
+              "band": "none",
+              "look": {
+                "hair": "#5D4037",
+                "hairstyle": "long",
+                "beard": "#5D4037"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

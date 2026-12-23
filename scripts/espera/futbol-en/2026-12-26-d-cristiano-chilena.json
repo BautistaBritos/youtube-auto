@@ -1,0 +1,309 @@
+{
+  "id": "2026-12-26-d-cristiano-chilena",
+  "channel": "futbol-en",
+  "engine": "stickman",
+  "title": "Juventus Fans Applauded Cristiano After His Bicycle Kick",
+  "hook": "STANDING OVATION",
+  "thumbnail_text": "STANDING OVATION",
+  "music": "funky-chunk",
+  "comment_q": "Was it the greatest bicycle kick ever?",
+  "description": "2018 Champions League in Turin: Cristiano's bicycle kick past Buffon got a standing ovation from Juventus fans. Three months later, he signed for Juve.",
+  "hashtags": [
+    "#cristiano",
+    "#cr7",
+    "#bicyclekick",
+    "#juventus",
+    "#realmadrid",
+    "#championsleague",
+    "#football",
+    "#soccer",
+    "#facts",
+    "#footballhistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "cristiano bicycle kick",
+    "ronaldo bicycle kick juventus",
+    "ronaldo standing ovation turin",
+    "ronaldo buffon",
+    "champions league 2018",
+    "cr7 juventus",
+    "best ronaldo goals",
+    "real madrid juventus 3 0",
+    "football",
+    "soccer",
+    "football facts",
+    "football stories",
+    "fun facts",
+    "football controversies",
+    "football uncovered",
+    "football news",
+    "football trivia",
+    "amazing football stories",
+    "soccer facts you didn't know",
+    "did you know football",
+    "viral football",
+    "football shorts",
+    "soccer history",
+    "football legends"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Juventus Fans Applauded Cristiano After His Bicycle Kick",
+      "hook": "STANDING OVATION",
+      "description": "2018 Champions League in Turin: Cristiano's bicycle kick past Buffon got a standing ovation from Juventus fans. Three months later, he signed for Juve.",
+      "comment_q": "Was it the greatest bicycle kick ever?",
+      "loop": "And it all started when",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Juventus fans gave Cristiano a standing ovation... right after he scored against them.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "STANDING OVATION"
+        },
+        {
+          "text": "April 2018, Champions League quarterfinal in Turin. Real Madrid were up one-nil.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            },
+            {
+              "id": "juv10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "CHAMPIONS 2018"
+        },
+        {
+          "text": "A high cross comes in. Cristiano leaps, flips in the air and hits a bicycle kick, more than two meters up.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.42,
+              "do": "jump",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "BICYCLE KICK!"
+        },
+        {
+          "text": "If you're enjoying this, hit like and subscribe, because the best part is coming.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Buffon didn't even move. Goal. And the whole Juventus stadium stood up to applaud him.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.4,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            },
+            {
+              "id": "juv1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "WHAT A GOAL!"
+        },
+        {
+          "text": "Three months later, Cristiano signed for Juventus. Was it the greatest bicycle kick ever? Tell me.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "SIGNED FOR JUVE"
+        },
+        {
+          "text": "Did you know? Hit like, subscribe and tell me in the comments which player you want next.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

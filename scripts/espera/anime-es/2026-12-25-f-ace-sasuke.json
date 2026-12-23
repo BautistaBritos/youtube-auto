@@ -1,0 +1,238 @@
+{
+  "id": "2026-12-25-f-ace-sasuke",
+  "channel": "anime-es",
+  "engine": "muneco",
+  "title": "Ace vs Sasuke: fuego contra fuego, ¿quién gana?",
+  "hook": "FUEGO vs FUEGO",
+  "thumbnail_text": "FUEGO vs FUEGO",
+  "music": "hyperfun",
+  "comment_q": "¿Ace o Sasuke?",
+  "description": "Ace, el hombre de fuego de One Piece, contra Sasuke y su Amaterasu de fuego negro. ¿Puede arder un hombre de fuego? (teoría de fans)",
+  "hashtags": [
+    "#ace",
+    "#sasuke",
+    "#versus",
+    "#amaterasu",
+    "#onepiece",
+    "#naruto",
+    "#quienganaria",
+    "#anime",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "ace vs sasuke",
+    "quien gana ace o sasuke",
+    "sasuke vs ace",
+    "amaterasu",
+    "mera mera no mi",
+    "puño de fuego",
+    "one piece vs naruto",
+    "versus anime",
+    "quien ganaria",
+    "anime oculto",
+    "curiosidades de anime",
+    "teorias de anime",
+    "anime en español",
+    "datos de anime",
+    "anime shorts",
+    "anime explicado",
+    "shonen",
+    "manga",
+    "anime latino",
+    "otaku",
+    "secretos del anime",
+    "datos que no sabias",
+    "anime animado",
+    "naruto español",
+    "dragon ball español"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Ace vs Sasuke: fuego contra fuego, ¿quién gana?",
+      "hook": "FUEGO vs FUEGO",
+      "description": "Ace, el hombre de fuego de One Piece, contra Sasuke y su Amaterasu de fuego negro. ¿Puede arder un hombre de fuego? (teoría de fans)",
+      "comment_q": "¿Ace o Sasuke?",
+      "music": "hyperfun",
+      "loop": "Y la pregunta que nadie puede responder es:",
+      "serie": {
+        "name": "Versus imposibles del anime",
+        "n": 9
+      },
+      "segments": [
+        {
+          "text": "Ace contra Sasuke. Fuego contra fuego. ¿Quién gana?",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.28,
+              "pose": "power",
+              "face": "smirk",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            }
+          ],
+          "big": "FUEGO vs FUEGO",
+          "fx": [
+            "flash",
+            "shake"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Ronda uno, fuego. Ace es fuego puro: los golpes lo atraviesan y su Puño de Fuego quema barcos enteros.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "punch",
+              "face": "angry",
+              "aura": "#F07A1A"
+            }
+          ],
+          "chip": "RONDA 1 · FUEGO",
+          "round": 0,
+          "props": [
+            {
+              "i": "flame",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.6,
+              "at": 0.3
+            }
+          ],
+          "sfx_text": "¡FUEGO!",
+          "sfx_at": 0.55,
+          "result": "#F07A1A",
+          "shot": "medium"
+        },
+        {
+          "text": "Si te gustan los versus, dale like y suscribite, que se pone mejor.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Ronda dos, ojos. Sasuke tiene el Amaterasu: un fuego negro que no se apaga hasta quemar lo que mira.",
+          "bg": "dark:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "RONDA 2 · FUEGO NEGRO",
+          "round": 1,
+          "props": [
+            {
+              "i": "eye_red",
+              "x": 0.66,
+              "y": 0.32,
+              "s": 1.4,
+              "at": 0.3
+            }
+          ],
+          "fx": [
+            "dark"
+          ],
+          "result": "#6A3FC8",
+          "shot": "medium"
+        },
+        {
+          "text": "Teoría de fans: si el fuego negro quema hasta el fuego, Ace sería el primer hombre de fuego en arder.",
+          "bg": "dark:red",
+          "chars": [
+            {
+              "c": "ace",
+              "x": 0.3,
+              "pose": "scared",
+              "face": "o",
+              "aura": "#F07A1A"
+            },
+            {
+              "c": "sasuke",
+              "x": 0.72,
+              "pose": "point",
+              "face": "flat",
+              "aura": "#1E1E22"
+            }
+          ],
+          "chip": "TEORÍA",
+          "round": 2,
+          "fx": [
+            "impact"
+          ],
+          "sfx_text": "¡FSSS!",
+          "sfx_at": 0.6,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "Veredicto: gana Sasuke. Pero si Ace usaba haki, la pelea se daba vuelta. Eso nunca lo sabremos.",
+          "bg": "rays:purple",
+          "chars": [
+            {
+              "c": "sasuke",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "flat",
+              "aura": "#6A3FC8"
+            },
+            {
+              "c": "ace",
+              "x": 0.73,
+              "pose": "shrug",
+              "face": "smirk"
+            }
+          ],
+          "chip": "VEREDICTO",
+          "round": 3,
+          "big": "GANA SASUKE",
+          "big_at": 0.1,
+          "big_size": 112,
+          "result": "#6A3FC8",
+          "shot": "full"
+        },
+        {
+          "text": "¿Estás de acuerdo? Dale like, suscribite y comentá qué versus querés ver.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "ace",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "flame",
+          "eye_red",
+          "question",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}

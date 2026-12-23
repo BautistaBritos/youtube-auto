@@ -1,0 +1,303 @@
+{
+  "id": "2026-12-24-c-pele-3-mundiales",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "El único jugador con 3 Mundiales (y no es Messi ni Maradona)",
+  "hook": "3 MUNDIALES",
+  "thumbnail_text": "3 MUNDIALES",
+  "music": "funky-chunk",
+  "comment_q": "¿Alguien va a ganar tres Mundiales?",
+  "description": "Pelé ganó los Mundiales de 1958, 1962 y 1970: con 17 años metió dos goles en la final de Suecia y en México abrió la final de cabeza. Nadie lo igualó.",
+  "hashtags": [
+    "#pele",
+    "#brasil",
+    "#mundial",
+    "#record",
+    "#futbol",
+    "#mundiales",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "pele 3 mundiales",
+    "unico jugador con tres mundiales",
+    "pele mundial 1958",
+    "pele 17 años",
+    "pele mexico 70",
+    "records del futbol",
+    "brasil campeon del mundo",
+    "rey pele",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El único jugador con 3 Mundiales (y no es Messi ni Maradona)",
+      "hook": "3 MUNDIALES",
+      "description": "Pelé ganó los Mundiales de 1958, 1962 y 1970: con 17 años metió dos goles en la final de Suecia y en México abrió la final de cabeza. Nadie lo igualó.",
+      "comment_q": "¿Alguien va a ganar tres Mundiales?",
+      "loop": "Y por eso hasta hoy",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "Solo un jugador en la historia ganó tres Mundiales. Y no es Messi ni Maradona.",
+          "ai": "Rasunda stadium in Stockholm in 1958, old black and white era stands full of crowd, sunny day, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "hold",
+              "face": "happy",
+              "prop": "trophy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "3 MUNDIALES"
+        },
+        {
+          "text": "Es Pelé. En Suecia cincuenta y ocho tenía diecisiete años, y metió dos goles en la final. Terminó llorando de emoción.",
+          "ai": "Rasunda stadium in Stockholm in 1958, old black and white era stands full of crowd, sunny day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.45,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.5,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "17 AÑOS"
+        },
+        {
+          "text": "En Chile sesenta y dos se lesionó en el segundo partido. No jugó más, pero Brasil salió campeón igual.",
+          "ai": "Rasunda stadium in Stockholm in 1958, old black and white era stands full of crowd, sunny day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "lie",
+              "face": "sad",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "bra7",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "7"
+              },
+              "x": 0.72,
+              "do": "cheer",
+              "face": "happy",
+              "facing": "left"
+            }
+          ],
+          "pop": "LESIONADO"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Rasunda stadium in Stockholm in 1958, old black and white era stands full of crowd, sunny day, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Y en México setenta, ya de figura, abrió la final contra Italia de cabeza. Cuatro a uno.",
+          "ai": "Estadio Azteca in 1970, World Cup final, sunny afternoon, colorful crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.4,
+              "do": "jump",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            },
+            {
+              "id": "ita1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#1E63C8",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "num": "1"
+              },
+              "x": 0.75,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "4-1 A ITALIA"
+        },
+        {
+          "text": "Tres Mundiales en doce años. Nadie lo pudo igualar. ¿Alguien lo va a lograr? Comentalo.",
+          "ai": "Estadio Azteca in 1970, World Cup final, sunny afternoon, colorful crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "pop": "NADIE LO IGUALÓ"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Estadio Azteca in 1970, World Cup final, sunny afternoon, colorful crowd, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "pele",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFDF00",
+              "kit": {
+                "shorts": "#1E4FC2",
+                "numcol": "#1E8C3A",
+                "num": "10"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "buzz"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ],
+      "serie": {
+        "name": "Récords imposibles del fútbol",
+        "n": 5
+      }
+    }
+  ]
+}

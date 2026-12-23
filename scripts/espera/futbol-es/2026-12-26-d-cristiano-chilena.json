@@ -1,0 +1,308 @@
+{
+  "id": "2026-12-26-d-cristiano-chilena",
+  "channel": "futbol-es",
+  "engine": "stickman",
+  "title": "La hinchada de la Juve aplaudió a Cristiano tras su chilena",
+  "hook": "LO APLAUDIERON",
+  "thumbnail_text": "LO APLAUDIERON",
+  "music": "funky-chunk",
+  "comment_q": "¿Fue la mejor chilena de la historia?",
+  "description": "Champions 2018 en Turín: chilena de Cristiano a Buffon y la hinchada de la Juventus lo ovacionó. Tres meses después, firmó con la Juve.",
+  "hashtags": [
+    "#cristiano",
+    "#cr7",
+    "#chilena",
+    "#juventus",
+    "#realmadrid",
+    "#champions",
+    "#futbol",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#historiadelfutbol",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "chilena de cristiano",
+    "cristiano chilena juventus",
+    "cristiano ovacion turin",
+    "cristiano buffon",
+    "champions 2018",
+    "cr7 juventus",
+    "mejores goles de cristiano",
+    "real madrid juventus 3 0",
+    "futbol",
+    "curiosidades del futbol",
+    "historias del futbol",
+    "datos curiosos",
+    "polemicas del futbol",
+    "futbol oculto",
+    "futbol argentino",
+    "noticias de futbol",
+    "futbol internacional",
+    "historias de futbol increibles",
+    "datos de futbol",
+    "sabias que futbol",
+    "futbol viral",
+    "shorts de futbol",
+    "anecdotas del futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La hinchada de la Juve aplaudió a Cristiano tras su chilena",
+      "hook": "LO APLAUDIERON",
+      "description": "Champions 2018 en Turín: chilena de Cristiano a Buffon y la hinchada de la Juventus lo ovacionó. Tres meses después, firmó con la Juve.",
+      "comment_q": "¿Fue la mejor chilena de la historia?",
+      "loop": "Y todo empezó cuando",
+      "music": "funky-chunk",
+      "segments": [
+        {
+          "text": "La hinchada rival aplaudió de pie a Cristiano. Por un gol en contra.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "zoom_in",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "fx": [
+            "flash"
+          ],
+          "meter": 100,
+          "pop": "LO APLAUDIERON"
+        },
+        {
+          "text": "Abril de dos mil dieciocho, cuartos de la Champions en Turín. El Real Madrid ganaba uno a cero.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.35,
+              "do": "point",
+              "face": "smug",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            },
+            {
+              "id": "juv10",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "10"
+              },
+              "x": 0.72,
+              "do": "think",
+              "face": "normal",
+              "facing": "left"
+            }
+          ],
+          "pop": "CHAMPIONS 2018"
+        },
+        {
+          "text": "Llega un centro alto. Cristiano salta, se da vuelta en el aire y le pega de chilena, a más de dos metros de altura.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.42,
+              "do": "jump",
+              "face": "angry",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "¡DE CHILENA!"
+        },
+        {
+          "text": "Si te está gustando, dale like y suscribite, que lo mejor viene ahora.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "cheer",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        },
+        {
+          "text": "Buffon ni se movió. Gol. Y todo el estadio de la Juve se paró a aplaudirlo.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.4,
+              "do": "kick",
+              "face": "angry",
+              "kick_at": 0.4,
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            },
+            {
+              "id": "juv1",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "1"
+              },
+              "x": 0.78,
+              "do": "fall",
+              "face": "shock",
+              "facing": "left"
+            }
+          ],
+          "fx": [
+            "shake"
+          ],
+          "pop": "¡GOLAZO!"
+        },
+        {
+          "text": "Tres meses después, Cristiano firmó con la Juventus. ¿Fue la mejor chilena de la historia? Comentalo.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "stripe": "#141414",
+                "shorts": "#141414",
+                "numcol": "#141414",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "pop": "FICHÓ POR LA JUVE"
+        },
+        {
+          "text": "¿Lo sabías? Dale like, suscribite y decime en los comentarios de qué jugador querés el próximo video.",
+          "ai": "Juventus stadium in Turin at night, black and white crowd, floodlights, Champions League atmosphere, green pitch",
+          "scene": "stadium",
+          "cam": "close",
+          "actors": [
+            {
+              "id": "cristiano",
+              "type": "stickman",
+              "outfit": "jersey",
+              "band": "none",
+              "cloth": "#FFFFFF",
+              "kit": {
+                "shorts": "#FFFFFF",
+                "numcol": "#1A237E",
+                "socks": "#FFFFFF",
+                "num": "7"
+              },
+              "x": 0.5,
+              "do": "wave",
+              "face": "happy",
+              "look": {
+                "hair": "#1B1B1B",
+                "hairstyle": "slick"
+              }
+            }
+          ],
+          "cta": true
+        }
+      ]
+    }
+  ]
+}

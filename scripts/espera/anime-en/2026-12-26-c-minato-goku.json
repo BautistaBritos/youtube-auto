@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-26-c-minato-goku",
+  "channel": "anime-en",
+  "engine": "muneco",
+  "title": "Minato vs Goku: Who's Actually Faster? Teleport Duel",
+  "hook": "WHO'S FASTER?",
+  "thumbnail_text": "WHO'S FASTER?",
+  "music": "hyperfun",
+  "comment_q": "Minato or Goku?",
+  "description": "The Yellow Flash against Goku's Instant Transmission: reflexes, range and raw speed. Anime's fastest duel.",
+  "hashtags": [
+    "#minato",
+    "#goku",
+    "#versus",
+    "#hiraishin",
+    "#naruto",
+    "#dragonball",
+    "#whowouldwin",
+    "#anime",
+    "#animeuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "minato vs goku",
+    "who is faster minato or goku",
+    "goku vs minato",
+    "yellow flash",
+    "instant transmission",
+    "flying thunder god",
+    "naruto vs dragon ball",
+    "anime versus",
+    "who would win",
+    "anime uncovered",
+    "anime facts",
+    "anime theories",
+    "anime explained",
+    "anime trivia",
+    "anime shorts",
+    "anime lore",
+    "shonen",
+    "manga",
+    "otaku",
+    "anime secrets",
+    "things you didnt know",
+    "animated anime",
+    "naruto explained",
+    "dragon ball explained",
+    "anime breakdown"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Minato vs Goku: Who's Actually Faster? Teleport Duel",
+      "hook": "WHO'S FASTER?",
+      "description": "The Yellow Flash against Goku's Instant Transmission: reflexes, range and raw speed. Anime's fastest duel.",
+      "comment_q": "Minato or Goku?",
+      "music": "hyperfun",
+      "loop": "So the big question remains:",
+      "serie": {
+        "name": "Impossible Anime Versus",
+        "n": 10
+      },
+      "segments": [
+        {
+          "text": "Minato against Goku. Two masters of teleportation. Who's faster?",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "minato",
+              "x": 0.28,
+              "pose": "fight",
+              "face": "smile",
+              "aura": "#F7DE6A"
+            },
+            {
+              "c": "goku",
+              "x": 0.74,
+              "pose": "fight",
+              "face": "smirk",
+              "aura": "#F2C230"
+            }
+          ],
+          "big": "WHO'S FASTER?",
+          "big_size": 96,
+          "fx": [
+            "flash",
+            "speed"
+          ],
+          "shot": "full"
+        },
+        {
+          "text": "Round one, reflexes. Minato was called the Yellow Flash: he appears instantly wherever he has a marked kunai.",
+          "bg": "forest:day",
+          "chars": [
+            {
+              "c": "minato",
+              "pose": "power",
+              "face": "flat",
+              "aura": "#F7DE6A"
+            }
+          ],
+          "chip": "ROUND 1 · REFLEXES",
+          "round": 0,
+          "props": [
+            {
+              "i": "kunai",
+              "x": 0.7,
+              "y": 0.32,
+              "s": 1.5,
+              "at": 0.25
+            }
+          ],
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "ZAP!",
+          "sfx_at": 0.55,
+          "result": "#F7DE6A",
+          "shot": "medium"
+        },
+        {
+          "text": "If you like versus battles, hit like and subscribe, it gets better.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "cheer",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        },
+        {
+          "text": "Round two, range. Goku learned teleportation on another planet, and appears wherever he senses someone's energy... even across the universe.",
+          "bg": "dark:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "hold",
+              "face": "smirk",
+              "aura": "#F2C230"
+            }
+          ],
+          "chip": "ROUND 2 · RANGE",
+          "round": 1,
+          "big": "ACROSS THE UNIVERSE",
+          "big_at": 0.55,
+          "big_size": 84,
+          "result": "#F2C230",
+          "shot": "medium"
+        },
+        {
+          "text": "Round three, raw speed. Without teleporting, Ultra Instinct Goku dodges without even thinking.",
+          "bg": "rays:blue",
+          "chars": [
+            {
+              "c": "goku",
+              "pose": "fight",
+              "face": "flat",
+              "aura": "#CFE3FF",
+              "over": {
+                "hair_col": "#D9DEEA"
+              }
+            }
+          ],
+          "chip": "ROUND 3 · SPEED",
+          "round": 2,
+          "fx": [
+            "speed"
+          ],
+          "sfx_text": "WHOOSH!",
+          "sfx_at": 0.5,
+          "result": "#F2C230"
+        },
+        {
+          "text": "Verdict: Goku wins. Though in the very first second, the Yellow Flash strikes first.",
+          "bg": "rays:gold",
+          "chars": [
+            {
+              "c": "goku",
+              "x": 0.3,
+              "pose": "cross",
+              "face": "smirk",
+              "aura": "#F2C230"
+            },
+            {
+              "c": "minato",
+              "x": 0.73,
+              "pose": "hips",
+              "face": "smile"
+            }
+          ],
+          "chip": "VERDICT",
+          "round": 3,
+          "big": "GOKU WINS",
+          "big_at": 0.1,
+          "big_size": 120,
+          "result": "#F2C230",
+          "shot": "full"
+        },
+        {
+          "text": "Do you agree? Hit like, subscribe and comment which versus you want next.",
+          "bg": "rays:orange",
+          "chars": [
+            {
+              "c": "naruto",
+              "pose": "hips",
+              "face": "grin"
+            }
+          ],
+          "cta": true,
+          "shot": "full"
+        }
+      ],
+      "bar": {
+        "icons": [
+          "kunai",
+          "star",
+          "fist",
+          "?"
+        ],
+        "from": 1
+      }
+    }
+  ]
+}
