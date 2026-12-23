@@ -257,7 +257,9 @@ def process(path: Path, do_upload: bool) -> bool:
                 if hs:
                     desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])
                 win = ch.get("upload", {}).get("publish_window_utc")
-                slot = next_slot(times[j] if j < len(times) else None) or window_slot(win, 45 * j if j else 0)
+                fijo = (sh.get("publish_at") or data.get("publish_at") or "")  # hora exacta (UTC) pedida en el guion, si todavía no pasó
+                fijo = fijo if fijo > time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + 1200)) else None
+                slot = fijo or next_slot(times[j] if j < len(times) else None) or window_slot(win, 45 * j if j else 0)
                 sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None, slot, log, ia=bool(si.get("ia")))
                 while len(result["short_ids"]) <= j:
                     result["short_ids"].append(None)

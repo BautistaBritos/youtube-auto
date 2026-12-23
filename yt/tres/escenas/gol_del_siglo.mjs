@@ -1,12 +1,12 @@
 // El gol del siglo (Maradona a Inglaterra, México 86) en 3D. El partido corre en "tiempo de jugada" (tau) y el relato manda el ritmo.
 import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,key,hash,noise,mat,mesh,tex,group,Path,glowTex,sprite,D2R} from '../lib.mjs';
-import {Motor,proy} from '../motor.mjs';import {Figura,POSES,mezcla,correr,patada} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';
+import {ancla,texto as trad} from '../ingles.mjs';import {Motor,proy} from '../motor.mjs';import {Figura,POSES,mezcla,correr,patada} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';
 import {cesped,Pasto,Arco,Publico,Papelitos,Polvo,pelota,cielo} from '../estadio.mjs';
 const PASO=2.05; // metros por ciclo de carrera
 export async function crear(voz,w0,h0){
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[9][1]+.12;
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));return w?w[0]:L[li][0]};
- const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H;r.setClearColor(0,0);
+ const pw=(li,re)=>{re=ancla(voz,'gol_del_siglo',li,re);const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));return w?w[0]:L[li][0]};
+ const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H;m.tr=q=>trad(voz,q);r.setClearColor(0,0);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.42;
  const sol=new T.DirectionalLight('#fff0d2',3.5);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:70});sol.shadow.bias=-.0005;sol.shadow.normalBias=.025;s.add(sol,sol.target);s.add(new T.HemisphereLight('#bcd9ff','#4c8a3c',.75));
  const contra=new T.DirectionalLight('#a9d0ff',1.1);s.add(contra,contra.target);

@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-24-3d-gol-del-siglo-en",
+  "channel": "futbol-en",
+  "engine": "tres",
+  "title": "Maradona vs 5 Englishmen: the goal of the century in 3D",
+  "description": "Mexico 1986: Diego Maradona leaves five Englishmen behind in ten seconds and scores the goal of the century. We rebuilt it in 3D, with the story of the blue shirt that sold for more than nine million dollars.",
+  "comment_q": "Is this still the best goal of all time?",
+  "hashtags": [
+    "#maradona",
+    "#football",
+    "#soccer",
+    "#worldcup",
+    "#england",
+    "#argentina",
+    "#goalofthecentury",
+    "#mexico86",
+    "#footballhistory",
+    "#diegomaradona",
+    "#goals",
+    "#football3d",
+    "#worldcuphistory",
+    "#footballuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona",
+    "goal of the century",
+    "maradona goal vs england",
+    "maradona 1986",
+    "diego maradona",
+    "argentina vs england 1986",
+    "world cup 1986",
+    "best goal ever",
+    "maradona shirt auction",
+    "peter shilton",
+    "best world cup goals",
+    "football history",
+    "soccer history",
+    "football 3d",
+    "soccer animation",
+    "football uncovered",
+    "maradona skills"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Maradona vs 5 Englishmen: the goal of the century in 3D",
+      "hook": "1 VS 5",
+      "description": "Mexico 1986: Diego Maradona leaves five Englishmen behind in ten seconds and scores the goal of the century. We rebuilt it in 3D, with the story of the blue shirt that sold for more than nine million dollars.",
+      "comment_q": "Is this still the best goal of all time?",
+      "escena": "gol_del_siglo",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+10%"
+      ],
+      "lineas": [
+        "Five Englishmen, ten seconds... and only one Maradona.",
+        "Mexico, nineteen eighty-six. He gets it in his own half, back to goal... and turns.",
+        "Beardsley and Reid are left watching.",
+        "Butcher comes to cut him off. He flies right past!",
+        "Fenwick tries to stop him. He can't either!",
+        "Only Shilton is left, the goalkeeper. A little fake, he puts him on the ground...",
+        "and it's the goal of the century!",
+        "And that blue shirt? They bought it days earlier in a Mexico City store, and the numbers were for American football.",
+        "In twenty twenty-two, it sold for more than nine million dollars.",
+        "Why is it worth that much? Because of this:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2026-12-24T14:40:00Z"
+}
