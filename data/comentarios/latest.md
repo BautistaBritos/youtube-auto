@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-23 · 👍0 · «¿Vos hubieras aguantado 11 días?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Cayó 3 km de un avión en Nochebuena y sobrevivió 11 días #sh](https://youtu.be/rfSW5nxNpWY)
+- **futbol-es** 2026-12-23 · 👍0 · «¿Alguien va a ganar tres Mundiales?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El único jugador con 3 Mundiales (y no es Messi ni Maradona)](https://youtu.be/nrZ1kVKii4o)
+- **anime-es** 2026-12-23 · 👍0 · «¿Vegeta o Sasuke?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Vegeta vs Sasuke: ¿qué rival eterno gana? #shorts](https://youtu.be/kBn_hjl7oQY)
 - **stickman-es** 2026-12-23 · 👍0 · «¿Qué otro mito de científicos conocés?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Newton nunca le cayó una manzana en la cabeza #shorts](https://youtu.be/gIa4j7kbPrA)
 - **misterios-es** 2026-12-23 · 👍0 · «¿Te animarías a pasar la Navidad en el espacio?
