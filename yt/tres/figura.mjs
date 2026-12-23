@@ -52,7 +52,7 @@ function camisetaTex(o){return tex(1024,512,(x,w,h)=>{
   if(o.escudo){x.fillStyle=o.escudo;x.beginPath();x.ellipse(w/2+72,h*.26,22,28,0,0,7);x.fill();x.strokeStyle='#fff';x.lineWidth=4;x.stroke()}
  })}
 export class Figura{
-  constructor(o={}){this.o=o;const piel=skinTone[o.piel]||o.piel||skinTone.claro,sk=mat(piel,.52);const c=o.camiseta||{color:'#888'};c.piel=piel;const manga=c.manga||c.color,larga=c.larga,short=o.short||'#222',media=o.media||'#eee',bot=o.botin||'#111',pantalon=o.pantalon;
+  constructor(o={}){this.o=o;const piel=skinTone[o.piel]||o.piel||skinTone.claro,sk=this.sk=mat(piel,.52);this.piel0=new T.Color(piel);const c=o.camiseta||{color:'#888'};c.piel=piel;const manga=c.manga||c.color,larga=c.larga,short=o.short||'#222',media=o.media||'#eee',bot=o.botin||'#111',pantalon=o.pantalon;
     this.g=new T.Group();this.root=new T.Group();this.g.add(this.root);this.up=new T.Group();this.root.add(this.up);const e=o.ancho||1;this.e=e;
     // torso
     const pr=[[.0,-.035],[.19,-.045],[.194,-.02],[.172,.09],[.176,.2],[.196,.31],[.2,.385],[.175,.445],[.115,.485],[.07,.5],[.0,.505]].map(p=>new T.Vector2(p[0]*e,p[1]));
@@ -68,6 +68,7 @@ export class Figura{
     for(const k of[-1,1])this.up.add(mesh(new T.SphereGeometry(.0785,20,16),mat(manga,.68),{p:[k*.208*e,.394,0],s:[1,1,.98]}));this.mL=mano();this.mR=mano();this.mR.scale.x*=-1;this.up.add(this.mL,this.mR);
     const bota=()=>{const m=mat(bot,.35);return group(mesh(new T.SphereGeometry(.07,20,14),m,{s:[.86,.72,1.72],p:[0,-.012,.05]}),mesh(new T.SphereGeometry(.062,16,12),m,{s:[.95,1,1],p:[0,.012,-.022]}),mesh(new T.BoxGeometry(.1,.018,.22),mat(o.suela||'#f2f2f2',.5),{p:[0,-.047,.045],s:[.92,1,.98]}))};
     this.pL=bota();this.pR=bota();this.root.add(this.pL,this.pR);this.cabeza(o,sk,piel)}
+  tinte(c,u){this.sk.color.copy(this.piel0).lerp(new T.Color(c),u)}
   cabeza(o,sk,piel){const h=this.h=new T.Group();this.up.add(h);const hg=new T.SphereGeometry(1,40,30),p=hg.attributes.position;this.ax=.212;this.ay=.246;this.az=.218;
     for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);const j=y<0?1-.2*Math.pow(-y,1.4)-(o.flaco||0)*.1*-y:1;x*=j;z*=y<0?1-.08*y*y:1;if(z>0)z*=1-.05*(1-x*x);p.setXYZ(i,x*this.ax,y*this.ay,z*this.az)}
     hg.computeVertexNormals();h.add(mesh(hg,sk));for(const s of[-1,1])h.add(mesh(new T.SphereGeometry(.05,16,12),sk,{p:[s*.207,-.01,-.012],s:[.5,1,.82]}));

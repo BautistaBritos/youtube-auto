@@ -201,10 +201,24 @@ def _mar(s):
     return ruido(s, 90, 1100, 1) * (.4 + .6 * lento(s, .45)) + .5 * _viento(s)
 
 
-FX = {"golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
+def _disparo():
+    x = np.zeros(int(1.4 * SR))
+    for t0, g in ((0, 1), (.09, .35), (.21, .22), (.38, .12)):
+        k = (ruido(.5, 120, 6500, .5) * env(.5, .0008, .045) + .8 * np.sin(2 * np.pi * (60 * T(.5) + 3 * (1 - np.exp(-T(.5) * 40)))) * env(.5, .001, .06)) * g
+        i = int(t0 * SR)
+        x[i:i + len(k)] += k
+    return x
+
+
+def _burbuja():
+    t = T(.22)
+    return np.sin(2 * np.pi * np.cumsum(220 + 900 * (t / .22) ** 2) / SR) * env(.22, .01, .06)
+
+
+FX = {"disparo": _disparo, "burbuja": _burbuja, "geiger": lambda: ruido(.02, 1800, 9000, 0) * env(.02, .0004, .0028), "golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
       "ohh": _ohh, "rugido_estadio": _rugido, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "martillo": _martillo, "aplauso": _aplauso,
       "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones")}
-AMB = {"estadio": gente, "mar": _mar, "viento": _viento}
+AMB = {"estadio": gente, "mar": _mar, "viento": _viento, "sotano": lambda s: .7 * ruido(s, 45, 160, .5) * (.6 + .4 * lento(s, .8)) + .3 * _viento(s)}
 
 
 def musica(tipo, dur, c):
