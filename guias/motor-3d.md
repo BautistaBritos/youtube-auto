@@ -1,24 +1,24 @@
 # Motor 3D (yt/tres)
 
-Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en GitHub Actions (~4-5 cuadros/s con 4 núcleos).
+Aprobado por el dueño el 23/12/2026: es el único motor con el que se sube. three.js en Chromium sin GPU, gratis, corre en GitHub Actions.
 
-- Guion: `scripts/tres/<id>.json` (`lineas`, `voces`, `escena`). Voz: `python -m yt.tres.voz` (todo el texto de una vez = entonación más natural).
-- `python -m yt.tres.audio voz` recorta silencios muertos; `... mezcla` arma música, ambiente y efectos propios (sintetizados) y deja -14 LUFS.
-- `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60] [--cuadros 1,2,3 --w 540]` (con `--cuadros` saca imágenes para revisar).
-- `figura.mjs`: muñeco articulado (poses, carrera, caras). `elenco.mjs`: personajes. `estadio.mjs`, `barco.mjs`: mundos reutilizables.
-- Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`). Una toma nueva cada 1,5-3 s.
-- Revisar SIEMPRE una hoja de ~24 cuadros antes del render completo: encuadre, textos encimados, luces quemadas.
+- Guion: `scripts/tres/<id>.json` (`lang`, `channel`, `escena`, `title`, `voces`, `lineas`, `plan`). La última línea es el puente al gancho.
+- Voz: `python -m yt.tres.voz` (todo el texto de una vez = entonación natural). `python -m yt.tres.audio voz` recorta silencios; `mezcla` arma música y efectos propios y deja -14 LUFS.
+- `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60]`; con `--cuadros 1,2,3 --w 540` saca imágenes para revisar.
+- Mundos y personajes: `figura.mjs` (muñeco), `elenco.mjs`, `estadio.mjs`, `barco.mjs`, `anime.mjs` (luchadores), `pelo.mjs` (peinados: cola, volcada, rafaga, larga), `poderes.mjs`.
+- Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`).
+- `motor.subs(t, pal, {...})` dibuja los subtítulos y, cuando la voz dice "suscribite/subscribe", el botón animado (`boton:0` lo apaga).
 
-Estado: en prueba. No subir a YouTube hasta que el dueño lo apruebe.
+## Dos idiomas con la misma escena
+- Escenas nuevas: `EN = voz.lang==='en'`, `tr('texto es','text en')` y anclas con las dos palabras. Que `pw` falle si no encuentra la palabra.
+- Escenas viejas (gol, llave, pata, brasa): diccionarios de `ingles.mjs`.
 
 ## Fotos vivas (misterios)
+- `escena: "fotos"` + `plan: "<nombre>"` → `planes/<nombre>.json`: una lista de tomas con línea `l`, palabra ancla `w`, archivo `f`, movimiento `mov`, carteles, contadores y efectos. Textos y anclas como `[es, en]`.
+- Material: `scripts/material/<nombre>.json` → flujo "Material realista" → `previews/material/<nombre>/` (imagen, profundidad y `registro.json` con licencias). Las imágenes propias empiezan con `r-`.
+- Cupo gratis: unas 19 imágenes por día; vuelve a las 00:00 UTC.
+- Rótulos automáticos: "Recreación con IA" / "Foto real de archivo". Créditos y declaración de contenido sintético también. Nunca imágenes realistas de una persona real haciendo algo.
 
-- `yt/tres/fotos.mjs`: la cámara se mueve dentro de fotos reales o imágenes realistas usando su mapa de profundidad (foco, agua, niebla, polvo, película). Ejemplo: `escenas/foto_llave_titanic.mjs`. Sin muñecos, tono serio.
-- Material: `scripts/material/<id>.json` (búsquedas de Commons + pedidos de imágenes) → flujo "Material realista" → `previews/material/<id>/` (jpg + `.prof.png` + `registro.json` con licencias).
-- Imágenes: `flux-2-klein-4b` rinde unas 15 por día con el cupo gratis; `klein-9b` es apenas mejor y rinde la mitad. El cupo vuelve a las 00:00 UTC.
-- Cada imagen generada lleva el rótulo "Recreación con IA" y cada foto de época "Foto real de archivo". Nunca hacer imágenes realistas de una persona real haciendo algo.
-
-## Peleas de anime
-
-- `yt/tres/anime.mjs` (luchadores), `pelo.mjs` (pelo por mechones), `poderes.mjs` (auras, rayos, ondas, rocas). Ejemplo: `escenas/brasa_tormenta.mjs`.
-- Los luchadores son originales nuestros (Brasa, Tormenta): nombre, diseño y poderes propios.
+## Encolar
+`scripts/generadores/tres_cola.py`: `encolar(id, "2026-12-24", gancho, descripción, pregunta, hashtags, tags, hora="16:00", serie=("Nombre", 2))`.
+`hora` es UTC y fija `publish_at`: dos Shorts del mismo canal separados por 3 horas o más.

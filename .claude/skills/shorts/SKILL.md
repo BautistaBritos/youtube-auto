@@ -1,53 +1,44 @@
 ---
 name: shorts
-description: Cómo escribir, armar y probar Shorts para los 8 canales (fútbol, stickman, misterios, anime) — gancho, loop, series, CTA, escenarios en contexto y prueba visual antes de subir. Usar siempre que se escriba o edite un guion de Short o un generador en scripts/generadores.
+description: Cómo escribir, armar y probar Shorts para los 8 canales (fútbol, stickman, misterios, anime) con el motor 3D (yt/tres) — gancho, loop, retención, comentarios, series y prueba visual antes de subir. Usar siempre que se escriba o edite un guion de Short o una escena.
 ---
 
 # Shorts: escribir y probar
 
-Leer antes `guias/linea-editorial.md` (títulos, hashtags, tags, fondos en contexto).
+Leer antes `guias/linea-editorial.md` (títulos, hashtags, tags) y `guias/motor-3d.md` (motor, escenas, fotos vivas, cola).
+Los motores `stickman`, `muneco` y las imágenes con zoom están retirados: todo Short nuevo es `"engine": "tres"`.
 
-**Obligatorio en TODOS los Shorts nuevos** (pedido del usuario, 21/12): gancho corto en el 1er bloque (≤16 palabras, ideal ≤12)
-y `loop`. Sin eso el validador da ERROR y build.py no lo sube. Temas siempre famosos (ver la guía).
+## 1. Estructura (28-40 s, 8-10 líneas, una toma nueva cada 1,5-3 s)
+1. **Gancho desde el cuadro 0**: 1ª línea ≤ 12 palabras, con nombre famoso + pregunta o dato imposible, y la imagen más fuerte
+   del video ya en movimiento (la pelota cayendo al ángulo, no una presentación). Cartel grande con la misma pregunta.
+2. **Contexto en una sola línea**: lugar, año, qué está en juego.
+3. **Tensión**: el espectador sabe que algo va a pasar y cuándo; el golpe llega en cámara lenta y con sonido.
+4. **Suscribite en el medio, atado a lo que falta** ("Suscribite, que ahora viene la polémica"): el botón animado sale solo al decirlo.
+5. **Vuelta de tuerca** después del CTA: nunca dejar lo último que importa antes del 70 % del video.
+6. **Pregunta que se contesta en una palabra** (A o B, un número, un bando), con las opciones en pantalla.
+7. **Puente**: última línea corta que cae en la 1ª ("Miralo otra vez y decime:" → "¿Ronaldinho le quiso pegar al arco...?").
+   La última toma termina en la misma cámara y pose donde arranca el gancho, para que la repetición no se note.
+8. `comment_q` siempre (comentar.py la pone como primer comentario).
 
-## 1. Estructura de todo Short (50-60 s, 8-14 bloques)
-1. **Gancho en el 1er segundo**: la 1ª frase ≤ 12 palabras, con nombre famoso + pregunta o dato imposible
-   ("Barbablanca en su prime contra el Barbanegra de hoy. ¿Quién gana?"). Título grande (`pop`/`big`) + `flash` desde el cuadro 0.
-2. Desarrollo en ritmo: un dato por bloque, números concretos (267 cortes, 1,68 m), un cambio visual por bloque.
-3. **Mitad**: CTA corto (like + suscribite) con `cta: true` en el mismo escenario.
-4. **Final**: pregunta para comentar + like + suscribite + "comentá qué querés ver".
-5. **Loop** (`loop` en el Short, ES/EN): frase puente que lleva de vuelta a la 1ª frase
-   ("Por eso la pregunta sigue siendo esta:" → "...¿Quién gana?"). build.py agrega el bloque puente
-   con la misma escena del arranque y corta la música seco: al repetirse empalma y se mira dos veces.
-6. `comment_q` siempre (la pone comentar.py como 1er comentario).
+## 2. Lo que hace que se vea otra vez o se comente
+- **Pista escondida** en el gancho que se entiende al final (Sombra vs Escarcha: solo el real proyecta sombra).
+- **Debate real con dos lados citados** (Beckham: fue un centro; Ronaldinho: le apunté).
+- **Cronómetro o barra** que obliga a esperar el final (serie «¿Cuánto durarías?»).
+- **Voto por el próximo capítulo** con opciones en pantalla (Pompeya, el Everest o Marte).
+- Series: `"serie": {"name": "...", "n": 2}` → lista de reproducción propia. `python -m yt.series` dice cuáles rinden.
 
-## 2. Series
-- `"serie": {"name": "Versus imposibles del anime", "n": 3}` en el Short → título con gancho propio,
-  descripción con "📺 Serie #N", y build lo agrega a la lista de reproducción de la serie (la crea sola).
-- Repartir capítulos con la fecha del nombre de archivo (dosificar no sube nada con fecha posterior a mañana):
-  2 hoy, 1 mañana, saltear un día...
-- `python -m yt.series` → rendimiento por serie (SEGUIR / probar 1 más / cortar). Seguir sólo las que superan al canal.
-
-## 3. Motores
-| engine | canales | qué escribir por bloque |
+## 3. Por canal
+| canal | escena | tono |
 |---|---|---|
-| `stickman` | futbol-*, stickman-* | `scene` + `ai` (fondo IA) en contexto, `actors` con pose/cara, `pop`, `cam` |
-| (imágenes) | misterios-* | `visuals`: búsquedas cortas y concretas (2-4 palabras) |
-| `muneco` | anime-* | `bg`, `chars`, `shot`, `big`, `sfx_text`, `chip`, `props`, `fx`, `round`/`result` (ver yt/muneco/engine.py) |
+| futbol-* | muñecos 3D en el estadio (`gol_del_siglo`, `chilena`, `ronaldinho`) | relato con emoción, camisetas del partido |
+| stickman-* | muñecos 3D y mundos propios (`llave_titanic`, `pata_de_elefante`, `agua_titanic`) | historia y «qué te pasaría a vos» |
+| misterios-* | `fotos` + plan: fotos reales de archivo e imágenes realistas, sin muñecos | serio, casos reales |
+| anime-* | peleas 3D (`brasa_tormenta`, `sombra_escarcha`) | luchadores **originales nuestros**, nunca personajes conocidos |
 
-### Anime (`muneco`): estilo de los shorts virales de anime
-- Muñecos de bloques reconocibles (yt/muneco/chars.py: barbablanca, barbanegra, luffy, ace, zoro, roger, goku, host, marine).
-  Personaje nuevo = nueva entrada en `CHARS` con sus rasgos icónicos (pelo, sombrero, bigote, capa, ropa, colores) dibujados desde cero.
-- Fondos: `rays:<color>` (por defecto, cambiar de color en cada golpe), `dark:<color>`, `sea:<mood>`, `deck`, `battle`, `city`.
-- Formato versus: barra de rondas arriba (`bar.icons`, `round`, `result` con el color del ganador), `chip` "RONDA 1 · FUERZA",
-  números 3D en `big`, onomatopeyas en `sfx_text`, enemigos en silueta (`shadow: true`), veredicto al final (ícono "?").
-- Datos verificados del canon (manga/anime): nada inventado; si es teoría, decir "mi teoría".
-- Nunca usar imágenes, clips ni logos oficiales: sólo nuestros muñecos y fondos.
+Datos: buscar y confirmar cada fecha, cifra y cita antes de escribir. Si las fuentes no coinciden, decir "unos" o "juró que".
 
-## 4. Probar ANTES de subir
-1. Validar: `python -m yt.validate scripts/pruebas/<archivo>.json` (avisa si falta loop, gancho largo, serie mal escrita).
-2. Vista rápida (anime): `MUNECO_STILLS="0.3,5,10,20" TTS_ENGINE=fake python <script de stills>` → cuadros sueltos en segundos.
-3. Render completo sin voz: `TTS_ENGINE=fake python -m yt.build --no-upload <archivo>` y revisar una hoja de cuadros
-   (ffmpeg `fps=1/2.5,tile=6x6`): encuadre (cabezas enteras, nada tapado por títulos), escenario en contexto, CTA visibles.
-4. Con voz real: push a `scripts/queue/<canal>/` con `"solo_render": true` → Actions lo renderiza y deja el mp4 como artefacto, sin subir.
-5. Borrar después sólo lo creado para la prueba: out/<canal>/<id>, previews/<canal>/<id>*, scripts/done/<canal>/<archivo>.
+## 4. Probar ANTES de encolar
+1. Voz: push de `scripts/tres/<id>.json` a la rama `motor-3d` → el flujo "Voz de los guiones 3D" la deja en `previews/tres/voz/<id>/`.
+2. Hoja de cuadros de las dos versiones (es y en) con `render.mjs --cuadros`: cabezas enteras, nada tapado por los subtítulos,
+   la acción clave visible en el gancho, textos en el idioma correcto.
+3. Encolar con `scripts/generadores/tres_cola.py` (`encolar(...)`, hora UTC exacta en `hora`) y correr `python -m yt.validate`.
