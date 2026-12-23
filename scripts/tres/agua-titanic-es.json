@@ -1,0 +1,24 @@
+{
+ "id": "agua-titanic-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "agua_titanic",
+ "title": "¿Cuánto durarías en el agua helada del Titanic?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+18%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en el agua del Titanic?",
+  "Esa noche el mar estaba a dos grados bajo cero. Tan salado, que ni se congelaba.",
+  "Primer minuto: el frío te corta la respiración.",
+  "Diez minutos: los brazos y las piernas ya no te responden.",
+  "Media hora: se te cierran los ojos.",
+  "Por eso casi nadie sobrevivió en el agua. Y casi ningún bote volvió a buscarlos.",
+  "Pero el panadero del barco, Charles Joughin, juró que aguantó dos horas. Y vivió para contarlo.",
+  "Suscribite y elegí: ¿a qué desastre sobrevivimos en el próximo?",
+  "Y ahora, sé sincero:"
+ ]
+}

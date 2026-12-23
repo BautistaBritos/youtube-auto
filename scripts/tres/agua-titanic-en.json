@@ -1,0 +1,24 @@
+{
+ "id": "agua-titanic-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "agua_titanic",
+ "title": "How long would you last in the Titanic's freezing water?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last in the Titanic's water?",
+  "That night, the sea was twenty-eight degrees. So salty, it didn't even freeze.",
+  "First minute: the cold takes your breath away.",
+  "Ten minutes: your arms and legs stop responding.",
+  "Half an hour: your eyes start to close.",
+  "That's why almost nobody survived in the water. And almost no lifeboat went back for them.",
+  "But the ship's baker, Charles Joughin, swore he lasted two hours. And he lived to tell it.",
+  "Subscribe and choose: which disaster do we survive next?",
+  "And now, be honest:"
+ ]
+}
