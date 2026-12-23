@@ -256,5 +256,14 @@
         "from": 3
       }
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "kBn_hjl7oQY"
+    ],
+    "rendered_at": "2026-12-23T08:39:45Z",
+    "publish_at": {
+      "kBn_hjl7oQY": "2026-12-23T12:31:00Z"
+    }
+  }
 }
