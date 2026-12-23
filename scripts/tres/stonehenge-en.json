@@ -3,7 +3,7 @@
  "lang": "en",
  "channel": "misterios-en",
  "escena": "fotos",
- "title": "One Stonehenge stone traveled 450 miles. Nobody knows how",
+ "title": "One Stonehenge stone traveled 400+ miles. Nobody knows how",
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
@@ -19,5 +19,6 @@
   "Six tons, across mountains or open sea. Nobody knows how they did it.",
   "And it all lines up with the solstice sun. So, by land or by sea? Tell me below.",
   "Because it's a fact:"
- ]
+ ],
+ "plan": "stonehenge"
 }

@@ -1,0 +1,238 @@
+{
+ "dir": "/previews/material/einstein/",
+ "cortes": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "albert-einstein-1947-1",
+   "arch": 1,
+   "x": 0.5,
+   "y": 0.62,
+   "z": 1.2,
+   "mov": "entra",
+   "k": 0.035,
+   "golpe": [
+    "cerebro",
+    "brain"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "albert-einstein-portrait-1921-2",
+   "arch": 1,
+   "x": 0.36,
+   "y": 0.6,
+   "mov": "der",
+   "ancho": 0.4,
+   "cartel": [
+    "PRINCETON · ABRIL DE 1955",
+    "PRINCETON · APRIL 1955"
+   ]
+  },
+  {
+   "l": 1,
+   "w": [
+    "muere",
+    "dies"
+   ],
+   "f": "r-sala",
+   "mov": "entra",
+   "niebla": 0.2,
+   "fx": [
+    [
+     "campana",
+     0.35,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-sala",
+   "mov": "sale",
+   "z": 1.5,
+   "y": 0.45,
+   "golpe": true,
+   "grande": [
+    "FALTA ALGO",
+    "MISSING"
+   ],
+   "sz": 140
+  },
+  {
+   "l": 2,
+   "w": [
+    "patólogo",
+    "pathologist"
+   ],
+   "f": "albert-einstein-portrait-1921-1",
+   "arch": 1,
+   "x": 0.52,
+   "y": 0.62,
+   "z": 1.35,
+   "mov": "entra",
+   "k": 0.03,
+   "cartel": [
+    "SIN PERMISO",
+    "WITHOUT PERMISSION"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-frascos",
+   "mov": "der",
+   "ancho": 0.5,
+   "polvo": 2.2,
+   "cuenta": {
+    "w": [
+     "doscientos",
+     "two"
+    ],
+    "n": 240,
+    "post": [
+     " PEDAZOS",
+     " PIECES"
+    ],
+    "sz": 150
+   },
+   "fx": [
+    [
+     "llave",
+     0.4,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "w": [
+    "buscando",
+    "looking"
+   ],
+   "f": "einstein-blackboard-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "y": 0.55,
+   "k": 0.012,
+   "cartel": [
+    "PIZARRA ORIGINAL DE EINSTEIN",
+    "EINSTEIN'S OWN BLACKBOARD"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-frascos",
+   "mov": "entra",
+   "z": 1.4,
+   "polvo": 2.4,
+   "luz": [
+    0.2,
+    0.7,
+    0.7,
+    0.6,
+    0.2
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.4
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "w": [
+    "suscribite",
+    "subscribe"
+   ],
+   "f": "einstein-princeton-2",
+   "arch": 1,
+   "mov": "entra",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.15
+  },
+  {
+   "l": 5,
+   "f": "r-caja",
+   "mov": "entra",
+   "polvo": 2,
+   "cartel": [
+    "1978 · WICHITA",
+    "1978 · WICHITA"
+   ]
+  },
+  {
+   "l": 5,
+   "w": [
+    "estaba$",
+    "it$"
+   ],
+   "f": "r-caja",
+   "mov": "sale",
+   "z": 1.6,
+   "y": 0.45,
+   "golpe": [
+    "caja",
+    "cider"
+   ],
+   "fun": 0.1
+  },
+  {
+   "l": 6,
+   "f": "albert-einstein-portrait-1921-3",
+   "arch": 1,
+   "x": 0.5,
+   "y": 0.65,
+   "z": 1.2,
+   "mov": "sale"
+  },
+  {
+   "l": 6,
+   "w": [
+    "vos",
+    "would"
+   ],
+   "f": "r-frascos",
+   "mov": "izq",
+   "ancho": 0.5,
+   "z": 1.2,
+   "polvo": 2
+  },
+  {
+   "l": 7,
+   "f": "albert-einstein-1947-1",
+   "arch": 1,
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.7
+    ],
+    [
+     0.5,
+     0.62,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     0.035,
+     0
+    ],
+    [
+     -0.035,
+     0.007
+    ]
+   ]
+  }
+ ]
+}

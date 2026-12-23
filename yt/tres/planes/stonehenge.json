@@ -1,0 +1,292 @@
+{
+ "dir": "/previews/material/stonehenge/",
+ "cortes": [
+  1,
+  3,
+  4,
+  6
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "stonehenge-altar-stone-2",
+   "arch": 1,
+   "mov": "entra",
+   "x": 0.5,
+   "y": 0.58,
+   "z": 1.25,
+   "k": 0.03,
+   "cuenta": {
+    "w": [
+     "setecientos",
+     "four"
+    ],
+    "n": [
+     700,
+     400
+    ],
+    "post": [
+     " KM",
+     " MILES"
+    ]
+   }
+  },
+  {
+   "l": 1,
+   "f": "r-arrastre",
+   "mov": "der",
+   "ancho": 0.5,
+   "niebla": 0.5,
+   "nc": [
+    0.75,
+    0.76,
+    0.72
+   ],
+   "cartel": [
+    "HACE CASI 5.000 AÑOS",
+    "ALMOST 5,000 YEARS AGO"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.4
+    ]
+   ],
+   "fx": [
+    [
+     "piedras",
+     0.5,
+     0.3
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "preseli-hills-carn-goedog-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der",
+   "ancho": 1.2,
+   "k": 0.03,
+   "cartel": [
+    "COLINAS DE PRESELI, GALES",
+    "PRESELI HILLS, WALES"
+   ]
+  },
+  {
+   "l": 2,
+   "w": [
+    "gales",
+    "about"
+   ],
+   "f": "preseli-hills-carn-goedog-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "izq",
+   "ancho": 1.2,
+   "k": 0.02
+  },
+  {
+   "l": 3,
+   "f": "stonehenge-altar-stone-2",
+   "arch": 1,
+   "mov": "sube",
+   "x": 0.45,
+   "y": 0.55,
+   "z": 1.35,
+   "k": 0.03,
+   "cuenta": {
+    "w": [
+     "veinticinco",
+     "twenty"
+    ],
+    "n": 25,
+    "post": [
+     " TONELADAS",
+     " TONS"
+    ],
+    "sz": 140
+   }
+  },
+  {
+   "l": 3,
+   "w": [
+    "como",
+    "that"
+   ],
+   "f": "stonehenge-1877-1",
+   "arch": 1,
+   "mov": "der",
+   "ancho": 1.2,
+   "cartel": [
+    "FOTO DE 1877",
+    "PHOTO FROM 1877"
+   ],
+   "k": 0.02
+  },
+  {
+   "l": 4,
+   "f": "stonehenge-altar-stone-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "y": 0.55,
+   "k": 0.02,
+   "cartel": [
+    "LA PIEDRA DEL ALTAR",
+    "THE ALTAR STONE"
+   ]
+  },
+  {
+   "l": 4,
+   "w": [
+    "norte",
+    "northern"
+   ],
+   "f": "r-balsa",
+   "mov": "entra",
+   "golpe": true,
+   "niebla": 0.4,
+   "agua": [
+    0.3,
+    0.05
+   ],
+   "fun": 0.1,
+   "amb": [
+    [
+     "mar",
+     0.5
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "w": [
+    "suscribite",
+    "subscribe"
+   ],
+   "f": "stonehenge-aerial-2",
+   "arch": 1,
+   "mov": "entra",
+   "x": 0.5,
+   "y": 0.45,
+   "k": 0.008,
+   "cartel": [
+    "STONEHENGE DESDE EL AIRE, 1928",
+    "STONEHENGE FROM THE AIR, 1928"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "r-arrastre",
+   "mov": "entra",
+   "z": 1.35,
+   "niebla": 0.5,
+   "nc": [
+    0.7,
+    0.72,
+    0.7
+   ],
+   "fx": [
+    [
+     "piedras",
+     0.5,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "w": [
+    "mar$",
+    "open"
+   ],
+   "f": "r-balsa",
+   "mov": "der",
+   "ancho": 0.5,
+   "niebla": 0.4,
+   "agua": [
+    0.3,
+    0.05
+   ],
+   "amb": [
+    [
+     "mar",
+     0.6
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "stonehenge-sunrise-solstice-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "x": 0.56,
+   "y": 0.55,
+   "k": 0.02,
+   "cartel": [
+    "SOLSTICIO DE VERANO",
+    "SUMMER SOLSTICE"
+   ],
+   "luz": [
+    0.5,
+    0.6,
+    0.5,
+    0.62,
+    0.2
+   ]
+  },
+  {
+   "l": 6,
+   "w": [
+    "vos",
+    "so"
+   ],
+   "f": "stonehenge-aerial-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der",
+   "ancho": 0.8,
+   "x": 0.5,
+   "k": 0.015
+  },
+  {
+   "l": 7,
+   "f": "stonehenge-altar-stone-2",
+   "arch": 1,
+   "c": [
+    [
+     0.5,
+     0.56,
+     1.7
+    ],
+    [
+     0.5,
+     0.58,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0.006
+    ]
+   ]
+  }
+ ]
+}
