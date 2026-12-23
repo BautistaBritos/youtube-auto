@@ -101,5 +101,14 @@
       ],
       "loop": "Y todo empezó así:"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "IQ0zZOdF5eg"
+    ],
+    "rendered_at": "2026-12-23T08:38:56Z",
+    "publish_at": {
+      "IQ0zZOdF5eg": "2026-12-23T12:00:00Z"
+    }
+  }
 }

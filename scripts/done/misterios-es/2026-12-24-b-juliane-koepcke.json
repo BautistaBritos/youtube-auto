@@ -101,5 +101,14 @@
       ],
       "loop": "Por eso su historia sigue impresionando:"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "rfSW5nxNpWY"
+    ],
+    "rendered_at": "2026-12-23T08:40:48Z",
+    "publish_at": {
+      "rfSW5nxNpWY": "2026-12-23T12:33:00Z"
+    }
+  }
 }
