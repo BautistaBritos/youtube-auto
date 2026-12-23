@@ -5,6 +5,7 @@ python -m yt.tres.voz scripts/tres/x.json ...   -> previews/tres/voz/<id>/<voz>.
 import json
 import re
 import sys
+import time
 from pathlib import Path
 
 from ..tts import synthesize
@@ -27,18 +28,33 @@ def por_linea(lineas, words):
     return out
 
 
+def una(d, voz, rate):
+    base = OUT / d["id"] / voz
+    if base.with_suffix(".json").exists() and json.loads(base.with_suffix(".json").read_text())["texto"] == d["lineas"]:
+        return
+    base.parent.mkdir(parents=True, exist_ok=True)
+    dur, words = synthesize(" ".join(d["lineas"]), {"voice": voz}, base.with_suffix(".mp3"), rate=rate, pitch="+0Hz")
+    base.with_suffix(".json").write_text(json.dumps({"voz": voz, "rate": rate, "lang": d.get("lang", "es"), "dur": dur, "texto": d["lineas"], "palabras": words,
+                                                     "lineas": por_linea(d["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
+    print(d["id"], voz, round(dur, 1), "s", len(words), "palabras", flush=True)
+
+
 def main(files):
-    for f in files:
-        d = json.loads(Path(f).read_text(encoding="utf-8"))
-        for voz, rate in d["voces"]:
-            base = OUT / d["id"] / voz
-            if base.with_suffix(".json").exists() and json.loads(base.with_suffix(".json").read_text())["texto"] == d["lineas"]:
-                continue
-            base.parent.mkdir(parents=True, exist_ok=True)
-            dur, words = synthesize(" ".join(d["lineas"]), {"voice": voz}, base.with_suffix(".mp3"), rate=rate, pitch="+0Hz")
-            base.with_suffix(".json").write_text(json.dumps({"voz": voz, "rate": rate, "dur": dur, "texto": d["lineas"], "palabras": words,
-                                                             "lineas": por_linea(d["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
-            print(d["id"], voz, round(dur, 1), "s", len(words), "palabras")
+    """Si el servicio de voz corta, sigue con las demás y reintenta al final (hasta 4 vueltas)."""
+    faltan = [(d, v, r) for d in (json.loads(Path(f).read_text(encoding="utf-8")) for f in files) for v, r in d["voces"]]
+    for vuelta in range(4):
+        mal = []
+        for d, v, r in faltan:
+            try:
+                una(d, v, r)
+            except Exception as e:
+                print("reintento después:", d["id"], v, str(e)[:120], flush=True)
+                mal.append((d, v, r))
+        faltan = mal
+        if not faltan:
+            return
+        time.sleep(20 * (vuelta + 1))
+    sys.exit("sin voz: " + ", ".join(d["id"] for d, _, _ in faltan))
 
 
 if __name__ == "__main__":
