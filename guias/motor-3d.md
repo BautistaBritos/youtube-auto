@@ -10,3 +10,15 @@ Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en Git
 - Revisar SIEMPRE una hoja de ~24 cuadros antes del render completo: encuadre, textos encimados, luces quemadas.
 
 Estado: en prueba. No subir a YouTube hasta que el dueño lo apruebe.
+
+## Fotos vivas (misterios)
+
+- `yt/tres/fotos.mjs`: la cámara se mueve dentro de fotos reales o imágenes realistas usando su mapa de profundidad (foco, agua, niebla, polvo, película). Ejemplo: `escenas/foto_llave_titanic.mjs`. Sin muñecos, tono serio.
+- Material: `scripts/material/<id>.json` (búsquedas de Commons + pedidos de imágenes) → flujo "Material realista" → `previews/material/<id>/` (jpg + `.prof.png` + `registro.json` con licencias).
+- Imágenes: `flux-2-klein-4b` rinde unas 15 por día con el cupo gratis; `klein-9b` es apenas mejor y rinde la mitad. El cupo vuelve a las 00:00 UTC.
+- Cada imagen generada lleva el rótulo "Recreación con IA" y cada foto de época "Foto real de archivo". Nunca hacer imágenes realistas de una persona real haciendo algo.
+
+## Peleas de anime
+
+- `yt/tres/anime.mjs` (luchadores), `pelo.mjs` (pelo por mechones), `poderes.mjs` (auras, rayos, ondas, rocas). Ejemplo: `escenas/brasa_tormenta.mjs`.
+- Los luchadores son originales nuestros (Brasa, Tormenta): nombre, diseño y poderes propios.

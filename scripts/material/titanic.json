@@ -1,6 +1,6 @@
 {"id":"titanic","por_busqueda":4,"medida":[768,1344],
  "commons":["Titanic iceberg 1912 photograph","Frederick Fleet 1912","David Blair ship officer","Titanic lifeboat 1912 Carpathia","Titanic grand staircase Olympic","Titanic bridge captain Smith 1912"],
- "modelos":["@cf/black-forest-labs/flux-2-klein-9b"],
+ "modelos":["@cf/black-forest-labs/flux-2-klein-4b"],
  "estilo":"Photorealistic period film still set in April 1912, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
  "ia":[
   {"n":"r-pasarela","p":"Seen from behind, a ship officer in a long dark navy 1912 coat and white-topped cap walks down a wooden gangway carrying a leather suitcase, leaving a gigantic black-hulled ocean liner with rows of portholes, misty early morning dock, wet cobblestones."},
