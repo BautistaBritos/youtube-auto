@@ -1,7 +1,7 @@
 // Muñeco 3D articulado tipo figura de vinilo: cabeza grande, extremidades continuas (tubo doblado), cara con expresiones,
 // pelo por estilos y ropa con textura propia (camiseta con número, rayas, etc.). Mira hacia +Z; su izquierda es +X.
 import {T,V,clamp,lerp,smooth,hash,D2R,mat,mesh,tex,group} from './lib.mjs';
-const R=9,S=14;
+const S=26;
 class Tubo{ // extremidad: P0 -> P1 (codo/rodilla) -> P2, con radio y color por tramo
   constructor(prof){this.prof=prof;const n=prof.length;const g=new T.BufferGeometry();this.pos=new Float32Array(n*(S+1)*3);this.nor=new Float32Array(n*(S+1)*3);const col=new Float32Array(n*(S+1)*3),ix=[];
     prof.forEach((p,i)=>{const c=new T.Color(p[2]);for(let j=0;j<=S;j++)col.set([c.r,c.g,c.b],(i*(S+1)+j)*3)});
@@ -56,7 +56,7 @@ export class Figura{
     this.g=new T.Group();this.root=new T.Group();this.g.add(this.root);this.up=new T.Group();this.root.add(this.up);const e=o.ancho||1;this.e=e;
     // torso
     const pr=[[.0,-.035],[.19,-.045],[.194,-.02],[.172,.09],[.176,.2],[.196,.31],[.2,.385],[.175,.445],[.115,.485],[.07,.5],[.0,.505]].map(p=>new T.Vector2(p[0]*e,p[1]));
-    const tx=camisetaTex(c);tx.wrapS=T.RepeatWrapping;tx.offset.x=.5;const tg=new T.LatheGeometry(pr,40);{const uv=tg.attributes.uv,ps=tg.attributes.position;for(let i=0;i<uv.count;i++)uv.setY(i,clamp((ps.getY(i)+.045)/.52))}
+    const tx=camisetaTex(c);tx.wrapS=T.RepeatWrapping;tx.offset.x=.5;const tg=new T.LatheGeometry(pr,64);{const uv=tg.attributes.uv,ps=tg.attributes.position;for(let i=0;i<uv.count;i++)uv.setY(i,clamp((ps.getY(i)+.045)/.52))}
     this.torso=mesh(tg,new T.MeshStandardMaterial({map:tx,roughness:c.brillo??.68}),{s:[1.12,1,.76]});this.up.add(this.torso);
     this.up.add(mesh(new T.CylinderGeometry(.062,.075,.12,18),sk,{p:[0,.525,0]}));
     this.cad=mesh(new T.SphereGeometry(.172*e,28,16),mat(pantalon||short,.75),{s:[1.02,.6,.76],p:[0,-.035,0]});this.root.add(this.cad);
@@ -83,7 +83,7 @@ export class Figura{
   bocaGeo(c,n){const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*2*3),3));const ix=[];for(let i=0;i<n-1;i++)ix.push(i*2,i*2+1,i*2+2,i*2+2,i*2+1,i*2+3);g.setIndex(ix);const m=mesh(g,new T.MeshBasicMaterial({color:c,side:T.DoubleSide}),{cast:false});m.frustumCulled=false;m.n=n;return m}
   zc(x,y){const j=y<0?1-.2*Math.pow(-y/this.ay,1.4):1,q=x/(this.ax*j),r=y/this.ay;return this.az*(y<0?1-.08*r*r:1)*Math.sqrt(Math.max(0,1-q*q-r*r))*(1-.05*(1-q*q))}
   pelo(o,h){if(o.tipo==='pelado')return;const m=mat(o.color||'#2a1c12',o.brillo??.72),n=o.tipo;const casco=(k,ini,o2={})=>{const g=new T.SphereGeometry(1,36,26),p=g.attributes.position;for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);const lim=z>.1?ini:lerp(ini,o2.nuca??-.42,clamp((.1-z)/.75));let r=k+(o2.rug||.012)*Math.sin(x*17+y*9)*Math.cos(z*15);if(y<lim)r=.9;p.setXYZ(i,x*this.ax*r*1.01,y*this.ay*r,z*this.az*r)}g.computeVertexNormals();h.add(mesh(g,m))};
-    if(n==='rulos'){casco(1.06,.62);const N=o.n||230,ig=new T.InstancedMesh(new T.IcosahedronGeometry(1,1),m,N);ig.castShadow=ig.receiveShadow=true;const O=new T.Object3D();let c=0;for(let i=0;i<N*2&&c<N;i++){const y=1-1.62*(i+.5)/(N*1.62),a=i*2.39996,r=Math.sqrt(Math.max(0,1-y*y)),x=Math.cos(a)*r,z=Math.sin(a)*r;const lim=z>.15?.66:lerp(.66,o.nuca??-.55,clamp((.15-z)/.6));if(y<lim||y<-.62)continue;const k=1.1+hash(i)*.1+(o.vol||0);O.position.set(x*this.ax*k*1.02,y*this.ay*k,z*this.az*k);O.scale.setScalar(.036+hash(i+5)*.017);O.rotation.set(hash(i)*6,hash(i+1)*6,0);O.updateMatrix();ig.setMatrixAt(c++,O.matrix)}ig.count=c;h.add(ig)}
+    if(n==='rulos'){casco(1.06,.62);const N=o.n||230,ig=new T.InstancedMesh(new T.IcosahedronGeometry(1,2),m,N);ig.castShadow=ig.receiveShadow=true;const O=new T.Object3D();let c=0;for(let i=0;i<N*2&&c<N;i++){const y=1-1.62*(i+.5)/(N*1.62),a=i*2.39996,r=Math.sqrt(Math.max(0,1-y*y)),x=Math.cos(a)*r,z=Math.sin(a)*r;const lim=z>.15?.66:lerp(.66,o.nuca??-.55,clamp((.15-z)/.6));if(y<lim||y<-.62)continue;const k=1.1+hash(i)*.1+(o.vol||0);O.position.set(x*this.ax*k*1.02,y*this.ay*k,z*this.az*k);O.scale.setScalar(.036+hash(i+5)*.017);O.rotation.set(hash(i)*6,hash(i+1)*6,0);O.updateMatrix();ig.setMatrixAt(c++,O.matrix)}ig.count=c;h.add(ig)}
     else if(n==='puntas'){casco(1.05,.42);const N=o.n||34;for(let i=0;i<N;i++){const y=1-1.25*(i+.5)/N,a=i*2.39996,r=Math.sqrt(1-y*y),x=Math.cos(a)*r,z=Math.sin(a)*r;if(z>.35&&y<.5)continue;const d=V(x,y+.35,z-.25).normalize(),L=(o.largo||.2)*(.75+hash(i)*.5),c=mesh(new T.ConeGeometry(.062,L,7),m,{p:[x*this.ax*.98+d.x*L*.35,y*this.ay*.98+d.y*L*.35,z*this.az*.98+d.z*L*.35]});c.quaternion.setFromUnitVectors(V(0,1,0),d);h.add(c)}}
     else if(n==='largo'){casco(1.09,.44,{nuca:-.8});for(let i=0;i<15;i++){const a=(i/14-.5)*3.5+Math.PI;h.add(mesh(new T.CapsuleGeometry(.05,.26,4,10),m,{p:[Math.sin(a)*.18,-.16,Math.cos(a)*.17],r:[Math.cos(a)*-.12,0,Math.sin(a)*.12]}))}}
     else{casco(o.vol?1.08+o.vol:1.075,o.ini??.56,{rug:.016,nuca:o.nuca});if(n==='flequillo')for(let i=0;i<9;i++){const a=(i/8-.5)*1.7;h.add(mesh(new T.CapsuleGeometry(.036,.05,4,8),m,{p:[Math.sin(a)*.196,.15,Math.cos(a)*.195],r:[-.5,a,0]}))}if(n==='raya')h.add(mesh(new T.SphereGeometry(.12,20,14),m,{p:[-.05,.2,.09],s:[1.35,.52,1]}))}

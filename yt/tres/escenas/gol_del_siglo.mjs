@@ -62,7 +62,7 @@ export async function crear(voz,w0,h0){
  s2.add(mesh(new T.CircleGeometry(20,48),new T.MeshStandardMaterial({color:'#1a2036',roughness:.28,metalness:.35}),{r:[-Math.PI/2,0,0]}));s2.add(mesh(new T.CylinderGeometry(.62,.72,.5,48),mat('#20263f',.35),{p:[0,.25,0]}),mesh(new T.TorusGeometry(.63,.018,10,64),new T.MeshBasicMaterial({color:'#ffcf5a'}),{p:[0,.5,0],r:[Math.PI/2,0,0]}));
  const cam86=new Figura({...ELENCO.maradona});const gir=new T.Group();s2.add(gir);gir.add(cam86.g);cam86.h.visible=cam86.lL.m.visible=cam86.lR.m.visible=cam86.pL.visible=cam86.pR.visible=cam86.mL.visible=cam86.mR.visible=cam86.cad.visible=false;cam86.up.children.forEach(c=>{if(c.geometry?.type==='CylinderGeometry')c.visible=false});
  // brazos cortos: solo mangas
- for(const a of[cam86.aL,cam86.aR])a.m.geometry.setDrawRange(0,14*6*4);
+ for(const a of[cam86.aL,cam86.aR])a.m.geometry.setDrawRange(0,26*6*4);
  const polv=[];for(let i=0;i<46;i++){const p=sprite(gt,'#ffe2a6',{s:.02+hash(i)*.03,a:.5});s2.add(p);polv.push(p)}
  const flashes=[0,1,2,3,4,5,6,7].map(i=>{const p=sprite(gt,'#ffffff',{s:2.4,a:0,fog:false});p.position.set((hash(i)-.5)*7,.7+hash(i+3)*2.2,-4-hash(i+5)*2);s2.add(p);return p});
  function camiseta(t){const a=t-l7;cam86.pose({aL:[4,26,8],aR:[4,26,8],lL:[0,4,0],lR:[0,4,0],lean:0},{});cam86.root.position.y=.62+Math.sin(t*1.6)*.035;const num=pw(7,/^números/);gir.rotation.y=key(t,[[l7-.2,-1.9],[l7+1.6,.25],[num-.7,.45],[num+.15,Math.PI],[l8,Math.PI+.25],[l8+1.1,Math.PI*2+.1],[l9-.2,Math.PI*2+.35],[l9+.75,Math.PI*3]]);
