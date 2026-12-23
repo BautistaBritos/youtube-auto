@@ -1,0 +1,24 @@
+{
+ "id": "chilena-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "chilena",
+ "title": "La hinchada de la Juve aplaudió de pie a Cristiano",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+16%"
+  ]
+ ],
+ "lineas": [
+  "La hinchada rival se paró a aplaudirle un gol en contra.",
+  "Turín, dos mil dieciocho. Cuartos de Champions. El Real Madrid le gana uno a cero a la Juventus.",
+  "Carvajal manda el centro. Cristiano está de espaldas al arco...",
+  "y salta. Le pega de chilena, a más de dos metros de altura.",
+  "¡Golazo! Buffon ni se movió.",
+  "Y pasa algo increíble: todo el estadio de pie, aplaudiendo al rival. Suscribite, que falta el final.",
+  "Tres meses después, Cristiano firmó con la Juventus.",
+  "¿Es la mejor chilena de la historia? Comentalo.",
+  "Porque esto no se ve nunca:"
+ ]
+}
