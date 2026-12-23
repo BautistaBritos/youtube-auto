@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-24-3d-pata-de-elefante",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías frente a la Pata de Elefante de Chernóbil?",
+  "description": "Debajo de Chernóbil quedó una masa de lava nuclear que en 1986 era de lo más peligroso del planeta. Te mostramos, minuto a minuto, qué le pasaba a tu cuerpo si te parabas al lado.",
+  "comment_q": "¿Dónde ponemos a prueba tu supervivencia en el próximo?",
+  "hashtags": [
+    "#chernobil",
+    "#sobrevivir",
+    "#radiacion",
+    "#historia",
+    "#patadeelefante",
+    "#curiosidades",
+    "#nuclear",
+    "#ciencia",
+    "#datoscuriosos",
+    "#1986",
+    "#cuantodurarias",
+    "#animacion3d",
+    "#stickmanvslahistoria",
+    "#shorts"
+  ],
+  "tags": [
+    "chernobil",
+    "pata de elefante chernobil",
+    "pata de elefante",
+    "cuanto durarias",
+    "podrias sobrevivir",
+    "radiacion chernobil",
+    "corium",
+    "lava nuclear",
+    "desastre de chernobil",
+    "reactor 4",
+    "chernobil 1986",
+    "que pasa si tocas",
+    "sobrevivir a la radiacion",
+    "historia animada",
+    "curiosidades de la historia",
+    "datos curiosos",
+    "stickman vs la historia",
+    "chernobil en 3d"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías frente a la Pata de Elefante de Chernóbil?",
+      "hook": "¿CUÁNTO DURARÍAS?",
+      "description": "Debajo de Chernóbil quedó una masa de lava nuclear que en 1986 era de lo más peligroso del planeta. Te mostramos, minuto a minuto, qué le pasaba a tu cuerpo si te parabas al lado.",
+      "comment_q": "¿Dónde ponemos a prueba tu supervivencia en el próximo?",
+      "escena": "pata_de_elefante",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías parado al lado de esto?",
+        "Es la pata de elefante, y está debajo de Chernóbil.",
+        "Treinta segundos: no sentís nada. Pero a la semana llegan los mareos.",
+        "Dos minutos: tus células empiezan a romperse.",
+        "Cuatro minutos: vómitos y fiebre.",
+        "Cinco minutos... y te quedan dos días de vida.",
+        "Es combustible nuclear derretido, mezclado con arena y cemento. Tan duro, que para sacarle un pedazo le dispararon con un fusil.",
+        "Eso era en mil novecientos ochenta y seis. Hoy irradia mucho menos, pero sigue ahí abajo.",
+        "Así que sé sincero:"
+      ],
+      "credits": []
+    }
+  ]
+}

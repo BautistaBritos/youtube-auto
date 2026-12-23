@@ -34,4 +34,4 @@ export function peinar(tipo,c,mt){const g=new T.Group(),mov=[];const M=(padre,pt
     for(let i=0;i<8;i++){const az=-52-i*15,s=hash(i+70);M(g,[cab(az+12,lerp(48,70,i/7),1.05),cab(az+4,30,1.13),cab(az,4,1.13),cab(az-4,-22-14*(i/7)-6*s,1.1)],.036,{s,gr:.55})}
     for(let i=0;i<6;i++){const az=150+i*13,s=hash(i+90);M(g,[cab(170,76,1.05),cab(az,48,1.17),cab(az,8,1.18),cab(az+(s-.5)*10,-42-8*s,1.12)],.046,{s,gr:.55})}
   }
-  return{g,mover(t,v=0,lat=0){for(const m of mov){const a=t*(2.1+v*5)+m.f*1.7;m.q.rotation.set(m.k*(-v*1.15+.07*Math.sin(a)+v*.12*Math.sin(a*2.3)),m.k*.06*Math.sin(a*.8),m.k*(lat+.06*Math.sin(a*.9+1)))}}}}
+  return{g,mover(t,v=0,lat=0){for(const m of mov){const a=t*(2.1+v*5)+m.f*1.7;m.q.rotation.set(m.k*(v*(m.k<1?.12:1.05)+.07*Math.sin(a)+v*.12*Math.sin(a*2.3)),m.k*.06*Math.sin(a*.8),m.k*(lat+.06*Math.sin(a*.9+1)))}}}}

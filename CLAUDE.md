@@ -11,8 +11,10 @@ Fábrica automática de videos de YouTube (4 canales: misterios/finanzas × es/e
 - GitHub Actions (`.github/workflows/render.yml`) renderiza y sube todo lo que haya en `scripts/queue/` al hacer push.
 - Nunca escribir claves ni tokens en el repo: van en GitHub Secrets.
 
-## Subidas en pausa (pedido del usuario, 23/12/2026)
+## Estilo nuevo (aprobado por el usuario el 23/12/2026): único que se sube
 
-- **No subir nada a YouTube sin que el usuario lo apruebe antes.** Los flujos `render.yml` y `dosificar.yml` están desactivados a propósito: no reactivarlos ni lanzarlos hasta que lo pida.
-- Los Shorts nuevos se le mandan primero para que los vea; los guiones esperan en `scripts/aprobar/<canal>/` y pasan a `scripts/queue/<canal>/` recién cuando los apruebe.
-- Estilo por canal: misterios = casos reales, tono serio, fotos reales e imágenes realistas (sin muñecos); stickman y fútbol = motor 3D (`yt/tres`); anime = peleas 3D con personajes originales nuestros.
+- Todo Short nuevo usa `"engine": "tres"` (guía: `guias/motor-3d.md`). **No usar más los motores viejos** (`stickman`, `muneco`, imágenes con zoom) ni devolver a la cola los guiones de `scripts/viejos/`: esos temas se rehacen con el estilo nuevo.
+- Misterios: casos reales, tono serio, fotos reales de archivo e imágenes realistas (`escena: "fotos"`), sin muñecos.
+- Stickman y fútbol: muñecos 3D, escenas propias en `yt/tres/escenas/`.
+- Anime: peleas 3D con **luchadores originales nuestros** (nombre, diseño, poderes e historia propios). No dibujar, modelar ni animar personajes de anime, películas o juegos conocidos, ni volver a contar sus historias.
+- Calidad antes que cantidad: 1 o 2 Shorts muy buenos por canal por día; mirar siempre la hoja de cuadros antes de encolar.

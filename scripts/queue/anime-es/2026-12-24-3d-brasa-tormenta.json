@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-24-3d-brasa-tormenta",
+  "channel": "anime-es",
+  "engine": "tres",
+  "title": "Fuego contra rayo: la pelea de anime que nadie sabe quién ganó",
+  "description": "Brasa se calienta con cada golpe que recibe. Tormenta pega antes de que escuches el trueno. Pelea original en 3D: mirá el final y decinos quién quedó de pie.",
+  "comment_q": "¿Quién quedó de pie: Brasa o Tormenta?",
+  "hashtags": [
+    "#anime",
+    "#pelea",
+    "#animacion3d",
+    "#fuego",
+    "#rayo",
+    "#animeoriginal",
+    "#batalla",
+    "#quiengana",
+    "#versus",
+    "#peleadeanime",
+    "#accion",
+    "#animeespañol",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "pelea de anime",
+    "anime original",
+    "fuego vs rayo",
+    "quien gana",
+    "batalla anime 3d",
+    "animacion 3d",
+    "pelea epica",
+    "anime en español",
+    "versus anime",
+    "brasa vs tormenta",
+    "peleas de anime",
+    "poderes de anime",
+    "anime de accion",
+    "batalla epica",
+    "animacion original",
+    "anime 3d",
+    "personajes originales",
+    "anime shorts"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Fuego contra rayo: la pelea de anime que nadie sabe quién ganó",
+      "hook": "FUEGO VS RAYO",
+      "description": "Brasa se calienta con cada golpe que recibe. Tormenta pega antes de que escuches el trueno. Pelea original en 3D: mirá el final y decinos quién quedó de pie.",
+      "comment_q": "¿Quién quedó de pie: Brasa o Tormenta?",
+      "escena": "brasa_tormenta",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+22%"
+      ],
+      "lineas": [
+        "¿Quién gana: el fuego o la tormenta?",
+        "Él es Brasa: cada golpe que recibe lo calienta más.",
+        "Ella es Tormenta: pega antes de que escuches el trueno.",
+        "Primer choque... ¡y ella lo conecta tres veces seguidas!",
+        "Pero Brasa ya está al rojo vivo. Un solo golpe, ¡y la manda contra la montaña!",
+        "Suscribite, que ahora va en serio: los dos cargan todo.",
+        "Fuego contra rayo. Ninguno afloja... ¡y explota todo!",
+        "Cuando baja el polvo, queda uno solo de pie. ¿Quién fue? Comentalo.",
+        "Pensalo bien:"
+      ],
+      "credits": []
+    }
+  ]
+}
