@@ -251,5 +251,14 @@
       ],
       "loop": "Y por eso se dice que"
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "FgIKlNtYvi0"
+    ],
+    "rendered_at": "2026-12-23T08:38:31Z",
+    "publish_at": {
+      "FgIKlNtYvi0": "2026-12-23T12:19:00Z"
+    }
+  }
 }
