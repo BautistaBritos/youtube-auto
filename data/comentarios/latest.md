@@ -2,6 +2,16 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-23 · 👍0 · «Did you believe the frozen Disney story?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Walt Disney Isn't Frozen: How the Myth Started #shorts](https://youtu.be/EMkX5cwOUWo)
+- **misterios-en** 2026-12-23 · 👍0 · «Could you have lasted 11 days?
+👇 And comment what you want to see next: we make the most requested ones.» — en [She Fell 2 Miles From a Plane on Christmas Eve and Survived ](https://youtu.be/xs0SfFO0aGM)
+- **futbol-en** 2026-12-23 · 👍0 · «Will anyone ever win three World Cups?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Only Player With 3 World Cups (Not Messi or Maradona) #s](https://youtu.be/HwnOeH0L33Q)
+- **futbol-en** 2026-12-23 · 👍0 · «Would you sell your Ballon d'Or?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldo Sold His Ballon d'Or and Gave the Money Away #shorts](https://youtu.be/QcdUZvBa-e8)
+- **anime-en** 2026-12-23 · 👍0 · «Vegeta or Sasuke?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Vegeta vs Sasuke: Which Eternal Rival Wins? #shorts](https://youtu.be/V-sLm28TT40)
 - **misterios-es** 2026-12-23 · 👍0 · «¿Vos hubieras aguantado 11 días?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Cayó 3 km de un avión en Nochebuena y sobrevivió 11 días #sh](https://youtu.be/rfSW5nxNpWY)
 - **futbol-es** 2026-12-23 · 👍0 · «¿Alguien va a ganar tres Mundiales?
