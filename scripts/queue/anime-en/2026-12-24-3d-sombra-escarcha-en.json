@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-24-3d-sombra-escarcha-en",
+  "channel": "anime-en",
+  "engine": "tres",
+  "title": "Only 1 of these 4 warriors is real: can you spot him?",
+  "description": "Shade multiplies, and his copies hit too. Frost freezes everything she touches. There is a clue hidden from the very first second that tells you which of the four is the real one. Original characters by Anime Uncovered.",
+  "comment_q": "Did you spot him before the clue? And who wins: Shade or Frost?",
+  "hashtags": [
+    "#anime",
+    "#animefight",
+    "#originalanime",
+    "#riddle",
+    "#spottherealone",
+    "#3danimation",
+    "#battle",
+    "#powers",
+    "#ice",
+    "#shadow",
+    "#clones",
+    "#visualpuzzle",
+    "#animeuncovered",
+    "#animation",
+    "#shorts"
+  ],
+  "tags": [
+    "anime",
+    "anime fight",
+    "original anime",
+    "visual puzzle",
+    "which one is real",
+    "spot the real one",
+    "shadow clones",
+    "anime battle",
+    "3d animation",
+    "ice powers",
+    "shadow warrior",
+    "visual riddle",
+    "who wins",
+    "anime versus",
+    "animated fight",
+    "original characters",
+    "anime short",
+    "anime uncovered"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Only 1 of these 4 warriors is real: can you spot him?",
+      "hook": "WHICH ONE IS REAL?",
+      "description": "Shade multiplies, and his copies hit too. Frost freezes everything she touches. There is a clue hidden from the very first second that tells you which of the four is the real one. Original characters by Anime Uncovered.",
+      "comment_q": "Did you spot him before the clue? And who wins: Shade or Frost?",
+      "escena": "sombra_escarcha",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+12%"
+      ],
+      "lineas": [
+        "Only one of these four warriors is real. Which one?",
+        "He's Shade: he multiplies, and his copies hit too.",
+        "She's Frost: she freezes everything she touches.",
+        "Shade surrounds her... and punches rain down from every side!",
+        "Subscribe, because here's the trick: the copies cast no shadow.",
+        "Frost finds the real one... and freezes him with a single punch!",
+        "She smashes him to pieces. But it was another copy... and he's right behind her!",
+        "Who wins? Pick a side in the comments.",
+        "Now look closely at the start:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Anime Uncovered Duels",
+    "n": 2
+  },
+  "publish_at": "2026-12-24T22:30:00Z"
+}

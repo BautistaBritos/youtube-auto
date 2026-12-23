@@ -1,0 +1,24 @@
+{
+ "id": "sombra-escarcha-es",
+ "lang": "es",
+ "channel": "anime-es",
+ "escena": "sombra_escarcha",
+ "title": "Solo 1 de estos 4 guerreros es real: ¿lo encontrás?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "De estos cuatro guerreros, solo uno es real. ¿Cuál?",
+  "Él es Sombra: se multiplica, y sus copias también pegan.",
+  "Ella es Escarcha: congela todo lo que toca.",
+  "Sombra la rodea... ¡y le llueven golpes de todos lados!",
+  "Suscribite, que acá está el truco: las copias no proyectan sombra.",
+  "Escarcha encuentra al verdadero... ¡y lo congela de un golpe!",
+  "Lo hace pedazos. Pero era otra copia... ¡y él está atrás!",
+  "¿Quién gana? Elegí un bando en los comentarios.",
+  "Y mirá bien el principio:"
+ ]
+}
