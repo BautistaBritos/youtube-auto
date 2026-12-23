@@ -1,0 +1,8 @@
+{"id":"stonehenge","por_busqueda":4,"medida":[768,1344],
+ "commons":["Stonehenge sunrise solstice","Stonehenge aerial","Stonehenge 1877","Stonehenge night stars","Preseli Hills Carn Goedog","Stonehenge Altar Stone","Orkney cliffs sandstone","Stonehenge trilithon"],
+ "modelos":["@cf/black-forest-labs/flux-2-klein-4b"],
+ "estilo":"Photorealistic film still, shot on 35mm film, cinematic natural light, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia":[
+  {"n":"r-arrastre","p":"Dozens of neolithic people in rough hides and wool, seen from behind, pulling with thick ropes a gigantic rectangular stone on a wooden sledge over logs across a misty green valley at dawn, epic scale."},
+  {"n":"r-balsa","p":"A huge rectangular stone lashed onto a primitive wooden raft on a stormy grey sea near dark cliffs, small neolithic figures seen from behind rowing, waves and spray, epic scale."}
+ ]}
