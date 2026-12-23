@@ -2,7 +2,17 @@
 const ING={color:'#f7f7f5',cuello:'#24407c',numCol:'#24407c',numBorde:'#fff',escudo:'#24407c'};
 const MARINO={color:'#16213f',larga:true,traje:1,corbata:'#0c0f18'};
 const RM={color:'#f8f9fb',cuello:'#2aa6a0',vivo:'#2aa6a0',numCol:'#1b2a4a',numBorde:'#ffffff',escudo:'#d9b24a'},JUV={color:'#f6f6f4',rayas:'#141416',nr:14,cuello:'#141416',manga:'#1a1a1d',numCol:'#ffd21f',numBorde:'#141416',escudo:'#f6f6f4'};
+const BRA={color:'#1f55c4',cuello:'#f4f6fa',vivo:'#f4f6fa',numCol:'#ffffff',numBorde:'#12387f',escudo:'#ffd21f'},ENG2={color:'#f8f8f6',cuello:'#1d2c57',vivo:'#1d2c57',numCol:'#c8202c',numBorde:'#ffffff',escudo:'#1d2c57'},eng2={short:'#1d2c57',media:'#f7f7f5',vivoMedia:'#1d2c57'},bra={short:'#f4f6fa',media:'#1f55c4',vivoMedia:'#f4f6fa'};
 export const ELENCO={
+ ronaldinho:{piel:'#a9714a',ancho:1.04,flaco:.5,pelo:{tipo:'rulos',color:'#15100d',n:240,nuca:-.72},ojos:'#2a170c',nariz:1.2,camiseta:{...BRA,num:'11'},...bra,botin:'#f2f2f2',semilla:61},
+ brasil1:{piel:'medio',pelo:{tipo:'corto',color:'#1a120d'},camiseta:{...BRA,num:'10'},...bra,semilla:62},
+ brasil2:{piel:'oscuro',ancho:1.08,pelo:{tipo:'corto',color:'#0f0b09'},camiseta:{...BRA,num:'3'},...bra,semilla:63},
+ seaman:{piel:'rosado',ancho:1.14,pelo:{tipo:'corto',color:'#4a3324'},barba:{tipo:'bigote',color:'#4a3324'},guantes:'#f2f2ee',camiseta:{color:'#a9b4c2',larga:true,cuello:'#1d2c57',num:'1',numCol:'#1d2c57'},short:'#1d2c57',media:'#a9b4c2',semilla:64},
+ beckham:{piel:'claro',pelo:{tipo:'puntas',color:'#c79a52',largo:.08,n:40},ojos:'#4c7a4a',camiseta:{...ENG2,num:'7'},...eng2,semilla:65},
+ ingles1:{piel:'oscuro',ancho:1.1,pelo:{tipo:'corto',color:'#0f0b09'},camiseta:{...ENG2,num:'6'},...eng2,semilla:66},
+ ingles2:{piel:'rosado',pelo:{tipo:'corto',color:'#b98a4a'},camiseta:{...ENG2,num:'2'},...eng2,semilla:67},
+ ingles3:{piel:'rosado',pelo:{tipo:'raya',color:'#5a3b22'},camiseta:{...ENG2,num:'8'},...eng2,semilla:68},
+ arbitro:{piel:'medio',pelo:{tipo:'corto',color:'#17110d'},camiseta:{color:'#17181c',cuello:'#ffd21f',vivo:'#ffd21f'},short:'#17181c',media:'#17181c',vivoMedia:'#ffd21f',semilla:69},
  cristiano:{piel:'medio',ancho:1.08,flaco:.5,pelo:{tipo:'flequillo2',color:'#17110d',ini:.6},ceja:1.15,ojos:'#3a2416',camiseta:{...RM,num:'7'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#2aa6a0',botin:'#e8e2d2',semilla:31},
  cristianoJuve:{piel:'medio',ancho:1.08,flaco:.5,pelo:{tipo:'flequillo2',color:'#17110d',ini:.6},ceja:1.15,ojos:'#3a2416',camiseta:{...JUV,num:'7'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#141416',botin:'#e8e2d2',semilla:31},
  carvajal:{piel:'claro',pelo:{tipo:'corto',color:'#4a3322'},barba:{tipo:'corta',color:'#5a3f2a'},camiseta:{...RM,num:'2'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#2aa6a0',semilla:32},
