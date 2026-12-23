@@ -1,0 +1,150 @@
+"""Junta material realista para un video: fotos reales de Wikimedia Commons, imágenes de IA (Cloudflare, gratis) y profundidad.
+
+python -m yt.foto.material scripts/material/x.json   -> previews/material/<id>/
+"""
+import base64
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+from ..media import COMMONS, UA
+
+ACC, TOK = os.environ.get("CF_ACCOUNT_ID", ""), os.environ.get("CF_API_TOKEN", "")
+API = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai"
+H = {"Authorization": f"Bearer {TOK}"}
+
+
+def modelos(out):
+    r = requests.get(f"{API}/models/search", headers=H, params={"task": "Text-to-Image", "per_page": 50}, timeout=40)
+    ms = [{"name": m.get("name"), "properties": m.get("properties")} for m in (r.json().get("result") or [])] if r.ok else [r.status_code, r.text[:300]]
+    (out / "modelos.json").write_text(json.dumps(ms, indent=1))
+
+
+def imagen(modelo, prompt, p, w=768, h=1344, seed=7, pasos=None):
+    """Prueba JSON y, si el modelo lo pide, multipart. Devuelve texto de estado."""
+    if p.exists():
+        return "ya estaba"
+    cuerpo = {"prompt": prompt, "width": w, "height": h, "seed": seed}
+    if "schnell" in modelo:
+        cuerpo = {"prompt": prompt, "steps": 8, "seed": seed}
+    elif pasos:
+        cuerpo["steps"] = pasos
+    res = ""
+    for modo in (("form",) if "flux-2" in modelo else ("json", "form")):
+        for i in range(2):
+            t = time.time()
+            kw = {"json": cuerpo} if modo == "json" else {"files": {k: (None, str(v)) for k, v in cuerpo.items()}}
+            r = requests.post(f"{API}/run/{modelo}", headers=H, timeout=180, **kw)
+            if r.ok:
+                if "json" in r.headers.get("content-type", ""):
+                    b = (r.json().get("result") or {}).get("image")
+                    dato = base64.b64decode(b) if b else b""
+                else:
+                    dato = r.content
+                if len(dato) > 5000:
+                    p.write_bytes(dato)
+                    return f"ok {modo} {time.time() - t:.1f}s {len(dato) // 1024} KB"
+            res = f"HTTP {r.status_code} {modo} {r.text[:260]}"
+            if r.status_code in (400, 401, 403, 404, 413, 422, 429):
+                break
+            time.sleep(4)
+    return res
+
+
+def commons(q, dest, n=4):
+    """Las n mejores fotos reales de una búsqueda, con licencia y autor."""
+    out = []
+    titulo = q[5:] if q.startswith("File:") else None
+    pr = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920}
+    pr |= {"titles": q} if titulo else {"generator": "search", "gsrnamespace": 6, "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": n * 3}
+    r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    for pg in pages:
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("width", 0) < 700 or len(out) >= n or "image" not in ii.get("mime", ""):
+            continue
+        m = ii.get("extmetadata", {})
+        lic = m.get("LicenseShortName", {}).get("value", "")
+        if not re.search(r"public domain|pd|cc0|cc by|no restrictions", lic, re.I):
+            continue
+        f = dest / f"{re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')}-{len(out) + 1}.jpg"
+        if not f.exists():
+            for i in range(4):
+                time.sleep(1.5 + 5 * i)
+                g = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=90)
+                if g.ok:
+                    f.write_bytes(g.content)
+                    break
+        if f.exists():
+            out.append({"archivo": f.name, "titulo": pg["title"], "licencia": lic, "ancho": ii["width"], "alto": ii["height"],
+                        "autor": re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:90],
+                        "fecha": re.sub(r"<[^>]+>", "", m.get("DateTimeOriginal", {}).get("value", ""))[:40],
+                        "desc": re.sub(r"<[^>]+>", "", m.get("ImageDescription", {}).get("value", "")).strip()[:260]})
+    return out
+
+
+def profundidad(carpeta):
+    """Depth Anything V2 (small, Apache 2.0) en ONNX: un mapa gris por imagen (claro = cerca)."""
+    import numpy as np
+    import onnxruntime as ort
+    from PIL import Image
+    mod = Path("work/depth_anything_v2_small.onnx")
+    if not mod.exists():
+        mod.parent.mkdir(exist_ok=True)
+        r = requests.get("https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx", timeout=300)
+        r.raise_for_status()
+        mod.write_bytes(r.content)
+    s = ort.InferenceSession(str(mod))
+    ent = s.get_inputs()[0].name
+    for f in sorted(carpeta.glob("*.jpg")):
+        d = f.with_suffix(".prof.png")
+        if d.exists():
+            continue
+        im = Image.open(f).convert("RGB")
+        k = 770 / max(im.size)
+        w, h = (max(14, round(x * k / 14) * 14) for x in im.size)
+        a = (np.asarray(im.resize((w, h), Image.BICUBIC), np.float32) / 255 - [.485, .456, .406]) / [.229, .224, .225]
+        z = s.run(None, {ent: a.transpose(2, 0, 1)[None].astype(np.float32)})[0].squeeze()
+        lo, hi = np.percentile(z, [.5, 99.5])
+        Image.fromarray((np.clip((z - lo) / (hi - lo), 0, 1) * 255).astype(np.uint8)).resize((w, h)).save(d)
+        print("prof", f.name, w, h)
+
+
+def main(files):
+    for f in files:
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        out = Path("previews/material") / d["id"]
+        out.mkdir(parents=True, exist_ok=True)
+        reg = {"ia": {}, "commons": {}}
+        try:
+            modelos(out)
+        except Exception as e:  # noqa: BLE001
+            print("modelos:", e)
+        for q in d.get("commons", []):
+            try:
+                reg["commons"][q] = commons(q, out, d.get("por_busqueda", 4))
+                print(q, len(reg["commons"][q]))
+            except Exception as e:  # noqa: BLE001
+                print(q, "ERR", str(e)[:200])
+        for x in d.get("ia", []):
+            for m in x.get("modelos", d["modelos"]):
+                n = f"{x['n']}--{m.split('/')[-1]}.jpg" if len(x.get("modelos", d["modelos"])) > 1 else f"{x['n']}.jpg"
+                try:
+                    reg["ia"][n] = imagen(m, x["p"] + " " + d.get("estilo", ""), out / n, *d.get("medida", [768, 1344]), seed=x.get("semilla", 7))
+                except Exception as e:  # noqa: BLE001
+                    reg["ia"][n] = str(e)[:200]
+                print(n, reg["ia"][n])
+        (out / "registro.json").write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
+        try:
+            profundidad(out)
+        except Exception as e:  # noqa: BLE001
+            print("prof ERR", str(e)[:300])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

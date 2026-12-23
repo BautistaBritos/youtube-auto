@@ -1,0 +1,8 @@
+{"id":"titanic","por_busqueda":4,"medida":[768,1344],
+ "commons":["RMS Titanic departing Southampton 10 April 1912","Titanic David Blair officer","Frederick Fleet Titanic lookout","iceberg Titanic 15 April 1912 photograph Prinz Adalbert","Titanic Senate inquiry 1912 Waldorf","Titanic wreck bow","Ned Parfett Titanic newspaper boy","Olympic Titanic crow's nest mast","Titanic lifeboat Carpathia 1912","Titanic Southampton dock 1912 White Star"],
+ "modelos":["@cf/black-forest-labs/flux-1-schnell","@cf/black-forest-labs/flux-2-klein-4b","@cf/black-forest-labs/flux-2-klein-9b","@cf/leonardo/lucid-origin","@cf/leonardo/phoenix-1.0"],
+ "estilo":"Photorealistic, shot on 35mm film, historical drama movie still, natural skin and materials, cinematic lighting, high detail, no text, no watermark.",
+ "ia":[
+  {"n":"llave","p":"Extreme close-up of an antique brass key with a small blank oval brass tag, lying in the open palm of a ship officer in a dark navy 1912 uniform, cold ocean night light behind, shallow depth of field."},
+  {"n":"vigia","p":"A young sailor lookout in a dark 1912 wool coat and cap standing in the crow's nest of an ocean liner at night, seen from the front and slightly below, breath visible in freezing air, starry sky, anxious eyes scanning the dark horizon."}
+ ]}

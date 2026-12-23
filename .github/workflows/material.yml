@@ -1,0 +1,32 @@
+name: Material realista (fotos, IA y profundidad)
+
+on:
+  push:
+    branches: [motor-3d]
+    paths: ["scripts/material/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  material:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow numpy onnxruntime
+      - env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: python -m yt.foto.material scripts/material/*.json
+      - run: |
+          git config user.name "render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add previews/material
+          git diff --cached --quiet || { git commit -q -m "Material realista [skip ci]"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*4)); done; }
