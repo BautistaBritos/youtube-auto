@@ -1,23 +1,126 @@
 {
  "ia": {
-  "r-pasarela.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4bd83cfa-27e3-4abd-8ca3-50b765da2ab9)\",\"code\":4006}],\"success\":false,",
-  "r-bolsillo.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cfc1363f-4587-4c78-995d-f2ed56d96630)\",\"code\":4006}],\"success\":false,",
-  "r-armario.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (afc76c79-755d-412b-98a5-300a49376a15)\",\"code\":4006}],\"success\":false,",
-  "r-binoculares.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7aa68d00-e934-41fc-9ec0-97b11c08ba62)\",\"code\":4006}],\"success\":false,",
-  "r-barco-noche.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (571bb1bf-4fe9-49cc-8361-0fbeb3a9035b)\",\"code\":4006}],\"success\":false,",
-  "r-mar.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9c6d5936-08e0-465d-994f-1af03b6af3a0)\",\"code\":4006}],\"success\":false,",
-  "r-ojos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c8f65a33-a810-4d67-8d9b-9040fdfbddf2)\",\"code\":4006}],\"success\":false,",
-  "r-iceberg.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2d076242-fb12-4dcb-b9ae-1b4cc6f43a7f)\",\"code\":4006}],\"success\":false,",
-  "r-campana.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7c96b36a-f68a-4433-82bd-fb48061ef58e)\",\"code\":4006}],\"success\":false,",
-  "r-choque.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (015487fb-812a-47c1-a222-795d99709389)\",\"code\":4006}],\"success\":false,",
-  "r-lejos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (14facbb7-93e1-4a8f-a548-7568a7f987e4)\",\"code\":4006}],\"success\":false,",
-  "r-subasta.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3cb25147-cfb8-429b-9ffe-ae73d605f2f3)\",\"code\":4006}],\"success\":false,"
+  "r-pasarela.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cd00bd31-9b55-4fd4-bc76-b2f8098aabb8)\",\"code\":4006}],\"success\":false,",
+  "r-bolsillo.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f595071c-630e-4695-9c19-93df52858bb6)\",\"code\":4006}],\"success\":false,",
+  "r-armario.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0d89b69f-fa5b-49bf-8231-b1d86e681398)\",\"code\":4006}],\"success\":false,",
+  "r-binoculares.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6109ffb3-1423-4416-9efd-d56087863fd7)\",\"code\":4006}],\"success\":false,",
+  "r-barco-noche.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6238f26d-3ff1-45a3-9277-e4e022b9cb50)\",\"code\":4006}],\"success\":false,",
+  "r-mar.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (37f3faff-c5d3-4539-b445-424b2fddcab3)\",\"code\":4006}],\"success\":false,",
+  "r-ojos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b528da95-e7c1-4ab6-ae3c-011bf9a4331b)\",\"code\":4006}],\"success\":false,",
+  "r-iceberg.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b80d6de9-0cc4-4b4c-b6fd-8e5d73138b5c)\",\"code\":4006}],\"success\":false,",
+  "r-campana.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (126d6206-18a0-42f9-b617-adf88ad9f766)\",\"code\":4006}],\"success\":false,",
+  "r-choque.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5003bec9-53e9-48f8-893c-b96e8a154b9e)\",\"code\":4006}],\"success\":false,",
+  "r-lejos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9242a6bb-a519-40dd-a433-11b8979fffd5)\",\"code\":4006}],\"success\":false,",
+  "r-subasta.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a2467764-003b-4447-9de1-fad773f099d9)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Titanic iceberg 1912 photograph": [],
-  "Frederick Fleet 1912": [],
-  "David Blair ship officer": [],
-  "Titanic lifeboat 1912 Carpathia": [],
+  "Frederick Fleet 1912": [
+   {
+    "archivo": "frederick-fleet-1912-1.jpg",
+    "titulo": "File:FrederickFleet.April1912.jpg",
+    "licencia": "Public domain",
+    "ancho": 2560,
+    "alto": 1881,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1912-04-10",
+    "desc": "British sailor and Titanic survivor Frederick Fleet"
+   },
+   {
+    "archivo": "frederick-fleet-1912-2.jpg",
+    "titulo": "File:Frederick Fleet.gif",
+    "licencia": "Public domain",
+    "ancho": 816,
+    "alto": 1056,
+    "autor": "",
+    "fecha": "",
+    "desc": ""
+   },
+   {
+    "archivo": "frederick-fleet-1912-3.jpg",
+    "titulo": "File:Frederick Fleet Titanic.jpg",
+    "licencia": "Public domain",
+    "ancho": 744,
+    "alto": 551,
+    "autor": "Harris &amp; Ewing, photographer \n\n(Life time: Unknown)",
+    "fecha": "1912",
+    "desc": "British sailor and lookout of the RMS Titanic Frederick Fleet at the age of 24."
+   },
+   {
+    "archivo": "frederick-fleet-1912-4.jpg",
+    "titulo": "File:Frederick Fleet April 1912 (3x4 cropped).jpg",
+    "licencia": "Public domain",
+    "ancho": 1413,
+    "alto": 1881,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1912-04-10",
+    "desc": "British sailor and Titanic survivor Frederick Fleet"
+   }
+  ],
+  "David Blair ship officer": [
+   {
+    "archivo": "david-blair-ship-officer-1.jpg",
+    "titulo": "File:David Blair Navy - RMS Titanic Officer.jpg",
+    "licencia": "Public domain",
+    "ancho": 541,
+    "alto": 894,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1914",
+    "desc": "David Blair, Second Officer of the Titanic who was \"bumped\" from his role before the ship's maiden voyage."
+   },
+   {
+    "archivo": "david-blair-ship-officer-2.jpg",
+    "titulo": "File:Artemis Trident (1859594).jpg",
+    "licencia": "Public domain",
+    "ancho": 4500,
+    "alto": 2995,
+    "autor": "Petty Officer 1st Class Peter D. Blair",
+    "fecha": "Taken on 25 March 2015",
+    "desc": "150325-N-OV358-132 ARABIAN GULF (March 25, 2015) - Chief Information Systems Technician David Marez, assigned to Commander, Task Group 56.1 (CGT 56.1) explains to Rear Adm. Russell Allen, commander, Naval Mine and Anti-submarine Warfare Command the capabilitie"
+   }
+  ],
+  "Titanic lifeboat 1912 Carpathia": [
+   {
+    "archivo": "titanic-lifeboat-1912-carpathia-1.jpg",
+    "titulo": "File:Carpathia - Titanic lifeboats.jpg",
+    "licencia": "Public domain",
+    "ancho": 2100,
+    "alto": 1058,
+    "autor": "HO, The New York Times",
+    "fecha": "1912-04-18",
+    "desc": "Lifeboats from the RMS Titanic are uploaded to the RMS Carpathia in the hours after the sinking."
+   },
+   {
+    "archivo": "titanic-lifeboat-1912-carpathia-2.jpg",
+    "titulo": "File:Titanic Lifeboats - Louis Ogden 2.webp",
+    "licencia": "Public domain",
+    "ancho": 960,
+    "alto": 710,
+    "autor": "Louis Ogden",
+    "fecha": "Taken on 15 April 1912",
+    "desc": "Titanic Lifeboat No. 14 with the sail up as it approaches Carpathia"
+   },
+   {
+    "archivo": "titanic-lifeboat-1912-carpathia-3.jpg",
+    "titulo": "File:Titanic Lifeboats - Louis Ogden 6.webp",
+    "licencia": "Public domain",
+    "ancho": 960,
+    "alto": 710,
+    "autor": "Louis Ogden",
+    "fecha": "Taken on 15 April 1912",
+    "desc": "Titanic Lifeboat No. 6 approaching Carpathia"
+   },
+   {
+    "archivo": "titanic-lifeboat-1912-carpathia-4.jpg",
+    "titulo": "File:Titanic Lifeboats - Louis Ogden 8.webp",
+    "licencia": "Public domain",
+    "ancho": 960,
+    "alto": 710,
+    "autor": "Louis Ogden",
+    "fecha": "Taken on 15 April 1912",
+    "desc": "Titanic Lifeboat No. 14 tows Collapsible D to Carpathia"
+   }
+  ],
   "Titanic grand staircase Olympic": [],
   "Titanic bridge captain Smith 1912": []
  }

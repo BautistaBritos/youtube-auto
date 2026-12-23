@@ -1,0 +1,182 @@
+{
+ "ia": {
+  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (631ea3ad-fc82-41e3-8268-700acf94e1bd)\",\"code\":4006}],\"success\":false,",
+  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (92ae5597-7acd-4f09-8949-0c1d56f8050a)\",\"code\":4006}],\"success\":false,",
+  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (12ca3dad-425e-470f-b5dd-a35fa0e05af2)\",\"code\":4006}],\"success\":false,",
+  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e9d0b442-6fa6-44cb-954a-57fc3e59103a)\",\"code\":4006}],\"success\":false,"
+ },
+ "commons": {
+  "Charlie Chaplin portrait 1920": [],
+  "Chaplin The Tramp 1915": [
+   {
+    "archivo": "chaplin-the-tramp-1915-1.jpg",
+    "titulo": "File:The Tramp poster.jpg",
+    "licencia": "Public domain",
+    "ancho": 606,
+    "alto": 1300,
+    "autor": "General Film Co.",
+    "fecha": "1915",
+    "desc": "Movie poster for the 1915 movie The Tramp."
+   },
+   {
+    "archivo": "chaplin-the-tramp-1915-2.jpg",
+    "titulo": "File:The Tramp (film).jpg",
+    "licencia": "Public domain",
+    "ancho": 898,
+    "alto": 686,
+    "autor": "Essanay Studios",
+    "fecha": "1915",
+    "desc": "Charlie Chaplin in the last scene of the film The Tramp."
+   },
+   {
+    "archivo": "chaplin-the-tramp-1915-3.jpg",
+    "titulo": "File:Charlie Chaplin as The Tramp (34972061886).png",
+    "licencia": "CC BY 2.0",
+    "ancho": 1200,
+    "alto": 1500,
+    "autor": "Cassowary Colorizations",
+    "fecha": "2017-05-31 07:02",
+    "desc": "Charles Chaplin as The Tramp, although I personally prefer the name Charlot, which is used in French and several other languages. His first appearance was Kid Auto Races at Venice, also known because of being one of the first films where the camera breaks the "
+   },
+   {
+    "archivo": "chaplin-the-tramp-1915-4.jpg",
+    "titulo": "File:Charlie Chaplin.jpg",
+    "licencia": "Public domain",
+    "ancho": 2867,
+    "alto": 3550,
+    "autor": "P.D Jankens",
+    "fecha": "1915-04-11",
+    "desc": "Charlie Chaplin The Tramp debuted in 1914 -- pre-1928 The Tramp was released on April 11, 1915 through Essanay Studios."
+   }
+  ],
+  "Chaplin The Kid 1921": [
+   {
+    "archivo": "chaplin-the-kid-1921-1.jpg",
+    "titulo": "File:Chaplin The Kid edit.jpg",
+    "licencia": "Public domain",
+    "ancho": 2248,
+    "alto": 3040,
+    "autor": "Unknown photographer",
+    "fecha": "1921",
+    "desc": "Publicity photo from Charlie Chaplin's 1921 movie \"The Kid\". Pictured are Charlie Chaplin (left) and Jackie Coogan (right). This photograph has been edited by the uploader to reduce JPEG artefacts and remove some dust and scratches"
+   },
+   {
+    "archivo": "chaplin-the-kid-1921-2.jpg",
+    "titulo": "File:Chaplin The Kid.jpg",
+    "licencia": "Public domain",
+    "ancho": 2248,
+    "alto": 3040,
+    "autor": "First National",
+    "fecha": "1921",
+    "desc": "Publicity photo from Charlie Chaplin's 1921 movie The Kid. Pictured are Charlie Chaplin and Jackie Coogan."
+   },
+   {
+    "archivo": "chaplin-the-kid-1921-3.jpg",
+    "titulo": "File:Still from Charles Chaplin - The Kid - 1921 - Charles Chaplin Productions - EYE FOT2415.JPG",
+    "licencia": "Public domain",
+    "ancho": 575,
+    "alto": 361,
+    "autor": "Charles Chaplin, The Kid, 1921, Charles Chaplin Productions (US)",
+    "fecha": "1921",
+    "desc": "Film still from The Kid (1921) of Charles Chaplin for Charles Chaplin Productions with Jackie Coogan."
+   },
+   {
+    "archivo": "chaplin-the-kid-1921-4.jpg",
+    "titulo": "File:Still from Charles Chaplin - The Kid - 1921 - Charles Chaplin Productions - EYE FOT2413.JPG",
+    "licencia": "Public domain",
+    "ancho": 543,
+    "alto": 380,
+    "autor": "Charles Chaplin, The Kid, 1921, Charles Chaplin Productions (US)",
+    "fecha": "1921",
+    "desc": "Film still from The Kid (1921) of Charles Chaplin for Charles Chaplin Productions"
+   }
+  ],
+  "Chaplin grave Corsier-sur-Vevey": [],
+  "Charlie Chaplin Oona": [],
+  "Corsier-sur-Vevey": [
+   {
+    "archivo": "corsier-sur-vevey-1.jpg",
+    "titulo": "File:Manoir de Ban - Corsier-sur-Vevey 02.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 5796,
+    "alto": 3534,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "Manoir de Ban, home of Charlie Chaplin 1953–1977, view from south; Corsier-sur-Vevey, Canton of Vaud, Switzerland."
+   },
+   {
+    "archivo": "corsier-sur-vevey-2.jpg",
+    "titulo": "File:Manoir de Ban - Corsier-sur-Vevey 01.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 5583,
+    "alto": 3022,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "Manoir de Ban, home of Charlie Chaplin 1953–1977, view from northeast; Corsier-sur-Vevey, Canton of Vaud, Switzerland."
+   },
+   {
+    "archivo": "corsier-sur-vevey-3.jpg",
+    "titulo": "File:Manoir de Ban - Corsier-sur-Vevey 07.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 5310,
+    "alto": 3670,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "Charlie Chaplin's bed in the bedroom of the Manoir de Ban, home of Charlie Chaplin 1953–1977; Corsier-sur-Vevey, Canton of Vaud, Switzerland."
+   },
+   {
+    "archivo": "corsier-sur-vevey-4.jpg",
+    "titulo": "File:Manoir de Ban - Corsier-sur-Vevey 05.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 5420,
+    "alto": 3914,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "Grand piano in the living room of the Manoir de Ban, home of Charlie Chaplin 1953–1977; Corsier-sur-Vevey, Canton of Vaud, Switzerland."
+   }
+  ],
+  "Chaplin statue Vevey": [
+   {
+    "archivo": "chaplin-statue-vevey-1.jpg",
+    "titulo": "File:Charlie Chaplin - John Doubleday - Vevey 02.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3355,
+    "alto": 5546,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "\"Charlot\" (The Tramp), Statue of Charlie Chaplin by John Doubleday (1982), Quai Perdonnet, Vevey, Canton of Vaud, Switzerland."
+   },
+   {
+    "archivo": "chaplin-statue-vevey-2.jpg",
+    "titulo": "File:Charlie Chaplin - John Doubleday - Vevey 01.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 4000,
+    "alto": 6000,
+    "autor": "Llez",
+    "fecha": "2024-10-06",
+    "desc": "\"Charlot\" (The Tramp), Statue of Charlie Chaplin by John Doubleday (1982), Quai Perdonnet, Vevey, Canton of Vaud, Switzerland."
+   },
+   {
+    "archivo": "chaplin-statue-vevey-3.jpg",
+    "titulo": "File:Chaplin-Statue 03.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2848,
+    "alto": 4288,
+    "autor": "Traumrune",
+    "fecha": "2012-07-12",
+    "desc": "Statue Charlie Chaplin, Vevey, Suisse"
+   },
+   {
+    "archivo": "chaplin-statue-vevey-4.jpg",
+    "titulo": "File:Charlie Chaplin statue in Vevey (9173943520).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 3344,
+    "alto": 2229,
+    "autor": "Henk Bekker from Copenhagen, Denmark",
+    "fecha": "2013-06-26 13:11",
+    "desc": "Statue of Charlie Chaplin, who lived in the region for many years, in front of the Alimentarium on the Vevey lakefront promenade."
+   }
+  ],
+  "Charlie Chaplin 1965": []
+ }
+}
