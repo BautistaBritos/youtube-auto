@@ -1,11 +1,11 @@
 // ¿Cuánto durarías al lado de la Pata de Elefante? Cronómetro, barra de vida y sótano de Chernóbil en 3D.
 import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,key,hash,noise,mat,mesh,tex,group,glowTex,sprite} from '../lib.mjs';
-import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';
+import {ancla,texto as trad} from '../ingles.mjs';import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';
 export async function crear(voz,w0,h0){
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[8][1]+.1,l=L.map(x=>x[0]-.1);
- const pw=(li,re,n=0)=>{const w=voz.lineas[li].filter(w=>re.test(w[2].toLowerCase()))[n];return w?w[0]:L[li][0]};
+ const pw=(li,re,n=0)=>{re=ancla(voz,'pata_de_elefante',li,re);const w=voz.lineas[li].filter(w=>re.test(w[2].toLowerCase()))[n];return w?w[0]:L[li][0]};
  const T_SEM=pw(2,/^pero/),T_DIAS=pw(5,/^dos/),T_TAN=pw(6,/^tan/),T_DIS=pw(6,/^dispararon/),T_HOY=pw(7,/^hoy/),T_FALL=pw(5,/^y$/);
- const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,9/16,.05,200);
+ const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,9/16,.05,200);m.tr=q=>trad(voz,q);
  const s=new T.Scene();s.background=new T.Color('#0a0d0c');s.fog=new T.Fog('#0f1613',5,17);s.environment=m.env;s.environmentIntensity=.1;
  const horm=(b,sc)=>tex(1024,1024,(c,w,h)=>{c.fillStyle=b;c.fillRect(0,0,w,h);for(let i=0;i<900;i++){c.fillStyle=`rgba(${hash(i)>.55?'0,0,0':'200,210,190'},${hash(i+3)*.09})`;c.beginPath();c.ellipse(hash(i+1)*w,hash(i+2)*h,4+hash(i+4)*60,3+hash(i+5)*34,hash(i)*3,0,7);c.fill()}for(let i=0;i<16;i++){const X=hash(i+40)*w,g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(20,16,8,.55)');g.addColorStop(1,'rgba(20,16,8,0)');c.fillStyle=g;c.fillRect(X,0,6+hash(i+9)*40,h*(.3+hash(i+7)*.7))}c.strokeStyle='rgba(0,0,0,.5)';for(let i=0;i<9;i++){c.lineWidth=1+hash(i)*2.5;c.beginPath();let X=hash(i+60)*w,Y=hash(i+70)*h;c.moveTo(X,Y);for(let k=0;k<14;k++){X+=(hash(i*20+k)-.5)*90;Y+=hash(i*30+k)*50;c.lineTo(X,Y)}c.stroke()}},{repeat:sc});
  const pm=(b,sc,o={})=>new T.MeshStandardMaterial({map:horm(b,sc),roughness:.88,...o});

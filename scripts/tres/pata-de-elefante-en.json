@@ -1,0 +1,24 @@
+{
+ "id": "pata-de-elefante-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "pata_de_elefante",
+ "title": "How long would you last next to Chernobyl's Elephant's Foot?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last standing next to this?",
+  "It's called the Elephant's Foot, and it sits beneath Chernobyl.",
+  "Thirty seconds: you feel nothing. But a week later, the dizziness starts.",
+  "Two minutes: your cells start to break down.",
+  "Four minutes: vomiting and fever.",
+  "Five minutes... and you have two days to live.",
+  "It's melted nuclear fuel, mixed with sand and concrete. So hard that to get a sample, they shot it with a rifle.",
+  "That was in nineteen eighty-six. Today it gives off far less radiation, but it's still down there.",
+  "So be honest:"
+ ]
+}

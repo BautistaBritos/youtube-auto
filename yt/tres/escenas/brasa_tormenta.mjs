@@ -1,13 +1,13 @@
 // Pelea original: Brasa (fuego) contra Tormenta (rayo). Personajes propios del canal.
 import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,key,hash,noise,mesh,tex,group,glowTex,sprite} from '../lib.mjs';
-import {Motor} from '../motor.mjs';import {Guerrero,GP,LUCHA} from '../anime.mjs';import {cielo} from '../estadio.mjs';
+import {ancla,texto as trad} from '../ingles.mjs';import {Motor} from '../motor.mjs';import {Guerrero,GP,LUCHA} from '../anime.mjs';import {cielo} from '../estadio.mjs';
 import {Aura,Rayo,Onda,Rocas,Chispas,lineas,impacto,grito,paramo,nubes} from '../poderes.mjs';
 const PI=Math.PI,CF='#ff7a1a',CR='#4ff0dc';
 const mz=(a,b,u)=>{u=clamp(u);if(u<=0)return a;if(u>=1)return b;const o={};for(const k of new Set([...Object.keys(a),...Object.keys(b)])){const p=a[k],q=b[k];if(k==='suelo'){o[k]=u<.5?p:q;continue}if(Array.isArray(p)||Array.isArray(q)){const P=p||q.map(()=>0),Q=q||P.map(()=>0);o[k]=Array.from({length:u<.5?P.length:Q.length},(_,i)=>lerp(P[i]??Q[i],Q[i]??P[i],u))}else o[k]=lerp(p??(k==='y'?.95:0),q??(k==='y'?.95:0),u)}return o};
 export function crear(voz,w0,h0){
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[8][1]+.1,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));return w?w[0]:L[i][0]};
- const m=new Motor(w0,h0),{W,H,x}=m,s=new T.Scene();const amb=new T.HemisphereLight('#cfd4ff','#6a4a70',.95),sol=new T.DirectionalLight('#fff0d8',2.7);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:40});sol.shadow.normalBias=.03;s.add(amb,sol,sol.target);
+ const pw=(i,re)=>{re=ancla(voz,'brasa_tormenta',i,re);const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));return w?w[0]:L[i][0]};
+ const m=new Motor(w0,h0),{W,H,x}=m,s=new T.Scene();m.tr=q=>trad(voz,q);const amb=new T.HemisphereLight('#cfd4ff','#6a4a70',.95),sol=new T.DirectionalLight('#fff0d8',2.7);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:40});sol.shadow.normalBias=.03;s.add(amb,sol,sol.target);
  const ci=cielo('#1d1b52','#7a3f86','#f0925a');s.add(ci,paramo({suelo:'#a8765c',roca:'#7d4a5a'}),nubes('#d58a9a'));
  const B=new Guerrero(LUCHA.brasa),R=new Guerrero(LUCHA.tormenta);s.add(B.g,R.g);
  const aB=new Aura(CF,'#ffe9a0'),aR=new Aura('#2fd8e0','#eafffb'),rB=new Rayo(CF),rR=new Rayo('#38e0e8'),ch=new Chispas('#d8fffa',6),ch2=new Chispas('#fff',6),on=[0,1,2].map(i=>new Onda(i===1?'#bffcf4':'#ffe2b0')),ro=new Rocas(90,'#8a5564'),ro2=new Rocas(60,'#7d4a5a');
