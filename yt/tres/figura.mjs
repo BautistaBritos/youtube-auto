@@ -2,7 +2,7 @@
 // pelo por estilos y ropa con textura propia (camiseta con número, rayas, etc.). Mira hacia +Z; su izquierda es +X.
 import {T,V,clamp,lerp,smooth,hash,D2R,mat,mesh,tex,group} from './lib.mjs';
 const S=26;
-class Tubo{ // extremidad: P0 -> P1 (codo/rodilla) -> P2, con radio y color por tramo
+export class Tubo{ // extremidad: P0 -> P1 (codo/rodilla) -> P2, con radio y color por tramo
   constructor(prof){this.prof=prof;const n=prof.length;const g=new T.BufferGeometry();this.pos=new Float32Array(n*(S+1)*3);this.nor=new Float32Array(n*(S+1)*3);const col=new Float32Array(n*(S+1)*3),ix=[];
     prof.forEach((p,i)=>{const c=new T.Color(p[2]);for(let j=0;j<=S;j++)col.set([c.r,c.g,c.b],(i*(S+1)+j)*3)});
     for(let i=0;i<n-1;i++)for(let j=0;j<S;j++){const a=i*(S+1)+j,b=a+S+1;ix.push(a,a+1,b,b,a+1,b+1)}
