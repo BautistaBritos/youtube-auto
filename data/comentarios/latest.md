@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-23 · 👍0 · «What other scientist myth do you know?
+👇 And comment what you want to see next: we make the most requested ones.» — en [An Apple Never Hit Newton on the Head #shorts](https://youtu.be/HaFsDLGGgCA)
+- **misterios-en** 2026-12-23 · 👍0 · «Would you spend Christmas in space?
+👇 And comment what you want to see next: we make the most requested ones.» — en [On Christmas Eve 1968, a Billion People Heard From the Moon ](https://youtu.be/F28Ui0-h8WI)
+- **anime-en** 2026-12-23 · 👍0 · «Whitebeard or Goku?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Whitebeard vs Goku: The Strongest Man vs a Saiyan #shorts](https://youtu.be/UgfkPd3mn-Q)
 - **stickman-en** 2026-12-23 · 👍0 · «Did you believe the frozen Disney story?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Walt Disney Isn't Frozen: How the Myth Started #shorts](https://youtu.be/EMkX5cwOUWo)
 - **misterios-en** 2026-12-23 · 👍0 · «Could you have lasted 11 days?
