@@ -27,6 +27,7 @@ import cairo
 import numpy as np
 
 from ..config import FPS
+from ..numeros import digitos
 from ..stickman.engine import CHILL, MUSIC_DIR, MUSIC_TITLES, MUSIC_VOL, SR, TENSE, Mixer, _bump, _load
 from ..stickman.gfx import Pen, clamp, ease, ease_back, ease_out
 from ..stickman.scenery import draw_cta
@@ -185,7 +186,7 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
         if seg.get("result"):
             results[seg.get("round", active)] = seg["result"]
 
-    groups = caption_groups(words)
+    groups = caption_groups(digitos(words, lang))  # números en cifras: "dos mil diecisiete" -> 2017
     accent = channel.get("style", {}).get("accent", "#FF3D6E")
     brand = channel.get("brand", "")
 

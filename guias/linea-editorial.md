@@ -99,6 +99,7 @@ Patrones vistos (dic. 2026):
 
 - 22/12 (16:40 UTC) · Qué suma suscriptores: fútbol sigue primero (+4 es, +4 en en un día). Ronaldinho en el Bernabéu: 1.109 vistas en horas (clásico famoso + palabra fuerte «aplaudió de pie»). anime-en: la serie «Impossible Anime Versus» promedia ~1.150 por capítulo y los «What If» no arrancan (58 y 2) → en anime-en hacer sobre todo versus. stickman-es: «Mitos que todos creen» #1 (Einstein) 624 → seguir la serie. misterios bajó (Mona Lisa 68 en es, ~0 en en): probar títulos con más choque.
 - Motor muñecos: «impact frame» en cada golpe con `sfx_text` (2-3 cuadros en negativo blanco y negro con líneas de impacto, zoom seco y temblor). Sale solo; no hace falta tocar los guiones.
+- 23/12 · Subtítulos con números en cifras (los 3 motores, sale solo): el guion sigue escribiendo los números con letras para que la voz los lea bien («dos mil diecisiete», «seiscientos mil», «cuatro a cero», «cien por ciento»), y en pantalla se ven «2017», «600.000», «4-0», «100%» en un solo golpe. «un/una/uno» y «cero» sueltos quedan en letras (salvo «Ronda uno» → «Ronda 1» o marcadores). Código: `yt/numeros.py`.
 
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.

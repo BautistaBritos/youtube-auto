@@ -231,7 +231,8 @@ def render(segments, channel, size, workdir: Path, out: Path, media_cache: Path,
     # 3) Subtítulos, textos en pantalla, destellos y barra de progreso
     ass = workdir / "subs.ass"
     flashes = boundaries + (cuts[1::3] if vertical else [])
-    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=flashes, ctas=ctas)
+    build_ass(all_words, ass, size, vertical, style.get("accent", "#FFD400"), cards=cards, flashes=flashes, ctas=ctas,
+              lang=channel.get("language", "es"))
     vf = f"[0:v]ass={ass}:fontsdir={FONTS_DIR}"
     if vertical:
         acc_hex = style.get("accent", "#FFD400").lstrip("#")

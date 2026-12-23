@@ -1,6 +1,8 @@
 """Genera subtítulos .ass estilo 'karaoke': grupos de palabras con la palabra actual resaltada."""
 from pathlib import Path
 
+from .numeros import digitos
+
 
 def _ts(t: float) -> str:
     t = max(t, 0)
@@ -19,9 +21,13 @@ def _esc(w: str) -> str:
     return w.replace("\\", "").replace("{", "(").replace("}", ")")
 
 
-def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=(), ctas=(), margin_v=None):
+def build_ass(words, out: Path, size, vertical: bool, accent="#FFD400", cards=(), flashes=(), ctas=(), margin_v=None,
+              lang=None):
     """words: [[ini, fin, palabra], ...] en tiempo global del video.
-    cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque."""
+    cards: [(t, texto)] títulos animados en pantalla. flashes: [t] destellos en cambios de bloque.
+    lang: "es"/"en" -> los números dichos con letras se muestran en cifras ("dos mil diecisiete" -> 2017)."""
+    if lang:
+        words = digitos(words, lang)
     W, H = size
     mv_override = margin_v
     if vertical:

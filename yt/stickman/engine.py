@@ -599,7 +599,8 @@ def render_short(sh, channel, size, workdir: Path, out: Path, log=print, hook_ti
             ctas.append((starts[i] + 0.1, starts[i] + max(1.5, durs[i] - 0.1), label))
     ass = workdir / "subs.ass"
     accent = channel.get("style", {}).get("accent", "#FFD400")
-    build_ass(words, ass, size, not land, accent, flashes=(), ctas=(), margin_v=int(OH * (0.06 if land else 0.215)))
+    build_ass(words, ass, size, not land, accent, flashes=(), ctas=(), margin_v=int(OH * (0.06 if land else 0.215)),
+              lang=lang)
 
     # 5) cuadros -> ffmpeg (video + subtítulos + audio en una pasada)
     vf = f"ass={ass}:fontsdir={FONTS_DIR},drawbox=x=0:y=ih-14:w='iw*t/{total:.3f}':h=14:color=0x{accent.lstrip('#')}@0.95:t=fill"
