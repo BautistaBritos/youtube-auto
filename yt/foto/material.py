@@ -66,7 +66,7 @@ def commons(q, dest, n=4):
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]
-        if ii.get("width", 0) < 700 or len(out) >= n or "image" not in ii.get("mime", ""):
+        if ii.get("width", 0) < 480 or len(out) >= n or "image" not in ii.get("mime", ""):
             continue
         m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "")

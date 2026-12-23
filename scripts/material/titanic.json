@@ -1,8 +1,18 @@
 {"id":"titanic","por_busqueda":4,"medida":[768,1344],
- "commons":["RMS Titanic departing Southampton 10 April 1912","Titanic David Blair officer","Frederick Fleet Titanic lookout","iceberg Titanic 15 April 1912 photograph Prinz Adalbert","Titanic Senate inquiry 1912 Waldorf","Titanic wreck bow","Ned Parfett Titanic newspaper boy","Olympic Titanic crow's nest mast","Titanic lifeboat Carpathia 1912","Titanic Southampton dock 1912 White Star"],
- "modelos":["@cf/black-forest-labs/flux-1-schnell","@cf/black-forest-labs/flux-2-klein-4b","@cf/black-forest-labs/flux-2-klein-9b","@cf/leonardo/lucid-origin","@cf/leonardo/phoenix-1.0"],
- "estilo":"Photorealistic, shot on 35mm film, historical drama movie still, natural skin and materials, cinematic lighting, high detail, no text, no watermark.",
+ "commons":["Titanic iceberg 1912 photograph","Frederick Fleet 1912","David Blair ship officer","Titanic lifeboat 1912 Carpathia","Titanic grand staircase Olympic","Titanic bridge captain Smith 1912"],
+ "modelos":["@cf/black-forest-labs/flux-2-klein-9b"],
+ "estilo":"Photorealistic period film still set in April 1912, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
  "ia":[
-  {"n":"llave","p":"Extreme close-up of an antique brass key with a small blank oval brass tag, lying in the open palm of a ship officer in a dark navy 1912 uniform, cold ocean night light behind, shallow depth of field."},
-  {"n":"vigia","p":"A young sailor lookout in a dark 1912 wool coat and cap standing in the crow's nest of an ocean liner at night, seen from the front and slightly below, breath visible in freezing air, starry sky, anxious eyes scanning the dark horizon."}
+  {"n":"r-pasarela","p":"Seen from behind, a ship officer in a long dark navy 1912 coat and white-topped cap walks down a wooden gangway carrying a leather suitcase, leaving a gigantic black-hulled ocean liner with rows of portholes, misty early morning dock, wet cobblestones."},
+  {"n":"r-bolsillo","p":"Extreme close-up of a man's hand slipping an antique brass key with a small blank brass tag into the pocket of a dark navy wool officer coat with gold buttons, soft window light."},
+  {"n":"r-armario","p":"A small locked wooden cabinet with a heavy brass lock fixed to the white riveted steel wall of an ocean liner cabin in 1912, a single warm oil lamp lighting it from the side, deep shadows."},
+  {"n":"r-binoculares","p":"A pair of worn antique brass and black leather binoculars resting on a shelf inside a dark wooden locker, a thin blade of light from the keyhole crossing them, floating dust."},
+  {"n":"r-barco-noche","p":"Wide view of a giant 1912 ocean liner with four tall funnels sailing at night on a perfectly still black sea, hundreds of warm lit portholes reflected like a mirror, countless stars, no moon, seen low from the water at three quarter front angle."},
+  {"n":"r-mar","p":"A perfectly flat black ocean at night with no moon, the whole starry sky reflected on the water like a mirror, faint cold blue mist on the horizon, vast emptiness."},
+  {"n":"r-ojos","p":"Extreme close-up of the eyes of a young sailor under the brim of a dark wool cap at night, squinting into darkness, frost on his eyebrows, frozen breath, cold blue starlight, tense."},
+  {"n":"r-iceberg","p":"View from the high mast of an ocean liner at night looking down over the dark bow, a colossal jagged iceberg looming directly ahead out of the darkness, very close, lit only by starlight, black calm sea."},
+  {"n":"r-campana","p":"Close-up of a gloved sailor hand violently pulling the rope of a brass ship bell in the crow's nest at night, frost on the metal, motion, stars behind."},
+  {"n":"r-choque","p":"Low angle along the black riveted steel hull of a huge ocean liner scraping against a towering wall of blue-white ice at night, chunks of ice breaking and falling into the black water, spray, lit portholes above."},
+  {"n":"r-lejos","p":"A small pale iceberg far away on the horizon of a perfectly calm black sea at night under a starry sky, telephoto view, faint starlight on the ice."},
+  {"n":"r-subasta","p":"An antique brass key with a small blank oval brass tag displayed on dark blue velvet under a single spotlight in an elegant auction room, blurred silhouettes of bidders raising paddles in the background."}
  ]}
