@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-23 · 👍0 · «¿Qué otro mito de científicos conocés?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Newton nunca le cayó una manzana en la cabeza #shorts](https://youtu.be/gIa4j7kbPrA)
+- **misterios-es** 2026-12-23 · 👍0 · «¿Te animarías a pasar la Navidad en el espacio?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [En Nochebuena de 1968, mil millones escucharon a la Luna #sh](https://youtu.be/IQ0zZOdF5eg)
+- **futbol-es** 2026-12-23 · 👍0 · «¿Vos venderías tu Balón de Oro?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Cristiano subastó su Balón de Oro para ayudar a chicos enfer](https://youtu.be/FgIKlNtYvi0)
+- **anime-es** 2026-12-23 · 👍0 · «¿Barbablanca o Goku?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Barbablanca vs Goku: el hombre más fuerte contra un Saiyan #](https://youtu.be/msH6IfgmlRI)
 - **anime-en** 2026-12-22 · 👍1 · «Zoro one-shots.» — en [Zoro vs Sasuke: Which Swordsman Wins? #shorts](https://youtu.be/nYtPzI4KusE)
 - **misterios-en** 2026-12-22 · 👍0 · «Who do you think Jack the Ripper was?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Jack the Ripper Signed His Letters... and Was Never Caught #](https://youtu.be/B1CCh1LEOHU)
