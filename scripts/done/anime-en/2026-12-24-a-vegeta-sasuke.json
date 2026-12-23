@@ -256,5 +256,14 @@
         "from": 3
       }
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "V-sLm28TT40"
+    ],
+    "rendered_at": "2026-12-23T08:39:12Z",
+    "publish_at": {
+      "V-sLm28TT40": "2026-12-23T14:15:00Z"
+    }
+  }
 }

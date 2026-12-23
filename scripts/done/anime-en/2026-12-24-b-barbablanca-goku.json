@@ -229,5 +229,14 @@
         "from": 1
       }
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "UgfkPd3mn-Q"
+    ],
+    "rendered_at": "2026-12-23T08:41:17Z",
+    "publish_at": {
+      "UgfkPd3mn-Q": "2026-12-23T14:39:00Z"
+    }
+  }
 }
