@@ -252,13 +252,13 @@ def process(path: Path, do_upload: bool) -> bool:
                 if _s:
                     desc = (f"📺 {_s['name']} #{_s.get('n', 1)} — " + ("mirá todos los capítulos en la lista del canal."
                             if lang == "es" else "watch every episode in the channel's playlist.")) + "\n\n" + desc
-                if data.get("engine") in ("stickman", "muneco") and si.get("credits"):
+                if data.get("engine") in ("stickman", "muneco", "tres") and si.get("credits"):
                     desc += "\n\n" + "\n".join(si["credits"])
                 if hs:
                     desc += "\n\n" + " ".join(["#shorts"] + [h for h in hs if h.lower() != "#shorts"][:14])
                 win = ch.get("upload", {}).get("publish_window_utc")
                 slot = next_slot(times[j] if j < len(times) else None) or window_slot(win, 45 * j if j else 0)
-                sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None, slot, log)
+                sid = upload_video(yt, sp, title, desc, data.get("tags", []) + ["shorts"], ch, None, slot, log, ia=bool(si.get("ia")))
                 while len(result["short_ids"]) <= j:
                     result["short_ids"].append(None)
                 result["short_ids"][j] = sid

@@ -1,0 +1,24 @@
+{
+ "id": "chaplin-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "title": "They stole Charlie Chaplin's body and demanded a ransom",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ],
+ "lineas": [
+  "Chaplin died on Christmas Day... and then they stole his body.",
+  "December twenty-fifth, nineteen seventy-seven. The most famous man in silent film dies in Switzerland, at eighty-eight.",
+  "Two months later, the cemetery wakes up to a hole in the ground. The coffin is gone.",
+  "The thieves call his widow and demand a fortune. She refuses to pay.",
+  "Police watch two hundred phone booths. Subscribe, because this is where they slip up.",
+  "After seventy-six days, two mechanics are caught. They had buried him in a corn field.",
+  "Today he rests under concrete, so nobody can move him again. Would you have paid? Tell me below.",
+  "Because think about it:"
+ ],
+ "plan": "chaplin"
+}

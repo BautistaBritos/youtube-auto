@@ -77,13 +77,15 @@ def _fit_tags(tags, limit=490):
     return out
 
 
-def upload_video(yt, path, title, description, tags, channel, thumbnail=None, publish_at=None, log=print):
+def upload_video(yt, path, title, description, tags, channel, thumbnail=None, publish_at=None, log=print, ia=False):
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
     up = channel.get("upload", {})
     privacy = up.get("privacy", "private")
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": bool(up.get("made_for_kids", False))}
+    if ia:  # imágenes realistas hechas con IA: YouTube pide declararlo
+        status["containsSyntheticMedia"] = True
     if publish_at and privacy == "public":
         status.update(privacyStatus="private", publishAt=publish_at)
     body = {

@@ -1,0 +1,9 @@
+{"id":"einstein","por_busqueda":4,"medida":[768,1344],
+ "commons":["Albert Einstein 1947","Albert Einstein portrait 1921","Einstein Princeton","Einstein blackboard","Einstein house Mercer Street","Princeton Hospital","Einstein brain"],
+ "modelos":["@cf/black-forest-labs/flux-2-klein-4b"],
+ "estilo":"Photorealistic film still, shot on 35mm film, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia":[
+  {"n":"r-sala","p":"An empty 1955 hospital pathology room at night, white tiles, a stainless steel table under a single hanging lamp, glass cabinets, cold greenish light, nobody inside."},
+  {"n":"r-frascos","p":"Two large old glass jars filled with amber preserving liquid and indistinct pale pieces, blank labels, on a dusty wooden shelf in a dark basement, one shaft of light."},
+  {"n":"r-caja","p":"An old wooden apple cider crate half hidden under a table in a cluttered 1970s office, a glass jar edge visible inside among crumpled newspapers, dusty afternoon light."}
+ ]}

@@ -1,7 +1,14 @@
 // Personajes: rasgos generales de caricatura (pelo, barba, ropa), dibujados desde cero.
 const ING={color:'#f7f7f5',cuello:'#24407c',numCol:'#24407c',numBorde:'#fff',escudo:'#24407c'};
 const MARINO={color:'#16213f',larga:true,traje:1,corbata:'#0c0f18'};
+const RM={color:'#f8f9fb',cuello:'#2aa6a0',vivo:'#2aa6a0',numCol:'#1b2a4a',numBorde:'#ffffff',escudo:'#d9b24a'},JUV={color:'#f6f6f4',rayas:'#141416',nr:14,cuello:'#141416',manga:'#1a1a1d',numCol:'#ffd21f',numBorde:'#141416',escudo:'#f6f6f4'};
 export const ELENCO={
+ cristiano:{piel:'medio',ancho:1.08,flaco:.5,pelo:{tipo:'flequillo2',color:'#17110d',ini:.6},ceja:1.15,ojos:'#3a2416',camiseta:{...RM,num:'7'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#2aa6a0',botin:'#e8e2d2',semilla:31},
+ cristianoJuve:{piel:'medio',ancho:1.08,flaco:.5,pelo:{tipo:'flequillo2',color:'#17110d',ini:.6},ceja:1.15,ojos:'#3a2416',camiseta:{...JUV,num:'7'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#141416',botin:'#e8e2d2',semilla:31},
+ carvajal:{piel:'claro',pelo:{tipo:'corto',color:'#4a3322'},barba:{tipo:'corta',color:'#5a3f2a'},camiseta:{...RM,num:'2'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#2aa6a0',semilla:32},
+ juve1:{piel:'claro',pelo:{tipo:'raya',color:'#3a291c'},camiseta:{...JUV,num:'2'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#141416',semilla:33},
+ juve2:{piel:'claro',ancho:1.08,pelo:{tipo:'corto',color:'#2a1d15'},barba:{tipo:'corta',color:'#2a1d15'},camiseta:{...JUV,num:'15'},short:'#f3f4f6',media:'#f8f9fb',vivoMedia:'#141416',semilla:34},
+ buffon:{piel:'claro',ancho:1.12,pelo:{tipo:'largo',color:'#1d1511'},barba:{tipo:'corta',color:'#2a1d15'},guantes:'#f2f2ee',camiseta:{color:'#2f9e63',larga:true,cuello:'#14452c',num:'1',numCol:'#fff'},short:'#1f7a4b',media:'#2f9e63',semilla:35},
  blair:{piel:'rosado',pelo:{tipo:'corto',color:'#4b3322',gorra:'#121a33',gorraTop:'#f4f4f2'},ceja:1.1,camiseta:MARINO,pantalon:'#121a30',botin:'#0b0b0d',ojos:'#33526e',semilla:11},
  fleet:{piel:'rosado',pelo:{tipo:'corto',color:'#5a3b22',gorra:'#1b2744',gorraTop:'#1b2744'},camiseta:{color:'#22305a',larga:true},pantalon:'#1a2238',botin:'#111',ojos:'#3b5f7d',semilla:12},
  vos:{piel:'claro',pelo:{tipo:'puntas',color:'#6a3f1f',largo:.13,n:40},ojos:'#3d6b2f',camiseta:{color:'#e2502f',larga:true,cuello:'#ffffff'},pantalon:'#2c3f63',botin:'#f1f1f1',semilla:21},

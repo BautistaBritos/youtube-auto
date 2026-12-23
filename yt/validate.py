@@ -51,6 +51,12 @@ def _check_tres(sh, where, errors, warnings):
     esc = Path(__file__).parent / "tres" / "escenas" / f"{sh.get('escena')}.mjs"
     if str(sh.get("escena", "_")).startswith("_") or not esc.exists():
         errors.append(f"{where}: escena 3D desconocida {sh.get('escena')!r} (ver yt/tres/escenas)")
+    if sh.get("escena") == "fotos":
+        from .tres.corto import PLANES, material
+        if not (PLANES / f"{sh.get('plan')}.json").exists():
+            errors.append(f"{where}: falta el plan de tomas yt/tres/planes/{sh.get('plan')}.json")
+        elif material(sh["plan"])["faltan"]:
+            errors.append(f"{where}: faltan imágenes del plan: {', '.join(material(sh['plan'])['faltan'])}")
     ls = sh.get("lineas")
     if not isinstance(ls, list) or len(ls) < 4 or not all(isinstance(x, str) and x.strip() for x in ls):
         errors.append(f"{where}: 'lineas' debe ser una lista de frases")

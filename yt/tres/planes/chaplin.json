@@ -1,0 +1,319 @@
+{
+ "dir": "/previews/material/chaplin/",
+ "cortes": [
+  1,
+  2,
+  4,
+  6
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "chaplin-the-tramp-1915-4",
+   "arch": 1,
+   "x": 0.47,
+   "y": 0.62,
+   "z": 1.15,
+   "mov": "entra",
+   "k": 0.03
+  },
+  {
+   "l": 0,
+   "w": [
+    "robaron",
+    "stole"
+   ],
+   "f": "r-fosa",
+   "mov": "entra",
+   "niebla": 0.5,
+   "golpe": true,
+   "fun": 0.08,
+   "amb": [
+    [
+     "viento",
+     0.4
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "corsier-sur-vevey-1",
+   "bn": 1,
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der",
+   "ancho": 1.3,
+   "y": 0.48,
+   "cartel": [
+    "SUIZA · NAVIDAD DE 1977",
+    "SWITZERLAND · CHRISTMAS 1977"
+   ],
+   "niebla": 0.2,
+   "nc": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "fx": [
+    [
+     "campana",
+     0.4,
+     0.3
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "w": [
+    "hombre",
+    "most"
+   ],
+   "f": "chaplin-the-kid-1921-1",
+   "arch": 1,
+   "x": 0.42,
+   "y": 0.62,
+   "z": 1.25,
+   "mov": "entra"
+  },
+  {
+   "l": 1,
+   "w": [
+    "suiza",
+    "switzerland"
+   ],
+   "f": "chaplin-the-tramp-1915-2",
+   "arch": 1,
+   "mov": "sale",
+   "x": 0.45,
+   "y": 0.45,
+   "k": 0.02
+  },
+  {
+   "l": 2,
+   "f": "r-fosa",
+   "mov": "baja",
+   "niebla": 0.6,
+   "cartel": [
+    "MARZO DE 1978",
+    "MARCH 1978"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.5
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "w": [
+    "ataúd",
+    "coffin"
+   ],
+   "f": "r-fosa",
+   "mov": "entra",
+   "z": 1.7,
+   "y": 0.4,
+   "golpe": true,
+   "fun": 0.08
+  },
+  {
+   "l": 3,
+   "f": "r-cabina",
+   "mov": "entra",
+   "fx": [
+    [
+     "tic",
+     0.5,
+     0.2
+    ],
+    [
+     "tic",
+     0.5,
+     0.45
+    ]
+   ],
+   "luz": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.12
+   ],
+   "cartel": [
+    "PIDEN RESCATE",
+    "THE RANSOM CALL"
+   ]
+  },
+  {
+   "l": 3,
+   "w": [
+    "ella",
+    "she"
+   ],
+   "f": "corsier-sur-vevey-4",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "izq",
+   "x": 0.55,
+   "ancho": 0.8,
+   "k": 0.02
+  },
+  {
+   "l": 4,
+   "f": "r-cabina",
+   "mov": "sale",
+   "z": 1.35,
+   "cuenta": {
+    "w": [
+     "doscientas",
+     "two"
+    ],
+    "n": 200,
+    "post": [
+     " CABINAS",
+     " PHONES"
+    ],
+    "sz": 140
+   }
+  },
+  {
+   "l": 4,
+   "w": [
+    "suscribite",
+    "subscribe"
+   ],
+   "f": "chaplin-the-tramp-1915-2",
+   "arch": 1,
+   "mov": "entra",
+   "x": 0.44,
+   "y": 0.44,
+   "z": 1.3,
+   "k": 0.02
+  },
+  {
+   "l": 5,
+   "f": "r-maizal",
+   "mov": "der",
+   "ancho": 0.5,
+   "niebla": 0.5,
+   "nc": [
+    0.25,
+    0.3,
+    0.36
+   ],
+   "cuenta": {
+    "w": [
+     "setenta",
+     "seventy"
+    ],
+    "n": 76,
+    "post": [
+     " DÍAS",
+     " DAYS"
+    ],
+    "sz": 170
+   },
+   "fx": [
+    [
+     "piedras",
+     0.35,
+     0.3
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.45
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "w": [
+    "lo$",
+    "they"
+   ],
+   "f": "r-maizal",
+   "mov": "entra",
+   "z": 1.5,
+   "y": 0.42,
+   "niebla": 0.6,
+   "nc": [
+    0.25,
+    0.3,
+    0.36
+   ],
+   "golpe": true,
+   "fun": 0.1
+  },
+  {
+   "l": 6,
+   "f": "r-losa",
+   "mov": "entra",
+   "cartel": [
+    "BAJO CONCRETO",
+    "UNDER CONCRETE"
+   ],
+   "fx": [
+    [
+     "piedras",
+     0.4,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "w": [
+    "vos",
+    "would"
+   ],
+   "f": "chaplin-statue-vevey-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "sube",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.3,
+   "cartel": [
+    "SU ESTATUA EN VEVEY",
+    "HIS STATUE IN VEVEY"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "chaplin-the-tramp-1915-4",
+   "arch": 1,
+   "c": [
+    [
+     0.47,
+     0.6,
+     1.55
+    ],
+    [
+     0.47,
+     0.62,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0.006
+    ]
+   ]
+  }
+ ]
+}

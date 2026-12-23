@@ -1,0 +1,16 @@
+// Escena genérica de fotos vivas: el plan (yt/tres/planes/<nombre>.json) sirve para es y en. Ver guias/motor-3d.md.
+// Toma: {l: línea, w: palabra ancla (regex o [es,en]), a: fracción de la línea, f: archivo, mov, x, y, z, k, cartel, grande, cuenta, golpe, fx, amb, ...}
+import {crearFotos} from '../fotos.mjs';import {easeOut,inv} from '../lib.mjs';
+// movimientos: [encuadre desde, hasta], [desplazamiento desde, hasta]; k = cuánto se nota la profundidad
+const MOV={entra:[[0,0,1.04],[0,-.02,1.24],[-1,.2],[1,-.2]],sale:[[0,-.02,1.28],[0,0,1.05],[1,0],[-1,0]],izq:[[.13,0,1.1],[-.13,0,1.14],[1,0],[-1,0]],der:[[-.13,0,1.1],[.13,0,1.14],[-1,0],[1,0]],sube:[[0,-.07,1.18],[0,.07,1.18],[0,-1],[0,1]],baja:[[0,.07,1.18],[0,-.07,1.18],[0,1],[0,-1]],quieta:[[0,0,1.08],[0,0,1.12],[-.6,0],[.6,0]]};
+const ORD=['entra','der','sale','izq'];
+export async function crear(voz,w,h){const P=typeof voz.plan==='string'?await(await fetch(`/yt/tres/planes/${voz.plan}.json`)).json():voz.plan,EN=voz.lang==='en',tr=q=>Array.isArray(q)?q[EN?1:0]:q;
+ const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),n=L.length,l=L.map((q,i)=>i?q[0]-.08:0),dur=L[n-1][1]+.08,fin=i=>i+1<n?l[i+1]:dur,miles=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g,EN?',':'.');
+ const limpia=s=>s.toLowerCase().replace(/^[^\p{L}\p{N}]+/u,''),pal=(i,r)=>{const re=new RegExp('^(?:'+tr(r)+')'),q=voz.lineas[i].find(q=>re.test(limpia(q[2])));if(!q)throw new Error(`plan: la línea ${i} no tiene la palabra ${tr(r)}`);return q[0]};
+ const planos=[],son=[],S=(t,f,v=1,hasta)=>({t,f,v,...(hasta?{hasta}:{})}),T=P.planos.map(p=>p.w?pal(p.l,p.w)-.08:l[p.l]+(fin(p.l)-l[p.l])*(p.a||0));T[0]=0;let c=0;
+ P.planos.forEach((p,j)=>{const t=T[j],t2=T[j+1]??dur;if(t2<=t)throw new Error(`plan: la toma ${j} (${p.f}) empieza después que la siguiente`);const m=MOV[p.mov||ORD[c++%4]],x=p.x??.5,y=p.y??.5,z0=p.z||1,k=p.k??.03,an=p.ancho??1;
+  const g=p.golpe?(p.golpe===true?t+.02:pal(p.l,p.golpe)):undefined,cu=p.cuenta,tc=cu?pal(p.l,cu.w)-.2:0;
+  planos.push({t,f:p.f,c:p.c||[[x+m[0][0]*an,y+m[0][1],m[0][2]*z0],[x+m[1][0]*an,y+m[1][1],m[1][2]*z0]],of:p.of||[m[2].map(v=>v*k),m[3].map(v=>v*k)],foco:p.foco??.6,bl:p.bl??.005,bn:p.bn??(p.arch?1:0),rec:/^r-|--flux/.test(p.f)?1:0,credito:p.arch?undefined:tr(p.credito),agua:p.agua,niebla:p.niebla??0,nc:p.nc,viento:p.viento,luz:p.luz,ex:p.ex,polvo:p.polvo,brillo:p.brillo,mascara:p.mascara,ez:p.ez,fun:j?p.fun??.24:0,golpe:g,golpes:g===undefined?undefined:[g],
+   carteles:[p.cartel&&{s:tr(p.cartel),t:t+.2,hasta:Math.min(t2-.06,cu?tc-.05:9e9),sz:p.sz||(tr(p.cartel).length>24?36:44)},p.grande&&{s:tr(p.grande),grande:1,t:t+.05,hasta:t2-.04,sz:p.sz||190,c:p.color},cu&&{grande:1,sz:cu.sz||170,c:'#ffd36a',t:tc,hasta:t2-.04,s:q=>(tr(cu.pre)||'')+miles(tr(cu.n)*easeOut(inv(tc,tc+.8,q)))+(tr(cu.post)||'')}].filter(Boolean)});
+  if(g!==undefined)son.push(S(g,'golpe_grave',.95));else if(j)son.push(S(t-.04,'zas',.2));(p.fx||[]).forEach(([f,v=.6,d=0])=>son.push(S(t+d,f,v)));(p.amb||[]).forEach(([f,v=.4,hl])=>son.push(S(t,f,v,hl?l[hl]:t2)))});
+ son.push(S(0,'golpe_grave',.6));return crearFotos(voz,w,h,{dir:P.dir,dur,planos,sonidos:son,cortes:[0,...(P.cortes||[1,3,5]).map(i=>l[i]).filter(Boolean),dur]})}

@@ -120,12 +120,15 @@ def main(files):
         d = json.loads(Path(f).read_text(encoding="utf-8"))
         out = Path("previews/material") / d["id"]
         out.mkdir(parents=True, exist_ok=True)
-        reg = {"ia": {}, "commons": {}}
+        rj = out / "registro.json"
+        reg = {"ia": {}, "commons": {}, **(json.loads(rj.read_text(encoding="utf-8")) if rj.exists() else {})}  # se suma, no se pisa (licencias)
         try:
             modelos(out)
         except Exception as e:  # noqa: BLE001
             print("modelos:", e)
         for q in d.get("commons", []):
+            if reg["commons"].get(q):
+                continue
             try:
                 reg["commons"][q] = commons(q, out, d.get("por_busqueda", 4))
                 print(q, len(reg["commons"][q]))
