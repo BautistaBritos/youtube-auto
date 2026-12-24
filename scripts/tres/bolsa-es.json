@@ -1,0 +1,24 @@
+{
+ "id": "bolsa-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "bolsa",
+ "title": "Este nene se hizo una camiseta de Messi con una bolsa.",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este nene se hizo una camiseta de Messi con una bolsa.",
+  "Se llama Murtaza, tenía cinco años, y vivía en Afganistán.",
+  "Soñaba con la camiseta de Messi, pero su familia no la podía pagar.",
+  "Entonces su hermano agarró una bolsa de plástico a rayas, y le escribió Messi y el diez, con un marcador.",
+  "Sacaron una foto, ¡y dio la vuelta al mundo! Suscribite, porque Messi la vio.",
+  "Primero le mandó camisetas de verdad, firmadas por él. Y una pelota.",
+  "Y meses después, en Catar, Messi lo alzó, ¡y entraron juntos a la cancha!",
+  "Le tocaba salir para que empezara el partido, ¡y no se quería ir! El árbitro se lo tuvo que llevar.",
+  "¿Vos qué le dirías a Messi? Comentalo. Y todo porque un día"
+ ]
+}

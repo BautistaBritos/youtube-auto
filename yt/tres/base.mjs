@@ -6,7 +6,7 @@ export function base(voz,w0,h0,o={}){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a,L
  const m=new Motor(w0,h0),{W,H,x}=m,cam=new T.PerspectiveCamera(42,W/H,.05,1200);
  const C=(p,q,fov,t,o={})=>{const k=o.s||0,B=.012;cam.fov=fov;cam.position.set(p[0]+noise(t*.8,1)*B+noise(t*23,4)*k,p[1]+noise(t*.9,2)*B+noise(t*24,5)*k,p[2]+noise(t*.7,3)*B);cam.up.set(...(o.up||[0,1,0]));cam.lookAt(...q);cam.rotateZ((o.r||0)+Math.sin(t*.8)*.008);cam.updateProjectionMatrix();cam.updateMatrixWorld()};
  const L3=(p,q,u)=>p.map((v,i)=>lerp(v,q[i],u)),ap=(t,a,b)=>t<a||t>b?0:Math.max(.01,back((t-a)/.22)*(1-easeIn(inv(b-.15,b,t))));
- const cartel=(q,t,t0,t1,y,sz,o={})=>{const k=ap(t,t0,t1);if(k)m.texto(q,W/2,H*y,sz,{k,max:W*.86,borde:.14,...o})},CJ=(k,q='#10131c')=>({caja:k,c:q,borde:0,sombra:0});
+ const cartel=(q,t,t0,t1,y,sz,o={})=>{const k=ap(t,t0,t1);if(k)m.texto(q,W/2,Math.max(H*y,sz*.6+26+(o.caja?sz*.12:0)),sz,{k,max:W*.86,borde:.14,...o})},CJ=(k,q='#10131c')=>({caja:k,c:q,borde:0,sombra:0});
  const globo=(q,X,Y,w,h,k,o={})=>{if(k<=.01)return;x.save();x.translate(X,Y);x.scale(k,k);x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=24;x.fillStyle=o.f||'#fff';x.beginPath();x.roundRect(-w/2,-h/2,w,h,46);x.fill();const d=o.d??-1;x.beginPath();x.moveTo(d*w*.12,h/2-6);x.lineTo(d*w*.26,h/2+62);x.lineTo(d*w*.32,h/2-6);x.fill();x.restore();m.texto(q,X,Y+4,o.s||90,{c:o.c||'#10131c',borde:0,sombra:0,k,max:w*.86})};
  const S=(t,f,v=1)=>({t,f,v});
  return{EN,tr,L,pal,n,dur,l,pw,m,W,H,x,cam,gt:glowTex(),C,L3,ap,cartel,CJ,globo,S}}
