@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-24 · 👍0 · «Is this still the best goal of all time?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Maradona vs 5 Englishmen: the goal of the century in 3D #sho](https://youtu.be/4_RmY1Yu2Iw)
 - **futbol-es** 2026-12-24 · 👍0 · «With a lot of that white powder in the system, just like this generations, Argentinian rat, dozing in front of everybody and people defending him pathetic truly pathetic and if people did some research sugar pills do act like cocaine. They increase your heart rate and increase your stamina for 30 mi» — en [Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3](https://youtu.be/lAjZRh-kxaA)
 - **futbol-es** 2026-12-24 · 👍0 · «¿Es el mejor gol de la historia o hay uno mejor?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3](https://youtu.be/lAjZRh-kxaA)
