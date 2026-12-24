@@ -708,6 +708,47 @@
     "desc": "Free 3d illustration image by Quince Media. For more free 3d graphics files please visit us at https://quincemedia.com."
    }
   ],
-  "RMS Titanic 1912": []
+  "RMS Titanic 1912": [
+   {
+    "archivo": "rms-titanic-1912-1.jpg",
+    "titulo": "File:LuxuriesVersusLifeboatsPuckMagazine1912.jpg",
+    "licencia": "Public domain",
+    "ancho": 5239,
+    "alto": 7805,
+    "autor": "Keppler, Udo J., 1872-1956, artist",
+    "fecha": "1912",
+    "desc": "Title: Luxuries versus lifeboats / Kep.\nAbstract/medium: 1 photomechanical print : offset, color."
+   },
+   {
+    "archivo": "rms-titanic-1912-2.jpg",
+    "titulo": "File:RMS Titanic 3.jpg",
+    "licencia": "Public domain",
+    "ancho": 5000,
+    "alto": 3677,
+    "autor": "Francis Godolphin Osbourne Stuart",
+    "fecha": "10 April 1912date QS:P571,+1912-04-10T00",
+    "desc": "RMS Titanic departing Southampton on April 10, 1912."
+   },
+   {
+    "archivo": "rms-titanic-1912-3.jpg",
+    "titulo": "File:RMS Titanic in Southampton, April 9th of 1912.jpg",
+    "licencia": "Public domain",
+    "ancho": 1977,
+    "alto": 1149,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1912-04-09",
+    "desc": "Titanic Berthed at the port of Southampton, England"
+   },
+   {
+    "archivo": "rms-titanic-1912-4.jpg",
+    "titulo": "File:RMS Titanic sea trials April 2, 1912 (cropped).jpg",
+    "licencia": "Public domain",
+    "ancho": 925,
+    "alto": 586,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1912-04-02",
+    "desc": "The RMS Titanic beginning a day of sea trials, April 2, 1912."
+   }
+  ]
  }
 }
