@@ -15,7 +15,7 @@ from pathlib import Path
 
 import requests
 
-UA = {"User-Agent": "youtube-auto-render/1.0 (https://github.com/BautistaBritos/youtube-auto) python-requests"}
+UA = {"User-Agent": "media-fetch/1.0 python-requests/2"}  # genérico: sin nombre ni repo del dueño
 PIXABAY = "https://pixabay.com/api/"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 PHOTO_STYLE = ("cinematic documentary still, realistic, dramatic but well lit, rich colors, sharp focus, "
