@@ -75,5 +75,14 @@
       "plan": "apolo13"
     }
   ],
-  "publish_at": "2027-01-03T21:00:00Z"
+  "publish_at": "2027-01-03T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "_af3dfc0lmE"
+    ],
+    "rendered_at": "2026-12-24T19:36:40Z",
+    "publish_at": {
+      "_af3dfc0lmE": "2027-01-03T21:00:00Z"
+    }
+  }
 }
