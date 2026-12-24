@@ -1,0 +1,262 @@
+{
+ "id": "2027-01-10-largo-anime2-en",
+ "channel": "anime-en",
+ "engine": "tres",
+ "title": "Pikachu, Goku and Naruto: 8 Secrets Almost Nobody Knows",
+ "description": "The Pikachu evolution that was cut from the game, the Dragon Ball warriors named after vegetables, the lady who voices Goku, the real pirate behind Blackbeard, and the country that banned Death Note. Eight anime secrets, counted down from eight to one.\n\nOriginal animation with our own characters. This channel is not affiliated with the authors or studios of the series mentioned.",
+ "comment_q": "Which of the eight did you not know? Drop the number.",
+ "hashtags": [
+  "#anime",
+  "#pikachu",
+  "#goku",
+  "#naruto",
+  "#pokemon",
+  "#onepiece",
+  "#dragonball",
+  "#deathnote",
+  "#captaintsubasa",
+  "#blackbeard",
+  "#animesecrets",
+  "#animefacts",
+  "#animeuncovered"
+ ],
+ "tags": [
+  "anime secrets",
+  "anime facts",
+  "gorochu pokemon",
+  "pikachu evolution",
+  "raichu deleted evolution",
+  "dragon ball vegetables",
+  "goku voice actor",
+  "masako nozawa",
+  "death note banned china",
+  "real blackbeard",
+  "one piece five years",
+  "jiraiya legend",
+  "naruto japanese legend",
+  "captain tsubasa field",
+  "kakarot meaning",
+  "anime uncovered"
+ ],
+ "thumbnail_text": "PIKACHU, GOKU, NARUTO 8 REAL SECRETS",
+ "publish_at": "2027-01-10T19:00:00Z",
+ "voz": [
+  "en-US-AndrewMultilingualNeural",
+  "+7%"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "anime-largo2/ver",
+    0.5,
+    0.56,
+    1.15
+   ],
+   [
+    "anime-largo2/gor",
+    0.57,
+    0.54,
+    1.7
+   ],
+   [
+    "anime-largo2/san",
+    0.5,
+    0.56,
+    1.3
+   ]
+  ],
+  "texto": [
+   "PIKACHU, GOKU, NARUTO",
+   "8 REAL SECRETS"
+  ]
+ },
+ "partes": [
+  {
+   "titulo": "Intro",
+   "audio": "previews/tres/voz/largo-anime2-0-intro-en/en-US-AndrewMultilingualNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "gorochu",
+     "k": 2,
+     "d": 0.3,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "verduras",
+     "k": 0,
+     "d": 0.2,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "barbanegra",
+     "k": 2,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 3,
+     "i": "deathnote",
+     "k": 0,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 4,
+     "i": "sannin",
+     "k": 1,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 5,
+     "i": "gorochu",
+     "k": 0,
+     "d": 0.2,
+     "v": 0.7
+    }
+   ],
+   "lineas": [
+    "The Pikachu evolution they deleted.",
+    "The warriors of Dragon Ball, who are vegetables.",
+    "The pirate who set his own hat on fire.",
+    "And the notebook an entire country banned.",
+    "Eight anime secrets almost nobody knows, and all of them are real.",
+    "From eight to one. And number one stayed hidden for more than twenty years."
+   ]
+  },
+  {
+   "titulo": "8. The endless pitch in Captain Tsubasa",
+   "audio": "previews/tres/voz/largo-anime2-1-cancha-en/en-US-AndrewMultilingualNeural",
+   "escena": "cancha",
+   "num": 8,
+   "lineas": [
+    "Number eight. Why did the pitch in Captain Tsubasa never end?",
+    "Tsubasa ran, and ran, and ran, and the goal was nowhere to be seen! A single attack could last a whole episode.",
+    "There is a calculation going around online: judging by the curve of the horizon, the pitch was eleven miles long.",
+    "Eleven miles! A real one is about a hundred yards. Crossing it would take you around two hours. Listen, because here comes the explanation.",
+    "One day, someone asked its creator, Yoichi Takahashi. And what did he say?",
+    "That while they run, the players are thinking! And all those thoughts have to be shown. That is why it feels endless.",
+    "And that show made millions of kids fall in love with football. Did you watch it?",
+    "From the longest pitch, to the oldest ninjas."
+   ]
+  },
+  {
+   "titulo": "7. The three Naruto ninjas that already existed",
+   "audio": "previews/tres/voz/largo-anime2-2-sannin-en/en-US-AndrewMultilingualNeural",
+   "escena": "sannin",
+   "num": 7,
+   "lineas": [
+    "Number seven. Three ninjas from Naruto existed almost two hundred years ago.",
+    "In Japan there were books about a ninja named Jiraiya. And what was his magic? A giant toad!",
+    "His worst enemy was called Orochimaru, and he controlled snakes. Sound familiar?",
+    "And the third one was Tsunade, the one with the slugs. Listen, because the craziest part is next.",
+    "In Naruto, Jiraiya chases her all his life and she always turns him down. But in the legend, they are married!",
+    "The books were so famous that they became a theater play, almost a hundred and fifty years before the anime.",
+    "Which one do you pick: the toad, the snake or the slug?",
+    "And if two hundred years sounds long, look at how long One Piece is taking."
+   ]
+  },
+  {
+   "titulo": "6. One Piece was meant to last five years",
+   "audio": "previews/tres/voz/largo-anime2-3-cincoanios-en/en-US-AndrewMultilingualNeural",
+   "escena": "cincoanios",
+   "num": 6,
+   "lineas": [
+    "Number six. One Piece was supposed to last only five years.",
+    "Its author, Eiichiro Oda, started in nineteen ninety seven. The plan was to finish in two thousand two.",
+    "So what happened? He loved the story so much that he sailed right past it. And he kept going. And going.",
+    "It has been almost thirty years, and more than one hundred volumes!",
+    "Listen, because this is insane: more than five hundred million books have been printed. Stack them up, and the tower reaches space!",
+    "No other comic made by a single person has ever done that. It is a Guinness record.",
+    "And the ending? Oda already has it planned, but he will not tell. What do you think the treasure is?",
+    "And speaking of people who never get tired..."
+   ]
+  },
+  {
+   "titulo": "5. The 90-year-old lady who is Goku",
+   "audio": "previews/tres/voz/largo-anime2-4-nozawa-en/en-US-AndrewMultilingualNeural",
+   "escena": "nozawa",
+   "num": 5,
+   "lineas": [
+    "Number five. The scream of Goku comes from a ninety year old lady.",
+    "Her name is Masako Nozawa, and in Japan she has been the voice of Goku since nineteen eighty six.",
+    "Now that is training: forty years screaming Kamehameha into a microphone!",
+    "And she is not only Goku. She is also Gohan, Goten and Bardock. The whole family is her!",
+    "So in some scenes, she is talking to herself. If you made it this far, subscribe, because the best four are still to come.",
+    "The video games gave her a Guinness record, and the government of Japan honored her for her work in culture.",
+    "When will she retire? She already gave a date: in one hundred years! Which anime voice marked your childhood?",
+    "Now it gets darker."
+   ]
+  },
+  {
+   "titulo": "4. The country that banned Death Note",
+   "audio": "previews/tres/voz/largo-anime2-5-deathnote-en/en-US-AndrewMultilingualNeural",
+   "escena": "cuaderno",
+   "num": 4,
+   "lineas": [
+    "Number four. China banned Death Note, and it all started with a notebook.",
+    "In the story, if you write a name in the notebook, that person dies.",
+    "In two thousand five, in the city of Shenyang, students started making their own copies.",
+    "And whose names did they write? Their teachers!",
+    "Several schools banned it. But the notebooks kept selling.",
+    "Listen, because here is the ending: in twenty fifteen, the government put Death Note on a blacklist, with thirty-seven other titles.",
+    "Would you have banned it?",
+    "The next one didn't need a notebook to scare people."
+   ]
+  },
+  {
+   "titulo": "3. The real Blackbeard",
+   "audio": "previews/tres/voz/largo-anime2-6-barbanegra-en/en-US-AndrewMultilingualNeural",
+   "escena": "barbanegra",
+   "num": 3,
+   "lineas": [
+    "Number three. One Piece's Blackbeard was a real person.",
+    "His name was Edward Teach, and in seventeen eighteen he was the most feared pirate alive. That's why, in the anime, his last name is Teach.",
+    "Before a fight, he lit fuses under his hat. Through the smoke, he looked like a demon.",
+    "He once blockaded an entire city with his ships. And the ransom he asked for? A chest full of medicine.",
+    "It took five gunshots and more than twenty sword cuts to stop him. Listen, there is more.",
+    "Because he's not the only one: they say Zoro's name also comes from a real pirate, l'Olonnais. And Bonney, from Anne Bonny.",
+    "Who's scarier, the real one or the anime one?",
+    "Two to go. And the next one will change Dragon Ball for you forever."
+   ]
+  },
+  {
+   "titulo": "2. Dragon Ball warriors are vegetables",
+   "audio": "previews/tres/voz/largo-anime2-7-verduras-en/en-US-AndrewMultilingualNeural",
+   "escena": "verduras",
+   "num": 2,
+   "lineas": [
+    "Number two. The warriors in Dragon Ball are named after vegetables.",
+    "Vegeta comes from vegetable. And Kakarot, the real name of Goku, comes from carrot!",
+    "Raditz is a radish. Nappa is a Chinese cabbage. And Broly? Broccoli!",
+    "And Saiyan? The Japanese word for vegetable is yasai. Flip the syllables, and you get saiya!",
+    "Listen, because the best part is next. Who is the worst enemy of vegetables? Frieza, the freezer!",
+    "And Bulma is underwear. Seriously: it comes from bloomers. And her son Trunks? Boxer shorts!",
+    "Which one surprised you the most?",
+    "And now, the one that stayed hidden for years."
+   ]
+  },
+  {
+   "titulo": "1. Pikachu's deleted evolution",
+   "audio": "previews/tres/voz/largo-anime2-8-gorochu-en/en-US-AndrewMultilingualNeural",
+   "escena": "gorochu",
+   "num": 1,
+   "lineas": [
+    "Number one. Pikachu had one more evolution, and it got deleted.",
+    "In Pokemon, Pikachu evolves into Raichu, and that is the end. But that was not the plan.",
+    "Its creator, Atsuko Nishida, said there was one more: Gorochu! With fangs, and two horns!",
+    "Did they cut it because it was scary? No. They cut it to keep the game balanced.",
+    "Listen, because it gets weirder: Pikachu started out as a dessert. A daifuku, a Japanese rice cake, with ears!",
+    "Then they added the cheeks. And which animal did they copy? Not a mouse. A squirrel!",
+    "Would you have liked to see it in the game? Comment below, and tell me which of the eight surprised you most.",
+    "And if you want more anime secrets, subscribe: there is a new one every day."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}
