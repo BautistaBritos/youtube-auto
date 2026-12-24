@@ -1,0 +1,23 @@
+{
+ "id": "pulpo-en",
+ "lang": "en",
+ "channel": "futbol-en",
+ "escena": "pulpo",
+ "title": "Paul the Octopus Got All 8 World Cup Predictions Right",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "This octopus got eight World Cup matches right in a row.",
+  "Twenty ten. At an aquarium in Germany, they lower two boxes with food, each one with a flag. The one he opens first, wins.",
+  "Against Argentina, he picked Germany. Four nil! And a chef from Argentina posted the recipe to cook him.",
+  "In the semifinal he picked Spain, and Germany was out! In Berlin, fans sang against him.",
+  "And the final? Subscribe. He opened the box of Spain, and Spain became world champion!",
+  "Eight out of eight. It is like calling eight coin flips in a row: one chance in two hundred fifty six.",
+  "Was it luck, or did he know something? Comment below.",
+  "Because people still cannot believe it:"
+ ]
+}

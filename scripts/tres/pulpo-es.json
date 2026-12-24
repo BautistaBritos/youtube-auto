@@ -1,0 +1,23 @@
+{
+ "id": "pulpo-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "pulpo",
+ "title": "El pulpo Paul adivinó 8 partidos seguidos en el Mundial 2010",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este pulpo adivinó ocho partidos seguidos en el Mundial.",
+  "Dos mil diez. En un acuario de Alemania le bajan dos cajas con comida, cada una con una bandera. La que abre primero, gana.",
+  "Contra Argentina eligió a Alemania. ¡Cuatro a cero! Y un cocinero argentino publicó la receta para cocinarlo.",
+  "En la semifinal eligió a España, ¡y Alemania quedó afuera! En Berlín le cantaban en contra.",
+  "¿Y en la final? Suscribite. Abrió la caja de España, ¡y España salió campeón del mundo!",
+  "Ocho de ocho. Es como acertar ocho monedas seguidas: una chance en doscientas cincuenta y seis.",
+  "¿Fue suerte o sabía algo? Comentalo.",
+  "Porque todavía nadie lo puede creer:"
+ ]
+}

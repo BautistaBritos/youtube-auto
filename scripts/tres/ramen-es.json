@@ -1,0 +1,23 @@
+{
+ "id": "ramen-es",
+ "lang": "es",
+ "channel": "anime-es",
+ "escena": "ramen",
+ "title": "Naruto se llama igual que la rodaja de pescado de su ramen",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Naruto se llama igual que un pedazo de pescado.",
+  "Mirá el ramen que come siempre. ¿Ves la rodaja blanca con un espiral rosa? ¡En Japón le dicen naruto!",
+  "Es pasta de pescado. ¿Y por qué lleva un espiral?",
+  "Porque en Japón hay un lugar llamado Naruto, donde el mar forma remolinos gigantes, ¡de hasta veinte metros!",
+  "¿Y el apellido? Suscribite, que es lo mejor: Uzumaki quiere decir remolino.",
+  "Por eso lleva un espiral en la espalda, ¡y otro en la panza!",
+  "Ahora decime la verdad: ¿Naruto o Sasuke? Comentalo.",
+  "Y la próxima vez que comas ramen, acordate:"
+ ]
+}
