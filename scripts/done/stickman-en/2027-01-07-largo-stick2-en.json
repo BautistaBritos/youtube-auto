@@ -1,0 +1,278 @@
+{
+  "id": "2027-01-07-largo-stick2-en",
+  "channel": "stickman-en",
+  "engine": "tres",
+  "title": "How Long Would You Last? Titanic, Chernobyl and 6 Deadly Places",
+  "description": "How long would you last in the Titanic's water? Next to Chernobyl's Elephant's Foot? Or in space without a suit? Eight deadly places, from two days in the Sahara to a few seconds in a vacuum: in each one you last less than in the one before. With real people who survived when it looked impossible.",
+  "comment_q": "Which of the eight would you last longest in? Drop the number.",
+  "hashtags": [
+    "#titanic",
+    "#chernobyl",
+    "#dinosaurs",
+    "#pompeii",
+    "#everest",
+    "#mars",
+    "#space",
+    "#history",
+    "#survival",
+    "#howlongwouldyoulast",
+    "#historyfacts",
+    "#facts",
+    "#stickman"
+  ],
+  "tags": [
+    "how long would you last",
+    "how long would you survive",
+    "titanic freezing water",
+    "chernobyl elephants foot",
+    "elephants foot",
+    "t rex dinosaurs",
+    "pompeii vesuvius",
+    "everest without oxygen",
+    "mars without a suit",
+    "space without a suit",
+    "sahara without water",
+    "mauro prosperi",
+    "charles joughin titanic",
+    "most dangerous places",
+    "survival facts",
+    "history facts",
+    "stickman vs history"
+  ],
+  "thumbnail_text": "HOW LONG WOULD YOU LAST? 8 DEADLY PLACES",
+  "publish_at": "2027-01-07T19:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+7%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "stick-largo2/din",
+        0.5,
+        0.5,
+        1.1
+      ],
+      [
+        "stick-largo2/tit",
+        0.5,
+        0.62,
+        1.5
+      ],
+      [
+        "stick-largo2/mar",
+        0.5,
+        0.5,
+        1.7
+      ]
+    ],
+    "texto": [
+      "HOW LONG WOULD YOU LAST?",
+      "8 DEADLY PLACES"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "The rules",
+      "audio": "previews/tres/voz/largo-stick2-0-intro-en/en-US-AndrewMultilingualNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "dinosaurios",
+          "k": 2,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "agua-titanic",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 2,
+          "i": "pata-de-elefante",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "marte",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 4,
+          "i": "everest",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "vacio",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        }
+      ],
+      "lineas": [
+        "How long would you last with a T-rex behind you?",
+        "And in the Titanic's water?",
+        "And standing next to the most dangerous thing in Chernobyl?",
+        "And on Mars, without a suit?",
+        "Eight places, and in each one you'll last less than in the one before.",
+        "We start with a few days. And number one is counted in seconds."
+      ]
+    },
+    {
+      "titulo": "8. The Sahara without water",
+      "audio": "previews/tres/voz/largo-stick2-1-sahara-en/en-US-AndrewMultilingualNeural",
+      "escena": "sahara",
+      "num": 8,
+      "lineas": [
+        "Number eight. How long would you last lost in the Sahara, with no water?",
+        "By day it's almost fifty degrees Celsius. You can sweat more than ten liters, with nothing to replace them.",
+        "Walking in the sun is worse. Like that, you'd last about two days.",
+        "And at night everything flips: the temperature can drop close to freezing.",
+        "But in nineteen ninety-four, an Italian runner got lost out there, in a sandstorm.",
+        "Mauro Prosperi said he lasted more than nine days, drinking bat blood. Listen, because the ending is next.",
+        "He turned up in another country, almost two hundred miles away. And the race organizer never believed him.",
+        "Do you believe him, yes or no? I still can't decide.",
+        "Here you had two days. In the next one, something is chasing you."
+      ]
+    },
+    {
+      "titulo": "7. The age of the dinosaurs",
+      "audio": "previews/tres/voz/largo-stick2-2-dinosaurios-en/en-US-AndrewMultilingualNeural",
+      "escena": "dinosaurios",
+      "num": 7,
+      "lineas": [
+        "Number seven. How long would you last in the age of the dinosaurs?",
+        "You show up sixty six million years ago. The heat is terrible, and there is nobody else on the whole planet.",
+        "A T-rex! Do you stand still, like in the movie? Mistake: it can see you perfectly.",
+        "So run, because it is not that fast: about twelve miles an hour. In a sprint, you might get away.",
+        "The problem is the others: smaller hunters, with feathers, and much faster than you! Listen.",
+        "You climb a tree. Night falls, with no fire, no weapons, and an empty stomach. What was that noise?",
+        "With luck, a couple of days. How long would you make it?",
+        "And if you got away from the dinosaurs, here comes a volcano."
+      ]
+    },
+    {
+      "titulo": "6. Pompeii on eruption day",
+      "audio": "previews/tres/voz/largo-stick2-3-pompeya-en/en-US-AndrewMultilingualNeural",
+      "escena": "pompeya",
+      "num": 6,
+      "lineas": [
+        "Number six. How long would you last in Pompeii on eruption day?",
+        "Just after midday, Vesuvius explodes... and the sky turns black.",
+        "First hour: it rains stones. They're light, but they never stop.",
+        "Five hours: roofs collapse under the weight.",
+        "Choose fast: do you hide, or do you run?",
+        "If you hid, you lost. At dawn, a burning cloud arrives, faster than a car.",
+        "But many of those who ran as soon as it started... made it out.",
+        "Think about it: which one did you choose?",
+        "Here you had less than a day. From now on, we count in minutes."
+      ]
+    },
+    {
+      "titulo": "5. The Titanic's water",
+      "audio": "previews/tres/voz/largo-stick2-4-titanic-en/en-US-AndrewMultilingualNeural",
+      "escena": "agua_titanic",
+      "num": 5,
+      "lineas": [
+        "Number five. How long would you last in the Titanic's water?",
+        "That night, the sea was twenty-eight degrees. So salty, it didn't even freeze.",
+        "First minute: the cold takes your breath away.",
+        "Ten minutes: your arms and legs stop responding.",
+        "Half an hour: your eyes start to close.",
+        "That's why almost nobody survived in the water. And almost no lifeboat went back for them.",
+        "But the ship's baker, Charles Joughin, swore he lasted two hours. And he lived to tell it.",
+        "If you made it this far too, subscribe: you already survived half of them.",
+        "What comes next you can't see, you can't smell, and you can't feel."
+      ]
+    },
+    {
+      "titulo": "4. Chernobyl's Elephant's Foot",
+      "audio": "previews/tres/voz/largo-stick2-5-pata-en/en-US-AndrewMultilingualNeural",
+      "escena": "pata_de_elefante",
+      "num": 4,
+      "lineas": [
+        "Number four. How long would you last standing next to this?",
+        "It's called the Elephant's Foot, and it sits beneath Chernobyl.",
+        "Thirty seconds: you feel nothing. But a week later, the dizziness starts.",
+        "Two minutes: your cells start to break down.",
+        "Four minutes: vomiting and fever.",
+        "Five minutes... and you have two days to live.",
+        "It's melted nuclear fuel, mixed with sand and concrete. So hard that to get a sample, they shot it with a rifle.",
+        "That was in nineteen eighty-six. Today it gives off far less radiation, but it's still down there.",
+        "And now, from the most dangerous basement... to the roof of the world."
+      ]
+    },
+    {
+      "titulo": "3. The top of Everest",
+      "audio": "previews/tres/voz/largo-stick2-6-everest-en/en-US-AndrewMultilingualNeural",
+      "escena": "everest",
+      "num": 3,
+      "lineas": [
+        "Number three. How long would you last on top of Everest?",
+        "Twenty-nine thousand feet up. Every breath gives you a third of the oxygen.",
+        "If you suddenly appeared up there, you'd last minutes.",
+        "First, your vision blurs. Then you think slowly. And then... lights out.",
+        "That's why, in nineteen seventy-eight, doctors said on TV that climbing it without oxygen was impossible.",
+        "Reinhold Messner and Peter Habeler went anyway. And they reached the top!",
+        "Two years later, Messner climbed it again. But alone.",
+        "Would you go, even with oxygen?",
+        "Two to go. And both of them are off the planet."
+      ]
+    },
+    {
+      "titulo": "2. Mars without a suit",
+      "audio": "previews/tres/voz/largo-stick2-7-marte-en/en-US-AndrewMultilingualNeural",
+      "escena": "marte",
+      "num": 2,
+      "lineas": [
+        "Number two. How long would you last on Mars without a suit?",
+        "You open the door, and the air rushes out of your lungs. Outside there is almost no pressure.",
+        "It is about minus sixty degrees Celsius. But the cold is not what gets you.",
+        "After fifteen seconds you pass out. And in a couple of minutes... it is over.",
+        "And with a suit? Then Mars gets fun: you jump more than twice as high.",
+        "And in the evening something incredible happens: the sunset is blue.",
+        "The bad news: going back home is a seven month trip.",
+        "So vote: would you go to Mars, yes or no?",
+        "And if you said yes, look at what happens on the way."
+      ]
+    },
+    {
+      "titulo": "1. Space without a suit",
+      "audio": "previews/tres/voz/largo-stick2-8-vacio-en/en-US-AndrewMultilingualNeural",
+      "escena": "vacio",
+      "num": 1,
+      "lineas": [
+        "And number one. How long would you last in space without a suit?",
+        "First, what does not happen: you do not explode, and you do not freeze instantly. That is just the movies.",
+        "Rule number one: do not hold your breath. Your lungs would tear!",
+        "After ten seconds you swell up, and your saliva starts to boil. Not because of heat: because there is no pressure.",
+        "At fifteen, you pass out. Listen, you are running out of air. And after about a minute and a half, bye.",
+        "And how do we know? Because in nineteen sixty six, a NASA technician's suit hose came loose, inside a vacuum chamber.",
+        "The last thing he felt was the saliva bubbling on his tongue. And he survived! How many of the eight would you have survived? Drop your number in the comments.",
+        "And if you want us to send you somewhere even worse, subscribe: a new one is coming very soon."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T23:20:05Z",
+    "duration": 325.149,
+    "video_id": "_oIW2GPf2Hw",
+    "publish_at": {
+      "_oIW2GPf2Hw": "2027-01-07T19:00:00Z"
+    }
+  }
+}
