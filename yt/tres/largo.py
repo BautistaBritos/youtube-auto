@@ -17,7 +17,7 @@ from .voz import por_linea
 ANTON = "assets/fonts/Anton-Regular.ttf"
 
 
-def parte(p, k, voz, lang, work, log, fps=30, w=1920):
+def parte(p, k, voz, lang, work, log, fps=24, w=1920):
     """Renderiza un capítulo. Si ya está hecho (corrida anterior en la misma máquina) no lo repite."""
     base, sal = work / f"p{k}", work / f"p{k}.mp4"
     info = work / f"p{k}-mudo.info.json"
@@ -47,7 +47,7 @@ def reloj(s):
     return f"{int(s) // 60}:{int(s) % 60:02d}"
 
 
-def render_largo(data, ch, work, salida, log, fps=30, w=1920):
+def render_largo(data, ch, work, salida, log, fps=24, w=1920):
     work = Path(work)
     work.mkdir(parents=True, exist_ok=True)
     lang = ch.get("language", "es")

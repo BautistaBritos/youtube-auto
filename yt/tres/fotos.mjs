@@ -6,17 +6,17 @@ float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float n(
 float D(vec2 u){return texture2D(dp,clamp(u,.002,.998)).r;}
 void main(){vec2 k=as>asp?vec2(asp/as,1.):vec2(1.,as/asp);vec2 u=c+(v-.5)*k/z;
  // de adelante hacia atrás: el primer plano que tapa el rayo gana
- vec2 s=u;float d=1.,pd=1.;for(int i=0;i<40;i++){d=1.-float(i)/39.;s=u-of*(d-fo);if(D(s)>=d-.012)break;pd=d;}float a=d,b=pd;for(int i=0;i<5;i++){float m=(a+b)*.5;vec2 q=u-of*(m-fo);if(D(q)>=m-.012){a=m;s=q;}else b=m;}d=a;
+ vec2 s=u;float d=1.,pd=1.;for(int i=0;i<16;i++){d=1.-float(i)/15.;s=u-of*(d-fo);if(D(s)>=d-.012)break;pd=d;}float a=d,b=pd;for(int i=0;i<4;i++){float m=(a+b)*.5;vec2 q=u-of*(m-fo);if(D(q)>=m-.012){a=m;s=q;}else b=m;}d=a;
  if(ag.x>0.&&s.y<ag.x){float q=(ag.x-s.y);s.x+=ag.y*q*(n(vec2(s.x*18.,s.y*90.-t*1.3))-.5);s.y+=ag.y*.6*q*(n(vec2(s.x*26.+9.,s.y*130.+t*1.7))-.5);}
- float w=bl*abs(d-fo);vec3 o=vec3(0.);float W=0.;for(int i=0;i<13;i++){float r=sqrt(float(i)/13.),g=float(i)*2.39996;vec2 q=s+vec2(cos(g)*k.x,sin(g))*r*w+vec2(vel*(float(i)/12.-.5),0.);vec3 e=texture2D(tx,clamp(q,.001,.999)).rgb;float p=1.+2.*dot(e,vec3(.33))*w*40.;o+=e*p;W+=p;}o/=W;
+ float w=bl*abs(d-fo);vec3 o=vec3(0.);float W=0.;if(w<.0006&&vel==0.){o=texture2D(tx,clamp(s,.001,.999)).rgb;W=1.;}else for(int i=0;i<9;i++){float r=sqrt(float(i)/9.),g=float(i)*2.39996;vec2 q=s+vec2(cos(g)*k.x,sin(g))*r*w+vec2(vel*(float(i)/8.-.5),0.);vec3 e=texture2D(tx,clamp(q,.001,.999)).rgb;float p=1.+2.*dot(e,vec3(.33))*w*40.;o+=e*p;W+=p;}o/=W;
  float l=dot(o,vec3(.3,.59,.11));vec3 bw=mix(vec3(.035,.04,.05),vec3(1.,.965,.9),pow(l,1.08));o=mix(o,bw,bn);
- float f=fb(vec2(s.x*3.*as+t*ni.w,s.y*4.-t*.03))*fb(vec2(s.x*5.-t*ni.w*.6,s.y*7.+4.));o=mix(o,ni.rgb,clamp((1.-d)*f*3.2*fl,0.,.75));
+ if(fl>0.){float f=fb(vec2(s.x*3.*as+t*ni.w,s.y*4.-t*.03))*fb(vec2(s.x*5.-t*ni.w*.6,s.y*7.+4.));o=mix(o,ni.rgb,clamp((1.-d)*f*3.2*fl,0.,.75));}
  o+=lu.z*vec3(1.,.72,.4)*exp(-7.*length((v-lu.xy)*vec2(asp,1.)));o*=ex;o=mix(o,smoothstep(0.,1.,o),.28);
  gl_FragColor=vec4(o,1.);}`;
 export async function crearFotos(voz,w0,h0,P){
- const EN=voz.lang==='en',m=new Motor(w0,h0),{W,H,x}=m,pal=voz.palabras,dur=P.dur;P={...P,carteles:P.planos.flatMap(p=>p.carteles||[]).concat(P.carteles||[]),golpes:P.planos.flatMap(p=>p.golpes||[]).concat(P.golpes||[])};const ld=new T.TextureLoader(),tx={};
+ const EN=voz.lang==='en',m=new Motor(w0,h0,{aa:false}),{W,H,x}=m,pal=voz.palabras,dur=P.dur;P={...P,carteles:P.planos.flatMap(p=>p.carteles||[]).concat(P.carteles||[]),golpes:P.planos.flatMap(p=>p.golpes||[]).concat(P.golpes||[])};const ld=new T.TextureLoader(),tx={};
  const carga=f=>new Promise((o,e)=>ld.load(f,q=>{q.minFilter=T.LinearFilter;q.generateMipmaps=false;o(q)},undefined,()=>e(new Error('falta '+f))));
- await Promise.all([...new Set(P.planos.map(p=>p.f))].map(async f=>{const[a,b]=await Promise.all([carga(P.dir+f+'.jpg'),carga(P.dir+f+'.prof.png')]);a.minFilter=T.LinearMipmapLinearFilter;a.generateMipmaps=true;tx[f]=[a,b,a.image.width/a.image.height]}));
+ await Promise.all([...new Set(P.planos.map(p=>p.f))].map(async f=>{const[a,b]=await Promise.all([carga(P.dir+f+'.jpg'),carga(P.dir+f+'.prof.png')]);a.minFilter=T.LinearMipmapNearestFilter;a.generateMipmaps=true;tx[f]=[a,b,a.image.width/a.image.height]}));
  const u={tx:{value:null},dp:{value:null},c:{value:new T.Vector2()},of:{value:new T.Vector2()},ag:{value:new T.Vector4()},ni:{value:new T.Vector4(.5,.6,.75,.03)},lu:{value:new T.Vector3()}};u.asp={value:W/H};for(const k of['as','z','fo','t','bl','bn','ex','fl','vel'])u[k]={value:0};
  const s=new T.Scene(),cam=new T.OrthographicCamera(-1,1,1,-1,0,2);cam.position.z=1;s.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:u,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:FS,depthTest:false,toneMapped:false})));
  const G=Array.from({length:4},(_,i)=>{const c=document.createElement('canvas');c.width=W/4;c.height=H/4;const g=c.getContext('2d'),d=g.createImageData(W/4,H/4);for(let j=0;j<d.data.length;j+=4){const q=128+(hash(j*.37+i*991)-.5)*150;d.data[j]=d.data[j+1]=d.data[j+2]=q;d.data[j+3]=255}g.putImageData(d,0,0);return c});
