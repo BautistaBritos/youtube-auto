@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-1-sahara-en",
+ "escena": "sahara",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number eight. How long would you last lost in the Sahara, with no water?",
+  "By day it's almost fifty degrees Celsius. You can sweat more than ten liters, with nothing to replace them.",
+  "Walking in the sun is worse. Like that, you'd last about two days.",
+  "And at night everything flips: the temperature can drop close to freezing.",
+  "But in nineteen ninety-four, an Italian runner got lost out there, in a sandstorm.",
+  "Mauro Prosperi said he lasted more than nine days, drinking bat blood. Listen, because the ending is next.",
+  "He turned up in another country, almost two hundred miles away. And the race organizer never believed him.",
+  "Do you believe him, yes or no? I still can't decide.",
+  "Here you had two days. In the next one, something is chasing you."
+ ],
+ "num": 8
+}

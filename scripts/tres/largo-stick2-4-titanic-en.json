@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-4-titanic-en",
+ "escena": "agua_titanic",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number five. How long would you last in the Titanic's water?",
+  "That night, the sea was twenty-eight degrees. So salty, it didn't even freeze.",
+  "First minute: the cold takes your breath away.",
+  "Ten minutes: your arms and legs stop responding.",
+  "Half an hour: your eyes start to close.",
+  "That's why almost nobody survived in the water. And almost no lifeboat went back for them.",
+  "But the ship's baker, Charles Joughin, swore he lasted two hours. And he lived to tell it.",
+  "If you made it this far too, subscribe: you already survived half of them.",
+  "What comes next you can't see, you can't smell, and you can't feel."
+ ],
+ "num": 5
+}

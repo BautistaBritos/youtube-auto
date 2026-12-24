@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime2-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "The Pikachu evolution they deleted.",
+  "The warriors of Dragon Ball, who are vegetables.",
+  "The pirate who set his own hat on fire.",
+  "And the notebook an entire country banned.",
+  "Eight anime secrets almost nobody knows, and all of them are real.",
+  "From eight to one. And number one stayed hidden for more than twenty years."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "gorochu",
+   "k": 2,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "verduras",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "barbanegra",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "deathnote",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "sannin",
+   "k": 1,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "gorochu",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.7
+  }
+ ]
+}

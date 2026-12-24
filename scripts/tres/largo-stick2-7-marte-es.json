@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-7-marte-es",
+ "escena": "marte",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número dos. ¿Cuánto durarías en Marte sin traje?",
+  "Abrís la puerta, y el aire se te escapa de los pulmones. Afuera casi no hay presión.",
+  "Hace unos sesenta grados bajo cero. Pero no te gana el frío.",
+  "A los quince segundos te desmayás. Y en un par de minutos... se terminó.",
+  "¿Y con traje? Ahí Marte se pone divertido: saltás más del doble de alto.",
+  "Y a la tarde pasa algo increíble: el atardecer es azul.",
+  "Lo malo: para volver a casa tenés unos siete meses de viaje.",
+  "Así que votá: ¿irías a Marte, sí o no?",
+  "Y si dijiste que sí, mirá lo que pasa en el camino."
+ ],
+ "num": 2
+}

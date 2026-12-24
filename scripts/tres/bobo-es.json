@@ -1,0 +1,23 @@
+{
+ "id": "bobo-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "bobo",
+ "title": "Qué mirás, bobo: la frase de Messi que dio la vuelta al mundo",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Messi estaba en la tele, y de golpe dijo: ¿qué mirás, bobo?",
+  "Qatar, cuartos de final. Argentina le ganaba dos a cero a Países Bajos, ¡y se lo empatan en la última jugada!",
+  "¿Quién hizo los dos goles? Wout Weghorst, un gigante de casi dos metros.",
+  "Van a penales, y gana Argentina. Messi está dando una nota, y ve que alguien lo mira fijo.",
+  "¿Qué mirás, bobo? ¡Andá para allá! Suscribite, que falta lo mejor.",
+  "En pocos días la frase estaba en remeras, tazas, ¡y hasta en tatuajes!",
+  "¿Y qué quería el gigante? Contó que solamente quería darle la mano. ¿Vos qué le hubieras contestado a Messi? Comentalo.",
+  "Y todo empezó porque"
+ ]
+}

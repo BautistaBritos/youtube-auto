@@ -1,0 +1,22 @@
+{
+ "id": "largo-futbol2-1-pulpo-es",
+ "escena": "pulpo",
+ "lang": "es",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+9%"
+  ]
+ ],
+ "lineas": [
+  "Este pulpo adivinó ocho partidos seguidos en el Mundial. Es nuestro número ocho.",
+  "Dos mil diez. En un acuario de Alemania vive Paul. Antes de cada partido le bajan dos cajas con comida, cada una con una bandera. La que abre primero, gana.",
+  "En cuartos, contra Argentina, eligió a Alemania. ¡Cuatro a cero! Y un cocinero argentino publicó la receta para cocinarlo.",
+  "En la semifinal eligió a España, en contra de su propio país. ¡Y Alemania quedó afuera! En Berlín le cantaban canciones en contra.",
+  "¿Y en la final? Atención, que lo pasaron en vivo por televisión. Abrió la caja de España, ¡y España salió campeón del mundo!",
+  "Ocho de ocho. Es como acertar ocho monedas seguidas: una chance en doscientas cincuenta y seis.",
+  "Hay quien dice que le gustaban las banderas con rayas. ¿Fue suerte o sabía algo?",
+  "Y lo que viene ahora también parece inventado."
+ ],
+ "num": 8
+}

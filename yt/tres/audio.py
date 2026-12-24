@@ -223,8 +223,21 @@ def _burbuja():
     return np.sin(2 * np.pi * np.cumsum(220 + 900 * (t / .22) ** 2) / SR) * env(.22, .01, .06)
 
 
+def _bestia():
+    """Rugido de animal: garganta grave con aspereza y aire, cayendo de tono."""
+    d = 1.15
+    t = T(d)
+    f = 74 + 70 * np.sin(np.pi * np.minimum(1, t / .5)) * np.exp(-t * 1.6) - 16 * t + 3 * lento(d, 14)
+    fase = np.cumsum(f) / SR
+    voz = sum(((fase * k) % 1 - .5) * g for k, g in ((1, 1.), (1.006, .7), (.5, .6)))
+    aspero = .55 + .45 * np.sign(np.sin(2 * np.pi * np.cumsum(27 + 5 * lento(d, 6)) / SR)) * .8
+    y = paso(voz * aspero, 90, 1150) + .5 * paso(voz * aspero, 480, 900) + .35 * ruido(d, 300, 2600, .5) * aspero
+    y = np.tanh(2.2 * y) * env(d, .09, .42)
+    return y / np.abs(y).max()
+
+
 FX = {"disparo": _disparo, "burbuja": _burbuja, "geiger": lambda: ruido(.02, 1800, 9000, 0) * env(.02, .0004, .0028), "golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
-      "ohh": _ohh, "rugido_estadio": _rugido, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "silbato": _silbato, "martillo": _martillo, "aplauso": _aplauso,
+      "ohh": _ohh, "rugido_estadio": _rugido, "rugido": _bestia, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "silbato": _silbato, "martillo": _martillo, "aplauso": _aplauso,
       "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones")}
 AMB = {"estadio": gente, "mar": _mar, "viento": _viento, "sotano": lambda s: .7 * ruido(s, 45, 160, .5) * (.6 + .4 * lento(s, .8)) + .3 * _viento(s)}
 

@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-7-marte-en",
+ "escena": "marte",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number two. How long would you last on Mars without a suit?",
+  "You open the door, and the air rushes out of your lungs. Outside there is almost no pressure.",
+  "It is about minus sixty degrees Celsius. But the cold is not what gets you.",
+  "After fifteen seconds you pass out. And in a couple of minutes... it is over.",
+  "And with a suit? Then Mars gets fun: you jump more than twice as high.",
+  "And in the evening something incredible happens: the sunset is blue.",
+  "The bad news: going back home is a seven month trip.",
+  "So vote: would you go to Mars, yes or no?",
+  "And if you said yes, look at what happens on the way."
+ ],
+ "num": 2
+}

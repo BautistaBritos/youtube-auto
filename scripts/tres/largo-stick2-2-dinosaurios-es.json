@@ -1,0 +1,22 @@
+{
+ "id": "largo-stick2-2-dinosaurios-es",
+ "escena": "dinosaurios",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número siete. ¿Cuánto durarías en la época de los dinosaurios?",
+  "Aparecés hace sesenta y seis millones de años. Hace un calor terrible, y no hay nadie más en todo el planeta.",
+  "¡Un tiranosaurio! ¿Te quedás quieto, como en la película? Error: te ve perfecto.",
+  "Entonces corré, porque no es tan rápido: a unos veinte kilómetros por hora. En un pique, capaz que zafás.",
+  "El problema son los otros: cazadores más chicos, con plumas, ¡y mucho más rápidos que vos! Atención.",
+  "Te trepás a un árbol. Se hace de noche, sin fuego, sin armas, y con hambre. ¿Y ese ruido?",
+  "Con suerte, un par de días. ¿Vos cuánto aguantarías?",
+  "Y si te salvaste de los dinosaurios, ahora viene un volcán."
+ ],
+ "num": 7
+}

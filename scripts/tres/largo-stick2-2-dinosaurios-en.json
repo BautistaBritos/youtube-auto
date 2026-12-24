@@ -1,0 +1,22 @@
+{
+ "id": "largo-stick2-2-dinosaurios-en",
+ "escena": "dinosaurios",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number seven. How long would you last in the age of the dinosaurs?",
+  "You show up sixty six million years ago. The heat is terrible, and there is nobody else on the whole planet.",
+  "A T-rex! Do you stand still, like in the movie? Mistake: it can see you perfectly.",
+  "So run, because it is not that fast: about twelve miles an hour. In a sprint, you might get away.",
+  "The problem is the others: smaller hunters, with feathers, and much faster than you! Listen.",
+  "You climb a tree. Night falls, with no fire, no weapons, and an empty stomach. What was that noise?",
+  "With luck, a couple of days. How long would you make it?",
+  "And if you got away from the dinosaurs, here comes a volcano."
+ ],
+ "num": 7
+}

@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime2-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "La evolución de Pikachu que borraron.",
+  "Los guerreros de Dragon Ball, que son verduras.",
+  "El pirata que se prendía fuego el sombrero.",
+  "Y el cuaderno que prohibió un país entero.",
+  "Ocho secretos del anime que casi nadie conoce, y son todos de verdad.",
+  "De la ocho a la uno. Y la número uno estuvo escondida más de veinte años."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "gorochu",
+   "k": 2,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "verduras",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "barbanegra",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "deathnote",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "sannin",
+   "k": 1,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "gorochu",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.7
+  }
+ ]
+}

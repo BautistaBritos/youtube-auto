@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-6-everest-es",
+ "escena": "everest",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número tres. ¿Cuánto durarías en la cima del Everest?",
+  "Casi nueve mil metros de altura. En cada respiro te entra un tercio del oxígeno.",
+  "Si aparecieras ahí de golpe, durarías minutos.",
+  "Primero ves borroso. Después pensás lento. Y después... se apaga todo.",
+  "Por eso, en mil novecientos setenta y ocho, los médicos decían en la tele que subir sin oxígeno era imposible.",
+  "Reinhold Messner y Peter Habeler fueron igual. ¡Y llegaron a la cima!",
+  "Dos años después, Messner volvió a subir. Pero solo.",
+  "¿Vos irías, aunque sea con oxígeno?",
+  "Quedan dos. Y las dos están fuera de la Tierra."
+ ],
+ "num": 3
+}
