@@ -1,0 +1,272 @@
+{
+  "id": "2027-01-10-largo-anime2-es",
+  "channel": "anime-es",
+  "engine": "tres",
+  "title": "Pikachu, Goku y Naruto: 8 secretos que casi nadie conoce",
+  "description": "La evolución de Pikachu que borraron del juego, los guerreros de Dragon Ball con nombre de verdura, la señora que le pone la voz a Goku, el pirata real detrás de Barbanegra y el país que prohibió Death Note. Ocho secretos del anime, contados del ocho al uno.\n\nAnimación original con personajes propios. Este canal no está afiliado a los autores ni a los estudios de las series mencionadas.",
+  "comment_q": "¿Cuál de los ocho no conocías? Poné el número.",
+  "hashtags": [
+    "#anime",
+    "#pikachu",
+    "#goku",
+    "#naruto",
+    "#pokemon",
+    "#onepiece",
+    "#dragonball",
+    "#deathnote",
+    "#supercampeones",
+    "#barbanegra",
+    "#secretosdelanime",
+    "#curiosidadesanime",
+    "#animeoculto"
+  ],
+  "tags": [
+    "secretos del anime",
+    "curiosidades de anime",
+    "gorochu pokemon",
+    "evolucion de pikachu",
+    "raichu evolucion borrada",
+    "dragon ball verduras",
+    "voz de goku",
+    "masako nozawa",
+    "death note prohibido china",
+    "barbanegra real",
+    "one piece cinco anos",
+    "jiraiya leyenda",
+    "naruto leyenda japonesa",
+    "supercampeones cancha",
+    "oliver y benji",
+    "kakaroto significado",
+    "anime oculto"
+  ],
+  "thumbnail_text": "PIKACHU, GOKU Y NARUTO 8 SECRETOS REALES",
+  "publish_at": "2027-01-10T20:00:00Z",
+  "voz": [
+    "es-MX-JorgeNeural",
+    "+14%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "anime-largo2/ver",
+        0.5,
+        0.56,
+        1.15
+      ],
+      [
+        "anime-largo2/gor",
+        0.57,
+        0.54,
+        1.7
+      ],
+      [
+        "anime-largo2/san",
+        0.5,
+        0.56,
+        1.3
+      ]
+    ],
+    "texto": [
+      "PIKACHU, GOKU Y NARUTO",
+      "8 SECRETOS REALES"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "Apertura",
+      "audio": "previews/tres/voz/largo-anime2-0-intro-es/es-MX-JorgeNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "gorochu",
+          "k": 2,
+          "d": 0.3,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "verduras",
+          "k": 0,
+          "d": 0.2,
+          "v": 0.8
+        },
+        {
+          "l": 2,
+          "i": "barbanegra",
+          "k": 2,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "deathnote",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 4,
+          "i": "sannin",
+          "k": 1,
+          "d": 1.0,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "gorochu",
+          "k": 0,
+          "d": 0.2,
+          "v": 0.7
+        }
+      ],
+      "lineas": [
+        "La evolución de Pikachu que borraron.",
+        "Los guerreros de Dragon Ball, que son verduras.",
+        "El pirata que se prendía fuego el sombrero.",
+        "Y el cuaderno que prohibió un país entero.",
+        "Ocho secretos del anime que casi nadie conoce, y son todos de verdad.",
+        "De la ocho a la uno. Y la número uno estuvo escondida más de veinte años."
+      ]
+    },
+    {
+      "titulo": "8. La cancha infinita de Supercampeones",
+      "audio": "previews/tres/voz/largo-anime2-1-cancha-es/es-MX-JorgeNeural",
+      "escena": "cancha",
+      "num": 8,
+      "lineas": [
+        "Número ocho. ¿Por qué la cancha de los Supercampeones no terminaba nunca?",
+        "Oliver corría, corría y corría, ¡y el arco ni aparecía! Un solo ataque duraba un capítulo entero.",
+        "En internet circula una cuenta: que por la curva del horizonte, la cancha medía dieciocho kilómetros.",
+        "¡Dieciocho! Una de verdad mide unos cien metros. Cruzarla te llevaría como dos horas. Atención, que ahora viene la explicación.",
+        "Un día se lo preguntaron a su creador, Yoichi Takahashi. ¿Y qué dijo?",
+        "Que mientras corren, ¡los jugadores piensan! Y todo eso que piensan hay que mostrarlo. Por eso parece eterna.",
+        "Y ojo: con esa serie, millones de chicos se enamoraron del fútbol. ¿Vos la veías?",
+        "De la cancha más larga, nos vamos a los ninjas más viejos."
+      ]
+    },
+    {
+      "titulo": "7. Los tres ninjas de Naruto que ya existían",
+      "audio": "previews/tres/voz/largo-anime2-2-sannin-es/es-MX-JorgeNeural",
+      "escena": "sannin",
+      "num": 7,
+      "lineas": [
+        "Número siete. Tres ninjas de Naruto existían hace casi doscientos años.",
+        "En Japón había unos libros sobre un ninja llamado Jiraiya. ¿Y cuál era su magia? ¡Un sapo gigante!",
+        "Su peor enemigo se llamaba Orochimaru, y dominaba las serpientes. ¿Te suena?",
+        "Y la tercera era Tsunade, la de las babosas. Atención, que falta lo más loco.",
+        "En Naruto, Jiraiya la persigue toda la vida y ella nunca le da bola. Pero en la leyenda, ¡están casados!",
+        "Los libros fueron tan famosos que los llevaron al teatro, casi ciento cincuenta años antes del anime.",
+        "¿Con cuál te quedás: el sapo, la serpiente o la babosa?",
+        "Y si doscientos años te parece mucho, mirá lo que tarda One Piece."
+      ]
+    },
+    {
+      "titulo": "6. One Piece iba a durar cinco años",
+      "audio": "previews/tres/voz/largo-anime2-3-cincoanios-es/es-MX-JorgeNeural",
+      "escena": "cincoanios",
+      "num": 6,
+      "lineas": [
+        "Número seis. One Piece iba a durar solo cinco años.",
+        "Su autor, Eiichiro Oda, empezó en mil novecientos noventa y siete. El plan era terminar en dos mil dos.",
+        "¿Y qué pasó? Se encariñó tanto con la historia, que pasó de largo. Y siguió. Y siguió.",
+        "Ya van casi treinta años, ¡y más de cien tomos!",
+        "Atención, que ahora viene la locura: se imprimieron más de quinientos millones de libros. Si los apilás, ¡la torre llega al espacio!",
+        "Ningún otro cómic hecho por una sola persona llegó a tanto. Es récord Guinness.",
+        "¿Y el final? Oda ya lo tiene pensado, pero no lo suelta. ¿Vos qué creés que es el tesoro?",
+        "Y hablando de gente que no se cansa nunca..."
+      ]
+    },
+    {
+      "titulo": "5. La señora de 90 años que es Goku",
+      "audio": "previews/tres/voz/largo-anime2-4-nozawa-es/es-MX-JorgeNeural",
+      "escena": "nozawa",
+      "num": 5,
+      "lineas": [
+        "Número cinco. El grito de Goku sale de una señora de noventa años.",
+        "Se llama Masako Nozawa, y en Japón es la voz de Goku desde mil novecientos ochenta y seis.",
+        "Eso sí que es un entrenamiento: ¡cuarenta años gritando Kamehameha en un micrófono!",
+        "Y no hace solo a Goku. También hace a Gohan, a Goten y a Bardock. ¡Toda la familia es ella!",
+        "O sea que hay escenas donde habla sola. Si llegaste hasta acá, suscribite, que faltan las cuatro mejores.",
+        "Los videojuegos le dieron un récord Guinness, y el gobierno de Japón la premió por su aporte a la cultura.",
+        "¿Y cuándo se jubila? Ella ya puso fecha: ¡dentro de cien años! ¿Qué voz de anime te marcó la infancia?",
+        "Ahora se pone más oscuro."
+      ]
+    },
+    {
+      "titulo": "4. El país que prohibió Death Note",
+      "audio": "previews/tres/voz/largo-anime2-5-deathnote-es/es-MX-JorgeNeural",
+      "escena": "cuaderno",
+      "num": 4,
+      "lineas": [
+        "Número cuatro. China prohibió Death Note, y todo empezó con un cuaderno.",
+        "En la historia, si escribís un nombre en el cuaderno, esa persona muere.",
+        "En dos mil cinco, en la ciudad de Shenyang, los alumnos empezaron a armar sus propias copias.",
+        "¿Y qué nombres anotaban? ¡Los de sus profesores!",
+        "Varias escuelas lo prohibieron. Pero los cuadernos se seguían vendiendo.",
+        "Atención, que falta el final: en dos mil quince, el gobierno puso a Death Note en una lista negra, con otros treinta y siete títulos.",
+        "¿Vos lo habrías prohibido?",
+        "El próximo no necesitaba ningún cuaderno para dar miedo."
+      ]
+    },
+    {
+      "titulo": "3. El Barbanegra de verdad",
+      "audio": "previews/tres/voz/largo-anime2-6-barbanegra-es/es-MX-JorgeNeural",
+      "escena": "barbanegra",
+      "num": 3,
+      "lineas": [
+        "Número tres. El Barbanegra de One Piece existió de verdad.",
+        "Se llamaba Edward Teach, y en mil setecientos dieciocho era el pirata más temido del mundo. Por eso, en el anime, su apellido es Teach.",
+        "Antes de atacar, se prendía mechas debajo del sombrero. Entre el humo, parecía un demonio.",
+        "Una vez bloqueó una ciudad entera con sus barcos. ¿Y qué pidió de rescate? Un cofre lleno de remedios.",
+        "Para frenarlo hicieron falta cinco balazos y más de veinte cortes de espada. Atención, que falta algo.",
+        "Porque no es el único: dicen que el nombre de Zoro también viene de un pirata real, el Olonés. Y Bonney, de Anne Bonny.",
+        "¿Quién da más miedo, el real o el del anime?",
+        "Quedan dos. Y la que viene te va a cambiar Dragon Ball para siempre."
+      ]
+    },
+    {
+      "titulo": "2. Los guerreros de Dragon Ball son verduras",
+      "audio": "previews/tres/voz/largo-anime2-7-verduras-es/es-MX-JorgeNeural",
+      "escena": "verduras",
+      "num": 2,
+      "lineas": [
+        "Número dos. Los guerreros de Dragon Ball tienen nombre de verdura.",
+        "Vegeta viene de vegetal. Y Kakaroto, el verdadero nombre de Goku, viene de carrot: ¡zanahoria!",
+        "Raditz es un rabanito. Nappa, un repollo chino. ¿Y Broly? ¡Un brócoli!",
+        "¿Y saiyajin? En japonés, verdura se dice yasai. Dale vuelta las sílabas: ¡saiya!",
+        "Atención, que falta lo mejor. ¿Quién es el peor enemigo de las verduras? ¡Freezer, el congelador!",
+        "Y Bulma es una bombacha. En serio: viene de bloomers. ¿Y su hijo Trunks? ¡Un calzoncillo!",
+        "¿Cuál te sorprendió más?",
+        "Y ahora sí, la que estuvo escondida durante años."
+      ]
+    },
+    {
+      "titulo": "1. La evolución borrada de Pikachu",
+      "audio": "previews/tres/voz/largo-anime2-8-gorochu-es/es-MX-JorgeNeural",
+      "escena": "gorochu",
+      "num": 1,
+      "lineas": [
+        "Número uno. Pikachu tenía una evolución más, y la borraron.",
+        "En Pokémon, Pikachu evoluciona a Raichu, y ahí se termina. Pero ese no era el plan.",
+        "Su creadora, Atsuko Nishida, contó que faltaba uno: ¡Gorochu! Con colmillos, ¡y dos cuernos!",
+        "¿Lo sacaron porque daba miedo? No. Lo sacaron para que el juego quedara equilibrado.",
+        "Atención, que hay algo más raro: Pikachu empezó siendo un postre. Un daifuku, un bollito japonés de arroz, ¡con orejas!",
+        "Después le agregaron los cachetes. ¿Y de qué animal los copiaron? No fue de un ratón. ¡Fue de una ardilla!",
+        "¿Te hubiera gustado verlo en el juego? Comentalo, y contame cuál de las ocho te sorprendió más.",
+        "Y si querés más secretos del anime, suscribite: hay uno nuevo todos los días."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T23:19:28Z",
+    "duration": 342.494,
+    "video_id": "65lLQkPm-Vg",
+    "publish_at": {
+      "65lLQkPm-Vg": "2027-01-10T20:00:00Z"
+    }
+  }
+}
