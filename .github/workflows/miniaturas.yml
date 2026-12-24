@@ -48,7 +48,7 @@ jobs:
       - name: Cuadros candidatos (sin subtítulos) para elegir miniatura
         if: ${{ inputs.run_id != '' }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          bash .github/instalar.sh ffmpeg >/dev/null
           find /tmp/art -name video.mp4 | while read v; do
             d=$(dirname "$v"); id=$(basename "$d"); ch=$(basename "$(dirname "$d")")
             mkdir -p "previews/_cuadros/$ch"
