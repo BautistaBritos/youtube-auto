@@ -1,0 +1,24 @@
+{
+ "id": "agujero-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "agujero",
+ "title": "¿Cuánto durarías cayendo en un agujero negro?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías cayendo en un agujero negro?",
+  "Depende del tamaño. Si es chico, ni llegás al borde: la gravedad te estira como un fideo.",
+  "Los científicos lo llaman espaguetización. Y no es un chiste.",
+  "Pero si es gigante, como el del centro de nuestra galaxia, cruzás el borde, ¡y no sentís nada!",
+  "Y ahí arranca el reloj: según la NASA, te quedan unos doce segundos. Suscribite, que falta lo más raro.",
+  "¿Podés escapar? No. De ahí no sale ni la luz.",
+  "Y desde afuera, tus amigos te ven caer cada vez más lento, hasta que quedás congelado.",
+  "¿Vos entrarías, para saber qué hay adentro? Comentalo.",
+  "Pero antes, pensalo bien:"
+ ]
+}
