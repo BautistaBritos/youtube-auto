@@ -101,7 +101,7 @@ def commons(q, dest, n=4):
                 print("bajada", f.name, g.status_code, "espera", espera)
         if f.exists():
             out.append({"archivo": f.name, "titulo": pg["title"], "licencia": lic, "ancho": ii["width"], "alto": ii["height"],
-                        "autor": re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:90],
+                        "autor": re.sub(r"\s*\((?:e-?mail)[^)]*\)|\S+@\S+", "", re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")), flags=re.I).strip()[:90],  # sin emails de los autores
                         "fecha": re.sub(r"<[^>]+>", "", m.get("DateTimeOriginal", {}).get("value", ""))[:40],
                         "desc": re.sub(r"<[^>]+>", "", m.get("ImageDescription", {}).get("value", "")).strip()[:260]})
     if not out:
