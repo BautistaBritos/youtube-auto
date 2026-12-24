@@ -77,5 +77,14 @@
     }
   ],
   "publish_at": "2026-12-26T13:00:00Z",
-  "nota": "playa reencuadrada: no mostrar al nene como si fuera Tilly"
+  "nota": "playa reencuadrada: no mostrar al nene como si fuera Tilly",
+  "result": {
+    "short_ids": [
+      "OHdZTLP2kEc"
+    ],
+    "rendered_at": "2026-12-24T05:00:33Z",
+    "publish_at": {
+      "OHdZTLP2kEc": "2026-12-26T13:00:00Z"
+    }
+  }
 }
