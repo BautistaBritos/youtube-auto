@@ -62,8 +62,15 @@ def commons(q, dest, n=4):
     titulo = q[5:] if q.startswith("File:") else None
     pr = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920}
     pr |= {"titles": q} if titulo else {"generator": "search", "gsrnamespace": 6, "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": n * 3}
-    r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
-    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    for i in range(5):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
+        time.sleep(2 + 12 * i)
+        r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
+        j = r.json() if r.ok and "json" in r.headers.get("content-type", "") else {}
+        if r.ok and "error" not in j:
+            break
+        print("commons", q, r.status_code, str(j.get("error") or r.text)[:160].replace("\n", " "))
+    pages = sorted((j.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    vistos = [((g.get("imageinfo") or [{}])[0].get("width"), (g.get("imageinfo") or [{}])[0].get("extmetadata", {}).get("LicenseShortName", {}).get("value")) for g in pages]
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]
         if ii.get("width", 0) < 480 or len(out) >= n or "image" not in ii.get("mime", ""):
@@ -80,11 +87,14 @@ def commons(q, dest, n=4):
                 if g.ok:
                     f.write_bytes(g.content)
                     break
+                print("bajada", f.name, g.status_code)
         if f.exists():
             out.append({"archivo": f.name, "titulo": pg["title"], "licencia": lic, "ancho": ii["width"], "alto": ii["height"],
                         "autor": re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:90],
                         "fecha": re.sub(r"<[^>]+>", "", m.get("DateTimeOriginal", {}).get("value", ""))[:40],
                         "desc": re.sub(r"<[^>]+>", "", m.get("ImageDescription", {}).get("value", "")).strip()[:260]})
+    if not out:
+        print("sin fotos", q, vistos)
     return out
 
 

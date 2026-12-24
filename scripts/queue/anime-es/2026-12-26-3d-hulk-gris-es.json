@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-26-3d-hulk-gris-es",
+  "channel": "anime-es",
+  "engine": "tres",
+  "title": "Hulk no era verde: el error de imprenta que lo cambió",
+  "description": "En 1962, Hulk salió gris en su primer número. Pero la imprenta no lograba un gris parejo: en una página se veía claro, en otra casi negro. Desde el número 2 pasó a ser verde. Años después, Marvel trajo de vuelta al gris como otra personalidad. Animación propia con personajes originales; no usamos imágenes de Marvel.",
+  "comment_q": "¿Vos con cuál te quedás, con el gris o con el verde?",
+  "hashtags": [
+    "#hulk",
+    "#marvel",
+    "#curiosidades",
+    "#stanlee",
+    "#comics",
+    "#anime",
+    "#animeoculto",
+    "#hulkgris",
+    "#superheroes",
+    "#sabiasque",
+    "#datoscuriosos",
+    "#avengers",
+    "#marvelcomics",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "hulk",
+    "hulk gris",
+    "por que hulk es verde",
+    "hulk era gris",
+    "stan lee",
+    "marvel",
+    "marvel comics",
+    "curiosidades de marvel",
+    "primer comic de hulk",
+    "joe fixit",
+    "superheroes",
+    "avengers",
+    "curiosidades de comics",
+    "datos curiosos de marvel",
+    "secretos de marvel",
+    "bruce banner",
+    "anime oculto"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Hulk no era verde: el error de imprenta que lo cambió",
+      "hook": "¿HULK GRIS?",
+      "description": "En 1962, Hulk salió gris en su primer número. Pero la imprenta no lograba un gris parejo: en una página se veía claro, en otra casi negro. Desde el número 2 pasó a ser verde. Años después, Marvel trajo de vuelta al gris como otra personalidad. Animación propia con personajes originales; no usamos imágenes de Marvel.",
+      "comment_q": "¿Vos con cuál te quedás, con el gris o con el verde?",
+      "escena": "hulk_gris",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+22%"
+      ],
+      "lineas": [
+        "Hulk no era verde. Lo cambió un problema de imprenta.",
+        "En mil novecientos sesenta y dos, Stan Lee lo creó gris. Gris como una piedra.",
+        "Pero la imprenta no podía con ese color: en una página salía claro... y en otra, casi negro.",
+        "¡Y en alguna, hasta verdoso!",
+        "Así que lo decidieron: desde el número dos, verde para siempre.",
+        "Suscribite, que falta lo mejor.",
+        "Porque años después, el gris volvió. Marvel lo convirtió en otra personalidad de Hulk.",
+        "¿Vos con cuál te quedás, con el gris o con el verde? Comentalo.",
+        "Porque la verdad es que..."
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Secretos del anime",
+    "n": 3
+  },
+  "publish_at": "2026-12-26T21:30:00Z"
+}

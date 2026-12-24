@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-26-3d-hulk-gris-en",
+  "channel": "anime-en",
+  "engine": "tres",
+  "title": "Hulk Wasn't Green: The Printing Problem That Changed Him",
+  "description": "In 1962, Hulk was gray in his very first issue. But the printers couldn't get an even gray: light on one page, almost black on another. From issue 2 on, he was green. Years later, Marvel brought the gray one back as another personality. Original animation with our own characters; no Marvel images used.",
+  "comment_q": "Which one are you picking, gray or green?",
+  "hashtags": [
+    "#hulk",
+    "#marvel",
+    "#comics",
+    "#stanlee",
+    "#marvelfacts",
+    "#anime",
+    "#animeuncovered",
+    "#grayhulk",
+    "#superheroes",
+    "#didyouknow",
+    "#avengers",
+    "#marvelcomics",
+    "#comicbooks",
+    "#3danimation",
+    "#shorts"
+  ],
+  "tags": [
+    "hulk",
+    "gray hulk",
+    "grey hulk",
+    "why is hulk green",
+    "hulk was gray",
+    "stan lee",
+    "marvel",
+    "marvel comics",
+    "marvel facts",
+    "first hulk comic",
+    "joe fixit",
+    "superheroes",
+    "avengers",
+    "comic book facts",
+    "marvel secrets",
+    "bruce banner",
+    "stan goldberg",
+    "anime uncovered"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Hulk Wasn't Green: The Printing Problem That Changed Him",
+      "hook": "GRAY HULK?",
+      "description": "In 1962, Hulk was gray in his very first issue. But the printers couldn't get an even gray: light on one page, almost black on another. From issue 2 on, he was green. Years later, Marvel brought the gray one back as another personality. Original animation with our own characters; no Marvel images used.",
+      "comment_q": "Which one are you picking, gray or green?",
+      "escena": "hulk_gris",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+12%"
+      ],
+      "lineas": [
+        "Hulk wasn't green. A printing problem changed him.",
+        "In nineteen sixty-two, Stan Lee created him gray. Gray like a stone.",
+        "But the printers couldn't handle that color: on one page he looked light... and on another, almost black.",
+        "And on some of them, even greenish!",
+        "So they made a decision: from issue number two, green for good.",
+        "Subscribe, because the best part is next.",
+        "Because years later, the gray one came back. Marvel turned him into another personality of Hulk.",
+        "Which one are you picking, gray or green? Tell me below.",
+        "Because the truth is..."
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Anime Secrets",
+    "n": 3
+  },
+  "publish_at": "2026-12-26T22:30:00Z"
+}
