@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-24 · 👍0 · «¿Es el mejor gol de la historia o hay uno mejor?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3](https://youtu.be/lAjZRh-kxaA)
 - **stickman-es** 2026-12-24 · 👍0 · «¿Dónde ponemos a prueba tu supervivencia en el próximo?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías frente a la Pata de Elefante de Chernóbil? ](https://youtu.be/k8AOOCStOTw)
 - **stickman-es** 2026-12-24 · 👍0 · «¿Con los binoculares se salvaba el Titanic o chocaba igual?
