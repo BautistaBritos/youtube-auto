@@ -1,8 +1,8 @@
 {
  "ia": {
-  "r-sala.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b8ec73a7-7fb5-49f0-ba41-ad9dc0700f22)\",\"code\":4006}],\"success\":false,",
-  "r-frascos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c756cc11-288c-4bc8-a43f-3b0fb8a1192e)\",\"code\":4006}],\"success\":false,",
-  "r-caja.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f41b4d2e-3df2-4c5d-97ed-1b68771c7f96)\",\"code\":4006}],\"success\":false,"
+  "r-sala.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c5bcf503-340f-4779-b7a5-02862b398d51)\",\"code\":4006}],\"success\":false,",
+  "r-frascos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9bc5f633-4137-42dc-892c-6bb0aad6b094)\",\"code\":4006}],\"success\":false,",
+  "r-caja.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (3f267259-ef85-45a2-a6c3-947eb52ed96b)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Albert Einstein 1947": [
@@ -173,7 +173,48 @@
     "desc": "Mème de promotion du Wiktionnaire avec la figure d'Albert Einstein."
    }
   ],
-  "Einstein house Mercer Street": [],
+  "Einstein house Mercer Street": [
+   {
+    "archivo": "einstein-house-mercer-street-1.jpg",
+    "titulo": "File:2023-12-02 15 23 35 Close view of the Albert Einstein House on Mercer County Route 583 (Mercer Street) in Princeton, Mercer County, New Jersey.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Famartin",
+    "fecha": "2023-12-02 15:23:35",
+    "desc": "Close view of the Albert Einstein House on Mercer County Route 583 (Mercer Street) in Princeton, Mercer County, New Jersey"
+   },
+   {
+    "archivo": "einstein-house-mercer-street-2.jpg",
+    "titulo": "File:2023-12-02 15 23 14 Wide view of the Albert Einstein House on Mercer County Route 583 (Mercer Street) in Princeton, Mercer County, New Jersey.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Famartin",
+    "fecha": "2023-12-02 15:23:14",
+    "desc": "Wide view of the Albert Einstein House on Mercer County Route 583 (Mercer Street) in Princeton, Mercer County, New Jersey"
+   },
+   {
+    "archivo": "einstein-house-mercer-street-3.jpg",
+    "titulo": "File:Albert-einstein-house.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3883,
+    "alto": 2912,
+    "autor": "Dmadeo",
+    "fecha": "2008-06-22",
+    "desc": "Albert Einstein House, Princeton, NJ. In August 1935, Einstein bought a single family house at 112 Mercer Street in Princeton, near the Institute for Advanced Study"
+   },
+   {
+    "archivo": "einstein-house-mercer-street-4.jpg",
+    "titulo": "File:Nehru and Indira Gandhi visit Einstein.jpg",
+    "licencia": "Public domain",
+    "ancho": 700,
+    "alto": 558,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1949",
+    "desc": "Indian Prime Minister Jawaharlal Nehru and his daughter Indira Gandhi visit Albert Einstein at the Albert Einstein House at 112 Mercer Street in Princeton, in 1949."
+   }
+  ],
   "Princeton Hospital": [
    {
     "archivo": "princeton-hospital-1.jpg",
