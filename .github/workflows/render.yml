@@ -12,70 +12,89 @@ permissions:
   contents: write
   actions: write
 
-concurrency:
-  group: render
-  cancel-in-progress: false
-
 jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      guiones: ${{ steps.l.outputs.guiones }}
+      n: ${{ steps.l.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 200
+      - id: l
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CORRIDA_VIEJA: "51482225534"
+          CORRIDA_VIEJA_DESDE: "1798075860"
+        run: python3 .github/cola.py
+
   render:
+    needs: lista
+    if: needs.lista.outputs.n != '0'
+    name: ${{ matrix.g.nombre }}
     runs-on: ubuntu-latest
     timeout-minutes: 340
-    env:
-      PARTE: ${{ startsWith(matrix.channel, 'finanzas') && '0/1' || format('{0}/3', matrix.parte) }}
+    concurrency:   # candado por guion: nunca hay dos máquinas con el mismo video; la segunda espera y, si ya se subió, termina enseguida
+      group: render-${{ matrix.g.nombre }}
+      cancel-in-progress: false
     strategy:
       fail-fast: false
-      matrix:   # cada canal en su propia máquina, en paralelo
-        channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en, futbol-es, futbol-en, anime-es, anime-en]
-        parte: [0, 1, 2]   # tres máquinas por canal; yt.build reparte los guiones por nombre
-        exclude:
-          - {channel: finanzas-es, parte: 1}
-          - {channel: finanzas-es, parte: 2}
-          - {channel: finanzas-en, parte: 1}
-          - {channel: finanzas-en, parte: 2}
+      max-parallel: 16
+      matrix:   # una máquina por guion
+        g: ${{ fromJSON(needs.lista.outputs.guiones) }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main   # la punta de main al arrancar, no el commit del push: si esta ejecución esperó en fila, ve lo que ya subió la anterior
 
+      - name: ¿Sigue en la cola?
+        id: q
+        env:
+          GUION: ${{ matrix.g.archivo }}
+        run: if [ -f "$GUION" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "ya lo hizo otra ejecución"; fi
+
       - uses: actions/setup-python@v5
+        if: steps.q.outputs.go == '1'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Fondos IA ya generados (no gastar el cupo dos veces)
+        if: steps.q.outputs.go == '1'
         uses: actions/cache@v4
         with:
           path: work/_aibg
-          key: aibg-${{ matrix.channel }}-${{ github.run_id }}
-          restore-keys: aibg-${{ matrix.channel }}-
+          key: aibg-${{ matrix.g.canal }}-${{ github.run_id }}
+          restore-keys: aibg-${{ matrix.g.canal }}-
 
       - name: Instalar ffmpeg y dependencias
+        if: steps.q.outputs.go == '1'
         run: |
           bash .github/instalar.sh ffmpeg libcairo2-dev pkg-config
           pip install -r requirements.txt
 
-      - name: ¿Hay guiones para este canal?
-        id: q
-        run: |
-          n=$(python -c "import glob,os,zlib;p,t=map(int,os.environ['PARTE'].split('/'));print(sum(zlib.crc32(os.path.basename(f).encode())%t==p for f in glob.glob('scripts/queue/${{ matrix.channel }}/*.json')))")
-          echo "$n guiones para esta máquina"; if [ "$n" != 0 ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
-
       - name: Motor 3D (solo si algún guion lo usa)
         if: steps.q.outputs.go == '1'
+        env:
+          GUION: ${{ matrix.g.archivo }}
         run: |
-          grep -qE '"engine": *"tres"' scripts/queue/${{ matrix.channel }}/*.json || exit 0
+          grep -qE '"engine": *"tres"' "$GUION" || exit 0
           npm install --no-save --no-package-lock --silent three@0.188.0 playwright@1.63.0
           npx playwright install --with-deps chromium
 
       - name: Validar guiones
         if: steps.q.outputs.go == '1'
         # un guion inválido (p. ej. sin loop) se saltea solo en build.py: acá sólo se avisa, no frena al resto
-        run: |
-          python -m yt.validate scripts/queue/${{ matrix.channel }}/*.json || echo "::warning::hay guiones inválidos en ${{ matrix.channel }} (se saltean)"
+        env:
+          GUION: ${{ matrix.g.archivo }}
+        run: python -m yt.validate "$GUION" || echo "::warning::guion inválido (se saltea)"
 
       - name: Renderizar y subir
         env:
-          PRESUPUESTO_MIN: "300"   # no arranca un video que no llegaría a terminar
+          GUION: ${{ matrix.g.archivo }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
@@ -94,22 +113,22 @@ jobs:
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY || 'SELF_ONLY' }}
           TIKTOK_AUTO: ${{ vars.TIKTOK_AUTO || '0' }}   # 1 = publicar solo en TikTok (cuando la app esté aprobada)
         if: steps.q.outputs.go == '1'
-        run: python -m yt.build --channel ${{ matrix.channel }}
+        run: python -m yt.build "$GUION"
 
       - name: Guardar videos para descargar (7 días)
-        if: always()
+        if: always() && steps.q.outputs.go == '1'
         uses: actions/upload-artifact@v4
         with:
-          name: videos-${{ github.run_number }}-${{ matrix.channel }}-${{ matrix.parte }}
+          name: videos-${{ github.run_number }}-${{ matrix.g.nombre }}
           path: out/
           retention-days: 7
           if-no-files-found: ignore
 
       - name: Guardar Shorts para TikTok (10 días)
-        if: always()
+        if: always() && steps.q.outputs.go == '1'
         uses: actions/upload-artifact@v4
         with:
-          name: tiktok-${{ github.run_number }}-${{ matrix.channel }}-${{ matrix.parte }}
+          name: tiktok-${{ github.run_number }}-${{ matrix.g.nombre }}
           path: out/**/tiktok/
           retention-days: 10
           if-no-files-found: ignore

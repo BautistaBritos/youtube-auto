@@ -348,7 +348,7 @@ def main():
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("files", nargs="*")
     a = ap.parse_args()
-    files = [Path(f) for f in a.files] or sorted((QUEUE_DIR / a.channel if a.channel else QUEUE_DIR).rglob("*.json"))
+    files = [Path(f).resolve() for f in a.files] or sorted((QUEUE_DIR / a.channel if a.channel else QUEUE_DIR).rglob("*.json"))
     if not files:
         log("Cola vacía, nada que hacer.")
         return 0
