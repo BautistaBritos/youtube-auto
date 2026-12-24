@@ -5,7 +5,28 @@
   "Tutankhamun mask": [],
   "Lord Carnarvon": [],
   "Howard Carter 1924": [],
-  "Tutankhamun tomb Harry Burton": [],
+  "Tutankhamun tomb Harry Burton": [
+   {
+    "archivo": "tutankhamun-tomb-harry-burton-1.jpg",
+    "titulo": "File:Burton Tutankhamun tomb photographs 1 016.jpg",
+    "licencia": "Public domain",
+    "ancho": 1018,
+    "alto": 778,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 1"
+   },
+   {
+    "archivo": "tutankhamun-tomb-harry-burton-2.jpg",
+    "titulo": "File:Burton Tutankhamun tomb photographs 1 029.jpg",
+    "licencia": "Public domain",
+    "ancho": 842,
+    "alto": 1150,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 1"
+   }
+  ],
   "KV62 tomb entrance": [],
   "Valley of the Kings 1922": [],
   "Tutankhamun antechamber 1922": [],
@@ -14,6 +35,41 @@
   "Valley of the Kings": [],
   "Howard Carter portrait": [],
   "Tutankhamun tomb burial chamber": [],
-  "razor shaving vintage": []
+  "razor shaving vintage": [],
+  "Howard Carter Tutankhamun": [
+   {
+    "archivo": "howard-carter-tutankhamun-1.jpg",
+    "titulo": "File:Hussein Abdel Rassoul a water carrier on Howard Carter Tutankhamun tomb excavation.jpg",
+    "licencia": "CC0",
+    "ancho": 4095,
+    "alto": 2775,
+    "autor": "Miroslaw Magola",
+    "fecha": "2025-07-15",
+    "desc": "Hussein Abdel Rassoul a water carrier on Howard Carter's Tutankhamun's tomb excavation"
+   },
+   {
+    "archivo": "howard-carter-tutankhamun-2.jpg",
+    "titulo": "File:Hussein Abdel Rassoul a water carrier on Howard Carter Tutankhamun tomb excavation (cropped).jpg",
+    "licencia": "CC0",
+    "ancho": 1452,
+    "alto": 2587,
+    "autor": "Miroslaw Magola",
+    "fecha": "2025-07-15",
+    "desc": "Hussein Abdel Rassoul a water carrier on Howard Carter's Tutankhamun's tomb excavation"
+   },
+   {
+    "archivo": "howard-carter-tutankhamun-3.jpg",
+    "titulo": "File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg",
+    "licencia": "Public domain",
+    "ancho": 2443,
+    "alto": 2390,
+    "autor": "Harry Burton",
+    "fecha": "2022-07-07 18:44:45",
+    "desc": "Archeologist Howard Carter and his assistant Arthur Callender examine items in Tutankhamun's tomb, circa 1924."
+   }
+  ],
+  "Tutankhamun antechamber": [],
+  "KV62": [],
+  "straight razor vintage": []
  }
 }

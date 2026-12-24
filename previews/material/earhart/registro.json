@@ -43,8 +43,70 @@
     "desc": "Photo of Amelia Earhart and Dr. Edward C. Elliott, president of Purdue University as Earhart with the Lockheed Electra she later disappeared in.  Purdue University paid for the plane as Earhart was then a consultant on aeronautics there."
    }
   ],
-  "Amelia Earhart Lockheed Electra": [],
-  "Amelia Earhart portrait": [],
+  "Amelia Earhart Lockheed Electra": [
+   {
+    "archivo": "amelia-earhart-lockheed-electra-1.jpg",
+    "titulo": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg",
+    "licencia": "Public domain",
+    "ancho": 1395,
+    "alto": 1038,
+    "autor": "Underwood &amp; Underwood (active 1880 – c. 1950)[1]",
+    "fecha": "1937-03",
+    "desc": "Amelia Earhart standing under nose of her Lockheed Model 10-E Electra. Gelatin silver print, 1937. National Portrait Gallery, Smithsonian Institution; gift of George R. Rinhart, in memory of Joan Rinhart"
+   },
+   {
+    "archivo": "amelia-earhart-lockheed-electra-2.jpg",
+    "titulo": "File:Amelia Earhart with the new Electra 1936.jpg",
+    "licencia": "Public domain",
+    "ancho": 505,
+    "alto": 695,
+    "autor": "Wide World Photos",
+    "fecha": "1936-08-20",
+    "desc": "Photo of Amelia Earhart and Dr. Edward C. Elliott, president of Purdue University as Earhart with the Lockheed Electra she later disappeared in.  Purdue University paid for the plane as Earhart was then a consultant on aeronautics there."
+   },
+   {
+    "archivo": "amelia-earhart-lockheed-electra-3.jpg",
+    "titulo": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small (cropped).jpg",
+    "licencia": "Public domain",
+    "ancho": 689,
+    "alto": 926,
+    "autor": "Underwood &amp; Underwood (active 1880 – c. 1950)[1]",
+    "fecha": "1937-03",
+    "desc": "Amelia Earhart standing under nose of her Lockheed Model 10-E Electra. Gelatin silver print, 1937. National Portrait Gallery, Smithsonian Institution; gift of George R. Rinhart, in memory of Joan Rinhart"
+   }
+  ],
+  "Amelia Earhart portrait": [
+   {
+    "archivo": "amelia-earhart-portrait-1.jpg",
+    "titulo": "File:Amelia Earhart standing under nose of her Lockheed Model 10-E Electra, small.jpg",
+    "licencia": "Public domain",
+    "ancho": 1395,
+    "alto": 1038,
+    "autor": "Underwood &amp; Underwood (active 1880 – c. 1950)[1]",
+    "fecha": "1937-03",
+    "desc": "Amelia Earhart standing under nose of her Lockheed Model 10-E Electra. Gelatin silver print, 1937. National Portrait Gallery, Smithsonian Institution; gift of George R. Rinhart, in memory of Joan Rinhart"
+   },
+   {
+    "archivo": "amelia-earhart-portrait-2.jpg",
+    "titulo": "File:Amelia Earhart, 1928.jpg",
+    "licencia": "Public domain",
+    "ancho": 2612,
+    "alto": 3921,
+    "autor": "Wide World Photos",
+    "fecha": "The earliest date is June 6, 1928-Earhar",
+    "desc": "Photo of Amelia Earhart just prior to her transatlantic crossing of June 17, 1928. Earhart did not do any flying during the journey; she kept the flight log for the trip."
+   },
+   {
+    "archivo": "amelia-earhart-portrait-3.jpg",
+    "titulo": "File:Amelia Earhart 1935.jpg",
+    "licencia": "Public domain",
+    "ancho": 560,
+    "alto": 701,
+    "autor": "NBC Photo-NBC Radio",
+    "fecha": "1935-03-05",
+    "desc": "Photo of Amelia Earhart in 1935.  Earhart played herself in a radio dramatization of her Honolulu to Oakland flight.  The program aired in three segments on NBC Radio."
+   }
+  ],
   "Fred Noonan Amelia Earhart": [],
   "Howland Island": [
    {
@@ -88,14 +150,201 @@
     "desc": "General view of camp at Howland Island during the American Equatorial Islands Colonization Project."
    }
   ],
-  "USCGC Itasca": [],
-  "Nikumaroro": [],
+  "USCGC Itasca": [
+   {
+    "archivo": "uscgc-itasca-1.jpg",
+    "titulo": "File:USCGC Itasca.jpg",
+    "licencia": "Public domain",
+    "ancho": 582,
+    "alto": 540,
+    "autor": "",
+    "fecha": "",
+    "desc": "USCGC Itasca"
+   },
+   {
+    "archivo": "uscgc-itasca-2.jpg",
+    "titulo": "File:The Royal Navy during the Second World War A16768.jpg",
+    "licencia": "Public domain",
+    "ancho": 800,
+    "alto": 599,
+    "autor": "Claude Henry Parnall",
+    "fecha": "between 1939 and 1945date QS:P571,+1950-",
+    "desc": "The Royal Navy during the Second World War\nHMS Gorleston in Algiers harbour."
+   },
+   {
+    "archivo": "uscgc-itasca-3.jpg",
+    "titulo": "File:USRC Itasca 190726-G-G0000-1002.jpg",
+    "licencia": "Public domain",
+    "ancho": 1033,
+    "alto": 743,
+    "autor": "U.S. Coast Guard",
+    "fecha": "1907",
+    "desc": "USRC Itasca, formerly USS Bancroft"
+   }
+  ],
+  "Nikumaroro": [
+   {
+    "archivo": "nikumaroro-1.jpg",
+    "titulo": "File:Nikumaroro Atoll.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 1240,
+    "alto": 904,
+    "autor": "P Minton, from Ikonos image (04-2001)",
+    "fecha": "2007-07-13",
+    "desc": "Map of Nikumaroro"
+   },
+   {
+    "archivo": "nikumaroro-2.jpg",
+    "titulo": "File:Nikumaroro Island.jpg",
+    "licencia": "Public domain",
+    "ancho": 1024,
+    "alto": 768,
+    "autor": "NASA",
+    "fecha": "1984-02",
+    "desc": "NASA astronaut image of Nikumaroro (Phoenix Islands, Kiribati) in the Pacific Ocean"
+   },
+   {
+    "archivo": "nikumaroro-3.jpg",
+    "titulo": "File:Nikumaroro Atoll 2014.jpg",
+    "licencia": "Public domain",
+    "ancho": 720,
+    "alto": 480,
+    "autor": "NASA Earth Observatory image by Joshua Stevens, using Landsat data from the U.S. Geologica",
+    "fecha": "acquired July 28, 2014",
+    "desc": "It is one of the most famous patches of coral outside of the Great Barrier Reef. Stretching a mere 7.5 kilometers (4.7 miles) by 2.5 kilometers (1.6 miles) and surrounded by deep ocean, it is barely a speck on world maps. Though uninhabited today, Nikumaroro a"
+   }
+  ],
   "Gardner Island Nikumaroro": [],
   "Amelia Earhart cockpit": [],
   "Amelia Earhart 1928": [],
-  "vintage aircraft radio": [],
-  "Pacific Ocean clouds aerial": [],
+  "vintage aircraft radio": [
+   {
+    "archivo": "vintage-aircraft-radio-1.jpg",
+    "titulo": "File:Vintage Zenith 6-Band AC-Battery Transistor Radio, \"The Continental\", Made in Japan (8378241982).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 3292,
+    "alto": 2100,
+    "autor": "Joe Haupt from USA",
+    "fecha": "2020-05-30",
+    "desc": "Measures 12\" W x 8-1/4\" H."
+   },
+   {
+    "archivo": "vintage-aircraft-radio-2.jpg",
+    "titulo": "File:Vintage Grundig Multi-Band Radio, Model TR-807. 11 Bands, Made In Japan (13254229455).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 4400,
+    "alto": 2864,
+    "autor": "Joe Haupt from USA",
+    "fecha": "2014-03-18 06:16",
+    "desc": "Vintage Grundig Multi-Band Radio, Model TR-807. 11 Bands, Made In Japan"
+   },
+   {
+    "archivo": "vintage-aircraft-radio-3.jpg",
+    "titulo": "File:Vintage Grundig Multi-Band Radio, Model TR-807. 11 Bands, Made In Japan (13254538374).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 2874,
+    "alto": 2561,
+    "autor": "Joe Haupt from USA",
+    "fecha": "2014-03-18 06:15",
+    "desc": "This radio is a Koyo KTR-1770 marketed under the Grundig brand name.  The only difference from the Koyo radio is the Grundig nameplate.\n\nReferences\n 光洋電子工業５０年史 (Koyo Electronics Industries' Fifty Years History) (in Japanese), Koyo Electronics Industries, 2009 "
+   }
+  ],
+  "Pacific Ocean clouds aerial": [
+   {
+    "archivo": "pacific-ocean-clouds-aerial-1.jpg",
+    "titulo": "File:2021-10-05 18 35 06 Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Famartin",
+    "fecha": "2021-10-05 18:35:06",
+    "desc": "Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California"
+   },
+   {
+    "archivo": "pacific-ocean-clouds-aerial-2.jpg",
+    "titulo": "File:2021-10-05 18 29 38 Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Famartin",
+    "fecha": "2021-10-05 18:29:38",
+    "desc": "Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California"
+   },
+   {
+    "archivo": "pacific-ocean-clouds-aerial-3.jpg",
+    "titulo": "File:2021-10-05 19 18 31 Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Famartin",
+    "fecha": "2021-10-05 19:18:31",
+    "desc": "Stratocumulus clouds over the Pacific Ocean viewed from an airplane headed to Hawaii from California"
+   }
+  ],
   "Amelia Earhart map route": [],
-  "USS Lexington 1937": []
+  "USS Lexington 1937": [
+   {
+    "archivo": "uss-lexington-1937-1.jpg",
+    "titulo": "File:SBD on USS Lexington (CV-2) 1941.jpg",
+    "licencia": "Public domain",
+    "ancho": 2112,
+    "alto": 1662,
+    "autor": "U.S. Navy",
+    "fecha": "1941",
+    "desc": "U.S. Navy plane handlers maneuver a Douglas SBD-2 Dauntless of bombing squadron VB-2 into position on the flight deck of the aircraft carrier USS Lexington (CV-2). Note the overall gray light gray paint scheme with white numbering and lettering that was carrie"
+   },
+   {
+    "archivo": "uss-lexington-1937-2.jpg",
+    "titulo": "File:Harper's weekly (1865) (14762140154).jpg",
+    "licencia": "No restrictions",
+    "ancho": 3088,
+    "alto": 2040,
+    "autor": "Internet Archive Book Images",
+    "fecha": "1865-02-18",
+    "desc": "Identifier: harpersweeklyv9bonn (find matches)\nTitle: Harper's weekly\nYear: 1857 (1850s)\nAuthors:  Bonner, John, 1828-1899 Curtis, George William, 1824-1892 Alden, Henry Mills, 1836-1919 Conant, Samuel Stillman, 1831-1885? Schuyler, Montgomery, 1843-1914 Foord"
+   },
+   {
+    "archivo": "uss-lexington-1937-3.jpg",
+    "titulo": "File:Boone Guyton Dive-Bomber1937.jpg",
+    "licencia": "Public domain",
+    "ancho": 3000,
+    "alto": 2400,
+    "autor": "",
+    "fecha": "",
+    "desc": ""
+   }
+  ],
+  "Fred Noonan": [
+   {
+    "archivo": "fred-noonan-1.jpg",
+    "titulo": "File:Amelia Earhart and Fred Noonan.jpg",
+    "licencia": "No restrictions",
+    "ancho": 550,
+    "alto": 759,
+    "autor": "SDASM Archives",
+    "fecha": "2005-01-10 02:43:52",
+    "desc": "Catalog #: BIOE00099\nLast Name: Earhart \nFirst Name: Amelia \nNotes: Alone, w/ Planes and Portraits   \n\nRepository: San Diego Air and Space Museum Archive"
+   },
+   {
+    "archivo": "fred-noonan-2.jpg",
+    "titulo": "File:Amelia Earhart and Fred Noonan in the Marshall Islands after their capture.jpg",
+    "licencia": "Public domain",
+    "ancho": 1200,
+    "alto": 800,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "circa 1937date QS:P,+1937-00-00T00:00:00",
+    "desc": "Photograph that purports to show Amelia Earhart and Fred Noonan in the Marshall Islands after their capture by the Japanese, National Archives and Records Administration"
+   },
+   {
+    "archivo": "fred-noonan-3.jpg",
+    "titulo": "File:Earharth, Amelia 1939.jpg",
+    "licencia": "Public domain",
+    "ancho": 962,
+    "alto": 578,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1939",
+    "desc": "A old photograph intentionally altered found in a long-forgotten file of the National Archives https://catalog.archives.gov/id/68141661 National Archives Identifier: \t68141661"
+   }
+  ]
  }
 }
