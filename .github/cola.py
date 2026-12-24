@@ -4,16 +4,38 @@ Orden: primero lo que se publica antes. Tope por canal: la cuota diaria de YouTu
 """
 import json
 import os
+import subprocess
 from collections import Counter
 from pathlib import Path
 
 POR_CANAL = 5
 
 
+def en_marcha():
+    """Trabajos sin terminar de otras ejecuciones de este flujo (para no pedir dos veces los capítulos de un video largo)."""
+    repo, yo = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_RUN_ID")
+    if not repo or not yo:
+        return set()
+
+    def api(ruta, q):
+        return subprocess.run(["gh", "api", "--paginate", f"repos/{repo}/{ruta}", "-q", q], capture_output=True, text=True, check=True, timeout=90).stdout.split("\n")
+
+    try:
+        ids = [i for e in ("in_progress", "queued") for i in api(f"actions/workflows/render.yml/runs?status={e}&per_page=30", ".workflow_runs[].id") if i and i != yo]
+        return {t.split(" · ")[0] for i in ids for t in api(f"actions/runs/{i}/jobs?per_page=100", '.jobs[]|select(.status!="completed")|.name') if " · capítulo " in t}
+    except Exception as e:  # sin esa información se renderiza igual: peor es no subir
+        print("no pude ver las otras ejecuciones:", e)
+        return set()
+
+
 def main():
+    otros = en_marcha()
     fs = sorted(Path("scripts/queue").rglob("*.json"), key=lambda f: (json.loads(f.read_text(encoding="utf-8")).get("publish_at") or f.name[:10], f.name))
     n, lista, caps = Counter(), [], []
     for f in fs:
+        if f.stem in otros:
+            print("ya lo está haciendo otra ejecución:", f.stem)
+            continue
         n[f.parent.name] += 1
         if n[f.parent.name] <= POR_CANAL:
             g = {"canal": f.parent.name, "archivo": str(f), "nombre": f.stem}
