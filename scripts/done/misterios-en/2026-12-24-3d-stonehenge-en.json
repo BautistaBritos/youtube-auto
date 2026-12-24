@@ -66,5 +66,14 @@
       "plan": "stonehenge"
     }
   ],
-  "publish_at": "2026-12-24T21:00:00Z"
+  "publish_at": "2026-12-24T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "TG0mNkwlPms"
+    ],
+    "rendered_at": "2026-12-24T01:55:28Z",
+    "publish_at": {
+      "TG0mNkwlPms": "2026-12-24T21:00:00Z"
+    }
+  }
 }
