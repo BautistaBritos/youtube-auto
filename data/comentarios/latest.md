@@ -2,6 +2,9 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-24 · 👍0 · «Genius» — en [Did Ronaldinho really mean THAT goal against England? #short](https://youtu.be/ct7-ypRl8vg)
+- **futbol-en** 2026-12-24 · 👍0 · «A) genius or B) luck? Vote and tell me why.
+👇 And comment what you want to see next: we make the most requested ones.» — en [Did Ronaldinho really mean THAT goal against England? #short](https://youtu.be/ct7-ypRl8vg)
 - **futbol-es** 2026-12-24 · 👍0 · «Tal vez Messi cristiano sean los goats ahora mismo pero hay alguien que nunca van a superar y ese se llama Maradona» — en [Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3](https://youtu.be/lAjZRh-kxaA)
 - **futbol-es** 2026-12-24 · 👍0 · «¿A) golazo a propósito o B) casualidad? Votá y decime por qué.
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Ronaldinho quiso hacerle ESE gol a Inglaterra? #shorts](https://youtu.be/hyviJc-StBo)
