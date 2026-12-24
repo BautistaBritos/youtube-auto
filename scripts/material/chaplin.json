@@ -1,10 +1,46 @@
-{"id":"chaplin","por_busqueda":4,"medida":[768,1344],
- "commons":["Charlie Chaplin portrait 1920","Chaplin The Tramp 1915","Chaplin The Kid 1921","Chaplin grave Corsier-sur-Vevey","Charlie Chaplin Oona","Corsier-sur-Vevey","Chaplin statue Vevey","Charlie Chaplin 1965"],
- "modelos":["@cf/black-forest-labs/flux-2-klein-4b"],
- "estilo":"Photorealistic film still, shot on 35mm film, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
- "ia":[
-  {"n":"r-fosa","p":"An open empty grave in a small Swiss village cemetery at foggy dawn in 1978, a mound of fresh dark earth and two shovels beside it, old stone crosses, bare trees, cold blue mist, nobody around."},
-  {"n":"r-cabina","p":"A lone lit telephone booth on an empty wet street of a small Swiss lakeside town at night in 1978, a parked dark police car waiting in the shadows, light rain, reflections."},
-  {"n":"r-maizal","p":"Two men seen from behind as dark silhouettes digging with shovels in a corn field at night, a lantern on the ground, thick fog, tension."},
-  {"n":"r-losa","p":"A heavy wet concrete slab being smoothed over a grave in a quiet cemetery at dusk, a trowel resting on it, fallen leaves, soft light."}
- ]}
+{
+ "id": "chaplin",
+ "por_busqueda": 4,
+ "medida": [
+  768,
+  1344
+ ],
+ "commons": [
+  "Charlie Chaplin portrait 1920",
+  "Chaplin The Tramp 1915",
+  "Chaplin The Kid 1921",
+  "Chaplin grave Corsier-sur-Vevey",
+  "Charlie Chaplin Oona",
+  "Corsier-sur-Vevey",
+  "Chaplin statue Vevey",
+  "Charlie Chaplin 1965",
+  "open grave cemetery",
+  "cemetery fog",
+  "telephone booth Switzerland",
+  "phone booth night",
+  "corn field fog",
+  "maize field Switzerland"
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic film still, shot on 35mm film, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-fosa",
+   "p": "An open empty grave in a small Swiss village cemetery at foggy dawn in 1978, a mound of fresh dark earth and two shovels beside it, old stone crosses, bare trees, cold blue mist, nobody around."
+  },
+  {
+   "n": "r-cabina",
+   "p": "A lone lit telephone booth on an empty wet street of a small Swiss lakeside town at night in 1978, a parked dark police car waiting in the shadows, light rain, reflections."
+  },
+  {
+   "n": "r-maizal",
+   "p": "Two men seen from behind as dark silhouettes digging with shovels in a corn field at night, a lantern on the ground, thick fog, tension."
+  },
+  {
+   "n": "r-losa",
+   "p": "A heavy wet concrete slab being smoothed over a grave in a quiet cemetery at dusk, a trowel resting on it, fallen leaves, soft light."
+  }
+ ]
+}
