@@ -1,0 +1,25 @@
+{
+ "id": "hindenburg-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "hindenburg",
+ "title": "El Hindenburg ardió en segundos, y la mayoría se salvó",
+ "lineas": [
+  "El Hindenburg ardió en segundos, y la mayoría se salvó.",
+  "Seis de mayo de mil novecientos treinta y siete. El dirigible más grande del mundo llega a Nueva Jersey con noventa y siete personas a bordo.",
+  "Está lleno de hidrógeno, un gas que arde con una sola chispa. Y de repente, fuego.",
+  "En poco más de treinta segundos, una nave de doscientos cuarenta y cinco metros queda hecha un esqueleto.",
+  "Viendo estas fotos parece imposible, pero sesenta y dos personas salieron vivas. Suscribite, que falta el caso más increíble.",
+  "Werner Franz tenía catorce años y trabajaba a bordo. Estaba rodeado de fuego, cuando un tanque de agua se rompió y lo empapó.",
+  "Abrió una compuerta, saltó, y salió corriendo casi sin un rasguño.",
+  "¿Vos hubieras saltado? Comentalo.",
+  "Mirá la foto otra vez, y acordate:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

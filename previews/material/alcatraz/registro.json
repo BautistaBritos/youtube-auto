@@ -1,0 +1,341 @@
+{
+ "ia": {},
+ "commons": {
+  "Alcatraz Island": [
+   {
+    "archivo": "alcatraz-island-1.jpg",
+    "titulo": "File:Alcatraz recreation yard, NW view.jpg",
+    "licencia": "Public domain",
+    "ancho": 5104,
+    "alto": 3251,
+    "autor": "Photograph:  Radomianin",
+    "fecha": "Taken on 27 August 2019, 15:29:41",
+    "desc": "Recreation yard and dining hall building of the former Alcatraz prison in San Francisco, California"
+   },
+   {
+    "archivo": "alcatraz-island-2.jpg",
+    "titulo": "File:Alcatraz Cellhouse.jpg",
+    "licencia": "CC BY 2.5",
+    "ancho": 1289,
+    "alto": 396,
+    "autor": "Photographed by and copyright of (c) David Corby (User:Miskatonic, uploader) 2006. Cropped",
+    "fecha": "2006, cropped on 4 September 2012",
+    "desc": "This is an image of a place or building that is listed on the National Register of Historic Places in the United States of America. Its reference number is 76000209 (Wikidata).\n\nAlcatraz"
+   },
+   {
+    "archivo": "alcatraz-island-3.jpg",
+    "titulo": "File:Alcatraz Island as seen from the East.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4708,
+    "alto": 2942,
+    "autor": "Frank Schulenburg",
+    "fecha": "2017-07-02 10:37:21",
+    "desc": "Alcatraz Island as seen from the East. The small island in the San Francisco Bay was developed with facilities for a lighthouse, a military fortification, and a prison. It received designation as a National Historic Landmark in 1986."
+   }
+  ],
+  "Alcatraz cell dummy head escape": [
+   {
+    "archivo": "alcatraz-cell-dummy-head-escape-1.jpg",
+    "titulo": "File:Dummy head made by Frank Morris to facilitate his escape from Alcatraz in 1962.jpg",
+    "licencia": "Public domain",
+    "ancho": 1415,
+    "alto": 1500,
+    "autor": "FBI",
+    "fecha": "1962",
+    "desc": "Side view of dummy head found in Frank Morris’ cell."
+   }
+  ],
+  "Alcatraz 1962 escape": [
+   {
+    "archivo": "alcatraz-1962-escape-1.jpg",
+    "titulo": "File:Escape Alcatraz Cell.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2448,
+    "alto": 3264,
+    "autor": "Samantha Marx",
+    "fecha": "2009-06-07 17:03:08",
+    "desc": "This is an image of a place or building that is listed on the National Register of Historic Places in the United States of America. Its reference number is 76000209 (Wikidata).\n\n June 1962 Alcatraz escape"
+   },
+   {
+    "archivo": "alcatraz-1962-escape-2.jpg",
+    "titulo": "File:Alcatraz escape utility corridor.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2274,
+    "alto": 3888,
+    "autor": "Tom.k",
+    "fecha": "2010-09-18",
+    "desc": "The utility corridor used in the 1962 escape, showing the two holes from cells. Picture taken through glass."
+   },
+   {
+    "archivo": "alcatraz-1962-escape-3.jpg",
+    "titulo": "File:Alcatraz escape cell.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4000,
+    "alto": 6016,
+    "autor": "Supercarwaar",
+    "fecha": "Taken on 19 July 2015",
+    "desc": "The cell from which inmates escaped at Alcatraz, San Francisco."
+   }
+  ],
+  "Frank Morris Alcatraz": [
+   {
+    "archivo": "frank-morris-alcatraz-1.jpg",
+    "titulo": "File:Dummy head made by Frank Morris to facilitate his escape from Alcatraz in 1962.jpg",
+    "licencia": "Public domain",
+    "ancho": 1415,
+    "alto": 1500,
+    "autor": "FBI",
+    "fecha": "1962",
+    "desc": "Side view of dummy head found in Frank Morris’ cell."
+   },
+   {
+    "archivo": "frank-morris-alcatraz-2.jpg",
+    "titulo": "File:Alcatraz Utility Hallway.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 1200,
+    "alto": 1600,
+    "autor": "Kyle Adams",
+    "fecha": "2005-06-30",
+    "desc": "Frank Morris and the Anglin brothers dug through the walls in their cells into this hallway.  They then perpetrated the only successful escape from Alcatraz.  It is unknown to this day whether or not they survived the swim to the mainland, as no sign of them w"
+   },
+   {
+    "archivo": "frank-morris-alcatraz-3.jpg",
+    "titulo": "File:Greetings from Frank Morris - panoramio.jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 4224,
+    "alto": 2376,
+    "autor": "David Balmer",
+    "fecha": "Taken on 4 November 2011",
+    "desc": "Greetings from Frank Morris"
+   }
+  ],
+  "Clarence Anglin": [
+   {
+    "archivo": "clarence-anglin-1.jpg",
+    "titulo": "File:Clarence Anglin.jpg",
+    "licencia": "Public domain",
+    "ancho": 584,
+    "alto": 600,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "circa 1962date QS:P,+1962-00-00T00:00:00",
+    "desc": "Photo of Clarence Anglin, Alcatraz escapee."
+   },
+   {
+    "archivo": "clarence-anglin-2.jpg",
+    "titulo": "File:Alcatraz & Angel Island (2875307468).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 3264,
+    "alto": 1544,
+    "autor": "Daniel Ramirez from Honolulu, USA",
+    "fecha": "2008-08-26 14:57",
+    "desc": "Alcatraz in the front, Angel Island in the back."
+   },
+   {
+    "archivo": "clarence-anglin-3.jpg",
+    "titulo": "File:John Anglin.jpg",
+    "licencia": "Public domain",
+    "ancho": 876,
+    "alto": 1023,
+    "autor": "US Federal Government",
+    "fecha": "1960",
+    "desc": "John Anglin, famous US criminal for escaping Alcatraz"
+   }
+  ],
+  "John Anglin": [
+   {
+    "archivo": "john-anglin-1.jpg",
+    "titulo": "File:John Anglin - head shot - 01.jpg",
+    "licencia": "Public domain",
+    "ancho": 1184,
+    "alto": 1600,
+    "autor": "US Federal Government",
+    "fecha": "2012-07-27",
+    "desc": "John Anglin, (May 2, 1930 – missing since June 11, 1962) Alcatraz escapee.\nThis is a derivative image, a cropped version of http://commons.wikimedia.org/wiki/File:WantedJohnAnglin.jpg"
+   },
+   {
+    "archivo": "john-anglin-2.jpg",
+    "titulo": "File:Old John Anglin.png",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 480,
+    "alto": 575,
+    "autor": "Joely19",
+    "fecha": "2016-01-29",
+    "desc": "If Alive, John Anglin may look something like this."
+   },
+   {
+    "archivo": "john-anglin-3.jpg",
+    "titulo": "File:John Anglin.jpg",
+    "licencia": "Public domain",
+    "ancho": 876,
+    "alto": 1023,
+    "autor": "US Federal Government",
+    "fecha": "1960",
+    "desc": "John Anglin, famous US criminal for escaping Alcatraz"
+   }
+  ],
+  "Alcatraz cell vent hole": [],
+  "Alcatraz cellhouse": [
+   {
+    "archivo": "alcatraz-cellhouse-1.jpg",
+    "titulo": "File:Alcatraz Cellhouse.jpg",
+    "licencia": "CC BY 2.5",
+    "ancho": 1289,
+    "alto": 396,
+    "autor": "Photographed by and copyright of (c) David Corby (User:Miskatonic, uploader) 2006. Cropped",
+    "fecha": "2006, cropped on 4 September 2012",
+    "desc": "This is an image of a place or building that is listed on the National Register of Historic Places in the United States of America. Its reference number is 76000209 (Wikidata).\n\nAlcatraz"
+   },
+   {
+    "archivo": "alcatraz-cellhouse-2.jpg",
+    "titulo": "File:Plan of Alcatraz.jpg",
+    "licencia": "Public domain",
+    "ancho": 605,
+    "alto": 446,
+    "autor": "U.S. National Park Service, restoration/cleanup by National Park Maps (https://npmaps.com)",
+    "fecha": "1949",
+    "desc": "Alcatraz cellhouse map, focusing on cellblocks A-D and labeling other features such as the mess hall, kitchen, library, visiting room, and other prison features."
+   },
+   {
+    "archivo": "alcatraz-cellhouse-3.jpg",
+    "titulo": "File:Alcatraz - Main Cellhouse (4409210917).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 3264,
+    "alto": 2448,
+    "autor": "Daniel Ramirez from Honolulu, USA",
+    "fecha": "2010-02-03 14:35",
+    "desc": "The Main Cellhouse as seen from the Recreation Yard."
+   }
+  ],
+  "Alcatraz Island 1930s": [
+   {
+    "archivo": "alcatraz-island-1930s-1.jpg",
+    "titulo": "File:USS Oklahoma (BB-37) passing Alcatraz in the 1930s.jpg",
+    "licencia": "Public domain",
+    "ancho": 5742,
+    "alto": 3401,
+    "autor": "USN",
+    "fecha": "1930sdate QS:P,+1930-00-00T00:00:00Z/8",
+    "desc": "The U.S. Navy battleship USS Oklahoma (BB-37) passing Alcatraz prison, San Francisco Bay, California (USA), during the 1930s."
+   },
+   {
+    "archivo": "alcatraz-island-1930s-2.jpg",
+    "titulo": "File:Warden's notebook page, with \"mug shot,\" of Angelo Paris, 20-AZ. - NARA - 296706.jpg",
+    "licencia": "Public domain",
+    "ancho": 2870,
+    "alto": 3150,
+    "autor": "Unknown authorUnknown author or not provided",
+    "fecha": "between 1934 and 1937date QS:P571,+1934-",
+    "desc": ""
+   },
+   {
+    "archivo": "alcatraz-island-1930s-3.jpg",
+    "titulo": "File:Face detail, Warden's notebook page, with \"mug shot,\" of Alan W. Hood, 9-AZ. - NARA - 296695 (cropped).tif",
+    "licencia": "Public domain",
+    "ancho": 673,
+    "alto": 841,
+    "autor": "Unknown authorUnknown author or not provided",
+    "fecha": "between 1934 and 1936date QS:P571,+1934-",
+    "desc": ""
+   }
+  ],
+  "Alcatraz lighthouse": [],
+  "Alcatraz prison cell": [
+   {
+    "archivo": "alcatraz-prison-cell-1.jpg",
+    "titulo": "File:San Francisco (CA, USA), Alcatraz, Main Prison -- 2022 -- 3142.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4480,
+    "alto": 5973,
+    "autor": "Dietmar Rabich",
+    "fecha": "Taken on 3 July 2022, 11:23",
+    "desc": "Cells in Main Prison, Alcatraz Island, San Francisco, California, USAAlcatraz, the rocky island in San Francisco Bay, transformed from a strategic military base to the most notorious maximum security prison in the United States. Originally designated as a mili"
+   },
+   {
+    "archivo": "alcatraz-prison-cell-2.jpg",
+    "titulo": "File:San Francisco (CA, USA), Alcatraz, Main Prison -- 2022 -- 3143.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 5973,
+    "alto": 4480,
+    "autor": "Dietmar Rabich",
+    "fecha": "Taken on 3 July 2022, 11:23",
+    "desc": "Cells in Main Prison, Alcatraz Island, San Francisco, California, USAAlcatraz, the rocky island in San Francisco Bay, transformed from a strategic military base to the most notorious maximum security prison in the United States. Originally designated as a mili"
+   },
+   {
+    "archivo": "alcatraz-prison-cell-3.jpg",
+    "titulo": "File:San Francisco (CA, USA), Alcatraz, Main Prison -- 2022 -- 3149.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4480,
+    "alto": 6720,
+    "autor": "Dietmar Rabich",
+    "fecha": "Taken on 3 July 2022, 11:34",
+    "desc": "Cells in Main Prison, Alcatraz Island, San Francisco, California, USAAlcatraz, the rocky island in San Francisco Bay, transformed from a strategic military base to the most notorious maximum security prison in the United States. Originally designated as a mili"
+   }
+  ],
+  "Golden Gate Bridge fog": [
+   {
+    "archivo": "golden-gate-bridge-fog-1.jpg",
+    "titulo": "File:Golden Gate bridge 3.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3072,
+    "alto": 4608,
+    "autor": "Sebring12Hrs",
+    "fecha": "Taken on 19 August 2013, 00:15:16",
+    "desc": "The golden gate Bridge with fog, cars and pedestrians as seen from Vista Point, San Fransisco, US."
+   },
+   {
+    "archivo": "golden-gate-bridge-fog-2.jpg",
+    "titulo": "File:Golden Gate Bridge at sunset 1.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2222,
+    "alto": 1481,
+    "autor": "Brocken Inaglory",
+    "fecha": "2009-10-15",
+    "desc": "Golden Gate Bridge (San Francisco, CA, USA) at sunset and coverd by fog."
+   },
+   {
+    "archivo": "golden-gate-bridge-fog-3.jpg",
+    "titulo": "File:SF Golden Gate Bridge splash CA.jpg",
+    "licencia": "CC BY-SA 2.5",
+    "ancho": 1606,
+    "alto": 3024,
+    "autor": "Daniel Schwen",
+    "fecha": "2006-06-11",
+    "desc": "The Golden Gate Bridge as seen from Fort Point on a foggy day."
+   }
+  ],
+  "Alcatraz raft raincoats": [],
+  "Alcatraz utility corridor": [],
+  "San Francisco Bay night Alcatraz": [
+   {
+    "archivo": "san-francisco-bay-night-alcatraz-1.jpg",
+    "titulo": "File:Night shot of Golden Gate Bridge and San Francisco.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2200,
+    "alto": 1467,
+    "autor": "Brocken Inaglory",
+    "fecha": "2009-10-15",
+    "desc": "Night shot of Golden Gate Bridge and San Francisco"
+   },
+   {
+    "archivo": "san-francisco-bay-night-alcatraz-2.jpg",
+    "titulo": "File:The Painted Ladies and San Francisco skyline, night, March 2015 (145593201).jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 2048,
+    "alto": 1152,
+    "autor": "Viephoto Studio",
+    "fecha": "Taken on 30 March 2015, 06:07:41 (UTC)",
+    "desc": "500px provided description: San Fran [#Oakland Bridge ,#San Francisco ,#Ferry Building ,#Transamerica ,#Coit Tower ,#California ,#Lombard Street ,#Palace of Fine Arts ,#Painted Ladies ,#Twin Peaks ,#Fisherman's Wharf ,#Cali ,#Golden Gate Bridge ,#Chinatown ,#L"
+   },
+   {
+    "archivo": "san-francisco-bay-night-alcatraz-3.jpg",
+    "titulo": "File:Alcatraz - la tour de guet (16653947110).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 3744,
+    "alto": 5616,
+    "autor": "Didier BIGAND",
+    "fecha": "Taken on 28 February 2014, 03:30",
+    "desc": "Alcatraz - la tour de guet"
+   }
+  ]
+ }
+}

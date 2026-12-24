@@ -1,0 +1,25 @@
+{
+ "id": "alcatraz-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "alcatraz",
+ "title": "The Alcatraz Escape: Three Prisoners Who Were Never Found",
+ "lineas": [
+  "Three prisoners escaped from Alcatraz, and were never found.",
+  "June, nineteen sixty two. Alcatraz is the most feared prison in America: an island surrounded by freezing water.",
+  "Frank Morris and the Anglin brothers dig through the wall for months. With what? With spoons.",
+  "To fool the guards, they leave fake heads in their beds, with real hair.",
+  "And with more than fifty stolen raincoats, they build a raft. Subscribe, because what comes next is still debated.",
+  "In the morning, the alarm goes off. In the water, they find a paddle and a life vest. The men, never.",
+  "In nineteen seventy nine, the FBI closed the case: it believes they drowned. But the U.S. Marshals are still looking for them.",
+  "What do you think: did they drown, or did they make it? Comment below.",
+  "Because to this day, only one thing is certain:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

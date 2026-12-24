@@ -1,0 +1,25 @@
+{
+ "id": "alcatraz-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "alcatraz",
+ "title": "La fuga de Alcatraz: tres presos que nunca aparecieron",
+ "lineas": [
+  "Tres presos se escaparon de Alcatraz, y nunca aparecieron.",
+  "Junio de mil novecientos sesenta y dos. Alcatraz es la cárcel más temida de Estados Unidos: una isla rodeada de agua helada.",
+  "Frank Morris y los hermanos Anglin cavan la pared durante meses. ¿Con qué? Con cucharas.",
+  "Para engañar a los guardias, dejan en las camas cabezas falsas, con pelo de verdad.",
+  "Y con más de cincuenta impermeables robados arman una balsa. Suscribite, porque lo que sigue todavía se discute.",
+  "A la mañana suena la alarma. En el agua encuentran un remo y un salvavidas. A ellos, jamás.",
+  "En mil novecientos setenta y nueve, el FBI cerró el caso: cree que se ahogaron. Pero los alguaciles federales los siguen buscando.",
+  "¿Vos qué creés: se ahogaron o se salvaron? Comentalo.",
+  "Porque hasta hoy, lo único seguro es esto:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

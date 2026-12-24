@@ -1,0 +1,863 @@
+{
+ "dir": "/previews/material/alcatraz/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "alcatraz-island-3",
+   "c": [
+    [
+     0.45,
+     0.55,
+     1.2
+    ],
+    [
+     0.5,
+     0.58,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.22
+    ]
+   ],
+   "niebla": 0.15
+  },
+  {
+   "l": 0,
+   "f": "clarence-anglin-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.58,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Clarence Anglin",
+    "Real photo · Clarence Anglin"
+   ],
+   "w": [
+    "nunca",
+    "never"
+   ],
+   "cartel": [
+    "NUNCA APARECIERON",
+    "NEVER FOUND"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "alcatraz-cellhouse-3",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.02
+    ],
+    [
+     0.6,
+     0.55,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "cartel": [
+    "JUNIO DE 1962",
+    "JUNE 1962"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "alcatraz-prison-cell-2",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     0.62,
+     0.5,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · pabellón de Alcatraz",
+    "Real photo · Alcatraz cellblock"
+   ],
+   "w": [
+    "cárcel",
+    "prison"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "frank-morris-alcatraz-3",
+   "c": [
+    [
+     0.42,
+     0.45,
+     1.3
+    ],
+    [
+     0.42,
+     0.5,
+     1.05
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "w": [
+    "isla",
+    "island"
+   ],
+   "cartel": [
+    "AGUA HELADA",
+    "FREEZING WATER"
+   ],
+   "fx": [
+    [
+     "viento",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "alcatraz-1962-escape-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el pasillo de la fuga",
+    "Real photo · the escape corridor"
+   ],
+   "cartel": [
+    "FRANK MORRIS",
+    "FRANK MORRIS"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "clarence-anglin-1",
+   "c": [
+    [
+     0.5,
+     0.58,
+     1.35
+    ],
+    [
+     0.5,
+     0.533,
+     1.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Clarence Anglin",
+    "Real photo · Clarence Anglin"
+   ],
+   "w": [
+    "hermanos",
+    "brothers"
+   ],
+   "cartel": [
+    "LOS HERMANOS ANGLIN",
+    "THE ANGLIN BROTHERS"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "john-anglin-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.588,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · John Anglin, 1960",
+    "Real photo · John Anglin, 1960"
+   ],
+   "w": [
+    "durante",
+    "through"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "alcatraz-1962-escape-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.48,
+     1.7
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · celda de la fuga",
+    "Real photo · an escape cell"
+   ],
+   "w": [
+    "cucharas",
+    "spoons"
+   ],
+   "cartel": [
+    "CON CUCHARAS",
+    "WITH SPOONS"
+   ],
+   "fx": [
+    [
+     "crujido",
+     0.25,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "alcatraz-1962-escape-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.29,
+     1.8
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · celda de la fuga",
+    "Real photo · an escape cell"
+   ],
+   "cartel": [
+    "¿DORMIDO?",
+    "ASLEEP?"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "alcatraz-cell-dummy-head-escape-1",
+   "c": [
+    [
+     0.33,
+     0.5,
+     1.0
+    ],
+    [
+     0.32,
+     0.55,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Cabeza original · FBI, 1962",
+    "Original dummy head · FBI, 1962"
+   ],
+   "w": [
+    "cabezas",
+    "fake"
+   ],
+   "cartel": [
+    "CABEZA FALSA",
+    "FAKE HEAD"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "golden-gate-bridge-fog-3",
+   "c": [
+    [
+     0.5,
+     0.484,
+     1.0
+    ],
+    [
+     0.45,
+     0.362,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "cartel": [
+    "50 IMPERMEABLES",
+    "50 RAINCOATS"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "san-francisco-bay-night-alcatraz-1",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.05
+    ],
+    [
+     0.6,
+     0.5,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "w": [
+    "balsa",
+    "raft"
+   ],
+   "cartel": [
+    "UNA BALSA",
+    "A RAFT"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "san-francisco-bay-night-alcatraz-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.6,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · torre de guardia de Alcatraz",
+    "Real photo · Alcatraz guard tower"
+   ],
+   "cartel": [
+    "¡ALARMA!",
+    "ALARM!"
+   ],
+   "fx": [
+    [
+     "campana",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "frank-morris-alcatraz-3",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "w": [
+    "agua",
+    "water"
+   ],
+   "cartel": [
+    "UN REMO Y UN SALVAVIDAS",
+    "A PADDLE AND A LIFE VEST"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "alcatraz-prison-cell-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.397,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · celdas de Alcatraz",
+    "Real photo · Alcatraz cells"
+   ],
+   "w": [
+    "jamás",
+    "men"
+   ],
+   "cartel": [
+    "A ELLOS, JAMÁS",
+    "THE MEN, NEVER"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "alcatraz-cell-dummy-head-escape-1",
+   "c": [
+    [
+     0.32,
+     0.55,
+     1.25
+    ],
+    [
+     0.36,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Cabeza original · FBI, 1962",
+    "Original dummy head · FBI, 1962"
+   ],
+   "cartel": [
+    "1979: CASO CERRADO",
+    "1979: CASE CLOSED"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "golden-gate-bridge-fog-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "w": [
+    "ahogaron",
+    "drowned"
+   ],
+   "cartel": [
+    "¿SE AHOGARON?",
+    "DROWNED?"
+   ],
+   "fx": [
+    [
+     "viento",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "john-anglin-1",
+   "c": [
+    [
+     0.5,
+     0.533,
+     1.1
+    ],
+    [
+     0.5,
+     0.62,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · John Anglin, 1960",
+    "Real photo · John Anglin, 1960"
+   ],
+   "w": [
+    "alguaciles",
+    "marshals"
+   ],
+   "cartel": [
+    "LOS SIGUEN BUSCANDO",
+    "STILL WANTED"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "golden-gate-bridge-fog-2",
+   "c": [
+    [
+     0.45,
+     0.5,
+     1.05
+    ],
+    [
+     0.62,
+     0.5,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "cartel": [
+    "¿SE SALVARON?",
+    "DID THEY MAKE IT?"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "alcatraz-island-3",
+   "c": [
+    [
+     0.55,
+     0.512,
+     1.05
+    ],
+    [
+     0.45,
+     0.55,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.22
+    ]
+   ],
+   "niebla": 0.15
+  }
+ ],
+ "y_ok": 1
+}
