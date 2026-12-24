@@ -4,7 +4,7 @@ import {Motor,proy} from '../motor.mjs';import {Figura,POSES,mezcla,correr} from
 import {cesped,Pasto,Arco,Publico,Polvo,pelota,cielo} from '../estadio.mjs';
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_SALE=pw(2,/^shilton/),T_SALTA=pw(2,EN?/^jumps/:/^salta/),T_MANO=pw(3,EN?/^punches/:/^mano/),T_REC=pw(3,EN?/^england/:/^los/),T_ARB=pw(3,EN?/^referee/:/^árbitro/),T_GOL=pw(3,EN?/^goal/:/^gol/),T_QUE=pw(4,EN?/^what/:/^¿?qué/),T_CAB=pw(5,EN?/^head/:/^cabeza/),T_MD=pw(5,EN?/^hand/:/^mano/),T_VEN=pw(6,EN?/^sold/:/^vendió/),T_MAS=pw(6,EN?/^more/:/^más/),T_A=pw(7,EN?/^genius/:/^¿?viveza/),T_B=pw(7,EN?/^cheat/:/^trampa/);
  const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H,x=m.x;r.setClearColor(0,0);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.42;const sol=new T.DirectionalLight('#fff0d2',3.4);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:70});sol.shadow.bias=-.0005;sol.shadow.normalBias=.025;s.add(sol,sol.target);s.add(new T.HemisphereLight('#bcd9ff','#4c8a3c',.8));const contra=new T.DirectionalLight('#a9d0ff',1.2);s.add(contra,contra.target);

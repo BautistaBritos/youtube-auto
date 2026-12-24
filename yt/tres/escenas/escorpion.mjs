@@ -5,7 +5,7 @@ import {cesped,Pasto,Arco,Publico,Papelitos,Polvo,pelota,cielo} from '../estadio
 const PI=Math.PI;
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
+ const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
  const T_FA=pw(2,EN?/^easy/:/^pelota/),T_HI=pw(3,/^higuita/),T_TI=pw(3,EN?/^dives/:/^tira/),T_SA=pw(4,EN?/^clears/:/^saca/),T_TA=pw(4,EN?/^heels/:/^talones/),T_ES=pw(4,EN?/^scorpion/:/^escorpión/),T_LI=pw(5,EN?/^linesman/:/^juez/),T_BA=pw(5,EN?/^flag/:/^bandera/),T_CH=pw(6,EN?/^bicycle/:/^chilenas/),T_Y=pw(6,EN?/^waited/:/^esperó/),T_LO=pw(7,EN?/^crazy/:/^loco/);
  const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H;r.setClearColor(0,0);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.34;

@@ -7,7 +7,7 @@ const mz=(a,b,u)=>{u=clamp(u);if(u<=0)return a;if(u>=1)return b;const o={};for(c
 const HEROE={piel:'#d8915f',pelo:'cola',colPelo:'#1d1826',colPoder:'#ffd84a',brillo:'#e08a00',ojo:'#3a2a20',ojoPoder:'#e08a10',ceja:'#15101a',gi:'#1f7f86',interior:'#f1e7d0',faja:'#e9b949',pantalon:'#1a4a58',muneq:'#f1e7d0',bota:'#e9e2d0',botaBorde:'#1f7f86',punta:'#1a4a58',semilla:3,ancho:1.04,alto:1};
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[8][1]+.12,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
+ const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
  const T_R=pw(0,EN?/^blond/:/^rubio/),T_SOLO=pw(1,EN?/^one/:/^solo/),T_NEG=pw(2,EN?/^black/:/^negro/),T_VIN=pw(2,EN?/^panel/:/^viñeta/),T_IDEA=pw(3,EN?/^genius/:/^idea/),T_BLA=pw(3,EN?/^leave/:/^¡?dejarlo/),T_MEN=pw(4,EN?/^less/:/^menos/),T_COL=pw(4,EN?/^printed/:/^pasaron/),T_RU=pw(4,EN?/^blond/:/^¡?rubio/),T_MAS=pw(6,EN?/^way/:/^mucho/),T_CUAL=pw(7,EN?/^what/:/^¿?cuál/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,W/H,.05,900);
  // ---- viñetas: se fotografía al héroe y se pasa a tinta ----

@@ -1,0 +1,23 @@
+{
+ "id": "largo-futbol1-4-imposible-en",
+ "escena": "imposible",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+6%"
+  ]
+ ],
+ "lineas": [
+  "Number five. How did this ball even go in?",
+  "Nineteen ninety-seven, a year before the World Cup. Brazil against France. Roberto Carlos places the ball thirty-five meters from goal.",
+  "He takes a huge run-up, and hits it with the outside of his foot.",
+  "The ball flies so wide that a ball boy, standing next to the goal, ducks his head.",
+  "The keeper, Barthez, doesn't even move: he's sure it's going out. Then suddenly, the ball bends, hits the post, and it's in!",
+  "Many called it luck, or blamed the wind. But thirteen years later, French physicists studied that kick.",
+  "They found that if a ball spins hard and travels far, it doesn't fly in a curve: it flies in a spiral. The farther it goes, the tighter it turns.",
+  "So it wasn't magic. It was power, distance and spin. Was it the best free kick in history, yes or no?",
+  "He tried it many more times. It never came out the same way again."
+ ],
+ "num": 5
+}

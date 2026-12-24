@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla,correr,patada} fr
 import {cesped,Pasto,Arco,Publico,Papelitos,pelota,cielo} from '../estadio.mjs';
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a,PI=Math.PI;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_FUL=pw(1,/^fulham/),T_DIEZ=pw(1,EN?/^ten/:/^diez/),T_OCHO=pw(2,EN?/^eight/:/^ocho/),T_VIS=pw(2,EN?/^away/:/^visitante/),T_MAN=pw(3,/^manchester/),T_DOS=pw(4,EN?/^two/:/^dos$/),T_REV=pw(4,EN?/^rematch/:/^revancha/),T_GAN=pw(5,EN?/^beat/:/^ganó/),T_WH=pw(6,/^west/),T_UN=pw(6,/^united/),T_48=pw(6,EN?/^forty/:/^cuarenta/),T_10=pw(7,EN?/^ten/:/^diez/),T_ESC=pw(7,EN?/^write/:/^escribilo/);
  const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,W/H,.05,900);m.r.setClearColor(0,0);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.42;const sol=new T.DirectionalLight('#ffe9c8',3);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-9,right:9,top:9,bottom:-9,near:1,far:70});sol.shadow.bias=-.0005;sol.shadow.normalBias=.025;s.add(sol,sol.target,new T.HemisphereLight('#d5e2f2','#5a7a48',.95));const contra=new T.DirectionalLight('#bcd6ff',1.3);s.add(contra,contra.target);

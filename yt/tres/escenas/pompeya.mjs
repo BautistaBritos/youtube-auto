@@ -3,7 +3,7 @@ import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,key,hash,noise,mat,mesh,te
 import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla,correr} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a,PI=Math.PI;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_EXP=pw(1,EN?/^explodes/:/^explota/),T_NEG=pw(1,EN?/^turns/:/^pone/),T_HUN=pw(3,EN?/^collapse/:/^hunden/),T_A=pw(4,EN?/^hide/:/^escondés/),T_B=pw(4,EN?/^run/:/^corrés/),T_PER=pw(5,EN?/^lost/:/^perdiste/),T_NUB=pw(5,EN?/^burning/:/^nube/),T_SAL=pw(6,EN?/^made/:/^se$/),T_QUE=pw(7,EN?/^which/:/^¿?qué/);
  const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(36,w0>h0?16/9:9/16,.05,900);
  const s=new T.Scene();s.environment=m.env;s.fog=new T.Fog('#cfd9e0',40,330);s.background=new T.Color('#000');

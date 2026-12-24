@@ -32,7 +32,7 @@ def parte(p, k, voz, lang, work, log, fps=24, w=1920):
                                   "lineas": por_linea(p["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
     ajustar_voz(str(mp3), str(js), str(base), pausa=.34, entre=.5)  # más aire que en un Short
     d = json.loads(Path(f"{base}.json").read_text(encoding="utf-8"))
-    Path(f"{base}.json").write_text(json.dumps({**d, "lang": lang, **({"plan": p["plan"]} if p.get("plan") else {})}, ensure_ascii=False), encoding="utf-8")
+    Path(f"{base}.json").write_text(json.dumps({**d, "lang": lang, **{k2: p[k2] for k2 in ("plan", "monta", "num") if p.get(k2)}}, ensure_ascii=False), encoding="utf-8")
     mudo = work / f"p{k}-mudo.mp4"
     subprocess.run(["node", "yt/tres/render.mjs", p.get("escena", "fotos"), f"{base}.json", str(mudo), "--fps", str(fps), "--w", str(w), "--h", str(w * 9 // 16),
                     "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=10800)

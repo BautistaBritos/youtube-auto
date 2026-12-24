@@ -8,7 +8,7 @@ const BASE={pelo:'volcada',colPelo:'#f4f0e4',colPoder:'#ffffff',brillo:'#777',oj
 const PIEL={gris:'#9b9ca6',claro:'#dcdde2',negro:'#64677a',verdoso:'#93a886',verde:'#4fae57'};
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[8][1]+.12,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
+ const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
  const T_V=pw(0,EN?/^green/:/^verde/),T_IMP=pw(0,EN?/^printing/:/^problema/),T_GR=pw(1,EN?/^gray/:/^gris/),T_PI=pw(1,EN?/^stone/:/^piedra/),T_CL=pw(2,EN?/^light/:/^claro/),T_NE=pw(2,EN?/^almost/:/^casi/),T_VD=pw(3,EN?/^greenish/:/^verdoso/),T_N2=pw(4,EN?/^issue/:/^número/),T_VE=pw(4,EN?/^green/:/^verde/),T_VO=pw(6,EN?/^came/:/^volvió/),T_PE=pw(6,EN?/^another/:/^otra/),T_G=pw(7,EN?/^gray/:/^gris/),T_W=pw(7,EN?/^green/:/^verde/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,W/H,.05,900);
  // ---- retratos impresos ----

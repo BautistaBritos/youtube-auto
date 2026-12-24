@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla,correr} from '../
 const PI=Math.PI;
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_RES=pw(1,EN?/^every/:/^cada/),T_TER=pw(1,EN?/^third/:/^tercio/),T_MIN=pw(2,EN?/^minutes/:/^minutos/),T_LEN=pw(3,EN?/^think/:/^pensás/),T_APA=pw(3,EN?/^lights/:/^apaga/),T_DR=pw(4,EN?/^doctors/:/^médicos/),T_IMP=pw(4,EN?/^impossible/:/^imposible/),T_IG=pw(5,EN?/^went/:/^fueron/),T_LLE=pw(5,EN?/^reached/:/^llegaron/),T_SO=pw(6,EN?/^alone/:/^solo/),T_ELE=pw(7,EN?/^where/:/^¿?a$/);
  const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,w0>h0?16/9:9/16,.05,900);
  // ---- la cumbre ----

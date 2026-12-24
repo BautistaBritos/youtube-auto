@@ -4,7 +4,7 @@ import {Motor,proy} from '../motor.mjs';import {Figura,POSES,mezcla,correr,patad
 import {cesped,Pasto,Arco,Publico,Papelitos,Polvo,pelota,cielo} from '../estadio.mjs';
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_PEGA=pw(4,EN?/^hits/:/^pega/),T_CAE=pw(4,EN?/^drops/:/^cae/),T_PASO=pw(3,EN?/^steps/:/^da$/),T_ROJA=pw(6,EN?/^sent/:/^expulsan/),T_SUS=pw(6,/^su[bs]s?cri/),T_CENT=pw(7,EN?/^cross/:/^centro/),T_RON=pw(7,/^ronaldinho/),T_AP=pw(7,EN?/^aiming/:/^apuntó/),T_VOTA=pw(8,EN?/^vote/:/^votá/),T_GZ=pw(8,EN?/^genius/:/^¿?golazo/),T_CS=pw(8,EN?/^luck/:/^casualidad/);
  const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H,x=m.x;r.setClearColor(0,0);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.42;

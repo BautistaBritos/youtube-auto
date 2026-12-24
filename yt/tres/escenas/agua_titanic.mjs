@@ -3,7 +3,7 @@ import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,key,hash,noise,mat,mesh,te
 import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla} from '../figura.mjs';import {ELENCO} from '../elenco.mjs';import {cielo} from '../estadio.mjs';import {titanic,estrellas,espejo} from '../barco.mjs';
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_SAL=pw(1,EN?/^so$/:/^tan$/),T_BOTE=pw(5,/^and$|^y$/),T_JURO=pw(6,EN?/^swore/:/^juró/),T_ELE=pw(7,EN?/^which/:/^¿?a$/);
  const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(36,w0>h0?16/9:9/16,.05,900);
  const HZ='#1b3868',s=new T.Scene();s.background=new T.Color('#050a18');s.fog=new T.Fog(HZ,70,420);s.environment=m.env;s.environmentIntensity=.13;s.add(cielo('#02040c','#08142f',HZ),estrellas());
