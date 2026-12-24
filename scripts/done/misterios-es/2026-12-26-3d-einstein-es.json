@@ -66,5 +66,14 @@
       "plan": "einstein"
     }
   ],
-  "publish_at": "2026-12-26T16:00:00Z"
+  "publish_at": "2026-12-26T16:00:00Z",
+  "result": {
+    "short_ids": [
+      "tUuokJ_8noU"
+    ],
+    "rendered_at": "2026-12-24T03:42:55Z",
+    "publish_at": {
+      "tUuokJ_8noU": "2026-12-26T16:00:00Z"
+    }
+  }
 }
