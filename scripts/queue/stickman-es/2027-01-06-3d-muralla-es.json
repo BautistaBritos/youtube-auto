@@ -1,0 +1,75 @@
+{
+  "id": "2027-01-06-3d-muralla-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "El astronauta chino que buscó la Gran Muralla y no la vio",
+  "description": "En octubre de 2003 Yang Liwei fue el primer astronauta de China: dio 14 vueltas a la Tierra y contó que no pudo ver la Gran Muralla. Es larguísima, pero mide pocos metros de ancho y se confunde con el terreno. El mito ya circulaba antes de los viajes espaciales. Desde órbita baja se la logró fotografiar con buen lente, pero a simple vista es casi imposible.",
+  "comment_q": "¿A vos también te lo enseñaron en la escuela?",
+  "hashtags": [
+    "#murallachina",
+    "#espacio",
+    "#astronauta",
+    "#china",
+    "#yangliwei",
+    "#stickman",
+    "#mitos",
+    "#historia",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#ciencia",
+    "#tierra",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "gran muralla china",
+    "la muralla china se ve desde el espacio",
+    "muralla china desde el espacio",
+    "yang liwei",
+    "astronauta chino",
+    "mitos del espacio",
+    "mitos de la historia",
+    "mentiras de la escuela",
+    "tierra desde el espacio",
+    "china",
+    "curiosidades del espacio",
+    "datos curiosos",
+    "astronautas",
+    "muralla china mito",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "animacion"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El astronauta chino que buscó la Gran Muralla y no la vio",
+      "hook": "¡NO LA VIO!",
+      "description": "En octubre de 2003 Yang Liwei fue el primer astronauta de China: dio 14 vueltas a la Tierra y contó que no pudo ver la Gran Muralla. Es larguísima, pero mide pocos metros de ancho y se confunde con el terreno. El mito ya circulaba antes de los viajes espaciales. Desde órbita baja se la logró fotografiar con buen lente, pero a simple vista es casi imposible.",
+      "comment_q": "¿A vos también te lo enseñaron en la escuela?",
+      "escena": "muralla",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Este astronauta chino buscó la Gran Muralla y no la vio.",
+        "Te lo contaron mil veces: es lo único hecho por el hombre que se ve desde el espacio.",
+        "En dos mil tres, Yang Liwei fue el primer astronauta de China. Dio catorce vueltas a la Tierra, miró por la ventana, ¡y nada!",
+        "¿Por qué? Es larguísima, pero muy finita, y tiene el mismo color que la montaña.",
+        "Es como querer ver un pelo desde la otra punta de una cancha. Suscribite.",
+        "¿Y de dónde salió el cuento? Ya lo repetían antes de que alguien viajara al espacio. ¡Nadie había ido a mirar!",
+        "¿A vos también te lo enseñaron en la escuela? Comentalo.",
+        "Y si alguien te lo discute, contale esto:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-06T21:00:00Z"
+}
