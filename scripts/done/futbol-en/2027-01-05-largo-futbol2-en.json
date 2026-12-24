@@ -1,0 +1,275 @@
+{
+  "id": "2027-01-05-largo-futbol2-en",
+  "channel": "futbol-en",
+  "engine": "tres",
+  "title": "8 Messi, Ronaldo and World Cup Stories You Won't Believe",
+  "description": "The day Messi quit Argentina, the free burgers Cristiano Ronaldo used to ask for as a kid, the six minutes in which Germany scored four against Brazil, the man who bet that Suárez would bite someone, and the octopus that got eight matches right in a row. Eight true football stories, counted down from eight to one.",
+  "comment_q": "Which of the eight did you like best? Drop the number.",
+  "hashtags": [
+    "#football",
+    "#soccer",
+    "#messi",
+    "#ronaldo",
+    "#cr7",
+    "#brazil",
+    "#argentina",
+    "#worldcup",
+    "#suarez",
+    "#higuita",
+    "#neymar",
+    "#germany",
+    "#footballstories"
+  ],
+  "tags": [
+    "football stories",
+    "soccer stories",
+    "messi quits argentina",
+    "messi copa america 2016",
+    "cristiano ronaldo burgers",
+    "ronaldo childhood story",
+    "brazil germany 7 1",
+    "suarez bite chiellini",
+    "paul the octopus",
+    "scorpion kick higuita",
+    "schumacher battiston",
+    "66 goals in one day",
+    "boxing day 1963",
+    "football facts",
+    "world cup 2014",
+    "world cup 2010",
+    "messi world cup",
+    "football uncovered"
+  ],
+  "thumbnail_text": "8 TRUE STORIES YOU WON'T BELIEVE",
+  "publish_at": "2027-01-05T19:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+7%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "futbol-largo2/ham",
+        0.48,
+        0.58,
+        1.15
+      ],
+      [
+        "futbol-largo2/mes",
+        0.5,
+        0.56,
+        1.8
+      ],
+      [
+        "futbol-largo2/mor",
+        0.53,
+        0.6,
+        1.4
+      ]
+    ],
+    "texto": [
+      "8 TRUE STORIES",
+      "YOU WON'T BELIEVE"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "Intro",
+      "audio": "previews/tres/voz/largo-futbol2-0-intro-en/en-US-AndrewMultilingualNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "messi2016",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "mordida",
+          "k": 3,
+          "d": 1.2,
+          "v": 0.7
+        },
+        {
+          "l": 2,
+          "i": "hamburguesas",
+          "k": 2,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "mineirazo",
+          "k": 3,
+          "d": 1.0,
+          "v": 1
+        },
+        {
+          "l": 4,
+          "i": "pulpo",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "messi2016",
+          "k": 2,
+          "d": 0,
+          "v": 0.7
+        }
+      ],
+      "lineas": [
+        "The day Messi quit Argentina.",
+        "A bite that won money for a total stranger.",
+        "Cristiano, asking for free burgers.",
+        "And the six minutes Brazil wants to forget.",
+        "Eight football stories you won't believe, and they really happened.",
+        "From eight to one. And number one has the best ending of all."
+      ]
+    },
+    {
+      "titulo": "8. The octopus that called the World Cup",
+      "audio": "previews/tres/voz/largo-futbol2-1-pulpo-en/en-US-AndrewMultilingualNeural",
+      "escena": "pulpo",
+      "num": 8,
+      "lineas": [
+        "This octopus got eight World Cup matches right in a row. He is our number eight.",
+        "Twenty ten. At an aquarium in Germany lives Paul. Before every match, they lower two boxes with food, each one with a flag. The one he opens first, wins.",
+        "In the quarterfinals, against Argentina, he picked Germany. Four nil! And a chef from Argentina posted the recipe to cook him.",
+        "In the semifinal he picked Spain, against his own country. And Germany was out! In Berlin, fans sang against him.",
+        "And the final? Listen, they showed it live on TV. He opened the box of Spain, and Spain became world champion!",
+        "Eight out of eight. It is like calling eight coin flips in a row: one chance in two hundred fifty six.",
+        "Some say he just liked flags with stripes. Was it luck, or did he know something?",
+        "And the next one sounds made up too."
+      ]
+    },
+    {
+      "titulo": "7. 66 goals in one day",
+      "audio": "previews/tres/voz/largo-futbol2-2-goles66-en/en-US-AndrewMultilingualNeural",
+      "escena": "goles66",
+      "num": 7,
+      "lineas": [
+        "Number seven. The craziest day in football: sixty-six goals in ten matches!",
+        "England, Boxing Day, nineteen sixty-three, first division. Fulham put ten past Ipswich.",
+        "Blackburn, eight against West Ham... and away from home!",
+        "Liverpool score six. And Manchester United... concede six.",
+        "Listen, because the craziest part came next: two days later, they played the rematch.",
+        "And Ipswich, who had lost ten one? They beat Fulham!",
+        "West Ham and United got their revenge too. All within forty-eight hours.",
+        "Today, a normal round doesn't even reach half of those goals. Which team would you put ten past?",
+        "More than sixty years later, it is still insane."
+      ]
+    },
+    {
+      "titulo": "6. Higuita's scorpion kick",
+      "audio": "previews/tres/voz/largo-futbol2-3-escorpion-en/en-US-AndrewMultilingualNeural",
+      "escena": "escorpion",
+      "num": 6,
+      "lineas": [
+        "Number six. The most famous save in the world... didn't even count.",
+        "Wembley, nineteen ninety-five, a friendly. England zero, Colombia zero.",
+        "Jamie Redknapp's cross drifts straight toward the goal. An easy ball, just catch it.",
+        "But René Higuita has another idea: he dives forward...",
+        "and clears it with his heels! The scorpion kick.",
+        "Listen, because here's the best part: the linesman's flag was already up. If it went in, it was no goal.",
+        "Some kids doing bicycle kicks in a park gave him the idea. And he waited five years for the right ball.",
+        "Genius or crazy?",
+        "More than thirty years later, kids are still copying him."
+      ]
+    },
+    {
+      "titulo": "5. The bet on Suárez's bite",
+      "audio": "previews/tres/voz/largo-futbol2-4-mordida-en/en-US-AndrewMultilingualNeural",
+      "escena": "mordida",
+      "num": 5,
+      "lineas": [
+        "Number five. This man bet that Suárez was going to bite someone.",
+        "World Cup, twenty fourteen. Suárez had already bitten two rivals in his career, and a bookmaker was paying one hundred seventy five to one.",
+        "A Norwegian fan saw it and put down about five dollars, almost as a joke.",
+        "Uruguay against Italy, and the loser goes home. Ten minutes left, Suárez gets close to Chiellini, and bites his shoulder!",
+        "Chiellini pulls his shirt aside and shows the mark. And the referee? Listen. He gave nothing! And moments later, Uruguay scored.",
+        "Suárez got nine matches and four months out. And the Norwegian? He won about nine hundred dollars!",
+        "Years later, Chiellini said he admired his cunning. Was the ban fair, or too much?",
+        "And if you think that referee was bad, wait until you meet the next one."
+      ]
+    },
+    {
+      "titulo": "4. Schumacher vs Battiston",
+      "audio": "previews/tres/voz/largo-futbol2-5-battiston-en/en-US-AndrewMultilingualNeural",
+      "escena": "battiston",
+      "num": 4,
+      "lineas": [
+        "Number four. This goalkeeper knocked a rival out cold, and got no foul!",
+        "World Cup, nineteen eighty two. Semifinal in Seville: France against West Germany, one all.",
+        "Battiston, who just came on, is alone in front of the goal. Schumacher comes out, jumps sideways, and crashes right into him!",
+        "He lost two teeth, hurt a vertebra, and left on a stretcher. Platini said he thought he was dead.",
+        "Red card? Yellow? Penalty? Listen. The referee gave, a goal kick!",
+        "And the worst part: it went to penalties, and who saved two? Schumacher! Germany, to the final.",
+        "Straight red or fair play? You decide.",
+        "In time, the two made peace. But in France, they still can not believe it."
+      ]
+    },
+    {
+      "titulo": "3. Cristiano and the free burgers",
+      "audio": "previews/tres/voz/largo-futbol2-6-hamburguesas-en/en-US-AndrewMultilingualNeural",
+      "escena": "hamburguesas",
+      "num": 3,
+      "lineas": [
+        "Number three. Cristiano Ronaldo used to ask McDonald's for free burgers.",
+        "He was eleven or twelve, in Lisbon, far from his family, with almost no money.",
+        "Late at night, hungry, he and other kids from the club knocked on the back door and asked: any burgers left?",
+        "And a girl named Edna, with two other workers, always gave them some.",
+        "Many years later he was a millionaire, and he couldn't find them. Subscribe, because the best two are still to come, and watch what he did.",
+        "He looked for them on TV: he wanted to take them to dinner. Two days later one showed up, Paula. Even her son didn't believe her!",
+        "She said Cristiano was the shyest of them all. Who would you thank today?",
+        "Two to go. And the next one, Brazil doesn't even want to hear about."
+      ]
+    },
+    {
+      "titulo": "2. Brazil 1, Germany 7",
+      "audio": "previews/tres/voz/largo-futbol2-7-mineirazo-en/en-US-AndrewMultilingualNeural",
+      "escena": "mineirazo",
+      "num": 2,
+      "lineas": [
+        "Number two. Brazil let in four goals in just six minutes.",
+        "Twenty fourteen, World Cup semifinal, and Brazil is playing at home. They hadn't lost an official game there in thirty-nine years.",
+        "But Neymar is injured, and after eleven minutes Germany scores the first one.",
+        "And then the impossible happens. Minute twenty-three, goal. Twenty-four, goal. Twenty-six, goal. Twenty-nine, another goal!",
+        "Five to zero, in less than half an hour. In the stands, people are crying. And hold on, because it doesn't end there.",
+        "Then they scored two more. Seven to one: Brazil's worst defeat at a World Cup.",
+        "Which was worse, this or nineteen fifty?",
+        "In Brazil, when something goes wrong, people still say: goal for Germany."
+      ]
+    },
+    {
+      "titulo": "1. The day Messi quit",
+      "audio": "previews/tres/voz/largo-futbol2-8-messi-en/en-US-AndrewMultilingualNeural",
+      "escena": "messi2016",
+      "num": 1,
+      "lineas": [
+        "And number one. Messi quit the Argentina national team.",
+        "The twenty sixteen Copa America final, against Chile. It goes to penalties, Messi takes the first, and sends it into the stands.",
+        "It is the third final he loses in three years. He walks off crying and says the national team is over for him.",
+        "But the whole country begs him to come back: there are signs everywhere and thousands of messages. Listen, because the best part is next.",
+        "Less than two months later, Messi says he is coming back.",
+        "And in Qatar, in twenty twenty-two, he scores twice in the final, Argentina wins on penalties, and Messi lifts the World Cup!",
+        "Would you have come back, yes or no? And tell me in the comments which of the eight you liked best.",
+        "If you want more stories like these, subscribe: there is a new one every day."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T23:05:21Z",
+    "duration": 364.23400000000004,
+    "video_id": "HOQJswgmvts",
+    "publish_at": {
+      "HOQJswgmvts": "2027-01-05T19:00:00Z"
+    }
+  }
+}
