@@ -16,5 +16,6 @@ Fábrica automática de videos de YouTube (4 canales: misterios/finanzas × es/e
 - Todo Short nuevo usa `"engine": "tres"` (guía: `guias/motor-3d.md`). **No usar más los motores viejos** (`stickman`, `muneco`, imágenes con zoom) ni devolver a la cola los guiones de `scripts/viejos/`: esos temas se rehacen con el estilo nuevo.
 - Misterios: casos reales, tono serio, fotos reales de archivo e imágenes realistas (`escena: "fotos"`), sin muñecos.
 - Stickman y fútbol: muñecos 3D, escenas propias en `yt/tres/escenas/`.
-- Anime: peleas 3D con **luchadores originales nuestros** (nombre, diseño, poderes e historia propios). No dibujar, modelar ni animar personajes de anime, películas o juegos conocidos, ni volver a contar sus historias.
+- Anime Oculto / Anime Uncovered: **curiosidades y casos reales de animes famosos** (Dragon Ball, Pokémon, Naruto, One Piece…; a veces Marvel): cómo se hizo, qué pasó de verdad, por qué algo es así. Lo que se ve tiene que ser lo que se cuenta (el dibujante, el estudio, el chico mirando la tele). Nada de peleas entre personajes que nadie conoce. Se nombra al personaje famoso con la voz y el título, pero no se dibuja, modela ni anima: los muñecos son propios.
+- Sonido: la voz siempre adelante; efectos y música sutiles (lo hace `yt/tres/audio.py`, ~18 dB por debajo mientras habla).
 - Calidad antes que cantidad: 1 o 2 Shorts muy buenos por canal por día; mirar siempre la hoja de cuadros antes de encolar.

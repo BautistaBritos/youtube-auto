@@ -33,7 +33,7 @@ Los motores `stickman`, `muneco` y las imágenes con zoom están retirados: todo
 | futbol-* | muñecos 3D en el estadio (`gol_del_siglo`, `chilena`, `ronaldinho`) | relato con emoción, camisetas del partido |
 | stickman-* | muñecos 3D y mundos propios (`llave_titanic`, `pata_de_elefante`, `agua_titanic`) | historia y «qué te pasaría a vos» |
 | misterios-* | `fotos` + plan: fotos reales de archivo e imágenes realistas, sin muñecos | serio, casos reales |
-| anime-* | peleas 3D (`brasa_tormenta`, `sombra_escarcha`) | luchadores **originales nuestros**, nunca personajes conocidos |
+| anime-* | curiosidades y casos reales de animes famosos (a veces Marvel) | muñecos **propios** ligados a lo que se cuenta; nada de peleas entre desconocidos; el personaje famoso se nombra, no se dibuja |
 
 Datos: buscar y confirmar cada fecha, cifra y cita antes de escribir. Si las fuentes no coinciden, decir "unos" o "juró que".
 
