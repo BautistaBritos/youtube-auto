@@ -1,0 +1,31 @@
+{
+ "id": "anastasia",
+ "por_busqueda": 3,
+ "medida": [
+  768,
+  1344
+ ],
+ "commons": [
+  "Grand Duchess Anastasia Nikolaevna of Russia",
+  "Anastasia Nikolaevna 1914",
+  "Anna Anderson Anastasia",
+  "Anna Anderson 1922",
+  "Franziska Schanzkowska",
+  "Romanov family 1913",
+  "Nicholas II family 1914",
+  "Tsarevich Alexei Nikolaevich",
+  "Ipatiev House",
+  "Ipatiev House basement",
+  "Landwehrkanal Berlin",
+  "Berlin 1920 street",
+  "Ganina Yama",
+  "Alexander Palace Romanov",
+  "OTMA 1914",
+  "DNA laboratory"
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "",
+ "ia": []
+}
