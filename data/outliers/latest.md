@@ -1,92 +1,97 @@
-# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-21T20:23Z
+# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-24T17:56Z
 
 ## futbol
-- 5,560,747 vistas · 3,330 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
-- 5,120,212 vistas · 6,990 subs · PT9S · [O drible do Neymar que deixou o Depay sem reação 🤯 #curiosidades](https://youtu.be/2AzMysHnJUM) — DaniGol
-- 4,209,973 vistas · 9,450 subs · PT41S · [Only His Dad Believed. #football #motivation](https://youtu.be/4xh3_IeWt7A) — Discipline Stays 
-- 2,572,080 vistas · 5,830 subs · PT1M19S · [La venganza más fría de la historia del fútbol. #football](https://youtu.be/LpX9n9I1fYM) — Mhd foot
-- 2,507,982 vistas · 9,270 subs · PT2M58S · [They Banned His Style… Then He Made Football History! ⚽🔥](https://youtu.be/fxaZZSqwUoE) — QuickMovieSlice
-- 2,301,347 vistas · 772 subs · PT17S · [SPEED ASKED A ROBOT RONALDO OR MESSI 😭💀](https://youtu.be/CxKUdMKOXPs) — Ascert Clips
-- 2,207,819 vistas · 3,730 subs · PT31S · [Messi vs Ronaldo. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi](https://youtu.be/fHVpdVgKhKo) — waddle
-- 2,056,469 vistas · 5,330 subs · PT1M6S · [Solo René Higuita podía hacer esto 🤯 #futbol #higuita #shorts](https://youtu.be/7gHXfyIsAp4) — LowPolyStoriesCOL
-- 1,987,882 vistas · 1,880 subs · PT22S · [Why Do Goalkeepers Hate These Sticky Gloves? 🧤😳 #shorts](https://youtu.be/xQiPRitOduI) — HUMNORA
-- 1,662,078 vistas · 3,590 subs · PT51S · [¿Será Cristiano el PRIMERO en llegar a 1.000 goles? ⚽ #futbol #cristianoronaldo](https://youtu.be/S-6l_B4hRBg) — Top Data Sports
-- 1,409,943 vistas · 3,730 subs · PT31S · [Ronaldo vs Messi. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi](https://youtu.be/FlRxTSE7_Vs) — waddle
-- 1,406,192 vistas · 7,210 subs · PT18S · [The NFL's Most Underrated Position Is INSANE! 🏈](https://youtu.be/eoN5Q1qDq2k) — Dominion Global
-- 1,282,098 vistas · 9,270 subs · PT1M32S · [¿Qué equipo tiene más Copas Sudamericanas? Todos los campeones](https://youtu.be/RwQUMukrAUg) — Virtual Stadium
-- 1,170,473 vistas · 2,870 subs · PT59S · [Los 5 estadios más impresionantes del fútbol (uno se traga su cancha)](https://youtu.be/oFw6ylfpVXI) — ADN Futbolero
-- 1,125,400 vistas · 1,930 subs · PT2M51S · [Ronaldo Nazario tragic story with deep #football #shorts #viral #trending](https://youtu.be/NeSQXoF9tvo) — football recap
-- 1,070,594 vistas · 3,140 subs · PT50S · [El origen de la Panenka: el penalti que cambió la historia 🤯#panenka  #futbol #historiadelfutbol](https://youtu.be/Z3c6k_k6CeA) — Noventa Al Revés
-- 1,054,373 vistas · 2,590 subs · PT31S · [Football Match Thousands Of Feet In The Air?! 😱⚽ #football #shortsfeed #shorts](https://youtu.be/1-dTZZufm5o) — FactPm
-- 1,007,296 vistas · 6,800 subs · PT1M19S · [Top 5 Greatest Goalkeepers in Football History 🧤🐐 #football](https://youtu.be/tV8Zf46fv3s) — Athlete Uncovered
-- 939,453 vistas · 3,190 subs · PT2M16S · [Las 5 humillaciones más grandes de selecciones 😳⚽](https://youtu.be/9R7fa06Dn5g) — kokefut
-- 864,458 vistas · 7,640 subs · PT2M51S · [Los equipos que JAMÁS han descendido ⚽ #shorts](https://youtu.be/l6FDOJNUirY) — Balón Filtrado
-- 853,779 vistas · 8,670 subs · PT1M38S · [#futebol #curiosidades #sergioramos](https://youtu.be/qeBGrNtru04) — Caius_B Shorts
-- 819,393 vistas · 1,600 subs · PT57S · [Lamine Yamal's 10 Weirdest Facts 🤯⚽](https://youtu.be/GGVvQtbpbtE) — Lowkey Lore77
-- 791,631 vistas · 3,210 subs · PT1M2S · [Lev Yashin: el único arquero que ganó el Balón de Oro](https://youtu.be/9JeHGD2EpWA) — Total90
-- 702,472 vistas · 1,110 subs · PT1M18S · [La red del arco NO es para frenar la pelota](https://youtu.be/H9Vekj1hTf0) — Cancha Adentro
-- 689,070 vistas · 6,800 subs · PT1M5S · [5 Most Powerful Shooters in Football History 💥⚽ #football](https://youtu.be/Si5o7HaIvFM) — Athlete Uncovered
-- 677,447 vistas · 6,610 subs · PT1M3S · [Top 5 AURA goals in football history! #football #soccer #goals #ronaldo #aura](https://youtu.be/wpzJ5SmotFE) — FootyIQ
-- 677,172 vistas · 698 subs · PT24S · [Es tan alto que Haaland parece pequeño 😳⚽ #shorts](https://youtu.be/iroozdqUMFs) — Don Churrito
-- 660,365 vistas · 6,540 subs · PT2M24S · [Los 10 estadios más grandes de Latam](https://youtu.be/2QOL3KIlGxk) — YourLifeze
-- 623,507 vistas · 9,920 subs · PT24S · [The Secret Behind Football Goalkeeper Gloves! ⚽](https://youtu.be/YWZUftNetVA) — Fact Nive
-- 620,909 vistas · 2,180 subs · PT31S · [El secreto del área ⚽](https://youtu.be/HdXR6w3yhqQ) — ahorayalosabesen60
+- 5,561,503 vistas · 3,340 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
+- 4,269,151 vistas · 6,590 subs · PT1M · [Real Madrid vs Barcelona: La verdad de los trofeos 🏆🔥 #laliga #championsleague #clasico](https://youtu.be/xVMB1pXbihI) — Desclasificadooo
+- 2,574,346 vistas · 7,330 subs · PT19S · [Emilly pode entrar na piscina? 💰🏊‍♀️ Messi 🔥 Cristiano 🧊 Léozinho 💛](https://youtu.be/jdGTe-Jkc0g) — Hellenzinha :)
+- 2,434,408 vistas · 6,150 subs · PT1M6S · [Solo René Higuita podía hacer esto 🤯 #futbol #higuita #shorts](https://youtu.be/7gHXfyIsAp4) — Pibe Clips 3D
+- 2,422,079 vistas · 803 subs · PT17S · [SPEED ASKED A ROBOT RONALDO OR MESSI 😭💀](https://youtu.be/CxKUdMKOXPs) — Ascert Clips
+- 2,231,171 vistas · 6,870 subs · PT43S · [Messi's reaction to Ronaldo's absence at Tevez's farewell game! ❤️🥹](https://youtu.be/8L6_FOyVw4k) — CR7 Vault
+- 2,219,072 vistas · 3,780 subs · PT31S · [Messi vs Ronaldo. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi](https://youtu.be/fHVpdVgKhKo) — waddle
+- 2,176,359 vistas · 1,350 subs · PT12S · [Messi y cristiano #fyp #cristianoronaldo #messi #risas](https://youtu.be/x2qOcyf2xuA) — KingNoob XD🗿🗿
+- 1,692,756 vistas · 1,600 subs · PT53S · [Messi vs. Cristiano sin penales. ¿Quién tiene más goles?](https://youtu.be/Wa470erTup4) — Super Mega Sorprendente
+- 1,322,737 vistas · 9,380 subs · PT1M32S · [¿Qué equipo tiene más Copas Sudamericanas? Todos los campeones](https://youtu.be/RwQUMukrAUg) — Virtual Stadium
+- 1,125,589 vistas · 1,930 subs · PT2M51S · [Ronaldo Nazario tragic story with deep #football #shorts #viral #trending](https://youtu.be/NeSQXoF9tvo) — football recap
+- 1,072,069 vistas · 3,600 subs · PT50S · [El origen de la Panenka: el penalti que cambió la historia 🤯#panenka  #futbol #historiadelfutbol](https://youtu.be/Z3c6k_k6CeA) — Noventa Al Revés
+- 996,189 vistas · 570 subs · PT44S · [Football Stadium! #shorts](https://youtu.be/tDOmsl6dBn0) — Hipto Animation 
+- 962,978 vistas · 3,560 subs · PT2M16S · [Las 5 humillaciones más grandes de selecciones 😳⚽](https://youtu.be/9R7fa06Dn5g) — kokefut
+- 956,520 vistas · 3,590 subs · PT58S · [Damar Hamlin’s Miraculous Comeback Story ❤️‍🩹🏈 | A Moment That Shocked the World](https://youtu.be/ywUNgB3bLU8) — HN MOTIVATION 
+- 879,423 vistas · 8,030 subs · PT2M51S · [Los equipos que JAMÁS han descendido ⚽ #shorts](https://youtu.be/l6FDOJNUirY) — Balón Filtrado
+- 878,352 vistas · 8,700 subs · PT1M38S · [#futebol #curiosidades #sergioramos](https://youtu.be/qeBGrNtru04) — Caius_B Shorts
+- 803,815 vistas · 1,580 subs · PT24S · [Es tan alto que Haaland parece pequeño 😳⚽ #shorts](https://youtu.be/iroozdqUMFs) — Don Churrito
+- 792,735 vistas · 3,420 subs · PT1M2S · [Lev Yashin: el único arquero que ganó el Balón de Oro](https://youtu.be/9JeHGD2EpWA) — Total90
+- 718,490 vistas · 1,120 subs · PT1M18S · [La red del arco NO es para frenar la pelota](https://youtu.be/H9Vekj1hTf0) — Cancha Adentro
+- 696,641 vistas · 7,670 subs · PT1M1S · [Lawrence Taylor Was So Dominant He Forgot Team Names (Bill Burr Story) 🤣 #nfl #shorts](https://youtu.be/eELM3h4Ou8w) — Beyond The Scoreboard
+- 640,633 vistas · 3,920 subs · PT1M12S · [Los 5 mejores goles en la historia de los Mundiales](https://youtu.be/84J2GSwb9Qs) — ADN Futbolero
+- 625,857 vistas · 2,230 subs · PT31S · [El secreto del área ⚽](https://youtu.be/HdXR6w3yhqQ) — ahorayalosabesen60
+- 596,665 vistas · 3,290 subs · PT1H18M4S · [Noah Lunsi (pro Messi) face à 10 pro CR7](https://youtu.be/eX8G9R8nlxk) — Distraxion
+- 549,929 vistas · 3,370 subs · PT26S · [🥶🔥Yamal vs Messi vs Ronaldo Signing Price💸🤯#ytshorts​ #Messi​ #Ronaldo​ #Yamal​ #Football​ ​ #jersey](https://youtu.be/hpLkhLDskXo) — SR SONU
+- 547,018 vistas · 2,980 subs · PT1M19S · [La rutina semanal de fútbol que SÍ te hace mejorar ⚽🔥](https://youtu.be/Uu56Jyw9NYk) — mas-alla-del-futbol
+- 524,095 vistas · 3,420 subs · PT1M3S · [El balón tiene que cruzar la línea ENTERO ⚽ #construccion #juegos #ingenieria #diversion #sabiasque](https://youtu.be/uNL6GzKRC_0) — Ladrillo a ladrillo
+- 495,037 vistas · 2,220 subs · PT1M9S · [Un chasquido detiene el tiempo y cambia la final de fútbol ⚽🫰](https://youtu.be/jS8sO2YGnRE) — Interesantisimo Oficial
+- 476,918 vistas · 4,780 subs · PT1M19S · [5 pemain yang menolak Real Madrid demi Barcelona! Nomor 1 siapa, ya?](https://youtu.be/I3uFlTBBRQc) — Tendangan Out
+- 472,857 vistas · 4,290 subs · PT18S · [The Story of What Could Have Been.. 🔥 #football #edit #mbappe](https://youtu.be/50ZPxwH_iOk) — Peterx7editz
 
 ## misterios
-- 11,332,151 vistas · 3,310 subs · PT27S · [Detrás de cada emprendimiento hay una historia real. Conoce la de Laura](https://youtu.be/x1Abq4fDpQA) — DiDi Finanzas
-- 7,240,909 vistas · 8,180 subs · PT1M21S · [Divide and Conquer tactics by kings(gov).](https://youtu.be/wvJOVpuoYBI) — vivi2D
-- 2,669,107 vistas · 4,370 subs · PT2M22S · [Why the Mongols Never Conquered India？ #animation #history #americanhistory](https://youtu.be/ZAKjdyVaYLQ) — Empire Snacks
-- 2,525,276 vistas · 5,960 subs · PT2M25S · [बिना Crane 1000 साल पहले 80 टन पत्थर 216 फुट ऊपर कैसे चढ़ा? 🤯 #shorts #shortsfeed #rkfactking](https://youtu.be/nKvgqcnuiN4) — RK Fact King
-- 1,898,256 vistas · 1,860 subs · PT1M40S · [British vs Jaat King #3danimation #3d #indianhistory #historyfacts #history #jaat](https://youtu.be/ZIcRoIX7a2g) — RONITOPEDIA
-- 1,838,972 vistas · 5,060 subs · PT8M40S · [Greatest Mysteries that were FINALLY Solved ](https://youtu.be/4zuVZDPrZJA) — Drawn In
-- 1,772,571 vistas · 3,920 subs · PT1M39S · [The Colosseum Could Lift a Lion Through Its Floor](https://youtu.be/RHdI0NRODgM) — Counterweight
-- 1,764,749 vistas · 4,210 subs · PT11S · [greek mythology ~ 🌀🔐 | #history #mythology #facts](https://youtu.be/MMUSx9dWcPs) — pluxb3rryyy ♡
-- 1,724,579 vistas · 2,250 subs · PT1M31S · [Historical Fort Engeneering #shorts #facts](https://youtu.be/_c7UUVhB2lc) — Oggy Create
-- 1,616,658 vistas · 3,600 subs · PT1M42S · [Operation Trident ! India vs Pakistan  #facts #india #history #upsc #science #hindi #map #travel](https://youtu.be/MwKFNxOxH44) — Maddy Bwaz
-- 1,511,371 vistas · 6,210 subs · PT18M34S · [Historical Photos That Scientists Can't Explain](https://youtu.be/qYlxPxrllzQ) — Mystery Robot
-- 1,352,154 vistas · 5,950 subs · PT2M18S · [Two Countries Once Made HALF the World's GDP 🌏 What Happened? #facts](https://youtu.be/YVsVu3R_200) — Map Unboxed
-- 1,341,267 vistas · 7,940 subs · PT8S · [The universe is almost 14 billion years old. And we're just a tiny moment in its history. #facts](https://youtu.be/U6PcKLU_IaE) — FactVault
-- 1,069,835 vistas · 3,870 subs · PT2M10S · [Egypt’s Hidden Underground Mystery: What Lies Beneath Giza? 😱 #egypt #history #shorts](https://youtu.be/s85_JDOFRTU) — AR Uncovered 
-- 1,041,220 vistas · 7,500 subs · PT32S · [Kya Aapko Ye Sikke Yaad Hain? #shorts #facts #viral #history #ytshorts #documentary #amazingfacts](https://youtu.be/oFqvS-KzsFk) — Factz Verse
-- 972,946 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
-- 955,438 vistas · 8,890 subs · PT2M23S · [The Mystery of the Blue-Eyed Tribe in Pakistan 🇵🇰 #kalash #mystery #history](https://youtu.be/lHs2bbFqA3E) — Alia_True English Stories
-- 739,845 vistas · 6,990 subs · PT2M25S · [SHE WAS A MILLIONAIRE. SHE DIED WITH ALMOST NOTHING. #blackhistory #facts #history #ragstoriches](https://youtu.be/YSfDg9iebhE) — THeHiddenLedger
-- 713,726 vistas · 3,470 subs · PT1M48S · [Did You Know This Queen Defeated the East India Company? 🤯 #VeluNachiyar #HistoryFacts #Shorts](https://youtu.be/LBthlcD-lQw) — PixaForge Studio
-- 712,977 vistas · 2,900 subs · PT2M52S · [Why he Burned Bones Secretly | 1893 Midnight Raid #history #facts #indianhistory #motivation #shorts](https://youtu.be/JjiYVOqvExY) — खोऽनन्तः
-- 707,156 vistas · 2,900 subs · PT22M52S · [Cómo sobrevivió 8 años en una isla desierta | Historia real de supervivencia](https://youtu.be/E9SuwJ64ufQ) — TELLUS | Documentales 
-- 635,113 vistas · 788 subs · PT23M11S · [The Untold Mystery of North Sentinel Island – दुनिया से अलग रहने वाला रहस्यमयी द्वीप।](https://youtu.be/9rDDYe3rps8) — Beyond History
-- 605,207 vistas · 3,600 subs · PT2M36S · [How did New York, with no engineers and mostly shovels, dig a 363-mile river through the wilderness…](https://youtu.be/Z18KOcR2hYU) — Hold My Empire
-- 597,489 vistas · 1,500 subs · PT2M13S · [🇮🇳 INDIA'S MAP WAS COMPLETELY DIFFERENT! 😳](https://youtu.be/17eDVTgYyrY) — moriss911
-- 592,366 vistas · 3,550 subs · PT1M32S · [The Family Fight That Cut Charlemagne's Empire 👑🗺️  #history #europe #france #germany #shorts](https://youtu.be/G0xrHTOF4EE) — Geo Cartovia
-- 568,288 vistas · 566 subs · PT1M1S · [Why Does the Week Have 7 Days? (It's Not the Earth)](https://youtu.be/_hn8sAj699M) — Out of Era
-- 545,210 vistas · 3,740 subs · PT2M9S · [Kuthodari: The Mystery of the Milk River! #shorts](https://youtu.be/ZzMG9jyHRMI) — ShivAsh
-- 505,904 vistas · 4,140 subs · PT3M1S · [follow for more #history #facts](https://youtu.be/054lEz90USo) — History-Hub
-- 475,751 vistas · 1,460 subs · PT2M48S · [네페르티티 흉상에는 왜 한쪽 눈이 없을까 #옛날신문 #Shorts](https://youtu.be/127hkOvDQvM) — 옛날신문
-- 447,279 vistas · 1,980 subs · PT2M30S · [Ezekiel Said the Dead Sea Would Live. Is It? #history#ancient #bible #biblearchaeology](https://youtu.be/vb2KIsXnfCs) — The Bible, on the Ground
+- 3,263,689 vistas · 7,580 subs · PT2M25S · [बिना Crane 1000 साल पहले 80 टन पत्थर 216 फुट ऊपर कैसे चढ़ा? 🤯 #shorts #shortsfeed #rkfactking](https://youtu.be/nKvgqcnuiN4) — RK Fact King
+- 2,725,363 vistas · 4,430 subs · PT2M22S · [Why the Mongols Never Conquered India？ #animation #history #americanhistory](https://youtu.be/ZAKjdyVaYLQ) — Empire Snacks
+- 2,103,123 vistas · 3,400 subs · PT1M6S · [Why This Indian Surgeon Put a Wax Nose on a Man’s Forehead 😳](https://youtu.be/d57_PHBSl8g) — Inkframe
+- 1,949,357 vistas · 5,280 subs · PT8M40S · [Greatest Mysteries that were FINALLY Solved ](https://youtu.be/4zuVZDPrZJA) — Drawn In
+- 1,929,068 vistas · 1,970 subs · PT1M40S · [British vs Jaat King #3danimation #3d #indianhistory #historyfacts #history #jaat](https://youtu.be/ZIcRoIX7a2g) — RONITOPEDIA
+- 1,860,765 vistas · 4,230 subs · PT11S · [greek mythology ~ 🌀🔐 | #history #mythology #facts](https://youtu.be/MMUSx9dWcPs) — pluxb3rryyy ♡
+- 1,579,153 vistas · 4,570 subs · PT1M11S · [5 Greatest Indian Warrior Kings Battle Royale! ⚔️ Kaun Jeetega? (Shivaji vs Chola vs Ranjit Singh) 🔥](https://youtu.be/nhTLRGqlRn8) — Smart Stories 
+- 1,564,812 vistas · 6,630 subs · PT18M34S · [Historical Photos That Scientists Can't Explain](https://youtu.be/qYlxPxrllzQ) — Mystery Robot
+- 1,362,672 vistas · 6,710 subs · PT2M18S · [Two Countries Once Made HALF the World's GDP 🌏 What Happened? #facts](https://youtu.be/YVsVu3R_200) — Map Unboxed
+- 1,342,305 vistas · 7,930 subs · PT8S · [The universe is almost 14 billion years old. And we're just a tiny moment in its history. #facts](https://youtu.be/U6PcKLU_IaE) — FactVault
+- 1,113,097 vistas · 6,610 subs · PT27S · [Historia Real🤣🤣 #story #emprendimiento #truestory #motivación #zarvy](https://youtu.be/pTRjCJv2kvc) — Sergio
+- 1,071,121 vistas · 3,900 subs · PT2M10S · [Egypt’s Hidden Underground Mystery: What Lies Beneath Giza? 😱 #egypt #history #shorts](https://youtu.be/s85_JDOFRTU) — AR Uncovered 
+- 975,077 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
+- 956,293 vistas · 8,920 subs · PT2M23S · [The Mystery of the Blue-Eyed Tribe in Pakistan 🇵🇰 #kalash #mystery #history](https://youtu.be/lHs2bbFqA3E) — Alia_True English Stories
+- 912,326 vistas · 782 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
+- 813,546 vistas · 6,720 subs · PT2M58S · [El Divino Niño: el niño al que le quitaron la cruz | Historia real del 20 de Julio](https://youtu.be/cZwMTYxErpI) — Cuentos de Medianoche
+- 806,585 vistas · 6,930 subs · PT2M52S · [Why he Burned Bones Secretly | 1893 Midnight Raid #history #facts #indianhistory #motivation #shorts](https://youtu.be/JjiYVOqvExY) — खोऽनन्तः
+- 790,614 vistas · 8,070 subs · PT2M25S · [SHE WAS A MILLIONAIRE. SHE DIED WITH ALMOST NOTHING. #blackhistory #facts #history #ragstoriches](https://youtu.be/YSfDg9iebhE) — THeHiddenLedger
+- 769,126 vistas · 4,630 subs · PT2M16S · [Historical toys #history #america #historia #facts #historical #film #didyouknow](https://youtu.be/y9ij9Xin3T8) — Tact History
+- 763,064 vistas · 6,160 subs · PT28M45S · [Mystery of the Lost Desert City and the Team After It | True Story](https://youtu.be/dM3ZkH8YS7M) — TenXplore
+- 750,782 vistas · 3,560 subs · PT1M48S · [Did You Know This Queen Defeated the East India Company? 🤯 #VeluNachiyar #HistoryFacts #Shorts](https://youtu.be/LBthlcD-lQw) — PixaForge Studio
+- 717,269 vistas · 2,980 subs · PT22M52S · [Cómo sobrevivió 8 años en una isla desierta | Historia real de supervivencia](https://youtu.be/E9SuwJ64ufQ) — TELLUS | Documentales 
+- 713,609 vistas · 6,930 subs · PT2M54S · [You are Alive Today Because of Dr. Yellapragada Subbarow #history #facts #motivation #indianhistory](https://youtu.be/FreBDSsqRVQ) — खोऽनन्तः
+- 703,646 vistas · 855 subs · PT23M11S · [The Untold Mystery of North Sentinel Island – दुनिया से अलग रहने वाला रहस्यमयी द्वीप।](https://youtu.be/9rDDYe3rps8) — Beyond History
+- 699,209 vistas · 5,890 subs · PT2M3S · [English: The people named after a German tribe](https://youtu.be/byl_4N18VhY) — Plain Sight
+- 697,875 vistas · 1,050 subs · PT1M57S · [Why Nazi Germany Had to Surrender Twice in 48 Hours #shorts](https://youtu.be/xaBKJOVBQCk) — Wartime History
+- 685,765 vistas · 6,160 subs · PT27M23S · [Whydah Gally: The Lost Pirate Treasure Mystery | True Story](https://youtu.be/96kxon68Ny4) — TenXplore
+- 675,846 vistas · 5,380 subs · PT1M3S · [Why This Princess Refused to Wear Saris #IndianRoyalty #HistoryFacts #FashionIcon](https://youtu.be/Iyw1kcMqnhs) — Elegance Evil
+- 606,169 vistas · 3,670 subs · PT2M36S · [How did New York, with no engineers and mostly shovels, dig a 363-mile river through the wilderness…](https://youtu.be/Z18KOcR2hYU) — Hold My Empire
+- 605,581 vistas · 3,750 subs · PT1M32S · [The Family Fight That Cut Charlemagne's Empire 👑🗺️  #history #europe #france #germany #shorts](https://youtu.be/G0xrHTOF4EE) — Geo Cartovia
 
 ## stickman
-- 2,744,909 vistas · 8,270 subs · PT15S · [Would you survive a punch from your pfp? 😭 | join dihcord in bio](https://youtu.be/XgaPM82b7X4) — JoMOG
-- 1,604,674 vistas · 4,680 subs · PT1M18S · [Could You Survive Ejecting From a Fighter Jet? ✈️](https://youtu.be/jvMYuGlz5vg) — radar hq
-- 1,582,897 vistas · 4,680 subs · PT1M16S · [Could You Survive The Top Gun Maverick Mission? ✈️](https://youtu.be/6I_5VjffwMU) — radar hq
-- 1,249,793 vistas · 8,270 subs · PT17S · [Would you survive a punch from your pfp? pt 2](https://youtu.be/LaBI3-dqvOI) — JoMOG
-- 917,816 vistas · 243 subs · PT3M32S · [How Long MCU Characters Can Survive Inside the Sun?](https://youtu.be/RblO9fOALkU) — NaLa_Data
-- 910,247 vistas · 2,760 subs · PT18S · [Ultra Realistic Horror Minecraft RTX 5090: How Long Can You Survive?](https://youtu.be/G68nJLMttn8) — Caarbo
-- 896,360 vistas · 2,030 subs · PT59S · [Kratos vs Doom Slayer: nadie esperaba este final #stickman #animation#godofwar#doomslayer](https://youtu.be/TZzHVJLMQQM) — StickClips
-- 762,472 vistas · 2,010 subs · PT44S · [Cómo sobrevivir al Chupacabras 🐐 #shorts](https://youtu.be/BpuQpgupkj8) — sobrevivirías con IA 
-- 688,339 vistas · 5,860 subs · PT32M6S · [Why You WOULDN'T Survive "A Quiet Place Part II"](https://youtu.be/c3lE94vlZlo) — Slice of Cinema
-- 606,894 vistas · 3,340 subs · PT1M27S · [¿Sobrevivirías a un día en los 80?](https://youtu.be/K7GcUbOuTLQ) — Lo Que Tuvimos
-- 596,332 vistas · 6,120 subs · PT2M20S · [El Silbón vs Krampus & Cerberus… Can You Survive Christmas Eve? 🔔 #shorts #horror](https://youtu.be/_slP4ubE5W8) — ClipCentral123
-- 579,380 vistas · 2,460 subs · PT2M42S · [You Were Born as a Terror Bird… Could You Survive? (Part1) #whatiffacts  #Kelenken #TerrorBird](https://youtu.be/VJlirpIiKOo) — Apex Reality 
-- 573,699 vistas · 1,280 subs · PT1M20S · [المهندس الذي خدع المديرين بفراغ صغير! #قصص #stickman #قصص_حقيقية #history #animation](https://youtu.be/nnA63rsACxc) — ماذا لو؟ | What If 🤯
-- 407,537 vistas · 957 subs · PT9M43S · [¿Sobreviviría el Cachalote en Cada Océano Prehistórico?](https://youtu.be/l7UBvIUHn0Q) — PrehistoriaExtrema
-- 350,211 vistas · 393 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
-- 303,703 vistas · 4,140 subs · PT31M36S · [Tres Días de Oscuridad: ¿Sobrevivirías al Apagón? | Película de Terror Animada](https://youtu.be/Adk4uhkByoE) — ¿Y Si Fueras Tú?
-- 286,570 vistas · 406 subs · PT8M54S · [¿Cuánto sobrevivirías en el espacio sin traje?](https://youtu.be/H28Wi3exzE8) — Datos Astronómicos 
-- 153,366 vistas · 4,120 subs · PT22S · [Cuánto SOBREVIVIRÍAS Comiendo SOLO SUSHI](https://youtu.be/7bBU2VVZUis) — Historiass Que Venden
-- 147,617 vistas · 2,950 subs · PT10M1S · [¿KOMI SAN PODRIA SOBREVIVIR A YANDERE SIMULATOR?](https://youtu.be/SfUIrZOzq7U) — Mr. Roc
-- 132,674 vistas · 605 subs · PT14M32S · [Rankeé Cada Payaso Asesino Según Tu Chance De Sobrevivir](https://youtu.be/Fz6ZnMAAOuo) — Ranking del Miedo
-- 70,400 vistas · 35 subs · PT1M28S · [Ever Wondered Why Roads Are Made of Tar? #stickman #animation](https://youtu.be/DezRPbpGkJs) — Outlasted
-- 67,086 vistas · 126 subs · PT1M20S · [Dobló su rifle... y esto fue lo que pasó 🤯 #stickman](https://youtu.be/-_Sc-p5LjiM) — Zonastick
-- 64,975 vistas · 5,400 subs · PT2M30S · [¿Sobrevivirías a un VOLCÁN en tu pueblo? 🌋 Parte 2 · Elige A o B #datoscuriosos #shorts](https://youtu.be/vbjB9P4Qj4A) — W-Studio 
-- 57,831 vistas · 393 subs · PT1M5S · [Why Roman Soldiers Stood on Their Shields #animation #stickman #funny #history #superpower #gaming](https://youtu.be/uEHrRXU6zrI) — Ifinity
-- 52,325 vistas · 5,400 subs · PT2M32S · [¿Sobrevivirías a un HURACÁN categoría 5? 🌀 Tú y tu gato | Elige A o B #datoscuriosos #shorts](https://youtu.be/Dson9buB-9M) — W-Studio 
+- 3,134,127 vistas · 8,980 subs · PT15S · [Would you survive a punch from your pfp? 😭 | join dihcord in bio](https://youtu.be/XgaPM82b7X4) — JoMOG
+- 1,671,236 vistas · 4,770 subs · PT1M16S · [Could You Survive The Top Gun Maverick Mission? ✈️](https://youtu.be/6I_5VjffwMU) — radar hq
+- 1,662,696 vistas · 4,770 subs · PT1M18S · [Could You Survive Ejecting From a Fighter Jet? ✈️](https://youtu.be/jvMYuGlz5vg) — radar hq
+- 1,339,840 vistas · 8,980 subs · PT17S · [Would you survive a punch from your pfp? pt 2](https://youtu.be/LaBI3-dqvOI) — JoMOG
+- 1,146,421 vistas · 292 subs · PT3M32S · [How Long MCU Characters Can Survive Inside the Sun?](https://youtu.be/RblO9fOALkU) — NaLa_Data
+- 989,745 vistas · 2,180 subs · PT59S · [Kratos vs Doom Slayer: nadie esperaba este final #stickman #animation#godofwar#doomslayer](https://youtu.be/TZzHVJLMQQM) — StickClips
+- 913,548 vistas · 3,160 subs · PT18S · [Ultra Realistic Horror Minecraft RTX 5090: How Long Can You Survive?](https://youtu.be/G68nJLMttn8) — Caarbo
+- 912,326 vistas · 782 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
+- 768,392 vistas · 2,250 subs · PT44S · [Cómo sobrevivir al Chupacabras 🐐 #shorts](https://youtu.be/BpuQpgupkj8) — sobrevivirías con IA 
+- 723,581 vistas · 3,920 subs · PT1M27S · [¿Sobrevivirías a un día en los 80?](https://youtu.be/K7GcUbOuTLQ) — Lo Que Tuvimos
+- 693,331 vistas · 1,800 subs · PT54S · [Şehrinin Meşhur Hayvanı Seni Kovalarsa Kurtulur musun? 🇹🇷](https://youtu.be/tyLqCIWORPI) — Vahşi Senaryo
+- 692,944 vistas · 6,140 subs · PT32M6S · [Why You WOULDN'T Survive "A Quiet Place Part II"](https://youtu.be/c3lE94vlZlo) — Slice of Cinema
+- 645,598 vistas · 1,420 subs · PT1M20S · [المهندس الذي خدع المديرين بفراغ صغير! #قصص #stickman #قصص_حقيقية #history #animation](https://youtu.be/nnA63rsACxc) — ماذا لو؟ | What If 🤯
+- 596,957 vistas · 6,190 subs · PT2M20S · [El Silbón vs Krampus & Cerberus… Can You Survive Christmas Eve? 🔔 #shorts #horror](https://youtu.be/_slP4ubE5W8) — ClipCentral123
+- 595,137 vistas · 6,140 subs · PT31M59S · [Why You WOULDN'T Survive "Krampus"](https://youtu.be/3QXa6ZNIwhs) — Slice of Cinema
+- 524,689 vistas · 6,140 subs · PT42M29S · [Why You WOULDN'T Survive "Hope"](https://youtu.be/rJIwNp1G4u4) — Slice of Cinema
+- 476,980 vistas · 1,100 subs · PT9M43S · [¿Sobreviviría el Cachalote en Cada Océano Prehistórico?](https://youtu.be/l7UBvIUHn0Q) — PrehistoriaExtrema
+- 318,524 vistas · 4,360 subs · PT31M36S · [Tres Días de Oscuridad: ¿Sobrevivirías al Apagón? | Película de Terror Animada](https://youtu.be/Adk4uhkByoE) — ¿Y Si Fueras Tú?
+- 154,012 vistas · 4,280 subs · PT22S · [Cuánto SOBREVIVIRÍAS Comiendo SOLO SUSHI](https://youtu.be/7bBU2VVZUis) — Historiass Que Venden
+- 148,569 vistas · 2,960 subs · PT10M1S · [¿KOMI SAN PODRIA SOBREVIVIR A YANDERE SIMULATOR?](https://youtu.be/SfUIrZOzq7U) — Mr. Roc
+- 145,166 vistas · 3,270 subs · PT59S · [How The Acoustic Guitar Was Invented #guitar #music #shorts](https://youtu.be/uL7te2I3cbs) — HistorSplained
+- 141,937 vistas · 640 subs · PT14M32S · [Rankeé Cada Payaso Asesino Según Tu Chance De Sobrevivir](https://youtu.be/Fz6ZnMAAOuo) — Ranking del Miedo
+- 139,140 vistas · 150 subs · PT51S · [Can The Dumbest Man Alive Survive The Titanic?](https://youtu.be/-TeVirbE6Rw) — DumbLuckJake
+- 135,898 vistas · 53 subs · PT1M28S · [Ever Wondered Why Roads Are Made of Tar? #stickman #animation](https://youtu.be/DezRPbpGkJs) — Outlasted
+- 67,091 vistas · 125 subs · PT1M20S · [Dobló su rifle... y esto fue lo que pasó 🤯 #stickman](https://youtu.be/-_Sc-p5LjiM) — Zonastick
+- 61,249 vistas · 198 subs · PT1M35S · [Su último blindaje no fue a una camioneta 💔 | Cobro de Piso E2 · Parte 3 (final)](https://youtu.be/yv92AxsCyt0) — STICK MAN 
+- 58,278 vistas · 782 subs · PT1M5S · [Why Roman Soldiers Stood on Their Shields #animation #stickman #funny #history #superpower #gaming](https://youtu.be/uEHrRXU6zrI) — Ifinity
+- 55,760 vistas · 2,180 subs · PT59S · [DC ganó el juicio… y Marvel se quedó con el nombre #historias #stickman #funny #humor #viral](https://youtu.be/Buwu60nxjvk) — StickClips
+- 52,400 vistas · 5,410 subs · PT2M32S · [¿Sobrevivirías a un HURACÁN categoría 5? 🌀 Tú y tu gato | Elige A o B #datoscuriosos #shorts](https://youtu.be/Dson9buB-9M) — W-Studio 
+- 52,395 vistas · 381 subs · PT58S · [The story of Achilles #achilles #greekmythology #history #stickman #story](https://youtu.be/lj-xmOjc8MQ) — History Guy
