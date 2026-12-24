@@ -1,0 +1,30 @@
+{
+ "id": "largo-casos2-4-challenger-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE CHALLENGER WARNING",
+ "escena": "fotos",
+ "plan": "casos2-4-challenger",
+ "lineas": [
+  "Number two. The man who tried to stop Challenger.",
+  "His name was Roger Boisjoly, and he was an engineer at the company that built the shuttle's rockets.",
+  "Each rocket was built in sections, and the joints were sealed with rubber rings. Boisjoly saw that, in the cold, the rubber got stiff and could let the fire through.",
+  "Six months earlier, he put it in writing: if it wasn't fixed, the result could be a catastrophe, with loss of human life.",
+  "Challenger carried a crew of seven. One of them was Christa McAuliffe, a teacher chosen among more than eleven thousand to give lessons from space.",
+  "January twenty-seventh, nineteen eighty-six. The next day's forecast is a cold that Florida hardly ever sees. Boisjoly and his colleagues ask them not to launch.",
+  "They argue on the phone with NASA for hours. And at one point, one of the bosses is told to take off his engineer's hat and put on his manager's hat.",
+  "The launch is approved.",
+  "In the morning, the tower is covered in ice.",
+  "Boisjoly didn't want to watch. A colleague talked him into it. When the ship cleared the tower, they thought they had been spared.",
+  "After seventy-three seconds, it broke apart. All seven died.",
+  "During the investigation, physicist Richard Feynman dipped a piece of that rubber in a glass of ice water. It stayed stiff. Boisjoly had been right.",
+  "He told the commission everything, and some at his company turned their backs on him. He spent the rest of his life teaching other engineers not to stay silent.",
+  "If you like these cases, subscribe, because number one is next. And that one ends well."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

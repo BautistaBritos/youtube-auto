@@ -1,0 +1,31 @@
+{
+ "id": "largo-casos2-5-apolo13-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "APOLO 13",
+ "escena": "fotos",
+ "plan": "casos2-5-apolo13",
+ "lineas": [
+  "Número uno. El Apolo trece.",
+  "Abril de mil novecientos setenta. Jim Lovell, Jack Swigert y Fred Haise viajan para ser los próximos en pisar la Luna.",
+  "Al tercer día, a más de trescientos mil kilómetros de la Tierra, sienten un golpe. Había explotado un tanque de oxígeno.",
+  "Todos recuerdan la frase: Houston, tenemos un problema. Pero no fue así. Lo que dijeron fue: Houston, tuvimos un problema. La película de Tom Hanks la cambió.",
+  "La nave principal se queda sin luz y sin aire. La única salida es mudarse al módulo lunar, que estaba hecho para dos personas durante dos días. Y ellos eran tres, y necesitaban cuatro.",
+  "Apagan casi todo. Adentro hace unos tres grados, y casi no toman agua.",
+  "Y aparece un enemigo peor: su propia respiración. El dióxido de carbono sube, y los filtros del módulo no alcanzan.",
+  "En la otra nave hay filtros de sobra. Pero son cuadrados, y el agujero es redondo.",
+  "En Houston, un equipo pone sobre la mesa lo mismo que hay a bordo: bolsas de plástico, cartón, una manguera de los trajes, y cinta adhesiva. Con eso, inventan un adaptador.",
+  "Se lo dictan por radio, paso a paso. Y esta es la foto real de lo que armaron allá arriba. El aire empezó a limpiarse.",
+  "Diecisiete de abril. La cápsula entra en la atmósfera, y la radio se corta. En Houston esperan en silencio, más de lo previsto.",
+  "Y entonces, tres paracaídas.",
+  "Los tres volvieron vivos.",
+  "¿Y la factura? La empresa que hizo el módulo lunar le mandó, en broma, la cuenta a la que hizo la otra nave. Por remolque: más de trescientos doce mil dólares.",
+  "¿Cuál de los cinco te sorprendió más? Contame en los comentarios. Y si querés más casos reales, ya sabés: hay uno nuevo todos los días."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

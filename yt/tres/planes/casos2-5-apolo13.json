@@ -1,0 +1,383 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "apolo13/apollo-13-launch-2",
+   "credito": [
+    "Foto real · despegue del Apolo 13",
+    "Real photo · Apollo 13 launch"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "sube",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cap": [
+    "1",
+    [
+     "APOLO 13",
+     "APOLLO 13"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "apolo13/nasa-7008012",
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "der",
+   "cartel": [
+    "ABRIL DE 1970",
+    "APRIL 1970"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "apolo13/apollo-13-moon-far-side-1",
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "y": 0.35,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 2,
+   "f": "apolo13/apollo-13-earth-from-space-1",
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "sale"
+  },
+  {
+   "l": 2,
+   "f": "apolo13/wiki-apollo-13-11",
+   "credito": [
+    "Foto real · la nave en la fábrica, 1969",
+    "Real photo · the ship at the factory, 1969"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6,
+   "fx": [
+    [
+     "disparo",
+     0.13,
+     0
+    ],
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "apolo13/nasa-s70-34902",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 3,
+   "f": "apolo13/nasa-s70-35368",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5,
+   "cartel": [
+    "«TUVIMOS UN PROBLEMA»",
+    "'WE'VE HAD A PROBLEM'"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "apolo13/apollo-13-lunar-module-3",
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 4,
+   "f": "apolo13/apollo-13-lunar-module-4",
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.45,
+   "cartel": [
+    "2 PERSONAS, 2 DÍAS",
+    "2 PEOPLE, 2 DAYS"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "apolo13/nasa-s70-34627",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "bn": 1,
+   "cartel": [
+    "3 GRADOS",
+    "38 °F"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "apolo13/nasa-7008012",
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "y": 0.7,
+   "z": 1.4,
+   "mov": "entra",
+   "bn": 1,
+   "fx": [
+    [
+     "latido",
+     0.16,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "apolo13/wiki-apollo-13-6",
+   "credito": [
+    "Foto real · el filtro a bordo, 15/4/1970",
+    "Real photo · the filter on board, April 15, 1970"
+   ],
+   "y": 0.6,
+   "z": 1.1,
+   "mov": "der",
+   "cartel": [
+    "CUADRADO vs. REDONDO",
+    "SQUARE vs. ROUND"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "apolo13/nasa-s70-34902",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.25,
+   "mov": "izq"
+  },
+  {
+   "l": 8,
+   "f": "apolo13/nasa-s70-35368",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.2,
+   "mov": "sale",
+   "a": 0.5
+  },
+  {
+   "l": 9,
+   "f": "apolo13/nasa-s70-35368",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der"
+  },
+  {
+   "l": 9,
+   "f": "apolo13/wiki-apollo-13-6",
+   "credito": [
+    "Foto real · el filtro a bordo, 15/4/1970",
+    "Real photo · the filter on board, April 15, 1970"
+   ],
+   "y": 0.45,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.45,
+   "fx": [
+    [
+     "brillo",
+     0.12,
+     0
+    ]
+   ],
+   "cartel": [
+    "LA FOTO REAL",
+    "THE REAL PHOTO"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "apolo13/wiki-apollo-13-1",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der",
+   "cartel": [
+    "17 DE ABRIL DE 1970",
+    "APRIL 17, 1970"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "apolo13/nasa-s70-35471",
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55,
+   "fx": [
+    [
+     "latido",
+     0.16,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 11,
+   "f": "apolo13/apollo-13-splashdown-3",
+   "credito": [
+    "Foto real · 17 de abril de 1970",
+    "Real photo · April 17, 1970"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "baja",
+   "fx": [
+    [
+     "aplauso",
+     0.12,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 12,
+   "f": "apolo13/apollo-13-recovery-iwo-jima-4",
+   "credito": [
+    "Foto real · 17 de abril de 1970",
+    "Real photo · April 17, 1970"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 13,
+   "f": "apolo13/apollo-13-lunar-module-3",
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "der"
+  },
+  {
+   "l": 13,
+   "f": "apolo13/nasa-7008012",
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "y": 0.6,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "REMOLQUE: US$ 312.421",
+    "TOWING: $312,421"
+   ]
+  },
+  {
+   "l": 14,
+   "f": "apolo13/apollo-13-recovery-iwo-jima-1",
+   "credito": [
+    "Foto real · 17 de abril de 1970",
+    "Real photo · April 17, 1970"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 14,
+   "f": "apolo13/apollo-13-splashdown-1",
+   "credito": [
+    "Foto real · 17 de abril de 1970",
+    "Real photo · April 17, 1970"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "sale",
+   "a": 0.5
+  }
+ ]
+}

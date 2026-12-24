@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos2-0-intro-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "Opening",
+ "escena": "fotos",
+ "plan": "casos2-0-intro",
+ "lineas": [
+  "Three prisoners who escaped from Alcatraz, and were never found.",
+  "A woman who convinced half the world that she was Anastasia.",
+  "An engineer who warned that Challenger could explode.",
+  "A thirty-second fire that most people survived.",
+  "And three astronauts, lost in space, who made it home thanks to a roll of duct tape.",
+  "Five real cases, with the real photos. We go from five to one, and number one ends with an absurd invoice."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

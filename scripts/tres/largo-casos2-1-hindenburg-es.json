@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-1-hindenburg-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "EL HINDENBURG",
+ "escena": "fotos",
+ "plan": "casos2-1-hindenburg",
+ "lineas": [
+  "Número cinco. El Hindenburg.",
+  "Era el dirigible más grande del mundo. Medía doscientos cuarenta y cinco metros, casi lo mismo que el Titanic, y cruzaba el Atlántico en unos dos días y medio.",
+  "Adentro parecía un hotel. Tenía camarotes, un comedor con manteles blancos y ventanas para mirar el mar desde arriba.",
+  "Y tenía algo increíble: una sala para fumar, con un solo encendedor eléctrico, a pocos metros de doscientos mil metros cúbicos de hidrógeno.",
+  "El hidrógeno se prende con una chispa. Lo habían diseñado para helio, que no arde, pero Estados Unidos no quiso venderlo.",
+  "Seis de mayo de mil novecientos treinta y siete. Con noventa y siete personas a bordo, llega a Nueva Jersey. Los fotógrafos lo están esperando.",
+  "Y de repente, fuego.",
+  "La cola cae primero. El resto se quema en poco más de treinta segundos.",
+  "Mirando estas fotos, uno piensa que no quedó nadie. Pero sesenta y dos personas salieron vivas.",
+  "Una de ellas tenía catorce años. Werner Franz era ayudante de cabina, y estaba rodeado de fuego cuando un tanque de agua se rompió y lo empapó entero.",
+  "Abrió una compuerta con los pies, saltó y salió corriendo. Vivió hasta los noventa y dos.",
+  "La investigación habló de una chispa de electricidad estática, pero nunca se pudo probar del todo.",
+  "Lo seguro es que ese día, en medio minuto, se terminó la era de los dirigibles."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

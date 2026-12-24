@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-2-anastasia-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE FALSE ANASTASIA",
+ "escena": "fotos",
+ "plan": "casos2-2-anastasia",
+ "lineas": [
+  "Number four. The woman who said she was Anastasia.",
+  "Russia, nineteen eighteen. The last tsar, his wife and their five children are prisoners in this house.",
+  "One night in July they are woken up, taken to the basement and shot. All of them.",
+  "But the government only admits to the death of the tsar. And so a rumor is born: that Anastasia, the youngest daughter, aged seventeen, had survived.",
+  "Berlin, February nineteen twenty. A young woman jumps into a canal, and a policeman pulls her out. She has no papers, and she will not say her name.",
+  "She spends almost two years in an asylum. They register her as Miss Unknown.",
+  "Until someone notices she looks like the tsar's family. And in the end she says yes: she is Anastasia.",
+  "Some relatives and friends of the Romanovs believed her. Others took one look and left outraged.",
+  "She went to court to be recognized. The case lasted decades, and the judges could not say yes or no. Hollywood even made a movie, and Ingrid Bergman won an Oscar for it.",
+  "She died in nineteen eighty-four, in the United States, without ever backing down. She was cremated, and the secret seemed lost.",
+  "But a hospital had kept a sample from an operation. In the nineties it was tested, and the DNA had nothing to do with the Romanovs.",
+  "It matched the family of Franziska Schanzkowska, a Polish factory worker who had vanished in Berlin, right in nineteen twenty.",
+  "And in two thousand seven, in a forest in the Urals, the two missing children of the tsar were found. Anastasia had never left Russia."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

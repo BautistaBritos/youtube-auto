@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-1-hindenburg-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE HINDENBURG",
+ "escena": "fotos",
+ "plan": "casos2-1-hindenburg",
+ "lineas": [
+  "Number five. The Hindenburg.",
+  "It was the biggest airship in the world. Eight hundred and four feet long, almost as long as the Titanic, and it crossed the Atlantic in about two and a half days.",
+  "Inside, it felt like a hotel. It had cabins, a dining room with white tablecloths, and windows to watch the sea from above.",
+  "And it had something unbelievable: a smoking room, with a single electric lighter, just yards away from seven million cubic feet of hydrogen.",
+  "Hydrogen lights up with a single spark. The ship was designed for helium, which doesn't burn, but the United States would not sell it.",
+  "May sixth, nineteen thirty-seven. With ninety-seven people on board, it reaches New Jersey. The photographers are waiting.",
+  "And suddenly, fire.",
+  "The tail drops first. The rest burns in a little more than thirty seconds.",
+  "Looking at these photos, you would think no one was left. But sixty-two people came out alive.",
+  "One of them was fourteen. Werner Franz was a cabin boy, and he was surrounded by fire when a water tank burst and soaked him completely.",
+  "He kicked open a hatch, jumped, and ran. He lived to be ninety-two.",
+  "The investigation pointed to a spark of static electricity, but it was never fully proven.",
+  "What is certain is that on that day, in half a minute, the age of the airship was over."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

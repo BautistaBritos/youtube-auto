@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-3-alcatraz-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "LA FUGA DE ALCATRAZ",
+ "escena": "fotos",
+ "plan": "casos2-3-alcatraz",
+ "lineas": [
+  "Número tres. La fuga de Alcatraz.",
+  "Alcatraz era la cárcel de la que nadie salía: una isla en la bahía de San Francisco, con agua helada y corrientes fuertes.",
+  "Pero en mil novecientos sesenta y uno, cuatro presos descubren algo: el cemento alrededor de la rejilla de ventilación se está pudriendo.",
+  "Son Frank Morris, los hermanos John y Clarence Anglin, y Allen West. Cavan durante meses, con cucharas y con un taladro casero hecho con el motor de una aspiradora.",
+  "Detrás de la pared hay un pasillo que nadie vigila. Ahí arriba arman su taller secreto.",
+  "Con más de cincuenta impermeables robados cosen una balsa y chalecos salvavidas. Y para engañar a los guardias, fabrican cabezas falsas, con pelo de verdad.",
+  "Once de junio de mil novecientos sesenta y dos, de noche. Los guardias pasan, cuentan las cabezas en las camas, y siguen de largo.",
+  "Pero Allen West no logra sacar la rejilla a tiempo. Los otros tres se van sin él.",
+  "Suben al techo, bajan por un caño, inflan la balsa y desaparecen en la niebla.",
+  "A la mañana encuentran las cabezas. En la bahía aparecen un remo y un salvavidas. A ellos no los encuentran nunca.",
+  "En mil novecientos setenta y nueve, el FBI cierra el caso: cree que se ahogaron. Pero los alguaciles federales nunca dejaron de buscarlos.",
+  "Y en dos mil trece, la policía de San Francisco recibe una carta. Dice: me llamo John Anglin, me escapé de Alcatraz, tengo ochenta y tres años, y tengo cáncer. Todos lo logramos esa noche, pero por poco.",
+  "Analizaron la letra, las huellas y el ADN, y no se pudo confirmar nada. ¿Vos qué creés: se ahogaron o lo lograron? Dejalo en los comentarios."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

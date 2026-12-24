@@ -1,0 +1,31 @@
+{
+ "id": "largo-casos2-5-apolo13-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "APOLLO 13",
+ "escena": "fotos",
+ "plan": "casos2-5-apolo13",
+ "lineas": [
+  "Number one. Apollo thirteen.",
+  "April, nineteen seventy. Jim Lovell, Jack Swigert and Fred Haise are on their way to the next landing on the Moon.",
+  "On the third day, two hundred thousand miles from Earth, they feel a bang. An oxygen tank had exploded.",
+  "Everyone remembers the line: Houston, we have a problem. But that is not what they said. They said: Houston, we've had a problem. The Tom Hanks movie changed it.",
+  "The main ship is running out of power and air. The only way out is to move into the lunar module, built for two people for two days. There were three of them, and they needed four.",
+  "They shut almost everything down. Inside it is about thirty-eight degrees, and they barely drink any water.",
+  "And a worse enemy shows up: their own breath. The carbon dioxide is rising, and the module's filters are not enough.",
+  "The other ship has plenty of filters. But they are square, and the hole is round.",
+  "In Houston, a team puts on the table exactly what they have on board: plastic bags, cardboard, a hose from the suits, and duct tape. With that, they invent an adapter.",
+  "They read it out by radio, step by step. And this is the real photo of what they built up there. The air began to clear.",
+  "April seventeenth. The capsule enters the atmosphere, and the radio goes dead. In Houston they wait in silence, longer than expected.",
+  "And then, three parachutes.",
+  "All three came back alive.",
+  "And the invoice? As a joke, the company that built the lunar module sent a bill to the company that built the other ship. For towing: more than three hundred and twelve thousand dollars.",
+  "Which of the five surprised you most? Tell me in the comments. And if you want more real cases, you know where to find us: there is a new one every day."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

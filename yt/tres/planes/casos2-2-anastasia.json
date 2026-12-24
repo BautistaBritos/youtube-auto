@@ -1,0 +1,316 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "anastasia/franziska-schanzkowska-1",
+   "credito": [
+    "Foto real · Franziska Schanzkowska",
+    "Real photo · Franziska Schanzkowska"
+   ],
+   "y": 0.66,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cap": [
+    "4",
+    [
+     "LA FALSA ANASTASIA",
+     "THE FALSE ANASTASIA"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "anastasia/tsarevich-alexei-nikolaevich-1",
+   "credito": [
+    "Foto real · la familia Románov",
+    "Real photo · the Romanov family"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 1,
+   "f": "anastasia/ipatiev-house-2",
+   "credito": [
+    "Foto real · la casa Ipátiev, 1918",
+    "Real photo · Ipatiev House, 1918"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 2,
+   "f": "anastasia/ipatiev-house-1",
+   "credito": [
+    "Foto real · la casa Ipátiev",
+    "Real photo · Ipatiev House"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq",
+   "fx": [
+    [
+     "golpe_grave",
+     0.22,
+     0
+    ]
+   ],
+   "bn": 1
+  },
+  {
+   "l": 3,
+   "f": "anastasia/nicholas-ii-family-1914-1",
+   "credito": [
+    "Foto real · la familia Románov",
+    "Real photo · the Romanov family"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 3,
+   "f": "anastasia/grand-duchess-anastasia-nikolaevna-1",
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "y": 0.74,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "¿SE HABÍA SALVADO?",
+    "HAD SHE SURVIVED?"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "anastasia/landwehrkanal-berlin-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.45,
+   "z": 1.0,
+   "mov": "izq",
+   "bn": 1,
+   "niebla": 0.25,
+   "cartel": [
+    "BERLÍN, 1920",
+    "BERLIN, 1920"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "anastasia/landwehrkanal-berlin-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.45,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.5,
+   "bn": 1,
+   "niebla": 0.25
+  },
+  {
+   "l": 5,
+   "f": "anastasia/franziska-schanzkowska-1",
+   "credito": [
+    "Foto real · Franziska Schanzkowska",
+    "Real photo · Franziska Schanzkowska"
+   ],
+   "y": 0.62,
+   "z": 1.25,
+   "mov": "sale",
+   "cartel": [
+    "LA SEÑORITA DESCONOCIDA",
+    "MISS UNKNOWN"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "anastasia/grand-duchess-anastasia-nikolaevna-1",
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "y": 0.76,
+   "z": 1.4,
+   "mov": "entra"
+  },
+  {
+   "l": 6,
+   "f": "anastasia/franziska-schanzkowska-1",
+   "credito": [
+    "Foto real · Franziska Schanzkowska",
+    "Real photo · Franziska Schanzkowska"
+   ],
+   "y": 0.7,
+   "z": 1.4,
+   "mov": "entra",
+   "a": 0.6,
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "anastasia/nicholas-ii-family-1914-3",
+   "credito": [
+    "Foto real · la familia de la reina Victoria, con el futuro zar, 1894",
+    "Real photo · Queen Victoria's family, with the future tsar, 1894"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 8,
+   "f": "anastasia/franziska-schanzkowska-3",
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "izq",
+   "cartel": [
+    "DÉCADAS DE JUICIO",
+    "DECADES IN COURT"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "anastasia/anna-anderson-anastasia-1",
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 9,
+   "f": "anastasia/anna-anderson-anastasia-2",
+   "credito": [
+    "Foto real · su tumba en Seeon, Alemania",
+    "Real photo · her grave in Seeon, Germany"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "campana",
+     0.1,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "anastasia/anna-anderson-anastasia-1",
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "y": 0.5,
+   "z": 1.3,
+   "mov": "sale"
+  },
+  {
+   "l": 10,
+   "f": "anastasia/franziska-schanzkowska-1",
+   "credito": [
+    "Foto real · Franziska Schanzkowska",
+    "Real photo · Franziska Schanzkowska"
+   ],
+   "y": 0.7,
+   "z": 1.2,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "EL ADN DIJO QUE NO",
+    "THE DNA SAID NO"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 11,
+   "f": "anastasia/franziska-schanzkowska-1",
+   "credito": [
+    "Foto real · Franziska Schanzkowska",
+    "Real photo · Franziska Schanzkowska"
+   ],
+   "y": 0.68,
+   "z": 1.6,
+   "mov": "sale"
+  },
+  {
+   "l": 12,
+   "f": "anastasia/ganina-yama-1",
+   "credito": [
+    "Foto ilustrativa · bosque de los Urales",
+    "Illustrative photo · a forest in the Urals"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der",
+   "niebla": 0.2,
+   "bn": 1
+  },
+  {
+   "l": 12,
+   "f": "anastasia/grand-duchess-anastasia-nikolaevna-2",
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "y": 0.74,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.6
+  }
+ ]
+}
