@@ -1,0 +1,24 @@
+{
+ "id": "escorpion-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "escorpion",
+ "title": "Higuita y el escorpión: la atajada más loca ni valía",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+16%"
+  ]
+ ],
+ "lineas": [
+  "Esta atajada ni siquiera valía.",
+  "Wembley, mil novecientos noventa y cinco. Inglaterra cero, Colombia cero.",
+  "Redknapp tira un centro que se va directo al arco. Una pelota fácil, para agarrarla con las manos.",
+  "Pero René Higuita tiene otra idea: se tira hacia adelante...",
+  "¡y la saca con los talones! El escorpión.",
+  "Suscribite, que falta lo mejor: el juez de línea ya tenía la bandera levantada.",
+  "La idea se la dieron unos chicos que hacían chilenas en la plaza. Y esperó cinco años la pelota justa.",
+  "¿Genio o loco? Comentalo.",
+  "Porque lo más increíble es que..."
+ ]
+}
