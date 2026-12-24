@@ -1,0 +1,24 @@
+{
+ "id": "pompeya-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "pompeya",
+ "title": "¿Cuánto durarías en Pompeya el día que explotó el volcán?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+18%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en Pompeya el día del volcán?",
+  "Pasado el mediodía, el Vesubio explota... y el cielo se pone negro.",
+  "Primera hora: llueven piedras. Son livianas, pero no paran.",
+  "Cinco horas: los techos se hunden por el peso.",
+  "Elegí rápido: ¿te escondés o corrés?",
+  "Si te escondiste, perdiste. Al amanecer llega una nube ardiente, más rápida que un auto.",
+  "Pero muchos de los que corrieron apenas empezó... se salvaron.",
+  "Suscribite y contame: ¿qué elegiste vos?",
+  "Y sin mentir:"
+ ]
+}
