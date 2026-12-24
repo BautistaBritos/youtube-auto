@@ -1,12 +1,53 @@
 {
  "ia": {
-  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (52bc5d5b-5659-4a3c-a1bc-5ae703d61896)\",\"code\":4006}],\"success\":false,",
-  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9a37af2e-feee-4684-a26b-3d8d460c3544)\",\"code\":4006}],\"success\":false,",
-  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4e7e22b5-be49-49d8-ba3d-1849dc3ed3ee)\",\"code\":4006}],\"success\":false,",
-  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f7557191-2302-4391-ae3b-7c1dae6b4728)\",\"code\":4006}],\"success\":false,"
+  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0d227766-c31b-4f11-8a60-a2e353e2e2a9)\",\"code\":4006}],\"success\":false,",
+  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (11b58764-27cd-4167-bfc8-a5c372310471)\",\"code\":4006}],\"success\":false,",
+  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bcc6b24e-728d-4de1-8cdd-1df853d0e9c0)\",\"code\":4006}],\"success\":false,",
+  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a35829f8-87fb-4071-a54a-81c305d9605c)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
-  "Charlie Chaplin portrait 1920": [],
+  "Charlie Chaplin portrait 1920": [
+   {
+    "archivo": "charlie-chaplin-portrait-1920-1.jpg",
+    "titulo": "File:Charlie Chaplin in unknown year.jpg",
+    "licencia": "Public domain",
+    "ancho": 1960,
+    "alto": 3030,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "between circa 1900 and circa 1920date QS",
+    "desc": "A photograph of Charlie Chaplin made ​​in the United States during his youth."
+   },
+   {
+    "archivo": "charlie-chaplin-portrait-1920-2.jpg",
+    "titulo": "File:Charlie Chaplin portrait Getty 1739411952.jpg",
+    "licencia": "Public domain",
+    "ancho": 2878,
+    "alto": 4101,
+    "autor": "Strauss-Peyton Studio",
+    "fecha": "1921",
+    "desc": "Portrait of Charles Chaplin."
+   },
+   {
+    "archivo": "charlie-chaplin-portrait-1920-3.jpg",
+    "titulo": "File:Charlie Chaplin portrait.jpg",
+    "licencia": "Public domain",
+    "ancho": 540,
+    "alto": 720,
+    "autor": "Strauss-Peyton Studio",
+    "fecha": "1921",
+    "desc": "Portrait of Charles Chaplin."
+   },
+   {
+    "archivo": "charlie-chaplin-portrait-1920-4.jpg",
+    "titulo": "File:Chaplin signed c1920 raw.jpg",
+    "licencia": "Public domain",
+    "ancho": 999,
+    "alto": 1652,
+    "autor": "Unknown",
+    "fecha": "circa 1920date QS:P,+1920-00-00T00:00:00",
+    "desc": "Posed publicity photo of Charlie Chaplin with autograph."
+   }
+  ],
   "Chaplin The Tramp 1915": [
    {
     "archivo": "chaplin-the-tramp-1915-1.jpg",
@@ -91,8 +132,90 @@
     "desc": "Film still from The Kid (1921) of Charles Chaplin for Charles Chaplin Productions"
    }
   ],
-  "Chaplin grave Corsier-sur-Vevey": [],
-  "Charlie Chaplin Oona": [],
+  "Chaplin grave Corsier-sur-Vevey": [
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-1.jpg",
+    "titulo": "File:Charles Chaplin and Oona Chaplin Grave in Corsier-sur-Vevey crop.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 866,
+    "alto": 560,
+    "autor": "Charles_Chaplin_and_Oona_Chaplin_Grave_in_Corsier-sur-Vevey.JPG: Philoum\nderivative work: ",
+    "fecha": "2010-07-22 21:11",
+    "desc": "These are the graves of Charles Chaplin and Oona Chaplin, his wife, in the graveyard of Corsier-sur-Vevey, Switzerland."
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-2.jpg",
+    "titulo": "File:Charles Chaplin and Oona Chaplin Grave in Corsier-sur-Vevey.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1024,
+    "alto": 768,
+    "autor": "Philoum",
+    "fecha": "2009-04-13",
+    "desc": "These are the graves of Charles Chaplin and Oona Chaplin, his wife, in the graveyard of Corsier-sur-Vevey, Switzerland."
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-3.jpg",
+    "titulo": "File:Chaplin grave.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2688,
+    "alto": 4032,
+    "autor": "Anonymous-anonym",
+    "fecha": "2026-09-04 13:47:11",
+    "desc": "Charlie Chaplin's gravestone at the Cimetière de Corsier-sur-Vevey. 2026"
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-4.jpg",
+    "titulo": "File:Charlie Chaplin grave.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2716,
+    "alto": 3441,
+    "autor": "Giramondo1 from Vila Isabel, Brasil",
+    "fecha": "2008-07-29 01:34",
+    "desc": "Charlie Chaplin's tomb is hidden away in a small, a bit hard to find cemetery near Vevey, Switzerland (Cimeti�re, Chemin sur le Cr�t, CH-1804 Corsier-sur-Vevey, Switzerland)"
+   }
+  ],
+  "Charlie Chaplin Oona": [
+   {
+    "archivo": "charlie-chaplin-oona-1.jpg",
+    "titulo": "File:Charlie Chaplin and Oona ONeill 1965.jpg",
+    "licencia": "CC0",
+    "ancho": 3360,
+    "alto": 2232,
+    "autor": "Evers, Joost / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteur Charlie Chaplin en zijn echtgenote op Schiphol"
+   },
+   {
+    "archivo": "charlie-chaplin-oona-2.jpg",
+    "titulo": "File:Oona and Charlie Chaplin 1944.JPG",
+    "licencia": "Public domain",
+    "ancho": 829,
+    "alto": 566,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1944",
+    "desc": "Oona O'Neill Chaplin and Charlie Chaplin, Hollywood, 1944."
+   },
+   {
+    "archivo": "charlie-chaplin-oona-3.jpg",
+    "titulo": "File:Charlie and Oona Chaplin, 1972.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2599,
+    "alto": 3864,
+    "autor": "Bill Varie, Los Angeles Times",
+    "fecha": "1972-04-08",
+    "desc": "Charlie Chaplin, with wife Oona waving to crowd upon arrival in Los Angeles"
+   },
+   {
+    "archivo": "charlie-chaplin-oona-4.jpg",
+    "titulo": "File:Charlie-Chaplin-Oona-and-Josephine-greeted-by-delegates-142344399841.jpg",
+    "licencia": "Public domain",
+    "ancho": 955,
+    "alto": 651,
+    "autor": "Gunnar Westerlind",
+    "fecha": "1964-11-03",
+    "desc": "Charlie Chaplin med hustrun Oona O'Neill och dottern Josephine Chaplin tas emot på Arlanda av Carl Albert Anderson."
+   }
+  ],
   "Corsier-sur-Vevey": [
    {
     "archivo": "corsier-sur-vevey-1.jpg",
@@ -177,6 +300,258 @@
     "desc": "Statue of Charlie Chaplin, who lived in the region for many years, in front of the Alimentarium on the Vevey lakefront promenade."
    }
   ],
-  "Charlie Chaplin 1965": []
+  "Charlie Chaplin 1965": [
+   {
+    "archivo": "charlie-chaplin-1965-1.jpg",
+    "titulo": "File:Charlie Chaplin (1965).jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1543,
+    "alto": 2057,
+    "autor": "Joost Evers / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteurs Charlie Chaplin en Peter Ustinov en hun echtgenotes op Schiphol. Aankomst Charlie Chaplin en echtgenote Oona O'Neill\n23 juni 1965"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-2.jpg",
+    "titulo": "File:Charlie Chaplin and Oona ONeill 1965.jpg",
+    "licencia": "CC0",
+    "ancho": 3360,
+    "alto": 2232,
+    "autor": "Evers, Joost / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteur Charlie Chaplin en zijn echtgenote op Schiphol"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-3.jpg",
+    "titulo": "File:Michael Chaplin trade ad.png",
+    "licencia": "Public domain",
+    "ancho": 648,
+    "alto": 415,
+    "autor": "London Records",
+    "fecha": "1965-05-25",
+    "desc": "trade ad for Michael Chaplin in 1965"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-4.jpg",
+    "titulo": "File:Charlie Chaplin krijgt in het Congresgebouw de Erasmusprijs uitgereikt. Van link, Bestanddeelnr 019-0619.jpg",
+    "licencia": "CC0",
+    "ancho": 2835,
+    "alto": 3531,
+    "autor": "Jack de Nijs for Anefo",
+    "fecha": "1965-06-24",
+    "desc": "Collectie / Archief : Fotocollectie Elsevier\nReportage / Serie : [ onbekend ]\nBeschrijving : Charlie Chaplin krijgt in het Congresgebouw de Erasmusprijs uitgereikt. Van links naar rechts: Charlie Chaplin, prins Bernhard, koningin Juliana, prinses Beatrix\nDatum"
+   }
+  ],
+  "open grave cemetery": [
+   {
+    "archivo": "open-grave-cemetery-1.jpg",
+    "titulo": "File:White and golden graves in a Buddhist cemetery at sunrise in Vang Vieng, Laos.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 6398,
+    "alto": 3999,
+    "autor": "Basile Morin",
+    "fecha": "2020-06-24 05:42:01",
+    "desc": "White and golden graves in a row in a Buddhist cemetery at sunrise with the karst mountains of Vang Vieng, Vientiane Province, Laos."
+   },
+   {
+    "archivo": "open-grave-cemetery-2.jpg",
+    "titulo": "File:Cemetery Novodevichy, Vasily Timofeev grave.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2221,
+    "alto": 1474,
+    "autor": "Pierre André Leclercq",
+    "fecha": "2013-03-31 07:46:15",
+    "desc": "Vasily Timofeev grave Novodevichy convent \n\n\n\n\nThis is a photo of a cultural heritage object in Russia, number: 7710525043 (category)\n\n\n\n\nThis template and pages using it are maintained by the Russian WLM team. Please read the guidelines before making any chan"
+   },
+   {
+    "archivo": "open-grave-cemetery-3.jpg",
+    "titulo": "File:2009 - Laeken - Grave galleries.jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 2960,
+    "alto": 1942,
+    "autor": "P.J.L Laurens",
+    "fecha": "2009-07-25",
+    "desc": "Civil Crypt of the cemetery of Laeken (Brussels), Belgium. (This is NOT the Royal Crypt!!)"
+   },
+   {
+    "archivo": "open-grave-cemetery-4.jpg",
+    "titulo": "File:Open grave, Highgate Cemetery - geograph.org.uk - 1586924.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 480,
+    "alto": 640,
+    "autor": "Oxyman",
+    "fecha": "2009-10-14",
+    "desc": "Open grave, Highgate Cemetery Be wary of the man in the ticket booth, this is where he sleeps at night."
+   }
+  ],
+  "cemetery fog": [
+   {
+    "archivo": "cemetery-fog-1.jpg",
+    "titulo": "File:Snow-covered Saint-Charles Cemetery 6.jpg",
+    "licencia": "CC0",
+    "ancho": 8256,
+    "alto": 5504,
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "fecha": "2022-12-31 15:45:13",
+    "desc": "Snow-covered Saint-Charles Cemetery in Quebec City. Photographed at Parc linéaire de la rivière Saint-Charles."
+   },
+   {
+    "archivo": "cemetery-fog-2.jpg",
+    "titulo": "File:Cemetery Fog - New Orleans November 2020.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 3988,
+    "alto": 2991,
+    "autor": "Bart Everson",
+    "fecha": "2020-11-11 06:06:42",
+    "desc": "Cemetery Fog - New Orleans November 2020"
+   },
+   {
+    "archivo": "cemetery-fog-3.jpg",
+    "titulo": "File:Great Cemetery in the fog 04.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1944,
+    "alto": 2592,
+    "autor": "Андрей Романенко",
+    "fecha": "2022-11-14 11:49:13",
+    "desc": "Great Cemetery in the fog"
+   },
+   {
+    "archivo": "cemetery-fog-4.jpg",
+    "titulo": "File:Great Cemetery in the fog 02.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2592,
+    "alto": 1944,
+    "autor": "Андрей Романенко",
+    "fecha": "2022-11-14 12:00:51",
+    "desc": "Great Cemetery in the fog"
+   }
+  ],
+  "telephone booth Switzerland": [
+   {
+    "archivo": "telephone-booth-switzerland-1.jpg",
+    "titulo": "File:Swiss payphones.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 1970,
+    "alto": 2247,
+    "autor": "Vitaly Volkov, Волков Виталий Сергеевич (user kneiphof)",
+    "fecha": "2007-08-05",
+    "desc": "Payphone booths in the central train station of Basel, Switzerland."
+   },
+   {
+    "archivo": "telephone-booth-switzerland-2.jpg",
+    "titulo": "File:A Swiss Public Telephone Booth - panoramio.jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 3648,
+    "alto": 2736,
+    "autor": "BMPanoramio",
+    "fecha": "Taken on 10 March 2010",
+    "desc": "A Swiss Public Telephone Booth"
+   },
+   {
+    "archivo": "telephone-booth-switzerland-3.jpg",
+    "titulo": "File:Public bookcase phone booth Cham.jpg",
+    "licencia": "CC0",
+    "ancho": 1759,
+    "alto": 2899,
+    "autor": "Datendelphin",
+    "fecha": "2019-02-01",
+    "desc": "Public bookcase in a disused phone booth"
+   },
+   {
+    "archivo": "telephone-booth-switzerland-4.jpg",
+    "titulo": "File:Büsingen am Hochrhein Swiss and German Telephone Booth.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1600,
+    "alto": 2400,
+    "autor": "Davidmoerike",
+    "fecha": "2008-05-22",
+    "desc": "Swiss and German Telephone Booth at Büsingen am Hochrhein"
+   }
+  ],
+  "phone booth night": [
+   {
+    "archivo": "phone-booth-night-1.jpg",
+    "titulo": "File:Phone booth in Vienna.jpg",
+    "licencia": "CC0",
+    "ancho": 2448,
+    "alto": 3264,
+    "autor": "Kaldari",
+    "fecha": "2017-05-21 22:43:48",
+    "desc": "A phone booth in Vienna"
+   },
+   {
+    "archivo": "phone-booth-night-2.jpg",
+    "titulo": "File:Phone booth (12533352535).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 3264,
+    "alto": 4928,
+    "autor": "Fabian  Reus from Tokyo, Japan",
+    "fecha": "Taken on 14 February 2014, 20:17",
+    "desc": "Phone booth"
+   },
+   {
+    "archivo": "phone-booth-night-3.jpg",
+    "titulo": "File:The Modern Phone Booth (44433092781).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 4283,
+    "alto": 6424,
+    "autor": "Kaleb Kloppe",
+    "fecha": "2018-09-02 14:07",
+    "desc": "The Modern Phone Booth"
+   },
+   {
+    "archivo": "phone-booth-night-4.jpg",
+    "titulo": "File:The Modern Phone Booth (43337657875).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2025,
+    "alto": 3054,
+    "autor": "Kaleb Kloppe",
+    "fecha": "2018-08-24 15:39",
+    "desc": "Ektar 100\n85mm F/1.2L II\n\nEos Elan IIe"
+   }
+  ],
+  "corn field fog": [
+   {
+    "archivo": "corn-field-fog-1.jpg",
+    "titulo": "File:Corn Field in a Village of Dailekh District of Nepal.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2256,
+    "alto": 4013,
+    "autor": "Kuber Rana Magar",
+    "fecha": "2021-07-19 09:00:47",
+    "desc": "Early morning foggy scenery of a village in Dailekh district of Nepal after rain"
+   },
+   {
+    "archivo": "corn-field-fog-2.jpg",
+    "titulo": "File:EARLY MORNING FOG CARPETS CLOTHIER, WEST VIRGINIA, NEAR MADISON. IT IS A FAMILIAR OCCURRENCE IN THE HILLY TERRAIN OF... - NARA - 556425.jpg",
+    "licencia": "Public domain",
+    "ancho": 2030,
+    "alto": 3000,
+    "autor": "Jack Corn",
+    "fecha": "April 1974date QS:P571,+1974-04-00T00:00",
+    "desc": ""
+   },
+   {
+    "archivo": "corn-field-fog-3.jpg",
+    "titulo": "File:EARLY MORNING FOG CARPETS CLOTHIER, WEST VIRGINIA, NEAR MADISON. IT IS A FAMILIAR OCCURRENCE IN THE HILLY TERRAIN OF... - NARA - 556425.tif",
+    "licencia": "Public domain",
+    "ancho": 2030,
+    "alto": 3000,
+    "autor": "Jack Corn",
+    "fecha": "April 1974date QS:P571,+1974-04-00T00:00",
+    "desc": ""
+   },
+   {
+    "archivo": "corn-field-fog-4.jpg",
+    "titulo": "File:Last glimpse of the sun in 2008 - geograph.org.uk - 1110132.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 640,
+    "alto": 480,
+    "autor": "Jonathan Billinger",
+    "fecha": "2008-12-31",
+    "desc": "Last glimpse of the sun in 2008 Approaching the Storey Arms car park on the Corn Du path (Beacons Way).\nThe sun is setting behind Fan Fawr. We are also entering the upper levels of freezing fog."
+   }
+  ],
+  "maize field Switzerland": []
  }
 }

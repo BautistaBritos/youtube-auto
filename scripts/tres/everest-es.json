@@ -1,0 +1,24 @@
+{
+ "id": "everest-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "everest",
+ "title": "¿Cuánto durarías en la cima del Everest sin oxígeno?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+18%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en la cima del Everest?",
+  "Casi nueve mil metros de altura. En cada respiro te entra un tercio del oxígeno.",
+  "Si aparecieras ahí de golpe, durarías minutos.",
+  "Primero ves borroso. Después pensás lento. Y después... se apaga todo.",
+  "Por eso, en mil novecientos setenta y ocho, los médicos decían en la tele que subir sin oxígeno era imposible.",
+  "Reinhold Messner y Peter Habeler fueron igual. ¡Y llegaron a la cima!",
+  "Dos años después, Messner volvió a subir. Pero solo.",
+  "Suscribite y elegí: ¿a dónde vamos en el próximo?",
+  "Y ahora, sé sincero:"
+ ]
+}

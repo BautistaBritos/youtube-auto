@@ -1,0 +1,24 @@
+{
+ "id": "everest-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "everest",
+ "title": "How Long Would You Last on Top of Everest Without Oxygen?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last on top of Everest?",
+  "Twenty-nine thousand feet up. Every breath gives you a third of the oxygen.",
+  "If you suddenly appeared up there, you'd last minutes.",
+  "First, your vision blurs. Then you think slowly. And then... lights out.",
+  "That's why, in nineteen seventy-eight, doctors said on TV that climbing it without oxygen was impossible.",
+  "Reinhold Messner and Peter Habeler went anyway. And they reached the top!",
+  "Two years later, Messner climbed it again. But alone.",
+  "Subscribe and choose: where do we go next?",
+  "And now, be honest:"
+ ]
+}
