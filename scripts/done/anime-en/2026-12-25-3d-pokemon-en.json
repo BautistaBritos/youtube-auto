@@ -72,5 +72,14 @@
     "name": "Anime Secrets",
     "n": 2
   },
-  "publish_at": "2026-12-25T22:30:00Z"
+  "publish_at": "2026-12-25T22:30:00Z",
+  "result": {
+    "short_ids": [
+      "VvJbstkJ21E"
+    ],
+    "rendered_at": "2026-12-24T02:16:32Z",
+    "publish_at": {
+      "VvJbstkJ21E": "2026-12-25T22:30:00Z"
+    }
+  }
 }
