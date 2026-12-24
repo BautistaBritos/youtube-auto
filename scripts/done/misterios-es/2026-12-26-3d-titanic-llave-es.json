@@ -68,5 +68,14 @@
       "plan": "titanic"
     }
   ],
-  "publish_at": "2026-12-26T21:00:00Z"
+  "publish_at": "2026-12-26T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "6uTtwelDz3E"
+    ],
+    "rendered_at": "2026-12-24T03:54:42Z",
+    "publish_at": {
+      "6uTtwelDz3E": "2026-12-26T21:00:00Z"
+    }
+  }
 }
