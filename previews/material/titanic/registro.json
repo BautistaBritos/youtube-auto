@@ -1,17 +1,17 @@
 {
  "ia": {
-  "r-pasarela.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7834535a-0f69-42bf-a9e1-dcf633c6a978)\",\"code\":4006}],\"success\":false,",
-  "r-bolsillo.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (571d5c90-d2d4-43fb-ba4a-5fff282231e7)\",\"code\":4006}],\"success\":false,",
-  "r-armario.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (163f50fa-0671-4cc8-b285-5dcec52834b0)\",\"code\":4006}],\"success\":false,",
-  "r-binoculares.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (76bdd074-6e92-48c8-a5a6-eca302126dd0)\",\"code\":4006}],\"success\":false,",
-  "r-barco-noche.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (739207cb-d6d8-4f4c-9bc0-b640577eb9d6)\",\"code\":4006}],\"success\":false,",
-  "r-mar.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (af4f60cc-b733-49d9-b9cc-ecc47cc8223d)\",\"code\":4006}],\"success\":false,",
-  "r-ojos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ffc17e71-a41d-4fcd-aa24-ecb7052d4b6b)\",\"code\":4006}],\"success\":false,",
-  "r-iceberg.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (6239a063-bd7f-44bf-90d1-84f481edba8c)\",\"code\":4006}],\"success\":false,",
+  "r-pasarela.jpg": "sin cupo (no se intentó)",
+  "r-bolsillo.jpg": "sin cupo (no se intentó)",
+  "r-armario.jpg": "sin cupo (no se intentó)",
+  "r-binoculares.jpg": "sin cupo (no se intentó)",
+  "r-barco-noche.jpg": "sin cupo (no se intentó)",
+  "r-mar.jpg": "sin cupo (no se intentó)",
+  "r-ojos.jpg": "sin cupo (no se intentó)",
+  "r-iceberg.jpg": "sin cupo (no se intentó)",
   "r-campana.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (126d6206-18a0-42f9-b617-adf88ad9f766)\",\"code\":4006}],\"success\":false,",
-  "r-choque.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (aa9522f7-c144-4942-a222-d99e978654c6)\",\"code\":4006}],\"success\":false,",
+  "r-choque.jpg": "sin cupo (no se intentó)",
   "r-lejos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9242a6bb-a519-40dd-a433-11b8979fffd5)\",\"code\":4006}],\"success\":false,",
-  "r-subasta.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (eef840a3-a941-41f7-9005-b21cc139eb27)\",\"code\":4006}],\"success\":false,"
+  "r-subasta.jpg": "sin cupo (no se intentó)"
  },
  "commons": {
   "Titanic iceberg 1912 photograph": [
