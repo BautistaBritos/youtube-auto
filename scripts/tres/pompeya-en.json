@@ -1,0 +1,24 @@
+{
+ "id": "pompeya-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "pompeya",
+ "title": "How long would you last in Pompeii on eruption day?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last in Pompeii on eruption day?",
+  "Just after midday, Vesuvius explodes... and the sky turns black.",
+  "First hour: it rains stones. They're light, but they never stop.",
+  "Five hours: roofs collapse under the weight.",
+  "Choose fast: do you hide, or do you run?",
+  "If you hid, you lost. At dawn, a burning cloud arrives, faster than a car.",
+  "But many of those who ran as soon as it started... made it out.",
+  "Subscribe and tell me: which one did you choose?",
+  "And be honest:"
+ ]
+}
