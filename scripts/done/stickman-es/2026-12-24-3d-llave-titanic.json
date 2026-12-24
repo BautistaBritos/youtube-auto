@@ -67,5 +67,14 @@
       ],
       "credits": []
     }
-  ]
+  ],
+  "result": {
+    "short_ids": [
+      "eza0UKUPO10"
+    ],
+    "rendered_at": "2026-12-24T00:25:17Z",
+    "publish_at": {
+      "eza0UKUPO10": "2026-12-24T12:19:00Z"
+    }
+  }
 }
