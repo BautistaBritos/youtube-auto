@@ -1,0 +1,23 @@
+{
+ "id": "battiston-en",
+ "lang": "en",
+ "channel": "futbol-en",
+ "escena": "battiston",
+ "title": "He Knocked a Player Out at the World Cup and Got No Foul",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "This goalkeeper knocked a rival out cold, and got no foul!",
+  "World Cup, nineteen eighty two. Semifinal: France against West Germany.",
+  "Battiston is alone in front of the goal. Schumacher comes out, jumps sideways, and crashes right into him!",
+  "He lost two teeth, hurt a vertebra, and left on a stretcher.",
+  "Red card? Yellow? Penalty? Subscribe. The referee gave, a goal kick!",
+  "And the worst part: it went to penalties, and who saved two? Schumacher! Germany, to the final.",
+  "Straight red or fair play? Comment below.",
+  "In France, they still can not believe it:"
+ ]
+}

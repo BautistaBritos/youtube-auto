@@ -1,0 +1,23 @@
+{
+ "id": "fideos-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "fideos",
+ "title": "Marco Polo no llevó los fideos de China a Italia",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Marco Polo no llevó los fideos de China a Italia.",
+  "Te lo contaron mil veces: viaja a China, prueba los fideos y los trae en el barco.",
+  "¿El problema? Volvió en mil doscientos noventa y cinco, ¡y en Italia ya comían fideos!",
+  "Un siglo antes de que él naciera, un geógrafo escribió que en Sicilia los fabricaban y los mandaban en barco a todos lados.",
+  "Y en Génova anotaron las cosas que dejó un soldado: ¡una canasta de macarrones! Suscribite.",
+  "¿Y de dónde salió el cuento? ¡De una revista de fabricantes de fideos de Estados Unidos!",
+  "¿Fideos con salsa o con manteca? Comentalo.",
+  "Y en la próxima cena, contales a todos:"
+ ]
+}
