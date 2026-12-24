@@ -147,13 +147,16 @@ def process(path: Path, do_upload: bool) -> bool:
     # Progreso guardado (si una corrida anterior subió algo y se cortó por cuota, se retoma)
     result = data.get("result_partial") or {}
     result.setdefault("short_ids", [])
-    has_long = bool(data.get("segments"))
+    has_long = bool(data.get("segments") or data.get("partes"))
     long_mp4 = out / "video.mp4"
     info, thumb = {"duration": 0, "credits": []}, None
 
     # Video largo (si el guion lo tiene y todavía no se subió)
     if has_long and not result.get("video_id"):
-        if data.get("engine") == "stickman":
+        if data.get("partes"):
+            from .tres.largo import miniatura, render_largo
+            info = render_largo(data, ch, work / "long", long_mp4, log)
+        elif data.get("engine") == "stickman":
             from .stickman.engine import render_short as render_stick
             long_spec = {"segments": data["segments"], "music": data.get("music"), "title": data.get("title", ""),
                          "voice_rate": data.get("voice_rate") or ch.get("voice_rate"),
@@ -166,7 +169,10 @@ def process(path: Path, do_upload: bool) -> bool:
             info = render_mun(long_spec, ch, LONG_SIZE, work / "long", long_mp4, log, hook_title=data.get("hook"))
         else:
             info = render(data["segments"], ch, LONG_SIZE, work / "long", long_mp4, cache, log)
-        thumb = make_thumbnail(info["clean_frame"], data["thumbnail_text"], out / "thumbnail.jpg", accent)
+        if data.get("partes"):
+            thumb = miniatura(data["mini"], out / "thumbnail.jpg", lang)
+        else:
+            thumb = make_thumbnail(info["clean_frame"], data["thumbnail_text"], out / "thumbnail.jpg", accent)
         if data.get("stick_thumb"):  # miniatura dibujada (stickman)
             from .stickman.thumb import make_stick_thumb
             thumb = make_stick_thumb(data["stick_thumb"], out / "thumbnail.jpg", accent)
@@ -213,10 +219,14 @@ def process(path: Path, do_upload: bool) -> bool:
     hs = [h if h.startswith("#") else "#" + h for h in data.get("hashtags", [])]
     description = data.get("description", "").strip()
     eng = engagement(ch["id"], lang, data.get("comment_q"))
+    if info.get("capitulos"):
+        description += "\n\n" + info["capitulos"]
     if eng:
         description += "\n\n" + eng
     if hs:  # hasta 15 (más de 15 = YouTube ignora todos); los 3 primeros se ven arriba del título
         description += "\n\n" + " ".join(hs[:15])
+    if info.get("creditos_texto"):
+        description += "\n\n" + info["creditos_texto"]
     credits = sorted(set(info["credits"] + [c for *_, si in shorts for c in si["credits"]]))
     if credits:
         hdr = CREDITS_HDR.get(lang, 'Credits:') if data.get("engine") not in ("stickman", "muneco") else ("Créditos:" if lang == "es" else "Credits:")
@@ -236,9 +246,12 @@ def process(path: Path, do_upload: bool) -> bool:
         sched = ch.get("upload", {}).get("schedule_utc", {}) or {}
         try:
             if has_long and not result.get("video_id"):
+                ahora = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + 1200))
+                slot = data["publish_at"] if (data.get("publish_at") or "") > ahora else next_slot(sched.get("long"))
                 result["video_id"] = long_id = upload_video(
-                    yt, long_mp4, data["title"], description, data.get("tags", []), ch, thumb,
-                    next_slot(sched.get("long")), log)
+                    yt, long_mp4, data["title"], description, data.get("tags", []), ch, thumb, slot, log, ia=bool(info.get("ia")))
+                if slot:
+                    result.setdefault("publish_at", {})[long_id] = slot
                 save_partial()
             times = sched.get("shorts", []) or []
             for j, sh, sp, si in shorts:

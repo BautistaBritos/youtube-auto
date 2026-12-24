@@ -1,0 +1,97 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  3,
+  3,
+  4,
+  5
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "titanic/rms-titanic-departing-southampton-2",
+   "arch": 1,
+   "mov": "entra",
+   "golpe": true
+  },
+  {
+   "l": 1,
+   "f": "einstein/albert-einstein-1947-1",
+   "arch": 1,
+   "y": 0.66,
+   "z": 1.1,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "chaplin/chaplin-the-tramp-1915-4",
+   "arch": 1,
+   "y": 0.68,
+   "z": 1.05,
+   "mov": "sale"
+  },
+  {
+   "l": 3,
+   "f": "stonehenge/stonehenge-trilithon-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der"
+  },
+  {
+   "l": 3,
+   "a": 0.52,
+   "f": "tsunami/file-2004-tsunami-jpg-1",
+   "credito": [
+    "Foto real · Tailandia, 2004",
+    "Real photo · Thailand, 2004"
+   ],
+   "mov": "entra",
+   "y": 0.45
+  },
+  {
+   "l": 4,
+   "f": "titanic/ned-parfett-titanic-newspaper-boy-1",
+   "arch": 1,
+   "mov": "entra",
+   "y": 0.48,
+   "cartel": [
+    "CINCO CASOS REALES",
+    "FIVE REAL CASES"
+   ]
+  },
+  {
+   "l": 4,
+   "a": 0.5,
+   "f": "stonehenge/stonehenge-1877-1",
+   "arch": 1,
+   "mov": "izq"
+  },
+  {
+   "l": 5,
+   "f": "einstein/einstein-house-mercer-street-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "der",
+   "niebla": 0.3
+  },
+  {
+   "l": 5,
+   "a": 0.45,
+   "f": "titanic/titanic-wreck-bow-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "niebla": 0.3,
+   "golpe": true
+  }
+ ]
+}

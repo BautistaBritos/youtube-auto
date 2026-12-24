@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos1-0-intro-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "Apertura",
+ "escena": "fotos",
+ "plan": "casos1-0-intro",
+ "lineas": [
+  "Una llave que se fue del Titanic en el bolsillo equivocado.",
+  "El cerebro de Einstein, escondido más de veinte años.",
+  "El cuerpo de Chaplin, robado para pedir rescate.",
+  "Una piedra de seis toneladas que cruzó un país entero, y una nena de diez años que le ganó a un tsunami.",
+  "Son cinco casos reales. Están documentados, y aun así cuesta creerlos.",
+  "Van del cinco al uno. Y en el número uno hay un detalle que casi nadie cuenta."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

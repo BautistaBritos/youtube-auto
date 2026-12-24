@@ -1,0 +1,360 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  5,
+  6,
+  8,
+  10,
+  14
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "titanic/llave--flux-2-klein-9b",
+   "mov": "entra",
+   "y": 0.5,
+   "golpe": true,
+   "polvo": 2,
+   "cap": [
+    "1",
+    [
+     "LA LLAVE DEL TITANIC",
+     "THE TITANIC KEY"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "titanic/rms-titanic-1912-3",
+   "arch": 1,
+   "mov": "der",
+   "cartel": [
+    "SOUTHAMPTON · 9 DE ABRIL DE 1912",
+    "SOUTHAMPTON · APRIL 9, 1912"
+   ]
+  },
+  {
+   "l": 1,
+   "a": 0.5,
+   "f": "titanic/rms-titanic-1912-2",
+   "arch": 1,
+   "mov": "entra",
+   "y": 0.45
+  },
+  {
+   "l": 2,
+   "f": "titanic/titanic-bridge-captain-smith-1912-1",
+   "arch": 1,
+   "x": 0.42,
+   "y": 0.68,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "a": 0.4,
+   "f": "titanic/david-blair-ship-officer-1",
+   "arch": 1,
+   "y": 0.82,
+   "z": 1.05,
+   "mov": "entra",
+   "cartel": [
+    "EL OFICIAL DAVID BLAIR",
+    "OFFICER DAVID BLAIR"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "titanic/titanic-grand-staircase-olympic-1",
+   "bn": 1,
+   "credito": [
+    "Foto real · Olympic, barco gemelo",
+    "Real photo · Olympic, sister ship"
+   ],
+   "mov": "sale",
+   "y": 0.55
+  },
+  {
+   "l": 3,
+   "a": 0.6,
+   "f": "titanic/llave--flux-2-klein-9b",
+   "mov": "entra",
+   "z": 1.2,
+   "polvo": 2,
+   "fx": [
+    [
+     "llave",
+     0.35,
+     0.4
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "titanic/crow-s-nest-ship-mast-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.55,
+   "mov": "sube",
+   "cartel": [
+    "EL PUESTO DEL VIGÍA",
+    "THE CROW'S NEST"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "titanic/rms-titanic-departing-southampton-3",
+   "arch": 1,
+   "mov": "der",
+   "fx": [
+    [
+     "bocina",
+     0.25,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "a": 0.4,
+   "f": "titanic/frederick-fleet-1912-1",
+   "arch": 1,
+   "y": 0.6,
+   "mov": "entra",
+   "cartel": [
+    "SIN BINOCULARES",
+    "NO BINOCULARS"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "titanic/rms-titanic-departing-southampton-4",
+   "arch": 1,
+   "mov": "izq",
+   "ex": 0.7,
+   "cartel": [
+    "14 DE ABRIL · 23:39",
+    "APRIL 14 · 11:39 PM"
+   ]
+  },
+  {
+   "l": 6,
+   "a": 0.45,
+   "f": "titanic/titanic-iceberg-1912-photograph-4",
+   "arch": 1,
+   "mov": "entra",
+   "ex": 0.8,
+   "niebla": 0.3,
+   "amb": [
+    [
+     "viento",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "titanic/vigia--flux-2-klein-9b",
+   "mov": "entra",
+   "y": 0.62,
+   "amb": [
+    [
+     "viento",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "a": 0.55,
+   "f": "titanic/frederick-fleet-1912-4",
+   "arch": 1,
+   "y": 0.68,
+   "mov": "entra",
+   "fx": [
+    [
+     "campana",
+     0.4,
+     0.7
+    ],
+    [
+     "campana",
+     0.4,
+     1.25
+    ],
+    [
+     "campana",
+     0.4,
+     1.8
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "titanic/titanic-iceberg-1912-photograph-1",
+   "arch": 1,
+   "mov": "entra",
+   "golpe": true,
+   "z": 1.1
+  },
+  {
+   "l": 9,
+   "f": "titanic/willy-st-wer-titanic-2",
+   "credito": [
+    "Dibujo de 1912",
+    "1912 drawing"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "golpe": true,
+   "y": 0.55
+  },
+  {
+   "l": 9,
+   "a": 0.42,
+   "f": "titanic/titanic-lifeboat-1912-carpathia-4",
+   "arch": 1,
+   "mov": "der",
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "a": 0.72,
+   "f": "titanic/ned-parfett-titanic-newspaper-boy-2",
+   "arch": 1,
+   "mov": "entra",
+   "y": 0.45,
+   "cartel": [
+    "UNOS 1.500 MUERTOS",
+    "ABOUT 1,500 DEAD"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "titanic/titanic-senate-inquiry-1912-waldor-2",
+   "arch": 1,
+   "mov": "der",
+   "cartel": [
+    "SENADO DE EE. UU. · 1912",
+    "US SENATE · 1912"
+   ]
+  },
+  {
+   "l": 10,
+   "a": 0.4,
+   "f": "titanic/titanic-senate-inquiry-1912-waldor-1",
+   "arch": 1,
+   "mov": "entra"
+  },
+  {
+   "l": 10,
+   "a": 0.74,
+   "f": "titanic/titanic-iceberg-1912-photograph-2",
+   "arch": 1,
+   "mov": "entra",
+   "y": 0.55
+  },
+  {
+   "l": 11,
+   "f": "titanic/llave--flux-2-klein-9b",
+   "mov": "izq",
+   "ancho": 0.4,
+   "z": 1.1,
+   "polvo": 2,
+   "golpe": true,
+   "cartel": [
+    "¿QUÉ ABRÍA ESA LLAVE?",
+    "WHAT DID IT OPEN?"
+   ]
+  },
+  {
+   "l": 11,
+   "a": 0.58,
+   "f": "titanic/crow-s-nest-ship-mast-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.66,
+   "z": 1.3,
+   "mov": "entra"
+  },
+  {
+   "l": 12,
+   "f": "titanic/vigia--flux-2-klein-9b",
+   "mov": "sale",
+   "y": 0.62,
+   "z": 1.15,
+   "amb": [
+    [
+     "viento",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 13,
+   "f": "titanic/auction-gavel-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "fx": [
+    [
+     "martillo",
+     0.4,
+     0.6
+    ]
+   ],
+   "cuenta": {
+    "w": [
+     "noventa",
+     "ninety"
+    ],
+    "pre": [
+     "£",
+     "£"
+    ],
+    "n": 90000,
+    "sz": 170
+   }
+  },
+  {
+   "l": 14,
+   "f": "titanic/david-blair-ship-officer-1",
+   "arch": 1,
+   "y": 0.83,
+   "z": 1.1,
+   "mov": "sale",
+   "golpe": true
+  },
+  {
+   "l": 15,
+   "f": "titanic/titanic-wreck-bow-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "niebla": 0.3
+  },
+  {
+   "l": 15,
+   "a": 0.5,
+   "f": "titanic/rms-titanic-departing-southampton-2",
+   "arch": 1,
+   "mov": "sale"
+  }
+ ]
+}

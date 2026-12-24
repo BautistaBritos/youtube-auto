@@ -1,0 +1,294 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  3,
+  5,
+  7,
+  8,
+  11
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "chaplin/chaplin-the-tramp-1915-4",
+   "arch": 1,
+   "y": 0.62,
+   "z": 1.02,
+   "mov": "entra",
+   "golpe": true,
+   "cap": [
+    "2",
+    [
+     "EL CUERPO DE CHAPLIN",
+     "CHAPLIN'S BODY"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "chaplin/chaplin-the-kid-1921-1",
+   "arch": 1,
+   "y": 0.62,
+   "mov": "entra"
+  },
+  {
+   "l": 1,
+   "a": 0.55,
+   "f": "chaplin/corsier-sur-vevey-1",
+   "credito": [
+    "Foto real de su casa",
+    "Real photo of his home"
+   ],
+   "mov": "der",
+   "cartel": [
+    "SUIZA · NAVIDAD DE 1977",
+    "SWITZERLAND · CHRISTMAS 1977"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "chaplin/chaplin-grave-corsier-sur-vevey-1",
+   "credito": [
+    "Foto real de la tumba",
+    "Real photo of the grave"
+   ],
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "a": 0.55,
+   "f": "chaplin/chaplin-statue-vevey-4",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "izq"
+  },
+  {
+   "l": 3,
+   "f": "chaplin/cemetery-fog-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "niebla": 0.4,
+   "nc": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "cartel": [
+    "2 DE MARZO DE 1978",
+    "MARCH 2, 1978"
+   ]
+  },
+  {
+   "l": 3,
+   "a": 0.55,
+   "f": "chaplin/open-grave-cemetery-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "ex": 0.8,
+   "y": 0.5,
+   "mov": "entra",
+   "golpe": true
+  },
+  {
+   "l": 4,
+   "f": "chaplin/charlie-chaplin-portrait-1920-1",
+   "arch": 1,
+   "y": 0.68,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "a": 0.5,
+   "f": "chaplin/corsier-sur-vevey-4",
+   "credito": [
+    "Foto real de su casa",
+    "Real photo of his home"
+   ],
+   "mov": "entra"
+  },
+  {
+   "l": 5,
+   "f": "chaplin/phone-booth-night-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.62,
+   "mov": "entra",
+   "grande": [
+    "US$ 600.000",
+    "$600,000"
+   ],
+   "sz": 170
+  },
+  {
+   "l": 6,
+   "f": "chaplin/charlie-chaplin-oona-1",
+   "arch": 1,
+   "x": 0.42,
+   "y": 0.6,
+   "mov": "entra",
+   "cartel": [
+    "OONA, SU VIUDA",
+    "OONA, HIS WIDOW"
+   ]
+  },
+  {
+   "l": 6,
+   "a": 0.5,
+   "f": "chaplin/charlie-chaplin-oona-2",
+   "arch": 1,
+   "mov": "sale",
+   "y": 0.55
+  },
+  {
+   "l": 7,
+   "f": "chaplin/telephone-booth-switzerland-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "der"
+  },
+  {
+   "l": 7,
+   "a": 0.5,
+   "f": "chaplin/phone-booth-night-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.4,
+   "mov": "entra",
+   "cuenta": {
+    "w": [
+     "doscientas",
+     "two"
+    ],
+    "n": 200,
+    "post": [
+     " CABINAS",
+     " PHONE BOOTHS"
+    ],
+    "sz": 140
+   }
+  },
+  {
+   "l": 8,
+   "f": "chaplin/phone-booth-night-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "ex": 1.3,
+   "y": 0.6,
+   "mov": "entra",
+   "golpe": true,
+   "cartel": [
+    "76 DÍAS DESPUÉS",
+    "76 DAYS LATER"
+   ]
+  },
+  {
+   "l": 8,
+   "a": 0.4,
+   "f": "chaplin/telephone-booth-switzerland-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.45,
+   "mov": "izq"
+  },
+  {
+   "l": 9,
+   "f": "chaplin/corsier-sur-vevey-2",
+   "credito": [
+    "Foto real de su casa",
+    "Real photo of his home"
+   ],
+   "bn": 1,
+   "mov": "izq"
+  },
+  {
+   "l": 9,
+   "a": 0.42,
+   "f": "chaplin/corn-field-fog-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.22,
+   "mov": "entra",
+   "niebla": 0.3,
+   "cartel": [
+    "ENTERRADO EN UN MAIZAL",
+    "BURIED IN A CORNFIELD"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "titanic/auction-gavel-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "fx": [
+    [
+     "martillo",
+     0.35,
+     0.4
+    ]
+   ]
+  },
+  {
+   "l": 11,
+   "f": "chaplin/chaplin-grave-corsier-sur-vevey-4",
+   "credito": [
+    "Foto real de la tumba",
+    "Real photo of the grave"
+   ],
+   "y": 0.72,
+   "mov": "entra"
+  },
+  {
+   "l": 11,
+   "a": 0.5,
+   "f": "chaplin/chaplin-grave-corsier-sur-vevey-2",
+   "credito": [
+    "Foto real de la tumba",
+    "Real photo of the grave"
+   ],
+   "mov": "der",
+   "cartel": [
+    "BAJO CONCRETO",
+    "UNDER CONCRETE"
+   ]
+  },
+  {
+   "l": 12,
+   "f": "chaplin/chaplin-the-tramp-1915-2",
+   "arch": 1,
+   "mov": "sale"
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-27-largo-casos1-en",
+  "channel": "misterios-en",
+  "engine": "tres",
+  "title": "5 True Cases That Sound Fake: Titanic, Einstein and Chaplin",
+  "thumbnail_text": "5 TRUE CASES THAT SOUND FAKE",
+  "description": "The key that missed the Titanic, Einstein's stolen brain, Charlie Chaplin's body held for ransom, the Stonehenge stone that came from Scotland, and the ten-year-old girl who beat a tsunami. Five true stories, told with real archive photos, counting down from five to one.",
+  "comment_q": "Could that key have saved the Titanic, or is it just a legend?",
+  "hashtags": [
+    "#mystery",
+    "#titanic",
+    "#history",
+    "#einstein",
+    "#chaplin",
+    "#stonehenge",
+    "#truestory",
+    "#tsunami",
+    "#documentary",
+    "#historyfacts",
+    "#unsolved",
+    "#truestories",
+    "#facts"
+  ],
+  "tags": [
+    "true stories",
+    "titanic",
+    "titanic key",
+    "einsteins brain",
+    "albert einstein",
+    "charlie chaplin",
+    "chaplin body stolen",
+    "stonehenge",
+    "altar stone",
+    "tilly smith",
+    "2004 tsunami",
+    "real mysteries",
+    "history documentary",
+    "strange history",
+    "unsolved mysteries",
+    "history facts",
+    "david blair titanic",
+    "frederick fleet",
+    "unbelievable true stories"
+  ],
+  "publish_at": "2026-12-27T22:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "-1%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "einstein/albert-einstein-1947-1",
+        0.5,
+        0.36,
+        1.0
+      ],
+      [
+        "titanic/willy-st-wer-titanic-2",
+        0.56,
+        0.5,
+        1.05
+      ],
+      [
+        "chaplin/chaplin-the-tramp-1915-4",
+        0.5,
+        0.36,
+        1.0
+      ]
+    ],
+    "texto": [
+      "5 TRUE CASES",
+      "THAT SOUND FAKE"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "Opening",
+      "escena": "fotos",
+      "plan": "casos1-0-intro",
+      "lineas": [
+        "A key that left the Titanic in the wrong pocket.",
+        "Einstein's brain, hidden for more than twenty years.",
+        "Charlie Chaplin's body, stolen and held for ransom.",
+        "A six-ton stone that crossed an entire country, and a ten-year-old girl who beat a tsunami.",
+        "These are five real cases. They are all documented, and they are still hard to believe.",
+        "We are counting down from five to one. And number one has a detail almost nobody mentions."
+      ]
+    },
+    {
+      "titulo": "EINSTEIN'S BRAIN",
+      "escena": "fotos",
+      "plan": "casos1-1-einstein",
+      "lineas": [
+        "Number five. Einstein's brain.",
+        "Princeton, April eighteenth, nineteen fifty-five. Albert Einstein dies at the age of seventy-six.",
+        "He had been very clear: he wanted to be cremated, and he wanted his ashes scattered in secret. He did not want anyone turning his grave into a shrine.",
+        "The family did as he asked. But something was missing from those ashes.",
+        "During the autopsy, the pathologist, Thomas Harvey, had removed his brain. And he had not asked anyone for permission.",
+        "By the time Einstein's son found out, it was already done. He ended up agreeing on one condition: that it be used only for science.",
+        "Harvey photographed it, cut it into about two hundred and forty pieces, and stored it in jars. He believed the explanation for genius was in there.",
+        "But the years went by, and the results never came. Harvey moved several times, and the brain moved with him.",
+        "In nineteen seventy-eight, a journalist named Steven Levy tracked it down in Wichita, Kansas. He asked about the brain, and Harvey pointed to a cardboard box.",
+        "It was a cider box. Inside, in two jars, was the most famous brain in the world.",
+        "And it gets stranger. In the nineties, Harvey drove across the United States to show it to Einstein's granddaughter. It rode in the trunk, in a plastic container.",
+        "She did not want it.",
+        "In the end, it went back to the hospital in Princeton, where it all began. There were several studies, but none of them could prove the secret was in there."
+      ]
+    },
+    {
+      "titulo": "THE STONEHENGE STONE",
+      "escena": "fotos",
+      "plan": "casos1-2-stonehenge",
+      "lineas": [
+        "Number four. The stone that should not be at Stonehenge.",
+        "About four and a half thousand years ago, in the south of England, someone raised this circle. No wheels, no horses, and no metal tools.",
+        "The biggest stones weigh around twenty-five tons each. That is like moving four elephants at once.",
+        "The smaller ones, the bluestones, seemed to be the real mystery. They were brought from the hills of Wales, more than a hundred and twenty miles away.",
+        "But in the center there is another one, half buried, that almost nobody looks at. It is called the Altar Stone, and it weighs six tons.",
+        "For a hundred years, people believed it came from Wales too. Until twenty twenty-four, when scientists analyzed its minerals, grain by grain.",
+        "And they did not match. The stone came from the north of Scotland, more than four hundred miles away.",
+        "No other stone in a monument from that time traveled so far. The researchers think it may have gone by sea, along the coast. But there is no proof.",
+        "Nobody knows the exact spot it came from either, or why it had to be that one.",
+        "And there is one more story. In nineteen fifteen, Stonehenge was sold at an auction. A local lawyer, Cecil Chubb, bought it for six thousand six hundred pounds.",
+        "The story goes that he had gone there to buy some chairs. Three years later, he gave it to the nation.",
+        "Today, every solstice, the sun still rises in line with the stones. If you like cases like these, subscribe: there is a new one here every week."
+      ]
+    },
+    {
+      "titulo": "THE TSUNAMI GIRL",
+      "escena": "fotos",
+      "plan": "casos1-3-tsunami",
+      "lineas": [
+        "Number three. The girl who beat a tsunami.",
+        "December twenty-sixth, two thousand four. Tilly Smith, ten years old, is on vacation with her family in Phuket, Thailand.",
+        "That morning they walk along Mai Khao Beach. The day is perfect. Nobody knows that, hours earlier, one of the strongest earthquakes in history shook the ocean floor.",
+        "Tilly notices something odd about the water. It is full of foam, it is bubbling, and it is not going back out like it should.",
+        "The adults do not think much of it. But she has seen this before. Two weeks earlier, at school.",
+        "Her geography teacher, Andrew Kearney, had shown them a video of a tsunami in Hawaii. And the sea was doing exactly the same thing.",
+        "Tilly starts shouting that a tsunami is coming. Her mother is not convinced, and keeps walking.",
+        "But her father listens. He finds a hotel security guard and tells him: this will sound crazy, but my daughter is sure.",
+        "The guard believes him. They clear the beach, and the tourists climb to the upper floors of the hotel.",
+        "Minutes later, the water arrives.",
+        "More than two hundred thousand people died that day, in fourteen countries. On that beach, nobody did.",
+        "Today there is an asteroid named after her. And it all started with a geography lesson.",
+        "So remember this: if the sea suddenly pulls back, or boils with foam, do not stand there watching. Run to high ground."
+      ]
+    },
+    {
+      "titulo": "CHAPLIN'S BODY",
+      "escena": "fotos",
+      "plan": "casos1-4-chaplin",
+      "lineas": [
+        "Number two. Charlie Chaplin's stolen body.",
+        "The most famous man in silent film dies in Switzerland, at the age of eighty-eight. It was Christmas, nineteen seventy-seven.",
+        "They bury him near his home, in a tiny cemetery by the lake. Everything is quiet.",
+        "Until the early hours of March second. The caretaker arrives and finds a hole. The coffin is gone.",
+        "Newspapers around the world come up with theories. But the answer comes by phone, to his widow's house.",
+        "It is the thieves. They want six hundred thousand dollars to give the body back.",
+        "Oona Chaplin refuses. She says Charlie would have found the whole thing ridiculous.",
+        "The thieves keep calling, and that is their mistake. The police tap her phone, and put two hundred phone booths under watch.",
+        "Seventy-six days after the theft, they are caught. They were two mechanics: Roman Wardas, from Poland, and Gantcho Ganev, from Bulgaria.",
+        "They confessed right away. They needed money, and they had buried the coffin in a cornfield, a few miles away.",
+        "Wardas got four and a half years of hard labor. Ganev got eighteen months, suspended.",
+        "And Chaplin went back to his grave. But this time, they covered it with a layer of concrete, so nobody could ever move him again.",
+        "What would you have done in Oona's place? Would you pay, or not? Tell me in the comments."
+      ]
+    },
+    {
+      "titulo": "THE TITANIC KEY",
+      "escena": "fotos",
+      "plan": "casos1-5-titanic",
+      "lineas": [
+        "Number one. The key that missed the Titanic.",
+        "April ninth, nineteen twelve. One day before the largest ship in the world sets sail.",
+        "At the last minute, the company reshuffles its officers. David Blair, who was already on board, loses his post and has to leave.",
+        "He was disappointed: he was missing the maiden voyage. He packs his things and goes. And, without realizing it, he takes a key in his pocket.",
+        "It was the key to the locker in the crow's nest, high up on the mast.",
+        "The Titanic sails without it. The lookouts ask for the binoculars they had on the previous trip. They are told there are none for them.",
+        "The night of April fourteenth. There is no moon, no wind, and the sea is as still as a mirror. It is the worst possible night to spot an iceberg.",
+        "Up there, Frederick Fleet watches the darkness with his bare eyes. At eleven forty, he rings the bell three times and grabs the phone.",
+        "Iceberg, right ahead.",
+        "The ship turns, but not enough. Less than three hours later, the Titanic is at the bottom of the sea. About fifteen hundred people died.",
+        "Fleet survived. At the Senate inquiry, he was asked what would have happened with binoculars. He said they would have seen it a bit sooner. Soon enough to get out of the way.",
+        "And now, the detail almost nobody mentions. It is not certain that key opened the binocular locker. Some researchers believe it was for the telephone.",
+        "And many experts say that, on a night like that, binoculars would not have changed anything.",
+        "In two thousand seven, the key was sold at auction. Someone paid ninety thousand pounds for it.",
+        "And Blair? Missing that voyage saved his life.",
+        "So tell me: could that key have saved the Titanic, or is it just a legend? I read your comments. And if you made it this far, subscribe, because there are many more cases to come."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}

@@ -83,7 +83,7 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     ch = data.get("channel")
     if not ch or not (CHANNELS_DIR / f"{ch}.yaml").exists():
         errors.append(f"'channel' inválido: {ch!r}")
-    shorts_only = not data.get("segments")
+    shorts_only = not (data.get("segments") or data.get("partes"))
     if shorts_only and not data.get("shorts"):
         errors.append("el guion no tiene 'segments' (video largo) ni 'shorts'")
     for k in (("id",) if shorts_only else ("id", "title", "description", "thumbnail_text")):
@@ -121,11 +121,20 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         warnings.append("pocos hashtags: usá 12-15 (los 3 primeros son los que se ven)")
     if isinstance(tags, list) and len(",".join(tags)) < 300:
         warnings.append("pocas tags: aprovechá ~450 caracteres (caso, variantes, gancho famoso, nicho)")
-    if not shorts_only:
+    if data.get("partes"):
+        for i, p in enumerate(data["partes"]):
+            _check_tres({"escena": "fotos", **p}, f"partes[{i}]", errors, [])
+        if len(data.get("mini", {}).get("texto", [])) != 2:
+            errors.append("falta 'mini' (miniatura): fotos y dos renglones de texto")
+        else:
+            for f in data["mini"]["fotos"]:
+                if not Path(f"previews/material/{f[0]}.jpg").exists():
+                    errors.append(f"mini: falta la foto {f[0]}")
+    elif not shorts_only:
         _check_segments(data.get("segments"), "video", errors, data.get("engine"))
     lang = (ch or "x-es").split("-")[-1]
-    if isinstance(data.get("segments"), list):
-        mins = _words(data["segments"]) / WPM.get(lang, 160)
+    if isinstance(data.get("segments"), list) and data["segments"] or data.get("partes"):
+        mins = sum(len(x.split()) for p in data.get("partes", []) for x in p["lineas"]) / WPM.get(lang, 160) or _words(data["segments"]) / WPM.get(lang, 160)
         if mins < 6:
             warnings.append(f"video largo de ~{mins:.1f} min (ideal 8-12 min)")
         if mins > 16:
