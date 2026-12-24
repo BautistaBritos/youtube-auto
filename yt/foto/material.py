@@ -199,6 +199,7 @@ def main(files):
             try:
                 reg["commons"][q] = commons(q, out, 12 if q[:5] in ("wiki:", "Categ") else d.get("por_busqueda", 4))
                 print(q, len(reg["commons"][q]))
+                rj.write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")  # por si se corta: sin esto se pierden autor y licencia
             except Exception as e:  # noqa: BLE001
                 print(q, "ERR", str(e)[:200])
         (out / "registro.json").write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
