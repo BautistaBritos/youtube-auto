@@ -308,6 +308,27 @@ def musica(tipo, dur, c):
                     pon(t, taiko(), .4)
             t += b / 4
             k += 1
+    elif tipo == "aventura":  # sirve para cualquier cantidad de cortes: cada corte cambia el acorde y entra un golpe
+        b = 60 / 112
+        prog = [(50, 57, 62, 65), (46, 53, 58, 62), (53, 60, 65, 69), (48, 55, 60, 64), (43, 50, 58, 62), (45, 52, 57, 61)]
+        mel = [62, 65, 69, 74, 72, 69, 65, 69]
+        for i, t0 in enumerate(c[:-1]):
+            t1 = c[i + 1]
+            A = prog[i % 6] if i < len(c) - 2 else prog[0]
+            u = i / max(1, len(c) - 2)
+            pon(t0, cuerda(A, t1 - t0 + .25, 1000 + 900 * u), .36)
+            pon(t0, taiko(), .8)
+            t, k = t0, 0
+            while t < t1 - .05:
+                pon(t, pulso(A[0] - 12 + (12 if k % 4 == 2 else 0), br=700 + 900 * u), .2, .15 * (-1) ** k)
+                if k and k % 8 in (0, 3, 6):
+                    pon(t, taiko(), .5)
+                if k % 2:
+                    pon(t, plato(), .09, .3)
+                if k % 4 == 0 and i % 2 == 0:
+                    pon(t, campanita(mel[(k // 4) % 8] + A[0] - 50), .10, .35 * (-1) ** (k // 4))
+                t += b / 4
+                k += 1
     else:  # misterio: c: inicio, relato, mar, iceberg, choque, juicio, fin
         b = 60 / 84
         t, k = 0., 0
