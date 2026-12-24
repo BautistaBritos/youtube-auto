@@ -1,9 +1,9 @@
 {
  "ia": {
-  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (52bc5d5b-5659-4a3c-a1bc-5ae703d61896)\",\"code\":4006}],\"success\":false,",
-  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9a37af2e-feee-4684-a26b-3d8d460c3544)\",\"code\":4006}],\"success\":false,",
-  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4e7e22b5-be49-49d8-ba3d-1849dc3ed3ee)\",\"code\":4006}],\"success\":false,",
-  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f7557191-2302-4391-ae3b-7c1dae6b4728)\",\"code\":4006}],\"success\":false,"
+  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (804188f9-d0f8-4854-8167-028a76151c3f)\",\"code\":4006}],\"success\":false,",
+  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1a0dda93-71c3-46e5-9759-ea3226c34ecd)\",\"code\":4006}],\"success\":false,",
+  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c5d14b6b-f865-4c79-891f-a7a7c6326000)\",\"code\":4006}],\"success\":false,",
+  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e8ae74fc-9791-4cf2-b98a-47a8b4db8deb)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Charlie Chaplin portrait 1920": [],
@@ -92,7 +92,48 @@
    }
   ],
   "Chaplin grave Corsier-sur-Vevey": [],
-  "Charlie Chaplin Oona": [],
+  "Charlie Chaplin Oona": [
+   {
+    "archivo": "charlie-chaplin-oona-1.jpg",
+    "titulo": "File:Charlie Chaplin and Oona ONeill 1965.jpg",
+    "licencia": "CC0",
+    "ancho": 3360,
+    "alto": 2232,
+    "autor": "Evers, Joost / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteur Charlie Chaplin en zijn echtgenote op Schiphol"
+   },
+   {
+    "archivo": "charlie-chaplin-oona-2.jpg",
+    "titulo": "File:Oona and Charlie Chaplin 1944.JPG",
+    "licencia": "Public domain",
+    "ancho": 829,
+    "alto": 566,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1944",
+    "desc": "Oona O'Neill Chaplin and Charlie Chaplin, Hollywood, 1944."
+   },
+   {
+    "archivo": "charlie-chaplin-oona-3.jpg",
+    "titulo": "File:Charlie and Oona Chaplin, 1972.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2599,
+    "alto": 3864,
+    "autor": "Bill Varie, Los Angeles Times",
+    "fecha": "1972-04-08",
+    "desc": "Charlie Chaplin, with wife Oona waving to crowd upon arrival in Los Angeles"
+   },
+   {
+    "archivo": "charlie-chaplin-oona-4.jpg",
+    "titulo": "File:Charlie-Chaplin-Oona-and-Josephine-greeted-by-delegates-142344399841.jpg",
+    "licencia": "Public domain",
+    "ancho": 955,
+    "alto": 651,
+    "autor": "Gunnar Westerlind",
+    "fecha": "1964-11-03",
+    "desc": "Charlie Chaplin med hustrun Oona O'Neill och dottern Josephine Chaplin tas emot på Arlanda av Carl Albert Anderson."
+   }
+  ],
   "Corsier-sur-Vevey": [
    {
     "archivo": "corsier-sur-vevey-1.jpg",
@@ -177,6 +218,47 @@
     "desc": "Statue of Charlie Chaplin, who lived in the region for many years, in front of the Alimentarium on the Vevey lakefront promenade."
    }
   ],
-  "Charlie Chaplin 1965": []
+  "Charlie Chaplin 1965": [
+   {
+    "archivo": "charlie-chaplin-1965-1.jpg",
+    "titulo": "File:Charlie Chaplin (1965).jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1543,
+    "alto": 2057,
+    "autor": "Joost Evers / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteurs Charlie Chaplin en Peter Ustinov en hun echtgenotes op Schiphol. Aankomst Charlie Chaplin en echtgenote Oona O'Neill\n23 juni 1965"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-2.jpg",
+    "titulo": "File:Charlie Chaplin and Oona ONeill 1965.jpg",
+    "licencia": "CC0",
+    "ancho": 3360,
+    "alto": 2232,
+    "autor": "Evers, Joost / Anefo",
+    "fecha": "Taken on 23 June 1965",
+    "desc": "Aankomst van acteur Charlie Chaplin en zijn echtgenote op Schiphol"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-3.jpg",
+    "titulo": "File:Michael Chaplin trade ad.png",
+    "licencia": "Public domain",
+    "ancho": 648,
+    "alto": 415,
+    "autor": "London Records",
+    "fecha": "1965-05-25",
+    "desc": "trade ad for Michael Chaplin in 1965"
+   },
+   {
+    "archivo": "charlie-chaplin-1965-4.jpg",
+    "titulo": "File:Charlie Chaplin krijgt in het Congresgebouw de Erasmusprijs uitgereikt. Van link, Bestanddeelnr 019-0619.jpg",
+    "licencia": "CC0",
+    "ancho": 2835,
+    "alto": 3531,
+    "autor": "Jack de Nijs for Anefo",
+    "fecha": "1965-06-24",
+    "desc": "Collectie / Archief : Fotocollectie Elsevier\nReportage / Serie : [ onbekend ]\nBeschrijving : Charlie Chaplin krijgt in het Congresgebouw de Erasmusprijs uitgereikt. Van links naar rechts: Charlie Chaplin, prins Bernhard, koningin Juliana, prinses Beatrix\nDatum"
+   }
+  ]
  }
 }
