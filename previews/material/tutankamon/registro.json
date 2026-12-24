@@ -34,7 +34,38 @@
     "desc": "Replica Funerary mask of Tutankhamun. \"King Tut’s Tomb Discovery Experience\" at Houston Museum of Natural Science"
    }
   ],
-  "Lord Carnarvon": [],
+  "Lord Carnarvon": [
+   {
+    "archivo": "lord-carnarvon-1.jpg",
+    "titulo": "File:George Herbert, 5th Earl of Carnarvon, reading.jpg",
+    "licencia": "Public domain",
+    "ancho": 4086,
+    "alto": 3066,
+    "autor": "Harry Burton",
+    "fecha": "before 1923date QS:P,+1923-00-00T00:00:0",
+    "desc": "George Herbert, 5th Earl of Carnarvon, at Howard Carter’s home on the Theban west bank, according to Griffith Institute, Oxford"
+   },
+   {
+    "archivo": "lord-carnarvon-2.jpg",
+    "titulo": "File:Henry Herbert, Vanity Fair, 1869-09-11.jpg",
+    "licencia": "Public domain",
+    "ancho": 2014,
+    "alto": 3200,
+    "autor": "Carlo Pellegrini",
+    "fecha": "1869-09-11",
+    "desc": "Statesmen No.31: Caricature of Lord Carnarvon.\n\nCaption reads: \"The whole life of that great party to which I thought I had the honour to belong was nothing but a mere organised hypocrisy.\""
+   },
+   {
+    "archivo": "lord-carnarvon-3.jpg",
+    "titulo": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+    "licencia": "Public domain",
+    "ancho": 743,
+    "alto": 520,
+    "autor": "Harry Burton (Photographer)",
+    "fecha": "2017-10-06 18:41:47",
+    "desc": "Howard Carter, Lord Carnarvon and his daughter Lady Evelyn Herbert at the steps leading to the newly discovered tomb of Tutankhamen, November 1922."
+   }
+  ],
   "Howard Carter 1924": [],
   "Tutankhamun tomb Harry Burton": [
    {
@@ -161,7 +192,28 @@
     "desc": "Archeologist Howard Carter and his assistant Arthur Callender examine items in Tutankhamun's tomb, circa 1924."
    }
   ],
-  "Tutankhamun antechamber": [],
+  "Tutankhamun antechamber": [
+   {
+    "archivo": "tutankhamun-antechamber-1.jpg",
+    "titulo": "File:Tutankhamun tomb photographs 2 020.jpg",
+    "licencia": "Public domain",
+    "ancho": 995,
+    "alto": 737,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 2\nIn this sequence of photographs the objects in the tomb"
+   },
+   {
+    "archivo": "tutankhamun-antechamber-2.jpg",
+    "titulo": "File:Tutankhamun tomb photographs 2 026.jpg",
+    "licencia": "Public domain",
+    "ancho": 991,
+    "alto": 717,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 2\nIn this sequence of photographs the objects in the tomb"
+   }
+  ],
   "KV62": [
    {
     "archivo": "kv62-1.jpg",
@@ -224,6 +276,182 @@
     "autor": "North Lincolnshire Museum, Martin Foreman, 2020-09-30 15:20:02",
     "fecha": "between 1000 BC and 700 BC",
     "desc": "Hoard, comprising 20 copper alloy objects, and four iron objects found within the same area. A Later Bronze Age date (1000-800 BC) was advanced before detailed recording. Of copper alloy objects, 19 were found on 12 July, with another (no. 1 below, found c.50m"
+   }
+  ],
+  "Howard Carter archaeologist": [
+   {
+    "archivo": "howard-carter-archaeologist-1.jpg",
+    "titulo": "File:Howard Carter grave Putney Vale 2015.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3204,
+    "alto": 2489,
+    "autor": "Deeday-UK",
+    "fecha": "2015-03-22 16:35:08",
+    "desc": "The grave of English archaeologist Howard Carter at Putney Vale Cemetery, (grave 45, block 12), London, UK."
+   },
+   {
+    "archivo": "howard-carter-archaeologist-2.jpg",
+    "titulo": "File:Partial Handwritten Manuscript of \"The Tomb of Tutankhamen\", Vol. I MET manuscript.jpg",
+    "licencia": "CC0",
+    "ancho": 2284,
+    "alto": 1739,
+    "autor": "Arthur Cruttenden Mace / Howard Carter",
+    "fecha": "A.D. 1923\nPeriod: Modern",
+    "desc": "Manuscript, Tutankhamun"
+   }
+  ],
+  "Tuts Tomb Opened": [
+   {
+    "archivo": "tuts-tomb-opened-1.jpg",
+    "titulo": "File:Tuts Tomb Opened.JPG",
+    "licencia": "Public domain",
+    "ancho": 921,
+    "alto": 686,
+    "autor": "Exclusive to The Times",
+    "fecha": "1925",
+    "desc": "Howard Carter opens the innermost shrine of King Tutankhamun's tomb near Luxor, Egypt which one of carter's water boy found the steps down to."
+   },
+   {
+    "archivo": "tuts-tomb-opened-2.jpg",
+    "titulo": "File:Illustration from The Tomb of Tut-Ankh-Amen, Plate XXXVI The King's Court Sandal and Slipper.jpg",
+    "licencia": "Public domain",
+    "ancho": 2184,
+    "alto": 3643,
+    "autor": "Harry Burton (illustrator &amp; photographer)",
+    "fecha": "1923",
+    "desc": "Illustration from The Tomb of Tut-Ankh-Amen, by Howard Carter and A. C. Mace, illustrations and photographs by Harry Burton - Plate XXXVI The King's Court Sandal and Slipper; (A) The buckle of sandal, (B) in elaborate gold work, (B) The sandal, with toe-thong "
+   },
+   {
+    "archivo": "tuts-tomb-opened-3.jpg",
+    "titulo": "File:King Tut’s Tomb Discovery Experience at Houston Museum of Natural Science.jpg",
+    "licencia": "CC0",
+    "ancho": 3600,
+    "alto": 2464,
+    "autor": "Kenneth C. Zirkel",
+    "fecha": "2024-02-10 15:21:16",
+    "desc": "King Tut’s Tomb Discovery Experience at Houston Museum of Natural Science. These are replicas of Tutankhamun's sarcophagi."
+   }
+  ],
+  "The moment Carter opens the tomb": [
+   {
+    "archivo": "the-moment-carter-opens-the-tomb-1.jpg",
+    "titulo": "File:The Moment Carter Opens the Shrine.jpg",
+    "licencia": "Public domain",
+    "ancho": 2360,
+    "alto": 3370,
+    "autor": "Harry Burton",
+    "fecha": "3 January 1924 or 4 January 1924",
+    "desc": "Howard Carter (kneeling), an Egyptian workman, and Arthur Callender at doors of burial shrines in Pharao Tutankhamen’s tomb."
+   }
+  ],
+  "5th Earl of Carnarvon": [
+   {
+    "archivo": "5th-earl-of-carnarvon-1.jpg",
+    "titulo": "File:George Herbert, 5th Earl of Carnarvon, reading.jpg",
+    "licencia": "Public domain",
+    "ancho": 4086,
+    "alto": 3066,
+    "autor": "Harry Burton",
+    "fecha": "before 1923date QS:P,+1923-00-00T00:00:0",
+    "desc": "George Herbert, 5th Earl of Carnarvon, at Howard Carter’s home on the Theban west bank, according to Griffith Institute, Oxford"
+   },
+   {
+    "archivo": "5th-earl-of-carnarvon-2.jpg",
+    "titulo": "File:George Herbert, 5th Earl of Carnarvon (-1923).jpg",
+    "licencia": "Public domain",
+    "ancho": 853,
+    "alto": 1275,
+    "autor": "unknown",
+    "fecha": "&gt;1923",
+    "desc": "George Herbert, 5th Earl of Carnarvon (-1923)"
+   },
+   {
+    "archivo": "5th-earl-of-carnarvon-3.jpg",
+    "titulo": "File:Spring by Earl of Carnarvon crop.jpg",
+    "licencia": "Public domain",
+    "ancho": 7304,
+    "alto": 10157,
+    "autor": "the Earl of Carnarvon",
+    "fecha": "1922",
+    "desc": "Nude woman in woodland, a photograph by the Earl of Carnarvon"
+   }
+  ],
+  "George Herbert Carnarvon Egypt": [
+   {
+    "archivo": "george-herbert-carnarvon-egypt-1.jpg",
+    "titulo": "File:George Herbert, 5th Earl of Carnarvon, reading.jpg",
+    "licencia": "Public domain",
+    "ancho": 4086,
+    "alto": 3066,
+    "autor": "Harry Burton",
+    "fecha": "before 1923date QS:P,+1923-00-00T00:00:0",
+    "desc": "George Herbert, 5th Earl of Carnarvon, at Howard Carter’s home on the Theban west bank, according to Griffith Institute, Oxford"
+   },
+   {
+    "archivo": "george-herbert-carnarvon-egypt-2.jpg",
+    "titulo": "File:Deir el Bahari, Egypt MET DP114622.jpg",
+    "licencia": "CC0",
+    "ancho": 3892,
+    "alto": 3027,
+    "autor": "Creator:Lord Carnarvon",
+    "fecha": "1914date QS:P571,+1914-00-00T00:00:00Z/9",
+    "desc": "Photograph; Photographs"
+   },
+   {
+    "archivo": "george-herbert-carnarvon-egypt-3.jpg",
+    "titulo": "File:Dier el Bahari, Egypt MET DP114623.jpg",
+    "licencia": "CC0",
+    "ancho": 3884,
+    "alto": 2918,
+    "autor": "Creator:Lord Carnarvon",
+    "fecha": "1914date QS:P571,+1914-00-00T00:00:00Z/9",
+    "desc": "Photograph; Photographs"
+   }
+  ],
+  "Howard Carter sarcophagus 1925": [],
+  "Burton Tutankhamun tomb photographs": [
+   {
+    "archivo": "burton-tutankhamun-tomb-photograph-1.jpg",
+    "titulo": "File:Burton Tutankhamun tomb photographs 1 009.jpg",
+    "licencia": "Public domain",
+    "ancho": 1460,
+    "alto": 1146,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 1"
+   },
+   {
+    "archivo": "burton-tutankhamun-tomb-photograph-2.jpg",
+    "titulo": "File:Burton Tutankhamun tomb photographs 1 015.jpg",
+    "licencia": "Public domain",
+    "ancho": 1024,
+    "alto": 575,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 1"
+   },
+   {
+    "archivo": "burton-tutankhamun-tomb-photograph-3.jpg",
+    "titulo": "File:Burton Tutankhamun tomb photographs 1 001.jpg",
+    "licencia": "Public domain",
+    "ancho": 757,
+    "alto": 543,
+    "autor": "Harry Burton (1879-1940)",
+    "fecha": "1922",
+    "desc": "Harry Burton: Tutankhamun tomb photographs: a photographic record in 5 albums containing 490 original photographic prints ; representing the excavations of the tomb of Tutankhamun and its contents. Vol. 1"
+   }
+  ],
+  "Tutankhamun jar anubis tomb 1922": [],
+  "Carter Carnarvon Evelyn Herbert 1922": [
+   {
+    "archivo": "carter-carnarvon-evelyn-herbert-19-1.jpg",
+    "titulo": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+    "licencia": "Public domain",
+    "ancho": 743,
+    "alto": 520,
+    "autor": "Harry Burton (Photographer)",
+    "fecha": "2017-10-06 18:41:47",
+    "desc": "Howard Carter, Lord Carnarvon and his daughter Lady Evelyn Herbert at the steps leading to the newly discovered tomb of Tutankhamen, November 1922."
    }
   ]
  }
