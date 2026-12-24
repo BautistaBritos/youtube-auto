@@ -8,4 +8,4 @@ export async function crear(voz,w,h){const m=new Motor(w,h),{W,H,x}=m,pal=voz.pa
     const z=1+.05*smooth(inv(0,q.b-q.a,u))+.1*Math.exp(-u*9);x.globalAlpha=1;x.globalCompositeOperation='source-over';x.drawImage(E.motor.c,W/2-W*z/2,H/2-H*z/2,W*z,H*z);
     if(i&&u<.16){x.fillStyle=`rgba(255,255,255,${.75*clamp(1-u/.16)})`;x.fillRect(0,0,W,H)}m.subs(t,pal,{})};
   const S=(t,f,v)=>({t:Math.max(0,t),f,v});
-  return{motor:m,dur,sonidos:[S(0,'estadio',.18),...M.slice(1).flatMap(q=>[S(q.a-.06,'zas',.24)]),S(M.at(-1).a-1,'subida_corta',.16)],musica:{tipo:'epica',cortes:[...M.map(q=>q.a),dur]},dibujar}}
+  return{motor:m,dur,sonidos:[S(0,'estadio',.18),...M.slice(1).flatMap(q=>[S(q.a-.06,'zas',.13)]),S(M.at(-1).a-1,'subida_corta',.16)],musica:{tipo:'aventura',cortes:[...M.map(q=>q.a),dur]},dibujar}}
