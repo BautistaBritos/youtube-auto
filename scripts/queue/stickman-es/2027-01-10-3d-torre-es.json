@@ -1,0 +1,77 @@
+{
+  "id": "2027-01-10-3d-torre-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "Este estafador vendió la Torre Eiffel, y volvió a intentarlo",
+  "description": "En 1925 Victor Lustig se hizo pasar por funcionario del gobierno francés, reunió a chatarreros en un hotel de París y le vendió la Torre Eiffel como chatarra a uno de ellos, que por vergüenza no lo denunció. Poco después volvió a intentarlo con otro grupo, pero esa vez avisaron a la policía y tuvo que escapar.",
+  "comment_q": "¿Vos hubieras caído?",
+  "hashtags": [
+    "#torreeiffel",
+    "#paris",
+    "#victorlustig",
+    "#estafa",
+    "#historia",
+    "#stickman",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#historiareal",
+    "#estafador",
+    "#francia",
+    "#humor",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "victor lustig",
+    "torre eiffel",
+    "el hombre que vendio la torre eiffel",
+    "estafas famosas",
+    "mayor estafa de la historia",
+    "paris 1925",
+    "estafador",
+    "andre poisson",
+    "al capone",
+    "historias reales",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "historia divertida",
+    "francia",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Este estafador vendió la Torre Eiffel, y volvió a intentarlo",
+      "hook": "¡LA VENDIÓ!",
+      "description": "En 1925 Victor Lustig se hizo pasar por funcionario del gobierno francés, reunió a chatarreros en un hotel de París y le vendió la Torre Eiffel como chatarra a uno de ellos, que por vergüenza no lo denunció. Poco después volvió a intentarlo con otro grupo, pero esa vez avisaron a la policía y tuvo que escapar.",
+      "comment_q": "¿Vos hubieras caído?",
+      "escena": "torre",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Este estafador vendió la Torre Eiffel.",
+        "París, mil novecientos veinticinco. Victor Lustig lee en el diario que mantener la torre sale carísimo. ¡Y se le ocurre una idea!",
+        "Se hace pasar por funcionario, y junta a los mayores chatarreros en un hotel de lujo.",
+        "Les dice en secreto que el gobierno la va a desarmar: siete mil toneladas de hierro, al mejor postor.",
+        "Uno cae. Paga, ¡y encima le da una coima! Suscribite. Lustig se escapa con la valija llena.",
+        "¿Y la policía? Nada. Al hombre le dio tanta vergüenza, ¡que nunca lo denunció!",
+        "Entonces Lustig volvió a París, ¡y trató de venderla otra vez! ¿Vos hubieras caído? Comentalo.",
+        "Porque es verdad:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-10T21:00:00Z"
+}
