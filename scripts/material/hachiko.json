@@ -13,5 +13,43 @@
   "Hachiko 1934",
   "Hachikō statue Shibuya",
   "Hidesaburo Ueno"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-espera",
+   "p": "A cream-colored Akita dog sitting patiently in front of a small 1920s Japanese train station entrance at dusk, seen from behind, commuters in kimono and hats walking past blurred, warm lantern light."
+  },
+  {
+   "n": "r-profesor",
+   "p": "A Japanese university professor in a 1920s suit and hat seen from behind, petting a happy cream-colored Akita dog at a wooden train station gate in the morning light. No visible face."
+  },
+  {
+   "n": "r-puerta",
+   "p": "An empty 1920s Japanese train station platform at evening, the last steam train leaving in the mist, a cream-colored Akita dog alone looking at the train, seen from behind."
+  },
+  {
+   "n": "r-lluvia",
+   "p": "A cream-colored Akita dog sitting alone in heavy rain at night in front of an old Japanese train station, wet stone ground reflecting lantern light, melancholic."
+  },
+  {
+   "n": "r-nieve",
+   "p": "An old cream-colored Akita dog with one drooping ear lying in light snow in front of a 1930s Japanese train station, people passing blurred, soft grey winter light."
+  },
+  {
+   "n": "r-diario",
+   "p": "A 1930s Japanese man seen from behind reading a large newspaper on a wooden bench in a train station, an Akita dog lying next to him, warm light. No visible face, blurred print."
+  },
+  {
+   "n": "r-flores",
+   "p": "Flowers and incense in front of a small grey stone memorial in a quiet Japanese cemetery with cherry trees, soft morning light, an empty dog collar resting on the stone."
+  }
  ]
 }

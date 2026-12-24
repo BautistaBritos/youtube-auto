@@ -13,5 +13,43 @@
   "Hiroshima atomic cloud",
   "Nagasaki atomic cloud",
   "Hiroshima aftermath 1945"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-tren",
+   "p": "A crowded Japanese steam train car in August 1945 at dawn seen from behind the passengers, wooden benches, one man from behind with white bandages around his head and arm, smoke-hazed light through the windows. No visible faces."
+  },
+  {
+   "n": "r-refugio",
+   "p": "The inside of a dim Japanese air raid shelter in 1945, people sleeping on straw mats seen from behind under blankets, one small lantern, dust in the air. No visible faces."
+  },
+  {
+   "n": "r-oficina",
+   "p": "A Japanese shipyard drafting office in 1945, wooden desks with technical drawings, big paned window filled with an overwhelming pure white light flooding the room, papers starting to lift from the desks. Nobody in the room."
+  },
+  {
+   "n": "r-maleta",
+   "p": "A Japanese shipyard engineer in a plain 1945 work suit seen from behind, walking with a small leather suitcase along a quiet riverside road with wooden houses in the early morning, clear summer sky. No visible face."
+  },
+  {
+   "n": "r-avion",
+   "p": "A lone tiny silver bomber plane very high in an empty clear blue summer morning sky seen from the ground through power lines and the tiled roofs of a 1945 Japanese town."
+  },
+  {
+   "n": "r-jefe",
+   "p": "A bandaged man seen from behind standing in front of the wooden desk of a stern office manager in a 1945 Japanese shipyard office, the manager out of focus, morning light from a large window. No visible faces."
+  },
+  {
+   "n": "r-viejo",
+   "p": "An elderly Japanese man seen from behind sitting on a bench in a peaceful green park with paper cranes hanging nearby, soft morning light, modern day. No visible face."
+  }
  ]
 }
