@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos1-4-chaplin-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "EL CUERPO DE CHAPLIN",
+ "escena": "fotos",
+ "plan": "casos1-4-chaplin",
+ "lineas": [
+  "Número dos. El cuerpo robado de Charlie Chaplin.",
+  "El hombre más famoso del cine mudo muere en Suiza, a los ochenta y ocho años. Era la Navidad de mil novecientos setenta y siete.",
+  "Lo entierran cerca de su casa, en un cementerio chiquito, frente al lago. Todo muy tranquilo.",
+  "Hasta la madrugada del dos de marzo. El cuidador llega y se encuentra con un pozo. El ataúd no está.",
+  "Los diarios de todo el mundo inventan teorías. Pero la respuesta llega por teléfono, a la casa de la viuda.",
+  "Son los ladrones. Quieren seiscientos mil dólares por devolver el cuerpo.",
+  "Oona Chaplin se niega. Dice que a Charlie todo esto le habría parecido ridículo.",
+  "Los ladrones insisten, y ese es su error. La policía le interviene el teléfono, y pone vigilancia en doscientas cabinas de la zona.",
+  "Setenta y seis días después del robo, caen. Eran dos mecánicos: Roman Wardas, polaco, y Gantcho Ganev, búlgaro.",
+  "Confesaron enseguida. Necesitaban plata, y habían enterrado el ataúd en un campo de maíz, a pocos kilómetros de ahí.",
+  "A Wardas le dieron cuatro años y medio de trabajos forzados. A Ganev, dieciocho meses en suspenso.",
+  "Y Chaplin volvió a su tumba. Pero esta vez, la cubrieron con una capa de concreto, para que nadie lo volviera a mover.",
+  "¿Vos qué habrías hecho en el lugar de Oona? ¿Pagabas, o no? Dejámelo en los comentarios."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+8%"
+  ]
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  3,
+  6,
+  9,
+  10,
+  12
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "tsunami/file-2004-tsunami-jpg-1",
+   "credito": [
+    "Foto real · Tailandia, 2004",
+    "Real photo · Thailand, 2004"
+   ],
+   "mov": "entra",
+   "y": 0.45,
+   "golpe": true,
+   "cap": [
+    "3",
+    [
+     "LA NENA DEL TSUNAMI",
+     "THE TSUNAMI GIRL"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tsunami/phuket-beach-aerial-1",
+   "credito": [
+    "Foto real · Phuket",
+    "Real photo · Phuket"
+   ],
+   "mov": "der",
+   "cartel": [
+    "26 DE DICIEMBRE DE 2004",
+    "DECEMBER 26, 2004"
+   ]
+  },
+  {
+   "l": 1,
+   "a": 0.5,
+   "f": "tsunami/phuket-beach-aerial-3",
+   "credito": [
+    "Foto real · Phuket",
+    "Real photo · Phuket"
+   ],
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "tsunami/mai-khao-beach-phuket-3",
+   "credito": [
+    "Foto real de la playa",
+    "Real photo of the beach"
+   ],
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.5
+    ],
+    [
+     0.34,
+     0.5,
+     1.75
+    ]
+   ],
+   "cartel": [
+    "PLAYA DE MAI KHAO",
+    "MAI KHAO BEACH"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "a": 0.42,
+   "f": "tsunami/phuket-beach-aerial-2",
+   "credito": [
+    "Foto real · Phuket",
+    "Real photo · Phuket"
+   ],
+   "mov": "sale"
+  },
+  {
+   "l": 2,
+   "a": 0.7,
+   "f": "tsunami/sea-foam-beach-waves-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "ex": 0.85,
+   "golpe": true,
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "tsunami/sea-foam-beach-waves-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "y": 0.45,
+   "fx": [
+    [
+     "burbuja",
+     0.3,
+     0.6
+    ],
+    [
+     "burbuja",
+     0.25,
+     1.2
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.3
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "a": 0.55,
+   "f": "tsunami/sea-foam-beach-waves-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "izq",
+   "amb": [
+    [
+     "mar",
+     0.3
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "tsunami/mai-khao-beach-phuket-1",
+   "credito": [
+    "Foto real de la playa",
+    "Real photo of the beach"
+   ],
+   "mov": "entra",
+   "x": 0.55
+  },
+  {
+   "l": 4,
+   "a": 0.58,
+   "f": "tsunami/school-classroom-chalkboard-map-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "der",
+   "cartel": [
+    "DOS SEMANAS ANTES",
+    "TWO WEEKS EARLIER"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "tsunami/school-classroom-chalkboard-map-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra"
+  },
+  {
+   "l": 5,
+   "a": 0.55,
+   "f": "tsunami/sea-foam-beach-waves-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "tsunami/tsunami-hazard-zone-sign-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "y": 0.55,
+   "golpe": true
+  },
+  {
+   "l": 6,
+   "a": 0.55,
+   "f": "tsunami/mai-khao-beach-phuket-3",
+   "credito": [
+    "Foto real de la playa",
+    "Real photo of the beach"
+   ],
+   "c": [
+    [
+     0.3,
+     0.55,
+     1.7
+    ],
+    [
+     0.38,
+     0.52,
+     1.5
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "tsunami/mai-khao-beach-phuket-4",
+   "credito": [
+    "Foto real de la playa",
+    "Real photo of the beach"
+   ],
+   "mov": "der"
+  },
+  {
+   "l": 7,
+   "a": 0.55,
+   "f": "tsunami/tsunami-hazard-zone-sign-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "y": 0.5
+  },
+  {
+   "l": 8,
+   "f": "tsunami/tsunami-thailand-2",
+   "credito": [
+    "Foto real · Tailandia",
+    "Real photo · Thailand"
+   ],
+   "mov": "entra",
+   "cartel": [
+    "EVACÚAN LA PLAYA",
+    "THEY CLEAR THE BEACH"
+   ]
+  },
+  {
+   "l": 8,
+   "a": 0.5,
+   "f": "tsunami/tsunami-thailand-3",
+   "credito": [
+    "Refugio de tsunami en Tailandia",
+    "Tsunami shelter in Thailand"
+   ],
+   "mov": "sube"
+  },
+  {
+   "l": 9,
+   "f": "tsunami/file-2004-tsunami-jpg-1",
+   "credito": [
+    "Foto real · Tailandia, 2004",
+    "Real photo · Thailand, 2004"
+   ],
+   "mov": "entra",
+   "y": 0.55,
+   "z": 1.25,
+   "golpe": true,
+   "amb": [
+    [
+     "mar",
+     0.4
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "tsunami/tsunami-aceh-aerial-3",
+   "credito": [
+    "Foto real · Indonesia, 2005",
+    "Real photo · Indonesia, 2005"
+   ],
+   "mov": "der",
+   "cartel": [
+    "MÁS DE 200.000 MUERTOS",
+    "MORE THAN 200,000 DEAD"
+   ]
+  },
+  {
+   "l": 10,
+   "a": 0.55,
+   "f": "tsunami/phuket-beach-aerial-1",
+   "credito": [
+    "Foto real · Phuket",
+    "Real photo · Phuket"
+   ],
+   "mov": "entra",
+   "x": 0.65,
+   "z": 1.3,
+   "cartel": [
+    "EN ESA PLAYA: NADIE",
+    "ON THAT BEACH: NOBODY"
+   ]
+  },
+  {
+   "l": 11,
+   "f": "titanic/sea-horizon-night-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "sale",
+   "cartel": [
+    "ASTEROIDE 20002 TILLYSMITH",
+    "ASTEROID 20002 TILLYSMITH"
+   ]
+  },
+  {
+   "l": 11,
+   "a": 0.5,
+   "f": "tsunami/world-map-globe-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra"
+  },
+  {
+   "l": 12,
+   "f": "tsunami/sea-foam-beach-waves-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "der",
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 12,
+   "a": 0.5,
+   "f": "tsunami/tsunami-hazard-zone-sign-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "grande": [
+    "CORRÉ",
+    "RUN"
+   ],
+   "sz": 200
+  }
+ ]
+}

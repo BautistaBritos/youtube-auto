@@ -1,0 +1,32 @@
+{
+ "id": "largo-casos1-5-titanic-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE TITANIC KEY",
+ "escena": "fotos",
+ "plan": "casos1-5-titanic",
+ "lineas": [
+  "Number one. The key that missed the Titanic.",
+  "April ninth, nineteen twelve. One day before the largest ship in the world sets sail.",
+  "At the last minute, the company reshuffles its officers. David Blair, who was already on board, loses his post and has to leave.",
+  "He was disappointed: he was missing the maiden voyage. He packs his things and goes. And, without realizing it, he takes a key in his pocket.",
+  "It was the key to the locker in the crow's nest, high up on the mast.",
+  "The Titanic sails without it. The lookouts ask for the binoculars they had on the previous trip. They are told there are none for them.",
+  "The night of April fourteenth. There is no moon, no wind, and the sea is as still as a mirror. It is the worst possible night to spot an iceberg.",
+  "Up there, Frederick Fleet watches the darkness with his bare eyes. At eleven forty, he rings the bell three times and grabs the phone.",
+  "Iceberg, right ahead.",
+  "The ship turns, but not enough. Less than three hours later, the Titanic is at the bottom of the sea. About fifteen hundred people died.",
+  "Fleet survived. At the Senate inquiry, he was asked what would have happened with binoculars. He said they would have seen it a bit sooner. Soon enough to get out of the way.",
+  "And now, the detail almost nobody mentions. It is not certain that key opened the binocular locker. Some researchers believe it was for the telephone.",
+  "And many experts say that, on a night like that, binoculars would not have changed anything.",
+  "In two thousand seven, the key was sold at auction. Someone paid ninety thousand pounds for it.",
+  "And Blair? Missing that voyage saved his life.",
+  "So tell me: could that key have saved the Titanic, or is it just a legend? I read your comments. And if you made it this far, subscribe, because there are many more cases to come."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+3%"
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos1-3-tsunami-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "LA NENA DEL TSUNAMI",
+ "escena": "fotos",
+ "plan": "casos1-3-tsunami",
+ "lineas": [
+  "Número tres. La nena que le ganó a un tsunami.",
+  "Veintiséis de diciembre de dos mil cuatro. Tilly Smith, de diez años, pasa las vacaciones con su familia en Phuket, Tailandia.",
+  "Esa mañana caminan por la playa de Mai Khao. El día está perfecto. Nadie sabe que, unas horas antes, uno de los terremotos más fuertes de la historia sacudió el fondo del mar.",
+  "Tilly nota algo raro en el agua. Está llena de espuma, burbujea, y no vuelve para atrás como siempre.",
+  "Los adultos no le dan importancia. Pero ella ya vio eso antes. Dos semanas antes, en la escuela.",
+  "Su profesor de geografía, Andrew Kearney, les había mostrado un video de un tsunami en Hawái. Y el mar hacía exactamente lo mismo.",
+  "Tilly empieza a gritar que viene un tsunami. La mamá no le cree del todo, y sigue caminando.",
+  "Pero el papá la escucha. Va a hablar con un guardia del hotel y le dice: va a sonar loco, pero mi hija está segura.",
+  "El guardia le hace caso. Evacúan la playa, y los turistas suben al segundo piso del hotel.",
+  "Minutos después, llega el agua.",
+  "Ese día murieron más de doscientas mil personas, en catorce países. En esa playa, no murió nadie.",
+  "Hoy hay un asteroide que lleva su nombre. Y todo empezó con una clase de geografía.",
+  "Así que acordate: si el mar se retira de golpe, o hierve de espuma, no te quedes mirando. Corré a un lugar alto."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+8%"
+  ]
+ ]
+}

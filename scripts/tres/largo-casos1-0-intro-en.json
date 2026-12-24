@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos1-0-intro-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "Opening",
+ "escena": "fotos",
+ "plan": "casos1-0-intro",
+ "lineas": [
+  "A key that left the Titanic in the wrong pocket.",
+  "Einstein's brain, hidden for more than twenty years.",
+  "Charlie Chaplin's body, stolen and held for ransom.",
+  "A six-ton stone that crossed an entire country, and a ten-year-old girl who beat a tsunami.",
+  "These are five real cases. They are all documented, and they are still hard to believe.",
+  "We are counting down from five to one. And number one has a detail almost nobody mentions."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+3%"
+  ]
+ ]
+}

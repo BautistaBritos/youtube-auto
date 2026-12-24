@@ -1,0 +1,276 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  3,
+  5,
+  6,
+  9,
+  11
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "stonehenge/stonehenge-trilithon-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "golpe": true,
+   "cap": [
+    "4",
+    [
+     "LA PIEDRA DE STONEHENGE",
+     "THE STONEHENGE STONE"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "stonehenge/stonehenge-1877-1",
+   "arch": 1,
+   "mov": "der",
+   "cartel": [
+    "STONEHENGE · FOTO DE 1877",
+    "STONEHENGE · 1877 PHOTO"
+   ]
+  },
+  {
+   "l": 1,
+   "a": 0.5,
+   "f": "stonehenge/stonehenge-aerial-2",
+   "credito": [
+    "Foto aérea antigua",
+    "Old aerial photo"
+   ],
+   "bn": 1,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "stonehenge/stonehenge-trilithon-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "y": 0.6,
+   "mov": "sube"
+  },
+  {
+   "l": 2,
+   "a": 0.45,
+   "f": "stonehenge/stonehenge-altar-stone-2",
+   "arch": 1,
+   "y": 0.55,
+   "mov": "entra",
+   "cartel": [
+    "25 TONELADAS CADA UNA",
+    "25 TONS EACH"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "stonehenge/stonehenge-trilithon-4",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "y": 0.45,
+   "mov": "izq"
+  },
+  {
+   "l": 3,
+   "a": 0.45,
+   "f": "stonehenge/preseli-hills-carn-goedog-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der",
+   "cartel": [
+    "LAS COLINAS DE GALES",
+    "THE HILLS OF WALES"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "stonehenge/stonehenge-altar-stone-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "cartel": [
+    "LA PIEDRA DEL ALTAR",
+    "THE ALTAR STONE"
+   ]
+  },
+  {
+   "l": 4,
+   "a": 0.6,
+   "f": "stonehenge/stonehenge-altar-stone-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "izq",
+   "z": 1.35
+  },
+  {
+   "l": 5,
+   "f": "stonehenge/preseli-hills-carn-goedog-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der"
+  },
+  {
+   "l": 5,
+   "a": 0.5,
+   "f": "stonehenge/stonehenge-altar-stone-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "z": 1.8,
+   "x": 0.45
+  },
+  {
+   "l": 6,
+   "f": "stonehenge/orkney-cliffs-sandstone-3",
+   "credito": [
+    "Foto real · costa de Escocia",
+    "Real photo · Scottish coast"
+   ],
+   "mov": "entra",
+   "golpe": true,
+   "grande": [
+    "ESCOCIA",
+    "SCOTLAND"
+   ]
+  },
+  {
+   "l": 6,
+   "a": 0.55,
+   "f": "stonehenge/orkney-cliffs-sandstone-2",
+   "credito": [
+    "Foto real · costa de Escocia",
+    "Real photo · Scottish coast"
+   ],
+   "mov": "der",
+   "cartel": [
+    "A MÁS DE 700 KM",
+    "MORE THAN 400 MILES AWAY"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "stonehenge/stonehenge-trilithon-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "izq",
+   "z": 1.3
+  },
+  {
+   "l": 7,
+   "a": 0.38,
+   "f": "stonehenge/orkney-cliffs-sandstone-4",
+   "credito": [
+    "Foto real · costa de Escocia",
+    "Real photo · Scottish coast"
+   ],
+   "mov": "sale",
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "a": 0.75,
+   "f": "tsunami/sea-foam-beach-waves-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "amb": [
+    [
+     "mar",
+     0.25
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "stonehenge/orkney-cliffs-sandstone-1",
+   "credito": [
+    "Foto real · costa de Escocia",
+    "Real photo · Scottish coast"
+   ],
+   "mov": "izq"
+  },
+  {
+   "l": 9,
+   "f": "stonehenge/stonehenge-altar-stone-2",
+   "arch": 1,
+   "mov": "sale",
+   "y": 0.5
+  },
+  {
+   "l": 9,
+   "a": 0.42,
+   "f": "titanic/auction-gavel-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "mov": "entra",
+   "cartel": [
+    "REMATE · 1915",
+    "AUCTION · 1915"
+   ],
+   "fx": [
+    [
+     "martillo",
+     0.4,
+     0.5
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "stonehenge/stonehenge-1877-1",
+   "arch": 1,
+   "mov": "entra"
+  },
+  {
+   "l": 11,
+   "f": "stonehenge/stonehenge-sunrise-solstice-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "der"
+  },
+  {
+   "l": 11,
+   "a": 0.5,
+   "f": "stonehenge/stonehenge-sunrise-solstice-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "x": 0.55
+  }
+ ]
+}

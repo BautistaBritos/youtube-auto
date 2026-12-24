@@ -1,0 +1,329 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  4,
+  9,
+  10,
+  12
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "einstein/albert-einstein-1947-3",
+   "arch": 1,
+   "y": 0.64,
+   "z": 1.05,
+   "mov": "entra",
+   "golpe": true,
+   "cap": [
+    "5",
+    [
+     "EL CEREBRO DE EINSTEIN",
+     "EINSTEIN'S BRAIN"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "einstein/einstein-house-mercer-street-1",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "der",
+   "cartel": [
+    "PRINCETON · ABRIL DE 1955",
+    "PRINCETON · APRIL 1955"
+   ]
+  },
+  {
+   "l": 1,
+   "a": 0.55,
+   "f": "einstein/albert-einstein-portrait-1921-3",
+   "arch": 1,
+   "y": 0.66,
+   "mov": "entra",
+   "fx": [
+    [
+     "campana",
+     0.3,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "einstein/einstein-blackboard-1",
+   "arch": 1,
+   "mov": "entra",
+   "x": 0.42,
+   "y": 0.55
+  },
+  {
+   "l": 2,
+   "a": 0.5,
+   "f": "chaplin/cemetery-fog-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "izq",
+   "niebla": 0.5
+  },
+  {
+   "l": 3,
+   "f": "einstein/einstein-house-mercer-street-4",
+   "arch": 1,
+   "mov": "entra",
+   "y": 0.55
+  },
+  {
+   "l": 3,
+   "a": 0.5,
+   "f": "einstein/albert-einstein-1947-1",
+   "arch": 1,
+   "y": 0.72,
+   "z": 1.5,
+   "mov": "entra",
+   "grande": [
+    "FALTABA ALGO",
+    "SOMETHING WAS MISSING"
+   ],
+   "sz": 130,
+   "golpe": true
+  },
+  {
+   "l": 4,
+   "f": "einstein/anatomical-specimen-jars-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "ex": 0.8,
+   "mov": "der"
+  },
+  {
+   "l": 4,
+   "a": 0.6,
+   "f": "einstein/albert-einstein-portrait-1921-1",
+   "arch": 1,
+   "y": 0.66,
+   "z": 1.1,
+   "mov": "entra",
+   "cartel": [
+    "SIN PERMISO",
+    "WITHOUT PERMISSION"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "einstein/einstein-house-mercer-street-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "sale"
+  },
+  {
+   "l": 5,
+   "a": 0.45,
+   "f": "einstein/einstein-blackboard-2",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "k": 0.012,
+   "cartel": [
+    "SOLO PARA LA CIENCIA",
+    "FOR SCIENCE ONLY"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "einstein/human-brain-jar-museum-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.4,
+   "mov": "sube",
+   "polvo": 2
+  },
+  {
+   "l": 6,
+   "a": 0.3,
+   "f": "einstein/human-brain-jar-museum-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "der",
+   "cuenta": {
+    "w": [
+     "doscientos",
+     "two"
+    ],
+    "n": 240,
+    "post": [
+     " PEDAZOS",
+     " PIECES"
+    ],
+    "sz": 150
+   }
+  },
+  {
+   "l": 6,
+   "a": 0.68,
+   "f": "einstein/einstein-blackboard-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "mov": "entra",
+   "k": 0.012
+  },
+  {
+   "l": 7,
+   "f": "einstein/albert-einstein-portrait-1921-2",
+   "arch": 1,
+   "y": 0.68,
+   "mov": "izq"
+  },
+  {
+   "l": 7,
+   "a": 0.5,
+   "f": "einstein/wooden-apple-crate-4",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "y": 0.5,
+   "mov": "entra",
+   "polvo": 2
+  },
+  {
+   "l": 8,
+   "f": "einstein/wichita-kansas-1978-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "der",
+   "cartel": [
+    "WICHITA, KANSAS · 1978",
+    "WICHITA, KANSAS · 1978"
+   ]
+  },
+  {
+   "l": 8,
+   "a": 0.55,
+   "f": "einstein/wooden-apple-crate-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra"
+  },
+  {
+   "l": 9,
+   "f": "einstein/apple-cider-box-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "sale",
+   "golpe": true,
+   "grande": [
+    "UNA CAJA DE SIDRA",
+    "A CIDER BOX"
+   ],
+   "sz": 130
+  },
+  {
+   "l": 9,
+   "a": 0.42,
+   "f": "einstein/anatomical-specimen-jars-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "ex": 0.85,
+   "mov": "entra"
+  },
+  {
+   "l": 10,
+   "f": "einstein/einstein-princeton-2",
+   "arch": 1,
+   "y": 0.6,
+   "mov": "entra"
+  },
+  {
+   "l": 10,
+   "a": 0.3,
+   "f": "einstein/wichita-kansas-1978-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "der"
+  },
+  {
+   "l": 10,
+   "a": 0.66,
+   "f": "einstein/human-brain-jar-museum-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "x": 0.2,
+   "z": 1.3
+  },
+  {
+   "l": 11,
+   "f": "einstein/albert-einstein-1947-4",
+   "arch": 1,
+   "y": 0.7,
+   "z": 1.3,
+   "mov": "sale",
+   "golpe": true
+  },
+  {
+   "l": 12,
+   "f": "einstein/einstein-house-mercer-street-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "entra",
+   "niebla": 0.25
+  },
+  {
+   "l": 12,
+   "a": 0.5,
+   "f": "einstein/albert-einstein-1947-1",
+   "arch": 1,
+   "y": 0.64,
+   "z": 1.05,
+   "mov": "entra"
+  }
+ ]
+}
