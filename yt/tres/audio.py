@@ -364,9 +364,11 @@ def mezclar(voz, info, video, final):
     escribir(f"{tmp}.mus.wav", musica(mu["tipo"], dur, mu["cortes"]) * mu.get("v", .5) + amb * .5)
     escribir(f"{tmp}.fx.wav", np.tanh(fx * .75))
     filtro = ("[1:a]aresample=48000,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.1:g=2.5,treble=g=2:f=9000,"
-              "acompressor=threshold=-20dB:ratio=3.2:attack=6:release=110:makeup=5dB,aformat=channel_layouts=stereo,apad,asplit[v][k];"
-              "[2:a]volume=0.62[m];[m][k]sidechaincompress=threshold=0.045:ratio=5:attack=12:release=260[md];"
-              "[3:a]volume=0.55[f];[v]volume=1.15[vv];[vv][md][f]amix=inputs=3:normalize=0:duration=shortest,"
+              "acompressor=threshold=-20dB:ratio=3.2:attack=6:release=110:makeup=5dB,aformat=channel_layouts=stereo,apad,asplit=3[v][ka][kb];[ka]atrim=start=0.07,asetpts=PTS-STARTPTS[k];[kb]atrim=start=0.07,asetpts=PTS-STARTPTS[k2];"  # las llaves van 70 ms adelantadas: el fondo se aparta antes de la palabra
+              "[2:a]volume=0.5,equalizer=f=2200:t=q:w=.8:g=-4[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=10:release=280[md];"
+              # los efectos también se apartan cuando suena la voz (pedido del usuario: que nunca la tapen)
+              "[3:a]volume=0.4,equalizer=f=2600:t=q:w=.9:g=-4,alimiter=limit=0.26:level=0[f];[f][k2]sidechaincompress=threshold=0.03:ratio=5:attack=4:release=200[fd];"
+              "[v]volume=1.15[vv];[vv][md][fd]amix=inputs=3:normalize=0:duration=shortest,"
               "loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", voz, "-i", f"{tmp}.mus.wav", "-i", f"{tmp}.fx.wav", "-filter_complex", filtro, "-map", "0:v", "-map", "[a]",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.3f}", "-movflags", "+faststart", final], check=True)
