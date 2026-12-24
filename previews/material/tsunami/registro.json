@@ -1,0 +1,405 @@
+{
+ "ia": {
+  "r-retirada.jpg": "sin cupo (no se intentó)",
+  "r-espuma.jpg": "sin cupo (no se intentó)",
+  "r-ola.jpg": "sin cupo (no se intentó)"
+ },
+ "commons": {
+  "File:2004-tsunami.jpg": [
+   {
+    "archivo": "file-2004-tsunami-jpg-1.jpg",
+    "titulo": "File:2004-tsunami.jpg",
+    "licencia": "Public domain",
+    "ancho": 1536,
+    "alto": 1114,
+    "autor": "David Rydevik, Stockholm, Sweden.",
+    "fecha": "2004-12-26",
+    "desc": "A photograph of the 2004 tsunami in Ao Nang, Krabi Province, Thailand."
+   }
+  ],
+  "Mai Khao Beach Phuket": [
+   {
+    "archivo": "mai-khao-beach-phuket-1.jpg",
+    "titulo": "File:Mai-Khao-Beach Phuket Warning-flag-01.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 6208,
+    "alto": 4139,
+    "autor": "CEphoto, Uwe Aranas",
+    "fecha": "2017-04-28",
+    "desc": "Phuket, Thailand: Warning flag at Mai Khao Beach"
+   },
+   {
+    "archivo": "mai-khao-beach-phuket-2.jpg",
+    "titulo": "File:Mai-Khao-Beach Phuket Tsunami-warning-siren-01.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3954,
+    "alto": 5931,
+    "autor": "CEphoto, Uwe Aranas",
+    "fecha": "2017-04-25",
+    "desc": "Phuket, Thailand: Tsunami warning siren at Mai Khao Beach"
+   },
+   {
+    "archivo": "mai-khao-beach-phuket-3.jpg",
+    "titulo": "File:Mai Khao Beach - panoramio.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 4658,
+    "alto": 3109,
+    "autor": "Mikhail Deynekin",
+    "fecha": "Taken on 12 December 2012",
+    "desc": "Mai Khao Beach"
+   },
+   {
+    "archivo": "mai-khao-beach-phuket-4.jpg",
+    "titulo": "File:Sunset at Mai Khao Beach.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2978,
+    "alto": 1267,
+    "autor": "Dennis Wong",
+    "fecha": "Taken on 12 April 2009, 19:26:17",
+    "desc": "Marriott Vacation Club, Mai Khao Beach, Phuket, Thailand"
+   }
+  ],
+  "Phuket beach aerial": [
+   {
+    "archivo": "phuket-beach-aerial-1.jpg",
+    "titulo": "File:Phuket Aerial.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4536,
+    "alto": 3025,
+    "autor": "Bennypc",
+    "fecha": "2018-09-23",
+    "desc": "An aerial shot of Phuket's beaches taken from Karon Viewpoint"
+   },
+   {
+    "archivo": "phuket-beach-aerial-2.jpg",
+    "titulo": "File:Phuket (404430090).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 800,
+    "alto": 598,
+    "autor": "Kunal Mukherjee from Cambridge, US",
+    "fecha": "2007-02-27 16:59",
+    "desc": "or some random island next to it , viva la tiger airways\n\nView of the western coast of Phuket Island, looking south. At the front, before the cape is Bang Tao Beach. Beyond the cape, Pansea Beach, Surin Beach and Kamala beach are visible."
+   },
+   {
+    "archivo": "phuket-beach-aerial-3.jpg",
+    "titulo": "File:Phuket 2014 february - panoramio (24).jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 4352,
+    "alto": 2448,
+    "autor": "Roma Neus",
+    "fecha": "Taken on 27 February 2014",
+    "desc": "Phuket  2014 february"
+   },
+   {
+    "archivo": "phuket-beach-aerial-4.jpg",
+    "titulo": "File:Phuket 2014 february - panoramio (23).jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 4352,
+    "alto": 2448,
+    "autor": "Roma Neus",
+    "fecha": "Taken on 27 February 2014",
+    "desc": "Phuket  2014 february"
+   }
+  ],
+  "school classroom chalkboard map": [
+   {
+    "archivo": "school-classroom-chalkboard-map-1.jpg",
+    "titulo": "File:Classroom indoors of Heiwa elementary school; September 2009 (02).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 4288,
+    "alto": 2848,
+    "autor": "ajari",
+    "fecha": "2009-09-06 10:05:45",
+    "desc": "Classroom indoors of Heiwa elementary school, Japan."
+   },
+   {
+    "archivo": "school-classroom-chalkboard-map-2.jpg",
+    "titulo": "File:Physics-related rear blackboard art at a classroom of Beijing 101 Middle School (20111201165629).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1936,
+    "alto": 2592,
+    "autor": "N509FZ",
+    "fecha": "2011-12-01 16:56:29",
+    "desc": "And the electrical resistance..."
+   },
+   {
+    "archivo": "school-classroom-chalkboard-map-3.jpg",
+    "titulo": "File:Chemistry-related rear blackboard art at a classroom of Beijing 101 Middle School (20111201165624).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1936,
+    "alto": 2592,
+    "autor": "N509FZ",
+    "fecha": "2011-12-01 16:56:24",
+    "desc": "How much NaOH will be consumed?"
+   },
+   {
+    "archivo": "school-classroom-chalkboard-map-4.jpg",
+    "titulo": "File:TYPICAL CLASSROOM WITH CHALKBOARD, ENTRANCE ONTO COURTYARD - Campbell Union Grammar School, 11 East Campbell Avenue, Campbell, Santa Clara County, CA HABS CAL,43-CAMP,1-23.tif",
+    "licencia": "Public domain",
+    "ancho": 4993,
+    "alto": 3983,
+    "autor": "",
+    "fecha": "",
+    "desc": ""
+   }
+  ],
+  "tsunami hazard zone sign": [
+   {
+    "archivo": "tsunami-hazard-zone-sign-1.jpg",
+    "titulo": "File:Leaving Tsunami Hazard Zone Sign SBCA.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1747,
+    "alto": 1459,
+    "autor": "Niranjan Arminius",
+    "fecha": "2014-09-09 12:47:39",
+    "desc": "Tsunami Hazard Zone Sign in Santa Barbara, California"
+   },
+   {
+    "archivo": "tsunami-hazard-zone-sign-2.jpg",
+    "titulo": "File:Leaving Tsunami Hazard Zone Sign.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3074,
+    "alto": 2283,
+    "autor": "Niranjan Arminius",
+    "fecha": "2014-09-08 17:56:33",
+    "desc": "Leaving Tsunami Hazard Zone Sign"
+   },
+   {
+    "archivo": "tsunami-hazard-zone-sign-3.jpg",
+    "titulo": "File:Bilingual tsunami hazard zone sign in Aberdeen, WA.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2304,
+    "alto": 3456,
+    "autor": "SounderBruce",
+    "fecha": "2021-06-21 14:15:49",
+    "desc": "A tsunami warning sign in English and Spanish, seen in Aberdeen, Washington."
+   },
+   {
+    "archivo": "tsunami-hazard-zone-sign-4.jpg",
+    "titulo": "File:Tsunami hazard zone sign.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 2832,
+    "alto": 1906,
+    "autor": "debaird from So California",
+    "fecha": "2007-06-09 13:30",
+    "desc": "Tsunami hazard sign.  Main Beach, Laguna Beach, CA, USA."
+   }
+  ],
+  "sea foam beach waves": [
+   {
+    "archivo": "sea-foam-beach-waves-1.jpg",
+    "titulo": "File:Sea foam on Eccles-on-Sea beach - geograph.org.uk - 2999621.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 4320,
+    "alto": 3240,
+    "autor": "Richard Humphrey",
+    "fecha": "2012-06-11",
+    "desc": "Sea foam on Eccles-on-Sea beach"
+   },
+   {
+    "archivo": "sea-foam-beach-waves-2.jpg",
+    "titulo": "File:Porto Covo January 2020-15.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3844,
+    "alto": 1989,
+    "autor": "Alvesgaspar",
+    "fecha": "2020-02-27 22:28:00",
+    "desc": "Breaking waves and sea foam in Porto Covo, Portugal"
+   },
+   {
+    "archivo": "sea-foam-beach-waves-3.jpg",
+    "titulo": "File:Porto Covo January 2020-14.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4304,
+    "alto": 2526,
+    "autor": "Alvesgaspar",
+    "fecha": "2020-02-27 22:24:24",
+    "desc": "Breaking waves and sea foam in Porto Covo, Portugal"
+   },
+   {
+    "archivo": "sea-foam-beach-waves-4.jpg",
+    "titulo": "File:Morning waves and fishing boats along Kuakata Sea Beach 20261211 074159.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4000,
+    "alto": 3000,
+    "autor": "TanvirSdq",
+    "fecha": "2026-12-11 07:41:59",
+    "desc": "Bay of Bengal morning view at Kuakata Sea Beach showing foaming morning waves rolling onto dark sandy shore."
+   }
+  ],
+  "tsunami Khao Lak": [],
+  "tsunami Phuket 2004": [],
+  "Banda Aceh tsunami": [],
+  "tsunami Sri Lanka 2004": [
+   {
+    "archivo": "tsunami-sri-lanka-2004-1.jpg",
+    "titulo": "File:2004 Sri Lanka Tsunami 5 (16397790962).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2984,
+    "alto": 2096,
+    "autor": "MediaJet",
+    "fecha": "2009-12-04 11:39",
+    "desc": "NOTE: Permission Granted to Copy, Publish, Broadcast or Post any of my Photos, but Please Credit \"Photo by MediaJet\" If you can - Thanks."
+   },
+   {
+    "archivo": "tsunami-sri-lanka-2004-2.jpg",
+    "titulo": "File:2004 Sri Lanka Tsunami 3 (16398725285).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2992,
+    "alto": 2096,
+    "autor": "MediaJet",
+    "fecha": "2009-12-04 11:39",
+    "desc": "NOTE: Permission Granted to Copy, Publish, Broadcast or Post any of my Photos, but Please Credit \"Photo by MediaJet\" If you can - Thanks."
+   },
+   {
+    "archivo": "tsunami-sri-lanka-2004-3.jpg",
+    "titulo": "File:2004 Sri Lanka Tsunami 9 (16398717875).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2984,
+    "alto": 2096,
+    "autor": "MediaJet",
+    "fecha": "2009-12-04 11:39",
+    "desc": "NOTE: Permission Granted to Copy, Publish, Broadcast or Post any of my Photos, but Please Credit \"Photo by MediaJet\" If you can - Thanks."
+   },
+   {
+    "archivo": "tsunami-sri-lanka-2004-4.jpg",
+    "titulo": "File:2004 Sri Lanka Tsunami 4 (15778682613).jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2992,
+    "alto": 2104,
+    "autor": "MediaJet",
+    "fecha": "2009-12-04 11:39",
+    "desc": "NOTE: Permission Granted to Copy, Publish, Broadcast or Post any of my Photos, but Please Credit \"Photo by MediaJet\" If you can - Thanks."
+   }
+  ],
+  "tsunami Aceh aerial": [
+   {
+    "archivo": "tsunami-aceh-aerial-1.jpg",
+    "titulo": "File:US Navy 050106-N-4166B-024 An aerial view of Tsunami-stricken Aceh, Sumatra, Indonesia.jpg",
+    "licencia": "Public domain",
+    "ancho": 2100,
+    "alto": 1500,
+    "autor": "U.S. Navy photo by Photographer's Mate Airman Jordon R. Beesley",
+    "fecha": "2005-01-06",
+    "desc": "Jan. 6, 2005 - An aerial view of Tsunami-stricken Aceh, Sumatra, Indonesia. Helicopters assigned to Carrier Air Wing Two (CVW-2) and sailors from Abraham Lincoln were supporting Operation Unified Assistance, the humanitarian operation effort in the wake of the"
+   },
+   {
+    "archivo": "tsunami-aceh-aerial-2.jpg",
+    "titulo": "File:US Navy 050119-N-2560Y-298 Aerial view of Banda Aceh, Sumatra, three weeks after a Tsunami devastated the coastal region.jpg",
+    "licencia": "Public domain",
+    "ancho": 2100,
+    "alto": 1500,
+    "autor": "U.S. Navy photo by Photographer's Mate 1st Class John D. Yoder",
+    "fecha": "Taken on 19 January 2005",
+    "desc": "Indonesia (Jan. 19, 2005) - Aerial view of Banda Aceh, Sumatra, three weeks after a Tsunami devastated the coastal region. Sailors from USS Abraham Lincoln (CVN 72) Carrier Strike Group (CSG) are supporting Operation United Assistance, the humanitarian operati"
+   },
+   {
+    "archivo": "tsunami-aceh-aerial-3.jpg",
+    "titulo": "File:US Navy 050102-N-9593M-040 A village near the coast of Sumatra lays in ruin after the Tsunami that struck South East Asia.jpg",
+    "licencia": "Public domain",
+    "ancho": 2100,
+    "alto": 1500,
+    "autor": "U.S. Navy photo by Photographer's Mate 2nd Class Philip A. McDaniel",
+    "fecha": "Taken on 2 January 2005",
+    "desc": "Indian Ocean (Jan. 2, 2005) – A village near the coast of Sumatra lies in ruins after the Tsunami that struck South East Asia. Helicopters assigned to Carrier Air Wing Two (CVW-2) and Sailors from USS Abraham Lincoln (CVN 72) are conducting humanitarian operat"
+   },
+   {
+    "archivo": "tsunami-aceh-aerial-4.jpg",
+    "titulo": "File:US Navy 050110-N-1229B-165 An aerial view of Banda Aceh Airport on the island of Sumatra, Indonesia.jpg",
+    "licencia": "Public domain",
+    "ancho": 2100,
+    "alto": 1500,
+    "autor": "U.S. Navy photo by Photographer's Mate Airman Patrick M. Bonafede",
+    "fecha": "Taken on 10 January 2005",
+    "desc": "Banda Aceh, Sumatra, Indonesia (Jan. 10, 2005) – An aerial view of Banda Aceh Airport on the island of Sumatra, Indonesia. The airport is the main hub of U.S. Navy helicopter relief operations. Helicopters assigned to Carrier Air Wing Two (CVW-2) and Sailors f"
+   }
+  ],
+  "Phuket low tide": [],
+  "longtail boat low tide": [],
+  "tsunami evacuation Thailand": [],
+  "world map globe": [
+   {
+    "archivo": "world-map-globe-1.jpg",
+    "titulo": "File:1794 Samuel Dunn Wall Map of the World in Hemispheres - Geographicus - World2-dunn-1794.jpg",
+    "licencia": "Public domain",
+    "ancho": 6000,
+    "alto": 5054,
+    "autor": "Thomas Kitchin",
+    "fecha": "1794",
+    "desc": "An absolutely stunning and monumental double hemisphere wall map of the world by Samuel Dunn dating to 1794.  This extraordinary map is so large and so rich in detail that it is exceptionally challenging to do it full justice in either photographic or textual "
+   },
+   {
+    "archivo": "world-map-globe-2.jpg",
+    "titulo": "File:Darton & Co. - Darton’s pocket globe - Whipple Wh.0076.jpg",
+    "licencia": "Public domain",
+    "ancho": 4032,
+    "alto": 3024,
+    "autor": "Marsupium",
+    "fecha": "2020-03-12 13:26:08",
+    "desc": ""
+   },
+   {
+    "archivo": "world-map-globe-3.jpg",
+    "titulo": "File:Leisure World Globe, Leisure World of Maryland.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2506,
+    "alto": 1878,
+    "autor": "Dcflyer",
+    "fecha": "Taken on 16 April 2026, 22:49:30 (accord",
+    "desc": "Nighttime view of the Leisure World globe at the main entrance of Leisure World of Maryland"
+   },
+   {
+    "archivo": "world-map-globe-4.jpg",
+    "titulo": "File:Flat-globe map of the world.jpg",
+    "licencia": "Public domain",
+    "ancho": 6495,
+    "alto": 3222,
+    "autor": "H. Wise &amp; Co.",
+    "fecha": "1941date QS:P571,+1941-00-00T00:00:00Z/9",
+    "desc": "This is a map round double-sided globe map of the world as of December 8, 1941, the day after the Japanese attack on Pearl Harbor. Each side depicts one of the Earth's hemispheres, with the nations of the world labeled and delineated by black dotted and dashed"
+   }
+  ],
+  "tsunami Thailand": [
+   {
+    "archivo": "tsunami-thailand-1.jpg",
+    "titulo": "File:2004-tsunami.jpg",
+    "licencia": "Public domain",
+    "ancho": 1536,
+    "alto": 1114,
+    "autor": "David Rydevik, Stockholm, Sweden.",
+    "fecha": "2004-12-26",
+    "desc": "A photograph of the 2004 tsunami in Ao Nang, Krabi Province, Thailand."
+   },
+   {
+    "archivo": "tsunami-thailand-2.jpg",
+    "titulo": "File:เส้นทางหนีคลื่นยักษ์ - Tsunami escape route.jpg",
+    "licencia": "CC0",
+    "ancho": 3456,
+    "alto": 2304,
+    "autor": "Random username 083794703875938",
+    "fecha": "2008-12-26 16:06:03",
+    "desc": "Tsunami evacuation route"
+   },
+   {
+    "archivo": "tsunami-thailand-3.jpg",
+    "titulo": "File:Tsunami shelter near Khao Lak, Thailand..jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3872,
+    "alto": 2592,
+    "autor": "Roy Googin",
+    "fecha": "2011-10-19",
+    "desc": "Tsunami shelter near Khao Lak, Thailand."
+   },
+   {
+    "archivo": "tsunami-thailand-4.jpg",
+    "titulo": "File:Tsunami Hasard Zone -sign.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2000,
+    "alto": 3000,
+    "autor": "kallerna",
+    "fecha": "2012-01-21",
+    "desc": "Tsunami Hasard Zone -sign in Ko Kai, Krabi, Thailand."
+   }
+  ]
+ }
+}
