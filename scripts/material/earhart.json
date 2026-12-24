@@ -1,6 +1,6 @@
 {
  "id": "earhart",
- "por_busqueda": 4,
+ "por_busqueda": 3,
  "medida": [
   768,
   1344
@@ -8,18 +8,14 @@
  "commons": [
   "Amelia Earhart 1937",
   "Amelia Earhart Lockheed Electra",
-  "Amelia Earhart portrait",
-  "Fred Noonan Amelia Earhart",
+  "Fred Noonan",
   "Howland Island",
   "USCGC Itasca",
   "Nikumaroro",
-  "Gardner Island Nikumaroro",
-  "Amelia Earhart cockpit",
-  "Amelia Earhart 1928",
+  "Amelia Earhart portrait",
+  "USS Lexington 1937",
   "vintage aircraft radio",
-  "Pacific Ocean clouds aerial",
-  "Amelia Earhart map route",
-  "USS Lexington 1937"
+  "Pacific Ocean clouds aerial"
  ],
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"

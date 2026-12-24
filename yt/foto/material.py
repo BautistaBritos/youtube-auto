@@ -71,8 +71,8 @@ def commons(q, dest, n=4):
     if time.time() - INICIO > LIMITE:
         print("sin tiempo", q)
         return out
-    for i in range(3):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
-        time.sleep(2 + 20 * i)
+    for i in range(5):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
+        time.sleep(3 + 30 * i)
         r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
         j = r.json() if r.ok and "json" in r.headers.get("content-type", "") else {}
         if r.ok and "error" not in j:
@@ -91,7 +91,7 @@ def commons(q, dest, n=4):
         f = dest / f"{re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')}-{len(out) + 1}.jpg"
         if not f.exists():
             for i in range(3):
-                time.sleep(4 if i == 0 else espera)
+                time.sleep(8 if i == 0 else espera)
                 g = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=90)
                 if g.ok:
                     f.write_bytes(g.content)

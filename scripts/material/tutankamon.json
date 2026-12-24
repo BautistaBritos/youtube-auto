@@ -1,25 +1,20 @@
 {
  "id": "tutankamon",
- "por_busqueda": 4,
+ "por_busqueda": 3,
  "medida": [
   768,
   1344
  ],
  "commons": [
-  "Howard Carter Tutankhamun 1922",
-  "Tutankhamun mask",
-  "Lord Carnarvon",
-  "Howard Carter 1924",
   "Tutankhamun tomb Harry Burton",
-  "KV62 tomb entrance",
+  "Howard Carter Tutankhamun",
+  "Lord Carnarvon",
+  "Tutankhamun mask",
   "Valley of the Kings 1922",
-  "Tutankhamun antechamber 1922",
-  "Tutankhamun coffin",
+  "Tutankhamun antechamber",
   "mosquito macro",
-  "Valley of the Kings",
-  "Howard Carter portrait",
-  "Tutankhamun tomb burial chamber",
-  "razor shaving vintage"
+  "KV62",
+  "straight razor vintage"
  ],
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"

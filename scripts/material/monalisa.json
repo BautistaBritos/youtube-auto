@@ -1,25 +1,21 @@
 {
  "id": "monalisa",
- "por_busqueda": 4,
+ "por_busqueda": 3,
  "medida": [
   768,
   1344
  ],
  "commons": [
-  "Mona Lisa Leonardo da Vinci",
   "Vincenzo Peruggia",
-  "Mona Lisa stolen 1911",
-  "Mona Lisa 1913 Uffizi",
-  "Louvre 1911",
+  "Mona Lisa Leonardo da Vinci Louvre painting",
+  "Mona Lisa stolen 1911 Louvre",
+  "Mona Lisa Uffizi 1913",
   "Louvre Salon Carré",
-  "Louvre Grande Galerie old photograph",
+  "Louvre 1911 Paris",
   "Pablo Picasso 1912",
   "Guillaume Apollinaire portrait",
-  "Paris 1911",
-  "Louvre museum crowd Mona Lisa",
-  "old wooden trunk",
-  "Louvre courtyard night",
-  "empty frame museum wall"
+  "crowd Mona Lisa Louvre",
+  "old wooden trunk"
  ],
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"
