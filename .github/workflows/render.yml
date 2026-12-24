@@ -16,6 +16,9 @@ jobs:
   lista:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:   # las listas se arman de a una: así cada tanda ve lo que ya pidió la anterior y no repite trabajo
+      group: lista-render
+      cancel-in-progress: false
     outputs:
       guiones: ${{ steps.l.outputs.guiones }}
       n: ${{ steps.l.outputs.n_guiones }}
@@ -30,7 +33,7 @@ jobs:
       - id: l
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 .github/cola.py
+        run: sleep 25 && python3 .github/cola.py   # la pausa deja que aparezcan los trabajos de la tanda anterior
 
   render:
     needs: lista
