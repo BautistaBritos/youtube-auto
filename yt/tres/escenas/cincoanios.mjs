@@ -1,6 +1,6 @@
 // One Piece iba a durar cinco años: un dibujante (muñeco propio) navega con su escritorio en cubierta y se pasa de la isla del final. Bilingüe por voz.lang.
 import {T,V,clamp,lerp,inv,smooth,easeOut,easeIn,back,hash,noise,mat,mesh,tex,group,sprite} from '../lib.mjs';
-import {base,exterior} from '../base.mjs';import {Figura,POSES} from '../figura.mjs';import {mar,barco} from '../barco.mjs';import {Papelitos} from '../estadio.mjs';
+import {base,exterior} from '../base.mjs';import {Figura,POSES} from '../figura.mjs';import {mar,barco} from '../velero.mjs';import {Papelitos} from '../estadio.mjs';
 const PI=Math.PI;
 export async function crear(voz,w0,h0){const B=base(voz,w0,h0),{tr,EN,l,dur,pal,pw,m,W,H,x,cam,gt,C,L3,cartel,CJ,S}=B;
  const T_DUR=pw(0,/^durar/,/^last/),T_CIN=pw(0,/^cinco/,/^five/),T_MIL=pw(1,/^mil$/,/^nineteen/),T_PLA=pw(1,/^plan/,/^plan/)-.3,T_FI=pw(1,/^dos/,/^two/),T_ENC=pw(2,/^encariñó/,/^loved/),T_LAR=pw(2,/^largo/,/^past/),T_SIG=pw(2,/^siguió/,/^kept/),T_TRE=pw(3,/^treinta/,/^thirty/),T_CIE=pw(3,/^cien/,/^hundred/),T_SUS=pw(4,/^suscribite/,/^subscribe/),T_QUI=pw(4,/^quinientos/,/^five/),T_API=pw(4,/^apilás/,/^stack/),T_TOR=pw(4,/^torre/,/^tower/),T_ESP=pw(4,/^espacio/,/^space/),T_PER=pw(5,/^persona/,/^person/),T_GUI=pw(5,/^guinness/,/^guinness/),T_SUE=pw(6,/^suelta/,/^tell/),T_VOS=pw(6,/^¿?vos/,/^what/),T_TES=pw(6,/^tesoro/,/^treasure/);
