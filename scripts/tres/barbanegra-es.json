@@ -1,0 +1,22 @@
+{
+ "id": "barbanegra-es",
+ "lang": "es",
+ "channel": "anime-es",
+ "escena": "barbanegra",
+ "lineas": [
+  "El Barbanegra de One Piece existió de verdad.",
+  "Se llamaba Edward Teach, y en mil setecientos dieciocho era el pirata más temido del mundo. Por eso, en el anime, su apellido es Teach.",
+  "Antes de atacar, se prendía mechas debajo del sombrero. Entre el humo, parecía un demonio.",
+  "Una vez bloqueó una ciudad entera con sus barcos. ¿Y qué pidió de rescate? Un cofre lleno de remedios.",
+  "Para frenarlo hicieron falta cinco balazos y más de veinte cortes de espada. Suscribite, que falta lo mejor.",
+  "Porque no es el único: dicen que el nombre de Zoro también viene de un pirata real, el Olonés. Y Bonney, de Anne Bonny.",
+  "¿Quién da más miedo, el real o el del anime? Comentalo.",
+  "Porque ahora ya lo sabés:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ]
+}
