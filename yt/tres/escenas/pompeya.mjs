@@ -5,7 +5,7 @@ export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
  const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_EXP=pw(1,EN?/^explodes/:/^explota/),T_NEG=pw(1,EN?/^turns/:/^pone/),T_HUN=pw(3,EN?/^collapse/:/^hunden/),T_A=pw(4,EN?/^hide/:/^escondés/),T_B=pw(4,EN?/^run/:/^corrés/),T_PER=pw(5,EN?/^lost/:/^perdiste/),T_NUB=pw(5,EN?/^burning/:/^nube/),T_SAL=pw(6,EN?/^made/:/^se$/),T_QUE=pw(7,EN?/^which/:/^¿?qué/);
- const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(36,9/16,.05,900);
+ const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(36,w0>h0?16/9:9/16,.05,900);
  const s=new T.Scene();s.environment=m.env;s.fog=new T.Fog('#cfd9e0',40,330);s.background=new T.Color('#000');
  const sol=new T.DirectionalLight('#fff',3);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-11,right:11,top:12,bottom:-9,near:1,far:60});sol.shadow.bias=-.0006;sol.shadow.normalBias=.025;s.add(sol,sol.target);const hem=new T.HemisphereLight('#fff','#a08a66',.8);s.add(hem);const lava=new T.PointLight('#ff6a24',0,60,1);lava.position.set(0,7,-16);s.add(lava);const antor=new T.PointLight('#ffb15a',0,14,1.3);s.add(antor);
  // cielo propio: se tiñe por uniformes

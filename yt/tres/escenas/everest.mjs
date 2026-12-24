@@ -6,7 +6,7 @@ export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
  const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_RES=pw(1,EN?/^every/:/^cada/),T_TER=pw(1,EN?/^third/:/^tercio/),T_MIN=pw(2,EN?/^minutes/:/^minutos/),T_LEN=pw(3,EN?/^think/:/^pensás/),T_APA=pw(3,EN?/^lights/:/^apaga/),T_DR=pw(4,EN?/^doctors/:/^médicos/),T_IMP=pw(4,EN?/^impossible/:/^imposible/),T_IG=pw(5,EN?/^went/:/^fueron/),T_LLE=pw(5,EN?/^reached/:/^llegaron/),T_SO=pw(6,EN?/^alone/:/^solo/),T_ELE=pw(7,EN?/^where/:/^¿?a$/);
- const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,9/16,.05,900);
+ const m=new Motor(w0,h0),W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(38,w0>h0?16/9:9/16,.05,900);
  // ---- la cumbre ----
  const s=new T.Scene();s.background=new T.Color('#2f74c0');s.fog=new T.Fog('#7fb0e2',14,210);s.environment=m.env;s.environmentIntensity=.16;s.add(cielo('#030d30','#124694','#8fc0ec'));
  const sol=new T.DirectionalLight('#ffe9c4',2.15);sol.position.set(-6,8,6);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-5,right:5,top:5,bottom:-5,near:1,far:30});sol.shadow.bias=-.0006;sol.shadow.normalBias=.03;s.add(sol,sol.target,new T.HemisphereLight('#9cc4f2','#4f6fa6',.62));const contra=new T.DirectionalLight('#8cc4ff',1.8);contra.position.set(6,4,-7);s.add(contra);const sg=sprite(gt,'#fff3cf',{s:70,a:.8,fog:false});sg.position.set(-60,62,-190);s.add(sg);
