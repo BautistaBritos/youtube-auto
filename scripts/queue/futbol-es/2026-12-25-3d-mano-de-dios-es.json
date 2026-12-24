@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-25-3d-mano-de-dios-es",
+  "channel": "futbol-es",
+  "engine": "tres",
+  "title": "La mano de Dios en 3D: ¿viveza o trampa de Maradona?",
+  "description": "México 86: Maradona salta con Shilton, la mete con la mano y el árbitro cobra gol. Qué dijo Diego después del partido y por cuánto se vendió esa misma pelota cuarenta años más tarde.",
+  "comment_q": "¿A) viveza o B) trampa? Votá y decime por qué.",
+  "hashtags": [
+    "#maradona",
+    "#lamanodedios",
+    "#argentina",
+    "#inglaterra",
+    "#mexico86",
+    "#mundial",
+    "#shilton",
+    "#futbol",
+    "#golhistorico",
+    "#seleccionargentina",
+    "#historiadelfutbol",
+    "#diegomaradona",
+    "#animacion3d",
+    "#futboloculto",
+    "#shorts"
+  ],
+  "tags": [
+    "maradona",
+    "la mano de dios",
+    "gol con la mano",
+    "maradona inglaterra 1986",
+    "mexico 86",
+    "argentina inglaterra",
+    "peter shilton",
+    "mundial 86",
+    "diego maradona",
+    "gol de maradona",
+    "pelota de la mano de dios",
+    "subasta pelota maradona",
+    "seleccion argentina",
+    "historia del futbol",
+    "goles historicos",
+    "futbol 3d",
+    "curiosidades del futbol",
+    "futbol oculto"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La mano de Dios en 3D: ¿viveza o trampa de Maradona?",
+      "hook": "¡FUE CON LA MANO!",
+      "description": "México 86: Maradona salta con Shilton, la mete con la mano y el árbitro cobra gol. Qué dijo Diego después del partido y por cuánto se vendió esa misma pelota cuarenta años más tarde.",
+      "comment_q": "¿A) viveza o B) trampa? Votá y decime por qué.",
+      "escena": "mano_de_dios",
+      "voz": [
+        "es-AR-TomasNeural",
+        "+16%"
+      ],
+      "lineas": [
+        "El gol más tramposo de la historia... y lo cobraron igual.",
+        "México ochenta y seis, cuartos de final. Argentina e Inglaterra van cero a cero.",
+        "La pelota queda en el aire. Sale Shilton, el arquero... y salta Maradona.",
+        "¡Y la mete con la mano! Los ingleses reclaman... pero el árbitro cobra gol.",
+        "Suscribite, que falta lo mejor: ¿qué dijo Maradona después?",
+        "Que fue un poco con la cabeza, y otro poco con la mano de Dios.",
+        "Esa misma pelota se vendió en dos mil veintiséis por más de tres millones de dólares.",
+        "¿Viveza o trampa? Votá en los comentarios.",
+        "Porque fue, para muchos,"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2026-12-25T20:00:00Z"
+}
