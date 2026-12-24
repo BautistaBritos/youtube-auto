@@ -5,7 +5,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 - **anime-en** 2026-12-24 · 👍0 · «ᴇᴠᴇʀʏᴏɴᴇ ᴀʟʀᴇᴀᴅʏ ᴋɴᴏᴡs ᴛʜᴇ ᴠᴇʀᴅɪᴄᴛ ᴡʜᴇɴ ʏᴏᴜ ʙʀᴏᴜɢʜᴛ ᴜᴘ ɢᴏᴋᴜ ᴠs ɴᴀʀᴜᴛᴏ.» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
 - **misterios-es** 2026-12-24 · 👍0 · «Esa pls» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
 - **misterios-es** 2026-12-24 · 👍0 · «El Sargento Stubby (c. 1916–1926) fue un perro mestizo —descrito habitualmente como Boston terrier o cruce de bull terrier/pitbull— que se convirtió en el perro de guerra más condecorado de la Primera Guerra Mundial tras servir junto al 102.º Regimiento de Infantería (26.ª División) del Ejército de » — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
-- **futbol-en** 2026-12-24 · 👍0 · «Rigoberto Rivas!» — en [Ronaldo Sold His Ballon d'Or and Gave the Money Away #shorts](https://youtu.be/QcdUZvBa-e8)
+- **futbol-en** 2026-12-24 · 👍1 · «Rigoberto Rivas!» — en [Ronaldo Sold His Ballon d'Or and Gave the Money Away #shorts](https://youtu.be/QcdUZvBa-e8)
 - **misterios-en** 2026-12-23 · 👍0 · «What other secret do you think the Titanic hides?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The Titanic Was Found During a Secret Navy Mission #shorts](https://youtu.be/uTITN8rehxo)
 - **misterios-es** 2026-12-23 · 👍0 · «¿Qué otro secreto creés que esconde el Titanic?
