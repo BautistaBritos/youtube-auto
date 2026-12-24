@@ -73,14 +73,23 @@
    ],
    "bn": 1,
    "mov": "izq",
-   "niebla": 0.5
+   "niebla": 0.4,
+   "nc": [
+    0.72,
+    0.71,
+    0.69
+   ]
   },
   {
    "l": 3,
-   "f": "einstein/einstein-house-mercer-street-4",
-   "arch": 1,
+   "f": "chaplin/cemetery-fog-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "bn": 1,
    "mov": "entra",
-   "y": 0.55
+   "y": 0.4
   },
   {
    "l": 3,
@@ -283,12 +292,12 @@
    "c": [
     [
      0.24,
-     0.72,
+     0.64,
      2.1
     ],
     [
      0.16,
-     0.72,
+     0.64,
      2.1
     ]
    ],

@@ -47,8 +47,8 @@
    "l": 2,
    "f": "titanic/titanic-bridge-captain-smith-1912-1",
    "arch": 1,
-   "x": 0.4,
-   "y": 0.6,
+   "x": 0.42,
+   "y": 0.68,
    "mov": "entra"
   },
   {
@@ -56,7 +56,8 @@
    "a": 0.4,
    "f": "titanic/david-blair-ship-officer-1",
    "arch": 1,
-   "y": 0.68,
+   "y": 0.82,
+   "z": 1.05,
    "mov": "entra",
    "cartel": [
     "EL OFICIAL DAVID BLAIR",
@@ -333,8 +334,8 @@
    "l": 14,
    "f": "titanic/david-blair-ship-officer-1",
    "arch": 1,
-   "y": 0.7,
-   "z": 1.2,
+   "y": 0.83,
+   "z": 1.1,
    "mov": "sale",
    "golpe": true
   },

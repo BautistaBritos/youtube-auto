@@ -14,8 +14,8 @@
    "l": 0,
    "f": "chaplin/chaplin-the-tramp-1915-4",
    "arch": 1,
-   "y": 0.66,
-   "z": 1.05,
+   "y": 0.62,
+   "z": 1.02,
    "mov": "entra",
    "golpe": true,
    "cap": [
@@ -76,6 +76,11 @@
    "bn": 1,
    "mov": "entra",
    "niebla": 0.4,
+   "nc": [
+    0.6,
+    0.6,
+    0.6
+   ],
    "cartel": [
     "2 DE MARZO DE 1978",
     "MARCH 2, 1978"
