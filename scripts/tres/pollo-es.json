@@ -1,0 +1,24 @@
+{
+ "id": "pollo-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "pollo",
+ "title": "Este pollo vivió un año y medio sin cabeza.",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este pollo vivió un año y medio sin cabeza.",
+  "Colorado, mil novecientos cuarenta y cinco. Un granjero sale a buscar la cena, y le pega un hachazo.",
+  "Pero el pollo se levanta, ¡y sigue caminando como si nada!",
+  "A la mañana siguiente, sigue vivo. ¿Cómo puede ser?",
+  "El hacha no tocó la parte del cerebro que lo hacía respirar. Suscribite, que ahora se hace famoso.",
+  "Le ponen Mike, y lo llevan de gira por todo el país. ¡La gente paga para verlo!",
+  "Le daban de comer con un gotero, ¡y engordó! Pesaba el triple que antes.",
+  "Y hoy, su pueblo le hace una fiesta todos los años. ¿Vos pagarías por verlo? Comentalo.",
+  "Porque, aunque nadie lo crea,"
+ ]
+}
