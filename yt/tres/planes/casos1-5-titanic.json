@@ -66,7 +66,11 @@
   {
    "l": 3,
    "f": "titanic/titanic-grand-staircase-olympic-1",
-   "arch": 1,
+   "bn": 1,
+   "credito": [
+    "Foto real · Olympic, barco gemelo",
+    "Real photo · Olympic, sister ship"
+   ],
    "mov": "sale",
    "y": 0.55
   },

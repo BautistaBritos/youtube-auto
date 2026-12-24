@@ -214,10 +214,10 @@
   },
   {
    "l": 8,
-   "f": "einstein/wichita-kansas-1978-3",
+   "f": "einstein/wichita-kansas-1978-2",
    "credito": [
-    "Foto ilustrativa",
-    "Illustrative photo"
+    "Foto real · Wichita, 1978",
+    "Real photo · Wichita, 1978"
    ],
    "bn": 1,
    "mov": "der",
@@ -275,13 +275,27 @@
   {
    "l": 10,
    "a": 0.3,
-   "f": "einstein/wichita-kansas-1978-2",
+   "f": "tsunami/world-map-globe-1",
    "credito": [
     "Foto ilustrativa",
     "Illustrative photo"
    ],
-   "bn": 1,
-   "mov": "der"
+   "c": [
+    [
+     0.24,
+     0.72,
+     2.1
+    ],
+    [
+     0.16,
+     0.72,
+     2.1
+    ]
+   ],
+   "cartel": [
+    "DE COSTA A COSTA",
+    "COAST TO COAST"
+   ]
   },
   {
    "l": 10,

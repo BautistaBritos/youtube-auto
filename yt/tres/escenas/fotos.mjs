@@ -5,7 +5,7 @@ import {crearFotos} from '../fotos.mjs';import {easeOut,inv} from '../lib.mjs';
 const MOV={entra:[[0,0,1.04],[0,-.02,1.24],[-1,.2],[1,-.2]],sale:[[0,-.02,1.28],[0,0,1.05],[1,0],[-1,0]],izq:[[.13,0,1.1],[-.13,0,1.14],[1,0],[-1,0]],der:[[-.13,0,1.1],[.13,0,1.14],[-1,0],[1,0]],sube:[[0,-.07,1.18],[0,.07,1.18],[0,-1],[0,1]],baja:[[0,.07,1.18],[0,-.07,1.18],[0,1],[0,-1]],quieta:[[0,0,1.08],[0,0,1.12],[-.6,0],[.6,0]]};
 const ORD=['entra','der','sale','izq'];
 export async function crear(voz,w,h){const P=typeof voz.plan==='string'?await(await fetch(`/yt/tres/planes/${voz.plan}.json`)).json():voz.plan,EN=voz.lang==='en',tr=q=>Array.isArray(q)?q[EN?1:0]:q;
- const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),n=L.length,l=L.map((q,i)=>i?q[0]-.08:0),dur=L[n-1][1]+.08,fin=i=>i+1<n?l[i+1]:dur,miles=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g,EN?',':'.');
+ const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),n=L.length,l=L.map((q,i)=>i?q[0]-.08:0),dur=L[n-1][1]+.08+(P.cola||0),fin=i=>i+1<n?l[i+1]:dur,miles=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+$)/g,EN?',':'.');
  const limpia=s=>s.toLowerCase().replace(/^[^\p{L}\p{N}]+/u,''),pal=(i,r)=>{const re=new RegExp('^(?:'+tr(r)+')'),q=voz.lineas[i].find(q=>re.test(limpia(q[2])));if(!q)throw new Error(`plan: la línea ${i} no tiene la palabra ${tr(r)}`);return q[0]};
  const planos=[],son=[],S=(t,f,v=1,hasta)=>({t,f,v,...(hasta?{hasta}:{})}),T=P.planos.map(p=>p.w?pal(p.l,p.w)-.08:l[p.l]+(fin(p.l)-l[p.l])*(p.a||0));T[0]=0;let c=0;
  P.planos.forEach((p,j)=>{const t=T[j],t2=T[j+1]??dur;if(t2<=t)throw new Error(`plan: la toma ${j} (${p.f}) empieza después que la siguiente`);const m=MOV[p.mov||ORD[c++%4]],x=p.x??.5,y=p.y??.5,z0=p.z||1,k=p.k??.03,an=p.ancho??1;

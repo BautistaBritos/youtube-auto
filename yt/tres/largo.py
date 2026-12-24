@@ -1,0 +1,101 @@
+"""Video largo (16:9) con el motor 3D: capítulos independientes (voz -> escena -> mezcla) pegados sin recomprimir.
+
+Guion: "engine": "tres", "partes": [{"titulo": "...", "escena": "fotos", "plan": "...", "lineas": [...]}], "mini": {...}
+"""
+import json
+import os
+import subprocess
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+from ..tts import synthesize
+from .audio import ajustar_voz, mezclar
+from .corto import material
+from .voz import por_linea
+
+ANTON = "assets/fonts/Anton-Regular.ttf"
+
+
+def parte(p, k, voz, lang, work, log, fps=30, w=1920):
+    """Renderiza un capítulo. Si ya está hecho (corrida anterior en la misma máquina) no lo repite."""
+    base, sal = work / f"p{k}", work / f"p{k}.mp4"
+    info = work / f"p{k}-mudo.info.json"
+    if sal.exists() and info.exists():
+        return sal, json.loads(info.read_text())["dur"]
+    mp3, js = work / f"p{k}-voz.mp3", work / f"p{k}-voz.json"
+    if p.get("audio"):  # voz ya generada (previews/tres/voz/<id>/<voz>)
+        mp3, js = Path(p["audio"] + ".mp3"), Path(p["audio"] + ".json")
+    else:
+        dur, words = synthesize(" ".join(p["lineas"]), {"voice": voz[0]}, mp3, rate=voz[1], pitch="+0Hz")
+        js.write_text(json.dumps({"voz": voz[0], "rate": voz[1], "dur": dur, "texto": p["lineas"], "palabras": words,
+                                  "lineas": por_linea(p["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
+    ajustar_voz(str(mp3), str(js), str(base), pausa=.34, entre=.5)  # más aire que en un Short
+    d = json.loads(Path(f"{base}.json").read_text(encoding="utf-8"))
+    Path(f"{base}.json").write_text(json.dumps({**d, "lang": lang, **({"plan": p["plan"]} if p.get("plan") else {})}, ensure_ascii=False), encoding="utf-8")
+    mudo = work / f"p{k}-mudo.mp4"
+    subprocess.run(["node", "yt/tres/render.mjs", p.get("escena", "fotos"), f"{base}.json", str(mudo), "--fps", str(fps), "--w", str(w), "--h", str(w * 9 // 16),
+                    "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=10800)
+    mezclar(f"{base}.wav", str(info), str(mudo), str(sal))
+    mudo.unlink()
+    seg = json.loads(info.read_text())["dur"]
+    log(f"   capítulo {k + 1}: {p.get('titulo', '')} · {seg:.0f} s")
+    return sal, seg
+
+
+def reloj(s):
+    return f"{int(s) // 60}:{int(s) % 60:02d}"
+
+
+def render_largo(data, ch, work, salida, log, fps=30, w=1920):
+    work = Path(work)
+    work.mkdir(parents=True, exist_ok=True)
+    lang = ch.get("language", "es")
+    voz = data.get("voz") or [ch["voice"], ch.get("voice_rate", "+5%")]
+    t, clips, caps, cr, ia = 0., [], [], [], False
+    for k, p in enumerate(data["partes"]):
+        c, seg = parte(p, k, voz, lang, work, log, fps, w)
+        clips.append(c)
+        caps.append((t, p.get("titulo", "")))
+        t += seg
+        if p.get("plan"):
+            m = material(p["plan"], lang)
+            cr += m["credits"]
+            ia = ia or m["ia"]
+    lista = work / "lista.txt"
+    lista.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", "-movflags", "+faststart", str(salida)], check=True)
+    ult = {"es": "Recreaciones hechas con IA", "en": "Recreations made with AI"}.get(lang)
+    cr = [c for c in dict.fromkeys(cr) if c != ult] + ([ult] if ia else [])
+    return {"duration": t, "credits": cr, "ia": ia, "capitulos": "\n".join(f"{reloj(a)} {n}" for a, n in caps)}
+
+
+def miniatura(m, salida, lang="es"):
+    """Miniatura 1280x720: hasta 3 fotos en franjas inclinadas y dos renglones grandes. m = {"fotos": [[archivo, x, y, zoom]], "texto": [arriba, abajo]}"""
+    W, H = 1280, 720
+    lona, n = Image.new("RGB", (W, H), "#0a0b10"), len(m["fotos"])
+    paso, inc = W / n, 60
+    for i, (f, x, y, z) in enumerate(m["fotos"]):
+        im = Image.open(f"previews/material/{f}.jpg").convert("RGB")
+        an = int(paso + 2 * inc)
+        k = max(an / im.width, H / im.height) * z
+        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+        a, b = [round(min(max(c * t - q / 2, 0), t - q)) for c, t, q in ((x, im.width, an), (y, im.height, H))]
+        im = ImageEnhance.Contrast(im.crop((a, b, a + an, b + H))).enhance(1.18)
+        x0 = round(i * paso - inc)
+        ma = Image.new("L", (an, H), 0)
+        izq, der = (0 if i == 0 else inc * 1.5), (an if i == n - 1 else an - inc * .5)
+        ImageDraw.Draw(ma).polygon([(izq if i else 0, 0), (der if i < n - 1 else an, 0), (der - (inc if i < n - 1 else 0), H), (izq - (inc if i else 0), H)], fill=255)
+        lona.paste(im, (x0, 0), ma)
+        if i:
+            ImageDraw.Draw(lona).line([(x0 + inc * 1.5, 0), (x0 + inc * .5, H)], fill="#ffcf5a", width=9)
+    som = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(som).rectangle([0, H * .56, W, H], fill=225)
+    lona.paste(Image.new("RGB", (W, H), "#07080c"), (0, 0), som.filter(ImageFilter.GaussianBlur(70)))
+    d = ImageDraw.Draw(lona)
+    for s, y, tam, col in ((m["texto"][0], H * .69, 104, "#ffffff"), (m["texto"][1], H * .865, 138, "#ffcf5a")):
+        while ImageFont.truetype(ANTON, tam).getlength(s) > W * .94:
+            tam -= 4
+        d.text((W / 2, y), s, font=ImageFont.truetype(ANTON, tam), fill=col, anchor="mm", stroke_width=9, stroke_fill="#07080c")
+    lona.save(salida, quality=93)
+    return salida
