@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-24 · 👍0 · «¿A) golazo a propósito o B) casualidad? Votá y decime por qué.
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Ronaldinho quiso hacerle ESE gol a Inglaterra? #shorts](https://youtu.be/hyviJc-StBo)
 - **stickman-en** 2026-12-24 · 👍0 · «Would binoculars have saved the Titanic?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The forgotten key that could have saved the Titanic #shorts](https://youtu.be/mOCtdUIB6KQ)
 - **futbol-en** 2026-12-24 · 👍0 · «Is this still the best goal of all time?
