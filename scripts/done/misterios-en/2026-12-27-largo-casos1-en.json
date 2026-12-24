@@ -191,5 +191,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T07:21:29Z",
+    "duration": 491.881,
+    "video_id": "VFajz14shS4",
+    "publish_at": {
+      "VFajz14shS4": "2026-12-27T22:00:00Z"
+    }
+  }
 }
