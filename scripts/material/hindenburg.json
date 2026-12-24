@@ -1,0 +1,27 @@
+{
+ "id": "hindenburg",
+ "por_busqueda": 3,
+ "medida": [
+  768,
+  1344
+ ],
+ "commons": [
+  "Hindenburg disaster",
+  "Hindenburg burning Lakehurst 1937",
+  "LZ 129 Hindenburg",
+  "Hindenburg wreckage Lakehurst",
+  "Hindenburg airship New York 1937",
+  "Hindenburg dining room",
+  "Hindenburg interior airship",
+  "Hindenburg Lakehurst mooring",
+  "Hindenburg crew 1937",
+  "Hindenburg survivors",
+  "Hindenburg airship frame construction",
+  "Lakehurst Naval Air Station airship hangar"
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "",
+ "ia": []
+}

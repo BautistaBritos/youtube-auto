@@ -1,0 +1,30 @@
+{
+ "id": "alcatraz",
+ "por_busqueda": 3,
+ "medida": [
+  768,
+  1344
+ ],
+ "commons": [
+  "Alcatraz Island",
+  "Alcatraz cell dummy head escape",
+  "Alcatraz 1962 escape",
+  "Frank Morris Alcatraz",
+  "Clarence Anglin",
+  "John Anglin",
+  "Alcatraz cell vent hole",
+  "Alcatraz cellhouse",
+  "Alcatraz Island 1930s",
+  "Alcatraz lighthouse",
+  "Alcatraz prison cell",
+  "Golden Gate Bridge fog",
+  "Alcatraz raft raincoats",
+  "Alcatraz utility corridor",
+  "San Francisco Bay night Alcatraz"
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "",
+ "ia": []
+}
