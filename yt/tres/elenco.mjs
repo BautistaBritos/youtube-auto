@@ -3,7 +3,14 @@ const ING={color:'#f7f7f5',cuello:'#24407c',numCol:'#24407c',numBorde:'#fff',esc
 const MARINO={color:'#16213f',larga:true,traje:1,corbata:'#0c0f18'};
 const RM={color:'#f8f9fb',cuello:'#2aa6a0',vivo:'#2aa6a0',numCol:'#1b2a4a',numBorde:'#ffffff',escudo:'#d9b24a'},JUV={color:'#f6f6f4',rayas:'#141416',nr:14,cuello:'#141416',manga:'#1a1a1d',numCol:'#ffd21f',numBorde:'#141416',escudo:'#f6f6f4'};
 const BRA={color:'#1f55c4',cuello:'#f4f6fa',vivo:'#f4f6fa',numCol:'#ffffff',numBorde:'#12387f',escudo:'#ffd21f'},ENG2={color:'#f8f8f6',cuello:'#1d2c57',vivo:'#1d2c57',numCol:'#c8202c',numBorde:'#ffffff',escudo:'#1d2c57'},eng2={short:'#1d2c57',media:'#f7f7f5',vivoMedia:'#1d2c57'},bra={short:'#f4f6fa',media:'#1f55c4',vivoMedia:'#f4f6fa'};
+const FRA={color:'#f7f8fb',cuello:'#1d2c6a',vivo:'#1d2c6a',numCol:'#c9a24a',numBorde:'#1d2c6a',escudo:'#1d2c6a'},fra={short:'#f4f5f8',media:'#f7f8fb',vivoMedia:'#1d2c6a'},ITA={color:'#1f5fc8',cuello:'#f4f6fa',vivo:'#f4f6fa',numCol:'#e9c65a',numBorde:'#12387f',escudo:'#f4f6fa'},ita={short:'#f4f6fa',media:'#1f5fc8',vivoMedia:'#f4f6fa'};
 export const ELENCO={
+ zidane:{piel:'#dda878',ancho:1.08,flaco:.4,pelo:{tipo:'pelado'},barba:{tipo:'corta',color:'#8a6a50'},ceja:1.2,ojos:'#4a6a4a',nariz:1.15,camiseta:{...FRA,num:'10'},...fra,botin:'#d9b24a',semilla:91},
+ materazzi:{piel:'claro',ancho:1.1,pelo:{tipo:'corto',color:'#2a1c14'},ceja:1.2,ojos:'#3a2a1c',camiseta:{...ITA,num:'23'},...ita,botin:'#101014',semilla:92},
+ italia1:{piel:'medio',pelo:{tipo:'corto',color:'#17110d'},camiseta:{...ITA,num:'5'},...ita,semilla:93},
+ italia2:{piel:'claro',pelo:{tipo:'largo',color:'#3a2618'},camiseta:{...ITA,num:'21'},...ita,semilla:94},
+ italia3:{piel:'claro',pelo:{tipo:'raya',color:'#5a3b22'},camiseta:{...ITA,num:'9'},...ita,semilla:95},
+ arqueroIta:{piel:'claro',ancho:1.12,pelo:{tipo:'largo',color:'#1d1511'},guantes:'#f2f2ee',camiseta:{color:'#c9a24a',larga:true,cuello:'#2b3340',num:'1',numCol:'#1b2028'},short:'#23272e',media:'#c9a24a',semilla:96},
  ronaldinho:{piel:'#a9714a',ancho:1.04,flaco:.5,pelo:{tipo:'rulos',color:'#15100d',n:240,nuca:-.72},ojos:'#2a170c',nariz:1.2,camiseta:{...BRA,num:'11'},...bra,botin:'#f2f2f2',semilla:61},
  brasil1:{piel:'medio',pelo:{tipo:'corto',color:'#1a120d'},camiseta:{...BRA,num:'10'},...bra,semilla:62},
  brasil2:{piel:'oscuro',ancho:1.08,pelo:{tipo:'corto',color:'#0f0b09'},camiseta:{...BRA,num:'3'},...bra,semilla:63},
