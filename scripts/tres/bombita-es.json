@@ -1,0 +1,23 @@
+{
+ "id": "bombita-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "bombita",
+ "title": "Edison no inventó la bombita de luz: lo que hizo de verdad",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Edison no inventó la bombita de luz.",
+  "Más de setenta años antes, el inglés Humphry Davy ya había hecho brillar la electricidad.",
+  "Después vinieron más inventores, pero todas las lámparas tenían un problema: o eran carísimas, o se quemaban enseguida.",
+  "Lo que hizo Edison fue buscar un filamento que aguantara. Con su equipo probó miles de materiales: ¡hasta plantas!",
+  "¿Y cuál ganó? Suscribite y adiviná. El bambú: duraba más de mil horas prendido.",
+  "Pero otro inventor, Joseph Swan, tenía una lámpara casi igual. ¿Y qué hicieron? Terminaron armando una empresa juntos.",
+  "¿Entonces quién fue el genio, Edison o Swan? Comentalo.",
+  "Y cuando prendas la luz, acordate:"
+ ]
+}
