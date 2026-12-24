@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-24 · 👍0 · «Best bicycle kick ever, or is there a better one?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Juventus fans gave Ronaldo a standing ovation for this goal ](https://youtu.be/J7LZalVqpvM)
+- **futbol-es** 2026-12-24 · 👍0 · «¿Es la mejor chilena de la historia, o cuál fue mejor?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **futbol-en** 2026-12-24 · 👍0 · «Genius» — en [Did Ronaldinho really mean THAT goal against England? #short](https://youtu.be/ct7-ypRl8vg)
 - **futbol-en** 2026-12-24 · 👍0 · «A) genius or B) luck? Vote and tell me why.
 👇 And comment what you want to see next: we make the most requested ones.» — en [Did Ronaldinho really mean THAT goal against England? #short](https://youtu.be/ct7-ypRl8vg)
