@@ -1,0 +1,26 @@
+{
+ "id": "earhart-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "earhart",
+ "title": "El último mensaje de Amelia Earhart antes de desaparecer",
+ "lineas": [
+  "Este fue uno de los últimos mensajes de Amelia Earhart.",
+  "No los vemos. Nos queda poca nafta.",
+  "Dos de julio de mil novecientos treinta y siete. Quiere ser la primera mujer en dar la vuelta al mundo en avión.",
+  "Con su navegante, Fred Noonan, busca Howland: una isla minúscula en el medio del Pacífico.",
+  "Un barco la espera y la escucha por radio, cada vez más fuerte. Pero ella no los encuentra. Suscribite, que falta lo más raro.",
+  "Una hora después, llega el último mensaje. Y después, silencio.",
+  "La Marina la buscó durante más de dos semanas, en barcos y aviones. Nunca apareció nada.",
+  "Algunos creen que cayó al mar. Otros, que llegó a una isla desierta, donde tres años después encontraron huesos.",
+  "Todavía hoy la siguen buscando. ¿Vos qué creés que pasó? Comentalo.",
+  "Lo único seguro es que"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

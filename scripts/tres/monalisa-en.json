@@ -1,0 +1,25 @@
+{
+ "id": "monalisa-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "monalisa",
+ "title": "The Day the Mona Lisa Was Stolen and Nobody Noticed",
+ "lineas": [
+  "The Mona Lisa was stolen, and nobody noticed for a day.",
+  "August twenty-first, nineteen eleven. A man takes the painting off the wall of the Louvre, hides it under his clothes, and walks out.",
+  "The guards see the empty space, but they assume it was taken away to be photographed.",
+  "The police even suspect Picasso. And his friend, the poet Apollinaire, is thrown in jail.",
+  "Meanwhile, people line up to look at the empty wall. Subscribe, because you still have to hear where it was.",
+  "More than two years later, it turns up. The thief was Vincenzo Peruggia, a man who had worked at the museum.",
+  "He had kept it all that time in his room in Paris, inside a trunk with a false bottom.",
+  "And the theft turned it into the most famous painting in the world. Did you know this? Tell me in the comments.",
+  "All of that happened because"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

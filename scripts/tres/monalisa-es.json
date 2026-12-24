@@ -1,0 +1,25 @@
+{
+ "id": "monalisa-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "monalisa",
+ "title": "El día que robaron la Mona Lisa y nadie se dio cuenta",
+ "lineas": [
+  "Robaron la Mona Lisa, y nadie se dio cuenta por un día.",
+  "Veintiuno de agosto de mil novecientos once. Un hombre descuelga el cuadro del Louvre, lo esconde bajo la ropa y se va caminando.",
+  "Los guardias ven el hueco, pero creen que se lo llevaron para sacarle fotos.",
+  "La policía sospecha hasta de Picasso. Y a su amigo, el poeta Apollinaire, lo meten preso.",
+  "Mientras tanto, la gente hace fila para mirar la pared vacía. Suscribite, que falta saber dónde estaba.",
+  "Más de dos años después, aparece. El ladrón era Vincenzo Peruggia, un hombre que había trabajado en el museo.",
+  "La había tenido todo ese tiempo en su pieza de París, adentro de un baúl con doble fondo.",
+  "Y el robo la convirtió en el cuadro más famoso del mundo. ¿Vos sabías esto? Comentalo.",
+  "Todo eso pasó porque"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}
