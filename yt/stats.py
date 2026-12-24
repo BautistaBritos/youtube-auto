@@ -35,6 +35,7 @@ def main():
                 tok = r.get("nextPageToken")
                 if not tok:
                     break
+            ids = list(dict.fromkeys(ids))  # la lista de subidas a veces repite un video
             vids = []
             for k in range(0, len(ids), 50):
                 r = yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[k:k + 50])).execute()
