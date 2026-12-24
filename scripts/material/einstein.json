@@ -13,12 +13,9 @@
   "Einstein house Mercer Street",
   "Princeton Hospital",
   "Einstein brain",
-  "apple cider box",
   "wooden apple crate",
   "anatomical specimen jars",
-  "human brain jar museum",
-  "Wichita Kansas 1978",
-  "autopsy room"
+  "apple cider box"
  ],
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"

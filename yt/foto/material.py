@@ -91,12 +91,14 @@ def commons(q, dest, n=4):
         f = dest / f"{re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')}-{len(out) + 1}.jpg"
         if not f.exists():
             for i in range(3):
-                time.sleep(1.5 + 8 * i)
+                time.sleep(4 if i == 0 else espera)
                 g = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=90)
                 if g.ok:
                     f.write_bytes(g.content)
                     break
-                print("bajada", f.name, g.status_code)
+                ra = g.headers.get("retry-after", "")
+                espera = min(90, int(ra) if ra.isdigit() else 30 * (i + 1))  # respeta la pausa que pide Wikimedia
+                print("bajada", f.name, g.status_code, "espera", espera)
         if f.exists():
             out.append({"archivo": f.name, "titulo": pg["title"], "licencia": lic, "ancho": ii["width"], "alto": ii["height"],
                         "autor": re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()[:90],

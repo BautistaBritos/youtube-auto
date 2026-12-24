@@ -23,27 +23,36 @@
     "robaron",
     "stole"
    ],
-   "f": "r-fosa",
+   "f": "chaplin-grave-corsier-sur-vevey-4",
    "mov": "entra",
-   "niebla": 0.5,
+   "bn": 1,
+   "x": 0.5,
+   "y": 0.62,
+   "z": 1.12,
    "golpe": true,
    "fun": 0.08,
+   "niebla": 0.35,
+   "nc": [
+    0.2,
+    0.22,
+    0.27
+   ],
    "amb": [
     [
      "viento",
      0.4
     ]
+   ],
+   "credito": [
+    "Foto real",
+    "Real photo"
    ]
   },
   {
    "l": 1,
    "f": "corsier-sur-vevey-1",
-   "bn": 1,
-   "credito": [
-    "Foto real",
-    "Real photo"
-   ],
    "mov": "der",
+   "bn": 1,
    "ancho": 1.3,
    "y": 0.48,
    "cartel": [
@@ -62,6 +71,10 @@
      0.4,
      0.3
     ]
+   ],
+   "credito": [
+    "Foto real",
+    "Real photo"
    ]
   },
   {
@@ -71,11 +84,11 @@
     "most"
    ],
    "f": "chaplin-the-kid-1921-1",
+   "mov": "entra",
    "arch": 1,
    "x": 0.42,
    "y": 0.62,
-   "z": 1.25,
-   "mov": "entra"
+   "z": 1.25
   },
   {
    "l": 1,
@@ -83,18 +96,26 @@
     "suiza",
     "switzerland"
    ],
-   "f": "chaplin-the-tramp-1915-2",
-   "arch": 1,
+   "f": "charlie-chaplin-1965-1",
    "mov": "sale",
-   "x": 0.45,
-   "y": 0.45,
-   "k": 0.02
+   "arch": 1,
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.25,
+   "k": 0.025
   },
   {
    "l": 2,
-   "f": "r-fosa",
+   "f": "chaplin-grave-corsier-sur-vevey-3",
    "mov": "baja",
-   "niebla": 0.6,
+   "bn": 1,
+   "x": 0.5,
+   "niebla": 0.5,
+   "nc": [
+    0.2,
+    0.22,
+    0.27
+   ],
    "cartel": [
     "MARZO DE 1978",
     "MARCH 1978"
@@ -104,6 +125,10 @@
      "viento",
      0.5
     ]
+   ],
+   "credito": [
+    "Foto real",
+    "Real photo"
    ]
   },
   {
@@ -112,17 +137,31 @@
     "ataúd",
     "coffin"
    ],
-   "f": "r-fosa",
+   "f": "chaplin-grave-corsier-sur-vevey-4",
    "mov": "entra",
-   "z": 1.7,
-   "y": 0.4,
+   "bn": 1,
+   "x": 0.53,
+   "y": 0.7,
+   "z": 1.6,
+   "niebla": 0.5,
+   "nc": [
+    0.2,
+    0.22,
+    0.27
+   ],
    "golpe": true,
-   "fun": 0.08
+   "fun": 0.08,
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ]
   },
   {
    "l": 3,
-   "f": "r-cabina",
-   "mov": "entra",
+   "f": "corsier-sur-vevey-4",
+   "mov": "der",
+   "bn": 1,
+   "ancho": 0.7,
    "fx": [
     [
      "tic",
@@ -135,16 +174,14 @@
      0.45
     ]
    ],
-   "luz": [
-    0.5,
-    0.5,
-    0.5,
-    0.5,
-    0.12
-   ],
    "cartel": [
     "PIDEN RESCATE",
     "THE RANSOM CALL"
+   ],
+   "k": 0.02,
+   "credito": [
+    "Foto real",
+    "Real photo"
    ]
   },
   {
@@ -153,22 +190,31 @@
     "ella",
     "she"
    ],
-   "f": "corsier-sur-vevey-4",
-   "credito": [
-    "Foto real",
-    "Real photo"
-   ],
-   "bn": 1,
-   "mov": "izq",
-   "x": 0.55,
-   "ancho": 0.8,
-   "k": 0.02
+   "f": "charlie-chaplin-oona-1",
+   "mov": "entra",
+   "arch": 1,
+   "x": 0.24,
+   "y": 0.6,
+   "z": 1.2,
+   "k": 0.025,
+   "cartel": [
+    "OONA, SU VIUDA",
+    "OONA, HIS WIDOW"
+   ]
   },
   {
    "l": 4,
-   "f": "r-cabina",
+   "f": "corsier-sur-vevey-2",
    "mov": "sale",
+   "bn": 1,
+   "x": 0.6,
    "z": 1.35,
+   "niebla": 0.35,
+   "nc": [
+    0.2,
+    0.22,
+    0.27
+   ],
    "cuenta": {
     "w": [
      "doscientas",
@@ -180,7 +226,11 @@
      " PHONES"
     ],
     "sz": 140
-   }
+   },
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ]
   },
   {
    "l": 4,
@@ -188,24 +238,26 @@
     "suscribite",
     "subscribe"
    ],
-   "f": "chaplin-the-tramp-1915-2",
-   "arch": 1,
+   "f": "charlie-chaplin-portrait-1920-1",
    "mov": "entra",
-   "x": 0.44,
-   "y": 0.44,
-   "z": 1.3,
-   "k": 0.02
+   "arch": 1,
+   "x": 0.5,
+   "y": 0.65,
+   "z": 1.15,
+   "k": 0.03
   },
   {
    "l": 5,
-   "f": "r-maizal",
-   "mov": "der",
-   "ancho": 0.5,
-   "niebla": 0.5,
+   "f": "chaplin-the-tramp-1915-2",
+   "mov": "sale",
+   "arch": 1,
+   "x": 0.45,
+   "y": 0.45,
+   "niebla": 0.35,
    "nc": [
-    0.25,
-    0.3,
-    0.36
+    0.4,
+    0.42,
+    0.45
    ],
    "cuenta": {
     "w": [
@@ -239,23 +291,28 @@
     "lo$",
     "they"
    ],
-   "f": "r-maizal",
+   "f": "chaplin-the-tramp-1915-2",
    "mov": "entra",
-   "z": 1.5,
-   "y": 0.42,
+   "arch": 1,
+   "x": 0.42,
+   "y": 0.55,
+   "z": 1.45,
    "niebla": 0.6,
    "nc": [
-    0.25,
-    0.3,
-    0.36
+    0.2,
+    0.22,
+    0.27
    ],
    "golpe": true,
    "fun": 0.1
   },
   {
    "l": 6,
-   "f": "r-losa",
-   "mov": "entra",
+   "f": "chaplin-grave-corsier-sur-vevey-2",
+   "mov": "der",
+   "bn": 1,
+   "ancho": 0.6,
+   "x": 0.6,
    "cartel": [
     "BAJO CONCRETO",
     "UNDER CONCRETE"
@@ -266,6 +323,10 @@
      0.4,
      0.2
     ]
+   ],
+   "credito": [
+    "Foto real",
+    "Real photo"
    ]
   },
   {
@@ -279,14 +340,10 @@
     "Foto real",
     "Real photo"
    ],
-   "mov": "sube",
+   "mov": "entra",
    "x": 0.5,
    "y": 0.6,
-   "z": 1.3,
-   "cartel": [
-    "SU ESTATUA EN VEVEY",
-    "HIS STATUE IN VEVEY"
-   ]
+   "z": 1.3
   },
   {
    "l": 7,
