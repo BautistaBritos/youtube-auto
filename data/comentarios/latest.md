@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-24 · 👍0 · «Tal vez Messi cristiano sean los goats ahora mismo pero hay alguien que nunca van a superar y ese se llama Maradona» — en [Maradona dejó a 5 ingleses en el piso: el gol del siglo en 3](https://youtu.be/lAjZRh-kxaA)
 - **futbol-es** 2026-12-24 · 👍0 · «¿A) golazo a propósito o B) casualidad? Votá y decime por qué.
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Ronaldinho quiso hacerle ESE gol a Inglaterra? #shorts](https://youtu.be/hyviJc-StBo)
 - **stickman-en** 2026-12-24 · 👍0 · «Would binoculars have saved the Titanic?
