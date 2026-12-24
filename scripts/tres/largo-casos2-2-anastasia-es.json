@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-2-anastasia-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "LA FALSA ANASTASIA",
+ "escena": "fotos",
+ "plan": "casos2-2-anastasia",
+ "lineas": [
+  "Número cuatro. La mujer que dijo ser Anastasia.",
+  "Rusia, mil novecientos dieciocho. El último zar, su esposa y sus cinco hijos están presos en esta casa.",
+  "Una madrugada de julio los despiertan, los llevan al sótano y los fusilan. A todos.",
+  "Pero el gobierno solo admite la muerte del zar. Y ahí nace el rumor: que Anastasia, la hija menor, de diecisiete años, se había salvado.",
+  "Berlín, febrero de mil novecientos veinte. Una joven se tira a un canal, y un policía la rescata. No tiene documentos, y no quiere decir su nombre.",
+  "Pasa casi dos años internada. La anotan como la señorita desconocida.",
+  "Hasta que alguien nota el parecido con la familia del zar. Y ella termina diciendo que sí: que es Anastasia.",
+  "Algunos parientes y conocidos de los Románov le creyeron. Otros la vieron cinco minutos y se fueron indignados.",
+  "Fue a juicio para que la reconocieran. El caso duró décadas, y los jueces no pudieron decir ni que sí ni que no. Hasta Hollywood hizo una película, y con ella Ingrid Bergman ganó un Óscar.",
+  "Murió en mil novecientos ochenta y cuatro, en Estados Unidos, sin dar nunca un paso atrás. La cremaron, y el secreto parecía perdido.",
+  "Pero un hospital había guardado una muestra de una operación. En los noventa la analizaron, y el ADN no tenía nada que ver con los Románov.",
+  "Coincidía con la familia de Franziska Schanzkowska, una obrera polaca que había desaparecido en Berlín, justo en mil novecientos veinte.",
+  "Y en dos mil siete, en un bosque de los Urales, aparecieron los dos hijos del zar que faltaban. Anastasia nunca había salido de Rusia."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

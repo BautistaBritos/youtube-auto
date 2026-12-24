@@ -1,0 +1,319 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "challenger/wiki-space-shuttle-challenger-disa-11",
+   "credito": [
+    "Foto real · 22/12/1985",
+    "Real photo · December 22, 1985"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cap": [
+    "2",
+    [
+     "EL AVISO DEL CHALLENGER",
+     "THE CHALLENGER WARNING"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "challenger/wiki-space-shuttle-challenger-disa-11",
+   "credito": [
+    "Foto real · 22/12/1985",
+    "Real photo · December 22, 1985"
+   ],
+   "y": 0.45,
+   "z": 1.4,
+   "mov": "der",
+   "cartel": [
+    "ROGER BOISJOLY, INGENIERO",
+    "ROGER BOISJOLY, ENGINEER"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "challenger/solid-rocket-booster-o-ring-4",
+   "credito": [
+    "Diagrama · MIT OCW, CC BY-SA 4.0",
+    "Diagram · MIT OCW, CC BY-SA 4.0"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 2,
+   "f": "challenger/solid-rocket-booster-o-ring-2",
+   "credito": [
+    "Diagrama · MIT OCW, CC BY-SA 4.0",
+    "Diagram · MIT OCW, CC BY-SA 4.0"
+   ],
+   "y": 0.55,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.5,
+   "cartel": [
+    "ANILLOS DE GOMA",
+    "RUBBER RINGS"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "challenger/wiki-rogers-commission-report-5",
+   "credito": [
+    "Foto real · el Challenger en órbita, 1983",
+    "Real photo · Challenger in orbit, 1983"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq",
+   "cartel": [
+    "JULIO DE 1985",
+    "JULY 1985"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "challenger/wiki-rogers-commission-report-10",
+   "credito": [
+    "Foto real · la tripulación, 1985",
+    "Real photo · the crew, 1985"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 4,
+   "f": "challenger/christa-mcauliffe-1",
+   "credito": [
+    "Foto real · Christa McAuliffe",
+    "Real photo · Christa McAuliffe"
+   ],
+   "y": 0.68,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.45
+  },
+  {
+   "l": 5,
+   "f": "challenger/wiki-space-shuttle-challenger-disa-11",
+   "credito": [
+    "Foto real · 22/12/1985",
+    "Real photo · December 22, 1985"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "sale",
+   "bn": 1,
+   "cartel": [
+    "LA NOCHE ANTERIOR",
+    "THE NIGHT BEFORE"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.16
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "challenger/nasa-s85-40173",
+   "credito": [
+    "Foto real · el comandante Dick Scobee, 1985",
+    "Real photo · commander Dick Scobee, 1985"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 6,
+   "f": "challenger/challenger-sts-51-l-crew-3",
+   "credito": [
+    "Foto real · la tripulación, enero de 1986",
+    "Real photo · the crew, January 1986"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 6,
+   "f": "challenger/nasa-s86-25192",
+   "credito": [
+    "Foto real · entrenamiento, enero de 1986",
+    "Real photo · training, January 1986"
+   ],
+   "y": 0.55,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 7,
+   "f": "challenger/wiki-rogers-commission-report-10",
+   "credito": [
+    "Foto real · la tripulación, 1985",
+    "Real photo · the crew, 1985"
+   ],
+   "y": 0.6,
+   "z": 1.3,
+   "mov": "sale",
+   "fx": [
+    [
+     "golpe_grave",
+     0.22,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "challenger/wiki-rogers-commission-report-2",
+   "credito": [
+    "Foto real · la torre, 28/1/1986",
+    "Real photo · the tower, January 28, 1986"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "baja",
+   "amb": [
+    [
+     "viento",
+     0.18
+    ]
+   ],
+   "fx": [
+    [
+     "crujido",
+     0.13,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "challenger/nasa-51l-s-156",
+   "credito": [
+    "Foto real · 28 de enero de 1986",
+    "Real photo · January 28, 1986"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "sube"
+  },
+  {
+   "l": 10,
+   "f": "challenger/challenger-explosion-1986-1",
+   "credito": [
+    "Foto real · 28 de enero de 1986",
+    "Real photo · January 28, 1986"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cartel": [
+    "73 SEGUNDOS",
+    "73 SECONDS"
+   ]
+  },
+  {
+   "l": 11,
+   "f": "challenger/wiki-rogers-commission-report-4",
+   "credito": [
+    "Foto real · comisión investigadora, 1986",
+    "Real photo · investigation commission, 1986"
+   ],
+   "y": 0.4,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 11,
+   "f": "challenger/nasa-s86-28889",
+   "credito": [
+    "Foto real · comisión investigadora, 1986",
+    "Real photo · investigation commission, 1986"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.5,
+   "cartel": [
+    "TENÍA RAZÓN",
+    "HE WAS RIGHT"
+   ]
+  },
+  {
+   "l": 12,
+   "f": "challenger/wiki-space-shuttle-challenger-disa-7",
+   "credito": [
+    "Foto real · homenaje en Houston, 1986",
+    "Real photo · memorial in Houston, 1986"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 12,
+   "f": "challenger/wiki-rogers-commission-report-10",
+   "credito": [
+    "Foto real · la tripulación, 1985",
+    "Real photo · the crew, 1985"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "sale",
+   "a": 0.55
+  },
+  {
+   "l": 13,
+   "f": "apolo13/apollo-13-earth-from-space-1",
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  }
+ ]
+}

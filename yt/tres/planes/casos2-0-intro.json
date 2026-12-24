@@ -1,0 +1,121 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "alcatraz/alcatraz-island-3",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "anastasia/grand-duchess-anastasia-nikolaevna-1",
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "y": 0.72,
+   "z": 1.05,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "challenger/nasa-51l-s-156",
+   "credito": [
+    "Foto real · 28 de enero de 1986",
+    "Real photo · January 28, 1986"
+   ],
+   "y": 0.55,
+   "z": 1.05,
+   "mov": "sube"
+  },
+  {
+   "l": 3,
+   "f": "hindenburg/hindenburg-burning-lakehurst-1937-1",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "f": "apolo13/apollo-13-moon-far-side-1",
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "y": 0.3,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 4,
+   "f": "apolo13/wiki-apollo-13-6",
+   "credito": [
+    "Foto real · el filtro a bordo, 15/4/1970",
+    "Real photo · the filter on board, April 15, 1970"
+   ],
+   "y": 0.45,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 5,
+   "f": "alcatraz/alcatraz-prison-cell-2",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der",
+   "cartel": [
+    "CINCO CASOS REALES",
+    "FIVE REAL CASES"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "apolo13/nasa-7008012",
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5,
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  }
+ ]
+}

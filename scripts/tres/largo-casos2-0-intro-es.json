@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos2-0-intro-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "Apertura",
+ "escena": "fotos",
+ "plan": "casos2-0-intro",
+ "lineas": [
+  "Tres presos que se escaparon de Alcatraz, y nunca aparecieron.",
+  "Una mujer que convenció a medio mundo de que era Anastasia.",
+  "Un ingeniero que avisó que el Challenger podía explotar.",
+  "Un incendio de treinta segundos, del que se salvó la mayoría.",
+  "Y tres astronautas, perdidos en el espacio, que volvieron a casa gracias a un rollo de cinta adhesiva.",
+  "Son cinco casos reales, con las fotos reales. Van del cinco al uno, y el número uno termina con una factura absurda."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

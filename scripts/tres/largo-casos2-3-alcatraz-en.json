@@ -1,0 +1,29 @@
+{
+ "id": "largo-casos2-3-alcatraz-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE ALCATRAZ ESCAPE",
+ "escena": "fotos",
+ "plan": "casos2-3-alcatraz",
+ "lineas": [
+  "Number three. The Alcatraz escape.",
+  "Alcatraz was the prison nobody got out of: an island in San Francisco Bay, with freezing water and strong currents.",
+  "But in nineteen sixty-one, four prisoners notice something: the concrete around their air vents is crumbling.",
+  "They are Frank Morris, the brothers John and Clarence Anglin, and Allen West. They dig for months, with spoons and with a homemade drill built from a vacuum cleaner motor.",
+  "Behind the wall there is a corridor no one guards. Up there, they set up a secret workshop.",
+  "With more than fifty stolen raincoats, they make a raft and life vests. And to fool the guards, they build fake heads, with real hair.",
+  "June eleventh, nineteen sixty-two, at night. The guards walk by, count the heads in the beds, and move on.",
+  "But Allen West can't get his vent open in time. The other three leave without him.",
+  "They climb to the roof, slide down a pipe, inflate the raft, and vanish into the fog.",
+  "In the morning, the heads are found. In the bay, a paddle and a life vest turn up. The men are never found.",
+  "In nineteen seventy-nine, the FBI closes the case: it believes they drowned. But the U.S. Marshals never stopped looking.",
+  "And in two thousand thirteen, the San Francisco police receive a letter. It says: my name is John Anglin, I escaped from Alcatraz, I am eighty-three years old, and I have cancer. We all made it that night, but barely.",
+  "They tested the handwriting, the fingerprints and the DNA, and nothing could be confirmed. What do you think: did they drown, or did they make it? Leave it in the comments."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

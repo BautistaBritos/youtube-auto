@@ -1,0 +1,338 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "alcatraz/alcatraz-island-1",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cap": [
+    "3",
+    [
+     "LA FUGA DE ALCATRAZ",
+     "THE ALCATRAZ ESCAPE"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "alcatraz/alcatraz-island-3",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 1,
+   "f": "alcatraz/frank-morris-alcatraz-3",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 2,
+   "f": "alcatraz/alcatraz-prison-cell-2",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 2,
+   "f": "alcatraz/alcatraz-1962-escape-1",
+   "credito": [
+    "Foto real · celda de la fuga",
+    "Real photo · an escape cell"
+   ],
+   "y": 0.45,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 3,
+   "f": "alcatraz/john-anglin-1",
+   "credito": [
+    "Foto real · John Anglin, 1960",
+    "Real photo · John Anglin, 1960"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 3,
+   "f": "alcatraz/clarence-anglin-1",
+   "credito": [
+    "Foto real · Clarence Anglin",
+    "Real photo · Clarence Anglin"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.28
+  },
+  {
+   "l": 3,
+   "f": "alcatraz/alcatraz-1962-escape-2",
+   "credito": [
+    "Foto real · el pasillo de la fuga",
+    "Real photo · the escape corridor"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "CUCHARAS Y UN MOTOR",
+    "SPOONS AND A MOTOR"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "alcatraz/frank-morris-alcatraz-2",
+   "credito": [
+    "Foto real · el pasillo de la fuga",
+    "Real photo · the escape corridor"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "sube"
+  },
+  {
+   "l": 5,
+   "f": "alcatraz/alcatraz-cellhouse-2",
+   "credito": [
+    "Plano original de Alcatraz",
+    "Original plan of Alcatraz"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 5,
+   "f": "alcatraz/alcatraz-cell-dummy-head-escape-1",
+   "credito": [
+    "Cabeza original · FBI, 1962",
+    "Original dummy head · FBI, 1962"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cartel": [
+    "CON PELO DE VERDAD",
+    "WITH REAL HAIR"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "alcatraz/san-francisco-bay-night-alcatraz-3",
+   "credito": [
+    "Foto real · torre de guardia de Alcatraz",
+    "Real photo · Alcatraz guard tower"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "sube",
+   "cartel": [
+    "11 DE JUNIO DE 1962",
+    "JUNE 11, 1962"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "alcatraz/alcatraz-1962-escape-3",
+   "credito": [
+    "Foto real · celda de la fuga",
+    "Real photo · an escape cell"
+   ],
+   "y": 0.35,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55,
+   "fx": [
+    [
+     "latido",
+     0.16,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "alcatraz/alcatraz-prison-cell-1",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "sale",
+   "bn": 1
+  },
+  {
+   "l": 8,
+   "f": "alcatraz/golden-gate-bridge-fog-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.4,
+   "z": 1.0,
+   "mov": "baja",
+   "niebla": 0.4,
+   "bn": 1
+  },
+  {
+   "l": 9,
+   "f": "alcatraz/alcatraz-1962-escape-1",
+   "credito": [
+    "Foto real · celda de la fuga",
+    "Real photo · an escape cell"
+   ],
+   "y": 0.35,
+   "z": 1.3,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "alcatraz/golden-gate-bridge-fog-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq",
+   "a": 0.5,
+   "niebla": 0.2
+  },
+  {
+   "l": 10,
+   "f": "alcatraz/alcatraz-cellhouse-3",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der",
+   "bn": 1
+  },
+  {
+   "l": 10,
+   "f": "alcatraz/john-anglin-3",
+   "credito": [
+    "Foto real · John Anglin, 1960",
+    "Real photo · John Anglin, 1960"
+   ],
+   "y": 0.62,
+   "z": 1.1,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 11,
+   "f": "alcatraz/san-francisco-bay-night-alcatraz-1",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der",
+   "cartel": [
+    "UNA CARTA, 2013",
+    "A LETTER, 2013"
+   ]
+  },
+  {
+   "l": 11,
+   "f": "alcatraz/john-anglin-1",
+   "credito": [
+    "Foto real · John Anglin, 1960",
+    "Real photo · John Anglin, 1960"
+   ],
+   "y": 0.64,
+   "z": 1.2,
+   "mov": "entra",
+   "a": 0.4,
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 12,
+   "f": "alcatraz/alcatraz-island-3",
+   "credito": [
+    "Foto real · Alcatraz hoy",
+    "Real photo · Alcatraz today"
+   ],
+   "y": 0.5,
+   "z": 1.3,
+   "mov": "sale",
+   "cartel": [
+    "¿SE AHOGARON O NO?",
+    "DID THEY DROWN?"
+   ]
+  }
+ ]
+}

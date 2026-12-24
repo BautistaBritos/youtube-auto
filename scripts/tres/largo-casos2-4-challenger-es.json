@@ -1,0 +1,30 @@
+{
+ "id": "largo-casos2-4-challenger-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "EL AVISO DEL CHALLENGER",
+ "escena": "fotos",
+ "plan": "casos2-4-challenger",
+ "lineas": [
+  "Número dos. El hombre que intentó frenar al Challenger.",
+  "Se llamaba Roger Boisjoly, y era ingeniero en la empresa que fabricaba los cohetes del transbordador.",
+  "Cada cohete estaba hecho por partes, y las uniones se sellaban con unos anillos de goma. Boisjoly vio que, con el frío, la goma se endurecía y podía dejar pasar el fuego.",
+  "Seis meses antes lo puso por escrito: si no lo arreglaban, el resultado podía ser una catástrofe, con pérdida de vidas humanas.",
+  "El Challenger llevaba siete tripulantes. Una era Christa McAuliffe, una maestra elegida entre más de once mil para dar clases desde el espacio.",
+  "Veintisiete de enero de mil novecientos ochenta y seis. Para el día siguiente se anuncia un frío que Florida casi no conoce. Boisjoly y sus compañeros piden no despegar.",
+  "Discuten por teléfono con la NASA durante horas. Y en un momento, a uno de los jefes le dicen que se saque el casco de ingeniero y se ponga el de gerente.",
+  "El despegue queda aprobado.",
+  "A la mañana, la torre está cubierta de hielo.",
+  "Boisjoly no quería mirar. Un compañero lo convenció. Cuando la nave pasó la torre, creyeron que se habían salvado.",
+  "A los setenta y tres segundos, se desintegró. Murieron los siete.",
+  "En la investigación, el físico Richard Feynman metió un pedazo de esa goma en un vaso con agua helada. Se quedaba dura. Boisjoly había tenido razón.",
+  "Contó todo ante la comisión, y algunos en su trabajo le dieron la espalda. Pasó el resto de su vida enseñándoles a otros ingenieros a no quedarse callados.",
+  "Si te gustan estos casos, suscribite, porque falta el número uno. Y ese termina bien."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "hindenburg/hindenburg-lakehurst-mooring-1",
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ],
+   "cap": [
+    "5",
+    [
+     "EL HINDENBURG",
+     "THE HINDENBURG"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "hindenburg/hindenburg-lakehurst-mooring-3",
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "y": 0.45,
+   "z": 1.05,
+   "mov": "der",
+   "cartel": [
+    "245 METROS",
+    "804 FEET"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "hindenburg/lz-129-hindenburg-2",
+   "credito": [
+    "Foto real · en vuelo",
+    "Real photo · in flight"
+   ],
+   "y": 0.6,
+   "z": 1.1,
+   "mov": "izq",
+   "a": 0.55
+  },
+  {
+   "l": 2,
+   "f": "hindenburg/hindenburg-dining-room-1",
+   "credito": [
+    "Foto real · comedor del Hindenburg",
+    "Real photo · Hindenburg dining room"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 2,
+   "f": "hindenburg/hindenburg-interior-airship-2",
+   "credito": [
+    "Foto real · interior del Hindenburg",
+    "Real photo · inside the Hindenburg"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 3,
+   "f": "hindenburg/hindenburg-interior-airship-2",
+   "credito": [
+    "Foto real · interior del Hindenburg",
+    "Real photo · inside the Hindenburg"
+   ],
+   "y": 0.45,
+   "z": 1.3,
+   "mov": "izq",
+   "cartel": [
+    "UNA SALA PARA FUMAR",
+    "A SMOKING ROOM"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "hindenburg/lakehurst-naval-air-station-airshi-2",
+   "credito": [
+    "Foto real · hangar de Lakehurst",
+    "Real photo · Lakehurst hangar"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 4,
+   "f": "hindenburg/hindenburg-lakehurst-mooring-2",
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "y": 0.45,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 4,
+   "f": "hindenburg/hindenburg-lakehurst-mooring-1",
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "y": 0.6,
+   "z": 1.3,
+   "mov": "entra",
+   "a": 0.45,
+   "cartel": [
+    "DISEÑADO PARA HELIO",
+    "DESIGNED FOR HELIUM"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "hindenburg/lakehurst-naval-air-station-airshi-3",
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "izq",
+   "cartel": [
+    "6 DE MAYO DE 1937",
+    "MAY 6, 1937"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "hindenburg/hindenburg-crew-1937-2",
+   "credito": [
+    "Foto real · 1936",
+    "Real photo · 1936"
+   ],
+   "y": 0.55,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 6,
+   "f": "hindenburg/hindenburg-disaster-2",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.22,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "hindenburg/hindenburg-disaster-1",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "baja"
+  },
+  {
+   "l": 7,
+   "f": "hindenburg/hindenburg-wreckage-lakehurst-2",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.45,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 8,
+   "f": "hindenburg/hindenburg-disaster-3",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.45,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 8,
+   "f": "hindenburg/hindenburg-crew-1937-1",
+   "credito": [
+    "Foto real · tripulantes sobrevivientes",
+    "Real photo · surviving crew"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der",
+   "a": 0.5,
+   "cartel": [
+    "62 SOBREVIVIENTES",
+    "62 SURVIVORS"
+   ]
+  },
+  {
+   "l": 9,
+   "f": "hindenburg/hindenburg-interior-airship-1",
+   "credito": [
+    "Foto real · interior del Hindenburg",
+    "Real photo · inside the Hindenburg"
+   ],
+   "y": 0.5,
+   "z": 1.1,
+   "mov": "entra",
+   "bn": 1
+  },
+  {
+   "l": 9,
+   "f": "hindenburg/hindenburg-burning-lakehurst-1937-3",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.6,
+   "z": 1.2,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "WERNER FRANZ, 14 AÑOS",
+    "WERNER FRANZ, 14"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "hindenburg/hindenburg-survivors-1",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.4,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "brillo",
+     0.12,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 11,
+   "f": "hindenburg/hindenburg-disaster-2",
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "y": 0.6,
+   "z": 1.3,
+   "mov": "sale",
+   "cartel": [
+    "¿UNA CHISPA?",
+    "A SPARK?"
+   ]
+  },
+  {
+   "l": 12,
+   "f": "hindenburg/lz-129-hindenburg-2",
+   "credito": [
+    "Foto real · en vuelo",
+    "Real photo · in flight"
+   ],
+   "y": 0.6,
+   "z": 1.2,
+   "mov": "sale"
+  }
+ ]
+}
