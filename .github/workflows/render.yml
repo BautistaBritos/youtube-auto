@@ -42,7 +42,7 @@ jobs:
       cancel-in-progress: false
     strategy:
       fail-fast: false
-      max-parallel: 16
+      max-parallel: 14
       matrix:   # una máquina por guion
         g: ${{ fromJSON(needs.lista.outputs.guiones) }}
     steps:
