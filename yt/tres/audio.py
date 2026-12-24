@@ -184,6 +184,14 @@ def _campana():
     return sum(g * np.sin(2 * np.pi * 620 * r * T(2.2)) * env(2.2, .001, d) for r, g, d in ((1, 1, .8), (2.01, .6, .5), (2.99, .5, .35), (4.2, .3, .2), (5.4, .2, .1)))
 
 
+def _silbato():
+    """Silbato de árbitro: dos tonos agudos que baten entre sí, con la bolita (trino) y un poco de aire."""
+    t = T(.55)
+    tri = 1 + .012 * np.sin(2 * np.pi * 38 * t)
+    a = sum(np.sin(2 * np.pi * np.cumsum(f * tri) / SR) for f in (2350, 2475))
+    return (a * (.72 + .28 * np.sin(2 * np.pi * 38 * t)) + .5 * ruido(.55, 1800, 5200, 0)) * np.minimum(1, t / .012) * np.minimum(1, (.55 - t) / .07)
+
+
 def _bocina():
     t = T(3.4)
     return sum(np.tanh(2.2 * np.sin(2 * np.pi * f * t + .3 * np.sin(2 * np.pi * 4.2 * t))) * g for f, g in ((87, 1), (110, .8), (131, .6))) * np.minimum(1, t / .25) * np.minimum(1, (3.4 - t) / .7)
@@ -216,7 +224,7 @@ def _burbuja():
 
 
 FX = {"disparo": _disparo, "burbuja": _burbuja, "geiger": lambda: ruido(.02, 1800, 9000, 0) * env(.02, .0004, .0028), "golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
-      "ohh": _ohh, "rugido_estadio": _rugido, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "martillo": _martillo, "aplauso": _aplauso,
+      "ohh": _ohh, "rugido_estadio": _rugido, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "silbato": _silbato, "martillo": _martillo, "aplauso": _aplauso,
       "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones")}
 AMB = {"estadio": gente, "mar": _mar, "viento": _viento, "sotano": lambda s: .7 * ruido(s, 45, 160, .5) * (.6 + .4 * lento(s, .8)) + .3 * _viento(s)}
 
@@ -351,6 +359,9 @@ def mezclar(voz, info, video, final):
             s = s[:n - i]
             o = np.roll(s, SR // 7)
             amb[i:i + len(s)] += np.stack([s + .4 * o, o + .4 * s], 1) * e["v"] * .7
+            continue
+        if e["f"] not in FX:  # un efecto mal escrito no tira abajo el video entero
+            print("efecto desconocido, se saltea:", e["f"])
             continue
         s = cache.get(e["f"])
         if s is None:

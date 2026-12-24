@@ -3,6 +3,7 @@
 Uso:  python -m yt.validate [archivo.json ...]   (sin argumentos: toda la cola)
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -51,6 +52,12 @@ def _check_tres(sh, where, errors, warnings):
     esc = Path(__file__).parent / "tres" / "escenas" / f"{sh.get('escena')}.mjs"
     if str(sh.get("escena", "_")).startswith("_") or not esc.exists():
         errors.append(f"{where}: escena 3D desconocida {sh.get('escena')!r} (ver yt/tres/escenas)")
+    if esc.exists():
+        fx = set(re.findall(r"\bS\((?:[^()']|\([^()]*\))*?,'([a-z_]+)'", esc.read_text(encoding="utf-8")))
+        banco = (Path(__file__).parent / "tres" / "audio.py").read_text(encoding="utf-8")
+        banco = set(re.findall(r'"([a-z_]+)": ?(?:_?[a-z]+)', banco[banco.index("\nFX = "):banco.index("def musica(")]))
+        if fx - banco:
+            errors.append(f"{where}: efectos de sonido que no existen: {', '.join(sorted(fx - banco))}")
     if sh.get("escena") == "fotos":
         from .tres.corto import PLANES, material
         if not (PLANES / f"{sh.get('plan')}.json").exists():
