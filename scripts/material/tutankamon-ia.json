@@ -1,0 +1,34 @@
+{
+ "id": "tutankamon/ia",
+ "medida": [
+  768,
+  1344
+ ],
+ "commons": [],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No people's faces, no text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-escalera",
+   "p": "Rough stone steps descending into a dark ancient Egyptian tomb in the desert in 1922, ending at a plastered sealed doorway, lit by a warm oil lantern standing on a step, sand and dust."
+  },
+  {
+   "n": "r-mosquito",
+   "p": "Extreme macro photograph of a mosquito standing on human skin, backlit, warm desert light, very shallow depth of field."
+  },
+  {
+   "n": "r-navaja",
+   "p": "An open vintage straight razor, a shaving brush and a white porcelain bowl with foam next to a small round mirror on a wooden table, 1923 hotel room in Cairo, one single red drop on the white towel, side light."
+  },
+  {
+   "n": "r-diarios",
+   "p": "Tall bundles of 1920s newspapers tied with string on a wet street at night, printing house in the background, warm lamp light, the printed pages out of focus and unreadable."
+  },
+  {
+   "n": "r-oro",
+   "p": "The dark entrance of an ancient Egyptian burial chamber, strong golden glow coming out from inside through a small hole in a plaster wall, dust floating in the beam of light."
+  }
+ ]
+}

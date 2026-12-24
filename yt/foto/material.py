@@ -147,6 +147,16 @@ def main(files):
             modelos(out)
         except Exception as e:  # noqa: BLE001
             print("modelos:", e)
+        for x in d.get("ia", []):
+            for m in x.get("modelos", d["modelos"]):
+                n = f"{x['n']}--{m.split('/')[-1]}.jpg" if len(x.get("modelos", d["modelos"])) > 1 else f"{x['n']}.jpg"
+                if (out / n).exists():
+                    continue
+                try:
+                    reg["ia"][n] = imagen(m, x["p"] + " " + d.get("estilo", ""), out / n, *d.get("medida", [768, 1344]), seed=x.get("semilla", 7))
+                except Exception as e:  # noqa: BLE001
+                    reg["ia"][n] = str(e)[:200]
+                print(n, reg["ia"][n])
         for q in d.get("commons", []):
             if reg["commons"].get(q):
                 continue
@@ -155,14 +165,6 @@ def main(files):
                 print(q, len(reg["commons"][q]))
             except Exception as e:  # noqa: BLE001
                 print(q, "ERR", str(e)[:200])
-        for x in d.get("ia", []):
-            for m in x.get("modelos", d["modelos"]):
-                n = f"{x['n']}--{m.split('/')[-1]}.jpg" if len(x.get("modelos", d["modelos"])) > 1 else f"{x['n']}.jpg"
-                try:
-                    reg["ia"][n] = imagen(m, x["p"] + " " + d.get("estilo", ""), out / n, *d.get("medida", [768, 1344]), seed=x.get("semilla", 7))
-                except Exception as e:  # noqa: BLE001
-                    reg["ia"][n] = str(e)[:200]
-                print(n, reg["ia"][n])
         (out / "registro.json").write_text(json.dumps(reg, ensure_ascii=False, indent=1), encoding="utf-8")
         try:
             profundidad(out)

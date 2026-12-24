@@ -20,6 +20,23 @@
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"
  ],
- "estilo": "",
- "ia": []
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No people's faces, no text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-avion",
+   "p": "A small silver twin-engine 1930s propeller airplane seen from far away, flying alone above an endless Pacific ocean at dawn, scattered low clouds and their dark shadows on the water, vast emptiness."
+  },
+  {
+   "n": "r-nafta",
+   "p": "Extreme close-up of an old 1930s aircraft instrument panel, round fuel gauge with its needle almost at the bottom, worn metal, dim warm light, shallow depth of field."
+  },
+  {
+   "n": "r-radio",
+   "p": "A 1930s radio operator desk inside a ship, black bakelite headphones and an old microphone resting on a wooden table in front of a large metal radio receiver with dials and a glowing tube, empty chair, night."
+  },
+  {
+   "n": "r-playa",
+   "p": "A deserted tropical coral island beach under a dark stormy sky, thick green jungle, coral rubble, broken driftwood and a rusty metal sheet half buried in the sand, nobody around."
+  }
+ ]
 }

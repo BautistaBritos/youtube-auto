@@ -7,7 +7,6 @@
  ],
  "commons": [
   "Vincenzo Peruggia",
-  "Mona Lisa Leonardo da Vinci Louvre painting",
   "Mona Lisa stolen 1911 Louvre",
   "Mona Lisa Uffizi 1913",
   "Louvre Salon Carré",
@@ -20,6 +19,27 @@
  "modelos": [
   "@cf/black-forest-labs/flux-2-klein-4b"
  ],
- "estilo": "",
- "ia": []
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No people's faces, no text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-baul",
+   "p": "An old worn wooden travel trunk with leather straps standing open on the floor of a small poor Paris attic room in 1911, its false bottom board lifted, revealing a flat rectangular shape wrapped in red cloth hidden underneath, warm light from one small window."
+  },
+  {
+   "n": "r-pieza",
+   "p": "A tiny poor boarding house room in Paris around 1911, iron bed with grey blanket, small wooden table with an oil lamp, an old wooden trunk pushed under the table, peeling wallpaper, cold morning light from a narrow window."
+  },
+  {
+   "n": "r-estudio",
+   "p": "A 1911 museum photography studio, a huge wooden bellows camera on a tripod pointing at an empty wooden easel, black cloth hanging, soft skylight, dust in the air."
+  },
+  {
+   "n": "r-celda",
+   "p": "An empty narrow stone prison cell in Paris around 1911, small barred window high on the wall, a beam of light falling on a wooden bench, heavy iron door half open."
+  },
+  {
+   "n": "r-pasillo",
+   "p": "A long empty museum gallery with old gilded frames at dawn in 1911, parquet floor, a small service door left ajar at the far end with light coming through, eerie silence."
+  }
+ ]
 }
