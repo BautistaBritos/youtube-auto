@@ -1,9 +1,9 @@
 {
  "ia": {
-  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (96b08d75-309b-47fc-a75a-4a0c28f519d3)\",\"code\":4006}],\"success\":false,",
-  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (18461baa-716f-413c-8643-8feff953948a)\",\"code\":4006}],\"success\":false,",
-  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (906cd954-b7d3-4d47-9b40-88f3f6ff8424)\",\"code\":4006}],\"success\":false,",
-  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (87b8e5fa-432c-40e2-8a95-6ca1ad2c603f)\",\"code\":4006}],\"success\":false,"
+  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0d227766-c31b-4f11-8a60-a2e353e2e2a9)\",\"code\":4006}],\"success\":false,",
+  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (11b58764-27cd-4167-bfc8-a5c372310471)\",\"code\":4006}],\"success\":false,",
+  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (bcc6b24e-728d-4de1-8cdd-1df853d0e9c0)\",\"code\":4006}],\"success\":false,",
+  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a35829f8-87fb-4071-a54a-81c305d9605c)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Charlie Chaplin portrait 1920": [
@@ -342,11 +342,216 @@
     "desc": "Collectie / Archief : Fotocollectie Elsevier\nReportage / Serie : [ onbekend ]\nBeschrijving : Charlie Chaplin krijgt in het Congresgebouw de Erasmusprijs uitgereikt. Van links naar rechts: Charlie Chaplin, prins Bernhard, koningin Juliana, prinses Beatrix\nDatum"
    }
   ],
-  "open grave cemetery": [],
-  "cemetery fog": [],
-  "telephone booth Switzerland": [],
-  "phone booth night": [],
-  "corn field fog": [],
+  "open grave cemetery": [
+   {
+    "archivo": "open-grave-cemetery-1.jpg",
+    "titulo": "File:White and golden graves in a Buddhist cemetery at sunrise in Vang Vieng, Laos.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 6398,
+    "alto": 3999,
+    "autor": "Basile Morin",
+    "fecha": "2020-06-24 05:42:01",
+    "desc": "White and golden graves in a row in a Buddhist cemetery at sunrise with the karst mountains of Vang Vieng, Vientiane Province, Laos."
+   },
+   {
+    "archivo": "open-grave-cemetery-2.jpg",
+    "titulo": "File:Cemetery Novodevichy, Vasily Timofeev grave.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2221,
+    "alto": 1474,
+    "autor": "Pierre André Leclercq",
+    "fecha": "2013-03-31 07:46:15",
+    "desc": "Vasily Timofeev grave Novodevichy convent \n\n\n\n\nThis is a photo of a cultural heritage object in Russia, number: 7710525043 (category)\n\n\n\n\nThis template and pages using it are maintained by the Russian WLM team. Please read the guidelines before making any chan"
+   },
+   {
+    "archivo": "open-grave-cemetery-3.jpg",
+    "titulo": "File:2009 - Laeken - Grave galleries.jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 2960,
+    "alto": 1942,
+    "autor": "P.J.L Laurens",
+    "fecha": "2009-07-25",
+    "desc": "Civil Crypt of the cemetery of Laeken (Brussels), Belgium. (This is NOT the Royal Crypt!!)"
+   },
+   {
+    "archivo": "open-grave-cemetery-4.jpg",
+    "titulo": "File:Open grave, Highgate Cemetery - geograph.org.uk - 1586924.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 480,
+    "alto": 640,
+    "autor": "Oxyman",
+    "fecha": "2009-10-14",
+    "desc": "Open grave, Highgate Cemetery Be wary of the man in the ticket booth, this is where he sleeps at night."
+   }
+  ],
+  "cemetery fog": [
+   {
+    "archivo": "cemetery-fog-1.jpg",
+    "titulo": "File:Snow-covered Saint-Charles Cemetery 6.jpg",
+    "licencia": "CC0",
+    "ancho": 8256,
+    "alto": 5504,
+    "autor": "Wilfredo Rodríguez (Wilfredor)",
+    "fecha": "2022-12-31 15:45:13",
+    "desc": "Snow-covered Saint-Charles Cemetery in Quebec City. Photographed at Parc linéaire de la rivière Saint-Charles."
+   },
+   {
+    "archivo": "cemetery-fog-2.jpg",
+    "titulo": "File:Cemetery Fog - New Orleans November 2020.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 3988,
+    "alto": 2991,
+    "autor": "Bart Everson",
+    "fecha": "2020-11-11 06:06:42",
+    "desc": "Cemetery Fog - New Orleans November 2020"
+   },
+   {
+    "archivo": "cemetery-fog-3.jpg",
+    "titulo": "File:Great Cemetery in the fog 04.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1944,
+    "alto": 2592,
+    "autor": "Андрей Романенко",
+    "fecha": "2022-11-14 11:49:13",
+    "desc": "Great Cemetery in the fog"
+   },
+   {
+    "archivo": "cemetery-fog-4.jpg",
+    "titulo": "File:Great Cemetery in the fog 02.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2592,
+    "alto": 1944,
+    "autor": "Андрей Романенко",
+    "fecha": "2022-11-14 12:00:51",
+    "desc": "Great Cemetery in the fog"
+   }
+  ],
+  "telephone booth Switzerland": [
+   {
+    "archivo": "telephone-booth-switzerland-1.jpg",
+    "titulo": "File:Swiss payphones.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 1970,
+    "alto": 2247,
+    "autor": "Vitaly Volkov, Волков Виталий Сергеевич (user kneiphof)",
+    "fecha": "2007-08-05",
+    "desc": "Payphone booths in the central train station of Basel, Switzerland."
+   },
+   {
+    "archivo": "telephone-booth-switzerland-2.jpg",
+    "titulo": "File:A Swiss Public Telephone Booth - panoramio.jpg",
+    "licencia": "CC BY 3.0",
+    "ancho": 3648,
+    "alto": 2736,
+    "autor": "BMPanoramio",
+    "fecha": "Taken on 10 March 2010",
+    "desc": "A Swiss Public Telephone Booth"
+   },
+   {
+    "archivo": "telephone-booth-switzerland-3.jpg",
+    "titulo": "File:Public bookcase phone booth Cham.jpg",
+    "licencia": "CC0",
+    "ancho": 1759,
+    "alto": 2899,
+    "autor": "Datendelphin",
+    "fecha": "2019-02-01",
+    "desc": "Public bookcase in a disused phone booth"
+   },
+   {
+    "archivo": "telephone-booth-switzerland-4.jpg",
+    "titulo": "File:Büsingen am Hochrhein Swiss and German Telephone Booth.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1600,
+    "alto": 2400,
+    "autor": "Davidmoerike",
+    "fecha": "2008-05-22",
+    "desc": "Swiss and German Telephone Booth at Büsingen am Hochrhein"
+   }
+  ],
+  "phone booth night": [
+   {
+    "archivo": "phone-booth-night-1.jpg",
+    "titulo": "File:Phone booth in Vienna.jpg",
+    "licencia": "CC0",
+    "ancho": 2448,
+    "alto": 3264,
+    "autor": "Kaldari",
+    "fecha": "2017-05-21 22:43:48",
+    "desc": "A phone booth in Vienna"
+   },
+   {
+    "archivo": "phone-booth-night-2.jpg",
+    "titulo": "File:Phone booth (12533352535).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 3264,
+    "alto": 4928,
+    "autor": "Fabian  Reus from Tokyo, Japan",
+    "fecha": "Taken on 14 February 2014, 20:17",
+    "desc": "Phone booth"
+   },
+   {
+    "archivo": "phone-booth-night-3.jpg",
+    "titulo": "File:The Modern Phone Booth (44433092781).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 4283,
+    "alto": 6424,
+    "autor": "Kaleb Kloppe",
+    "fecha": "2018-09-02 14:07",
+    "desc": "The Modern Phone Booth"
+   },
+   {
+    "archivo": "phone-booth-night-4.jpg",
+    "titulo": "File:The Modern Phone Booth (43337657875).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2025,
+    "alto": 3054,
+    "autor": "Kaleb Kloppe",
+    "fecha": "2018-08-24 15:39",
+    "desc": "Ektar 100\n85mm F/1.2L II\n\nEos Elan IIe"
+   }
+  ],
+  "corn field fog": [
+   {
+    "archivo": "corn-field-fog-1.jpg",
+    "titulo": "File:Corn Field in a Village of Dailekh District of Nepal.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2256,
+    "alto": 4013,
+    "autor": "Kuber Rana Magar",
+    "fecha": "2021-07-19 09:00:47",
+    "desc": "Early morning foggy scenery of a village in Dailekh district of Nepal after rain"
+   },
+   {
+    "archivo": "corn-field-fog-2.jpg",
+    "titulo": "File:EARLY MORNING FOG CARPETS CLOTHIER, WEST VIRGINIA, NEAR MADISON. IT IS A FAMILIAR OCCURRENCE IN THE HILLY TERRAIN OF... - NARA - 556425.jpg",
+    "licencia": "Public domain",
+    "ancho": 2030,
+    "alto": 3000,
+    "autor": "Jack Corn",
+    "fecha": "April 1974date QS:P571,+1974-04-00T00:00",
+    "desc": ""
+   },
+   {
+    "archivo": "corn-field-fog-3.jpg",
+    "titulo": "File:EARLY MORNING FOG CARPETS CLOTHIER, WEST VIRGINIA, NEAR MADISON. IT IS A FAMILIAR OCCURRENCE IN THE HILLY TERRAIN OF... - NARA - 556425.tif",
+    "licencia": "Public domain",
+    "ancho": 2030,
+    "alto": 3000,
+    "autor": "Jack Corn",
+    "fecha": "April 1974date QS:P571,+1974-04-00T00:00",
+    "desc": ""
+   },
+   {
+    "archivo": "corn-field-fog-4.jpg",
+    "titulo": "File:Last glimpse of the sun in 2008 - geograph.org.uk - 1110132.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 640,
+    "alto": 480,
+    "autor": "Jonathan Billinger",
+    "fecha": "2008-12-31",
+    "desc": "Last glimpse of the sun in 2008 Approaching the Storey Arms car park on the Corn Du path (Beacons Way).\nThe sun is setting behind Fan Fawr. We are also entering the upper levels of freezing fog."
+   }
+  ],
   "maize field Switzerland": []
  }
 }

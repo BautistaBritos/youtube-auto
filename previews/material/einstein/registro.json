@@ -1,8 +1,8 @@
 {
  "ia": {
-  "r-sala.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (61aad3f3-60f9-4be4-9171-73ef847f5559)\",\"code\":4006}],\"success\":false,",
-  "r-frascos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2af56ad2-ed0c-4378-9fec-fa386134ae8d)\",\"code\":4006}],\"success\":false,",
-  "r-caja.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a4f2023e-14c0-41d4-a5f9-b76cdd818419)\",\"code\":4006}],\"success\":false,"
+  "r-sala.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e2c37161-b18e-4a5a-a451-cc20336742b8)\",\"code\":4006}],\"success\":false,",
+  "r-frascos.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (44e7b10e-84e5-44b0-935c-ad9cedb36a7c)\",\"code\":4006}],\"success\":false,",
+  "r-caja.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2f9c6a72-2d9e-4567-8599-225ce4f12efa)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Albert Einstein 1947": [
@@ -299,11 +299,196 @@
     "desc": "Little brain shape near Einstein Tower"
    }
   ],
-  "apple cider box": [],
-  "wooden apple crate": [],
-  "anatomical specimen jars": [],
-  "human brain jar museum": [],
-  "Wichita Kansas 1978": [],
+  "apple cider box": [
+   {
+    "archivo": "apple-cider-box-1.jpg",
+    "titulo": "File:Apple Cider Cake Mix Cookies.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2272,
+    "alto": 1704,
+    "autor": "HeatherMarieKosur",
+    "fecha": "2016-10-05 19:25:55",
+    "desc": "Apple cider cake mix cookies made with a box of limited edition apple cider cupcake mix from Betty Crocker."
+   },
+   {
+    "archivo": "apple-cider-box-2.jpg",
+    "titulo": "File:Apple harvest boxes of apple orchard on Île d’Orléans in Canada.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3504,
+    "alto": 2336,
+    "autor": "Marc-Lautenbacher",
+    "fecha": "2008-09-23 11:18:23",
+    "desc": "Wooden harvest boxes on an apple orchard for making ciders and sparkling ciders in Ile-d'Orléans in Québec, Canada"
+   },
+   {
+    "archivo": "apple-cider-box-3.jpg",
+    "titulo": "File:Cutting apples to press for cider (abd933aa72dd4359a096306f81ee651a).JPG",
+    "licencia": "Public domain",
+    "ancho": 3648,
+    "alto": 2736,
+    "autor": "NPS Staff",
+    "fecha": "Taken on 5 October 2012",
+    "desc": "A couple cuts apples at an outdoor table with a large box of apples nearby.\nCutting apples for cider during the 2012 Harvest Fest at Buckner Orchard, Stehekin.\nKeywords: apple; apple picking; orchard; buckner orchard; People; (North Cascades Subject); Stehekin"
+   },
+   {
+    "archivo": "apple-cider-box-4.jpg",
+    "titulo": "File:Box of Apples.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1600,
+    "alto": 1067,
+    "autor": "Lumpytrout",
+    "fecha": "",
+    "desc": "Batch of apples waiting to be turned to cider"
+   }
+  ],
+  "wooden apple crate": [
+   {
+    "archivo": "wooden-apple-crate-1.jpg",
+    "titulo": "File:Red apples arranged in wooden market display crate, India.jpg",
+    "licencia": "CC0",
+    "ancho": 4096,
+    "alto": 2882,
+    "autor": "Gkm563",
+    "fecha": "2026-09-21 21:34:20",
+    "desc": "Red apples arranged in wooden market display crate, India"
+   },
+   {
+    "archivo": "wooden-apple-crate-2.jpg",
+    "titulo": "File:Apple crates - geograph.org.uk - 1614276.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 640,
+    "alto": 430,
+    "autor": "Nigel Chadwick",
+    "fecha": "2009-11-29",
+    "desc": "Apple crates"
+   },
+   {
+    "archivo": "wooden-apple-crate-3.jpg",
+    "titulo": "File:Stacks of Apple Crates, Owl House Fruit Farm - geograph.org.uk - 1760680.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 640,
+    "alto": 430,
+    "autor": "Nigel Chadwick",
+    "fecha": "2010-03-13",
+    "desc": "Stacks of Apple Crates, Owl House Fruit Farm"
+   },
+   {
+    "archivo": "wooden-apple-crate-4.jpg",
+    "titulo": "File:Apples in wooden crates in cold storage, Oregon State Building, Alaska-Yukon-Pacific-Exposition, Seattle, Washington, 1909 (AYP 1158).jpeg",
+    "licencia": "Public domain",
+    "ancho": 768,
+    "alto": 631,
+    "autor": "Frank H. Nowell",
+    "fecha": "1909date QS:P571,+1909-00-00T00:00:00Z/9",
+    "desc": "Caption on image: F.H. Nowell. Official Photographer. Alaska Yukon Pacific Exposition. X378.  Handwritten on verso: 1st exhibit installed 1/3/09. Apples in cold storage. Oregon Bld . PH Coll 727.512\nSubjects (LCSH): Cold storage lockers--Washington (State)--Se"
+   }
+  ],
+  "anatomical specimen jars": [
+   {
+    "archivo": "anatomical-specimen-jars-1.jpg",
+    "titulo": "File:Wet-preserved anatomical specimen.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1536,
+    "alto": 1956,
+    "autor": "Noukayami",
+    "fecha": "2023-11-08 09:48:14",
+    "desc": "Prominent Anatomy:\nTrachea (Windpipe): The prominent, curved tube with distinct transverse cartilaginous rings at the top.\nVisceral Lobes: The large, flat organ tissue beneath it, consistent with lungs (or adjacent viscera such as liver/gastrointestinal sectio"
+   },
+   {
+    "archivo": "anatomical-specimen-jars-2.jpg",
+    "titulo": "File:Fluid-preserved anatomical dissection specimen.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1536,
+    "alto": 1940,
+    "autor": "Noukayami",
+    "fecha": "2023-11-08 09:46:25",
+    "desc": "Dissected Viscera: The specimen's ventral body wall has been cut open and reflected back to display internal anatomy, including organs such as the liver lobes, digestive tract, and viscera.\nMounting Method: The organism is affixed to a clear glass or acrylic m"
+   },
+   {
+    "archivo": "anatomical-specimen-jars-3.jpg",
+    "titulo": "File:Wet-preserved anatomical or embryological specimen.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 1536,
+    "alto": 1958,
+    "autor": "Noukayami",
+    "fecha": "2023-11-08 09:28:12",
+    "desc": "Specimen: It appears to be a preserved mammalian fetus or anatomical tissue specimen, complete with associated embryonic membranes or connective tissue resting at the base of the jar.\nPreservation Method: The biological material is immersed in a liquid fixativ"
+   },
+   {
+    "archivo": "anatomical-specimen-jars-4.jpg",
+    "titulo": "File:A sky-lit anatomy theatre with anatomical specimens in jars Wellcome V0010454.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2544,
+    "alto": 3089,
+    "autor": "Joseph Constantine Stadler / After Augustus Charles Pugin",
+    "fecha": "",
+    "desc": "A sky-lit anatomy theatre with anatomical specimens in jars and a suspended skeleton. Colour acquatint by J. C. Stadler after A. Pugin, 1815.\n\nIconographic Collections\nKeywords: Augustus Charles Pugin; Joseph Constantine Stadler"
+   }
+  ],
+  "human brain jar museum": [
+   {
+    "archivo": "human-brain-jar-museum-1.jpg",
+    "titulo": "File:Specimen jar containing piece of William Burke's brain Wellcome L0065696.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2832,
+    "alto": 4256,
+    "autor": "",
+    "fecha": "",
+    "desc": "Sealed in this small glass specimen jar is said to be a piece of the brain of William Burke (1792-1829). He was one half of the infamous Edinburgh body snatchers known as Burke and Hare. Burke was executed in 1829 and museum records state it was, &amp;#147;pre"
+   },
+   {
+    "archivo": "human-brain-jar-museum-2.jpg",
+    "titulo": "File:Comparaison cerveau.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1000,
+    "alto": 472,
+    "autor": "Escaladix",
+    "fecha": "2008-06-14",
+    "desc": "Comparison between (from left to right) human (Homo sapiens), rhinoceros (Diceros bicornis) and common dolphin (Delphinus delphis) brains showed at the \"Amazing Cetaceans\" exhibition of the Muséum National d’Histoire Naturelle in Paris (France) from the 11th j"
+   }
+  ],
+  "Wichita Kansas 1978": [
+   {
+    "archivo": "wichita-kansas-1978-1.jpg",
+    "titulo": "File:1991 Wichita-Andover tornado path.jpg",
+    "licencia": "Public domain",
+    "ancho": 1004,
+    "alto": 765,
+    "autor": "NOAA",
+    "fecha": "1991-12",
+    "desc": "A path map of the 1991 Wichita-Andover, Kansas F5 tornado"
+   },
+   {
+    "archivo": "wichita-kansas-1978-2.jpg",
+    "titulo": "File:Mennonite World Conference Assembly 10, Wichita, KS, United States, 1978 (14451862184).jpg",
+    "licencia": "No restrictions",
+    "ancho": 600,
+    "alto": 412,
+    "autor": "Mennonite Church USA Archives",
+    "fecha": "2014-06-18 13:57:17",
+    "desc": "Citation: Mennonite World Conference Records, 1923-2012.  X-009.  Mennonite Church USA Archives - Goshen. Goshen, Indiana. Box 20, Folder 1."
+   },
+   {
+    "archivo": "wichita-kansas-1978-3.jpg",
+    "titulo": "File:Favored by Warm breezes and under a blue Kansas Sky, a vast crowd attends the delivery ceremony on the Boeing-Wichita... - NARA - 196890.jpg",
+    "licencia": "Public domain",
+    "ancho": 3000,
+    "alto": 2341,
+    "autor": "Unknown authorUnknown author or not provided",
+    "fecha": "14 February 1945date QS:P571,+1945-02-14",
+    "desc": ""
+   },
+   {
+    "archivo": "wichita-kansas-1978-4.jpg",
+    "titulo": "File:Vietnam War protesters. 1967. Wichita, Kans - NARA - 283628.jpg",
+    "licencia": "Public domain",
+    "ancho": 3000,
+    "alto": 2140,
+    "autor": "Unknown authorUnknown author or not provided",
+    "fecha": "1967date QS:P571,+1967-00-00T00:00:00Z/9",
+    "desc": "Scope and content:  Protesters carry signs and act out \"Saigon Puppet\" demonstration in front of Wichita City Building."
+   }
+  ],
   "autopsy room": []
  }
 }
