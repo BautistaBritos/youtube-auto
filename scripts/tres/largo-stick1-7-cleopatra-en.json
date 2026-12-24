@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-7-cleopatra-en",
+ "escena": "cleopatra",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number two. Cleopatra lived closer to the iPhone than to the pyramids. True or false? True!",
+  "Do the math: the Great Pyramid was finished about two thousand five hundred years before she was born.",
+  "And from Cleopatra to the first iPhone? About two thousand seventy. The phone wins!",
+  "To her, the pyramids were already ancient: tourists traveled just to see them.",
+  "Another surprise? Listen: Cleopatra came from a Greek family, and she was the first of them all to learn to speak Egyptian.",
+  "And look at this: when the Great Pyramid was built, mammoths were still alive on an Arctic island!",
+  "What surprised you more, the phone or the mammoths?",
+  "And since we are already in Egypt, let's do the last one."
+ ],
+ "num": 2,
+ "sello": [
+  0,
+  "^true",
+  "verdad"
+ ]
+}

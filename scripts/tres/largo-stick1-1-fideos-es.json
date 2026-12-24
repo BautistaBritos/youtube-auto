@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-1-fideos-es",
+ "escena": "fideos",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número ocho. Marco Polo llevó los fideos de China a Italia. ¿Verdad o mentira? Mentira: no fue él.",
+  "Te lo contaron mil veces: viaja a China, prueba los fideos, le encantan y los trae en el barco.",
+  "¿El problema? Volvió en mil doscientos noventa y cinco, ¡y en Italia ya comían fideos!",
+  "Un siglo antes de que él naciera, un geógrafo escribió que en Sicilia los fabricaban, y que los mandaban en barco a todos lados.",
+  "Y en Génova, años antes de su regreso, anotaron las cosas que dejó un soldado al morir: ¡una canasta de macarrones!",
+  "¿Y de dónde salió el cuento? ¡De una revista de fabricantes de fideos de Estados Unidos! Les venía perfecto para vender más.",
+  "Así que ya sabés. ¿Y vos, fideos con salsa o con manteca?",
+  "La próxima también te la enseñaron en la escuela."
+ ],
+ "num": 8,
+ "sello": [
+  0,
+  "^mentira",
+  "mentira"
+ ]
+}

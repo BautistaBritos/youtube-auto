@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-5-conejos-es",
+ "escena": "conejos",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número cuatro. A Napoleón lo atacó un ejército de conejos. ¿Verdad o mentira? Primero escuchá la historia.",
+  "Mil ochocientos siete. Napoleón acaba de firmar la paz con Rusia, y lo festeja con una cacería.",
+  "Su mano derecha, el mariscal Berthier, junta cientos de conejos. Algunos dicen que fueron tres mil.",
+  "Pero comete un error: no son salvajes, son de granja. Cuando los sueltan, no escapan.",
+  "Ven a Napoleón, creen que les trae la comida, ¡y se le van todos encima!",
+  "Los espantan a latigazos, pero vuelven. Y atento, que falta el final.",
+  "Napoleón corre hasta su carruaje, y lo siguen hasta ahí. El problema es quién lo contó: un general que odiaba a Berthier.",
+  "No hay ninguna otra prueba. Así que es otra trampa: ¿historia real o puro chisme?",
+  "Y ahora, el disfraz más famoso de la historia."
+ ],
+ "num": 4,
+ "sello": [
+  7,
+  "^trampa",
+  "trampa"
+ ]
+}

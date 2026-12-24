@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-4-pulgar-es",
+ "escena": "pulgar",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número cinco. En el Coliseo, el pulgar para abajo era la muerte. ¿Verdad o mentira? Trampa: nadie sabe si existió.",
+  "Imaginate la escena: perdiste la pelea, y miles de personas deciden si vivís.",
+  "Los textos romanos dicen que el público giraba el pulgar. Pero no aclaran hacia dónde.",
+  "¿Arriba? ¿Abajo? ¿De costado? Los historiadores todavía lo discuten.",
+  "Entonces, ¿de dónde salió? En mil ochocientos setenta y dos, un pintor francés lo dibujó para abajo.",
+  "Más de un siglo después, le mostraron ese cuadro a Ridley Scott. ¡Y filmó Gladiador! Desde entonces, todos lo imaginamos así.",
+  "Si venís acertando, suscribite. Y votá: ¿este gladiador se salva, o no?",
+  "Seguimos, que la próxima tiene orejas largas."
+ ],
+ "num": 5,
+ "sello": [
+  0,
+  "^trampa",
+  "trampa"
+ ]
+}

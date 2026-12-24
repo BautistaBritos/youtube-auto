@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-1-fideos-en",
+ "escena": "fideos",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number eight. Marco Polo brought pasta from China to Italy. True or false? False: it was not him.",
+  "You have heard it a thousand times: he goes to China, tries the noodles, loves them, and ships them home.",
+  "The problem? He came back in twelve ninety five, and Italy was already eating pasta!",
+  "A century before he was born, a geographer wrote that Sicily was making it, and shipping it everywhere.",
+  "And in Genoa, years before his return, they listed what a soldier left behind when he died: a basket of macaroni!",
+  "So where did the story come from? From a magazine for American pasta makers! It was perfect for selling more.",
+  "So now you know. And you, pasta with sauce or with butter?",
+  "They taught you the next one at school, too."
+ ],
+ "num": 8,
+ "sello": [
+  0,
+  "^false",
+  "mentira"
+ ]
+}
