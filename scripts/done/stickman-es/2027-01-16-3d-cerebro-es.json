@@ -75,5 +75,14 @@
       "credits": []
     }
   ],
-  "publish_at": "2026-12-31T16:30:00Z"
+  "publish_at": "2026-12-31T16:30:00Z",
+  "result": {
+    "short_ids": [
+      "FqMLNA_Pi3c"
+    ],
+    "rendered_at": "2026-12-24T18:34:29Z",
+    "publish_at": {
+      "FqMLNA_Pi3c": "2026-12-31T16:30:00Z"
+    }
+  }
 }
