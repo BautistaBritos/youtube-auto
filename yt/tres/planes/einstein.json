@@ -40,29 +40,42 @@
     "muere",
     "dies"
    ],
-   "f": "r-sala",
+   "f": "einstein-house-mercer-street-3",
    "mov": "entra",
-   "niebla": 0.2,
+   "niebla": 0.25,
    "fx": [
     [
      "campana",
      0.35,
      0.1
     ]
+   ],
+   "bn": 1,
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "x": 0.45,
+   "z": 1.1,
+   "cartel": [
+    "SU CASA EN PRINCETON",
+    "HIS HOME IN PRINCETON"
    ]
   },
   {
    "l": 2,
-   "f": "r-sala",
-   "mov": "sale",
-   "z": 1.5,
-   "y": 0.45,
+   "f": "albert-einstein-1947-3",
+   "mov": "entra",
+   "z": 1.9,
+   "y": 0.74,
    "golpe": true,
    "grande": [
     "FALTA ALGO",
     "MISSING"
    ],
-   "sz": 140
+   "sz": 140,
+   "arch": 1,
+   "x": 0.5
   },
   {
    "l": 2,
@@ -84,10 +97,9 @@
   },
   {
    "l": 3,
-   "f": "r-frascos",
+   "f": "anatomical-specimen-jars-3",
    "mov": "der",
    "ancho": 0.5,
-   "polvo": 2.2,
    "cuenta": {
     "w": [
      "doscientos",
@@ -106,7 +118,14 @@
      0.4,
      0.2
     ]
-   ]
+   ],
+   "bn": 1,
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "ex": 0.75,
+   "z": 1.1
   },
   {
    "l": 3,
@@ -129,9 +148,9 @@
   },
   {
    "l": 4,
-   "f": "r-frascos",
+   "f": "human-brain-jar-museum-1",
    "mov": "entra",
-   "z": 1.4,
+   "z": 1.05,
    "polvo": 2.4,
    "luz": [
     0.2,
@@ -145,7 +164,14 @@
      "sotano",
      0.4
     ]
-   ]
+   ],
+   "bn": 1,
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "x": 0.5,
+   "y": 0.5
   },
   {
    "l": 4,
@@ -162,13 +188,21 @@
   },
   {
    "l": 5,
-   "f": "r-caja",
+   "f": "wooden-apple-crate-4",
    "mov": "entra",
    "polvo": 2,
    "cartel": [
     "1978 · WICHITA",
     "1978 · WICHITA"
-   ]
+   ],
+   "bn": 1,
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.15
   },
   {
    "l": 5,
@@ -176,15 +210,21 @@
     "estaba$",
     "it$"
    ],
-   "f": "r-caja",
+   "f": "apple-cider-box-2",
    "mov": "sale",
-   "z": 1.6,
-   "y": 0.45,
+   "z": 1.2,
+   "y": 0.5,
    "golpe": [
     "caja",
     "cider"
    ],
-   "fun": 0.1
+   "fun": 0.1,
+   "bn": 1,
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "x": 0.35
   },
   {
    "l": 6,
@@ -201,11 +241,18 @@
     "vos",
     "would"
    ],
-   "f": "r-frascos",
-   "mov": "izq",
+   "f": "human-brain-jar-museum-1",
+   "mov": "sale",
    "ancho": 0.5,
-   "z": 1.2,
-   "polvo": 2
+   "z": 1.5,
+   "polvo": 2,
+   "bn": 1,
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "x": 0.5,
+   "y": 0.45
   },
   {
    "l": 7,
