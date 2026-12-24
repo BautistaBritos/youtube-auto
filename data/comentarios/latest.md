@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-24 · 👍0 · «Talk now jutsu😂» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
 - **anime-en** 2026-12-24 · 👍0 · «Luffy actually» — en [Naruto vs Luffy: Who Actually Wins? #shorts](https://youtu.be/4sD5svnxTN4)
 - **anime-en** 2026-12-24 · 👍0 · «ᴇᴠᴇʀʏᴏɴᴇ ᴀʟʀᴇᴀᴅʏ ᴋɴᴏᴡs ᴛʜᴇ ᴠᴇʀᴅɪᴄᴛ ᴡʜᴇɴ ʏᴏᴜ ʙʀᴏᴜɢʜᴛ ᴜᴘ ɢᴏᴋᴜ ᴠs ɴᴀʀᴜᴛᴏ.» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
 - **misterios-es** 2026-12-24 · 👍0 · «Esa pls» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
