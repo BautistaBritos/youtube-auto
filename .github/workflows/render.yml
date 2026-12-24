@@ -18,7 +18,10 @@ jobs:
     timeout-minutes: 5
     outputs:
       guiones: ${{ steps.l.outputs.guiones }}
-      n: ${{ steps.l.outputs.n }}
+      n: ${{ steps.l.outputs.n_guiones }}
+      largos: ${{ steps.l.outputs.largos }}
+      n_largos: ${{ steps.l.outputs.n_largos }}
+      capitulos: ${{ steps.l.outputs.capitulos }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +46,7 @@ jobs:
       max-parallel: 14
       matrix:   # una máquina por guion
         g: ${{ fromJSON(needs.lista.outputs.guiones) }}
-    steps:
+    steps: &pasos
       - uses: actions/checkout@v4
         with:
           ref: main   # la punta de main al arrancar, no el commit del push: si esta ejecución esperó en fila, ve lo que ya subió la anterior
@@ -82,6 +85,15 @@ jobs:
           grep -qE '"engine": *"tres"' "$GUION" || exit 0
           npm install --no-save --no-package-lock --silent three@0.188.0 playwright@1.63.0
           npx playwright install --with-deps chromium
+
+      - name: Capítulos ya renderizados (videos largos)
+        if: steps.q.outputs.go == '1' && matrix.g.largo
+        continue-on-error: true   # si falta alguno, build.py lo renderiza acá
+        uses: actions/download-artifact@v4
+        with:
+          pattern: cap-${{ matrix.g.nombre }}-*
+          merge-multiple: true
+          path: work/${{ matrix.g.nombre }}/long
 
       - name: Validar guiones
         if: steps.q.outputs.go == '1'
@@ -148,3 +160,67 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run stats.yml --ref main -R ${{ github.repository }} || true
+
+  capitulos:   # videos largos 3D: un capítulo por máquina
+    needs: lista
+    if: needs.lista.outputs.n_largos != '0'
+    name: ${{ matrix.g.nombre }} · capítulo ${{ matrix.g.k }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        g: ${{ fromJSON(needs.lista.outputs.capitulos) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: q
+        env:
+          GUION: ${{ matrix.g.archivo }}
+        run: if [ -f "$GUION" ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-python@v5
+        if: steps.q.outputs.go == '1'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar lo necesario
+        if: steps.q.outputs.go == '1'
+        run: |
+          bash .github/instalar.sh ffmpeg libcairo2-dev pkg-config
+          pip install -r requirements.txt
+          npm install --no-save --no-package-lock --silent three@0.188.0 playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Renderizar el capítulo
+        if: steps.q.outputs.go == '1'
+        env:
+          GUION: ${{ matrix.g.archivo }}
+          K: ${{ matrix.g.k }}
+        run: python -m yt.tres.largo "$GUION" "$K"
+      - uses: actions/upload-artifact@v4
+        if: steps.q.outputs.go == '1'
+        with:
+          name: cap-${{ matrix.g.nombre }}-${{ matrix.g.k }}
+          path: |
+            work/${{ matrix.g.nombre }}/long/p${{ matrix.g.k }}.mp4
+            work/${{ matrix.g.nombre }}/long/p${{ matrix.g.k }}-mudo.info.json
+          retention-days: 2
+          overwrite: true
+          compression-level: 0
+
+  largos:   # junta los capítulos y sube
+    needs: [lista, capitulos]
+    if: ${{ !cancelled() && needs.lista.result == 'success' && needs.lista.outputs.n_largos != '0' }}
+    name: ${{ matrix.g.nombre }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    concurrency:   # candado por guion: nunca hay dos máquinas con el mismo video; la segunda espera y, si ya se subió, termina enseguida
+      group: render-${{ matrix.g.nombre }}
+      cancel-in-progress: false
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:   # una máquina por guion
+        g: ${{ fromJSON(needs.lista.outputs.largos) }}
+    steps: *pasos

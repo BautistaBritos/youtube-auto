@@ -103,3 +103,13 @@ def miniatura(m, salida, lang="es"):
         d.text((W / 2, y), s, font=ImageFont.truetype(ANTON, tam), fill=col, anchor="mm", stroke_width=9, stroke_fill="#07080c")
     lona.save(salida, quality=93)
     return salida
+
+
+if __name__ == "__main__":  # un solo capítulo: python -m yt.tres.largo guion.json 2  -> work/<id>/long/p2.mp4 (lo junta render_largo)
+    import sys
+
+    from ..config import WORK_DIR, load_channel
+    d, i = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")), int(sys.argv[2])
+    c, wk = load_channel(d["channel"]), WORK_DIR / d["id"] / "long"
+    wk.mkdir(parents=True, exist_ok=True)
+    parte(d["partes"][i], i, d.get("voz") or [c["voice"], c.get("voice_rate", "+5%")], c.get("language", "es"), wk, lambda *a: print(*a, flush=True))

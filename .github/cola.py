@@ -12,14 +12,19 @@ POR_CANAL = 5
 
 def main():
     fs = sorted(Path("scripts/queue").rglob("*.json"), key=lambda f: (json.loads(f.read_text(encoding="utf-8")).get("publish_at") or f.name[:10], f.name))
-    n, lista = Counter(), []
+    n, lista, caps = Counter(), [], []
     for f in fs:
         n[f.parent.name] += 1
         if n[f.parent.name] <= POR_CANAL:
-            lista.append({"canal": f.parent.name, "archivo": str(f), "nombre": f.stem})
+            g = {"canal": f.parent.name, "archivo": str(f), "nombre": f.stem}
+            np = len(json.loads(f.read_text(encoding="utf-8")).get("partes") or [])
+            caps += [{**g, "k": k} for k in range(np)]  # video largo 3D: un capítulo por máquina
+            lista.append({**g, "largo": np > 0})
     print(len(lista), "guiones:", [x["nombre"] for x in lista])
     with open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a") as o:
-        o.write(f"guiones={json.dumps(lista)}\nn={len(lista)}\n")
+        cortos, largos = [g for g in lista if not g["largo"]], [g for g in lista if g["largo"]]
+        for nombre, x in (("guiones", cortos), ("largos", largos), ("capitulos", caps)):
+            o.write(f"{nombre}={json.dumps(x)}\nn_{nombre}={len(x)}\n")
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ import {titanic,Humo,tempano,estrellas,espejo,llave,prismaticos} from '../barco.
 export async function crear(voz,w0,h0){
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[9][1]+.1,l=L.map(x=>x[0]-.1);
  const pw=(li,re,n=0)=>{re=ancla(voz,'llave_titanic',li,re);const w=voz.lineas[li].filter(w=>re.test(w[2].toLowerCase()))[n];return w?w[0]:L[li][0]};
- const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(34,9/16,.05,900);m.tr=q=>trad(voz,q);
+ const m=new Motor(w0,h0),r=m.r,W=m.W,H=m.H,x=m.x,gt=glowTex(),cam=new T.PerspectiveCamera(34,w0>h0?16/9:9/16,.05,900);m.tr=q=>trad(voz,q);
  const T_BAJA=pw(1,/^sacan/),T_VA=pw(1,/^va/),T_LL=pw(1,/^llave/),T_BIN=pw(2,/^binoculares/),T_ICE=pw(5,/iceberg/),T_CH=pw(6,/^choque/),T_BI2=pw(7,/^binoculares/),T_CU=pw(7,/cuánto/),T_ESQ=pw(7,/^esquivarlo/),T_NOV=pw(8,/^noventa/,1);
  const luz=(s,c,i,p,o={})=>{const d=new T.DirectionalLight(c,i);d.position.set(...p);if(o.s){d.castShadow=true;d.shadow.mapSize.set(2048,2048);Object.assign(d.shadow.camera,{left:-o.s,right:o.s,top:o.s,bottom:-o.s,far:o.far||60});d.shadow.bias=-.0006;d.shadow.normalBias=.02}s.add(d,d.target);return d};
  // ---- mar de noche ----

@@ -14,7 +14,7 @@ void main(){vec2 k=as>asp?vec2(asp/as,1.):vec2(1.,as/asp);vec2 u=c+(v-.5)*k/z;
  o+=lu.z*vec3(1.,.72,.4)*exp(-7.*length((v-lu.xy)*vec2(asp,1.)));o*=ex;o=mix(o,smoothstep(0.,1.,o),.28);
  gl_FragColor=vec4(o,1.);}`;
 export async function crearFotos(voz,w0,h0,P){
- const EN=voz.lang==='en',m=new Motor(w0,h0,{aa:false}),{W,H,x}=m,pal=voz.palabras,dur=P.dur;P={...P,carteles:P.planos.flatMap(p=>p.carteles||[]).concat(P.carteles||[]),golpes:P.planos.flatMap(p=>p.golpes||[]).concat(P.golpes||[])};const ld=new T.TextureLoader(),tx={};
+ const EN=voz.lang==='en',m=new Motor(w0,h0,{aa:false,real:1}),{W,H,x}=m,pal=voz.palabras,dur=P.dur;P={...P,carteles:P.planos.flatMap(p=>p.carteles||[]).concat(P.carteles||[]),golpes:P.planos.flatMap(p=>p.golpes||[]).concat(P.golpes||[])};const ld=new T.TextureLoader(),tx={};
  const carga=f=>new Promise((o,e)=>ld.load(f,q=>{q.minFilter=T.LinearFilter;q.generateMipmaps=false;o(q)},undefined,()=>e(new Error('falta '+f))));
  await Promise.all([...new Set(P.planos.map(p=>p.f))].map(async f=>{const[a,b]=await Promise.all([carga(P.dir+f+'.jpg'),carga(P.dir+f+'.prof.png')]);a.minFilter=T.LinearMipmapNearestFilter;a.generateMipmaps=true;tx[f]=[a,b,a.image.width/a.image.height]}));
  const u={tx:{value:null},dp:{value:null},c:{value:new T.Vector2()},of:{value:new T.Vector2()},ag:{value:new T.Vector4()},ni:{value:new T.Vector4(.5,.6,.75,.03)},lu:{value:new T.Vector3()}};u.asp={value:W/H};for(const k of['as','z','fo','t','bl','bn','ex','fl','vel'])u[k]={value:0};
