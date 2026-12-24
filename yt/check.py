@@ -5,6 +5,26 @@ from .config import all_channels
 from .upload import client, credentials_for
 
 
+def publico(ids):
+    """Cómo se ve cada canal desde afuera (con la cuenta de otro canal): estado, ajustes y si sus videos aparecen."""
+    todos = [c for c in all_channels() if c["id"] in ids]
+    for ch in todos:
+        otro = next(c for c in todos if c["id"] != ch["id"])
+        yt, propio = client(credentials_for(otro)), client(credentials_for(ch))
+        try:
+            m = propio.channels().list(part="snippet,status,brandingSettings,contentDetails", mine=True).execute()["items"][0]
+            f = yt.channels().list(part="snippet,status,statistics", id=m["id"]).execute().get("items", [])
+            vis = yt.playlistItems().list(part="contentDetails", playlistId=m["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=15).execute().get("items", [])
+            vs = yt.videos().list(part="status,statistics,contentDetails,snippet", id=",".join(v["contentDetails"]["videoId"] for v in vis)).execute().get("items", []) if vis else []
+            aj = m.get("brandingSettings", {}).get("channel", {})
+            print(f"·  {ch['id']}: creado {m['snippet']['publishedAt'][:10]} · país {m['snippet'].get('country')} · estado {m['status']} · "
+                  f"ajustes {({k: aj.get(k) for k in ('country', 'defaultLanguage', 'unsubscribedTrailer', 'moderateComments')})}")
+            print(f"     desde afuera: canal {'visible' if f else 'NO visible'} {f[0]['statistics'] if f else ''} · {len(vs)} videos visibles · "
+                  f"{[(v['id'], v['status']['privacyStatus'], v['status'].get('madeForKids'), v['contentDetails'].get('contentRating'), v['snippet']['categoryId'], v['statistics'].get('viewCount')) for v in vs[:4]]}")
+        except Exception as e:  # noqa: BLE001
+            print(f"·  {ch['id']}: no se pudo mirar desde afuera: {e}")
+
+
 def main():
     ok = True
     for ch in all_channels():
@@ -31,6 +51,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"✗  {ch['id']}: error con {name}: {e}")
             ok = False
+    publico([c["id"] for c in all_channels() if credentials_for(c)])
     return 0 if ok else 1
 
 
