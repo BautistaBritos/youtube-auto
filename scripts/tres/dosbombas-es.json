@@ -1,0 +1,26 @@
+{
+ "id": "dosbombas-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "dosbombas",
+ "title": "Este hombre sobrevivió a las bombas de Hiroshima y Nagasaki",
+ "lineas": [
+  "Este hombre sobrevivió a las dos bombas atómicas.",
+  "Se llamaba Tsutomu Yamaguchi. El seis de agosto de mil novecientos cuarenta y cinco terminaba un viaje de trabajo en Hiroshima.",
+  "Vio un avión, y algo que caía. Estaba a tres kilómetros cuando explotó la primera bomba.",
+  "Quedó quemado y casi sordo. Durmió en un refugio, y al otro día se subió a un tren para volver a su casa.",
+  "¿Y dónde vivía? En Nagasaki. Suscribite, porque lo que pasó ahí no se puede creer.",
+  "El nueve de agosto fue a trabajar, todo vendado. Su jefe no le creía que una sola bomba hubiera destruido una ciudad.",
+  "Y mientras se lo contaba, la ventana se llenó de una luz blanca. Era la segunda.",
+  "Sobrevivió otra vez. Y vivió hasta los noventa y tres años, pidiendo que nunca más se usaran esas armas.",
+  "¿Tuvo mala suerte, o muchísima suerte? Comentalo.",
+  "Porque, aunque parezca imposible,"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

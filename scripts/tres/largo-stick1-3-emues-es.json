@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-3-emues-es",
+ "escena": "emues",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número seis. Australia mandó al ejército contra unos pájaros, y perdió. ¿Verdad o mentira? Verdad, aunque no lo puedas creer.",
+  "Mil novecientos treinta y dos. Unos veinte mil emúes invaden los campos y se comen el trigo.",
+  "Los granjeros piden ayuda, y llegan soldados con dos ametralladoras y diez mil balas.",
+  "Primer intento: los emúes se separan y salen corriendo, ¡a cincuenta por hora!",
+  "Después les arman una emboscada a más de mil. ¿Y qué pasó? Atento: ¡se trabó la ametralladora!",
+  "Entonces la subieron a un camión. Pero saltaba tanto, ¡que no podían ni apuntar!",
+  "Al mes, el ejército se fue. El comandante comparó a los emúes con tanques. Y ellos siguieron ahí, comiendo.",
+  "Y vos, ¿cómo los hubieras parado?",
+  "Primera verdad. Ahora viene la primera trampa."
+ ],
+ "num": 6,
+ "sello": [
+  0,
+  "^verdad",
+  "verdad"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-6-vikingos-es",
+ "escena": "vikingos",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número tres. Los vikingos usaban cascos con cuernos. ¿Verdad o mentira? ¡Mentira! No los usaron nunca.",
+  "Los arqueólogos revisaron tumbas, barcos y armas, y no encontraron ni un solo casco vikingo con cuernos.",
+  "Y tiene sentido: en una pelea, un cuerno es una manija. Te lo agarran, y chau casco.",
+  "Los de verdad eran de hierro, lisos y redondos. Y muchos peleaban sin casco.",
+  "¿Entonces quién inventó los cuernos? Atento, que el culpable te va a sorprender.",
+  "Fue una ópera. En mil ochocientos setenta y seis, Carl Doepler diseñó el vestuario para una obra de Wagner, y les puso cuernos.",
+  "La idea pegó tanto, que pasó a los cuadros, a los dibujitos y al cine.",
+  "¿Esta la sabías, sí o no?",
+  "Quedan dos. Y la que viene te rompe la cabeza."
+ ],
+ "num": 3,
+ "sello": [
+  0,
+  "mentira",
+  "mentira"
+ ]
+}

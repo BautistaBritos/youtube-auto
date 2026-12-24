@@ -1,0 +1,26 @@
+{
+ "id": "dosbombas-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "dosbombas",
+ "title": "This Man Survived Both Hiroshima and Nagasaki",
+ "lineas": [
+  "This man survived both atomic bombs.",
+  "His name was Tsutomu Yamaguchi. On August sixth, nineteen forty five, he was finishing a work trip in Hiroshima.",
+  "He saw a plane, and something falling. He was two miles away when the first bomb exploded.",
+  "He was burned and almost deaf. He slept in a shelter, and the next day he got on a train to go back home.",
+  "And where did he live? In Nagasaki. Subscribe, because what happened there is hard to believe.",
+  "On August ninth he went to work, covered in bandages. His boss did not believe that a single bomb could destroy a city.",
+  "And while he was telling the story, the window filled with white light. It was the second one.",
+  "He survived again. And he lived to be ninety three, asking for those weapons never to be used again.",
+  "Was he unlucky, or incredibly lucky? Comment below.",
+  "Because, as impossible as it sounds,"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

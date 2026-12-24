@@ -1,0 +1,26 @@
+{
+ "id": "challenger-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "challenger",
+ "title": "Challenger: The Engineer Who Warned NASA the Night Before",
+ "lineas": [
+  "An engineer warned that Challenger could explode. Nobody listened.",
+  "His name was Roger Boisjoly, and he worked for the company that built the shuttle's rockets.",
+  "The problem was a piece of rubber: a ring that sealed the rocket's joints. In the cold it got stiff, and it could fail.",
+  "On the night of January twenty seventh, nineteen eighty six, he and his colleagues asked not to launch. It was going to freeze.",
+  "They argued for hours. In the end, their bosses gave the go ahead. Subscribe, so this story is never forgotten.",
+  "The next morning, the launch tower was covered in ice.",
+  "Challenger lifted off anyway. After seventy three seconds, it broke apart. All seven crew members died, including a teacher.",
+  "Later, physicist Richard Feynman proved it on television, with a piece of rubber and a glass of ice water.",
+  "Do you think it could have been avoided? Comment below.",
+  "Because the night before,"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

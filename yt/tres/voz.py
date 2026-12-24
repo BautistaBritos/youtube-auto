@@ -6,6 +6,7 @@ import json
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from ..tts import synthesize
@@ -39,18 +40,20 @@ def una(d, voz, rate):
     print(d["id"], voz, round(dur, 1), "s", len(words), "palabras", flush=True)
 
 
+def intenta(x):
+    try:
+        una(*x)
+    except Exception as e:
+        print("reintento después:", x[0]["id"], x[1], str(e)[:120], flush=True)
+        return x
+
+
 def main(files):
     """Si el servicio de voz corta, sigue con las demás y reintenta al final (hasta 4 vueltas)."""
     faltan = [(d, v, r) for d in (json.loads(Path(f).read_text(encoding="utf-8")) for f in files) for v, r in d["voces"]]
     for vuelta in range(4):
-        mal = []
-        for d, v, r in faltan:
-            try:
-                una(d, v, r)
-            except Exception as e:
-                print("reintento después:", d["id"], v, str(e)[:120], flush=True)
-                mal.append((d, v, r))
-        faltan = mal
+        with ThreadPoolExecutor(3) as ex:
+            faltan = [x for x in ex.map(intenta, faltan) if x]
         if not faltan:
             return
         time.sleep(20 * (vuelta + 1))

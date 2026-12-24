@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-6-vikingos-en",
+ "escena": "vikingos",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number three. Vikings wore horned helmets. True or false? False! They never did.",
+  "Archaeologists searched graves, ships and weapons, and they never found a single Viking helmet with horns.",
+  "And it makes sense: in a fight, a horn is a handle. They grab it, and goodbye helmet.",
+  "The real ones were made of iron, smooth and round. And many fought with no helmet at all.",
+  "So who invented the horns? Listen, because the answer will surprise you.",
+  "It was an opera. In eighteen seventy-six, Carl Doepler designed the costumes for a show by Wagner, and he added horns.",
+  "The idea was such a hit that it jumped to paintings, cartoons and movies.",
+  "Did you know this one, yes or no?",
+  "Only two left. And the next one will break your brain."
+ ],
+ "num": 3,
+ "sello": [
+  0,
+  "^false",
+  "mentira"
+ ]
+}

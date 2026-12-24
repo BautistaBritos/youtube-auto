@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-8-piramides-en",
+ "escena": "piramides",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number one. Slaves built the pyramids of Egypt. True or false? False!",
+  "And a horse found the proof. In nineteen ninety, it tripped in the sand over a buried wall.",
+  "Underneath, there were tombs. But not for pharaohs: for the pyramid workers!",
+  "And nobody buried a slave next to the king.",
+  "They found their town, too. They ate meat, bread and beer, and they had doctors who set their broken bones. And hold on, the funniest part is next.",
+  "The teams left their names painted on the stone. One was: the Friends of Khufu. And another: the Drunkards of Menkaure.",
+  "So where did the slave story come from? From a Greek historian, and from the movies.",
+  "Would you work there for bread and beer, yes or no?",
+  "And now, the truth: how many did you get right out of eight? Leave your number in the comments. See you in the next story."
+ ],
+ "num": 1,
+ "sello": [
+  0,
+  "^false",
+  "mentira"
+ ]
+}

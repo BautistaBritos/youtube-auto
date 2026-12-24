@@ -6,7 +6,7 @@
 <script type="module">
 await Promise.all(['900 40px Anton','900 40px Montserrat','40px Lilita'].map(f=>document.fonts.load(f,'AÑ1')));
 const q=new URLSearchParams(location.search);const m=await import('/yt/tres/escenas/'+q.get('e')+'.mjs');
-window.iniciar=async(voz,W,H)=>{window.E=await m.crear(voz,W,H);if(E.motor){E.motor.limpio=voz.limpio;E.motor.mudo=voz.limpio;if(voz.num)E.motor.num=[voz.num,voz.lineas[0].at(-1)[1]+.1]}return{dur:E.dur,sonidos:E.sonidos||[],musica:E.musica}};
+window.iniciar=async(voz,W,H)=>{window.E=await m.crear(voz,W,H);if(E.motor){E.motor.limpio=voz.limpio;E.motor.mudo=voz.limpio;if(voz.num)E.motor.num=[voz.num,voz.lineas[0].at(-1)[1]+.1];if(voz.sello){const[li,re,tipo]=voz.sello,L=voz.lineas[0],q=L.findIndex((w,i)=>/^¿?(verdad|true)$/i.test(w[2])&&/^(o|or)$/i.test(L[i+1]?.[2]||'')),d=li?0:q+3,w=voz.lineas[li].slice(d).find(w=>new RegExp(re,'i').test(w[2]));if(!w)throw new Error('falta el sello '+re);E.motor.sello={en:voz.lang==='en',a:L[q][0]-.1,b:li?E.motor.num[1]:w[0]-.06,c:w[0]-.06,d:li?w[0]+2.6:E.motor.num[1]+.25,tipo}}}return{dur:E.dur,sonidos:E.sonidos||[],musica:E.musica}};
 window.cuadro=async(t,cal)=>{await E.dibujar(t);return salida(E.motor).toDataURL('image/jpeg',cal||.94)};
 // horizontal: el lienzo virtual (3413x1920) sale siempre en 1920x1080
 let sc=null;const salida=m=>{if(!m.ancho||m.H<1100)return m.c;if(!sc){sc=document.createElement('canvas');sc.width=1920;sc.height=1080;sc.getContext('2d').imageSmoothingQuality='high'}sc.getContext('2d').drawImage(m.c,0,0,1920,1080);return sc};window.listo=1;

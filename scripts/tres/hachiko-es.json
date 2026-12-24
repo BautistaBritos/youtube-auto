@@ -1,0 +1,26 @@
+{
+ "id": "hachiko-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "hachiko",
+ "title": "Hachiko esperó casi 10 años a su dueño en una estación",
+ "lineas": [
+  "Este perro esperó casi diez años a su dueño muerto.",
+  "Se llamaba Hachiko. Todas las tardes iba a la estación de Shibuya, en Tokio, a buscar al profesor Ueno.",
+  "El veintiuno de mayo de mil novecientos veinticinco, el profesor no bajó del tren. Había muerto en el trabajo.",
+  "Hachiko no lo sabía. Volvió al día siguiente. Y al otro. Y al otro.",
+  "Pasaron los meses, y después los años. Suscribite, que lo que sigue es increíble.",
+  "Un diario contó su historia, y Japón entero lo conoció. Le hicieron una estatua, ¡y él estuvo en la inauguración!",
+  "Un año después, lo encontraron muerto en una calle de Shibuya. Tenía once años.",
+  "Hoy, sus restos están junto a los de su dueño. Por fin, juntos.",
+  "¿Vos tenés un perro así de fiel? Contame cómo se llama.",
+  "Porque hace cien años,"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-3-emues-en",
+ "escena": "emues",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number six. Australia sent the army to fight some birds, and lost. True or false? True, as crazy as it sounds.",
+  "Nineteen thirty two. About twenty thousand emus invade the farms and eat the wheat.",
+  "The farmers ask for help, and soldiers arrive with two machine guns and ten thousand bullets.",
+  "First try: the emus split up and run away, at thirty miles an hour!",
+  "Then they set an ambush for more than a thousand. And what happened? Listen: the machine gun jammed!",
+  "So they put it on a truck. But it bounced so much, they could not even aim!",
+  "After a month, the army left. The commander compared the emus to tanks. And the birds were still there, eating.",
+  "So, how would you have stopped them?",
+  "That is the first true one. Now comes the first trap."
+ ],
+ "num": 6,
+ "sello": [
+  0,
+  "^true",
+  "verdad"
+ ]
+}

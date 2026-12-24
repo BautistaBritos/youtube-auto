@@ -1,0 +1,63 @@
+{
+ "id": "largo-stick1-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "¿Cleopatra vivió más cerca del iPhone que de las pirámides?",
+  "¿Napoleón tuvo que escapar de unos conejos?",
+  "¿Un ejército perdió una guerra contra unos pájaros?",
+  "¿Los vikingos usaban cascos con cuernos?",
+  "Ocho historias famosas. Cuatro son mentira, dos son verdad, y dos son una trampa.",
+  "Andá anotando: verdad o mentira. Al final, contame cuántas acertaste."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "cleopatra",
+   "k": 0,
+   "d": 0.1,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "conejos",
+   "k": 4,
+   "d": 0.4,
+   "v": 0.9
+  },
+  {
+   "l": 2,
+   "i": "emues",
+   "k": 3,
+   "d": 0.5,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "vikingos",
+   "k": 2,
+   "d": 0,
+   "v": 0.45
+  },
+  {
+   "l": 4,
+   "i": "pulgar",
+   "k": 1,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "piramides",
+   "k": 4,
+   "d": 0.4,
+   "v": 0.8
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-2-muralla-es",
+ "escena": "muralla",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número siete. La Gran Muralla China se ve a simple vista desde el espacio. ¿Verdad o mentira? Un astronauta chino la buscó, ¡y no la vio!",
+  "Te lo contaron mil veces: es lo único hecho por el hombre que se ve desde el espacio.",
+  "En dos mil tres, Yang Liwei fue el primer astronauta de China. Dio catorce vueltas a la Tierra, miró por la ventana, ¡y nada!",
+  "¿Por qué? Es larguísima: suma miles y miles de kilómetros. Pero muy finita, y tiene el mismo color que la montaña.",
+  "Es como querer ver un pelo desde la otra punta de una cancha.",
+  "¿Y de dónde salió el cuento? Ya lo repetían siglos antes de que alguien viajara al espacio. ¡Nadie había ido a mirar!",
+  "O sea: mentira. ¿A vos también te lo enseñaron en la escuela?",
+  "Van dos mentiras seguidas. Pero ojo con la que viene."
+ ],
+ "num": 7,
+ "sello": [
+  0,
+  "^no$",
+  "mentira"
+ ]
+}

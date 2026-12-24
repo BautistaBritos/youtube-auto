@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime1-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "The real pirate who ended worse than any villain.",
+  "The movie that called the Olympics, thirty years early.",
+  "The Goku attack that is actually a king.",
+  "And the Pokémon episode that sent hundreds of kids to the hospital.",
+  "Eight anime secrets almost nobody told you, and every one of them is real.",
+  "From number eight to number one. And number one never aired again, in any country."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "zoro",
+   "k": 0,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "akira",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "kamehameha",
+   "k": 0,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "pokemon",
+   "k": 4,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "reymono",
+   "k": 3,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "pokemon",
+   "k": 2,
+   "d": 0.2,
+   "v": 0.55
+  }
+ ]
+}

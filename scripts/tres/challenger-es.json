@@ -1,0 +1,26 @@
+{
+ "id": "challenger-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "challenger",
+ "title": "El Challenger: el ingeniero que avisó la noche anterior",
+ "lineas": [
+  "Un ingeniero avisó que el Challenger podía explotar. No lo escucharon.",
+  "Se llamaba Roger Boisjoly, y trabajaba en la empresa que fabricaba los cohetes del transbordador.",
+  "El problema era una goma: un anillo que sellaba las juntas del cohete. Con frío, se ponía duro, y podía fallar.",
+  "La noche del veintisiete de enero de mil novecientos ochenta y seis, él y sus compañeros pidieron no despegar. Iba a helar.",
+  "Discutieron durante horas. Al final, sus jefes dieron el visto bueno. Suscribite, para que esta historia no se olvide.",
+  "A la mañana siguiente, la torre amaneció cubierta de hielo.",
+  "El Challenger despegó igual. A los setenta y tres segundos, se desintegró. Murieron sus siete tripulantes, entre ellos una maestra.",
+  "Después, el físico Richard Feynman lo demostró por televisión, con un pedazo de goma y un vaso de agua helada.",
+  "¿Vos creés que se podía evitar? Comentalo.",
+  "Porque la noche anterior,"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

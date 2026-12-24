@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime1-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "El pirata real que terminó peor que cualquier villano.",
+  "La película que acertó los Juegos Olímpicos, treinta años antes.",
+  "El ataque de Goku que en realidad es un rey.",
+  "Y el capítulo de Pokémon que mandó a cientos de chicos al hospital.",
+  "Ocho secretos del anime que casi nadie te contó, y son todos de verdad.",
+  "De la ocho a la uno. Y la número uno no se volvió a pasar nunca más, en ningún país."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "zoro",
+   "k": 0,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "akira",
+   "k": 0,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "kamehameha",
+   "k": 0,
+   "d": 0.3,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "pokemon",
+   "k": 4,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "reymono",
+   "k": 3,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "pokemon",
+   "k": 2,
+   "d": 0.2,
+   "v": 0.55
+  }
+ ]
+}

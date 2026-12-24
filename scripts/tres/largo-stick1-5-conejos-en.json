@@ -1,0 +1,28 @@
+{
+ "id": "largo-stick1-5-conejos-en",
+ "escena": "conejos",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number four. Napoleon was attacked by an army of rabbits. True or false? First, listen to the story.",
+  "Eighteen oh seven. Napoleon has just signed peace with Russia, and he celebrates with a hunt.",
+  "His right-hand man, Marshal Berthier, gathers hundreds of rabbits. Some say there were three thousand.",
+  "But he makes one mistake: they're not wild, they're farm rabbits. When the cages open, they don't run away.",
+  "They see Napoleon, they think he's bringing food, and they all charge at him!",
+  "Men crack whips to scare them, but they come back. And hold on, because the ending is next.",
+  "Napoleon runs to his carriage, and they follow him there. The problem is who told the story: a general who hated Berthier.",
+  "There is no other proof. So this one is another trap: true story or pure gossip?",
+  "And now, the most famous costume in history."
+ ],
+ "num": 4,
+ "sello": [
+  7,
+  "^trap",
+  "trampa"
+ ]
+}

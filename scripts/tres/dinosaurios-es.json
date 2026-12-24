@@ -1,0 +1,23 @@
+{
+ "id": "dinosaurios-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "dinosaurios",
+ "title": "¿Cuánto durarías en la época de los dinosaurios?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en la época de los dinosaurios?",
+  "Aparecés hace sesenta y seis millones de años. Hace un calor terrible, y no hay nadie más en todo el planeta.",
+  "¡Un tiranosaurio! ¿Te quedás quieto, como en la película? Error: te ve perfecto.",
+  "Entonces corré, porque no es tan rápido: a unos veinte kilómetros por hora. En un pique, capaz que zafás.",
+  "El problema son los otros: cazadores más chicos, con plumas, ¡y mucho más rápidos que vos! Suscribite.",
+  "Te trepás a un árbol. Se hace de noche, sin fuego, sin armas, y con hambre. ¿Y ese ruido?",
+  "Con suerte, un par de días. ¿Vos cuánto aguantarías? Comentalo.",
+  "Y ahora, sé sincero:"
+ ]
+}

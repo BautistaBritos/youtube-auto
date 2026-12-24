@@ -1,0 +1,63 @@
+{
+ "id": "largo-stick1-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Did Cleopatra live closer to the iPhone than to the pyramids?",
+  "Did Napoleon really have to run away from rabbits?",
+  "Did an army lose a war against some birds?",
+  "Did Vikings wear horned helmets?",
+  "Eight famous stories. Four are false, two are true, and two are a trap.",
+  "Keep score: true or false. At the end, tell me how many you got right."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "cleopatra",
+   "k": 0,
+   "d": 0.1,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "conejos",
+   "k": 4,
+   "d": 0.4,
+   "v": 0.9
+  },
+  {
+   "l": 2,
+   "i": "emues",
+   "k": 3,
+   "d": 0.5,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "vikingos",
+   "k": 2,
+   "d": 0,
+   "v": 0.45
+  },
+  {
+   "l": 4,
+   "i": "pulgar",
+   "k": 1,
+   "d": 0.2,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "piramides",
+   "k": 4,
+   "d": 0.4,
+   "v": 0.8
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-4-pulgar-en",
+ "escena": "pulgar",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number five. In the Colosseum, thumbs down meant death. True or false? It's a trap: nobody knows if it was real.",
+  "Picture this: you lost the fight, and thousands of people decide if you live.",
+  "Roman texts say the crowd turned their thumbs. But they never say which way.",
+  "Up? Down? Sideways? Historians still argue about it.",
+  "So where did it come from? In eighteen seventy-two, a French painter drew it pointing down.",
+  "More than a century later, someone showed that painting to Ridley Scott. And he made Gladiator! Since then, we all picture it that way.",
+  "If you are getting them right, subscribe. And vote: does this gladiator live, or not?",
+  "Let's keep going, because the next one has long ears."
+ ],
+ "num": 5,
+ "sello": [
+  0,
+  "^trap",
+  "trampa"
+ ]
+}

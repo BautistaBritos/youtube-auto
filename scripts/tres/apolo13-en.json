@@ -1,0 +1,26 @@
+{
+ "id": "apolo13-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "apolo13",
+ "title": "Apollo 13: How Duct Tape Saved Three Astronauts",
+ "lineas": [
+  "These three men were saved by a roll of duct tape.",
+  "April, nineteen seventy. Apollo thirteen is on its way to the Moon when, suddenly, an oxygen tank explodes.",
+  "They are two hundred thousand miles from home, and the ship is losing its power and its air.",
+  "They move into the lunar module, built for two people for two days. They were three, and they needed four.",
+  "Then an invisible enemy showed up: their own breath was poisoning them. Subscribe, because here comes the best part.",
+  "They had plenty of filters, but they were square. And the hole was round.",
+  "On Earth, they invented an adapter with what was on board: bags, cardboard, a hose and duct tape.",
+  "They read it out over the radio, step by step. And it worked! All three made it back alive.",
+  "Would you have stayed calm up there? Comment below.",
+  "And to think that"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

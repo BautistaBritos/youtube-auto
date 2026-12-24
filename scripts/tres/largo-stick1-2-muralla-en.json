@@ -1,0 +1,27 @@
+{
+ "id": "largo-stick1-2-muralla-en",
+ "escena": "muralla",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number seven. You can see the Great Wall of China from space with your own eyes. True or false? China's first astronaut looked for it, and saw nothing!",
+  "You have heard it a thousand times: it is the only man made thing you can see from space.",
+  "In two thousand three, Yang Liwei became China's first astronaut. He circled the Earth fourteen times, looked out the window, and nothing!",
+  "Why? It is super long: it adds up to thousands and thousands of miles. But very thin, and it has the same color as the mountains.",
+  "It is like trying to see a hair from the other end of a football field.",
+  "So where did the story come from? People repeated it centuries before anyone went to space. Nobody had gone to look!",
+  "In other words: false. Did they teach you this at school too?",
+  "That makes two false ones in a row. But be careful with the next one."
+ ],
+ "num": 7,
+ "sello": [
+  0,
+  "^nothing",
+  "mentira"
+ ]
+}

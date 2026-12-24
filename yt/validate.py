@@ -69,8 +69,11 @@ def _check_tres(sh, where, errors, warnings):
         errors.append(f"{where}: 'lineas' debe ser una lista de frases")
         return
     gancho = re.sub(r"^(y la |and )?(número|number) \S+\. ", "", ls[0], flags=re.I) if where.startswith("partes") else ls[0]  # en un largo, "Número tres." es el puesto
-    if len(gancho.split()) > 12:
-        errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo 12)")
+    tope = 12
+    if where.startswith("partes") and where != "partes[0]":  # capítulo de un largo: cuenta la primera frase, no toda la línea
+        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 14
+    if len(gancho.split()) > tope:
+        errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo {tope})")
     if ls[-1].rstrip().endswith((".", "!", "?")):
         warnings.append(f"{where}: la última línea debería quedar abierta para empalmar con la primera")
 

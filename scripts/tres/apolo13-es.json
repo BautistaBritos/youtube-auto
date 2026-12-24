@@ -1,0 +1,26 @@
+{
+ "id": "apolo13-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "apolo13",
+ "title": "Apolo 13: la cinta adhesiva que salvó a tres astronautas",
+ "lineas": [
+  "A estos tres hombres los salvó una cinta adhesiva.",
+  "Abril de mil novecientos setenta. El Apolo trece viaja a la Luna, y de golpe, explota un tanque de oxígeno.",
+  "Están a más de trescientos mil kilómetros de casa, y la nave se queda sin luz y sin aire.",
+  "Se meten en el módulo lunar, que estaba hecho para dos personas durante dos días. Ellos eran tres, y necesitaban cuatro.",
+  "Entonces apareció un enemigo invisible: su propia respiración los estaba envenenando. Suscribite, que ahora viene lo mejor.",
+  "Tenían filtros de sobra, pero eran cuadrados. Y el agujero era redondo.",
+  "En la Tierra inventaron un adaptador con lo que había a bordo: bolsas, cartón, una manguera y cinta adhesiva.",
+  "Se lo dictaron por radio, paso a paso. ¡Y funcionó! Los tres volvieron vivos.",
+  "¿Vos hubieras mantenido la calma ahí arriba? Comentalo.",
+  "Y pensar que"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}
