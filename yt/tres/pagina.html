@@ -7,5 +7,7 @@
 await Promise.all(['900 40px Anton','900 40px Montserrat','40px Lilita'].map(f=>document.fonts.load(f,'AÑ1')));
 const q=new URLSearchParams(location.search);const m=await import('/yt/tres/escenas/'+q.get('e')+'.mjs');
 window.iniciar=async(voz,W,H)=>{window.E=await m.crear(voz,W,H);if(E.motor){E.motor.limpio=voz.limpio;E.motor.mudo=voz.limpio;if(voz.num)E.motor.num=[voz.num,voz.lineas[0].at(-1)[1]+.1]}return{dur:E.dur,sonidos:E.sonidos||[],musica:E.musica}};
-window.cuadro=async(t,cal)=>{await E.dibujar(t);return E.motor.c.toDataURL('image/jpeg',cal||.94)};window.listo=1;
+window.cuadro=async(t,cal)=>{await E.dibujar(t);return salida(E.motor).toDataURL('image/jpeg',cal||.94)};
+// horizontal: el lienzo virtual (3413x1920) sale siempre en 1920x1080
+let sc=null;const salida=m=>{if(!m.ancho||m.H<1100)return m.c;if(!sc){sc=document.createElement('canvas');sc.width=1920;sc.height=1080;sc.getContext('2d').imageSmoothingQuality='high'}sc.getContext('2d').drawImage(m.c,0,0,1920,1080);return sc};window.listo=1;
 </script>
