@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Guerrero,GP,toon,contorno,LINEAP,LINE
 const PI=Math.PI;
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.07:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«]+/,'')));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_TO=pw(0,EN?/^started/:/^empezó/),T_NO=pw(1,EN?/^name/:/^nombre/),T_MU=pw(1,EN?/^dies/:/^muere/),T_SH=pw(2,EN?/^shenyang/:/^shenyang/),T_CO=pw(2,EN?/^making/:/^armar/),T_PR=pw(3,EN?/^teachers/:/^profesores/),T_PB=pw(4,EN?/^banned/:/^prohibieron/),T_PE=pw(4,EN?/^but/:/^pero/),T_SU=pw(5,EN?/^subscribe/:/^suscribite/),T_15=pw(5,EN?/^twenty/:/^quince/),T_LN=pw(5,EN?/^blacklist/:/^negra/),T_37=pw(5,EN?/^thirty/:/^treinta/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,9/16,.05,300);
  // ---- alumnos y profesora (uniforme deportivo escolar) ----
