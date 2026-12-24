@@ -1,0 +1,24 @@
+{
+ "id": "marte-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "marte",
+ "title": "How Long Would You Last on Mars Without a Spacesuit?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last on Mars without a suit?",
+  "You open the door, and the air rushes out of your lungs. Outside there is almost no pressure.",
+  "It is about minus sixty degrees Celsius. But the cold is not what gets you.",
+  "After fifteen seconds you pass out. And in a couple of minutes... it is over.",
+  "And with a suit? Then Mars gets fun: you jump more than twice as high.",
+  "And in the evening something incredible happens: the sunset is blue.",
+  "The bad news: going back home is a seven month trip.",
+  "Subscribe and vote: would you go to Mars, yes or no?",
+  "Now be honest:"
+ ]
+}

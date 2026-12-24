@@ -1,0 +1,24 @@
+{
+ "id": "marte-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "marte",
+ "title": "¿Cuánto durarías en Marte sin traje espacial?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+18%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en Marte sin traje?",
+  "Abrís la puerta, y el aire se te escapa de los pulmones. Afuera casi no hay presión.",
+  "Hace unos sesenta grados bajo cero. Pero no te gana el frío.",
+  "A los quince segundos te desmayás. Y en un par de minutos... se terminó.",
+  "¿Y con traje? Ahí Marte se pone divertido: saltás más del doble de alto.",
+  "Y a la tarde pasa algo increíble: el atardecer es azul.",
+  "Lo malo: para volver a casa tenés unos siete meses de viaje.",
+  "Suscribite y votá: ¿irías a Marte, sí o no?",
+  "Y ahora, sé sincero:"
+ ]
+}
