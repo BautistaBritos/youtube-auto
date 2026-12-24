@@ -1,0 +1,316 @@
+{
+  "id": "2026-12-30-largo-stick1-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Verdad o mentira? Cleopatra, Napoleón y 8 historias famosas",
+  "description": "¿Los vikingos usaban cascos con cuernos? ¿A Napoleón lo atacaron unos conejos? ¿La Gran Muralla China se ve desde el espacio? Ocho historias famosas: cuatro son mentira, dos son verdad y dos son una trampa. Andá anotando y contanos cuántas acertaste.",
+  "comment_q": "¿Cuántas acertaste de ocho? Poné tu número.",
+  "hashtags": [
+    "#historia",
+    "#verdadomentira",
+    "#cleopatra",
+    "#napoleon",
+    "#vikingos",
+    "#egipto",
+    "#piramides",
+    "#marcopolo",
+    "#murallachina",
+    "#coliseo",
+    "#datoscuriosos",
+    "#curiosidades",
+    "#stickman"
+  ],
+  "tags": [
+    "verdad o mentira",
+    "mentiras de la historia",
+    "datos curiosos de historia",
+    "cleopatra iphone",
+    "napoleon conejos",
+    "cascos vikingos con cuernos",
+    "muralla china desde el espacio",
+    "quien construyo las piramides",
+    "piramides esclavos",
+    "guerra de los emues",
+    "pulgar abajo gladiadores",
+    "marco polo fideos",
+    "mitos de la historia",
+    "historia para todos",
+    "trivia de historia",
+    "stickman vs la historia",
+    "cultura general"
+  ],
+  "thumbnail_text": "8 HISTORIAS FAMOSAS ¿VERDAD O MENTIRA?",
+  "publish_at": "2026-12-30T20:00:00Z",
+  "voz": [
+    "es-MX-JorgeNeural",
+    "+14%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "stick-largo1/cle",
+        0.49,
+        0.55,
+        1.6
+      ],
+      [
+        "stick-largo1/con",
+        0.52,
+        0.42,
+        1.7
+      ],
+      [
+        "stick-largo1/vik",
+        0.52,
+        0.53,
+        1.35
+      ]
+    ],
+    "texto": [
+      "8 HISTORIAS FAMOSAS",
+      "¿VERDAD O MENTIRA?"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "Las reglas del juego",
+      "audio": "previews/tres/voz/largo-stick1-0-intro-es/es-MX-JorgeNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "cleopatra",
+          "k": 0,
+          "d": 0.1,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "conejos",
+          "k": 4,
+          "d": 0.4,
+          "v": 0.9
+        },
+        {
+          "l": 2,
+          "i": "emues",
+          "k": 3,
+          "d": 0.5,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "vikingos",
+          "k": 2,
+          "d": 0,
+          "v": 0.45
+        },
+        {
+          "l": 4,
+          "i": "pulgar",
+          "k": 1,
+          "d": 0.2,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "piramides",
+          "k": 4,
+          "d": 0.4,
+          "v": 0.8
+        }
+      ],
+      "lineas": [
+        "¿Cleopatra vivió más cerca del iPhone que de las pirámides?",
+        "¿Napoleón tuvo que escapar de unos conejos?",
+        "¿Un ejército perdió una guerra contra unos pájaros?",
+        "¿Los vikingos usaban cascos con cuernos?",
+        "Ocho historias famosas. Cuatro son mentira, dos son verdad, y dos son una trampa.",
+        "Andá anotando: verdad o mentira. Al final, contame cuántas acertaste."
+      ]
+    },
+    {
+      "titulo": "8. Marco Polo y los fideos",
+      "audio": "previews/tres/voz/largo-stick1-1-fideos-es/es-MX-JorgeNeural",
+      "escena": "fideos",
+      "num": 8,
+      "sello": [
+        0,
+        "^mentira",
+        "mentira"
+      ],
+      "lineas": [
+        "Número ocho. Marco Polo llevó los fideos de China a Italia. ¿Verdad o mentira? Mentira: no fue él.",
+        "Te lo contaron mil veces: viaja a China, prueba los fideos, le encantan y los trae en el barco.",
+        "¿El problema? Volvió en mil doscientos noventa y cinco, ¡y en Italia ya comían fideos!",
+        "Un siglo antes de que él naciera, un geógrafo escribió que en Sicilia los fabricaban, y que los mandaban en barco a todos lados.",
+        "Y en Génova, años antes de su regreso, anotaron las cosas que dejó un soldado al morir: ¡una canasta de macarrones!",
+        "¿Y de dónde salió el cuento? ¡De una revista de fabricantes de fideos de Estados Unidos! Les venía perfecto para vender más.",
+        "Así que ya sabés. ¿Y vos, fideos con salsa o con manteca?",
+        "La próxima también te la enseñaron en la escuela."
+      ]
+    },
+    {
+      "titulo": "7. La Gran Muralla desde el espacio",
+      "audio": "previews/tres/voz/largo-stick1-2-muralla-es/es-MX-JorgeNeural",
+      "escena": "muralla",
+      "num": 7,
+      "sello": [
+        0,
+        "^no$",
+        "mentira"
+      ],
+      "lineas": [
+        "Número siete. La Gran Muralla China se ve a simple vista desde el espacio. ¿Verdad o mentira? Un astronauta chino la buscó, ¡y no la vio!",
+        "Te lo contaron mil veces: es lo único hecho por el hombre que se ve desde el espacio.",
+        "En dos mil tres, Yang Liwei fue el primer astronauta de China. Dio catorce vueltas a la Tierra, miró por la ventana, ¡y nada!",
+        "¿Por qué? Es larguísima: suma miles y miles de kilómetros. Pero muy finita, y tiene el mismo color que la montaña.",
+        "Es como querer ver un pelo desde la otra punta de una cancha.",
+        "¿Y de dónde salió el cuento? Ya lo repetían siglos antes de que alguien viajara al espacio. ¡Nadie había ido a mirar!",
+        "O sea: mentira. ¿A vos también te lo enseñaron en la escuela?",
+        "Van dos mentiras seguidas. Pero ojo con la que viene."
+      ]
+    },
+    {
+      "titulo": "6. El ejército contra los emúes",
+      "audio": "previews/tres/voz/largo-stick1-3-emues-es/es-MX-JorgeNeural",
+      "escena": "emues",
+      "num": 6,
+      "sello": [
+        0,
+        "^verdad",
+        "verdad"
+      ],
+      "lineas": [
+        "Número seis. Australia mandó al ejército contra unos pájaros, y perdió. ¿Verdad o mentira? Verdad, aunque no lo puedas creer.",
+        "Mil novecientos treinta y dos. Unos veinte mil emúes invaden los campos y se comen el trigo.",
+        "Los granjeros piden ayuda, y llegan soldados con dos ametralladoras y diez mil balas.",
+        "Primer intento: los emúes se separan y salen corriendo, ¡a cincuenta por hora!",
+        "Después les arman una emboscada a más de mil. ¿Y qué pasó? Atento: ¡se trabó la ametralladora!",
+        "Entonces la subieron a un camión. Pero saltaba tanto, ¡que no podían ni apuntar!",
+        "Al mes, el ejército se fue. El comandante comparó a los emúes con tanques. Y ellos siguieron ahí, comiendo.",
+        "Y vos, ¿cómo los hubieras parado?",
+        "Primera verdad. Ahora viene la primera trampa."
+      ]
+    },
+    {
+      "titulo": "5. El pulgar abajo del Coliseo",
+      "audio": "previews/tres/voz/largo-stick1-4-pulgar-es/es-MX-JorgeNeural",
+      "escena": "pulgar",
+      "num": 5,
+      "sello": [
+        0,
+        "^trampa",
+        "trampa"
+      ],
+      "lineas": [
+        "Número cinco. En el Coliseo, el pulgar para abajo era la muerte. ¿Verdad o mentira? Trampa: nadie sabe si existió.",
+        "Imaginate la escena: perdiste la pelea, y miles de personas deciden si vivís.",
+        "Los textos romanos dicen que el público giraba el pulgar. Pero no aclaran hacia dónde.",
+        "¿Arriba? ¿Abajo? ¿De costado? Los historiadores todavía lo discuten.",
+        "Entonces, ¿de dónde salió? En mil ochocientos setenta y dos, un pintor francés lo dibujó para abajo.",
+        "Más de un siglo después, le mostraron ese cuadro a Ridley Scott. ¡Y filmó Gladiador! Desde entonces, todos lo imaginamos así.",
+        "Si venís acertando, suscribite. Y votá: ¿este gladiador se salva, o no?",
+        "Seguimos, que la próxima tiene orejas largas."
+      ]
+    },
+    {
+      "titulo": "4. Napoleón y los conejos",
+      "audio": "previews/tres/voz/largo-stick1-5-conejos-es/es-MX-JorgeNeural",
+      "escena": "conejos",
+      "num": 4,
+      "sello": [
+        7,
+        "^trampa",
+        "trampa"
+      ],
+      "lineas": [
+        "Número cuatro. A Napoleón lo atacó un ejército de conejos. ¿Verdad o mentira? Primero escuchá la historia.",
+        "Mil ochocientos siete. Napoleón acaba de firmar la paz con Rusia, y lo festeja con una cacería.",
+        "Su mano derecha, el mariscal Berthier, junta cientos de conejos. Algunos dicen que fueron tres mil.",
+        "Pero comete un error: no son salvajes, son de granja. Cuando los sueltan, no escapan.",
+        "Ven a Napoleón, creen que les trae la comida, ¡y se le van todos encima!",
+        "Los espantan a latigazos, pero vuelven. Y atento, que falta el final.",
+        "Napoleón corre hasta su carruaje, y lo siguen hasta ahí. El problema es quién lo contó: un general que odiaba a Berthier.",
+        "No hay ninguna otra prueba. Así que es otra trampa: ¿historia real o puro chisme?",
+        "Y ahora, el disfraz más famoso de la historia."
+      ]
+    },
+    {
+      "titulo": "3. Los cascos con cuernos",
+      "audio": "previews/tres/voz/largo-stick1-6-vikingos-es/es-MX-JorgeNeural",
+      "escena": "vikingos",
+      "num": 3,
+      "sello": [
+        0,
+        "mentira",
+        "mentira"
+      ],
+      "lineas": [
+        "Número tres. Los vikingos usaban cascos con cuernos. ¿Verdad o mentira? ¡Mentira! No los usaron nunca.",
+        "Los arqueólogos revisaron tumbas, barcos y armas, y no encontraron ni un solo casco vikingo con cuernos.",
+        "Y tiene sentido: en una pelea, un cuerno es una manija. Te lo agarran, y chau casco.",
+        "Los de verdad eran de hierro, lisos y redondos. Y muchos peleaban sin casco.",
+        "¿Entonces quién inventó los cuernos? Atento, que el culpable te va a sorprender.",
+        "Fue una ópera. En mil ochocientos setenta y seis, Carl Doepler diseñó el vestuario para una obra de Wagner, y les puso cuernos.",
+        "La idea pegó tanto, que pasó a los cuadros, a los dibujitos y al cine.",
+        "¿Esta la sabías, sí o no?",
+        "Quedan dos. Y la que viene te rompe la cabeza."
+      ]
+    },
+    {
+      "titulo": "2. Cleopatra y el iPhone",
+      "audio": "previews/tres/voz/largo-stick1-7-cleopatra-es/es-MX-JorgeNeural",
+      "escena": "cleopatra",
+      "num": 2,
+      "sello": [
+        0,
+        "verdad",
+        "verdad"
+      ],
+      "lineas": [
+        "Número dos. Cleopatra vivió más cerca del iPhone que de las pirámides. ¿Verdad o mentira? ¡Verdad!",
+        "Hacé la cuenta: la Gran Pirámide se terminó unos dos mil quinientos años antes de que ella naciera.",
+        "¿Y de Cleopatra al primer iPhone? Unos dos mil setenta. ¡Gana el teléfono!",
+        "Para ella, las pirámides ya eran viejísimas: había turistas que viajaban solo para verlas.",
+        "¿Otra sorpresa? Atento: Cleopatra venía de una familia griega, y fue la primera de todos ellos en aprender a hablar egipcio.",
+        "Y mirá esto: cuando construyeron la Gran Pirámide, ¡en una isla del Ártico todavía vivían mamuts!",
+        "¿Qué te sorprendió más, el teléfono o los mamuts?",
+        "Y ya que estamos en Egipto, vamos con la última."
+      ]
+    },
+    {
+      "titulo": "1. Los esclavos de las pirámides",
+      "audio": "previews/tres/voz/largo-stick1-8-piramides-es/es-MX-JorgeNeural",
+      "escena": "piramides",
+      "num": 1,
+      "sello": [
+        0,
+        "mentira",
+        "mentira"
+      ],
+      "lineas": [
+        "Número uno. Las pirámides de Egipto las construyeron esclavos. ¿Verdad o mentira? ¡Mentira!",
+        "Y lo descubrió un caballo. En mil novecientos noventa, tropezó en la arena con una pared enterrada.",
+        "Debajo había tumbas. Pero no de faraones: ¡de los obreros de las pirámides!",
+        "Y a un esclavo nadie lo enterraba al lado de su rey.",
+        "También encontraron su pueblo. Comían carne, pan y cerveza, y tenían médicos que les curaban los huesos rotos. Y ojo, que falta lo más gracioso.",
+        "Los equipos dejaron sus nombres pintados en la piedra. Uno era: los amigos de Keops. Y otro: los borrachos de Micerino.",
+        "¿Y de dónde salió lo de los esclavos? De un historiador griego, y de las películas.",
+        "¿Vos trabajarías ahí por pan y cerveza, sí o no?",
+        "Y ahora, la verdad: ¿cuántas acertaste de ocho? Dejá tu número en los comentarios. Nos vemos en la próxima historia."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T19:18:57Z",
+    "duration": 387.587,
+    "video_id": "3jfMQAHKrBQ",
+    "publish_at": {
+      "3jfMQAHKrBQ": "2026-12-30T20:00:00Z"
+    }
+  }
+}
