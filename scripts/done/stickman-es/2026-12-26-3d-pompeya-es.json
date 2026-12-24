@@ -72,5 +72,14 @@
     "name": "¿Cuánto durarías?",
     "n": 3
   },
-  "publish_at": "2026-12-26T21:00:00Z"
+  "publish_at": "2026-12-26T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "akDGPWf2RH4"
+    ],
+    "rendered_at": "2026-12-24T03:34:35Z",
+    "publish_at": {
+      "akDGPWf2RH4": "2026-12-26T21:00:00Z"
+    }
+  }
 }
