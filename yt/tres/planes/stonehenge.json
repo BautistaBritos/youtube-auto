@@ -33,10 +33,18 @@
   },
   {
    "l": 1,
-   "f": "r-arrastre",
-   "mov": "der",
-   "ancho": 0.5,
-   "niebla": 0.5,
+   "f": "stonehenge-trilithon-4",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
+   "bn": 1,
+   "mov": "sube",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.12,
+   "k": 0.025,
+   "niebla": 0.35,
    "nc": [
     0.75,
     0.76,
@@ -149,15 +157,20 @@
     "norte",
     "northern"
    ],
-   "f": "r-balsa",
+   "f": "orkney-cliffs-sandstone-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
    "mov": "entra",
    "golpe": true,
-   "niebla": 0.4,
-   "agua": [
-    0.3,
-    0.05
+   "x": 0.4,
+   "y": 0.5,
+   "k": 0.025,
+   "cartel": [
+    "NORTE DE ESCOCIA",
+    "NORTHERN SCOTLAND"
    ],
-   "fun": 0.1,
    "amb": [
     [
      "mar",
@@ -184,10 +197,16 @@
   },
   {
    "l": 5,
-   "f": "r-arrastre",
+   "f": "preseli-hills-carn-goedog-4",
+   "credito": [
+    "Foto real",
+    "Real photo"
+   ],
    "mov": "entra",
-   "z": 1.35,
-   "niebla": 0.5,
+   "x": 0.4,
+   "y": 0.55,
+   "k": 0.02,
+   "niebla": 0.6,
    "nc": [
     0.7,
     0.72,
@@ -199,6 +218,10 @@
      0.5,
      0.2
     ]
+   ],
+   "cartel": [
+    "¿CÓMO?",
+    "HOW?"
    ]
   },
   {
@@ -207,14 +230,15 @@
     "mar$",
     "open"
    ],
-   "f": "r-balsa",
-   "mov": "der",
-   "ancho": 0.5,
-   "niebla": 0.4,
-   "agua": [
-    0.3,
-    0.05
+   "f": "orkney-cliffs-sandstone-3",
+   "credito": [
+    "Foto real",
+    "Real photo"
    ],
+   "mov": "izq",
+   "ancho": 1.0,
+   "x": 0.6,
+   "k": 0.025,
    "amb": [
     [
      "mar",
