@@ -176,11 +176,33 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def _repetidos(path, umbral=.36):
+    """Shorts 3D del mismo canal (hechos o en cola) que cuentan casi lo mismo que este."""
+    def pal(d):
+        return {w for w in re.findall(r"\w+", " ".join(d["shorts"][0]["lineas"][:-1] + [d["title"]]).lower()) if len(w) > 4}
+
+    def leer(f):
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        return d if d.get("engine") == "tres" and d.get("shorts") and d["shorts"][0].get("lineas") else None
+    d = leer(path)
+    if not d:
+        return []
+    a, out = pal(d), []
+    for f in sorted((QUEUE_DIR / d["channel"]).glob("*.json")) + sorted((QUEUE_DIR.parent / "done" / d["channel"]).glob("*.json")):
+        o = leer(f) if f.stem != Path(path).stem else None
+        b = pal(o) if o else set()
+        if b and len(a & b) / min(len(a), len(b)) >= umbral:
+            out.append(f"¿tema repetido? se parece a {f.name}: «{o['title']}»")
+    return out
+
+
 def main(argv):
     files = [Path(a) for a in argv] or sorted(QUEUE_DIR.rglob("*.json"))
     bad = 0
     for f in files:
         errs, warns = validate_script(f)
+        if not errs:
+            warns += _repetidos(f)
         status = "OK " if not errs else "ERR"
         print(f"[{status}] {f}")
         for e in errs:
