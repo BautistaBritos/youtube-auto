@@ -1,0 +1,900 @@
+{
+ "dir": "/previews/material/anastasia/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "franziska-schanzkowska-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.588,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Franziska Schanzkowska, 1913",
+    "Real photo · Franziska Schanzkowska, 1913"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 0,
+   "f": "grand-duchess-anastasia-nikolaevna-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.52,
+     0.655,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "w": [
+    "anastasia",
+    "anastasia"
+   ],
+   "cartel": [
+    "¿ANASTASIA?",
+    "ANASTASIA?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.22,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tsarevich-alexei-nikolaevich-1",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     0.56,
+     0.542,
+     1.12
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la familia Románov, 1913",
+    "Real photo · the Romanov family, 1913"
+   ],
+   "cartel": [
+    "JULIO DE 1918",
+    "JULY 1918"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.16
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "nicholas-ii-family-1914-1",
+   "c": [
+    [
+     0.66,
+     0.512,
+     1.05
+    ],
+    [
+     0.4,
+     0.55,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la familia Románov",
+    "Real photo · the Romanov family"
+   ],
+   "w": [
+    "esposa",
+    "wife"
+   ],
+   "cartel": [
+    "EL ÚLTIMO ZAR",
+    "THE LAST TSAR"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "ipatiev-house-2",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la casa Ipátiev, 1918",
+    "Real photo · Ipatiev House, 1918"
+   ],
+   "w": [
+    "fusilados",
+    "shot"
+   ],
+   "cartel": [
+    "FUSILADOS",
+    "EXECUTED"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "ipatiev-house-1",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.5,
+     1.12
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la casa Ipátiev, 1918",
+    "Real photo · Ipatiev House, 1918"
+   ],
+   "cartel": [
+    "CORRE UN RUMOR",
+    "A RUMOR SPREADS"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.18
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "grand-duchess-anastasia-nikolaevna-1",
+   "c": [
+    [
+     0.52,
+     0.618,
+     1.35
+    ],
+    [
+     0.52,
+     0.702,
+     1.75
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "w": [
+    "anastasia",
+    "anastasia"
+   ],
+   "cartel": [
+    "¿SE SALVÓ?",
+    "DID SHE SURVIVE?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "landwehrkanal-berlin-2",
+   "c": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.412,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "cartel": [
+    "BERLÍN, 1920",
+    "BERLIN, 1920"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.16
+    ]
+   ],
+   "bn": 1,
+   "niebla": 0.2
+  },
+  {
+   "l": 3,
+   "f": "franziska-schanzkowska-1",
+   "c": [
+    [
+     0.5,
+     0.58,
+     1.5
+    ],
+    [
+     0.5,
+     0.64,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Franziska Schanzkowska, 1913",
+    "Real photo · Franziska Schanzkowska, 1913"
+   ],
+   "w": [
+    "no",
+    "say"
+   ],
+   "cartel": [
+    "NO DICE QUIÉN ES",
+    "SHE WON'T SAY"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.18,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "anna-anderson-anastasia-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "w": [
+    "asegura",
+    "claims"
+   ],
+   "cartel": [
+    "«SOY ANASTASIA»",
+    "'I AM ANASTASIA'"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "franziska-schanzkowska-3",
+   "c": [
+    [
+     0.62,
+     0.5,
+     1.0
+    ],
+    [
+     0.7,
+     0.631,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "cartel": [
+    "ALGUNOS LE CREEN",
+    "SOME BELIEVE HER"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "franziska-schanzkowska-1",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.7
+    ],
+    [
+     0.5,
+     0.571,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Franziska Schanzkowska, 1913",
+    "Real photo · Franziska Schanzkowska, 1913"
+   ],
+   "w": [
+    "impostora",
+    "impostor"
+   ],
+   "cartel": [
+    "¿IMPOSTORA?",
+    "IMPOSTOR?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "nicholas-ii-family-1914-1",
+   "c": [
+    [
+     0.72,
+     0.52,
+     1.7
+    ],
+    [
+     0.7,
+     0.52,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la familia Románov",
+    "Real photo · the Romanov family"
+   ],
+   "w": [
+    "porque",
+    "because"
+   ],
+   "cartel": [
+    "+60 AÑOS",
+    "60+ YEARS"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "anna-anderson-anastasia-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.48,
+     0.6,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su tumba en Seeon, Alemania",
+    "Real photo · her grave in Seeon, Germany"
+   ],
+   "cartel": [
+    "1984",
+    "1984"
+   ],
+   "fx": [
+    [
+     "campana",
+     0.14,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "franziska-schanzkowska-3",
+   "c": [
+    [
+     0.68,
+     0.655,
+     1.5
+    ],
+    [
+     0.6,
+     0.533,
+     1.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "w": [
+    "hospital",
+    "hospital"
+   ],
+   "cartel": [
+    "UNA MUESTRA GUARDADA",
+    "A SAMPLE WAS KEPT"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "grand-duchess-anastasia-nikolaevna-1",
+   "c": [
+    [
+     0.52,
+     0.675,
+     1.6
+    ],
+    [
+     0.52,
+     0.533,
+     1.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anastasia Románova",
+    "Real photo · Anastasia Romanova"
+   ],
+   "cartel": [
+    "ADN: NO ERA ELLA",
+    "DNA: NOT HER"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "franziska-schanzkowska-1",
+   "c": [
+    [
+     0.5,
+     0.512,
+     1.05
+    ],
+    [
+     0.5,
+     0.62,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Franziska Schanzkowska, 1913",
+    "Real photo · Franziska Schanzkowska, 1913"
+   ],
+   "w": [
+    "obrera",
+    "polish"
+   ],
+   "cartel": [
+    "UNA OBRERA POLACA",
+    "A FACTORY WORKER"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "ganina-yama-3",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.6,
+     0.55,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa · bosque de Ganina Yama",
+    "Illustrative photo · Ganina Yama forest"
+   ],
+   "w": [
+    "dos",
+    "two"
+   ],
+   "cartel": [
+    "2007",
+    "2007"
+   ],
+   "bn": 1,
+   "niebla": 0.15
+  },
+  {
+   "l": 6,
+   "f": "tsarevich-alexei-nikolaevich-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.52,
+     0.618,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alexéi Románov, 1913",
+    "Real photo · Alexei Romanov, 1913"
+   ],
+   "w": [
+    "hijos",
+    "children"
+   ],
+   "cartel": [
+    "LOS DOS QUE FALTABAN",
+    "THE MISSING TWO"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "tsarevich-alexei-nikolaevich-1",
+   "c": [
+    [
+     0.55,
+     0.58,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la familia Románov, 1913",
+    "Real photo · the Romanov family, 1913"
+   ],
+   "w": [
+    "nadie",
+    "nobody"
+   ],
+   "cartel": [
+    "NADIE SE SALVÓ",
+    "NOBODY SURVIVED"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "anna-anderson-anastasia-1",
+   "c": [
+    [
+     0.6,
+     0.4,
+     1.3
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Anna Anderson, 1968",
+    "Real photo · Anna Anderson, 1968"
+   ],
+   "cartel": [
+    "¿VOS LE CREÍAS?",
+    "WOULD YOU BELIEVE HER?"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "franziska-schanzkowska-1",
+   "c": [
+    [
+     0.5,
+     0.618,
+     1.35
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Franziska Schanzkowska, 1913",
+    "Real photo · Franziska Schanzkowska, 1913"
+   ]
+  }
+ ],
+ "y_ok": 1
+}
