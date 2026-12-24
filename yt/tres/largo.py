@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 from ..tts import synthesize
 from .audio import ajustar_voz, mezclar
-from .corto import material
+from .corto import creditos_cortos, material
 from .voz import por_linea
 
 ANTON = "assets/fonts/Anton-Regular.ttf"
@@ -65,9 +65,13 @@ def render_largo(data, ch, work, salida, log, fps=24, w=1920):
     lista = work / "lista.txt"
     lista.write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", "-movflags", "+faststart", str(salida)], check=True)
+    planes = [p["plan"] for p in data["partes"] if p.get("plan")]
+    texto = creditos_cortos(planes, lang) if planes else ""
     ult = {"es": "Recreaciones hechas con IA", "en": "Recreations made with AI"}.get(lang)
     cr = [c for c in dict.fromkeys(cr) if c != ult] + ([ult] if ia else [])
-    return {"duration": t, "credits": cr, "ia": ia, "capitulos": "\n".join(f"{reloj(a)} {n}" for a, n in caps)}
+    if texto:
+        cr, texto = [], texto + (f"\n{ult}." if ia else "")
+    return {"duration": t, "credits": cr, "ia": ia, "creditos_texto": texto, "capitulos": "\n".join(f"{reloj(a)} {n}" for a, n in caps)}
 
 
 def miniatura(m, salida, lang="es"):
