@@ -1191,3 +1191,4 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Misterios: M24 Titanic misión secreta · M31 pata de elefante de Chernóbil · M26 cerebro de Einstein.
 - Stickman: S22 Thor/Loki (Doomsday en cines) · S23 Gran Muralla · S24 Julio César.
 - Anime: A1 Naruto vs Sasuke (Shadow Rising) · A2 Roger vs Barbablanca · A3 Goku vs Vegeta.
+- Misterios: el Sargento Stubby, el perro más condecorado de la Primera Guerra (lo pidieron en los comentarios de misterios-es, 24/12).
