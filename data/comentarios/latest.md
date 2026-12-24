@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-24 · 👍0 · «Rigoberto Rivas!» — en [Ronaldo Sold His Ballon d'Or and Gave the Money Away #shorts](https://youtu.be/QcdUZvBa-e8)
 - **misterios-en** 2026-12-23 · 👍0 · «What other secret do you think the Titanic hides?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The Titanic Was Found During a Secret Navy Mission #shorts](https://youtu.be/uTITN8rehxo)
 - **misterios-es** 2026-12-23 · 👍0 · «¿Qué otro secreto creés que esconde el Titanic?
