@@ -1,0 +1,171 @@
+[
+ {
+  "name": "@cf/black-forest-labs/flux-2-klein-9b",
+  "properties": [
+   {
+    "property_id": "partner",
+    "value": "true"
+   },
+   {
+    "property_id": "terms",
+    "value": "https://bfl.ai/legal/terms-of-service"
+   },
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per image",
+      "price": 0.015,
+      "currency": "USD"
+     },
+     {
+      "unit": "per output 512x512 tile",
+      "price": 0.002,
+      "currency": "USD"
+     },
+     {
+      "unit": "per input 512x512 tile",
+      "price": 0.002,
+      "currency": "USD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "@cf/black-forest-labs/flux-1-schnell",
+  "properties": [
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per 512 by 512 tile",
+      "price": 5.28e-05,
+      "currency": "USD"
+     }
+    ]
+   },
+   {
+    "property_id": "terms",
+    "value": "https://bfl.ai/legal/terms-of-service"
+   }
+  ]
+ },
+ {
+  "name": "@cf/leonardo/phoenix-1.0",
+  "properties": [
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per 512 by 512 tile",
+      "price": 0.00583,
+      "currency": "USD"
+     },
+     {
+      "unit": "per step",
+      "price": 0.00011,
+      "currency": "USD"
+     }
+    ]
+   },
+   {
+    "property_id": "partner",
+    "value": "true"
+   },
+   {
+    "property_id": "terms",
+    "value": "https://leonardo.ai/terms-of-service/"
+   }
+  ]
+ },
+ {
+  "name": "@cf/black-forest-labs/flux-2-klein-4b",
+  "properties": [
+   {
+    "property_id": "partner",
+    "value": "true"
+   },
+   {
+    "property_id": "terms",
+    "value": "https://bfl.ai/legal/terms-of-service"
+   },
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per image",
+      "price": 0.00115,
+      "currency": "USD"
+     },
+     {
+      "unit": "per output 512x512 tile",
+      "price": 0.00115,
+      "currency": "USD"
+     },
+     {
+      "unit": "per input 512x512 tile",
+      "price": 0.000236,
+      "currency": "USD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "@cf/black-forest-labs/flux-2-dev",
+  "properties": [
+   {
+    "property_id": "partner",
+    "value": "true"
+   },
+   {
+    "property_id": "terms",
+    "value": "https://bfl.ai/legal/terms-of-service"
+   },
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per output 512x512 tile",
+      "price": 0.000412,
+      "currency": "USD"
+     },
+     {
+      "unit": "per input 512x512 tile",
+      "price": 0.000206,
+      "currency": "USD"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "@cf/leonardo/lucid-origin",
+  "properties": [
+   {
+    "property_id": "price",
+    "value": [
+     {
+      "unit": "per 512 by 512 tile",
+      "price": 0.007,
+      "currency": "USD"
+     },
+     {
+      "unit": "per step",
+      "price": 0.000132,
+      "currency": "USD"
+     }
+    ]
+   },
+   {
+    "property_id": "partner",
+    "value": "true"
+   },
+   {
+    "property_id": "terms",
+    "value": "https://leonardo.ai/terms-of-service/"
+   }
+  ]
+ }
+]
