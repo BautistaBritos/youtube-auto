@@ -1,0 +1,23 @@
+{
+ "id": "torre-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "torre",
+ "title": "This Con Man Sold the Eiffel Tower, Then Tried It Again",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "This con man sold the Eiffel Tower.",
+  "Paris, nineteen twenty five. Victor Lustig reads in the paper that keeping the tower costs a fortune. And he gets an idea!",
+  "He pretends to be a government official, and gathers the top scrap dealers at a luxury hotel.",
+  "He tells them in secret that the tower is coming down: seven thousand tons of iron, to the highest bidder.",
+  "One of them falls for it. He pays, and even adds a bribe! Subscribe. Lustig runs away with a suitcase full of cash.",
+  "And the police? Nothing. The man was so embarrassed that he never reported it!",
+  "So Lustig went back to Paris, and tried to sell it again! Would you have fallen for it? Comment below.",
+  "Because it is true:"
+ ]
+}

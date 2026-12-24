@@ -1,0 +1,23 @@
+{
+ "id": "torre-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "torre",
+ "title": "Este estafador vendió la Torre Eiffel, y volvió a intentarlo",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este estafador vendió la Torre Eiffel.",
+  "París, mil novecientos veinticinco. Victor Lustig lee en el diario que mantener la torre sale carísimo. ¡Y se le ocurre una idea!",
+  "Se hace pasar por funcionario, y junta a los mayores chatarreros en un hotel de lujo.",
+  "Les dice en secreto que el gobierno la va a desarmar: siete mil toneladas de hierro, al mejor postor.",
+  "Uno cae. Paga, ¡y encima le da una coima! Suscribite. Lustig se escapa con la valija llena.",
+  "¿Y la policía? Nada. Al hombre le dio tanta vergüenza, ¡que nunca lo denunció!",
+  "Entonces Lustig volvió a París, ¡y trató de venderla otra vez! ¿Vos hubieras caído? Comentalo.",
+  "Porque es verdad:"
+ ]
+}

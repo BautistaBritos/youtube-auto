@@ -1,0 +1,23 @@
+{
+ "id": "cordones-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "cordones",
+ "title": "Pelé se ató los cordones en el Mundial 70 y cobró una fortuna",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Pelé cobró una fortuna por atarse los cordones.",
+  "Adidas y Puma las fundaron dos hermanos que se odiaban. Pero en el Mundial de mil novecientos setenta había un pacto.",
+  "Ninguna de las dos podía contratar a Pelé. ¡Era tan caro, que se iban a fundir!",
+  "¿Y qué hizo Puma? ¡Rompió el pacto! Le ofreció ciento veinte mil dólares, con un truco.",
+  "Está por arrancar el partido, y Pelé le pide un segundito al árbitro. Se agacha, y se ata los botines.",
+  "Suscribite, y mirá qué genialidad: las cámaras lo enfocan, ¡y todo el mundo ve que son Puma!",
+  "¿Vos de quién sos: Adidas o Puma? Comentalo.",
+  "Y así fue como"
+ ]
+}
