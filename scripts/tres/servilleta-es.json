@@ -1,0 +1,24 @@
+{
+ "id": "servilleta-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "servilleta",
+ "title": "El Barcelona fichó a Messi en una servilleta de papel",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+16%"
+  ]
+ ],
+ "lineas": [
+  "El Barcelona fichó a Messi en una servilleta.",
+  "Año dos mil. Messi tiene trece años y es el más chiquito de la cancha. Pero nadie lo puede parar.",
+  "El club duda. Pasan los meses, y no le firman nada. Su familia se cansa de esperar.",
+  "Entonces Carles Rexach, en un club de tenis, busca un papel. No hay. ¡Y agarra una servilleta!",
+  "Ahí promete fichar a Messi, aunque haya gente en contra.",
+  "¿Valió la pena? Seiscientos setenta y dos goles. Suscribite, que falta lo mejor.",
+  "En dos mil veinticuatro, esa servilleta se vendió por casi un millón de dólares.",
+  "¿Vos la habrías guardado? Comentalo.",
+  "Y pensar que"
+ ]
+}
