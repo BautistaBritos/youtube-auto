@@ -1,0 +1,23 @@
+{
+ "id": "aguero-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "aguero",
+ "title": "El gol de Agüero que le robó el título al United en el 93:20",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "El United ya era campeón, hasta que apareció el Kun Agüero.",
+  "Última fecha, año dos mil doce. El City necesita ganar, ¡y pierde dos a uno en el minuto noventa!",
+  "En otra cancha, el United ya ganó. Sus jugadores esperan en el pasto para festejar.",
+  "Hay hinchas del City que se van llorando. Y de golpe, córner, ¡cabezazo de Džeko, dos a dos!",
+  "Falta uno. Balotelli la toca desde el piso. Suscribite, y mirá el reloj.",
+  "Agüero engancha, saca el derechazo, ¡gol! Minuto noventa y tres, segundo veinte.",
+  "El City era campeón después de cuarenta y cuatro años. ¿Es el mejor final de la historia? Comentalo.",
+  "Y todo cambió en un segundo:"
+ ]
+}

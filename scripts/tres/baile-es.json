@@ -1,0 +1,23 @@
+{
+ "id": "baile-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "baile",
+ "title": "La epidemia de baile de 1518: cientos no podían parar",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "En mil quinientos dieciocho, una ciudad entera no podía parar de bailar.",
+  "Estrasburgo, en pleno verano. Una mujer sale a la calle y se pone a bailar, sin música.",
+  "Baila todo el día. Se cae, se levanta, ¡y sigue! En una semana ya son más de treinta.",
+  "¿Y qué recetaron los médicos? ¡Más baile! Decían que así se les iba a pasar.",
+  "La ciudad les armó un escenario y les pagó músicos. Suscribite, porque salió pésimo.",
+  "Al mes eran hasta cuatrocientos, con los pies destrozados. Algunos cuentan que hubo muertos.",
+  "¿Qué fue? Muchos creen que un ataque de pánico colectivo, después de años de hambre. ¿Vos qué creés? Comentalo.",
+  "Lo único seguro es que,"
+ ]
+}
