@@ -6,6 +6,9 @@ on:
     paths: ["scripts/material/**"]
   workflow_dispatch:
 
+concurrency:
+  group: material
+
 permissions:
   contents: write
 
@@ -24,7 +27,9 @@ jobs:
       - env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-        run: python -m yt.foto.material scripts/material/*.json
+        timeout-minutes: 24
+        continue-on-error: true
+        run: python -u -m yt.foto.material scripts/material/*.json
       - run: |
           git config user.name "render-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

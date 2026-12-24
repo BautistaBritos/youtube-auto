@@ -17,6 +17,8 @@ from ..media import COMMONS, UA
 ACC, TOK = os.environ.get("CF_ACCOUNT_ID", ""), os.environ.get("CF_API_TOKEN", "")
 API = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai"
 H = {"Authorization": f"Bearer {TOK}"}
+INICIO, LIMITE = time.time(), 60 * float(os.environ.get("BUSCAR_MIN", "14"))  # pasado el límite no busca más y guarda lo que hay
+SIN_CUPO = []
 
 
 def modelos(out):
@@ -29,6 +31,8 @@ def imagen(modelo, prompt, p, w=768, h=1344, seed=7, pasos=None):
     """Prueba JSON y, si el modelo lo pide, multipart. Devuelve texto de estado."""
     if p.exists():
         return "ya estaba"
+    if SIN_CUPO:
+        return "sin cupo (no se intentó)"
     cuerpo = {"prompt": prompt, "width": w, "height": h, "seed": seed}
     if "schnell" in modelo:
         cuerpo = {"prompt": prompt, "steps": 8, "seed": seed}
@@ -50,6 +54,8 @@ def imagen(modelo, prompt, p, w=768, h=1344, seed=7, pasos=None):
                     p.write_bytes(dato)
                     return f"ok {modo} {time.time() - t:.1f}s {len(dato) // 1024} KB"
             res = f"HTTP {r.status_code} {modo} {r.text[:260]}"
+            if r.status_code == 429 and "daily free allocation" in r.text:
+                SIN_CUPO.append(1)
             if r.status_code in (400, 401, 403, 404, 413, 422, 429):
                 break
             time.sleep(4)
@@ -62,8 +68,11 @@ def commons(q, dest, n=4):
     titulo = q[5:] if q.startswith("File:") else None
     pr = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920}
     pr |= {"titles": q} if titulo else {"generator": "search", "gsrnamespace": 6, "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": n * 3}
-    for i in range(5):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
-        time.sleep(2 + 12 * i)
+    if time.time() - INICIO > LIMITE:
+        print("sin tiempo", q)
+        return out
+    for i in range(3):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
+        time.sleep(2 + 20 * i)
         r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
         j = r.json() if r.ok and "json" in r.headers.get("content-type", "") else {}
         if r.ok and "error" not in j:
@@ -81,8 +90,8 @@ def commons(q, dest, n=4):
             continue
         f = dest / f"{re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')}-{len(out) + 1}.jpg"
         if not f.exists():
-            for i in range(4):
-                time.sleep(1.5 + 5 * i)
+            for i in range(3):
+                time.sleep(1.5 + 8 * i)
                 g = requests.get(ii.get("thumburl") or ii["url"], headers=UA, timeout=90)
                 if g.ok:
                     f.write_bytes(g.content)
