@@ -71,5 +71,14 @@
   "serie": {
     "name": "How Long Would You Last?",
     "n": 1
+  },
+  "result": {
+    "short_ids": [
+      "qrSjYQ2lWAE"
+    ],
+    "rendered_at": "2026-12-24T02:28:53Z",
+    "publish_at": {
+      "qrSjYQ2lWAE": "2026-12-24T21:10:00Z"
+    }
   }
 }
