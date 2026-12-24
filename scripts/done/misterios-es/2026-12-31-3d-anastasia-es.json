@@ -76,5 +76,14 @@
       "plan": "anastasia"
     }
   ],
-  "publish_at": "2026-12-31T21:00:00Z"
+  "publish_at": "2026-12-31T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "vluGd_9Te5M"
+    ],
+    "rendered_at": "2026-12-24T12:18:56Z",
+    "publish_at": {
+      "vluGd_9Te5M": "2026-12-31T21:00:00Z"
+    }
+  }
 }
