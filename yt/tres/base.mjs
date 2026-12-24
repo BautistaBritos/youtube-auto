@@ -2,7 +2,7 @@
 import {T,V,clamp,lerp,inv,smooth,easeIn,back,noise,mat,mesh,glowTex} from './lib.mjs';
 import {Motor} from './motor.mjs';
 export function base(voz,w0,h0,o={}){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a,L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,es,en)=>{const re=EN?en||es:es,w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«“]+/,'')));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,es,en)=>{const re=EN?en||es:es,w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«“]+/,'')));if(!w&&/^\^su\[?[bs]/.test(re.source)){const e=voz.lineas[li].find(w=>/^[¡¿]?(atento|atención|ojo|listen|hold)\b/i.test(w[2]));return(e||voz.lineas[li].at(-1))[0]}if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const m=new Motor(w0,h0),{W,H,x}=m,cam=new T.PerspectiveCamera(42,W/H,.05,1200);
  const C=(p,q,fov,t,o={})=>{const k=o.s||0,B=.012;cam.fov=fov;cam.position.set(p[0]+noise(t*.8,1)*B+noise(t*23,4)*k,p[1]+noise(t*.9,2)*B+noise(t*24,5)*k,p[2]+noise(t*.7,3)*B);cam.up.set(...(o.up||[0,1,0]));cam.lookAt(...q);cam.rotateZ((o.r||0)+Math.sin(t*.8)*.008);cam.updateProjectionMatrix();cam.updateMatrixWorld()};
  const L3=(p,q,u)=>p.map((v,i)=>lerp(v,q[i],u)),ap=(t,a,b)=>t<a||t>b?0:Math.max(.01,back((t-a)/.22)*(1-easeIn(inv(b-.15,b,t))));

@@ -1,0 +1,22 @@
+{
+ "id": "largo-anime1-5-ramen-es",
+ "escena": "ramen",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número cuatro. Naruto se llama igual que un pedazo de pescado.",
+  "Mirá bien el ramen que come siempre. ¿Ves la rodaja blanca con un espiral rosa? ¡En Japón le dicen naruto!",
+  "Es pasta de pescado, cocida al vapor y cortada en rodajas. ¿Y por qué lleva un espiral?",
+  "Porque en Japón hay un lugar que se llama Naruto, donde el mar forma remolinos gigantes, ¡de hasta veinte metros! Los barcos llevan turistas a verlos de cerca.",
+  "¿Y el apellido? Atento, que es lo mejor: Uzumaki quiere decir remolino.",
+  "Por eso lleva un espiral en la espalda, ¡y otro en la panza! El nombre entero es el mismo dibujo, repetido.",
+  "Ahora decime la verdad: ¿Naruto o Sasuke?",
+  "Pero hay un ataque con un nombre todavía más raro."
+ ],
+ "num": 4
+}
