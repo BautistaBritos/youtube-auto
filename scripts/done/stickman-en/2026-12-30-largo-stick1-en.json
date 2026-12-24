@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-30-largo-stick1-en",
+  "channel": "stickman-en",
+  "engine": "tres",
+  "title": "True or False? Cleopatra, Napoleon and 8 Famous Stories",
+  "description": "Did Vikings wear horned helmets? Was Napoleon attacked by rabbits? Can you see the Great Wall of China from space? Eight famous stories: four are false, two are true and two are a trap. Keep score and tell us how many you got right.",
+  "comment_q": "How many did you get right out of eight? Drop your number.",
+  "hashtags": [
+    "#history",
+    "#trueorfalse",
+    "#cleopatra",
+    "#napoleon",
+    "#vikings",
+    "#egypt",
+    "#pyramids",
+    "#marcopolo",
+    "#greatwallofchina",
+    "#colosseum",
+    "#historyfacts",
+    "#trivia",
+    "#stickman"
+  ],
+  "tags": [
+    "true or false",
+    "history myths",
+    "history facts",
+    "cleopatra iphone",
+    "napoleon rabbits",
+    "viking horned helmets",
+    "great wall of china from space",
+    "who built the pyramids",
+    "pyramid slaves",
+    "emu war",
+    "gladiator thumbs down",
+    "marco polo pasta",
+    "history trivia",
+    "fun history",
+    "history quiz",
+    "stickman vs history",
+    "general knowledge",
+    "napoleon facts",
+    "ancient egypt facts",
+    "roman empire facts",
+    "stickman animation",
+    "things you learned wrong"
+  ],
+  "thumbnail_text": "8 FAMOUS STORIES TRUE OR FALSE?",
+  "publish_at": "2026-12-30T19:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+7%"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "stick-largo1/cle",
+        0.49,
+        0.55,
+        1.6
+      ],
+      [
+        "stick-largo1/con",
+        0.52,
+        0.42,
+        1.7
+      ],
+      [
+        "stick-largo1/vik",
+        0.52,
+        0.53,
+        1.35
+      ]
+    ],
+    "texto": [
+      "8 FAMOUS STORIES",
+      "TRUE OR FALSE?"
+    ]
+  },
+  "partes": [
+    {
+      "titulo": "The rules",
+      "audio": "previews/tres/voz/largo-stick1-0-intro-en/en-US-AndrewMultilingualNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "cleopatra",
+          "k": 0,
+          "d": 0.1,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "conejos",
+          "k": 4,
+          "d": 0.4,
+          "v": 0.9
+        },
+        {
+          "l": 2,
+          "i": "emues",
+          "k": 3,
+          "d": 0.5,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "vikingos",
+          "k": 2,
+          "d": 0,
+          "v": 0.45
+        },
+        {
+          "l": 4,
+          "i": "pulgar",
+          "k": 1,
+          "d": 0.2,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "piramides",
+          "k": 4,
+          "d": 0.4,
+          "v": 0.8
+        }
+      ],
+      "lineas": [
+        "Did Cleopatra live closer to the iPhone than to the pyramids?",
+        "Did Napoleon really have to run away from rabbits?",
+        "Did an army lose a war against some birds?",
+        "Did Vikings wear horned helmets?",
+        "Eight famous stories. Four are false, two are true, and two are a trap.",
+        "Keep score: true or false. At the end, tell me how many you got right."
+      ]
+    },
+    {
+      "titulo": "8. Marco Polo and pasta",
+      "audio": "previews/tres/voz/largo-stick1-1-fideos-en/en-US-AndrewMultilingualNeural",
+      "escena": "fideos",
+      "num": 8,
+      "sello": [
+        0,
+        "^false",
+        "mentira"
+      ],
+      "lineas": [
+        "Number eight. Marco Polo brought pasta from China to Italy. True or false? False: it was not him.",
+        "You have heard it a thousand times: he goes to China, tries the noodles, loves them, and ships them home.",
+        "The problem? He came back in twelve ninety five, and Italy was already eating pasta!",
+        "A century before he was born, a geographer wrote that Sicily was making it, and shipping it everywhere.",
+        "And in Genoa, years before his return, they listed what a soldier left behind when he died: a basket of macaroni!",
+        "So where did the story come from? From a magazine for American pasta makers! It was perfect for selling more.",
+        "So now you know. And you, pasta with sauce or with butter?",
+        "They taught you the next one at school, too."
+      ]
+    },
+    {
+      "titulo": "7. The Great Wall from space",
+      "audio": "previews/tres/voz/largo-stick1-2-muralla-en/en-US-AndrewMultilingualNeural",
+      "escena": "muralla",
+      "num": 7,
+      "sello": [
+        0,
+        "^nothing",
+        "mentira"
+      ],
+      "lineas": [
+        "Number seven. You can see the Great Wall of China from space with your own eyes. True or false? China's first astronaut looked for it, and saw nothing!",
+        "You have heard it a thousand times: it is the only man made thing you can see from space.",
+        "In two thousand three, Yang Liwei became China's first astronaut. He circled the Earth fourteen times, looked out the window, and nothing!",
+        "Why? It is super long: it adds up to thousands and thousands of miles. But very thin, and it has the same color as the mountains.",
+        "It is like trying to see a hair from the other end of a football field.",
+        "So where did the story come from? People repeated it centuries before anyone went to space. Nobody had gone to look!",
+        "In other words: false. Did they teach you this at school too?",
+        "That makes two false ones in a row. But be careful with the next one."
+      ]
+    },
+    {
+      "titulo": "6. The army vs the emus",
+      "audio": "previews/tres/voz/largo-stick1-3-emues-en/en-US-AndrewMultilingualNeural",
+      "escena": "emues",
+      "num": 6,
+      "sello": [
+        0,
+        "^true",
+        "verdad"
+      ],
+      "lineas": [
+        "Number six. Australia sent the army to fight some birds, and lost. True or false? True, as crazy as it sounds.",
+        "Nineteen thirty two. About twenty thousand emus invade the farms and eat the wheat.",
+        "The farmers ask for help, and soldiers arrive with two machine guns and ten thousand bullets.",
+        "First try: the emus split up and run away, at thirty miles an hour!",
+        "Then they set an ambush for more than a thousand. And what happened? Listen: the machine gun jammed!",
+        "So they put it on a truck. But it bounced so much, they could not even aim!",
+        "After a month, the army left. The commander compared the emus to tanks. And the birds were still there, eating.",
+        "So, how would you have stopped them?",
+        "That is the first true one. Now comes the first trap."
+      ]
+    },
+    {
+      "titulo": "5. The Colosseum thumbs down",
+      "audio": "previews/tres/voz/largo-stick1-4-pulgar-en/en-US-AndrewMultilingualNeural",
+      "escena": "pulgar",
+      "num": 5,
+      "sello": [
+        0,
+        "^trap",
+        "trampa"
+      ],
+      "lineas": [
+        "Number five. In the Colosseum, thumbs down meant death. True or false? It's a trap: nobody knows if it was real.",
+        "Picture this: you lost the fight, and thousands of people decide if you live.",
+        "Roman texts say the crowd turned their thumbs. But they never say which way.",
+        "Up? Down? Sideways? Historians still argue about it.",
+        "So where did it come from? In eighteen seventy-two, a French painter drew it pointing down.",
+        "More than a century later, someone showed that painting to Ridley Scott. And he made Gladiator! Since then, we all picture it that way.",
+        "If you are getting them right, subscribe. And vote: does this gladiator live, or not?",
+        "Let's keep going, because the next one has long ears."
+      ]
+    },
+    {
+      "titulo": "4. Napoleon and the rabbits",
+      "audio": "previews/tres/voz/largo-stick1-5-conejos-en/en-US-AndrewMultilingualNeural",
+      "escena": "conejos",
+      "num": 4,
+      "sello": [
+        7,
+        "^trap",
+        "trampa"
+      ],
+      "lineas": [
+        "Number four. Napoleon was attacked by an army of rabbits. True or false? First, listen to the story.",
+        "Eighteen oh seven. Napoleon has just signed peace with Russia, and he celebrates with a hunt.",
+        "His right-hand man, Marshal Berthier, gathers hundreds of rabbits. Some say there were three thousand.",
+        "But he makes one mistake: they're not wild, they're farm rabbits. When the cages open, they don't run away.",
+        "They see Napoleon, they think he's bringing food, and they all charge at him!",
+        "Men crack whips to scare them, but they come back. And hold on, because the ending is next.",
+        "Napoleon runs to his carriage, and they follow him there. The problem is who told the story: a general who hated Berthier.",
+        "There is no other proof. So this one is another trap: true story or pure gossip?",
+        "And now, the most famous costume in history."
+      ]
+    },
+    {
+      "titulo": "3. Horned helmets",
+      "audio": "previews/tres/voz/largo-stick1-6-vikingos-en/en-US-AndrewMultilingualNeural",
+      "escena": "vikingos",
+      "num": 3,
+      "sello": [
+        0,
+        "^false",
+        "mentira"
+      ],
+      "lineas": [
+        "Number three. Vikings wore horned helmets. True or false? False! They never did.",
+        "Archaeologists searched graves, ships and weapons, and they never found a single Viking helmet with horns.",
+        "And it makes sense: in a fight, a horn is a handle. They grab it, and goodbye helmet.",
+        "The real ones were made of iron, smooth and round. And many fought with no helmet at all.",
+        "So who invented the horns? Listen, because the answer will surprise you.",
+        "It was an opera. In eighteen seventy-six, Carl Doepler designed the costumes for a show by Wagner, and he added horns.",
+        "The idea was such a hit that it jumped to paintings, cartoons and movies.",
+        "Did you know this one, yes or no?",
+        "Only two left. And the next one will break your brain."
+      ]
+    },
+    {
+      "titulo": "2. Cleopatra and the iPhone",
+      "audio": "previews/tres/voz/largo-stick1-7-cleopatra-en/en-US-AndrewMultilingualNeural",
+      "escena": "cleopatra",
+      "num": 2,
+      "sello": [
+        0,
+        "^true",
+        "verdad"
+      ],
+      "lineas": [
+        "Number two. Cleopatra lived closer to the iPhone than to the pyramids. True or false? True!",
+        "Do the math: the Great Pyramid was finished about two thousand five hundred years before she was born.",
+        "And from Cleopatra to the first iPhone? About two thousand seventy. The phone wins!",
+        "To her, the pyramids were already ancient: tourists traveled just to see them.",
+        "Another surprise? Listen: Cleopatra came from a Greek family, and she was the first of them all to learn to speak Egyptian.",
+        "And look at this: when the Great Pyramid was built, mammoths were still alive on an Arctic island!",
+        "What surprised you more, the phone or the mammoths?",
+        "And since we are already in Egypt, let's do the last one."
+      ]
+    },
+    {
+      "titulo": "1. The pyramid slaves",
+      "audio": "previews/tres/voz/largo-stick1-8-piramides-en/en-US-AndrewMultilingualNeural",
+      "escena": "piramides",
+      "num": 1,
+      "sello": [
+        0,
+        "^false",
+        "mentira"
+      ],
+      "lineas": [
+        "Number one. Slaves built the pyramids of Egypt. True or false? False!",
+        "And a horse found the proof. In nineteen ninety, it tripped in the sand over a buried wall.",
+        "Underneath, there were tombs. But not for pharaohs: for the pyramid workers!",
+        "And nobody buried a slave next to the king.",
+        "They found their town, too. They ate meat, bread and beer, and they had doctors who set their broken bones. And hold on, the funniest part is next.",
+        "The teams left their names painted on the stone. One was: the Friends of Khufu. And another: the Drunkards of Menkaure.",
+        "So where did the slave story come from? From a Greek historian, and from the movies.",
+        "Would you work there for bread and beer, yes or no?",
+        "And now, the truth: how many did you get right out of eight? Leave your number in the comments. See you in the next story."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-24T19:19:00Z",
+    "duration": 379.36899999999997,
+    "video_id": "Z-MInDUBu10",
+    "publish_at": {
+      "Z-MInDUBu10": "2026-12-30T19:00:00Z"
+    }
+  }
+}
