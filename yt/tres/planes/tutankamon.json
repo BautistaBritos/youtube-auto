@@ -1,0 +1,822 @@
+{
+ "dir": "/previews/material/tutankamon/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "the-moment-carter-opens-the-tomb-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     0.5,
+     0.58,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Harry Burton, 1924",
+    "Real photo · Harry Burton, 1924"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.2
+    ]
+   ],
+   "niebla": 0.2
+  },
+  {
+   "l": 0,
+   "f": "lord-carnarvon-3",
+   "c": [
+    [
+     0.24,
+     0.588,
+     1.25
+    ],
+    [
+     0.165,
+     0.75,
+     2.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · noviembre de 1922",
+    "Real photo · November 1922"
+   ],
+   "w": [
+    "uno",
+    "one"
+   ],
+   "cartel": [
+    "UNO MURIÓ ENSEGUIDA",
+    "ONE SOON DIED"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0
+    ]
+   ],
+   "bn": 1
+  },
+  {
+   "l": 1,
+   "f": "burton-tutankhamun-tomb-photograph-1",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.6,
+     0.55,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Valle de los Reyes, 1922",
+    "Real photo · Valley of the Kings, 1922"
+   ],
+   "cartel": [
+    "NOVIEMBRE DE 1922",
+    "NOVEMBER 1922"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "howard-carter-tutankhamun-3",
+   "c": [
+    [
+     0.62,
+     0.512,
+     1.05
+    ],
+    [
+     0.64,
+     0.675,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Howard Carter, c. 1924",
+    "Real photo · Howard Carter, c. 1924"
+   ],
+   "w": [
+    "howard",
+    "howard"
+   ],
+   "cartel": [
+    "HOWARD CARTER",
+    "HOWARD CARTER"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tutankhamun-antechamber-1",
+   "c": [
+    [
+     0.3,
+     0.5,
+     1.02
+    ],
+    [
+     0.66,
+     0.45,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la tumba, 1922",
+    "Real photo · the tomb, 1922"
+   ],
+   "w": [
+    "tumba",
+    "tomb"
+   ],
+   "cartel": [
+    "CASI INTACTA",
+    "NEARLY INTACT"
+   ],
+   "fx": [
+    [
+     "brillo",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tutankhamun-mask-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.655,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Máscara de Tutankamón",
+    "Mask of Tutankhamun"
+   ],
+   "w": [
+    "faraón",
+    "pharaoh"
+   ],
+   "cartel": [
+    "MURIÓ ADOLESCENTE",
+    "DIED AS A TEEN"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "lord-carnarvon-1",
+   "c": [
+    [
+     0.36,
+     0.5,
+     1.02
+    ],
+    [
+     0.27,
+     0.64,
+     1.7
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lord Carnarvon, h. 1923",
+    "Real photo · Lord Carnarvon, before 1923"
+   ],
+   "cartel": [
+    "LORD CARNARVON",
+    "LORD CARNARVON"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "lord-carnarvon-3",
+   "c": [
+    [
+     0.56,
+     0.5,
+     1.02
+    ],
+    [
+     0.22,
+     0.542,
+     1.12
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · noviembre de 1922",
+    "Real photo · November 1922"
+   ],
+   "w": [
+    "entra",
+    "goes"
+   ],
+   "bn": 1
+  },
+  {
+   "l": 2,
+   "f": "lord-carnarvon-1",
+   "c": [
+    [
+     0.27,
+     0.62,
+     1.8
+    ],
+    [
+     0.27,
+     0.64,
+     2.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lord Carnarvon, h. 1923",
+    "Real photo · Lord Carnarvon, before 1923"
+   ],
+   "w": [
+    "menos",
+    "less"
+   ],
+   "cartel": [
+    "5 MESES DESPUÉS: MUERTO",
+    "5 MONTHS LATER: DEAD"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.35,
+     0.9
+    ]
+   ],
+   "bn": 1
+  },
+  {
+   "l": 3,
+   "f": "mosquito-macro-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.32,
+     0.5,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "cartel": [
+    "UN MOSQUITO",
+    "A MOSQUITO"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "straight-razor-vintage-2",
+   "c": [
+    [
+     0.5,
+     0.488,
+     1.05
+    ],
+    [
+     0.4,
+     0.4,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "w": [
+    "cortó",
+    "cut"
+   ],
+   "cartel": [
+    "SE CORTÓ AL AFEITARSE",
+    "CUT WHILE SHAVING"
+   ],
+   "fx": [
+    [
+     "zas",
+     0.15,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "tuts-tomb-opened-1",
+   "c": [
+    [
+     0.35,
+     0.488,
+     1.05
+    ],
+    [
+     0.5,
+     0.618,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · The Times, 1925",
+    "Real photo · The Times, 1925"
+   ],
+   "cartel": [
+    "¡LA MALDICIÓN DEL FARAÓN!",
+    "THE PHARAOH'S CURSE!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ],
+    [
+     "latido",
+     0.25,
+     1.2
+    ]
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "tutankhamun-mask-2",
+   "c": [
+    [
+     0.5,
+     0.603,
+     1.3
+    ],
+    [
+     0.5,
+     0.68,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Máscara de Tutankamón",
+    "Mask of Tutankhamun"
+   ],
+   "w": [
+    "suscribite",
+    "subscribe"
+   ],
+   "niebla": 0.15
+  },
+  {
+   "l": 5,
+   "f": "tutankhamun-tomb-harry-burton-1",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.72,
+     0.5,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la excavación, 1922",
+    "Real photo · the excavation, 1922"
+   ],
+   "cartel": [
+    "¿CUÁNTO VIVIERON?",
+    "HOW LONG DID THEY LIVE?"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "lord-carnarvon-3",
+   "c": [
+    [
+     0.22,
+     0.5,
+     1.02
+    ],
+    [
+     0.55,
+     0.533,
+     1.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · noviembre de 1922",
+    "Real photo · November 1922"
+   ],
+   "w": [
+    "promedio",
+    "average"
+   ],
+   "cartel": [
+    "PROMEDIO: 70 AÑOS",
+    "AVERAGE: 70 YEARS"
+   ],
+   "fx": [
+    [
+     "campana",
+     0.18,
+     0.2
+    ]
+   ],
+   "bn": 1
+  },
+  {
+   "l": 6,
+   "f": "howard-carter-tutankhamun-3",
+   "c": [
+    [
+     0.64,
+     0.655,
+     1.5
+    ],
+    [
+     0.65,
+     0.738,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Howard Carter, c. 1924",
+    "Real photo · Howard Carter, c. 1924"
+   ],
+   "cartel": [
+    "¿Y CARTER?",
+    "AND CARTER?"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "howard-carter-archaeologist-1",
+   "c": [
+    [
+     0.6,
+     0.512,
+     1.05
+    ],
+    [
+     0.68,
+     0.643,
+     1.45
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su tumba, Londres",
+    "Real photo · his grave, London"
+   ],
+   "w": [
+    "vivió",
+    "lived"
+   ],
+   "cartel": [
+    "+16 AÑOS",
+    "+16 YEARS"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "kv62-2",
+   "c": [
+    [
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     0.62,
+     0.5,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la tumba hoy",
+    "Real photo · the tomb today"
+   ],
+   "cartel": [
+    "NINGUNA MALDICIÓN ESCRITA",
+    "NO WRITTEN CURSE"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "tutankhamun-tomb-harry-burton-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.36,
+     0.4,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Valle de los Reyes, 1922",
+    "Real photo · Valley of the Kings, 1922"
+   ],
+   "w": [
+    "vos",
+    "would"
+   ],
+   "cartel": [
+    "¿VOS ENTRARÍAS?",
+    "WOULD YOU GO IN?"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.25,
+     0.2
+    ]
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "the-moment-carter-opens-the-tomb-1",
+   "c": [
+    [
+     0.5,
+     0.44,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.02
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Harry Burton, 1924",
+    "Real photo · Harry Burton, 1924"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.2
+    ]
+   ],
+   "niebla": 0.2
+  }
+ ],
+ "y_ok": 1
+}

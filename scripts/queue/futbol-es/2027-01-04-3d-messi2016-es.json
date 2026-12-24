@@ -1,0 +1,76 @@
+{
+  "id": "2027-01-04-3d-messi2016-es",
+  "channel": "futbol-es",
+  "engine": "tres",
+  "title": "Messi renunció a la Selección y seis años después ganó todo",
+  "description": "El 26 de junio de 2016, después de perder por penales la final de la Copa América Centenario contra Chile, Messi dijo que se terminaba para él la Selección. Miles de hinchas le pidieron que no se fuera, incluso bajo la lluvia en el Obelisco. En agosto avisó que volvía. El 18 de diciembre de 2022 hizo dos goles en la final de Qatar y levantó la Copa del Mundo.",
+  "comment_q": "¿Vos hubieras vuelto, sí o no?",
+  "hashtags": [
+    "#messi",
+    "#argentina",
+    "#seleccionargentina",
+    "#qatar2022",
+    "#mundial",
+    "#copaamerica",
+    "#futbol",
+    "#leomessi",
+    "#scaloneta",
+    "#historiasdefutbol",
+    "#campeonesdelmundo",
+    "#futbolcurioso",
+    "#sabiasque",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "messi",
+    "messi renuncia a la seleccion",
+    "lionel messi",
+    "seleccion argentina",
+    "copa america 2016",
+    "argentina chile penales",
+    "messi llorando",
+    "qatar 2022",
+    "final del mundo 2022",
+    "argentina campeon",
+    "messi copa del mundo",
+    "historias de futbol",
+    "curiosidades de futbol",
+    "no te vayas lio",
+    "futbol oculto",
+    "futbol",
+    "datos de futbol",
+    "curiosidades del futbol",
+    "futbol mundial",
+    "leyendas del futbol",
+    "momentos historicos del futbol",
+    "champions league",
+    "mundial"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Messi renunció a la Selección y seis años después ganó todo",
+      "hook": "¡RENUNCIÓ!",
+      "description": "El 26 de junio de 2016, después de perder por penales la final de la Copa América Centenario contra Chile, Messi dijo que se terminaba para él la Selección. Miles de hinchas le pidieron que no se fuera, incluso bajo la lluvia en el Obelisco. En agosto avisó que volvía. El 18 de diciembre de 2022 hizo dos goles en la final de Qatar y levantó la Copa del Mundo.",
+      "comment_q": "¿Vos hubieras vuelto, sí o no?",
+      "escena": "messi2016",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Messi renunció a la Selección Argentina.",
+        "Final de la Copa América de dos mil dieciséis, contra Chile. Van a penales, y Messi la tira a la tribuna.",
+        "Es la tercera final que pierde en tres años. Sale llorando y dice que con la Selección se terminó.",
+        "Pero el país entero le pide que vuelva: hay carteles por todos lados y miles de mensajes. Suscribite, que ahora viene lo mejor.",
+        "Menos de dos meses después, Messi avisa que vuelve.",
+        "Y en Qatar, en dos mil veintidós, hace dos goles en la final, Argentina gana por penales, ¡y Messi levanta la Copa del Mundo!",
+        "¿Vos hubieras vuelto, sí o no? Comentalo.",
+        "Así que nunca te rindas, y acordate de esto:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-04T16:00:00Z"
+}
