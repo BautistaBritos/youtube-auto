@@ -1,0 +1,24 @@
+{
+ "id": "cuenta-golpes-en",
+ "lang": "en",
+ "channel": "anime-en",
+ "escena": "cuenta_golpes",
+ "title": "Count the punches: did you see what happened behind them?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "How many punches does Blaze land? Count them carefully.",
+  "Him, fists of fire. Her, Frost, skin of ice.",
+  "Ready? Watch only the fists of fire... Go!",
+  "Careful, her punches don't count. Don't blink, they're really fast and there's steam everywhere!",
+  "Subscribe before you see the answer.",
+  "Did you count seven? You missed one: this one, behind the steam. It was eight.",
+  "And while you were counting... a snowman walked by in the background. Did you see it?",
+  "Tell me the truth in the comments: did you see it, yes or no?",
+  "Come on, once more:"
+ ]
+}
