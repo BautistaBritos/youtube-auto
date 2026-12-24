@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla,correr} from '../
 const PI=Math.PI;
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«]+/,'')));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«]+/,'')));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_AI=pw(1,EN?/^air/:/^aire/),T_PR=pw(1,EN?/^almost/:/^casi/),T_SE=pw(2,EN?/^minus/:/^sesenta/),T_FR=pw(2,EN?/^cold/:/^gana/),T_DE=pw(3,EN?/^pass/:/^desmayás/),T_PA=pw(3,EN?/^couple/:/^par/),T_SA=pw(4,EN?/^jump/:/^saltás/),T_AZ=pw(5,EN?/^blue/:/^azul/),T_SI=pw(6,EN?/^seven/:/^siete/),T_VO=pw(7,EN?/^vote/:/^votá/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,w0>h0?16/9:9/16,.05,1200);
  const s=new T.Scene();s.environment=m.env;s.environmentIntensity=.16;s.background=new T.Color('#c98a5a');s.fog=new T.Fog('#e0a878',30,190);

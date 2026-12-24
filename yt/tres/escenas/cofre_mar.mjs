@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Guerrero,GP,toon,contorno,LINEAP} fro
 const PI=Math.PI;
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.07:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_RE=pw(1,EN?/^real/:/^real/),T_PA=pw(2,EN?/^wrote/:/^escribió/),T_TE=pw(2,EN?/^treasure/:/^tesoro/),T_CO=pw(3,EN?/^locked/:/^guardó/),T_CH=pw(3,EN?/^chest/:/^cofre/),T_ES=pw(3,EN?/^sealed/:/^metió/),T_VI=pw(3,EN?/^sphere/:/^vidrio/),T_ME=pw(4,EN?/^meters/:/^metros/),T_LU=pw(4,EN?/^exact/:/^lugar/),T_5=pw(5,EN?/^five/:/^cinco/),T_29=pw(5,EN?/^twenty/:/^veintinueve/),T_SU=pw(5,EN?/^subscribe/:/^suscribite/),T_FI=pw(6,EN?/^ends/:/^termine/),T_Q=pw(6,EN?/^what/:/^¿?qué/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,w0>h0?16/9:9/16,.05,400);
  const ORO=()=>toon('#f7c23c',{emissive:'#a86404',emissiveIntensity:.22});

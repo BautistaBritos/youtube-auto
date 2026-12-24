@@ -1,0 +1,274 @@
+{
+ "id": "2026-12-29-largo-futbol1-es",
+ "channel": "futbol-es",
+ "engine": "tres",
+ "title": "8 historias del fútbol que parecen mentira: Messi, Maradona y Zidane",
+ "thumbnail_text": "8 HISTORIAS QUE PARECEN MENTIRA",
+ "publish_at": "2026-12-29T20:00:00Z",
+ "voz": [
+  "es-AR-TomasNeural",
+  "+9%"
+ ],
+ "description": "El gol con la mano de Maradona, el cabezazo de Zidane, la servilleta con la que ficharon a Messi, la chilena de Cristiano que aplaudió el rival y el perro que encontró la Copa del Mundo robada. Ocho historias del fútbol, contadas de la ocho a la uno.",
+ "comment_q": "¿Cuál de las ocho te pareció más increíble? Poné el número.",
+ "hashtags": [
+  "#futbol",
+  "#messi",
+  "#maradona",
+  "#zidane",
+  "#cristianoronaldo",
+  "#ronaldinho",
+  "#pele",
+  "#robertocarlos",
+  "#mundial",
+  "#historiasdefutbol",
+  "#futboloculto",
+  "#curiosidades",
+  "#lamanodedios"
+ ],
+ "tags": [
+  "historias del futbol",
+  "curiosidades del futbol",
+  "messi servilleta",
+  "la mano de dios",
+  "maradona inglaterra 1986",
+  "cabezazo de zidane",
+  "materazzi zidane",
+  "chilena de cristiano",
+  "roberto carlos tiro libre",
+  "ronaldinho inglaterra 2002",
+  "pele guerra nigeria",
+  "pickles copa del mundo",
+  "copa jules rimet robada",
+  "futbol 3d",
+  "historias del mundial",
+  "futbol oculto",
+  "datos curiosos de futbol",
+  "messi barcelona",
+  "mundial 86",
+  "final 2006"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "futbol-largo1/c0",
+    0.56,
+    0.6,
+    1.0
+   ],
+   [
+    "futbol-largo1/mano",
+    0.6,
+    0.5,
+    1.15
+   ],
+   [
+    "futbol-largo1/servilleta-es",
+    0.5,
+    0.62,
+    1.05
+   ]
+  ],
+  "texto": [
+   "8 HISTORIAS DEL FÚTBOL",
+   "QUE PARECEN MENTIRA"
+  ]
+ },
+ "partes": [
+  {
+   "titulo": "Apertura",
+   "audio": "previews/tres/voz/largo-futbol1-0-intro-es/es-AR-TomasNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "mano-de-dios",
+     "k": 0,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "zidane",
+     "k": 4,
+     "d": -0.35,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "servilleta",
+     "k": 8,
+     "d": 0,
+     "v": 0.9
+    },
+    {
+     "l": 3,
+     "i": "pickles",
+     "k": 0,
+     "d": 0,
+     "v": 0.9
+    },
+    {
+     "l": 4,
+     "i": "imposible",
+     "k": 2,
+     "d": 0,
+     "v": 0.9
+    },
+    {
+     "l": 5,
+     "i": "mano-de-dios",
+     "k": 3,
+     "d": 1.0,
+     "v": 0.8
+    }
+   ],
+   "lineas": [
+    "Un gol con la mano, en pleno Mundial.",
+    "El cabezazo que nadie entendió.",
+    "Messi, fichado en una servilleta.",
+    "Y la Copa del Mundo robada, que encontró un perro.",
+    "Ocho historias del fútbol que parecen mentira, y pasaron de verdad.",
+    "De la ocho a la uno. Y la número uno todavía hace enojar a un país entero."
+   ]
+  },
+  {
+   "titulo": "8. El gol de Ronaldinho a Inglaterra",
+   "audio": "previews/tres/voz/largo-futbol1-1-ronaldinho-es/es-AR-TomasNeural",
+   "escena": "ronaldinho",
+   "num": 8,
+   "lineas": [
+    "Número ocho. ¿Ronaldinho le quiso pegar al arco, o fue de casualidad?",
+    "Japón, Mundial dos mil dos, cuartos de final. Brasil e Inglaterra van uno a uno, y recién arranca el segundo tiempo.",
+    "Hay un tiro libre a unos treinta metros. Es lejos y está al costado: todos esperan el centro...",
+    "hasta el arquero, David Seaman, que da un paso adelante para salir a cortar.",
+    "Ronaldinho le pega... y la pelota sube, le pasa por arriba y le cae por atrás, al ángulo.",
+    "¡Golazo! Brasil gana dos a uno, y Seaman no lo puede creer.",
+    "Siete minutos después, a Ronaldinho lo expulsan. Pasó de héroe a mirar el final desde el vestuario.",
+    "Beckham dijo que fue un centro que salió raro. Ronaldinho juró que le apuntó al arco, porque lo vio adelantado.",
+    "Y Brasil salió campeón del mundo. Votá en los comentarios: ¿golazo o casualidad?",
+    "Porque la discusión sigue abierta más de veinte años después."
+   ]
+  },
+  {
+   "titulo": "7. Pelé y la guerra de Nigeria",
+   "audio": "previews/tres/voz/largo-futbol1-2-pele-es/es-AR-TomasNeural",
+   "escena": "pele_guerra",
+   "num": 7,
+   "lineas": [
+    "Número siete. Dicen que Pelé frenó una guerra con un partido.",
+    "Nigeria, mil novecientos sesenta y nueve. El país está partido en dos por una guerra civil que ya lleva más de un año.",
+    "Y justo ahí aterriza el Santos de Pelé, el mejor jugador del mundo, en plena gira por África.",
+    "La leyenda dice que los dos bandos bajaron las armas cuarenta y ocho horas... ¡solo para verlo!",
+    "Se contó en libros, en diarios y en documentales. Pero un investigador revisó los diarios de esos días. ¿Y la tregua? No aparece.",
+    "Ni Pelé la contó en su primer libro. Recién la contó treinta años después.",
+    "Que Pelé jugó en Nigeria es verdad. Que frenó la guerra, nadie lo pudo probar. ¿Vos le creés a la leyenda?",
+    "Es la única de esta lista que quizás nunca pasó. Las que siguen, sí."
+   ]
+  },
+  {
+   "titulo": "6. El perro que encontró la Copa del Mundo",
+   "audio": "previews/tres/voz/largo-futbol1-3-pickles-es/es-AR-TomasNeural",
+   "escena": "pickles",
+   "num": 6,
+   "lineas": [
+    "Número seis. Robaron la Copa del Mundo, y la encontró un perro.",
+    "Londres, mil novecientos sesenta y seis. Faltan cuatro meses para el Mundial de Inglaterra, y la Copa está en una exposición de estampillas.",
+    "Un domingo, alguien abre la vitrina y se la lleva. Los guardias no vieron nada, y las estampillas, que valían mucho más, quedaron ahí.",
+    "Piden quince mil libras de rescate. La policía atrapa a un hombre, pero la Copa no aparece.",
+    "Una semana después, un perro llamado Pickles sale a pasear y huele un paquete envuelto en diario. ¡Era la Copa!",
+    "Al dueño lo investigaron, y era inocente. A Pickles le dieron una medalla, y lo invitaron a la cena de los campeones.",
+    "Pero en mil novecientos ochenta y tres la robaron otra vez, en Brasil. Y esa Copa nunca más apareció.",
+    "Muchos creen que la fundieron. ¿Vos dónde creés que está? Comentalo.",
+    "Esa vez, no hubo ningún perro que la salvara."
+   ]
+  },
+  {
+   "titulo": "5. El tiro libre imposible de Roberto Carlos",
+   "audio": "previews/tres/voz/largo-futbol1-4-imposible-es/es-AR-TomasNeural",
+   "escena": "imposible",
+   "num": 5,
+   "lineas": [
+    "Número cinco. ¿Cómo hizo esta pelota para entrar?",
+    "Mil novecientos noventa y siete, un año antes del Mundial. Brasil contra Francia. Roberto Carlos acomoda la pelota a treinta y cinco metros del arco.",
+    "Toma muchísima carrera, y le pega con la parte de afuera del pie.",
+    "La pelota sale tan desviada que un alcanzapelotas, parado al lado del arco, agacha la cabeza.",
+    "El arquero Barthez ni se mueve: está seguro de que se va afuera. Y de golpe, la pelota dobla, pega en el palo, ¡y adentro!",
+    "Muchos dijeron que fue suerte, o el viento. Pero trece años después, unos físicos franceses estudiaron ese tiro.",
+    "Descubrieron que si la pelota gira mucho y viaja lejos, no hace una curva: hace un espiral. Cuanto más avanza, más se cierra.",
+    "O sea que no fue magia: fue potencia, distancia y efecto. ¿Fue el mejor tiro libre de la historia, sí o no?",
+    "Lo intentó muchas veces más. Y nunca le volvió a salir igual."
+   ]
+  },
+  {
+   "titulo": "4. La chilena que aplaudió el rival",
+   "audio": "previews/tres/voz/largo-futbol1-5-chilena-es/es-AR-TomasNeural",
+   "escena": "chilena",
+   "num": 4,
+   "lineas": [
+    "Número cuatro. La hinchada rival se paró a aplaudirle un gol en contra.",
+    "Turín, dos mil dieciocho. Cuartos de final de la Champions. El Real Madrid le gana uno a cero a la Juventus, con gol de Cristiano.",
+    "Carvajal manda el centro. Cristiano está de espaldas al arco...",
+    "y salta. Le pega de chilena, a más de dos metros de altura.",
+    "¡Golazo! Buffon, uno de los mejores arqueros de la historia, ni se movió.",
+    "Y pasa algo increíble: todo el estadio de pie, aplaudiendo al rival que los estaba eliminando. Cristiano se toca el pecho y agradece. Si te está gustando, suscribite, que faltan las tres mejores.",
+    "Y tres meses después, Cristiano firmó con la Juventus, por unos cien millones de euros.",
+    "¿Los aplausos lo convencieron? Él mismo dijo que esa noche ayudó. ¿Es la mejor chilena de la historia?",
+    "Lo que es seguro es que a un rival casi nunca se lo aplaude así."
+   ]
+  },
+  {
+   "titulo": "3. Qué le dijo Materazzi a Zidane",
+   "audio": "previews/tres/voz/largo-futbol1-6-zidane-es/es-AR-TomasNeural",
+   "escena": "cabezazo",
+   "num": 3,
+   "lineas": [
+    "Número tres. ¿Qué le dijo Materazzi a Zidane para que reaccionara así?",
+    "Berlín, final del Mundial dos mil seis. Es el último partido de Zidane, y ya metió un penal picándola. Después, Materazzi lo empata de cabeza.",
+    "En el alargue, Materazzi le agarra la camiseta. Zidane le dice: si la querés, te la doy al final.",
+    "Y Materazzi le contesta que prefiere a la hermana. Zidane sigue caminando... y se da vuelta.",
+    "¡Cabezazo en el pecho! Roja. Pasa al lado de la Copa, y no juega nunca más.",
+    "Italia sale campeón por penales. Y a Zidane, igual, lo eligen el mejor jugador del Mundial.",
+    "A ese cabezazo le hicieron una estatua de cinco metros. Qatar la puso en la costanera, y duró menos de un mes.",
+    "¿Vos lo perdonás, o arruinó la final?",
+    "Fue la última jugada de uno de los mejores de la historia."
+   ]
+  },
+  {
+   "titulo": "2. Messi, fichado en una servilleta",
+   "audio": "previews/tres/voz/largo-futbol1-7-servilleta-es/es-AR-TomasNeural",
+   "escena": "servilleta",
+   "num": 2,
+   "lineas": [
+    "Número dos. El Barcelona fichó a Messi en una servilleta.",
+    "Año dos mil. Messi tiene trece años, y es el más chiquito de la cancha. Vino desde Rosario a probarse, y nadie lo puede parar.",
+    "Pero es muy chico, es extranjero y necesita un tratamiento para crecer. El club duda. Pasan los meses, y no le firman nada. Su familia se cansa de esperar.",
+    "Entonces Carles Rexach, en un club de tenis, busca un papel. No hay. ¡Y agarra una servilleta!",
+    "Ahí promete fichar a Messi, aunque haya gente en contra. Era el catorce de diciembre.",
+    "¿Valió la pena? Seiscientos setenta y dos goles, y treinta y cinco títulos.",
+    "En dos mil veinticuatro, esa servilleta se vendió por casi un millón de dólares.",
+    "¿Vos la habrías guardado, o la vendías?",
+    "La servilleta más cara de la historia, por un chico de trece años."
+   ]
+  },
+  {
+   "titulo": "1. La mano de Dios",
+   "audio": "previews/tres/voz/largo-futbol1-8-mano-es/es-AR-TomasNeural",
+   "escena": "mano_de_dios",
+   "num": 1,
+   "lineas": [
+    "Y la número uno. El gol más tramposo de la historia... y lo cobraron igual.",
+    "México ochenta y seis, cuartos de final. Argentina e Inglaterra van cero a cero, cuatro años después de la guerra de Malvinas.",
+    "La pelota queda en el aire. Sale Shilton, el arquero, veinte centímetros más alto... y salta Maradona.",
+    "¡Y la mete con la mano! Los ingleses reclaman... pero el árbitro no la vio, y cobra gol.",
+    "Cuatro minutos después, hace el gol del siglo. Y al final le preguntan por el primero. ¿Qué dijo Maradona?",
+    "Que fue un poco con la cabeza, y otro poco con la mano de Dios.",
+    "Esa misma pelota se vendió en dos mil veintiséis por más de tres millones de dólares.",
+    "¿Viveza o trampa? Escribí en los comentarios cuál de las ocho te pareció más increíble.",
+    "Y si querés más historias así, suscribite: hay una nueva todos los días."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}

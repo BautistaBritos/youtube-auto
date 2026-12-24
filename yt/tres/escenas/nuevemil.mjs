@@ -7,7 +7,7 @@ const HEROE={piel:'#d8915f',pelo:'cola',colPelo:'#1d1826',colPoder:'#ffd84a',bri
 const ACTOR={piel:'#f0c39c',pelo:'volcada',colPelo:'#7a4424',colPoder:'#fff',ojo:'#2f7f5a',ceja:'#4a2816',gi:'#e8563a',interior:'#fff6e0',faja:'#2a3354',pantalon:'#2a3354',muneq:'#e8563a',bota:'#f3efe4',botaBorde:'#2a3354',punta:'#e8563a',semilla:9,ancho:.92,alto:.97};
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.07:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_NU=pw(0,EN?/^never/:/^nunca/),T_N0=pw(0,EN?/^nine/:/^nueve/),T_N1=pw(1,EN?/^nine/:/^nueve/),T_FR=pw(1,EN?/^most/:/^frase/),T_INT=pw(1,/^internet/),T_JA=pw(2,EN?/^japanese/:/^japonés/),T_LA=pw(2,EN?/^world/:/^latino/),T_OC=pw(2,EN?/^eight/:/^ocho/),T_97=pw(3,EN?/^nineteen/:/^mil/),T_CA=pw(3,EN?/^changed/:/^cambió/),T_BO=pw(4,EN?/^mouth/:/^boca/),T_NB=pw(4,EN?/^nine/:/^nueve/),T_LAB=pw(4,EN?/^lips/:/^labios/),T_DIEZ=pw(5,EN?/^almost/:/^casi/),T_ALG=pw(5,EN?/^someone/:/^alguien/),T_MEME=pw(5,EN?/^worldwide/:/^meme/),T_O6=pw(6,EN?/^eight/:/^ocho/),T_N6=pw(6,EN?/^nine/:/^nueve/),T_COM=pw(6,EN?/^comment/:/^comentalo/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(44,W/H,.05,500);
  const VI=new Guerrero({...LUCHA.sombra,poder:0}),HE=new Guerrero(HEROE),AC=new Guerrero(ACTOR);

@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Figura,POSES,mezcla,correr} from '../
 const PI=Math.PI;
 export async function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.08:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«]+/,'')));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase().replace(/^[¡¿"'«]+/,'')));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_GU=pw(0,EN?/^war/:/^guerra/),T_PA=pw(1,EN?/^torn/:/^partido/),T_GC=pw(1,EN?/^civil/:/^guerra/),T_PE=pw(2,/^pelé/),T_ME=pw(2,EN?/^best/:/^mejor/),T_BA=pw(3,EN?/^put/:/^bajaron/),T_48=pw(3,EN?/^forty/:/^cuarenta/),T_SO=pw(3,EN?/^just/:/^solo/),T_TR=pw(4,EN?/^truce/:/^tregua/),T_NA=pw(4,EN?/^not/:/^aparece/),T_LI=pw(5,EN?/^book/:/^libro/),T_30=pw(5,EN?/^only/:/^recién/),T_CR=pw(6,EN?/^believe/:/^creés/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,w0>h0?16/9:9/16,.05,500);
  const PIEL='#6f4229',PEL=()=>({piel:PIEL,ancho:1.06,flaco:.5,pelo:{tipo:'corto',color:'#0f0b09'},ojos:'#22130a',nariz:1.15,semilla:101});

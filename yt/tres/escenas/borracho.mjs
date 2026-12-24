@@ -4,7 +4,7 @@ import {Motor} from '../motor.mjs';import {Guerrero,GP,toon,contorno,LINEAP,LINE
 const PI=Math.PI;
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(q=>[q[0][0],q[q.length-1][1]]),pal=voz.palabras,n=L.length,dur=L[n-1][1]+.1,l=L.map((q,i)=>i?q[0]-.07:0);
- const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
+ const pw=(li,re)=>{const w=voz.lineas[li].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+li);return w[0]};
  const T_BO=pw(0,EN?/^drunk/:/^borracho/),T_HA=pw(1,EN?/^hajime/:/^hajime/),T_EN=pw(1,EN?/^one/:/^una/),T_NA=pw(2,EN?/^nothing/:/^nada/),T_IM=pw(2,EN?/^impossible/:/^imposible/),T_AN=pw(3,EN?/^animal/:/^animal/),T_SE=pw(3,EN?/^human/:/^ser/),T_GI=pw(3,EN?/^giant/:/^gigante/),T_NO=pw(4,EN?/^said/:/^dijeron/),T_SU=pw(5,EN?/^subscribe/:/^suscribite/),T_AC=pw(5,EN?/^another/:/^otra/),T_CI=pw(5,EN?/^hundred/:/^cien/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,w0>h0?16/9:9/16,.05,500);
  // ---- personajes propios ----

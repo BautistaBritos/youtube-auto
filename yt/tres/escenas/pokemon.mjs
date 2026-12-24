@@ -4,7 +4,7 @@ import {Motor,proy} from '../motor.mjs';import {Figura,mezcla} from '../figura.m
 const PI=Math.PI,ROJO='#ff3b4a',AZUL='#3a6bff';
 export function crear(voz,w0,h0){const EN=voz.lang==='en',tr=(a,b)=>EN?b:a;
  const L=voz.lineas.map(l=>[l[0][0],l[l.length-1][1]]),pal=voz.palabras,dur=L[8][1]+.12,l=L.map((q,i)=>i?q[0]-.06:0);
- const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
+ const pw=(i,re)=>{const w=voz.lineas[i].find(w=>re.test(w[2].toLowerCase()));if(!w&&/^\^su\[?[bs]/.test(re.source))return voz.lineas[li].at(-1)[0];if(!w)throw new Error('falta '+re+' en la línea '+i);return w[0]};
  const T_HOS=pw(0,EN?/^hospital/:/^hospital/),T_SON=pw(1,EN?/^it's/:/^son/),T_ROJO=pw(2,EN?/^red/:/^rojo/),T_AZUL=pw(2,EN?/^blue/:/^azul/),T_MAR=pw(3,EN?/^feeling/:/^marearse/),T_SEIS=pw(4,EN?/^six/:/^seiscientos/),T_POR=pw(6,EN?/^porygon/:/^porygon/),T_BOR=pw(6,EN?/^erased/:/^borraron/),T_ATA=pw(7,EN?/^pikachu/:/^ataque/),T_VOS=pw(7,EN?/^did/:/^¿?vos/);
  const m=new Motor(w0,h0),{W,H,x}=m,gt=glowTex(),cam=new T.PerspectiveCamera(42,W/H,.05,900);
  const madera=(c1,c2,rx,ry)=>tex(512,512,(q,w,h)=>{q.fillStyle=c1;q.fillRect(0,0,w,h);for(let i=0;i<90;i++){q.strokeStyle=c2;q.globalAlpha=.12+hash(i)*.22;q.lineWidth=1+hash(i+3)*4;q.beginPath();const y=hash(i+7)*h;q.moveTo(0,y);q.bezierCurveTo(w*.3,y+(hash(i)-.5)*30,w*.6,y+(hash(i+1)-.5)*30,w,y);q.stroke()}q.globalAlpha=1},{repeat:[rx,ry]});

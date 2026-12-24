@@ -1,0 +1,63 @@
+{
+ "id": "largo-futbol1-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+6%"
+  ]
+ ],
+ "lineas": [
+  "A goal scored by hand, at a World Cup.",
+  "The headbutt nobody understood.",
+  "Messi, signed on a napkin.",
+  "And a stolen World Cup, found by a dog.",
+  "Eight football stories that sound made up, and really happened.",
+  "From eight to one. And number one still makes an entire country angry."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "mano-de-dios",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "zidane",
+   "k": 4,
+   "d": -0.35,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "servilleta",
+   "k": 8,
+   "d": 0,
+   "v": 0.9
+  },
+  {
+   "l": 3,
+   "i": "pickles",
+   "k": 0,
+   "d": 0,
+   "v": 0.9
+  },
+  {
+   "l": 4,
+   "i": "imposible",
+   "k": 2,
+   "d": 0,
+   "v": 0.9
+  },
+  {
+   "l": 5,
+   "i": "mano-de-dios",
+   "k": 3,
+   "d": 1.0,
+   "v": 0.8
+  }
+ ]
+}
