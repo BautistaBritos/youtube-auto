@@ -299,6 +299,231 @@
     "fecha": "1972-12-13",
     "desc": "\"Tracy's Rock\" (Split Rock), part of station 6 panorama by Apollo 17 commander Eugene A. Cernan on December 13, 1972 during the third EVA at the Taurus-Littrow landing site. Scientist-astronaut Harrison H. Schmitt is moving behind the boulder at left and the L"
    }
+  ],
+  "nasa:Apollo 13 mailbox lithium hydroxide": [],
+  "nasa:Apollo 13 Mission Control": [
+   {
+    "archivo": "nasa-s70-35368.jpg",
+    "titulo": "View of Mission Control Center during the Apollo 13 emergency return",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-16",
+    "desc": "S70-35368 (16 April 1970) --- Overall view showing some of the feverish activity in the Mission Operations Control Room (MOCR) of the Mission Control Center (MCC) during the final 24 hours of the problem-plagued Apollo 13 mission.  Here, flight controllers and"
+   },
+   {
+    "archivo": "nasa-s70-34627.jpg",
+    "titulo": "View of Mission Control Center during the Apollo 13 liftoff",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-11",
+    "desc": "S70-34627 (11 April 1970) --- Sigurd A. Sjoberg, director of flight operations, at the Manned Spacecraft Center (MSC), views the Apollo 13 liftoff from a console in the MSC Mission Control Center (MCC), Building 30.  Apollo 13 lifted off at 1:13 p.m. (CST) Apr"
+   },
+   {
+    "archivo": "nasa-s70-34902.jpg",
+    "titulo": "View of Mission Control Center during the Apollo 13 oxygen cell failure",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-14",
+    "desc": "S70-34902 (14 April 1970) --- Several persons important to the Apollo 13 mission, at consoles in the Mission Operations Control Room (MOCR) of the Mission Control Center (MCC).  Seated at consoles, from left to right, are astronauts Donald K. Slayton, director"
+   },
+   {
+    "archivo": "nasa-s70-35471.jpg",
+    "titulo": "View of Mission Control Center during Apollo 13 splashdown",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "S70-35471 (17 April 1970) --- Two flight controllers man consoles in the Missions Operations Control Room (MOCR) of the Mission Control Center (MCC) at the Manned Spacecraft Center (MSC), Houston, Texas, just before splashdown occurred in the south Pacific Oce"
+   }
+  ],
+  "nasa:Apollo 13 service module damaged": [
+   {
+    "archivo": "nasa-as13-58-8464.jpg",
+    "titulo": "View of damaged Apollo 13 Service Module from the Lunar/Command Modules",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "AS13-58-8464 (17 April 1970) --- This view of the severely damaged Apollo 13 Service Module (SM) was photographed from the Lunar Module/Command Module (LM/CM) following SM jettisoning. Nearest the camera is the Service Propulsion System (SPS) engine and nozzle"
+   },
+   {
+    "archivo": "nasa-as13-59-8500.jpg",
+    "titulo": "View of damaged Apollo 13 Service Module from the Lunar/Command Modules",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "This view of the damaged Apollo 13 Service Module (SM) was photographed from the Lunar Module/Command Module following SM jettisoning. As seen here, an entire panel on the SM was blown away by the apparent explosion of oxygen tank number two located in Sector "
+   },
+   {
+    "archivo": "nasa-as13-59-8501.jpg",
+    "titulo": "View of damaged Apollo 13 Service Module from the Lunar/Command Modules",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "AS13-59-8501 (17 April 1970) --- This view of the severely damaged Apollo 13 Service Module (SM) was photographed from the Lunar Module/Command Module (LM/CM) following SM jettisoning.  As seen here, an entire panel on the SM was blown away by the apparent exp"
+   },
+   {
+    "archivo": "nasa-as13-58-8458.jpg",
+    "titulo": "View of damaged Apollo 13 Service Module from the Lunar/Command Modules",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "AS13-58-8458 (17 April 1970) --- This view of the severely damaged Apollo 13 Service Module (SM) was photographed from the Lunar Module/Command Module (LM/CM) following SM jettisoning. An entire SM panel was blown away by the apparent explosion of oxygen tank "
+   }
+  ],
+  "wiki:Apollo 13": [
+   {
+    "archivo": "wiki-apollo-13-1.jpg",
+    "titulo": "File:1970 Mission Control Apollo 13.jpg",
+    "licencia": "Public domain",
+    "ancho": 3849,
+    "alto": 2603,
+    "autor": "NASA",
+    "fecha": "Taken on 13 April 1970",
+    "desc": "Overall view of the Mission Operations Control Room in the Mission Control Center at the Manned Spacecraft Center, during the fourth television transmission from the Apollo 13 spacecraft while en route to the Moon. \nEugene F. Kranz (foreground, back to camera)"
+   },
+   {
+    "archivo": "wiki-apollo-13-2.jpg",
+    "titulo": "File:ALSEP Ap13-70-HC-77.jpg",
+    "licencia": "Public domain",
+    "ancho": 2856,
+    "alto": 3536,
+    "autor": "NASA",
+    "fecha": "Filed February 3, 1970. See here",
+    "desc": "Jim Lovell during training for Apollo 13."
+   },
+   {
+    "archivo": "wiki-apollo-13-3.jpg",
+    "titulo": "File:APOLLO 13 LUNAR PLAQUE replica.jpg",
+    "licencia": "Public domain",
+    "ancho": 4000,
+    "alto": 3000,
+    "autor": "Image: Vybr8 Plaque: Jack Kinzler of NASA",
+    "fecha": "Image: 2010-04-06 Plaque: April 1970",
+    "desc": "\"Each of the Apollo Lunar Modules (LM) slated to land on the moon bore a curved plaque around one of its legs. This is a replica of the plaque intended for the Apollo 13 LM, Aquarius. It was to replace the plaque already bolted to the LM, which had the name of"
+   },
+   {
+    "archivo": "wiki-apollo-13-4.jpg",
+    "titulo": "File:Apollo13-booster-crater.jpg",
+    "licencia": "Public domain",
+    "ancho": 778,
+    "alto": 778,
+    "autor": "NASA/Goddard/Arizona State University",
+    "fecha": "2010-03-23",
+    "desc": "On April 14th 1970, the Apollo 13 Saturn IVB third stage rocket booster impacted the moon north of Mare Cognitum. The impact crater is roughly 30 meters in diameter."
+   },
+   {
+    "archivo": "wiki-apollo-13-5.jpg",
+    "titulo": "File:Apollo13 CommandModule Kansas.JPG",
+    "licencia": "CC0",
+    "ancho": 2592,
+    "alto": 1944,
+    "autor": "HrAtsuo",
+    "fecha": "2010-09-04",
+    "desc": "Apollo 13 Command Module in Kansas Cosmosphere and Space Center, Hutchinson, KS"
+   },
+   {
+    "archivo": "wiki-apollo-13-6.jpg",
+    "titulo": "File:Apollo13 apparatus.jpg",
+    "licencia": "Public domain",
+    "ancho": 3888,
+    "alto": 3888,
+    "autor": "Kim Dismukes",
+    "fecha": "1970-04-15",
+    "desc": "AS13-62-9004 (April 1970) --- An interior view of the Apollo 13 Lunar Module (LM) during the trouble-plagued journey back to Earth. This photograph shows some of the temporary hose connections and apparatus which were necessary when the three Apollo astronauts"
+   },
+   {
+    "archivo": "wiki-apollo-13-7.jpg",
+    "titulo": "File:Apollo13 splashdown.jpg",
+    "licencia": "Public domain",
+    "ancho": 3000,
+    "alto": 3000,
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "Apollo 13's successful splashdown after a harrowing trip."
+   },
+   {
+    "archivo": "wiki-apollo-13-8.jpg",
+    "titulo": "File:Apollo13 tank2.jpg",
+    "licencia": "Public domain",
+    "ancho": 626,
+    "alto": 582,
+    "autor": "Dr. David R. Williams, NASA",
+    "fecha": "",
+    "desc": "Apollo 13 details of oxygen tank number 2 and the heater and thermostat unit"
+   },
+   {
+    "archivo": "wiki-apollo-13-9.jpg",
+    "titulo": "File:Apollo 13-insignia.png",
+    "licencia": "Public domain",
+    "ancho": 3604,
+    "alto": 3610,
+    "autor": "NASA",
+    "fecha": "1969-12",
+    "desc": "Logo Apollo 13This is the insignia of the Apollo 13 lunar landing mission. The Apollo 13 prime crew were the astronauts James A. Lovell Jr., commander; Thomas K. Mattingly II, command module pilot; and Fred W. Haise Jr., lunar module pilot. Represented in the "
+   },
+   {
+    "archivo": "wiki-apollo-13-10.jpg",
+    "titulo": "File:Apollo 13 Astronauts on the U.S.S. Iwo Jima - GPN-2002-000054.jpg",
+    "licencia": "Public domain",
+    "ancho": 2838,
+    "alto": 2226,
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "The crew of the Apollo 13 mission step aboard the U.S.S. Iwo Jima, prime recovery ship for the mission, following splashdown and recovery operations in the South Pacific. Exiting the helicopter, which made the pick-up some four miles from the Iwo Jima are (fro"
+   },
+   {
+    "archivo": "wiki-apollo-13-11.jpg",
+    "titulo": "File:Apollo 13 CSM (Ap13-69-H-1791).jpg",
+    "licencia": "Public domain",
+    "ancho": 750,
+    "alto": 968,
+    "autor": "NASA photographer. Scan by Ed Hengeveld.",
+    "fecha": "1969, presumably",
+    "desc": "NASA image 69-H-1791 Apollo 13 CSM in Assembly and Test."
+   },
+   {
+    "archivo": "wiki-apollo-13-12.jpg",
+    "titulo": "File:Apollo 13 Crew before launch - S70-34767.jpg",
+    "licencia": "Public domain",
+    "ancho": 2385,
+    "alto": 1928,
+    "autor": "NASA",
+    "fecha": "1970-04-10",
+    "desc": "Apollo 13 crew before launch."
+   }
+  ],
+  "nasa:Apollo 13 Lovell": [
+   {
+    "archivo": "nasa-7008012.jpg",
+    "titulo": "Saturn Apollo Program",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-01-01",
+    "desc": "Apollo 13 astronauts Fred Haise, John Swigert, and James Lovell are pictured during the press conference after their ill-fated mission. The Apollo 13 mission (the third lunar landing mission) was aborted after 56 hours of flight, 205,000 miles from Earth, when"
+   },
+   {
+    "archivo": "nasa-200907200098hq.jpg",
+    "titulo": "Apollo 40th Anniversary Press Conference",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "2009-07-19",
+    "desc": "Astronaut James Lovell (Apollo 8 Apollo 13) gestures during the 40th anniversary of the Apollo 11 mission and the walk on the moon press conference, Monday, July 20, 2009, at NASA Headquarters in Washington. Photo Credit: (NASA/Paul E. Alers)"
+   },
+   {
+    "archivo": "nasa-7008011.jpg",
+    "titulo": "Saturn Apollo Program",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-04-17",
+    "desc": "This photograph shows Apollo 13 astronauts Fred Haise, John Swigert, and James Lovell aboard the recovery ship, USS Iwo Jima after safely touching down in the Pacific Ocean at the end of their ill-fated mission. The mission was aborted after 56 hours of flight"
+   },
+   {
+    "archivo": "nasa-s70-28229.jpg",
+    "titulo": "Apollo 13 Astronaut James Lovel during lunar surface simulation training",
+    "licencia": "Public domain",
+    "autor": "NASA",
+    "fecha": "1970-01-16",
+    "desc": "S70-28229 (16 Jan. 1970) --- Astronaut James A. Lovell Jr., commander of the Apollo 13 lunar landing mission, participates in lunar surface simulation training at the Manned Spacecraft Center.  Lovell is attached to a Six Degrees of Freedom Simulator.  He is c"
+   }
   ]
  }
 }
