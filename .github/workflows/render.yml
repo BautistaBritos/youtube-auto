@@ -27,8 +27,6 @@ jobs:
       - id: l
         env:
           GH_TOKEN: ${{ github.token }}
-          CORRIDA_VIEJA: "51482225534"
-          CORRIDA_VIEJA_DESDE: "1798075860"
         run: python3 .github/cola.py
 
   render:
