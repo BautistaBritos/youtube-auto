@@ -23,7 +23,7 @@
     "Foto real · Franziska Schanzkowska",
     "Real photo · Franziska Schanzkowska"
    ],
-   "y": 0.66,
+   "y": 0.5,
    "z": 1.0,
    "mov": "entra",
    "fx": [
@@ -148,7 +148,7 @@
     "Foto real · Franziska Schanzkowska",
     "Real photo · Franziska Schanzkowska"
    ],
-   "y": 0.62,
+   "y": 0.5,
    "z": 1.25,
    "mov": "sale",
    "cartel": [
@@ -174,8 +174,8 @@
     "Foto real · Franziska Schanzkowska",
     "Real photo · Franziska Schanzkowska"
    ],
-   "y": 0.7,
-   "z": 1.4,
+   "y": 0.5,
+   "z": 1.25,
    "mov": "entra",
    "a": 0.6,
    "fx": [
@@ -260,7 +260,7 @@
     "Foto real · Franziska Schanzkowska",
     "Real photo · Franziska Schanzkowska"
    ],
-   "y": 0.7,
+   "y": 0.5,
    "z": 1.2,
    "mov": "entra",
    "a": 0.55,
@@ -283,8 +283,8 @@
     "Foto real · Franziska Schanzkowska",
     "Real photo · Franziska Schanzkowska"
    ],
-   "y": 0.68,
-   "z": 1.6,
+   "y": 0.5,
+   "z": 1.25,
    "mov": "sale"
   },
   {
