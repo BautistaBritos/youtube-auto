@@ -1,0 +1,24 @@
+{
+ "id": "cuenta-golpes-es",
+ "lang": "es",
+ "channel": "anime-es",
+ "escena": "cuenta_golpes",
+ "title": "Contá los golpes: ¿viste lo que pasó en el fondo?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+22%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuántos golpes pega Brasa? Contalos bien.",
+  "Él, puños de fuego. Ella, Escarcha, piel de hielo.",
+  "¿Listo? Mirá sólo los puños de fuego... ¡Ya!",
+  "Ojo, los golpes de ella no cuentan. ¡No pestañees, que van rapidísimo y hay vapor por todos lados!",
+  "Suscribite antes de ver la respuesta.",
+  "¿Contaste siete? Te faltó uno: este, atrás del vapor. Eran ocho.",
+  "Y mientras contabas... un muñeco de nieve cruzó por atrás. ¿Lo viste?",
+  "Decime la verdad en los comentarios: ¿lo viste, sí o no?",
+  "Dale, otra vez:"
+ ]
+}

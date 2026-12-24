@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-25-3d-cuenta-golpes-es",
+  "channel": "anime-es",
+  "engine": "tres",
+  "title": "Contá los golpes: ¿viste lo que pasó en el fondo?",
+  "description": "Brasa contra Escarcha: contá solamente los golpes de fuego. Uno está escondido atrás del vapor, y mientras contás pasa algo en el fondo. ¿Lo viste a la primera?",
+  "comment_q": "¿Lo viste, sí o no? ¿Y cuántos golpes contaste?",
+  "hashtags": [
+    "#anime",
+    "#peleaanime",
+    "#desafio",
+    "#desafiovisual",
+    "#reto",
+    "#atencion",
+    "#fuegocontrahielo",
+    "#animeoriginal",
+    "#brasa",
+    "#escarcha",
+    "#animacion3d",
+    "#batalla",
+    "#testvisual",
+    "#animeoculto",
+    "#shorts"
+  ],
+  "tags": [
+    "desafio visual",
+    "conta los golpes",
+    "test de atencion",
+    "pelea de anime",
+    "anime original",
+    "fuego contra hielo",
+    "reto visual",
+    "prueba de atencion",
+    "brasa contra escarcha",
+    "batalla anime",
+    "animacion 3d",
+    "muñeco de nieve",
+    "lo viste",
+    "reto mental",
+    "desafio anime",
+    "peleas epicas",
+    "anime en español",
+    "anime oculto"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Contá los golpes: ¿viste lo que pasó en el fondo?",
+      "hook": "CONTÁ LOS GOLPES",
+      "description": "Brasa contra Escarcha: contá solamente los golpes de fuego. Uno está escondido atrás del vapor, y mientras contás pasa algo en el fondo. ¿Lo viste a la primera?",
+      "comment_q": "¿Lo viste, sí o no? ¿Y cuántos golpes contaste?",
+      "escena": "cuenta_golpes",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+22%"
+      ],
+      "lineas": [
+        "¿Cuántos golpes pega Brasa? Contalos bien.",
+        "Él, puños de fuego. Ella, Escarcha, piel de hielo.",
+        "¿Listo? Mirá sólo los puños de fuego... ¡Ya!",
+        "Ojo, los golpes de ella no cuentan. ¡No pestañees, que van rapidísimo y hay vapor por todos lados!",
+        "Suscribite antes de ver la respuesta.",
+        "¿Contaste siete? Te faltó uno: este, atrás del vapor. Eran ocho.",
+        "Y mientras contabas... un muñeco de nieve cruzó por atrás. ¿Lo viste?",
+        "Decime la verdad en los comentarios: ¿lo viste, sí o no?",
+        "Dale, otra vez:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Duelos de Anime Oculto",
+    "n": 3
+  },
+  "publish_at": "2026-12-25T21:30:00Z"
+}

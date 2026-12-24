@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-25-3d-cuenta-golpes-en",
+  "channel": "anime-en",
+  "engine": "tres",
+  "title": "Count the punches: did you see what happened behind them?",
+  "description": "Blaze versus Frost: count only the fire punches. One is hidden behind the steam, and while you count, something happens in the background. Did you see it the first time?",
+  "comment_q": "Did you see it, yes or no? And how many punches did you count?",
+  "hashtags": [
+    "#anime",
+    "#animefight",
+    "#challenge",
+    "#visualtest",
+    "#attentiontest",
+    "#firevsice",
+    "#originalanime",
+    "#blaze",
+    "#frost",
+    "#3danimation",
+    "#battle",
+    "#braintest",
+    "#didyouseeit",
+    "#animeuncovered",
+    "#shorts"
+  ],
+  "tags": [
+    "attention test",
+    "count the punches",
+    "visual challenge",
+    "anime fight",
+    "original anime",
+    "fire vs ice",
+    "brain test",
+    "awareness test",
+    "blaze vs frost",
+    "anime battle",
+    "3d animation",
+    "snowman",
+    "did you see it",
+    "focus challenge",
+    "anime challenge",
+    "epic fights",
+    "anime shorts",
+    "anime uncovered"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Count the punches: did you see what happened behind them?",
+      "hook": "COUNT THE PUNCHES",
+      "description": "Blaze versus Frost: count only the fire punches. One is hidden behind the steam, and while you count, something happens in the background. Did you see it the first time?",
+      "comment_q": "Did you see it, yes or no? And how many punches did you count?",
+      "escena": "cuenta_golpes",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+12%"
+      ],
+      "lineas": [
+        "How many punches does Blaze land? Count them carefully.",
+        "Him, fists of fire. Her, Frost, skin of ice.",
+        "Ready? Watch only the fists of fire... Go!",
+        "Careful, her punches don't count. Don't blink, they're really fast and there's steam everywhere!",
+        "Subscribe before you see the answer.",
+        "Did you count seven? You missed one: this one, behind the steam. It was eight.",
+        "And while you were counting... a snowman walked by in the background. Did you see it?",
+        "Tell me the truth in the comments: did you see it, yes or no?",
+        "Come on, once more:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Anime Uncovered Duels",
+    "n": 3
+  },
+  "publish_at": "2026-12-25T22:30:00Z"
+}
