@@ -1,9 +1,9 @@
 {
  "ia": {
-  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (804188f9-d0f8-4854-8167-028a76151c3f)\",\"code\":4006}],\"success\":false,",
-  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1a0dda93-71c3-46e5-9759-ea3226c34ecd)\",\"code\":4006}],\"success\":false,",
-  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c5d14b6b-f865-4c79-891f-a7a7c6326000)\",\"code\":4006}],\"success\":false,",
-  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e8ae74fc-9791-4cf2-b98a-47a8b4db8deb)\",\"code\":4006}],\"success\":false,"
+  "r-fosa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (64947af2-b44f-4cd3-9576-88221dfc4857)\",\"code\":4006}],\"success\":false,",
+  "r-cabina.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (eb747fcb-1c1e-4a28-999d-6960ee6657f6)\",\"code\":4006}],\"success\":false,",
+  "r-maizal.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5bd06108-6bc9-4816-83c0-c25601cebd50)\",\"code\":4006}],\"success\":false,",
+  "r-losa.jpg": "HTTP 429 form {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (78bd93d6-8a5b-424f-bc08-253f29b5a408)\",\"code\":4006}],\"success\":false,"
  },
  "commons": {
   "Charlie Chaplin portrait 1920": [],
@@ -91,7 +91,48 @@
     "desc": "Film still from The Kid (1921) of Charles Chaplin for Charles Chaplin Productions"
    }
   ],
-  "Chaplin grave Corsier-sur-Vevey": [],
+  "Chaplin grave Corsier-sur-Vevey": [
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-1.jpg",
+    "titulo": "File:Charles Chaplin and Oona Chaplin Grave in Corsier-sur-Vevey crop.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 866,
+    "alto": 560,
+    "autor": "Charles_Chaplin_and_Oona_Chaplin_Grave_in_Corsier-sur-Vevey.JPG: Philoum\nderivative work: ",
+    "fecha": "2010-07-22 21:11",
+    "desc": "These are the graves of Charles Chaplin and Oona Chaplin, his wife, in the graveyard of Corsier-sur-Vevey, Switzerland."
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-2.jpg",
+    "titulo": "File:Charles Chaplin and Oona Chaplin Grave in Corsier-sur-Vevey.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1024,
+    "alto": 768,
+    "autor": "Philoum",
+    "fecha": "2009-04-13",
+    "desc": "These are the graves of Charles Chaplin and Oona Chaplin, his wife, in the graveyard of Corsier-sur-Vevey, Switzerland."
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-3.jpg",
+    "titulo": "File:Chaplin grave.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 2688,
+    "alto": 4032,
+    "autor": "Anonymous-anonym",
+    "fecha": "2026-09-04 13:47:11",
+    "desc": "Charlie Chaplin's gravestone at the Cimetière de Corsier-sur-Vevey. 2026"
+   },
+   {
+    "archivo": "chaplin-grave-corsier-sur-vevey-4.jpg",
+    "titulo": "File:Charlie Chaplin grave.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 2716,
+    "alto": 3441,
+    "autor": "Giramondo1 from Vila Isabel, Brasil",
+    "fecha": "2008-07-29 01:34",
+    "desc": "Charlie Chaplin's tomb is hidden away in a small, a bit hard to find cemetery near Vevey, Switzerland (Cimeti�re, Chemin sur le Cr�t, CH-1804 Corsier-sur-Vevey, Switzerland)"
+   }
+  ],
   "Charlie Chaplin Oona": [
    {
     "archivo": "charlie-chaplin-oona-1.jpg",
