@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-24 · 👍0 · «¿Dónde ponemos a prueba tu supervivencia en el próximo?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías frente a la Pata de Elefante de Chernóbil? ](https://youtu.be/k8AOOCStOTw)
+- **stickman-es** 2026-12-24 · 👍0 · «¿Con los binoculares se salvaba el Titanic o chocaba igual?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La llave olvidada que pudo salvar al Titanic #shorts](https://youtu.be/eza0UKUPO10)
+- **anime-es** 2026-12-24 · 👍0 · «¿Quién quedó de pie: Brasa o Tormenta?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Fuego contra rayo: la pelea de anime que nadie sabe quién ga](https://youtu.be/JhNjZ9pvOYc)
 - **anime-en** 2026-12-24 · 👍0 · «Talk now jutsu😂» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
 - **anime-en** 2026-12-24 · 👍0 · «Luffy actually» — en [Naruto vs Luffy: Who Actually Wins? #shorts](https://youtu.be/4sD5svnxTN4)
 - **anime-en** 2026-12-24 · 👍0 · «ᴇᴠᴇʀʏᴏɴᴇ ᴀʟʀᴇᴀᴅʏ ᴋɴᴏᴡs ᴛʜᴇ ᴠᴇʀᴅɪᴄᴛ ᴡʜᴇɴ ʏᴏᴜ ʙʀᴏᴜɢʜᴛ ᴜᴘ ɢᴏᴋᴜ ᴠs ɴᴀʀᴜᴛᴏ.» — en [Goku vs Naruto: Who Actually Wins? #shorts](https://youtu.be/Mu2QTig4l1Y)
