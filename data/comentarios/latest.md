@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-24 · 👍0 · «Where should we test your survival next?
+👇 And comment what you want to see next: we make the most requested ones.» — en [How long would you last next to Chernobyl's Elephant's Foot?](https://youtu.be/qrSjYQ2lWAE)
+- **misterios-en** 2026-12-24 · 👍0 · «So what do you think: by land or by sea?
+👇 And comment what you want to see next: we make the most requested ones.» — en [One Stonehenge stone traveled 400+ miles. Nobody knows how #](https://youtu.be/TG0mNkwlPms)
+- **misterios-es** 2026-12-24 · 👍0 · «¿Vos qué decís: la llevaron por tierra o por mar?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Una piedra de Stonehenge viajó 700 km y nadie sabe cómo #sho](https://youtu.be/WrPvuYpxS-M)
+- **anime-es** 2026-12-24 · 👍0 · «¿Cuál es tu transformación favorita del anime?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Por qué Goku se vuelve rubio? El motivo real de Toriyama #s](https://youtu.be/8_RygjAZy3U)
 - **futbol-es** 2026-12-24 · 👍0 · «😅» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **futbol-en** 2026-12-24 · 👍0 · «Best bicycle kick ever, or is there a better one?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Juventus fans gave Ronaldo a standing ovation for this goal ](https://youtu.be/J7LZalVqpvM)
