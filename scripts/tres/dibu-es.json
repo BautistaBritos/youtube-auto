@@ -1,0 +1,23 @@
+{
+ "id": "dibu-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "dibu",
+ "title": "La atajada del Dibu que salvó a Messi en el último segundo",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "A Messi le salvó el Mundial una pierna.",
+  "Final de Qatar. Argentina y Francia empatan tres a tres, y queda menos de un minuto del alargue.",
+  "Vuela un pelotazo largo, ¡y Kolo Muani queda solo contra el Dibu Martínez!",
+  "Si la mete, Francia es campeón. Si la mete, Messi se queda sin su Mundial.",
+  "El Dibu no se tira. Se hace gigante, estira la pierna izquierda, ¡y la saca! Suscribite, si gritaste esa atajada.",
+  "Después vinieron los penales. El Dibu le ataja uno a Coman, y Tchouaméni la tira afuera.",
+  "Kolo Muani dijo que va a pensar en esa jugada toda la vida. ¿Fue la mejor atajada de la historia? Comentalo.",
+  "Porque aquella noche,"
+ ]
+}

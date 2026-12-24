@@ -1,0 +1,23 @@
+{
+ "id": "vacio-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "vacio",
+ "title": "¿Cuánto durarías en el espacio sin traje? Le pasó a alguien",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en el espacio, sin traje?",
+  "Primero, lo que no pasa: no explotás, y tampoco te congelás al instante. Eso es de las películas.",
+  "Regla número uno: no aguantes el aire. ¡Se te romperían los pulmones!",
+  "A los diez segundos te hinchás, y la saliva te empieza a hervir. No por el calor: porque no hay presión.",
+  "A los quince, te desmayás. Suscribite, antes de que se te acabe el aire. Y en más o menos un minuto y medio, chau.",
+  "¿Y cómo lo sabemos? Porque en mil novecientos sesenta y seis, a un técnico de la NASA se le soltó la manguera del traje, en una cámara de vacío.",
+  "Lo último que sintió fue la saliva burbujeando en la lengua. ¡Y sobrevivió! ¿Vos te animarías a ir al espacio? Comentalo.",
+  "Pero antes, pensalo bien:"
+ ]
+}
