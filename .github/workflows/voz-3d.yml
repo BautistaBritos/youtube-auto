@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: bash .github/instalar.sh ffmpeg && pip install -q edge-tts
+      - run: pip install -q edge-tts
       - run: python -m yt.tres.voz scripts/tres/*.json
       - if: always()
         run: |
