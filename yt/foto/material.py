@@ -62,18 +62,54 @@ def imagen(modelo, prompt, p, w=768, h=1344, seed=7, pasos=None):
     return res
 
 
+def nasa(q, dest, n=4):
+    """Fotos del archivo público de la NASA (dominio público)."""
+    out = []
+    r = requests.get("https://images-api.nasa.gov/search", params={"q": q, "media_type": "image", "page_size": n * 2}, headers=UA, timeout=40)
+    r.raise_for_status()
+    for it in r.json()["collection"]["items"]:
+        if len(out) >= n:
+            break
+        d = it["data"][0]
+        time.sleep(1)
+        urls = [u.replace("http://", "https://") for u in requests.get(it["href"].replace("http://", "https://"), headers=UA, timeout=40).json()]
+        u = next((x for k in ("~large.jpg", "~medium.jpg", "~orig.jpg") for x in urls if x.endswith(k)), None)
+        if not u:
+            continue
+        f = dest / f"nasa-{re.sub(r'[^a-z0-9]+', '-', d['nasa_id'].lower())[:40].strip('-')}.jpg"
+        if not f.exists():
+            g = requests.get(u.replace(" ", "%20"), headers=UA, timeout=90)
+            if not g.ok or len(g.content) < 20000:
+                continue
+            f.write_bytes(g.content)
+        out.append({"archivo": f.name, "titulo": d.get("title", ""), "licencia": "Public domain", "autor": "NASA", "fecha": d.get("date_created", "")[:10], "desc": d.get("description", "")[:260]})
+    return out
+
+
 def commons(q, dest, n=4):
-    """Las n mejores fotos reales de una búsqueda, con licencia y autor."""
+    """Las n mejores fotos reales de una búsqueda, con licencia y autor.
+
+    q puede ser texto, "File:x", "Category:x" (Commons), "wiki:x" (fotos de un artículo de Wikipedia) o "nasa:x"."""
+    if q.startswith("nasa:"):
+        return nasa(q[5:], dest, n)
     out = []
     titulo = q[5:] if q.startswith("File:") else None
     pr = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1920}
     pr |= {"titles": q} if titulo else {"generator": "search", "gsrnamespace": 6, "gsrsearch": f"filetype:bitmap {q}", "gsrlimit": n * 3}
+    sitio = COMMONS
+    if q.startswith("Category:"):  # no usa el buscador, que a veces está saturado
+        pr.pop("gsrnamespace", 0), pr.pop("gsrsearch", 0), pr.pop("gsrlimit", 0)
+        pr |= {"generator": "categorymembers", "gcmtitle": q, "gcmtype": "file", "gcmlimit": 50}
+    elif q.startswith("wiki:"):
+        pr.pop("gsrnamespace", 0), pr.pop("gsrsearch", 0), pr.pop("gsrlimit", 0)
+        pr |= {"generator": "images", "titles": q[5:], "gimlimit": 50, "redirects": 1}
+        sitio = "https://en.wikipedia.org/w/api.php"
     if time.time() - INICIO > LIMITE:
         print("sin tiempo", q)
         return out
     for i in range(5):  # si Commons frena por exceso de pedidos, espera; antes quedaba como "0 fotos" sin avisar
         time.sleep(3 + 30 * i)
-        r = requests.get(COMMONS, params=pr, headers=UA, timeout=40)
+        r = requests.get(sitio, params=pr, headers=UA, timeout=40)
         j = r.json() if r.ok and "json" in r.headers.get("content-type", "") else {}
         if r.ok and "error" not in j:
             break
@@ -82,7 +118,7 @@ def commons(q, dest, n=4):
     vistos = [((g.get("imageinfo") or [{}])[0].get("width"), (g.get("imageinfo") or [{}])[0].get("extmetadata", {}).get("LicenseShortName", {}).get("value")) for g in pages]
     for pg in pages:
         ii = (pg.get("imageinfo") or [{}])[0]
-        if ii.get("width", 0) < 480 or len(out) >= n or "image" not in ii.get("mime", ""):
+        if ii.get("width", 0) < 480 or len(out) >= n or ii.get("mime", "") not in ("image/jpeg", "image/png", "image/tiff"):
             continue
         m = ii.get("extmetadata", {})
         lic = m.get("LicenseShortName", {}).get("value", "")
@@ -161,7 +197,7 @@ def main(files):
             if reg["commons"].get(q):
                 continue
             try:
-                reg["commons"][q] = commons(q, out, d.get("por_busqueda", 4))
+                reg["commons"][q] = commons(q, out, 12 if q[:5] in ("wiki:", "Categ") else d.get("por_busqueda", 4))
                 print(q, len(reg["commons"][q]))
             except Exception as e:  # noqa: BLE001
                 print(q, "ERR", str(e)[:200])

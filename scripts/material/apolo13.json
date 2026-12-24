@@ -2,17 +2,10 @@
  "id": "apolo13",
  "por_busqueda": 4,
  "commons": [
-  "Apollo 13 service module damage",
-  "Apollo 13 crew",
-  "Apollo 13 Mission Control",
-  "Apollo 13 launch",
-  "Apollo 13 mailbox carbon dioxide",
-  "Apollo 13 lunar module",
-  "Apollo 13 recovery Iwo Jima",
-  "Apollo 13 splashdown",
-  "Apollo 13 Moon far side",
-  "Jim Lovell Apollo 13",
-  "Gene Kranz Mission Control",
-  "Apollo 13 Earth from space"
+  "nasa:Apollo 13 mailbox lithium hydroxide",
+  "nasa:Apollo 13 Mission Control",
+  "nasa:Apollo 13 service module damaged",
+  "wiki:Apollo 13",
+  "nasa:Apollo 13 Lovell"
  ]
 }
