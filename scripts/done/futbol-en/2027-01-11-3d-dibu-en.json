@@ -74,5 +74,14 @@
       "credits": []
     }
   ],
-  "publish_at": "2027-01-11T17:00:00Z"
+  "publish_at": "2027-01-11T17:00:00Z",
+  "result": {
+    "short_ids": [
+      "DbOzx2cALso"
+    ],
+    "rendered_at": "2026-12-24T16:31:20Z",
+    "publish_at": {
+      "DbOzx2cALso": "2027-01-11T17:00:00Z"
+    }
+  }
 }
