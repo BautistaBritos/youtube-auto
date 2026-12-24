@@ -43,7 +43,7 @@ def render_short(sh, ch, work, salida, log):
     mat = material(sh["plan"], lang) if sh.get("plan") else {"credits": [], "ia": False}
     log(f"   escena 3D {sh['escena']} · voz {voz} {rate}")
     subprocess.run(["node", "yt/tres/render.mjs", sh["escena"], f"{base}.json", str(mudo), "--fps", str(sh.get("fps", 60)),
-                    "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=3600)
+                    "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=10800)  # GitHub va ~4 veces más lento que una PC
     info = work / "mudo.info.json"
     mezclar(f"{base}.wav", str(info), str(mudo), str(salida))
     return {"duration": json.loads(info.read_text())["dur"], "credits": sh.get("credits", []) + mat["credits"], "ia": mat["ia"]}

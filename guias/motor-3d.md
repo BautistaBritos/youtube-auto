@@ -22,3 +22,7 @@ Aprobado por el dueño el 23/12/2026: es el único motor con el que se sube. thr
 ## Encolar
 `scripts/generadores/tres_cola.py`: `encolar(id, "2026-12-24", gancho, descripción, pregunta, hashtags, tags, hora="16:00", serie=("Nombre", 2))`.
 `hora` es UTC y fija `publish_at`: dos Shorts del mismo canal separados por 3 horas o más.
+
+## Tiempos en GitHub
+- GitHub renderiza ~4 veces más lento que una PC: anime ~30 min por Short, estadio hasta ~100 min. Por eso `render.yml` usa tres máquinas por canal (`PARTE=i/3`, reparto fijo por nombre de archivo) y `PRESUPUESTO_MIN` evita arrancar un video que no llegaría a terminar.
+- Encolar con al menos 8 horas de margen antes de `publish_at`.

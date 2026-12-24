@@ -13,6 +13,7 @@ import subprocess
 import sys
 import time
 import traceback
+import zlib
 from pathlib import Path
 
 from .config import ROOT, QUEUE_DIR, DONE_DIR, WORK_DIR, OUT_DIR, LONG_SIZE, SHORT_SIZE, load_channel
@@ -351,8 +352,17 @@ def main():
     if not files:
         log("Cola vacía, nada que hacer.")
         return 0
+    # varias máquinas por canal: cada guion le toca siempre a la misma (por su nombre), así nunca se sube dos veces
+    parte, partes = (int(x) for x in os.environ.get("PARTE", "0/1").split("/"))
+    if not a.files:
+        files = [f for f in files if zlib.crc32(f.name.encode()) % partes == parte]
+    tope, t0, peor = float(os.environ.get("PRESUPUESTO_MIN", "0")) * 60, time.time(), 0.0
     ok = True
     for f in files:
+        t1 = time.time()
+        if tope and t1 - t0 + peor * 1.3 > tope:
+            log(f"⏱ sin tiempo para {f.name}: queda en la cola para la próxima ejecución")
+            continue
         ch_id = f.parent.name if f.parent.parent == QUEUE_DIR else None
         if ch_id and not a.no_upload and _paused(ch_id):
             log(f"⏸ {ch_id}: cuota de YouTube agotada hasta {_paused(ch_id)}; {f.name} espera en la cola sin renderizar.")
@@ -362,6 +372,7 @@ def main():
         except Exception:  # noqa: BLE001
             ok = False
             log(f"✗ falló {f}:\n{traceback.format_exc()}")
+        peor = max(peor, time.time() - t1)
     return 0 if ok else 1
 
 

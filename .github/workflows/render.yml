@@ -20,10 +20,18 @@ jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    env:
+      PARTE: ${{ startsWith(matrix.channel, 'finanzas') && '0/1' || format('{0}/3', matrix.parte) }}
     strategy:
       fail-fast: false
       matrix:   # cada canal en su propia máquina, en paralelo
         channel: [misterios-es, misterios-en, finanzas-es, finanzas-en, stickman-es, stickman-en, futbol-es, futbol-en, anime-es, anime-en]
+        parte: [0, 1, 2]   # tres máquinas por canal; yt.build reparte los guiones por nombre
+        exclude:
+          - {channel: finanzas-es, parte: 1}
+          - {channel: finanzas-es, parte: 2}
+          - {channel: finanzas-en, parte: 1}
+          - {channel: finanzas-en, parte: 2}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,7 +57,8 @@ jobs:
       - name: ¿Hay guiones para este canal?
         id: q
         run: |
-          if ls scripts/queue/${{ matrix.channel }}/*.json >/dev/null 2>&1; then echo "go=1" >> $GITHUB_OUTPUT; fi
+          n=$(python -c "import glob,os,zlib;p,t=map(int,os.environ['PARTE'].split('/'));print(sum(zlib.crc32(os.path.basename(f).encode())%t==p for f in glob.glob('scripts/queue/${{ matrix.channel }}/*.json')))")
+          echo "$n guiones para esta máquina"; if [ "$n" != 0 ]; then echo "go=1" >> $GITHUB_OUTPUT; fi
 
       - name: Motor 3D (solo si algún guion lo usa)
         if: steps.q.outputs.go == '1'
@@ -66,6 +75,7 @@ jobs:
 
       - name: Renderizar y subir
         env:
+          PRESUPUESTO_MIN: "300"   # no arranca un video que no llegaría a terminar
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
@@ -90,7 +100,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: videos-${{ github.run_number }}-${{ matrix.channel }}
+          name: videos-${{ github.run_number }}-${{ matrix.channel }}-${{ matrix.parte }}
           path: out/
           retention-days: 7
           if-no-files-found: ignore
@@ -99,7 +109,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: tiktok-${{ github.run_number }}-${{ matrix.channel }}
+          name: tiktok-${{ github.run_number }}-${{ matrix.channel }}-${{ matrix.parte }}
           path: out/**/tiktok/
           retention-days: 10
           if-no-files-found: ignore
@@ -113,7 +123,7 @@ jobs:
           git add scripts/ previews/ data/
           if ! git diff --cached --quiet; then
             git commit -m "Videos procesados [skip ci]"
-            for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+            for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 12 + 3)); done
           fi
 
       - name: Actualizar el panel con lo recién subido
