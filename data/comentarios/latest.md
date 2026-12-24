@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-24 · 👍0 · «😅» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **futbol-en** 2026-12-24 · 👍0 · «Best bicycle kick ever, or is there a better one?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Juventus fans gave Ronaldo a standing ovation for this goal ](https://youtu.be/J7LZalVqpvM)
 - **futbol-es** 2026-12-24 · 👍0 · «¿Es la mejor chilena de la historia, o cuál fue mejor?
