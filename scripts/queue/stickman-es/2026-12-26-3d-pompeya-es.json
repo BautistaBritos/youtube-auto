@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-26-3d-pompeya-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías en Pompeya el día que explotó el volcán?",
+  "description": "Año 79: explota el Vesubio y empieza a llover piedra sobre Pompeya. Techos que se hunden, una nube ardiente al amanecer y una sola decisión: esconderse o correr. ¿Qué habrías hecho?",
+  "comment_q": "¿A) esconderte o B) correr? Decime cuál elegiste sin mentir.",
+  "hashtags": [
+    "#pompeya",
+    "#vesubio",
+    "#volcan",
+    "#romaantigua",
+    "#imperioromano",
+    "#historia",
+    "#supervivencia",
+    "#cuantodurarias",
+    "#erupcion",
+    "#curiosidades",
+    "#desastres",
+    "#historiaantigua",
+    "#animacion3d",
+    "#stickman",
+    "#shorts"
+  ],
+  "tags": [
+    "pompeya",
+    "vesubio",
+    "erupcion del vesubio",
+    "volcan pompeya",
+    "cuanto durarias en pompeya",
+    "sobrevivir pompeya",
+    "roma antigua",
+    "imperio romano",
+    "año 79",
+    "nube ardiente",
+    "piedra pomez",
+    "desastres de la historia",
+    "supervivencia",
+    "historia animada",
+    "curiosidades de la historia",
+    "que harias",
+    "animacion 3d",
+    "stickman historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías en Pompeya el día que explotó el volcán?",
+      "hook": "¿CUÁNTO DURÁS?",
+      "description": "Año 79: explota el Vesubio y empieza a llover piedra sobre Pompeya. Techos que se hunden, una nube ardiente al amanecer y una sola decisión: esconderse o correr. ¿Qué habrías hecho?",
+      "comment_q": "¿A) esconderte o B) correr? Decime cuál elegiste sin mentir.",
+      "escena": "pompeya",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+18%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías en Pompeya el día del volcán?",
+        "Pasado el mediodía, el Vesubio explota... y el cielo se pone negro.",
+        "Primera hora: llueven piedras. Son livianas, pero no paran.",
+        "Cinco horas: los techos se hunden por el peso.",
+        "Elegí rápido: ¿te escondés o corrés?",
+        "Si te escondiste, perdiste. Al amanecer llega una nube ardiente, más rápida que un auto.",
+        "Pero muchos de los que corrieron apenas empezó... se salvaron.",
+        "Suscribite y contame: ¿qué elegiste vos?",
+        "Y sin mentir:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 3
+  },
+  "publish_at": "2026-12-26T21:00:00Z"
+}
