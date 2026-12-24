@@ -1,0 +1,25 @@
+{
+ "id": "tutankamon-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "tutankamon",
+ "title": "La maldición de Tutankamón: la verdad sobre las muertes",
+ "lineas": [
+  "Abrieron la tumba de Tutankamón, y uno de ellos murió enseguida.",
+  "Noviembre de mil novecientos veintidós. Howard Carter encuentra la tumba casi intacta de un faraón que murió siendo adolescente.",
+  "Lord Carnarvon, el hombre que pagó todo, entra con él. Menos de cinco meses después, está muerto.",
+  "Lo había picado un mosquito. Se cortó la picadura al afeitarse, y se le infectó.",
+  "Los diarios enloquecen: es la maldición del faraón. Suscribite, que ahora viene la verdad.",
+  "En dos mil dos, un investigador revisó cuánto vivieron los que estuvieron ahí. En promedio, llegaron a los setenta años.",
+  "¿Y Carter, el que abrió la puerta? Vivió dieciséis años más.",
+  "En la tumba, además, nunca encontraron una maldición escrita. ¿Vos te animarías a entrar? Comentalo.",
+  "Pero la leyenda nació cuando"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

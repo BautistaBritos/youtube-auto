@@ -1,0 +1,26 @@
+{
+ "id": "earhart-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "earhart",
+ "title": "Amelia Earhart's Last Message Before She Vanished",
+ "lineas": [
+  "This was one of Amelia Earhart's last messages.",
+  "We cannot see you. Gas is running low.",
+  "July second, nineteen thirty-seven. She wants to be the first woman to fly around the world.",
+  "With her navigator, Fred Noonan, she is looking for Howland: a tiny island in the middle of the Pacific.",
+  "A ship is waiting, and hears her on the radio, louder and louder. But she cannot find them. Subscribe, because it gets stranger.",
+  "An hour later, the last message comes in. And then, silence.",
+  "They searched with nine ships and more than sixty planes. Nothing was ever found.",
+  "Some believe she crashed into the sea. Others, that she reached a desert island, where bones were found three years later.",
+  "People are still searching for her today. What do you think happened? Tell me in the comments.",
+  "The only certain thing is that"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

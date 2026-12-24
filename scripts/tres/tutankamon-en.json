@@ -1,0 +1,25 @@
+{
+ "id": "tutankamon-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "tutankamon",
+ "title": "The Curse of Tutankhamun: The Truth About the Deaths",
+ "lineas": [
+  "They opened Tutankhamun's tomb, and one of them soon died.",
+  "November, nineteen twenty-two. Howard Carter finds the nearly intact tomb of a pharaoh who died as a teenager.",
+  "Lord Carnarvon, the man who paid for it all, goes in with him. Less than five months later, he is dead.",
+  "A mosquito had bitten him. He cut the bite while shaving, and it got infected.",
+  "The newspapers go wild: it is the curse of the pharaoh. Subscribe, because here comes the truth.",
+  "In two thousand two, a researcher checked how long the people who were there had lived. On average, they made it to seventy.",
+  "And Carter, the man who opened the door? He lived sixteen more years.",
+  "And no written curse was ever found in that tomb. Would you dare to go in? Tell me in the comments.",
+  "But the legend was born when"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}
