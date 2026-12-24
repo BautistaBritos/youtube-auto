@@ -1,0 +1,23 @@
+{
+ "id": "pulgar-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "pulgar",
+ "title": "El pulgar abajo de los gladiadores: nadie sabe si existió",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+18%"
+  ]
+ ],
+ "lineas": [
+  "¿El pulgar abajo de los gladiadores? Nadie sabe si existió.",
+  "Estás en el Coliseo. Perdiste la pelea, y miles de personas deciden si vivís.",
+  "Los textos romanos dicen que el público giraba el pulgar. Pero no aclaran hacia dónde.",
+  "¿Arriba? ¿Abajo? ¿De costado? Los historiadores todavía lo discuten.",
+  "Entonces, ¿de dónde salió? En mil ochocientos setenta y dos, un pintor francés lo dibujó para abajo.",
+  "Más de un siglo después, le mostraron ese cuadro a Ridley Scott. ¡Y filmó Gladiador!",
+  "Suscribite, y votá: ¿este gladiador se salva, o no?",
+  "Y si alguien te pregunta:"
+ ]
+}
