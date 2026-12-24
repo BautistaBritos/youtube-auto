@@ -75,5 +75,14 @@
       "plan": "challenger"
     }
   ],
-  "publish_at": "2027-01-04T22:00:00Z"
+  "publish_at": "2027-01-04T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "sPLCwgB6L58"
+    ],
+    "rendered_at": "2026-12-24T19:48:04Z",
+    "publish_at": {
+      "sPLCwgB6L58": "2027-01-04T22:00:00Z"
+    }
+  }
 }
