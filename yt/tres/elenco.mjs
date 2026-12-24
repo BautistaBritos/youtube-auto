@@ -5,7 +5,7 @@ const RM={color:'#f8f9fb',cuello:'#2aa6a0',vivo:'#2aa6a0',numCol:'#1b2a4a',numBo
 const BRA={color:'#1f55c4',cuello:'#f4f6fa',vivo:'#f4f6fa',numCol:'#ffffff',numBorde:'#12387f',escudo:'#ffd21f'},ENG2={color:'#f8f8f6',cuello:'#1d2c57',vivo:'#1d2c57',numCol:'#c8202c',numBorde:'#ffffff',escudo:'#1d2c57'},eng2={short:'#1d2c57',media:'#f7f7f5',vivoMedia:'#1d2c57'},bra={short:'#f4f6fa',media:'#1f55c4',vivoMedia:'#f4f6fa'};
 const FRA={color:'#f7f8fb',cuello:'#1d2c6a',vivo:'#1d2c6a',numCol:'#c9a24a',numBorde:'#1d2c6a',escudo:'#1d2c6a'},fra={short:'#f4f5f8',media:'#f7f8fb',vivoMedia:'#1d2c6a'},ITA={color:'#1f5fc8',cuello:'#f4f6fa',vivo:'#f4f6fa',numCol:'#e9c65a',numBorde:'#12387f',escudo:'#f4f6fa'},ita={short:'#f4f6fa',media:'#1f5fc8',vivoMedia:'#f4f6fa'};
 export const ELENCO={
- zidane:{piel:'#dda878',ancho:1.08,flaco:.4,pelo:{tipo:'pelado'},barba:{tipo:'corta',color:'#8a6a50'},ceja:1.2,ojos:'#4a6a4a',nariz:1.15,camiseta:{...FRA,num:'10'},...fra,botin:'#d9b24a',semilla:91},
+ zidane:{piel:'#dda878',ancho:1.08,flaco:.4,pelo:{tipo:'pelado'},ceja:1.2,ojos:'#4a6a4a',nariz:1.15,camiseta:{...FRA,num:'10'},...fra,botin:'#d9b24a',semilla:91},
  materazzi:{piel:'claro',ancho:1.1,pelo:{tipo:'corto',color:'#2a1c14'},ceja:1.2,ojos:'#3a2a1c',camiseta:{...ITA,num:'23'},...ita,botin:'#101014',semilla:92},
  italia1:{piel:'medio',pelo:{tipo:'corto',color:'#17110d'},camiseta:{...ITA,num:'5'},...ita,semilla:93},
  italia2:{piel:'claro',pelo:{tipo:'largo',color:'#3a2618'},camiseta:{...ITA,num:'21'},...ita,semilla:94},
