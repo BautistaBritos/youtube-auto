@@ -66,5 +66,14 @@
       "plan": "chaplin"
     }
   ],
-  "publish_at": "2026-12-25T21:00:00Z"
+  "publish_at": "2026-12-25T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "ohucLqoNwH8"
+    ],
+    "rendered_at": "2026-12-24T02:58:34Z",
+    "publish_at": {
+      "ohucLqoNwH8": "2026-12-25T21:00:00Z"
+    }
+  }
 }
