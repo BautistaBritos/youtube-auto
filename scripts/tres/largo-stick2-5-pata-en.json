@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-5-pata-en",
+ "escena": "pata_de_elefante",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number four. How long would you last standing next to this?",
+  "It's called the Elephant's Foot, and it sits beneath Chernobyl.",
+  "Thirty seconds: you feel nothing. But a week later, the dizziness starts.",
+  "Two minutes: your cells start to break down.",
+  "Four minutes: vomiting and fever.",
+  "Five minutes... and you have two days to live.",
+  "It's melted nuclear fuel, mixed with sand and concrete. So hard that to get a sample, they shot it with a rifle.",
+  "That was in nineteen eighty-six. Today it gives off far less radiation, but it's still down there.",
+  "And now, from the most dangerous basement... to the roof of the world."
+ ],
+ "num": 4
+}

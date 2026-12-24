@@ -1,0 +1,63 @@
+{
+ "id": "largo-stick2-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías con un tiranosaurio atrás?",
+  "¿Y en el agua del Titanic?",
+  "¿Y parado al lado de lo más peligroso de Chernóbil?",
+  "¿Y en Marte, sin traje?",
+  "Ocho lugares, y en cada uno vas a durar menos que en el anterior.",
+  "Empezamos por unos días. Y la número uno se cuenta en segundos."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "dinosaurios",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "agua-titanic",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "pata-de-elefante",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "marte",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "everest",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "vacio",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  }
+ ]
+}

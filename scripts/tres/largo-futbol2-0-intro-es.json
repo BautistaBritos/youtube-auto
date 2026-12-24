@@ -1,0 +1,63 @@
+{
+ "id": "largo-futbol2-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+9%"
+  ]
+ ],
+ "lineas": [
+  "El día que Messi dejó la Selección.",
+  "Una mordida que le hizo ganar plata a un desconocido.",
+  "Cristiano, pidiendo hamburguesas gratis.",
+  "Y los seis minutos que Brasil se quiere olvidar.",
+  "Ocho historias del fútbol que no vas a creer, y pasaron de verdad.",
+  "De la ocho a la uno. Y la número uno tiene el mejor final de todos."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "messi2016",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "mordida",
+   "k": 3,
+   "d": 1.2,
+   "v": 0.7
+  },
+  {
+   "l": 2,
+   "i": "hamburguesas",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "mineirazo",
+   "k": 3,
+   "d": 1.0,
+   "v": 1
+  },
+  {
+   "l": 4,
+   "i": "pulpo",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "messi2016",
+   "k": 2,
+   "d": 0,
+   "v": 0.7
+  }
+ ]
+}

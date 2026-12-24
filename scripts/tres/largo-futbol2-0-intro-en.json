@@ -1,0 +1,63 @@
+{
+ "id": "largo-futbol2-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "The day Messi quit Argentina.",
+  "A bite that won money for a total stranger.",
+  "Cristiano, asking for free burgers.",
+  "And the six minutes Brazil wants to forget.",
+  "Eight football stories you won't believe, and they really happened.",
+  "From eight to one. And number one has the best ending of all."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "messi2016",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "mordida",
+   "k": 3,
+   "d": 1.2,
+   "v": 0.7
+  },
+  {
+   "l": 2,
+   "i": "hamburguesas",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "mineirazo",
+   "k": 3,
+   "d": 1.0,
+   "v": 1
+  },
+  {
+   "l": 4,
+   "i": "pulpo",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "messi2016",
+   "k": 2,
+   "d": 0,
+   "v": 0.7
+  }
+ ]
+}

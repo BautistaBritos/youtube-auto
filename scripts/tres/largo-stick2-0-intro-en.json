@@ -1,0 +1,63 @@
+{
+ "id": "largo-stick2-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last with a T-rex behind you?",
+  "And in the Titanic's water?",
+  "And standing next to the most dangerous thing in Chernobyl?",
+  "And on Mars, without a suit?",
+  "Eight places, and in each one you'll last less than in the one before.",
+  "We start with a few days. And number one is counted in seconds."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "dinosaurios",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "agua-titanic",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "pata-de-elefante",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "marte",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "everest",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "vacio",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-3-pompeya-en",
+ "escena": "pompeya",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number six. How long would you last in Pompeii on eruption day?",
+  "Just after midday, Vesuvius explodes... and the sky turns black.",
+  "First hour: it rains stones. They're light, but they never stop.",
+  "Five hours: roofs collapse under the weight.",
+  "Choose fast: do you hide, or do you run?",
+  "If you hid, you lost. At dawn, a burning cloud arrives, faster than a car.",
+  "But many of those who ran as soon as it started... made it out.",
+  "Think about it: which one did you choose?",
+  "Here you had less than a day. From now on, we count in minutes."
+ ],
+ "num": 6
+}

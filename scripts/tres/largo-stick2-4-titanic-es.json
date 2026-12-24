@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-4-titanic-es",
+ "escena": "agua_titanic",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número cinco. ¿Cuánto durarías en el agua del Titanic?",
+  "Esa noche el mar estaba a dos grados bajo cero. Tan salado, que ni se congelaba.",
+  "Primer minuto: el frío te corta la respiración.",
+  "Diez minutos: los brazos y las piernas ya no te responden.",
+  "Media hora: se te cierran los ojos.",
+  "Por eso casi nadie sobrevivió en el agua. Y casi ningún bote volvió a buscarlos.",
+  "Pero el panadero del barco, Charles Joughin, juró que aguantó dos horas. Y vivió para contarlo.",
+  "Si vos también llegaste hasta acá, suscribite: ya sobreviviste a la mitad.",
+  "Lo que viene ahora no se ve, no se huele y no se siente."
+ ],
+ "num": 5
+}

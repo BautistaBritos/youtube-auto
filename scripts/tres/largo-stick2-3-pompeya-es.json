@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick2-3-pompeya-es",
+ "escena": "pompeya",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número seis. ¿Cuánto durarías en Pompeya el día del volcán?",
+  "Pasado el mediodía, el Vesubio explota... y el cielo se pone negro.",
+  "Primera hora: llueven piedras. Son livianas, pero no paran.",
+  "Cinco horas: los techos se hunden por el peso.",
+  "Elegí rápido: ¿te escondés o corrés?",
+  "Si te escondiste, perdiste. Al amanecer llega una nube ardiente, más rápida que un auto.",
+  "Pero muchos de los que corrieron apenas empezó... se salvaron.",
+  "Pensalo: ¿qué elegiste vos?",
+  "Acá tenías menos de un día. De ahora en más, se cuenta en minutos."
+ ],
+ "num": 6
+}
