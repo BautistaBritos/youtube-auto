@@ -7,12 +7,25 @@ import json
 from pathlib import Path
 
 
+# términos del nicho para completar las etiquetas hasta ~450 caracteres (después de las propias del tema)
+EXTRA = {
+    "futbol-es": "futbol, historias de futbol, datos de futbol, curiosidades del futbol, futbol mundial, leyendas del futbol, momentos historicos del futbol, champions league, mundial, shorts de futbol",
+    "futbol-en": "football, soccer, football stories, soccer history, football legends, football moments, world cup, champions league, football shorts, soccer shorts, football trivia",
+    "stickman-es": "historia, curiosidades historicas, sabias que, historia en un minuto, datos historicos, historia universal, cultura general, animacion, historia divertida, shorts de historia",
+    "stickman-en": "history, history in one minute, did you know, world history, historical facts, fun history, history explained, animation, general knowledge, history shorts, weird history",
+    "anime-es": "anime, curiosidades, datos curiosos de anime, animes famosos, manga y anime, sabias que anime, historia del anime, anime shorts, mangaka, noticias de anime, animacion 3d",
+    "anime-en": "anime, anime facts you didn't know, famous anime, manga facts, anime history, mangaka, anime shorts, anime explained, anime stories, did you know anime, 3d animation",
+    "misterios-es": "misterios, historia, misterios sin resolver, casos sin resolver, enigmas, documental, historia oculta, fotos historicas, sabias que, shorts de misterio",
+    "misterios-en": "mystery, history, unsolved mysteries, mysteries, hidden history, documentary, historical photos, did you know, mystery shorts, true mysteries",
+}
+
+
 def encolar(id_, fecha, hook, desc, q, hs, tg, hora=None, titulo=None, carpeta="queue", serie=None):
     d = json.loads(Path(f"scripts/tres/{id_}.json").read_text(encoding="utf-8"))
     titulo, n, tags = titulo or d["title"], 0, []
-    for t in (x.strip() for x in tg.split(",")):
+    for t in (x.strip() for x in (tg + "," + EXTRA.get(d["channel"], "")).split(",")):
         k = len(t) + (2 if " " in t else 0) + 1
-        if n + k <= 470:
+        if t and t not in tags and n + k <= 460:
             tags.append(t)
             n += k
     hs = hs.split()

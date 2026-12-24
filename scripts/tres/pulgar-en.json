@@ -1,0 +1,23 @@
+{
+ "id": "pulgar-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "pulgar",
+ "title": "The Gladiator Thumbs Down: Nobody Knows If It Was Real",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "lineas": [
+  "The gladiator thumbs down? Nobody knows if it was real.",
+  "You are in the Colosseum. You lost the fight, and thousands of people decide if you live.",
+  "Roman texts say the crowd turned their thumbs. But they never say which way.",
+  "Up? Down? Sideways? Historians still argue about it.",
+  "So where did it come from? In eighteen seventy-two, a French painter drew it pointing down.",
+  "More than a century later, someone showed that painting to Ridley Scott. And he made Gladiator!",
+  "Subscribe, and vote: does this gladiator live, or not?",
+  "And if anyone ever asks you about"
+ ]
+}
