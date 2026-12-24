@@ -1,0 +1,24 @@
+{
+ "id": "conejos-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "conejos",
+ "title": "El día que Napoleón huyó de un ejército de conejos",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Napoleón tuvo que escapar de unos conejos.",
+  "Mil ochocientos siete. Napoleón acaba de firmar la paz con Rusia, y lo festeja con una cacería.",
+  "Su mano derecha, el mariscal Berthier, junta cientos de conejos. Algunos dicen que fueron tres mil.",
+  "Pero comete un error: no son salvajes, son de granja. Cuando los sueltan, no escapan.",
+  "Ven a Napoleón, creen que les trae la comida, ¡y se le van todos encima!",
+  "Los espantan a latigazos, pero vuelven. Suscribite, que falta el final.",
+  "Napoleón corre hasta su carruaje, y lo siguen hasta ahí. Lo contó en sus memorias un general que odiaba a Berthier.",
+  "¿Historia real o puro chisme? Comentalo.",
+  "Porque, según ese libro,"
+ ]
+}
