@@ -1,0 +1,77 @@
+{
+  "id": "2027-01-01-3d-pickles-es",
+  "channel": "futbol-es",
+  "engine": "tres",
+  "title": "Robaron la Copa del Mundo y la encontró un perro",
+  "description": "Londres, 1966: a cuatro meses del Mundial, alguien se roba la Copa Jules Rimet de una exposición. Una semana después, un perro llamado Pickles la encuentra envuelta en diario mientras paseaba con su dueño, David Corbett. En 1983 la robaron de nuevo, en Río de Janeiro, y nunca la recuperaron.",
+  "comment_q": "¿Vos dónde creés que está la Copa: la fundieron o alguien la tiene?",
+  "hashtags": [
+    "#mundial",
+    "#copadelmundo",
+    "#futbol",
+    "#pickles",
+    "#julesrimet",
+    "#perro",
+    "#inglaterra1966",
+    "#brasil",
+    "#historiasdefutbol",
+    "#futbolcurioso",
+    "#historiareal",
+    "#sabiasque",
+    "#datoscuriosos",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "copa del mundo robada",
+    "copa jules rimet",
+    "pickles",
+    "perro pickles",
+    "mundial 1966",
+    "inglaterra 1966",
+    "robo de la copa del mundo",
+    "jules rimet robada en brasil",
+    "1983",
+    "historia de los mundiales",
+    "historias de futbol",
+    "curiosidades de futbol",
+    "mundial",
+    "copa del mundo",
+    "futbol oculto",
+    "futbol",
+    "datos de futbol",
+    "curiosidades del futbol",
+    "futbol mundial",
+    "leyendas del futbol",
+    "momentos historicos del futbol",
+    "champions league",
+    "shorts de futbol"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Robaron la Copa del Mundo y la encontró un perro",
+      "hook": "¡LA ENCONTRÓ ÉL!",
+      "description": "Londres, 1966: a cuatro meses del Mundial, alguien se roba la Copa Jules Rimet de una exposición. Una semana después, un perro llamado Pickles la encuentra envuelta en diario mientras paseaba con su dueño, David Corbett. En 1983 la robaron de nuevo, en Río de Janeiro, y nunca la recuperaron.",
+      "comment_q": "¿Vos dónde creés que está la Copa: la fundieron o alguien la tiene?",
+      "escena": "pickles",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Robaron la Copa del Mundo, y la encontró un perro.",
+        "Londres, mil novecientos sesenta y seis. Faltan cuatro meses para el Mundial, y la Copa está en una exposición.",
+        "Un domingo, alguien abre la vitrina y se la lleva. Los guardias no vieron nada.",
+        "Piden quince mil libras de rescate. La policía atrapa a un hombre, pero la Copa no aparece.",
+        "Una semana después, un perro llamado Pickles sale a pasear y huele un paquete envuelto en diario. ¡Era la Copa!",
+        "Al dueño lo investigaron, y era inocente. Suscribite, que falta lo peor.",
+        "En mil novecientos ochenta y tres la robaron otra vez, en Brasil. Y esa Copa nunca más apareció.",
+        "¿Vos dónde creés que está? Comentalo.",
+        "Pero la primera vez,"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-01T16:00:00Z"
+}

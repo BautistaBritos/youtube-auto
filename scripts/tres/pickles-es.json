@@ -1,0 +1,24 @@
+{
+ "id": "pickles-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "pickles",
+ "title": "Robaron la Copa del Mundo y la encontró un perro",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Robaron la Copa del Mundo, y la encontró un perro.",
+  "Londres, mil novecientos sesenta y seis. Faltan cuatro meses para el Mundial, y la Copa está en una exposición.",
+  "Un domingo, alguien abre la vitrina y se la lleva. Los guardias no vieron nada.",
+  "Piden quince mil libras de rescate. La policía atrapa a un hombre, pero la Copa no aparece.",
+  "Una semana después, un perro llamado Pickles sale a pasear y huele un paquete envuelto en diario. ¡Era la Copa!",
+  "Al dueño lo investigaron, y era inocente. Suscribite, que falta lo peor.",
+  "En mil novecientos ochenta y tres la robaron otra vez, en Brasil. Y esa Copa nunca más apareció.",
+  "¿Vos dónde creés que está? Comentalo.",
+  "Pero la primera vez,"
+ ]
+}
