@@ -1,0 +1,78 @@
+{
+  "id": "2027-01-05-3d-fideos-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "Marco Polo no llevó los fideos de China a Italia",
+  "description": "Marco Polo volvió a Venecia en 1295, pero en Italia ya se comía pasta: en 1154 el geógrafo Al-Idrisi escribió que en Trabia, Sicilia, la fabricaban y la exportaban, y en Génova un inventario de 1279 menciona una canasta de macarrones. El cuento lo hizo famoso una revista de fabricantes de fideos de Estados Unidos, el Macaroni Journal.",
+  "comment_q": "¿Fideos con salsa o con manteca?",
+  "hashtags": [
+    "#marcopolo",
+    "#fideos",
+    "#pasta",
+    "#italia",
+    "#china",
+    "#historia",
+    "#sicilia",
+    "#stickman",
+    "#mitos",
+    "#curiosidades",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#comida",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "marco polo",
+    "fideos",
+    "pasta italiana",
+    "quien invento los fideos",
+    "origen de la pasta",
+    "marco polo china",
+    "historia de la pasta",
+    "sicilia",
+    "genova",
+    "macarrones",
+    "mitos de la historia",
+    "mentiras de la historia",
+    "datos curiosos",
+    "historia de la comida",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Marco Polo no llevó los fideos de China a Italia",
+      "hook": "¡MENTIRA!",
+      "description": "Marco Polo volvió a Venecia en 1295, pero en Italia ya se comía pasta: en 1154 el geógrafo Al-Idrisi escribió que en Trabia, Sicilia, la fabricaban y la exportaban, y en Génova un inventario de 1279 menciona una canasta de macarrones. El cuento lo hizo famoso una revista de fabricantes de fideos de Estados Unidos, el Macaroni Journal.",
+      "comment_q": "¿Fideos con salsa o con manteca?",
+      "escena": "fideos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Marco Polo no llevó los fideos de China a Italia.",
+        "Te lo contaron mil veces: viaja a China, prueba los fideos y los trae en el barco.",
+        "¿El problema? Volvió en mil doscientos noventa y cinco, ¡y en Italia ya comían fideos!",
+        "Un siglo antes de que él naciera, un geógrafo escribió que en Sicilia los fabricaban y los mandaban en barco a todos lados.",
+        "Y en Génova anotaron las cosas que dejó un soldado: ¡una canasta de macarrones! Suscribite.",
+        "¿Y de dónde salió el cuento? ¡De una revista de fabricantes de fideos de Estados Unidos!",
+        "¿Fideos con salsa o con manteca? Comentalo.",
+        "Y en la próxima cena, contales a todos:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-05T21:00:00Z"
+}

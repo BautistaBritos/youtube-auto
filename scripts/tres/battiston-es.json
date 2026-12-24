@@ -1,0 +1,23 @@
+{
+ "id": "battiston-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "battiston",
+ "title": "Dejó inconsciente a un rival en un Mundial y no hubo ni falta",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este arquero dejó inconsciente a un rival, ¡y no cobraron ni falta!",
+  "Mundial de mil novecientos ochenta y dos. Semifinal: Francia contra Alemania.",
+  "Battiston queda solo frente al arco. Sale Schumacher, salta de costado, ¡y se lo lleva puesto!",
+  "Perdió dos dientes, se lastimó una vértebra y se lo llevaron en camilla.",
+  "¿Roja? ¿Amarilla? ¿Penal? Suscribite. El árbitro cobró, ¡saque de arco!",
+  "Y lo peor: fueron a los penales, ¿y quién atajó dos? ¡Schumacher! Alemania, a la final.",
+  "¿Roja directa o jugada normal? Comentalo.",
+  "Todavía no lo pueden creer en Francia:"
+ ]
+}
