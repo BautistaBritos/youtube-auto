@@ -74,5 +74,14 @@
       "credits": []
     }
   ],
-  "publish_at": "2026-12-30T22:30:00Z"
+  "publish_at": "2026-12-30T22:30:00Z",
+  "result": {
+    "short_ids": [
+      "lugfarOKVvg"
+    ],
+    "rendered_at": "2026-12-24T17:41:18Z",
+    "publish_at": {
+      "lugfarOKVvg": "2026-12-30T22:30:00Z"
+    }
+  }
 }
