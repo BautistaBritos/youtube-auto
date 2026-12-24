@@ -29,7 +29,7 @@ export const POSES={
  caido:{lean:-80,head:[30,0],aL:[-10,75,25],aR:[-10,70,25],lL:[70,16,50],lR:[82,14,22]},
  estira:{lean:62,head:[-40,0],aL:[160,18,8],aR:[150,26,12],lL:[-8,12,22],lR:[-18,14,38]},
 };
-export function mezcla(a,b,u){const f=(x,y)=>x===undefined?y:y===undefined?x:Array.isArray(x)?x.map((v,i)=>lerp(v,y[i],u)):lerp(x,y,u);const o={};for(const k of new Set([...Object.keys(a),...Object.keys(b)]))o[k]=f(a[k]??(typeof b[k]==='number'?0:undefined),b[k]??(typeof a[k]==='number'?0:undefined));return o}
+export function mezcla(a,b,u){const f=(x,y)=>x===undefined?y:y===undefined?x:Array.isArray(x)?Array.from({length:Math.max(x.length,y.length)},(_,i)=>lerp(x[i]??0,y[i]??0,u)):lerp(x,y,u);const o={};for(const k of new Set([...Object.keys(a),...Object.keys(b)]))o[k]=f(a[k]??(typeof b[k]==='number'?0:undefined),b[k]??(typeof a[k]==='number'?0:undefined));return o}
 export function correr(ph,k=1){ // ciclo de carrera; k = intensidad (0 trote, 1 pique)
   const s=Math.sin(ph),c=Math.cos(ph),A=lerp(26,54,k),leg=(s,c)=>[A*s+10*k+3,4,14+lerp(40,96,k)*Math.pow(Math.max(0,c),1.25)+10*Math.max(0,-s)];
   return{lean:lerp(6,17,k),tw:-9*s*k,roll:3*c,head:[-8*k,0],aL:[-lerp(24,58,k)*s+4,10,lerp(50,88,k)],aR:[lerp(24,58,k)*s+4,10,lerp(50,88,k)],lL:leg(s,c),lR:leg(-s,-c),fly:lerp(.01,.07,k)*Math.pow(Math.abs(Math.cos(ph)),2),pie:[18*Math.max(0,-s)*k,18*Math.max(0,s)*k]}}

@@ -1,0 +1,23 @@
+{
+ "id": "pele-en",
+ "lang": "en",
+ "channel": "futbol-en",
+ "escena": "pele_guerra",
+ "title": "Did Pelé Really Stop a War Just by Playing Football?",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "They say Pelé stopped a war with a football match.",
+  "Nigeria, nineteen sixty-nine. The country is torn in two by a civil war.",
+  "And right there lands Santos, with Pelé, the best player in the world.",
+  "The legend says both sides put down their guns for forty-eight hours... just to watch him!",
+  "But a researcher checked the newspapers from those days. And the truce? It is not there.",
+  "Not even Pelé told it in his first book. He only told it thirty years later.",
+  "Subscribe and tell me: do you believe the legend?",
+  "Because even today,"
+ ]
+}
