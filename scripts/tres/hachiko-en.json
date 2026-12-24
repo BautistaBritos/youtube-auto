@@ -1,0 +1,26 @@
+{
+ "id": "hachiko-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "hachiko",
+ "title": "Hachiko Waited at a Station for Almost 10 Years",
+ "lineas": [
+  "This dog waited almost ten years for his dead owner.",
+  "His name was Hachiko. Every afternoon he went to Shibuya Station, in Tokyo, to meet Professor Ueno.",
+  "On May twenty first, nineteen twenty five, the professor never got off the train. He had died at work.",
+  "Hachiko did not know. He came back the next day. And the next. And the next.",
+  "Months went by, and then years. Subscribe, because what comes next is incredible.",
+  "A newspaper told his story, and all of Japan got to know him. They built him a statue, and he was there at the unveiling!",
+  "A year later, he was found dead on a street in Shibuya. He was eleven years old.",
+  "Today, his remains lie next to his owner's. Together, at last.",
+  "Do you have a dog this loyal? Tell me their name.",
+  "Because a hundred years ago,"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}
