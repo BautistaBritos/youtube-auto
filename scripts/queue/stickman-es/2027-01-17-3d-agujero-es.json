@@ -1,0 +1,83 @@
+{
+  "id": "2027-01-17-3d-agujero-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías cayendo en un agujero negro?",
+  "description": "Según la NASA, si caés en un agujero negro supermasivo como el del centro de nuestra galaxia, después de cruzar el horizonte te quedan unos 12,8 segundos antes de la espaguetización. En uno chico, de masa estelar, la gravedad te estira antes de llegar al borde. De ahí no sale ni la luz, y quien mira desde afuera te ve caer cada vez más lento hasta quedar congelado.",
+  "comment_q": "¿Vos entrarías para saber qué hay adentro?",
+  "hashtags": [
+    "#agujeronegro",
+    "#espacio",
+    "#nasa",
+    "#universo",
+    "#cuantodurarias",
+    "#ciencia",
+    "#astronomia",
+    "#galaxia",
+    "#espaguetizacion",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "agujero negro",
+    "que pasa si caes en un agujero negro",
+    "cuanto durarias",
+    "cuanto durarias en un agujero negro",
+    "espaguetizacion",
+    "nasa",
+    "horizonte de sucesos",
+    "sagitario a",
+    "espacio",
+    "universo",
+    "astronomia",
+    "ciencia",
+    "datos curiosos",
+    "curiosidades",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías cayendo en un agujero negro?",
+      "hook": "¡12 SEGUNDOS!",
+      "description": "Según la NASA, si caés en un agujero negro supermasivo como el del centro de nuestra galaxia, después de cruzar el horizonte te quedan unos 12,8 segundos antes de la espaguetización. En uno chico, de masa estelar, la gravedad te estira antes de llegar al borde. De ahí no sale ni la luz, y quien mira desde afuera te ve caer cada vez más lento hasta quedar congelado.",
+      "comment_q": "¿Vos entrarías para saber qué hay adentro?",
+      "escena": "agujero",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías cayendo en un agujero negro?",
+        "Depende del tamaño. Si es chico, ni llegás al borde: la gravedad te estira como un fideo.",
+        "Los científicos lo llaman espaguetización. Y no es un chiste.",
+        "Pero si es gigante, como el del centro de nuestra galaxia, cruzás el borde, ¡y no sentís nada!",
+        "Y ahí arranca el reloj: según la NASA, te quedan unos doce segundos. Suscribite, que falta lo más raro.",
+        "¿Podés escapar? No. De ahí no sale ni la luz.",
+        "Y desde afuera, tus amigos te ven caer cada vez más lento, hasta que quedás congelado.",
+        "¿Vos entrarías, para saber qué hay adentro? Comentalo.",
+        "Pero antes, pensalo bien:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 10
+  },
+  "publish_at": "2027-01-17T21:00:00Z"
+}
