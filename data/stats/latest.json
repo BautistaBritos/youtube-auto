@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:57Z",
+ "generated": "2026-12-24T15:59Z",
  "channels": {
   "anime-en": {
    "subs": 29,
@@ -160,7 +160,7 @@
      "title": "Whitebeard, Ace, Luffy and Goku: 4 Fights Fans Still Argue About",
      "published": "2026-12-21T19:12:43Z",
      "secs": 203,
-     "views": 71,
+     "views": 70,
      "likes": 0,
      "comments": 1,
      "privacy": "public",
@@ -444,7 +444,7 @@
   },
   "anime-es": {
    "subs": 0,
-   "views": 25,
+   "views": 26,
    "videos": [
     {
      "id": "iWb5pm9cGAs",
@@ -1683,11 +1683,11 @@
      "lang": "en"
     },
     {
-     "id": "KQrKV3Bxgao",
-     "title": "Neymar Cost €222 Million and Nobody Has Paid More Since #shorts",
-     "published": "2026-12-22T14:05:37Z",
-     "secs": 39,
-     "views": 147,
+     "id": "4_RmY1Yu2Iw",
+     "title": "Maradona vs 5 Englishmen: the goal of the century in 3D #shorts",
+     "published": "2026-12-24T14:40:26Z",
+     "secs": 35,
+     "views": 155,
      "likes": 1,
      "comments": 1,
      "privacy": "public",
@@ -1698,11 +1698,11 @@
      "lang": "en"
     },
     {
-     "id": "4_RmY1Yu2Iw",
-     "title": "Maradona vs 5 Englishmen: the goal of the century in 3D #shorts",
-     "published": "2026-12-24T14:40:26Z",
-     "secs": 35,
-     "views": 145,
+     "id": "KQrKV3Bxgao",
+     "title": "Neymar Cost €222 Million and Nobody Has Paid More Since #shorts",
+     "published": "2026-12-22T14:05:37Z",
+     "secs": 39,
+     "views": 147,
      "likes": 1,
      "comments": 1,
      "privacy": "public",
@@ -3645,21 +3645,6 @@
      "lang": "en"
     },
     {
-     "id": "F28Ui0-h8WI",
-     "title": "On Christmas Eve 1968, a Billion People Heard From the Moon #shorts",
-     "published": "2026-12-23T14:41:01Z",
-     "secs": 32,
-     "views": 20,
-     "likes": 1,
-     "comments": 1,
-     "privacy": "public",
-     "upload": "processed",
-     "kids": false,
-     "rejection": null,
-     "region": null,
-     "lang": "en"
-    },
-    {
      "id": "wV82OSBZH2c",
      "title": "The Real Exorcist Boy: His Name Came Out in 2021 #shorts",
      "published": "2026-12-16T09:03:56Z",
@@ -3673,6 +3658,21 @@
      "rejection": null,
      "region": null,
      "lang": "en-US"
+    },
+    {
+     "id": "F28Ui0-h8WI",
+     "title": "On Christmas Eve 1968, a Billion People Heard From the Moon #shorts",
+     "published": "2026-12-23T14:41:01Z",
+     "secs": 32,
+     "views": 19,
+     "likes": 1,
+     "comments": 1,
+     "privacy": "public",
+     "upload": "processed",
+     "kids": false,
+     "rejection": null,
+     "region": null,
+     "lang": "en"
     },
     {
      "id": "23hWeXWmyWU",
@@ -6348,12 +6348,12 @@
      "lang": "es"
     },
     {
-     "id": "WvV2rFIb8qY",
-     "title": "¿Sobrevivirías al Apolo 13? Se les acababa el aire #shorts",
-     "published": "2026-12-19T05:00:46Z",
-     "secs": 41,
+     "id": "YW7bHRPOGgg",
+     "title": "María Antonieta nunca dijo «que coman pasteles» #shorts",
+     "published": "2026-12-20T17:01:24Z",
+     "secs": 32,
      "views": 1013,
-     "likes": 12,
+     "likes": 6,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -6363,12 +6363,12 @@
      "lang": "es"
     },
     {
-     "id": "YW7bHRPOGgg",
-     "title": "María Antonieta nunca dijo «que coman pasteles» #shorts",
-     "published": "2026-12-20T17:01:24Z",
-     "secs": 32,
-     "views": 1012,
-     "likes": 6,
+     "id": "WvV2rFIb8qY",
+     "title": "¿Sobrevivirías al Apolo 13? Se les acababa el aire #shorts",
+     "published": "2026-12-19T05:00:46Z",
+     "secs": 41,
+     "views": 1013,
+     "likes": 12,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -6532,7 +6532,7 @@
      "title": "¿Cuánto durarías frente a la Pata de Elefante de Chernóbil? #shorts",
      "published": "2026-12-24T12:04:20Z",
      "secs": 30,
-     "views": 852,
+     "views": 879,
      "likes": 8,
      "comments": 1,
      "privacy": "public",
@@ -6727,7 +6727,7 @@
      "title": "¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí #shorts",
      "published": "2026-12-22T12:06:13Z",
      "secs": 38,
-     "views": 729,
+     "views": 730,
      "likes": 8,
      "comments": 1,
      "privacy": "public",
@@ -6758,7 +6758,7 @@
      "published": "2026-12-24T12:19:07Z",
      "secs": 40,
      "views": 629,
-     "likes": 8,
+     "likes": 9,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
