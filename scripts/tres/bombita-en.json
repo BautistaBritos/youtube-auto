@@ -1,0 +1,23 @@
+{
+ "id": "bombita-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "bombita",
+ "title": "Edison Didn't Invent the Light Bulb: What He Really Did",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "Edison did not invent the light bulb.",
+  "More than seventy years earlier, an Englishman, Humphry Davy, had already made electricity glow.",
+  "More inventors came later, but every lamp had a problem: it was too expensive, or it burned out right away.",
+  "What Edison did was look for a filament that could last. His team tested thousands of materials: even plants!",
+  "And which one won? Subscribe and take a guess. Bamboo: it lasted more than a thousand hours.",
+  "But another inventor, Joseph Swan, had a lamp that was almost the same. And what did they do? They ended up starting a company together.",
+  "So who was the genius, Edison or Swan? Comment below.",
+  "And when you turn on the light, remember:"
+ ]
+}
