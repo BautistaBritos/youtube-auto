@@ -1,0 +1,23 @@
+{
+ "id": "primo-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "primo",
+ "title": "Llegó a la Premier diciendo que era primo de Weah, y era mentira",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Este tipo jugó en la Premier League gracias a una mentira.",
+  "Mil novecientos noventa y seis. Suena el teléfono en el Southampton: dicen que llama George Weah, el Balón de Oro.",
+  "Recomienda a su primo, Ali Dia. Dice que es un crack. ¡Y le dan contrato por un mes!",
+  "A los pocos días se lesiona Le Tissier, la figura del equipo. ¿Y quién entra? ¡El primo!",
+  "Corría para cualquier lado, como perdido. Suscribite. Jugó tan mal, que lo sacaron antes del final.",
+  "¿Y Weah? No tenía ni idea de quién era. ¡Nunca fue su primo!",
+  "¿Vos te animarías a mentir así para jugar en primera? Comentalo.",
+  "Porque aunque no lo creas,"
+ ]
+}

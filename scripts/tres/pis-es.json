@@ -1,0 +1,23 @@
+{
+ "id": "pis-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "pis",
+ "title": "En la antigua Roma había un impuesto al pis, y era un negocio",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "En la antigua Roma había un impuesto al pis.",
+  "En las calles había vasijas para que la gente hiciera ahí. ¿Y sabés para qué lo juntaban?",
+  "¡Para lavar la ropa! El pis viejo tiene amoníaco, y saca las manchas. Lo pisaban descalzos.",
+  "Y algunos hasta se blanqueaban los dientes con eso. ¡Puaj! Suscribite, si vos usás pasta de dientes.",
+  "El emperador Vespasiano vio el negocio: el que compraba pis, ¡pagaba impuesto!",
+  "Su hijo Tito se quejó: ¡qué asco! Entonces le puso una moneda en la nariz. ¿Tiene olor? No. Y sin embargo, viene del pis.",
+  "Por eso se dice que el dinero no tiene olor. ¿Vos qué impuesto ridículo pondrías? Comentalo.",
+  "Y todo porque"
+ ]
+}

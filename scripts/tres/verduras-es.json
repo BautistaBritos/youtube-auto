@@ -1,0 +1,23 @@
+{
+ "id": "verduras-es",
+ "lang": "es",
+ "channel": "anime-es",
+ "escena": "verduras",
+ "title": "Los guerreros de Dragon Ball tienen nombre de verdura",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Los guerreros de Dragon Ball tienen nombre de verdura.",
+  "Vegeta viene de vegetal. Y Kakaroto, el verdadero nombre de Goku, viene de carrot: ¡zanahoria!",
+  "Raditz es un rabanito. Nappa, un repollo chino. ¿Y Broly? ¡Un brócoli!",
+  "¿Y saiyajin? En japonés, verdura se dice yasai. Dale vuelta las sílabas: ¡saiya!",
+  "Suscribite, que falta lo mejor. ¿Quién es el peor enemigo de las verduras? ¡Freezer, el congelador!",
+  "Y Bulma es una bombacha. En serio: viene de bloomers. ¿Y su hijo Trunks? ¡Un calzoncillo!",
+  "¿Cuál te sorprendió más? Comentalo.",
+  "Y ya nunca vas a poder olvidarlo:"
+ ]
+}
