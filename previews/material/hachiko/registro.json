@@ -1,8 +1,68 @@
 {
- "ia": {},
+ "ia": {
+  "r-espera.jpg": "ok form 1.9s 738 KB",
+  "r-profesor.jpg": "ok form 2.3s 810 KB",
+  "r-puerta.jpg": "ok form 2.1s 782 KB",
+  "r-lluvia.jpg": "ok form 2.3s 850 KB",
+  "r-nieve.jpg": "ok form 2.6s 746 KB",
+  "r-diario.jpg": "ok form 2.3s 811 KB",
+  "r-flores.jpg": "ok form 2.8s 836 KB"
+ },
  "commons": {
-  "Hachiko dog": [],
-  "Hachiko 1934": [],
+  "Hachiko dog": [
+   {
+    "archivo": "hachiko-dog-1.jpg",
+    "titulo": "File:Faithful Dog Hachiko Photo.png",
+    "licencia": "Public domain",
+    "ancho": 1173,
+    "alto": 1496,
+    "autor": "Unknown",
+    "fecha": "circa 1934date QS:P,+1934-00-00T00:00:00",
+    "desc": "Photo of the faithful dog Hachiko (chūken Hachikō (忠犬ハチ公)). Hachiko (1923-1935) was a famous Akita dog born in Akita Prefecture, remembered for his remarkable loyalty to his owner, Hidesaburō Ueno, long past Ueno's death."
+   },
+   {
+    "archivo": "hachiko-dog-2.jpg",
+    "titulo": "File:Chuken Hachiko with Hamano Family.png",
+    "licencia": "Public domain",
+    "ancho": 1200,
+    "alto": 900,
+    "autor": "Unknown",
+    "fecha": "before 1925",
+    "desc": "A nervous Hamano family dressed up for a commemorative photo with the faithful dog Hachiko."
+   },
+   {
+    "archivo": "hachiko-dog-3.jpg",
+    "titulo": "File:Death of Hachiko - Last Photo.jpg",
+    "licencia": "Public domain",
+    "ancho": 700,
+    "alto": 544,
+    "autor": "Shibuya Folk and Literary Shirane Memorial Museum",
+    "fecha": "1935-03-08",
+    "desc": "Praying for recently deceased “Chuken Hachiko” (Loyal Dog Hachiko) in Tokyo's Shibuya Station baggage room on March 8, 1935. Hidesaburo Ueno's widow, Yaeko, is in the front row, second from the right. The photo was published the next day in the Yamato Shimbun."
+   },
+   {
+    "archivo": "hachiko-dog-4.jpg",
+    "titulo": "File:Hachiko Stuffed specimen.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2400,
+    "alto": 2400,
+    "autor": "Momotarou2012",
+    "fecha": "2013-02-16",
+    "desc": "Stuffed specimen of Hachiko, Akita dog. Exhibit in the National Museum of Nature and Science, Tokyo, Japan."
+   }
+  ],
+  "Hachiko 1934": [
+   {
+    "archivo": "hachiko-1934-1.jpg",
+    "titulo": "File:Faithful Dog Hachiko Photo.png",
+    "licencia": "Public domain",
+    "ancho": 1173,
+    "alto": 1496,
+    "autor": "Unknown",
+    "fecha": "circa 1934date QS:P,+1934-00-00T00:00:00",
+    "desc": "Photo of the faithful dog Hachiko (chūken Hachikō (忠犬ハチ公)). Hachiko (1923-1935) was a famous Akita dog born in Akita Prefecture, remembered for his remarkable loyalty to his owner, Hidesaburō Ueno, long past Ueno's death."
+   }
+  ],
   "Hachikō statue Shibuya": [
    {
     "archivo": "hachik-statue-shibuya-1.jpg",
