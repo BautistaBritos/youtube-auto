@@ -77,5 +77,14 @@
     "name": "How Long Would You Last?",
     "n": 13
   },
-  "publish_at": "2027-01-08T17:00:00Z"
+  "publish_at": "2027-01-08T17:00:00Z",
+  "result": {
+    "short_ids": [
+      "XbTRrekCeFg"
+    ],
+    "rendered_at": "2026-12-25T01:35:40Z",
+    "publish_at": {
+      "XbTRrekCeFg": "2027-01-08T17:00:00Z"
+    }
+  }
 }
