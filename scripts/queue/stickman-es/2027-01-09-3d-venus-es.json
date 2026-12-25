@@ -1,0 +1,82 @@
+{
+  "id": "2027-01-09-3d-venus-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías en Venus? Un robot aguantó 127 minutos",
+  "description": "La superficie de Venus está a unos 460 grados y la presión es la misma que a 900 metros bajo el mar. El 1 de marzo de 1982 bajó la sonda soviética Venera 13: estaba hecha para durar 32 minutos, aguantó 127 y mandó las primeras fotos en color del suelo de Venus. La lluvia de ácido sulfúrico se evapora antes de tocar el piso. Un trabajo de estudiantes de la Universidad de Leicester calculó que una persona sin traje duraría menos de un minuto.",
+  "comment_q": "¿A dónde irías: a Marte o a Venus?",
+  "hashtags": [
+    "#venus",
+    "#venera13",
+    "#planetas",
+    "#espacio",
+    "#astronomia",
+    "#sistemasolar",
+    "#supervivencia",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "venus",
+    "venera 13",
+    "superficie de venus",
+    "fotos de venus",
+    "temperatura de venus",
+    "lluvia acida venus",
+    "planetas",
+    "sonda sovietica",
+    "sin traje espacial",
+    "sistema solar",
+    "cuanto durarias",
+    "historia real",
+    "datos curiosos",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías en Venus? Un robot aguantó 127 minutos",
+      "hook": "¡127 MINUTOS!",
+      "description": "La superficie de Venus está a unos 460 grados y la presión es la misma que a 900 metros bajo el mar. El 1 de marzo de 1982 bajó la sonda soviética Venera 13: estaba hecha para durar 32 minutos, aguantó 127 y mandó las primeras fotos en color del suelo de Venus. La lluvia de ácido sulfúrico se evapora antes de tocar el piso. Un trabajo de estudiantes de la Universidad de Leicester calculó que una persona sin traje duraría menos de un minuto.",
+      "comment_q": "¿A dónde irías: a Marte o a Venus?",
+      "escena": "venus",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías en Venus?",
+        "El suelo está a cuatrocientos sesenta grados. Ahí, el plomo es sopa.",
+        "Y el aire te aplasta como si estuvieras a novecientos metros bajo el mar.",
+        "¿Vos, sin traje? Menos de un minuto, según un cálculo de la Universidad de Leicester.",
+        "En mil novecientos ochenta y dos bajó un robot soviético, hecho para aguantar media hora. Suscribite, que ahora viene lo increíble.",
+        "¡Aguantó ciento veintisiete minutos! Y mandó las primeras fotos en color de Venus.",
+        "Y sí, ahí llueve ácido. Pero hace tanto calor que se evapora antes de tocar el piso.",
+        "¿Vos a dónde irías, a Marte o a Venus? Comentalo.",
+        "Pero ojo, porque si elegís mal:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 16
+  },
+  "publish_at": "2027-01-09T21:00:00Z"
+}
