@@ -1,0 +1,164 @@
+{
+ "ia": {
+  "r-sotano.jpg": "ok form 3.3s 707 KB",
+  "r-pasteles.jpg": "ok form 3.9s 649 KB",
+  "r-palacio.jpg": "ok form 2.5s 900 KB",
+  "r-rio.jpg": "ok form 2.4s 807 KB",
+  "r-invitado.jpg": "ok form 2.6s 738 KB",
+  "r-siberia.jpg": "ok form 3.5s 762 KB",
+  "r-autopsia.jpg": "ok form 3.0s 722 KB",
+  "r-memorias.jpg": "ok form 2.6s 667 KB",
+  "r-cine.jpg": "ok form 3.1s 648 KB",
+  "r-juicio.jpg": "ok form 3.8s 761 KB"
+ },
+ "commons": {
+  "wiki:Grigori Rasputin": [
+   {
+    "archivo": "wiki-grigori-rasputin-1.jpg",
+    "titulo": "File:Bolshoi Petrovsky Most, 2007.jpg",
+    "licencia": "Public domain",
+    "ancho": 2592,
+    "alto": 1944,
+    "autor": "Dr.bykov",
+    "fecha": "2007-12-23",
+    "desc": "Bolshoi Petrovsky Bridge across Malaia Nevka in Saint Petersburg (before reconstruction)"
+   },
+   {
+    "archivo": "wiki-grigori-rasputin-2.jpg",
+    "titulo": "File:Rasputin PA.jpg",
+    "licencia": "Public domain",
+    "ancho": 2276,
+    "alto": 3000,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "Unknown date",
+    "desc": "Portrait photograph of Grigori Rasputin, circa 1910s"
+   },
+   {
+    "archivo": "wiki-grigori-rasputin-3.jpg",
+    "titulo": "File:Village of Pokrovskoe on the Tura River.jpg",
+    "licencia": "Public domain",
+    "ancho": 3252,
+    "alto": 2624,
+    "autor": "Sergei Prokudin-Gorskii",
+    "fecha": "1912",
+    "desc": "Original Description: Village of Pokrovskoe on the Tura River. Digital color rendering from digital files from glass negative."
+   }
+  ],
+  "Category:Grigori Rasputin": [
+   {
+    "archivo": "category-grigori-rasputin-1.jpg",
+    "titulo": "File:Publi S.F. 04.jpg",
+    "licencia": "Public domain",
+    "ancho": 4564,
+    "alto": 6539,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1930sdate QS:P,+1930-00-00T00:00:00Z/8",
+    "desc": "Advertisemen of a book about the death of Tsar Nicholas II and his family, written by Valentin Nicolaevich Speransky"
+   },
+   {
+    "archivo": "category-grigori-rasputin-2.jpg",
+    "titulo": "File:Котельная СПбГПУ 2.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3216,
+    "alto": 4288,
+    "autor": "Ain92",
+    "fecha": "2011-09-26",
+    "desc": "Котельная, где, по легенде, сожгли тело Распутина. Ныне находится в плохом состоянии."
+   }
+  ],
+  "wiki:Felix Yusupov": [
+   {
+    "archivo": "wiki-felix-yusupov-1.jpg",
+    "titulo": "File:Château de Kériolet.JPG",
+    "licencia": "Public domain",
+    "ancho": 2048,
+    "alto": 1536,
+    "autor": "Britkemp",
+    "fecha": "2006-05-08",
+    "desc": "façade Sud du château de Kériolet"
+   },
+   {
+    "archivo": "wiki-felix-yusupov-2.jpg",
+    "titulo": "File:In exile Irina and Felix.jpg",
+    "licencia": "Public domain",
+    "ancho": 2632,
+    "alto": 3792,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1930sdate QS:P,+1930-00-00T00:00:00Z/8",
+    "desc": "Princess Irina of Russia and her husband Prince Felix Yussupov"
+   },
+   {
+    "archivo": "wiki-felix-yusupov-3.jpg",
+    "titulo": "File:Prince Felix Yusupov.jpg",
+    "licencia": "Public domain",
+    "ancho": 504,
+    "alto": 700,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1914",
+    "desc": "Prince Felix Yusupov"
+   },
+   {
+    "archivo": "wiki-felix-yusupov-4.jpg",
+    "titulo": "File:Spb 06-2012 Moika various 03.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 4498,
+    "alto": 2519,
+    "autor": "A.Savin",
+    "fecha": "2012-05-31",
+    "desc": "Saint Petersburg, Russia. Moika Embankment, 94. Yusupov Palace."
+   }
+  ],
+  "wiki:Princess Irina Alexandrovna of Russia": [
+   {
+    "archivo": "wiki-princess-irina-alexandrovna-o-1.jpg",
+    "titulo": "File:In exile Irina and Felix.jpg",
+    "licencia": "Public domain",
+    "ancho": 2632,
+    "alto": 3792,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1930sdate QS:P,+1930-00-00T00:00:00Z/8",
+    "desc": "Princess Irina of Russia and her husband Prince Felix Yussupov"
+   },
+   {
+    "archivo": "wiki-princess-irina-alexandrovna-o-2.jpg",
+    "titulo": "File:Пруд Юсуповского дворца.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2592,
+    "alto": 1944,
+    "autor": "Юлия Соловьева",
+    "fecha": "2011-05-07 11:23:58",
+    "desc": "Пруд Юсуповского дворца"
+   }
+  ],
+  "wiki:Moika Palace": [],
+  "Category:Moika Palace": [],
+  "wiki:Alexei Nikolaevich, Tsarevich of Russia": [],
+  "wiki:Rasputin and the Empress": [],
+  "wiki:Alexandra Feodorovna (Alix of Hesse)": [],
+  "Rasputin 1916": [],
+  "Romanov family 1913": [],
+  "Felix Yusupov Irina": [],
+  "(copiadas del caso anastasia)": [
+   {
+    "archivo": "tsarevich-alexei-nikolaevich-1.jpg",
+    "titulo": "File:Russian Imperial Family 1913.jpg",
+    "licencia": "Public domain",
+    "ancho": 3711,
+    "alto": 3281,
+    "autor": "Boasson and Eggler St. Petersburg Nevsky 24.",
+    "fecha": "1913",
+    "desc": "Nicholas II of Russia with the family (left to right): Olga, Maria, Nicholas II, Alexandra Fyodorovna, Anastasia, Alexei, and Tatiana. Livadiya, Crimea, 1913. Portrait by the Levitsky Studio, Livadiya. Today the original photograph is held at the Hermitage Mus"
+   },
+   {
+    "archivo": "tsarevich-alexei-nikolaevich-2.jpg",
+    "titulo": "File:Alexei Nikolaevich, Tsarevich of Russia.jpg",
+    "licencia": "Public domain",
+    "ancho": 951,
+    "alto": 1264,
+    "autor": "Boasson and Eggler St. Petersburg Nevsky 24.",
+    "fecha": "1913",
+    "desc": "Alexei Nikolaevich, Tsarevich of Russia"
+   }
+  ]
+ }
+}

@@ -75,14 +75,15 @@
       "plan": "alcatraz"
     }
   ],
-  "publish_at": "2026-12-30T21:00:00Z",
+  "publish_at": "2027-01-07T21:00:00Z",
   "result": {
     "short_ids": [
       "eDXq_EHLr_M"
     ],
     "rendered_at": "2026-12-24T10:26:32Z",
     "publish_at": {
-      "eDXq_EHLr_M": "2026-12-30T21:00:00Z"
+      "eDXq_EHLr_M": "2027-01-07T21:00:00Z"
     }
-  }
+  },
+  "update_date": true
 }
