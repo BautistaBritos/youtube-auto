@@ -1,0 +1,23 @@
+{
+ "id": "dosgoles-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "dosgoles",
+ "title": "Messi hizo los dos goles de Maradona en solo 52 días",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "Messi repitió los dos goles más famosos de Maradona.",
+  "Abril de dos mil siete, contra el Getafe. Messi, con diecinueve años, arranca en su propia mitad.",
+  "Deja a medio equipo en el camino, esquiva al arquero, ¡y gol! Igual que Diego contra Inglaterra.",
+  "Pero faltaba el otro. Suscribite, que esto no se puede creer.",
+  "Cincuenta y dos días después, contra el Espanyol, le llega un centro, salta... ¡y la mete con la mano!",
+  "Todo el Espanyol protestó, pero el árbitro cobró gol. ¡Como en el ochenta y seis!",
+  "¿Cuál fue mejor, el de Messi o el de Maradona? Comentalo.",
+  "Nadie lo planeó, pero en menos de dos meses,"
+ ]
+}
