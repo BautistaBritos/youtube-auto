@@ -75,14 +75,15 @@
       "credits": []
     }
   ],
-  "publish_at": "2027-01-18T21:00:00Z",
+  "publish_at": "2026-12-31T17:00:00Z",
   "result": {
     "short_ids": [
       "jiYZjgMetNI"
     ],
     "rendered_at": "2026-12-24T20:52:54Z",
     "publish_at": {
-      "jiYZjgMetNI": "2027-01-18T21:00:00Z"
+      "jiYZjgMetNI": "2026-12-31T17:00:00Z"
     }
-  }
+  },
+  "update_date": true
 }
