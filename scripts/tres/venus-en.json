@@ -1,0 +1,24 @@
+{
+ "id": "venus-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "venus",
+ "title": "How Long Would You Last on Venus? A Robot Lasted 127 Minutes",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ],
+ "lineas": [
+  "How long would you last on Venus?",
+  "The ground is eight hundred and sixty degrees. Lead turns into soup there.",
+  "And the air crushes you like being three thousand feet under the sea.",
+  "You, with no suit? Less than a minute, according to a University of Leicester calculation.",
+  "In nineteen eighty-two, a Soviet robot landed there, built to last half an hour. Subscribe, because here comes the crazy part.",
+  "It lasted one hundred and twenty-seven minutes! And it sent the first color photos from Venus.",
+  "And yes, it rains acid there. But it's so hot that it evaporates before it hits the ground.",
+  "Where would you go, Mars or Venus? Comment below.",
+  "But careful, because if you choose wrong:"
+ ]
+}
