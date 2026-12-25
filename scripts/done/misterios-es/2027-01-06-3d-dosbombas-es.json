@@ -73,5 +73,14 @@
       "plan": "dosbombas"
     }
   ],
-  "publish_at": "2027-01-06T21:00:00Z"
+  "publish_at": "2027-01-06T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "NAr5s2LpdVU"
+    ],
+    "rendered_at": "2026-12-25T02:05:49Z",
+    "publish_at": {
+      "NAr5s2LpdVU": "2027-01-06T21:00:00Z"
+    }
+  }
 }
