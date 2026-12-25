@@ -13,7 +13,7 @@ Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en Git
 - Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`). Una toma nueva cada 1,5-3 s.
 - Revisar SIEMPRE una hoja de ~24 cuadros antes del render completo: encuadre, textos encimados, luces quemadas.
 
-Estado: aprobado por el dueño (24/12/2026). Es el único motor para videos nuevos.
+Estado: aprobado por el dueño. Es el único motor para videos nuevos.
 
 ## Fotos vivas (misterios)
 
