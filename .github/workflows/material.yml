@@ -9,6 +9,9 @@ on:
       ids:
         description: casos separados por espacios (vacío = todos)
         default: ""
+      buscar_min:
+        description: minutos para buscar fotos (0 = no busca, sólo completa imágenes y profundidad)
+        default: "60"
 
 concurrency:
   group: material-${{ github.event_name }}
@@ -32,7 +35,7 @@ jobs:
       - env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          BUSCAR_MIN: "75"
+          BUSCAR_MIN: ${{ inputs.buscar_min || '60' }}  # con 75 no quedaba tiempo para las profundidades
           IDS: ${{ inputs.ids }}
           ANTES: ${{ github.event.before }}
         timeout-minutes: 90

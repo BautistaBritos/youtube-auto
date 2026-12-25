@@ -1,0 +1,924 @@
+{
+"dir": "/previews/material/rasputin/",
+"cortes": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"planos": [
+{
+"l": 0,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.47,
+0.66,
+1.0
+],
+[
+0.45,
+0.8,
+2.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+],
+"cartel": [
+"¿INMORTAL?",
+"IMMORTAL?"
+],
+"fx": [
+[
+"golpe_grave",
+0.18,
+0
+]
+]
+},
+{
+"l": 1,
+"f": "r-siberia",
+"c": [
+[
+0.5,
+0.45,
+1.0
+],
+[
+0.5,
+0.42,
+1.25
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"UN MÍSTICO DE SIBERIA",
+"A MYSTIC FROM SIBERIA"
+],
+"amb": [
+[
+"viento",
+0.1
+]
+]
+},
+{
+"l": 1,
+"f": "tsarevich-alexei-nikolaevich-1",
+"c": [
+[
+0.5,
+0.55,
+1.0
+],
+[
+0.5,
+0.62,
+1.2
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · la familia imperial rusa, 1913",
+"Real photo · the Russian imperial family, 1913"
+],
+"w": [
+"zares",
+"royal"
+],
+"cartel": [
+"LOS ÚLTIMOS ZARES",
+"THE LAST ROMANOVS"
+]
+},
+{
+"l": 1,
+"f": "tsarevich-alexei-nikolaevich-2",
+"c": [
+[
+0.5,
+0.6,
+1.0
+],
+[
+0.5,
+0.7,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · el zarévich Alexéi, 1913",
+"Real photo · Tsarevich Alexei, 1913"
+],
+"w": [
+"hijo",
+"sick"
+],
+"cartel": [
+"EL HIJO ENFERMO",
+"THE SICK SON"
+]
+},
+{
+"l": 2,
+"f": "r-palacio",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.6,
+1.25
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"DICIEMBRE DE 1916",
+"DECEMBER 1916"
+],
+"amb": [
+[
+"viento",
+0.1
+]
+]
+},
+{
+"l": 2,
+"f": "wiki-felix-yusupov-3",
+"c": [
+[
+0.5,
+0.6,
+1.0
+],
+[
+0.46,
+0.78,
+1.55
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Félix Yusúpov, 1914",
+"Real photo · Felix Yusupov, 1914"
+],
+"w": [
+"príncipe",
+"prince"
+],
+"cartel": [
+"EL PRÍNCIPE YUSÚPOV",
+"PRINCE YUSUPOV"
+]
+},
+{
+"l": 2,
+"f": "r-invitado",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.6,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"matarlo",
+"kill"
+],
+"cartel": [
+"PARA MATARLO",
+"TO KILL HIM"
+],
+"fx": [
+[
+"golpe_grave",
+0.18,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "r-pasteles",
+"c": [
+[
+0.45,
+0.42,
+1.15
+],
+[
+0.5,
+0.34,
+1.6
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"¿CIANURO?",
+"CYANIDE?"
+]
+},
+{
+"l": 3,
+"f": "r-sotano",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.42,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"disparó",
+"shot"
+],
+"cartel": [
+"LE DISPARÓ",
+"HE SHOT HIM"
+],
+"fx": [
+[
+"golpe_grave",
+0.2,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.47,
+0.76,
+1.4
+],
+[
+0.45,
+0.8,
+2.1
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+],
+"w": [
+"levantó",
+"got"
+],
+"cartel": [
+"¡Y SE LEVANTÓ!",
+"HE GOT BACK UP!"
+],
+"fx": [
+[
+"zas",
+0.12,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "r-rio",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.36,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"final",
+"threw"
+],
+"cartel": [
+"AL RÍO HELADO",
+"INTO THE FROZEN RIVER"
+],
+"amb": [
+[
+"viento",
+0.12
+]
+]
+},
+{
+"l": 4,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.45,
+0.8,
+2.3
+],
+[
+0.47,
+0.7,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+],
+"cartel": [
+"¿DEMASIADO INCREÍBLE?",
+"TOO UNBELIEVABLE?"
+],
+"fx": [
+[
+"latido",
+0.14,
+0
+]
+]
+},
+{
+"l": 5,
+"f": "r-memorias",
+"c": [
+[
+0.5,
+0.45,
+1.0
+],
+[
+0.45,
+0.42,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"LAS MEMORIAS",
+"THE MEMOIR"
+]
+},
+{
+"l": 5,
+"f": "wiki-felix-yusupov-3",
+"c": [
+[
+0.46,
+0.72,
+1.3
+],
+[
+0.46,
+0.8,
+1.8
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Félix Yusúpov, 1914",
+"Real photo · Felix Yusupov, 1914"
+],
+"w": [
+"asesino",
+"memoir"
+],
+"cartel": [
+"LO CONTÓ EL ASESINO",
+"TOLD BY THE KILLER"
+]
+},
+{
+"l": 5,
+"f": "r-autopsia",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.45,
+0.42,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"autopsia",
+"autopsy"
+],
+"cartel": [
+"SIN VENENO",
+"NO POISON"
+],
+"fx": [
+[
+"campana",
+0.09,
+0.6
+]
+]
+},
+{
+"l": 6,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.47,
+0.7,
+1.2
+],
+[
+0.46,
+0.84,
+2.2
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+],
+"cartel": [
+"3 DISPAROS",
+"3 GUNSHOTS"
+],
+"fx": [
+[
+"golpe_grave",
+0.16,
+0
+]
+]
+},
+{
+"l": 7,
+"f": "wiki-grigori-rasputin-1",
+"c": [
+[
+0.35,
+0.5,
+1.0
+],
+[
+0.5,
+0.5,
+1.15
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · el puente desde donde lo tiraron, 2007",
+"Real photo · the bridge he was thrown from, 2007"
+],
+"cartel": [
+"LO QUE DEJÓ",
+"WHAT IT LEFT BEHIND"
+]
+},
+{
+"l": 7,
+"f": "r-cine",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.6,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"hollywood",
+"hollywood"
+],
+"cartel": [
+"HOLLYWOOD, 1932",
+"HOLLYWOOD, 1932"
+]
+},
+{
+"l": 7,
+"f": "wiki-felix-yusupov-2",
+"c": [
+[
+0.36,
+0.66,
+1.2
+],
+[
+0.32,
+0.8,
+1.8
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Irina y Félix Yusúpov",
+"Real photo · Irina and Felix Yusupov"
+],
+"w": [
+"esposa",
+"wife"
+],
+"cartel": [
+"LA DEMANDA",
+"THE LAWSUIT"
+]
+},
+{
+"l": 7,
+"f": "r-juicio",
+"c": [
+[
+0.5,
+0.45,
+1.0
+],
+[
+0.5,
+0.6,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"ganó",
+"won"
+],
+"cartel": [
+"¡Y GANÓ!",
+"SHE WON!"
+],
+"fx": [
+[
+"golpe_grave",
+0.16,
+0
+]
+]
+},
+{
+"l": 8,
+"f": "r-cine",
+"c": [
+[
+0.5,
+0.6,
+1.5
+],
+[
+0.5,
+0.6,
+1.9
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"«PURA COINCIDENCIA»",
+"“PURELY COINCIDENTAL”"
+],
+"fx": [
+[
+"brillo",
+0.1,
+0
+]
+]
+},
+{
+"l": 9,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.47,
+0.7,
+1.1
+],
+[
+0.46,
+0.78,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+],
+"cartel": [
+"¿MÍSTICO O ESTAFADOR?",
+"MYSTIC OR CON MAN?"
+]
+},
+{
+"l": 10,
+"f": "wiki-grigori-rasputin-2",
+"c": [
+[
+0.46,
+0.78,
+1.5
+],
+[
+0.47,
+0.66,
+1.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Rasputín, década de 1910",
+"Real photo · Rasputin, 1910s"
+]
+}
+]
+}
