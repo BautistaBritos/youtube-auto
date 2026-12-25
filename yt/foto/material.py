@@ -124,7 +124,12 @@ def commons(q, dest, n=4):
         lic = m.get("LicenseShortName", {}).get("value", "")
         if not re.search(r"public domain|pd|cc0|cc by|no restrictions", lic, re.I):
             continue
-        f = dest / f"{re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')}-{len(out) + 1}.jpg"
+        k = len(out) + 1
+        raiz = re.sub(r'[^a-z0-9]+', '-', q.lower())[:34].strip('-')
+        # si quedó un archivo de una corrida cortada no se sabe de quién es: se usa un número libre, así foto y crédito nunca se cruzan
+        while (dest / f"{raiz}-{k}.jpg").exists():
+            k += 1
+        f = dest / f"{raiz}-{k}.jpg"
         if not f.exists():
             for i in range(3):
                 time.sleep(8 if i == 0 else espera)

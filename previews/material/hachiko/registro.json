@@ -1,0 +1,421 @@
+{
+ "ia": {
+  "r-espera.jpg": "ok form 1.9s 738 KB",
+  "r-profesor.jpg": "ok form 2.3s 810 KB",
+  "r-puerta.jpg": "ok form 2.1s 782 KB",
+  "r-lluvia.jpg": "ok form 2.3s 850 KB",
+  "r-nieve.jpg": "ok form 2.6s 746 KB",
+  "r-diario.jpg": "ok form 2.3s 811 KB",
+  "r-flores.jpg": "ok form 2.8s 836 KB"
+ },
+ "commons": {
+  "Hachiko dog": [
+   {
+    "archivo": "hachiko-dog-1.jpg",
+    "titulo": "File:Faithful Dog Hachiko Photo.png",
+    "licencia": "Public domain",
+    "ancho": 1173,
+    "alto": 1496,
+    "autor": "Unknown",
+    "fecha": "circa 1934date QS:P,+1934-00-00T00:00:00",
+    "desc": "Photo of the faithful dog Hachiko (chūken Hachikō (忠犬ハチ公)). Hachiko (1923-1935) was a famous Akita dog born in Akita Prefecture, remembered for his remarkable loyalty to his owner, Hidesaburō Ueno, long past Ueno's death."
+   },
+   {
+    "archivo": "hachiko-dog-2.jpg",
+    "titulo": "File:Chuken Hachiko with Hamano Family.png",
+    "licencia": "Public domain",
+    "ancho": 1200,
+    "alto": 900,
+    "autor": "Unknown",
+    "fecha": "before 1925",
+    "desc": "A nervous Hamano family dressed up for a commemorative photo with the faithful dog Hachiko."
+   },
+   {
+    "archivo": "hachiko-dog-3.jpg",
+    "titulo": "File:Death of Hachiko - Last Photo.jpg",
+    "licencia": "Public domain",
+    "ancho": 700,
+    "alto": 544,
+    "autor": "Shibuya Folk and Literary Shirane Memorial Museum",
+    "fecha": "1935-03-08",
+    "desc": "Praying for recently deceased “Chuken Hachiko” (Loyal Dog Hachiko) in Tokyo's Shibuya Station baggage room on March 8, 1935. Hidesaburo Ueno's widow, Yaeko, is in the front row, second from the right. The photo was published the next day in the Yamato Shimbun."
+   },
+   {
+    "archivo": "hachiko-dog-4.jpg",
+    "titulo": "File:Hachiko Stuffed specimen.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2400,
+    "alto": 2400,
+    "autor": "Momotarou2012",
+    "fecha": "2013-02-16",
+    "desc": "Stuffed specimen of Hachiko, Akita dog. Exhibit in the National Museum of Nature and Science, Tokyo, Japan."
+   }
+  ],
+  "Hachiko 1934": [
+   {
+    "archivo": "hachiko-1934-1.jpg",
+    "titulo": "File:Faithful Dog Hachiko Photo.png",
+    "licencia": "Public domain",
+    "ancho": 1173,
+    "alto": 1496,
+    "autor": "Unknown",
+    "fecha": "circa 1934date QS:P,+1934-00-00T00:00:00",
+    "desc": "Photo of the faithful dog Hachiko (chūken Hachikō (忠犬ハチ公)). Hachiko (1923-1935) was a famous Akita dog born in Akita Prefecture, remembered for his remarkable loyalty to his owner, Hidesaburō Ueno, long past Ueno's death."
+   }
+  ],
+  "Hachikō statue Shibuya": [
+   {
+    "archivo": "hachik-statue-shibuya-1.jpg",
+    "titulo": "File:Shibuya, Tokio, Japón 2016-12 (32046064901).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 4000,
+    "alto": 2248,
+    "autor": "Pablo",
+    "fecha": "Taken on 31 December 2016, 10:09",
+    "desc": "Shibuya, Tokio, Japón"
+   },
+   {
+    "archivo": "hachik-statue-shibuya-2.jpg",
+    "titulo": "File:Shibuya (43900289794).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 5568,
+    "alto": 3712,
+    "autor": "xiquinhosilva from Cacau",
+    "fecha": "2017-07-17 00:00",
+    "desc": "71070-Tokyo"
+   },
+   {
+    "archivo": "hachik-statue-shibuya-3.jpg",
+    "titulo": "File:Hachiko (53083712909).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 6000,
+    "alto": 4000,
+    "autor": "Dick Thomas Johnson from Tokyo, Japan",
+    "fecha": "2023-04-09 16:08",
+    "desc": "忠犬ハチ公"
+   },
+   {
+    "archivo": "hachik-statue-shibuya-4.jpg",
+    "titulo": "File:The Hachiko statue at Shibuya, Tokyo, Japan.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4032,
+    "alto": 2268,
+    "autor": "Joli Rumi",
+    "fecha": "2025-11-01 13:12:23",
+    "desc": "The Hachiko statue at Shibuya, Tokyo, Japan"
+   }
+  ],
+  "Hidesaburo Ueno": [
+   {
+    "archivo": "hidesaburo-ueno-1.jpg",
+    "titulo": "File:Grave of Hidesaburo Ueno and monument of Hachiko, in the Aoyama Cemetery.jpg",
+    "licencia": "Public domain",
+    "ancho": 2272,
+    "alto": 1704,
+    "autor": "Lombroso",
+    "fecha": "Taken on 10 September 2007",
+    "desc": "Grave of Hidesaburo Ueno (上野 英三郎 Ueno Hidesaburō) and monument of Hachiko (ハチ公 Hachikō), located at Aoyama Cemetery (青山霊園 Aoyama Reien) Minami-Aoyama, Minato, Tokyo, Japan"
+   },
+   {
+    "archivo": "hidesaburo-ueno-2.jpg",
+    "titulo": "File:上野英三郎.jpg",
+    "licencia": "Public domain",
+    "ancho": 607,
+    "alto": 799,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "before 1925date QS:P,+1925-00-00T00:00:0",
+    "desc": "上野英三郎"
+   },
+   {
+    "archivo": "hidesaburo-ueno-3.jpg",
+    "titulo": "File:Hachiko-2.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4496,
+    "alto": 3000,
+    "autor": "江戸村のとくぞう",
+    "fecha": "Taken on 21 March 2019, 12:17:38",
+    "desc": "青山墓地 忠犬ハチ公"
+   }
+  ],
+  "Shibuya Station 1930s": [],
+  "Hachiko National Museum of Nature and Science": [],
+  "Akita dog": [],
+  "Shibuya Station old": [],
+  "Hachiko statue Ando": [],
+  "Aoyama cemetery Hachiko": [],
+  "Tokyo 1920s street": [],
+  "Tokyo station 1930s": [],
+  "wiki:Hachikō": [
+   {
+    "archivo": "wiki-hachik-1.jpg",
+    "titulo": "File:Black Labrador Retriever - Male IMG 3323 (cropped).jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3092,
+    "alto": 2085,
+    "autor": "Losch",
+    "fecha": "2012-01-27 11:45:00",
+    "desc": "Schwarzer Labrador Retriever, Rüde."
+   },
+   {
+    "archivo": "wiki-hachik-2.jpg",
+    "titulo": "File:Grave of Hidesaburo Ueno and monument of Hachiko, in the Aoyama Cemetery.jpg",
+    "licencia": "Public domain",
+    "ancho": 2272,
+    "alto": 1704,
+    "autor": "Lombroso",
+    "fecha": "Taken on 10 September 2007",
+    "desc": "Grave of Hidesaburo Ueno (上野 英三郎 Ueno Hidesaburō) and monument of Hachiko (ハチ公 Hachikō), located at Aoyama Cemetery (青山霊園 Aoyama Reien) Minami-Aoyama, Minato, Tokyo, Japan"
+   },
+   {
+    "archivo": "wiki-hachik-3.jpg",
+    "titulo": "File:Hachiko-3.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4496,
+    "alto": 3000,
+    "autor": "江戸村のとくぞう",
+    "fecha": "Taken on 21 March 2019, 12:17:59",
+    "desc": "青山墓地 忠犬ハチ公"
+   },
+   {
+    "archivo": "wiki-hachik-4.jpg",
+    "titulo": "File:Hachikō giving a paw.jpg",
+    "licencia": "Public domain",
+    "ancho": 896,
+    "alto": 654,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "昭和8年出版",
+    "desc": "Hachikō trying to grab the hand of Kasaburō Gomi, a station attendant at Shibuya Station. Photo taken around 1933."
+   },
+   {
+    "archivo": "wiki-hachik-5.jpg",
+    "titulo": "File:Helen Keller with her Akita Kenzan-Go.jpg",
+    "licencia": "Public domain",
+    "ancho": 796,
+    "alto": 1024,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "between 1937 and 1938date QS:P,+1937-00-",
+    "desc": "Helen Keller with her second Akita, Kenzan-Go, on a ship in New York"
+   },
+   {
+    "archivo": "wiki-hachik-6.jpg",
+    "titulo": "File:JRE Shibuya-STA Hachiko-Gate 2022.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 5472,
+    "alto": 3648,
+    "autor": "MaedaAkihiko",
+    "fecha": "2022-12-07",
+    "desc": "Hachiko ticket gate at JR East Shibuya station (as of 2022)"
+   },
+   {
+    "archivo": "wiki-hachik-7.jpg",
+    "titulo": "File:Koibumi (1953).jpg",
+    "licencia": "Public domain",
+    "ancho": 3605,
+    "alto": 2598,
+    "autor": "Shintōhō",
+    "fecha": "1953-12-13",
+    "desc": "Yoshiko Kuga and Masayuki Mori in Koibumi (恋文) directed by Kinuyo Tanaka - 1953"
+   },
+   {
+    "archivo": "wiki-hachik-8.jpg",
+    "titulo": "File:One anniversary of Hachiko 19360308 Scan10038.JPG",
+    "licencia": "Public domain",
+    "ancho": 1124,
+    "alto": 902,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1936-03-08",
+    "desc": "First anniversary of Hachiko’s death (March 8, 1936)."
+   },
+   {
+    "archivo": "wiki-hachik-9.jpg",
+    "titulo": "File:Shibuya Hachiko Bus (2846051593).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 2746,
+    "alto": 2059,
+    "autor": "Stéfan",
+    "fecha": "2008-07-22 16:01",
+    "desc": "[1]\nHachikō (ハチ公, Hachikō? November 10, 1923–March 8, 1935), known in Japanese as chūken Hachikō (忠犬ハチ公, chūken Hachikō? \"faithful dog Hachikō\"), was an Akita dog born in the city of Odate, Akita Prefecture remembered for his loyalty to his master.\nIn 1924, Ha"
+   },
+   {
+    "archivo": "wiki-hachik-10.jpg",
+    "titulo": "File:Statue of Hachikõ in Woonsocket, RI.jpg",
+    "licencia": "CC0",
+    "ancho": 2048,
+    "alto": 1536,
+    "autor": "Uncrme",
+    "fecha": "2025-02-23",
+    "desc": "A photo of the statue of the dog Hachikõ in Depot Square, Woonsocket, RI, USA."
+   }
+  ],
+  "Category:Hachikō": [],
+  "wiki:Hidesaburō Ueno": [
+   {
+    "archivo": "wiki-hidesabur-ueno-1.jpg",
+    "titulo": "File:Grave of Hidesaburo Ueno and monument of Hachiko, in the Aoyama Cemetery.jpg",
+    "licencia": "Public domain",
+    "ancho": 2272,
+    "alto": 1704,
+    "autor": "Lombroso",
+    "fecha": "Taken on 10 September 2007",
+    "desc": "Grave of Hidesaburo Ueno (上野 英三郎 Ueno Hidesaburō) and monument of Hachiko (ハチ公 Hachikō), located at Aoyama Cemetery (青山霊園 Aoyama Reien) Minami-Aoyama, Minato, Tokyo, Japan"
+   },
+   {
+    "archivo": "wiki-hidesabur-ueno-2.jpg",
+    "titulo": "File:上野英三郎.jpg",
+    "licencia": "Public domain",
+    "ancho": 607,
+    "alto": 799,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "before 1925date QS:P,+1925-00-00T00:00:0",
+    "desc": "上野英三郎"
+   }
+  ],
+  "wiki:Shibuya Station": [
+   {
+    "archivo": "wiki-shibuya-station-1.jpg",
+    "titulo": "File:Ginza-Line-Shibuya-Sta-Platform.JPG",
+    "licencia": "CC BY 3.0",
+    "ancho": 2133,
+    "alto": 1741,
+    "autor": "Nyao148",
+    "fecha": "2010-05-29",
+    "desc": "ja:渋谷駅銀座線ホーム。降車ホームから乗車ホームを望む"
+   },
+   {
+    "archivo": "wiki-shibuya-station-2.jpg",
+    "titulo": "File:Hachiko-1.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3216,
+    "alto": 2136,
+    "autor": "江戸村のとくぞう",
+    "fecha": "Taken on 3 March 2018, 16:31:34",
+    "desc": "Hachikō Square"
+   },
+   {
+    "archivo": "wiki-shibuya-station-3.jpg",
+    "titulo": "File:JR Shibuya-STA Platform1-2 2023.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 5472,
+    "alto": 3648,
+    "autor": "MaedaAkihiko",
+    "fecha": "2023-01-10",
+    "desc": "Platforms 1 and 2 of JR East Shibuya Station (as of early 2023)"
+   }
+  ],
+  "Category:Statue of Hachikō (Shibuya)": [],
+  "wiki:Akita (dog breed)": [
+   {
+    "archivo": "wiki-akita-dog-breed-1.jpg",
+    "titulo": "File:Akita dog circa 1907.jpg",
+    "licencia": "Public domain",
+    "ancho": 817,
+    "alto": 985,
+    "autor": "北山氏 (Kitayama)",
+    "fecha": "1907",
+    "desc": "Akita dog owned by Mr. Kitayama, photographed around 1907 in Odate City (then Odate Town), Akita Prefecture"
+   },
+   {
+    "archivo": "wiki-akita-dog-breed-2.jpg",
+    "titulo": "File:Akita female.png",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1921,
+    "alto": 1881,
+    "autor": "Keetanii",
+    "fecha": "1999-11-21",
+    "desc": "Female American style Akita, taken in Australia."
+   },
+   {
+    "archivo": "wiki-akita-dog-breed-3.jpg",
+    "titulo": "File:Akita hiking in Shpella e Pëllumbasit.JPG",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4288,
+    "alto": 3216,
+    "autor": "Mr. Bunker",
+    "fecha": "2012-10-07 11:06:56",
+    "desc": "Akita hiking in Shpella e Pëllumbasit, Tiranë, Shqipëri"
+   },
+   {
+    "archivo": "wiki-akita-dog-breed-4.jpg",
+    "titulo": "File:Black Labrador Retriever - Male IMG 3323 (cropped).jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3092,
+    "alto": 2085,
+    "autor": "Losch",
+    "fecha": "2012-01-27 11:45:00",
+    "desc": "Schwarzer Labrador Retriever, Rüde."
+   },
+   {
+    "archivo": "wiki-akita-dog-breed-5.jpg",
+    "titulo": "File:Brindle Moku Akita Inu - Long Fur - In Snow.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2175,
+    "alto": 1704,
+    "autor": "Malcolm Gin",
+    "fecha": "2003-02-15",
+    "desc": "Akita Inu in snow. Brindle pattern, moku (long fur mutation), unclipped."
+   },
+   {
+    "archivo": "wiki-akita-dog-breed-6.jpg",
+    "titulo": "File:Shinzō Abe and Alina Zagitova (2018-05-26).jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 800,
+    "alto": 637,
+    "autor": "内閣官房内閣広報室",
+    "fecha": "2018-05-26",
+    "desc": "Olympic figure skating champion Alina Zagitova receiving a Japanese Akita dog in a ceremony attended by prime minister Shinzō Abe"
+   }
+  ],
+  "wiki:Hachikō Memorial Statue": [
+   {
+    "archivo": "wiki-hachik-memorial-statue-1.jpg",
+    "titulo": "File:Hachiko-1.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3216,
+    "alto": 2136,
+    "autor": "江戸村のとくぞう",
+    "fecha": "Taken on 3 March 2018, 16:31:34",
+    "desc": "Hachikō Square"
+   },
+   {
+    "archivo": "wiki-hachik-memorial-statue-2.jpg",
+    "titulo": "File:Koibumi (1953).jpg",
+    "licencia": "Public domain",
+    "ancho": 3605,
+    "alto": 2598,
+    "autor": "Shintōhō",
+    "fecha": "1953-12-13",
+    "desc": "Yoshiko Kuga and Masayuki Mori in Koibumi (恋文) directed by Kinuyo Tanaka - 1953"
+   },
+   {
+    "archivo": "wiki-hachik-memorial-statue-3.jpg",
+    "titulo": "File:One anniversary of Hachiko 19360308 Scan10038.JPG",
+    "licencia": "Public domain",
+    "ancho": 1124,
+    "alto": 902,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1936-03-08",
+    "desc": "First anniversary of Hachiko’s death (March 8, 1936)."
+   },
+   {
+    "archivo": "wiki-hachik-memorial-statue-4.jpg",
+    "titulo": "File:Shibuya, Tokio, Japón 2016-12 (32046064901).jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 4000,
+    "alto": 2248,
+    "autor": "Pablo",
+    "fecha": "Taken on 31 December 2016, 10:09",
+    "desc": "Shibuya, Tokio, Japón"
+   },
+   {
+    "archivo": "wiki-hachik-memorial-statue-5.jpg",
+    "titulo": "File:Shibuya-Tokyo---2024-10-11 001.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2736,
+    "alto": 3648,
+    "autor": "RuinDig/Yuki Uchida",
+    "fecha": "2024-10-11 15:00:54",
+    "desc": "東京都渋谷区、JR渋谷駅前の忠犬ハチ公像"
+   }
+  ]
+ }
+}
