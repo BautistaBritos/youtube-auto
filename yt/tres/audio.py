@@ -270,6 +270,8 @@ def musica(tipo, dur, c):
         return g * (np.sin(2 * np.pi * (52 * t + 70 * (1 - np.exp(-t * 22)) / 22)) * env(.7, .002, .17) + .3 * ruido(.7, 150, 1800) * env(.7, .001, .03))
     plato = lambda: ruido(.07, 5500, 14000, 0) * env(.07, .001, .016)
     campanita = lambda m: tono(H(m), 1.6, (1, .12, .28)) * env(1.6, .003, .45)
+    if tipo == "epica" and len(c) > 8:  # esta música tiene 8 partes: con más cortes se reparten, si no se queda muda a mitad del video
+        c = [c[round(i * (len(c) - 1) / 7)] for i in range(8)]
     if tipo == "epica":  # c: inicio, jugada, 3º rival, arquero, gol, camiseta, subasta, fin
         b = 60 / 124
         ac = [(50, 57, 62, 65), (46, 53, 58, 65), (53, 57, 60, 65), (48, 55, 60, 64)]
