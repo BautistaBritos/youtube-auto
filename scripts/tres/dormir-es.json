@@ -1,0 +1,23 @@
+{
+ "id": "dormir-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "dormir",
+ "title": "¿Cuánto durarías sin dormir? Un chico aguantó 11 días",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías sin dormir?",
+  "Con un día entero despierto, reaccionás como si estuvieras borracho.",
+  "Al segundo, el cerebro se te apaga solo, de a ratitos. ¡Hasta con los ojos abiertos!",
+  "En mil novecientos sesenta y tres, Randy Gardner, de diecisiete años, lo probó para la feria de ciencias.",
+  "Al tercer día tenía náuseas y se olvidaba de todo. Suscribite, que todavía le faltaban ocho.",
+  "Aguantó once días: doscientas sesenta y cuatro horas. ¡Récord mundial! Y después durmió más de catorce horas seguidas.",
+  "Hoy Guinness ya no acepta ese récord, por peligroso. ¿Cuál fue tu máximo? Comentalo.",
+  "Es tarde, y seguís mirando videos. Decime la verdad:"
+ ]
+}

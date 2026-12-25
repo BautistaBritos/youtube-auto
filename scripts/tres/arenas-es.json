@@ -1,0 +1,23 @@
+{
+ "id": "arenas-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "arenas",
+ "title": "¿Cuánto durarías en arenas movedizas? El cine te mintió",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en arenas movedizas?",
+  "En las películas te tragan entero, hasta el sombrero. ¡Mentira!",
+  "Esa arena es el doble de pesada que tu cuerpo. Te hundís hasta la cintura, y ahí flotás.",
+  "El problema es salir. Sacar un solo pie de golpe pide la misma fuerza que levantar un auto.",
+  "Y si te tiran de los brazos, te lastiman. Suscribite, que ahora te digo cómo se sale.",
+  "Te echás para atrás, movés las piernas despacito para que entre agua, y salís flotando.",
+  "Lo que mata no es la arena: es seguir atrapado cuando sube la marea. ¿Vos lo sabías, sí o no? Comentalo.",
+  "Ahora que sabés el truco:"
+ ]
+}
