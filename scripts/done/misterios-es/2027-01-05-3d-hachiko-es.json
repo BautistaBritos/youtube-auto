@@ -75,5 +75,14 @@
       "plan": "hachiko"
     }
   ],
-  "publish_at": "2027-01-05T21:00:00Z"
+  "publish_at": "2027-01-05T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "3dmJMuK75IU"
+    ],
+    "rendered_at": "2026-12-25T02:15:06Z",
+    "publish_at": {
+      "3dmJMuK75IU": "2027-01-05T21:00:00Z"
+    }
+  }
 }
