@@ -1,0 +1,23 @@
+{
+ "id": "sinagua-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "sinagua",
+ "title": "¿Cuánto durarías sin agua? La policía lo olvidó 18 días",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías sin tomar agua?",
+  "El primer día tenés mucha sed, y todo te cuesta el doble.",
+  "Al tercer día, el cuerpo se empieza a apagar. Ese suele ser el límite.",
+  "Pero en mil novecientos setenta y nueve, en Austria, la policía encerró por error a Andreas Mihavecz, de dieciocho años.",
+  "¡Y los tres policías se olvidaron de que estaba ahí! Suscribite, que no vas a creer cómo se salvó.",
+  "Lamía las gotitas que se juntaban en la pared. Lo encontraron a los dieciocho días, con veinticuatro kilos menos. ¡Vivo!",
+  "Es récord Guinness. ¿Cuántos vasos de agua tomaste hoy? Comentalo.",
+  "Andá a servirte uno, y decime:"
+ ]
+}
