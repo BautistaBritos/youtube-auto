@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-25 · 👍0 · «Rigoberto Rivas pls!!!!» — en [The Hand of God in 3D: was Maradona a genius or a cheat? #sh](https://youtu.be/nvDQeJ2Iunw)
 - **anime-en** 2026-12-25 · 👍0 · «Did you know the flash was Pikachu's attack?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The Pokémon Episode That Sent Hundreds of Kids to the Hospit](https://youtu.be/VvJbstkJ21E)
 - **stickman-es** 2026-12-25 · 👍0 · «¿A qué desastre sobrevivimos en el próximo: Pompeya, el Everest o Marte?
