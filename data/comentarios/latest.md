@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-25 · 👍0 · «» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
+- **futbol-es** 2026-12-25 · 👍0 · «O este» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **anime-en** 2026-12-24 · 👍0 · «What's your favorite anime transformation?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Why Does Goku Turn Blond? Toriyama's Real Reason #shorts](https://youtu.be/ekbEirm5gJM)
 - **stickman-en** 2026-12-24 · 👍0 · «Where should we test your survival next?
