@@ -1,0 +1,24 @@
+{
+ "id": "venus-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "venus",
+ "title": "¿Cuánto durarías en Venus? Un robot aguantó 127 minutos",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en Venus?",
+  "El suelo está a cuatrocientos sesenta grados. Ahí, el plomo es sopa.",
+  "Y el aire te aplasta como si estuvieras a novecientos metros bajo el mar.",
+  "¿Vos, sin traje? Menos de un minuto, según un cálculo de la Universidad de Leicester.",
+  "En mil novecientos ochenta y dos bajó un robot soviético, hecho para aguantar media hora. Suscribite, que ahora viene lo increíble.",
+  "¡Aguantó ciento veintisiete minutos! Y mandó las primeras fotos en color de Venus.",
+  "Y sí, ahí llueve ácido. Pero hace tanto calor que se evapora antes de tocar el piso.",
+  "¿Vos a dónde irías, a Marte o a Venus? Comentalo.",
+  "Pero ojo, porque si elegís mal:"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "serpientes-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "serpientes",
+ "title": "¿Cuánto durarías en la Isla de las Serpientes? Está prohibida",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en la Isla de las Serpientes?",
+  "Está en Brasil, y la Marina prohíbe bajar. Solo entran científicos.",
+  "Viven entre dos mil y cuatro mil víboras doradas. Y no existen en ningún otro lugar del mundo.",
+  "Quedaron atrapadas hace once mil años, cuando subió el mar. Y comen pájaros.",
+  "Su veneno actúa rapidísimo, para que el pájaro no se escape volando. Suscribite, que falta lo mejor.",
+  "¿Una víbora por metro cuadrado? ¡Mentira! Como mucho, hay una cada cien metros.",
+  "Y no hay ni un registro oficial de que hayan mordido a una persona.",
+  "¿Pasarías una noche ahí, sí o no? Comentalo.",
+  "Y si dijiste que sí, contame:"
+ ]
+}
