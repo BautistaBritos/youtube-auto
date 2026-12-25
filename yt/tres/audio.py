@@ -373,6 +373,26 @@ def musica(tipo, dur, c):
     return x / (np.abs(x).max() + 1e-9)
 
 
+def cuidar_voz(voz, n):
+    """Curva de volumen del fondo: en las palabras que suenan más bajas que el resto (un «te», un «y»), la compresión
+    no llega a correr el fondo; acá se baja lo que le falte a cada una, con entrada y salida suaves."""
+    g, js = np.ones(n), Path(voz).with_suffix(".json")
+    if not js.exists():
+        return g
+    v = leer(voz)
+    w = [(p[0], p[1], float(np.sqrt((v[int(p[0] * SR):int(p[1] * SR)] ** 2).mean() + 1e-12))) for p in json.loads(js.read_text(encoding="utf-8"))["palabras"] if (p[1] - p[0]) * SR > 480 and p[1] * SR <= len(v)]
+    if not w:
+        return g
+    ref = float(np.median([x[2] for x in w])) * .7
+    for t, z, r in w:
+        if r < ref:
+            i, k = max(0, int((t - .08) * SR)), min(n, int((z + .05) * SR))
+            g[i:k] = np.minimum(g[i:k], max(.2, r / ref))
+    f = int(.05 * SR)
+    c = np.cumsum(np.concatenate([np.full(f, g[0]), g, np.full(f, g[-1])]))  # promedio móvil: sin saltos ni clics
+    return ((c[2 * f:] - c[:-2 * f]) / (2 * f))[:n]
+
+
 def mezclar(voz, info, video, final):
     info = json.loads(Path(info).read_text())
     dur = info["dur"]
@@ -406,8 +426,9 @@ def mezclar(voz, info, video, final):
         fx[i:i + len(s)] += (s * e["v"])[:, None]
     tmp = Path(final).with_suffix("")
     mu = info["musica"]
-    escribir(f"{tmp}.mus.wav", musica(mu["tipo"], dur, mu["cortes"]) * mu.get("v", .5) + amb * .5)
-    escribir(f"{tmp}.fx.wav", np.tanh(fx * .75))
+    cuida = cuidar_voz(voz, n)[:, None]
+    escribir(f"{tmp}.mus.wav", (musica(mu["tipo"], dur, mu["cortes"]) * mu.get("v", .5) + amb * .5) * cuida)
+    escribir(f"{tmp}.fx.wav", np.tanh(fx * .75) * cuida)
     filtro = ("[1:a]aresample=48000,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.1:g=2.5,treble=g=2:f=9000,"
               "acompressor=threshold=-20dB:ratio=3.2:attack=6:release=110:makeup=5dB,aformat=channel_layouts=stereo,apad,asplit=3[v][ka][kb];[ka]atrim=start=0.07,asetpts=PTS-STARTPTS[k];[kb]atrim=start=0.07,asetpts=PTS-STARTPTS[k2];"  # las llaves van 70 ms adelantadas: el fondo se aparta antes de la palabra
               "[2:a]volume=0.5,equalizer=f=2200:t=q:w=.8:g=-4[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=10:release=280[md];"
