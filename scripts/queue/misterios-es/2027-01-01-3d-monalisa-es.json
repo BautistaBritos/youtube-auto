@@ -1,0 +1,78 @@
+{
+  "id": "2027-01-01-3d-monalisa-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "El día que robaron la Mona Lisa y nadie se dio cuenta",
+  "description": "El 21 de agosto de 1911, Vincenzo Peruggia, que había trabajado en el Louvre, descolgó la Mona Lisa y se la llevó. Tardaron un día en darse cuenta. Interrogaron a Pablo Picasso y metieron preso al poeta Apollinaire. La tuvo más de dos años en un baúl, hasta que apareció en Florencia en 1913. Fotos: dominio público, vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+  "comment_q": "¿Vos sabías esta historia?",
+  "hashtags": [
+    "#monalisa",
+    "#lagioconda",
+    "#louvre",
+    "#picasso",
+    "#leonardodavinci",
+    "#robo",
+    "#paris",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "mona lisa",
+    "robo de la mona lisa",
+    "la gioconda",
+    "louvre",
+    "vincenzo peruggia",
+    "picasso",
+    "apollinaire",
+    "leonardo da vinci",
+    "robo del siglo",
+    "1911",
+    "misterios de la historia",
+    "casos reales",
+    "historia real",
+    "lo que oculto la historia",
+    "misterios",
+    "historia",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "El día que robaron la Mona Lisa y nadie se dio cuenta",
+      "hook": "¡LA ROBARON!",
+      "description": "El 21 de agosto de 1911, Vincenzo Peruggia, que había trabajado en el Louvre, descolgó la Mona Lisa y se la llevó. Tardaron un día en darse cuenta. Interrogaron a Pablo Picasso y metieron preso al poeta Apollinaire. La tuvo más de dos años en un baúl, hasta que apareció en Florencia en 1913. Fotos: dominio público, vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+      "comment_q": "¿Vos sabías esta historia?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "Robaron la Mona Lisa, y nadie se dio cuenta por un día.",
+        "Veintiuno de agosto de mil novecientos once. Un hombre descuelga el cuadro del Louvre, lo esconde bajo la ropa y se va caminando.",
+        "Los guardias ven el hueco, pero creen que se lo llevaron para sacarle fotos.",
+        "La policía sospecha hasta de Picasso. Y a su amigo, el poeta Apollinaire, lo meten preso.",
+        "Mientras tanto, la gente hace fila para mirar la pared vacía. Suscribite, que falta saber dónde estaba.",
+        "Más de dos años después, aparece. El ladrón era Vincenzo Peruggia, un hombre que había trabajado en el museo.",
+        "La había tenido todo ese tiempo en su pieza de París, adentro de un baúl con doble fondo.",
+        "Y el robo la convirtió en el cuadro más famoso del mundo. ¿Vos sabías esto? Comentalo.",
+        "Todo eso pasó porque"
+      ],
+      "credits": [],
+      "plan": "monalisa"
+    }
+  ],
+  "publish_at": "2027-01-01T21:00:00Z"
+}
