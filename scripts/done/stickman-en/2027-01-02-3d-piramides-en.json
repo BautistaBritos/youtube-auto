@@ -76,14 +76,15 @@
       "credits": []
     }
   ],
-  "publish_at": "2027-01-02T21:00:00Z",
+  "publish_at": "2026-12-27T17:00:00Z",
   "result": {
     "short_ids": [
       "PNC5eib7zFo"
     ],
     "rendered_at": "2026-12-24T08:31:24Z",
     "publish_at": {
-      "PNC5eib7zFo": "2027-01-02T21:00:00Z"
+      "PNC5eib7zFo": "2026-12-27T17:00:00Z"
     }
-  }
+  },
+  "update_date": true
 }

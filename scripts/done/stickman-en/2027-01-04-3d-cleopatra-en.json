@@ -75,14 +75,15 @@
       "credits": []
     }
   ],
-  "publish_at": "2027-01-04T21:00:00Z",
+  "publish_at": "2027-01-08T21:00:00Z",
   "result": {
     "short_ids": [
       "LvljXARo25Q"
     ],
     "rendered_at": "2026-12-24T09:31:44Z",
     "publish_at": {
-      "LvljXARo25Q": "2027-01-04T21:00:00Z"
+      "LvljXARo25Q": "2027-01-08T21:00:00Z"
     }
-  }
+  },
+  "update_date": true
 }

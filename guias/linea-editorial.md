@@ -109,6 +109,10 @@ Patrones vistos (dic. 2026):
 - anime-en saltó de 3.765 a 9.922 vistas y de 3 a 29 suscriptores en un día. anime-es sigue en 0 vistas por video: el problema es del canal, no del contenido.
 - OJO al cambiar un guion que ya está en scripts/queue: primero mirar los trabajos `in_progress` de TODAS las ejecuciones (`actions/workflows/render.yml/runs?status=in_progress`), no sólo de las últimas. Si se toca uno en uso puede fallar el guardado y subirse dos veces.
 
+- 25/12 (17:00 UTC) · ESTILO NUEVO A LAS 24 h: rompe el techo de ~1.000. stickman-es, «¿Cuánto durarías frente a la Pata de Elefante de Chernóbil?» 4.024 vistas y 81 likes en 27 h (mediana del canal 750); la misma en stickman-en 1.396 (mediana 4: es la primera que arranca en ese canal). futbol-es: Maradona 1.607, chilena de Cristiano 1.541, Ronaldinho 1.233 (mediana 1.041). futbol-en: 912-1.146 (mediana 674). misterios-es, Stonehenge 302 (mediana 64). anime-en 841 en 17 h (mediana 1.162, parecido). Mismo canal y mismo día, el Titanic contado como historia hizo 833: lo que hace la diferencia es la pregunta que pone al espectador en peligro («¿cuánto durarías…?») con un lugar famosísimo.
+- Decisión: «¿Cuánto durarías?» va TODOS los días a las 21:00 UTC en stickman-es y stickman-en (reprogramado del 28/12 al 6/1). Hay que hacer capítulos nuevos para el 8/1 en adelante, siempre con lugares o casos famosos.
+- anime-es (0-7 vistas) y misterios-en (27) siguen sin arrancar.
+
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
 - Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.
