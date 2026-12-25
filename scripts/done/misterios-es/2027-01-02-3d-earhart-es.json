@@ -73,5 +73,14 @@
       "plan": "earhart"
     }
   ],
-  "publish_at": "2027-01-02T21:00:00Z"
+  "publish_at": "2027-01-02T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "hOQ9mrqSKL8"
+    ],
+    "rendered_at": "2026-12-25T02:29:06Z",
+    "publish_at": {
+      "hOQ9mrqSKL8": "2027-01-02T21:00:00Z"
+    }
+  }
 }
