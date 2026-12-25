@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-25 · 👍0 · «¿A) viveza o B) trampa? Votá y decime por qué.
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La mano de Dios en 3D: ¿viveza o trampa de Maradona? #shorts](https://youtu.be/rfFV3YnxOfg)
+- **futbol-en** 2026-12-25 · 👍0 · «A) genius or B) cheat? Vote and tell me why.
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Hand of God in 3D: was Maradona a genius or a cheat? #sh](https://youtu.be/nvDQeJ2Iunw)
 - **futbol-es** 2026-12-25 · 👍0 · «» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **futbol-es** 2026-12-25 · 👍0 · «O este» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **anime-en** 2026-12-24 · 👍0 · «What's your favorite anime transformation?
