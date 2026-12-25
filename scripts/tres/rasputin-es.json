@@ -1,0 +1,27 @@
+{
+ "id": "rasputin-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "rasputin",
+ "title": "Rasputín no sobrevivió al veneno: qué dijo la autopsia",
+ "lineas": [
+  "Dicen que a Rasputín no lo mataba ni el veneno.",
+  "Era un místico de Siberia que se ganó la confianza de los últimos zares de Rusia, porque parecía calmar a su hijo enfermo.",
+  "Y una noche de diciembre de mil novecientos dieciséis, el príncipe Félix Yusúpov lo invitó a su palacio. Para matarlo.",
+  "Según él, le dio pasteles con cianuro. ¡Y nada! Le disparó. ¡Y se levantó! Al final, lo tiraron a un río helado.",
+  "¿Increíble? Quizás, demasiado. Suscribite, que ahora viene lo que casi nadie cuenta.",
+  "Esa historia sale de las memorias del propio asesino. Y la autopsia no encontró rastros de veneno.",
+  "Lo que sí tenía eran tres disparos. Uno, en la frente.",
+  "¿Y sabés qué más dejó este crimen? Hollywood hizo una película, la esposa de Yusúpov la demandó, ¡y ganó!",
+  "Por eso, hoy tantas películas avisan que cualquier parecido con la realidad es pura coincidencia.",
+  "¿Para vos, era un místico o un estafador? Comentalo.",
+  "Porque más de cien años después,"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

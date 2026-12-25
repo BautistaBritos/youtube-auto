@@ -1,0 +1,68 @@
+{
+ "id": "rasputin",
+ "por_busqueda": 5,
+ "commons": [
+  "wiki:Grigori Rasputin",
+  "Category:Grigori Rasputin",
+  "wiki:Felix Yusupov",
+  "wiki:Princess Irina Alexandrovna of Russia",
+  "wiki:Moika Palace",
+  "Category:Moika Palace",
+  "wiki:Alexei Nikolaevich, Tsarevich of Russia",
+  "wiki:Rasputin and the Empress",
+  "wiki:Alexandra Feodorovna (Alix of Hesse)",
+  "Rasputin 1916",
+  "Romanov family 1913",
+  "Felix Yusupov Irina"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-sotano",
+   "p": "A vaulted palace cellar dining room in 1916 Saint Petersburg at night, a small table with a plate of little cream cakes and a decanter of dark red wine, candlelight, fireplace glow, empty chairs, ominous mood. No people."
+  },
+  {
+   "n": "r-pasteles",
+   "p": "Close-up of a silver plate with small round cream pastries next to a tiny open glass vial of white powder on a dark wooden table, candlelight, 1910s Russian palace. No people."
+  },
+  {
+   "n": "r-palacio",
+   "p": "A grand yellow neoclassical palace beside a frozen canal in Saint Petersburg on a snowy night in 1916, one old black automobile arriving with headlights on, falling snow, street lamps."
+  },
+  {
+   "n": "r-rio",
+   "p": "A frozen dark river at night under an old wooden bridge in 1916 Russia, a black hole broken in the ice, falling snow, a single lantern on the bridge, eerie blue light. No people."
+  },
+  {
+   "n": "r-invitado",
+   "p": "A tall man in a long dark fur coat seen from behind walking down a narrow stone staircase to a candlelit cellar, 1916 Russian palace, deep shadows. No visible face."
+  },
+  {
+   "n": "r-siberia",
+   "p": "A small Siberian wooden village in deep snow around 1900 at dusk, a lone pilgrim in a long dark robe with a walking stick seen from behind, small wooden church, cold blue light."
+  },
+  {
+   "n": "r-autopsia",
+   "p": "An old wooden desk in 1916 with yellowed handwritten medical papers, blurred writing, round spectacles, a magnifying glass and an oil lamp, dark room, documentary mood. No people."
+  },
+  {
+   "n": "r-memorias",
+   "p": "An open old book and a fountain pen on a dark desk with a small vintage pistol resting beside it, warm lamp light, 1920s Paris apartment, moody. No people, blurred print."
+  },
+  {
+   "n": "r-cine",
+   "p": "A packed 1930s movie theater seen from the back row, silhouettes of the audience in hats, a bright blank white screen glowing through cigarette smoke, black and white mood."
+  },
+  {
+   "n": "r-juicio",
+   "p": "A 1930s London courtroom seen from the back, silhouettes of lawyers with wigs, tall windows with beams of dusty light, dark wood. No visible faces."
+  }
+ ]
+}
