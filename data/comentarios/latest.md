@@ -2,6 +2,16 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-25 · 👍0 · «¿A qué desastre sobrevivimos en el próximo: Pompeya, el Everest o Marte?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías en el agua helada del Titanic? #shorts](https://youtu.be/VEgVU-eXwVQ)
+- **stickman-en** 2026-12-25 · 👍0 · «Which disaster do we survive next: Pompeii, Everest or Mars?
+👇 And comment what you want to see next: we make the most requested ones.» — en [How long would you last in the Titanic's freezing water? #sh](https://youtu.be/E0d-R72vvzI)
+- **misterios-es** 2026-12-25 · 👍0 · «¿Vos habrías pagado el rescate?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Robaron el cuerpo de Chaplin y pidieron una fortuna por él #](https://youtu.be/ohucLqoNwH8)
+- **misterios-en** 2026-12-25 · 👍0 · «Would you have paid the ransom?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Charlie Chaplin's Body Was Stolen for Ransom in 1978 #shorts](https://youtu.be/fyfpkcFrZZA)
+- **anime-es** 2026-12-25 · 👍0 · «¿Vos sabías que el destello era de Pikachu?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El capítulo de Pokémon que mandó a cientos de chicos al hosp](https://youtu.be/-uz6EyevGBk)
 - **futbol-es** 2026-12-25 · 👍0 · «¿A) viveza o B) trampa? Votá y decime por qué.
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La mano de Dios en 3D: ¿viveza o trampa de Maradona? #shorts](https://youtu.be/rfFV3YnxOfg)
 - **futbol-en** 2026-12-25 · 👍0 · «A) genius or B) cheat? Vote and tell me why.
