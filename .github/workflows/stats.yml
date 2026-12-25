@@ -20,6 +20,7 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 12  # tarda 90 s; una descarga colgada frenó el panel 52 minutos el 25/12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
