@@ -75,5 +75,14 @@
       "plan": "rasputin"
     }
   ],
-  "publish_at": "2026-12-30T22:00:00Z"
+  "publish_at": "2026-12-30T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "Ix5rOiCyMIc"
+    ],
+    "rendered_at": "2026-12-25T19:26:19Z",
+    "publish_at": {
+      "Ix5rOiCyMIc": "2026-12-30T22:00:00Z"
+    }
+  }
 }
