@@ -6,10 +6,14 @@ Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en Git
 - `python -m yt.tres.audio voz` recorta silencios muertos; `... mezcla` arma música, ambiente y efectos propios (sintetizados) y deja -14 LUFS.
 - `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60] [--cuadros 1,2,3 --w 540]` (con `--cuadros` saca imágenes para revisar).
 - `figura.mjs`: muñeco articulado (poses, carrera, caras). `elenco.mjs`: personajes. `estadio.mjs`, `barco.mjs`: mundos reutilizables.
+- `tomas.mjs`: `taller` + `monta` arman una escena como lista de tomas con carteles (así se hacen todas las nuevas).
+- `bichos.mjs`: `Vibora` (repta, se enrosca, cuelga de una rama) y `Pajaro` (vuela, se marea). Ejemplo: `escenas/serpientes.mjs`. Falta: perro, gato, tiburón.
+- `escenas/venus.mjs`: suelo de lajas volcánicas, tambor que se aplasta (deforma la malla), lluvia que se evapora y sonda con paracaídas, para reusar en temas de espacio.
+- Contraste: si el muñeco es naranja, el fondo no puede ser naranja. Oscurecer lo de atrás antes que cambiarle la ropa.
 - Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`). Una toma nueva cada 1,5-3 s.
 - Revisar SIEMPRE una hoja de ~24 cuadros antes del render completo: encuadre, textos encimados, luces quemadas.
 
-Estado: en prueba. No subir a YouTube hasta que el dueño lo apruebe.
+Estado: aprobado por el dueño (24/12/2026). Es el único motor para videos nuevos.
 
 ## Fotos vivas (misterios)
 
