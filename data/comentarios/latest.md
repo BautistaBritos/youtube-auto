@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-26 · 👍0 · «¿Vos lo habrías devuelto o lo habrías estudiado?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Robaron el cerebro de Einstein y apareció en una caja #short](https://youtu.be/tUuokJ_8noU)
+- **misterios-en** 2026-12-26 · 👍0 · «Would you have given it back or studied it?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Einstein's Brain Was Stolen and Found in a Cider Box #shorts](https://youtu.be/_ZbScWpvpm4)
+- **futbol-es** 2026-12-26 · 👍0 · «¿A qué equipo le meterías diez? Escribilo.
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [66 goles en un solo día: la fecha más loca del fútbol inglés](https://youtu.be/e-D_PdX2wQs)
 - **futbol-en** 2026-12-26 · 👍0 · «Which team would you put ten past? Write it down.
 👇 And comment what you want to see next: we make the most requested ones.» — en [66 goals in one day: the craziest Boxing Day in football #sh](https://youtu.be/iWv1ZEgKNqQ)
 - **misterios-en** 2026-12-26 · 👍0 · «Did you know you should run if the sea pulls back?
