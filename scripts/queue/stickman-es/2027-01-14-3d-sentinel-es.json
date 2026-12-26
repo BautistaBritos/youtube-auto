@@ -1,0 +1,83 @@
+{
+  "id": "2027-01-14-3d-sentinel-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías en la isla más prohibida del mundo?",
+  "description": "Sentinel del Norte está en las islas Andamán, India, y ahí vive uno de los pueblos más aislados del mundo. La ley india prohíbe acercarse a menos de unos 5 kilómetros. Después del tsunami de 2004, un helicóptero fue a ver si estaban bien y lo recibieron con flechas. En 2006 murieron dos pescadores cuyo bote llegó a la deriva, y en 2018 un joven que fue a escondidas. La zona se protege, sobre todo, porque una enfermedad común podría ser mortal para ellos. No lo intentes.",
+  "comment_q": "¿Vos te acercarías a la isla?",
+  "hashtags": [
+    "#sentineldelnorte",
+    "#islaprohibida",
+    "#india",
+    "#islas",
+    "#supervivencia",
+    "#historiareal",
+    "#datoscuriosos",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "isla sentinel del norte",
+    "isla prohibida",
+    "sentineleses",
+    "islas andaman",
+    "tribu aislada",
+    "isla mas peligrosa del mundo",
+    "north sentinel island",
+    "lugares prohibidos",
+    "pueblo no contactado",
+    "cuanto durarias",
+    "historia real",
+    "datos curiosos",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías en la isla más prohibida del mundo?",
+      "hook": "¡PROHIBIDA!",
+      "description": "Sentinel del Norte está en las islas Andamán, India, y ahí vive uno de los pueblos más aislados del mundo. La ley india prohíbe acercarse a menos de unos 5 kilómetros. Después del tsunami de 2004, un helicóptero fue a ver si estaban bien y lo recibieron con flechas. En 2006 murieron dos pescadores cuyo bote llegó a la deriva, y en 2018 un joven que fue a escondidas. La zona se protege, sobre todo, porque una enfermedad común podría ser mortal para ellos. No lo intentes.",
+      "comment_q": "¿Vos te acercarías a la isla?",
+      "escena": "sentinel",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías en la isla más prohibida del mundo?",
+        "Se llama Sentinel del Norte, y está en la India. Ahí vive un pueblo que no quiere visitas. De nadie.",
+        "Acercarte es ilegal: tenés que quedarte a más de cinco kilómetros.",
+        "En dos mil cuatro, después del tsunami, mandaron un helicóptero a ver si estaban vivos. ¿La respuesta? ¡Un flechazo!",
+        "Dos años después, dos pescadores se durmieron en su bote. La corriente los llevó a la isla. Nunca volvieron.",
+        "Suscribite, que el verdadero peligro no es el que pensás.",
+        "En dos mil dieciocho, un joven llegó a escondidas. El primer día lo echaron a flechazos. Al otro día volvió... y no salió más.",
+        "Pero ojo: el peligro sos vos. Viven tan aislados, que un simple virus tuyo podría matarlos a todos.",
+        "Por eso la India decidió dejarlos en paz.",
+        "¿Vos te acercarías? Comentalo.",
+        "Y antes de subirte al bote, pensalo:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 20
+  },
+  "publish_at": "2027-01-14T21:00:00Z"
+}
