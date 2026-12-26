@@ -1,0 +1,136 @@
+{
+ "ia": {
+  "r-caja.jpg": "ok form 2.9s 673 KB",
+  "r-brillo.jpg": "ok form 2.0s 722 KB",
+  "r-tubo.jpg": "ok form 2.1s 720 KB",
+  "r-galpon.jpg": "ok form 3.3s 795 KB",
+  "r-guantes.jpg": "ok form 2.8s 685 KB",
+  "r-vidrio.jpg": "ok form 3.3s 621 KB",
+  "r-hospital.jpg": "ok form 3.2s 720 KB",
+  "r-medidor.jpg": "ok form 2.9s 661 KB"
+ },
+ "commons": {
+  "wiki:Marie Curie": [
+   {
+    "archivo": "wiki-marie-curie-1.jpg",
+    "titulo": "File:1911 Solvay conference.jpg",
+    "licencia": "Public domain",
+    "ancho": 1920,
+    "alto": 1362,
+    "autor": "Benjamin Couprie",
+    "fecha": "2 November 1911 (30.10.-03.11.1911)",
+    "desc": "Photograph of participants of the first Solvay Conference, in 1911, Brussels, Belgium.\nSeated (L-R): Walther Nernst, Hendrik Lorentz, Ernest Solvay (he wasn't present when the above group photo was taken; his portrait was crudely pasted on before the picture w"
+   },
+   {
+    "archivo": "wiki-marie-curie-2.jpg",
+    "titulo": "File:CERN, Marie Curie, Ginebra, Suiza, 2015 19.JPG",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3000,
+    "alto": 4000,
+    "autor": "Benjamín Núñez González",
+    "fecha": "2015-12-07 12:34:08",
+    "desc": "CERN, Marie Curie"
+   },
+   {
+    "archivo": "wiki-marie-curie-3.jpg",
+    "titulo": "File:Irene and Marie Curie 1925.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2532,
+    "alto": 2904,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "1925",
+    "desc": "Marie Curie and her daughter, Irene"
+   },
+   {
+    "archivo": "wiki-marie-curie-4.jpg",
+    "titulo": "File:Lublin UMCS Pomnik Marii Curie-Skłodowskiej.jpg",
+    "licencia": "Public domain",
+    "ancho": 2112,
+    "alto": 2816,
+    "autor": "This file was created and uploaded by User:Szater Ten plik został stworzony i dodany przez",
+    "fecha": "2007-10-04",
+    "desc": "Maria Curie-Skłodowska monument in Lublin, Poland."
+   },
+   {
+    "archivo": "wiki-marie-curie-5.jpg",
+    "titulo": "File:Marie Curie - Mobile X-Ray-Unit.jpg",
+    "licencia": "Public domain",
+    "ancho": 767,
+    "alto": 500,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "circa 1915date QS:P,+1915-00-00T00:00:00",
+    "desc": "Marie Curie - Mobile Military Hospital X-Ray-Unit."
+   },
+   {
+    "archivo": "wiki-marie-curie-6.jpg",
+    "titulo": "File:Marie Curie 1903.jpg",
+    "licencia": "Public domain",
+    "ancho": 1358,
+    "alto": 1683,
+    "autor": "Nobel foundation",
+    "fecha": "1903",
+    "desc": "Marie Curie"
+   },
+   {
+    "archivo": "wiki-marie-curie-7.jpg",
+    "titulo": "File:Marie Skłodowska-Curie's Nobel Prize in Chemistry 1911.jpg",
+    "licencia": "Public domain",
+    "ancho": 1508,
+    "alto": 1024,
+    "autor": "Nobel Foundation, diploma by Sofia Gisberg[1]",
+    "fecha": "1911",
+    "desc": "Marie Skłodowska-Curie Nobel Prize Diploma"
+   },
+   {
+    "archivo": "wiki-marie-curie-8.jpg",
+    "titulo": "File:Mme P Curie P1300452 corrected2.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 4145,
+    "alto": 2502,
+    "autor": "David.Monniaux",
+    "fecha": "2023-04-22 13:29:31",
+    "desc": "(translated)\nMrs P. Curie, professor at the Faculty of Sciences\n11, Pierre Curie Street, Paris, Fifth district\n\nCard in exhibit at the Curie Museum, Pierre &amp; Marie Curie Street, Paris V"
+   },
+   {
+    "archivo": "wiki-marie-curie-9.jpg",
+    "titulo": "File:Pierre Curie (1859-1906) and Marie Sklodowska Curie (1867-1934), c. 1903 (4405627519).jpg",
+    "licencia": "No restrictions",
+    "ancho": 2255,
+    "alto": 2547,
+    "autor": "Smithsonian Institution from United States",
+    "fecha": "2010-03-01 12:07",
+    "desc": "Creator: Science Service\nSubject: Curie, Marie 1867-1934\n       Curie, Pierre 1859-1906\nType: Black-and-white photographs\nDate: 1903\nTopic: Nobel Prizes\n     Physics\n     Women scientists\nLocal number: SIA Acc. 90-105 [SIA2008-0751]\nSummary: Pierre Curie (1859"
+   },
+   {
+    "archivo": "wiki-marie-curie-10.jpg",
+    "titulo": "File:Pierre and Marie Curie.jpg",
+    "licencia": "Public domain",
+    "ancho": 2163,
+    "alto": 1740,
+    "autor": "Unknown photographer",
+    "fecha": "circa 1904date QS:P,+1904-00-00T00:00:00",
+    "desc": "Pierre and Maria Skłodowska-Curie in the laboratory, demonstrating the experimental apparatus used to detect the ionsation of air, and hence the radioactivity, of samples of purified ore which enabled their discovery of radium.\nMaria is operating the apparatus"
+   },
+   {
+    "archivo": "wiki-marie-curie-11.jpg",
+    "titulo": "File:Warszawa, ul. Freta 16 20170516 002.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 5996,
+    "alto": 4003,
+    "autor": "Tilman2007",
+    "fecha": "2017-05-23",
+    "desc": "Warszawa, ul. Freta 16"
+   },
+   {
+    "archivo": "wiki-marie-curie-12.jpg",
+    "titulo": "File:Marie Curie c. 1920s.jpg",
+    "licencia": "Public domain",
+    "ancho": 1549,
+    "alto": 2105,
+    "autor": "Henri Manuel",
+    "fecha": "circa 1920date QS:P,+1920-00-00T00:00:00",
+    "desc": "Depicted person:  Marie Curie"
+   }
+  ]
+ }
+}
