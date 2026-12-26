@@ -1,0 +1,27 @@
+{
+ "id": "tesla-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "tesla",
+ "title": "Tesla Died Alone, Then the Government Took His Papers",
+ "lineas": [
+  "Tesla died alone, and the government took his papers.",
+  "New York, January seventh, nineteen forty-three. A hotel room: number thirty-three twenty-seven.",
+  "That's where Nikola Tesla dies, the genius of alternating current. He was eighty-six, and almost broke.",
+  "But he claimed to have one more thing: the plans for a weapon, the death ray.",
+  "Two days later, government agents take everything he owned.",
+  "Subscribe, because you won't believe who went through it.",
+  "They called in an engineer from MIT. His name was John Trump. Yes: Donald Trump's uncle.",
+  "His report said there was nothing dangerous in there. Just ideas, with no working plans.",
+  "Did people believe it? Not everyone. Eighty years later, they still ask what was in there.",
+  "What do you think? Comment below.",
+  "Because the only sure thing is this:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

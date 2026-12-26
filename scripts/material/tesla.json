@@ -1,0 +1,51 @@
+{
+ "id": "tesla",
+ "por_busqueda": 4,
+ "commons": [
+  "wiki:Nikola Tesla",
+  "Category:Nikola Tesla",
+  "Category:Photographs of Nikola Tesla",
+  "New Yorker Hotel",
+  "Tesla Colorado Springs laboratory",
+  "Tesla Wardenclyffe tower",
+  "John G. Trump"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-hotel",
+   "p": "A small simple 1940s New York hotel room at night, narrow bed, desk with papers and a lamp, window with city lights and snow outside, lonely atmosphere. No people."
+  },
+  {
+   "n": "r-puerta",
+   "p": "A long dark 1940s hotel corridor at night, one wooden door slightly open with warm light coming out, film noir mood. No people, no numbers."
+  },
+  {
+   "n": "r-agentes",
+   "p": "Silhouettes of two men in 1940s hats and long coats seen from behind carrying boxes of documents along a dark hotel corridor, film noir light. No faces."
+  },
+  {
+   "n": "r-papeles",
+   "p": "A desk covered with old technical drawings, coils and handwritten notes from the 1930s, one warm desk lamp, dark room, blurred illegible writing. No people."
+  },
+  {
+   "n": "r-rayo",
+   "p": "A mysterious 1930s metal tower laboratory firing a bright blue electric beam into a dark stormy sky, dramatic, cinematic. No people."
+  },
+  {
+   "n": "r-deposito",
+   "p": "A dim 1940s storage warehouse full of old wooden trunks and crates, one shaft of light, dust in the air. No people, no text."
+  },
+  {
+   "n": "r-valija",
+   "p": "Close-up of an old leather trunk full of paper folders being opened by two hands in dark coat sleeves, single lamp light. No face, no text."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "tesla-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "tesla",
+ "title": "Tesla murió solo y el Gobierno se llevó todos sus papeles",
+ "lineas": [
+  "Tesla murió solo, y el Gobierno se llevó sus papeles.",
+  "Nueva York, siete de enero de mil novecientos cuarenta y tres. Habitación treinta y tres veintisiete de un hotel.",
+  "Ahí muere Nikola Tesla, el genio de la corriente alterna. Tenía ochenta y seis años, y casi nada de plata.",
+  "Pero él decía tener algo más: los planos de un arma, el rayo de la muerte.",
+  "Dos días después, agentes del Gobierno se llevan todas sus cosas.",
+  "Suscribite, porque no te imaginás quién las revisó.",
+  "Llamaron a un ingeniero del MIT. Se llamaba John Trump. Sí: el tío de Donald Trump.",
+  "Su informe dijo que ahí no había nada peligroso. Eran ideas, sin planos que funcionaran.",
+  "¿Y le creyeron? No todos. Ochenta años después, la gente sigue preguntando qué había.",
+  "¿Vos qué pensás? Comentalo.",
+  "Porque lo único seguro es esto:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}
