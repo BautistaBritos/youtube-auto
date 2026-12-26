@@ -1372,7 +1372,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: Goku es lo que mejor anda en anime-en y la escena es fácil: un dibujante, un teléfono y un editor que nunca está conforme.
 - Pregunta: «¿Cell, Freezer o Majin Buu?»
 
-### A12. Sony le dijo que no a casi todo Marvel — Short · TENDENCIA (Avengers: Doomsday en cines)
+### A12. HECHO (26-12) Sony le dijo que no a casi todo Marvel — Short · TENDENCIA (Avengers: Doomsday en cines)
 - ES: «Sony rechazó a casi todo Marvel por 25 millones de dólares» (58)
 - EN: «Sony Turned Down Almost All of Marvel for $25 Million» (53)
 - Datos:
