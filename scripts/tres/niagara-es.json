@@ -1,0 +1,26 @@
+{
+ "id": "niagara-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "niagara",
+ "title": "¿Cuánto durarías cayendo por las cataratas del Niágara?",
+ "lineas": [
+  "¿Cuánto durarías cayendo por las cataratas del Niágara?",
+  "Son cincuenta y un metros. Como caer de un edificio de diecisiete pisos, con un río encima.",
+  "En mil novecientos uno, una maestra dijo: yo me animo. Se llamaba Annie Taylor, y ese día cumplía sesenta y tres años.",
+  "Se metió en un barril, con un colchón adentro... ¡y se tiró!",
+  "Suscribite, que no te imaginás cómo terminó.",
+  "¡Salió viva! Apenas con un corte en la cabeza. Fue la primera persona en lograrlo.",
+  "Ella quería hacerse rica. Pero su representante le robó el barril, y murió pobre.",
+  "Y en mil novecientos sesenta, cayó un nene de siete años. Sin barril. ¡Solo con un chaleco salvavidas! Y también se salvó.",
+  "Pero ojo: otros no tuvieron esa suerte.",
+  "¿Barril, o chaleco salvavidas? Comentalo.",
+  "Y antes de elegir, pensalo bien:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ]
+}
