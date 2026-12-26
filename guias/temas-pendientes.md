@@ -15,7 +15,7 @@ Reglas al usarlas:
 
 ## 1. Fútbol (Fútbol Oculto / Football Uncovered)
 
-### F1. Tevez y el cartel del Manchester City (despedida en La Bombonera, 20 dic.) — Short · TENDENCIA
+### F1. Tevez y el cartel del Manchester City (despedida en La Bombonera, 20 dic.) — Short · TENDENCIA · **HECHO**
 - ES: «El City le hizo un cartel a Tevez para humillar al United» (57)
 - EN: «Man City Put Up a Billboard of Tevez Just to Mock United» (56)
 - Datos:
@@ -26,7 +26,7 @@ Reglas al usarlas:
 - Por qué: Tevez y Messi van a ser tendencia el fin de semana; es una «venganza» entre clubes (el formato de «La venganza más fría…», 1,4 M). Publicar el 19 o el 20.
 - Pregunta: «¿Tevez es más ídolo de Boca, del United o del City?»
 
-### F2. El Dibu atajó 11 en la final del Mundial y perdió — Short · TENDENCIA
+### F2. El Dibu atajó 11 en la final del Mundial y perdió — Short · TENDENCIA · **HECHO**
 - ES: «El Dibu atajó 11 tiros en la final del Mundial... y perdió» (58)
 - EN: «He Made 11 Saves in a World Cup Final... and Still Lost» (55)
 - Datos:
@@ -37,7 +37,7 @@ Reglas al usarlas:
 - Por qué: Argentina + Mundial + «hizo todo y perdió» (como «Mbappé hizo 3 goles y perdió», que dio muchas más vistas en EN). Debate garantizado.
 - Pregunta: «¿Fue la mejor actuación de un arquero en una final?»
 
-### F3. Messi bañó a Lamine Yamal cuando era bebé — Short · TENDENCIA + evergreen
+### F3. Messi bañó a Lamine Yamal cuando era bebé — Short · TENDENCIA + evergreen · **HECHO**
 - ES: «Messi bañó a Lamine Yamal de bebé (y 19 años después...)» (56)
 - EN: «Messi Bathed Baby Lamine Yamal... 19 Years Later They Met» (57)
 - Datos:
@@ -48,7 +48,7 @@ Reglas al usarlas:
 - Por qué: los dos nombres más buscados juntos; «Lamine Yamal's 10 Weirdest Facts» hizo 817 mil con 1.600 subs. Ojo: ya es conocida, vender el giro «19 años después lo dejó sin Mundial».
 - Pregunta: «¿Lamine va a superar a Messi?»
 
-### F4. Kane ganó el Balón de Oro con 73 goles — Short · TENDENCIA
+### F4. Kane ganó el Balón de Oro con 73 goles — Short · TENDENCIA · **HECHO**
 - ES: «Kane hizo 73 goles y rompió una maldición inglesa de 25 años» (60)
 - EN: «Kane Scored 73 Goals and Broke England's 25-Year Curse» (54)
 - Datos:
@@ -71,7 +71,7 @@ Reglas al usarlas:
 - Por qué: patrón «Faltaban 72 segundos…» (2 M con 3.560 subs).
 - Pregunta: «¿Cuál fue la final más loca que viste?»
 
-### F6. Maradona: la trampa y el mejor gol, con 4 minutos de diferencia — Short
+### F6. Maradona: la trampa y el mejor gol, con 4 minutos de diferencia — Short · **HECHO**
 - ES: «Maradona hizo trampa y 4 minutos después, el gol del siglo» (58)
 - EN: «Maradona Cheated... Then Scored the Goal of the Century» (55)
 - Datos:
@@ -82,7 +82,7 @@ Reglas al usarlas:
 - Por qué: debate (¿trampa o genio?) igual que el de Suárez, pero con nombre más grande.
 - Pregunta: «¿La mano de Dios fue trampa o viveza?»
 
-### F7. Zidane: expulsado en su último partido y aun así el mejor del Mundial — Short
+### F7. Zidane: expulsado en su último partido y aun así el mejor del Mundial — Short · **HECHO**
 - ES: «Zidane se despidió con una roja y aun así lo eligieron el mejor» (63)
 - EN: «Zidane Got a Red Card in His Last Game... and Won Best Player» (61)
 - Datos:
@@ -91,7 +91,7 @@ Reglas al usarlas:
   - Ganó el Balón de Oro del Mundial igual (2.º Cannavaro); la votación de la prensa ya estaba en marcha durante la final. — [Wikipedia](https://www.wikipedia.org/wiki/The_Zidane_headbutt)
 - Pregunta: «¿Vos le hubieras dado el premio?»
 
-### F8. La tregua de Navidad de 1914: jugaron al fútbol en plena guerra — Short · NAVIDAD
+### F8. La tregua de Navidad de 1914: jugaron al fútbol en plena guerra — Short · NAVIDAD · **HECHO**
 - ES: «En plena guerra, dejaron las armas para jugar al fútbol» (55)
 - EN: «In the Middle of a War, They Stopped to Play Football» (53)
 - Datos:
@@ -101,7 +101,7 @@ Reglas al usarlas:
 - Por qué: publicar el 23-25/12. Emotivo + Navidad + fútbol. Sirve también para Stickman (S1).
 - Pregunta: «¿Creés que hoy pasaría algo así?»
 
-### F9. El penal lo inventó un arquero... que murió pobre — Short
+### F9. El penal lo inventó un arquero... que murió pobre — Short · **HECHO**
 - ES: «El penal lo inventó un arquero y murió sin un peso» (50)
 - EN: «A Goalkeeper Invented the Penalty Kick and Died Penniless» (57)
 - Datos:
@@ -111,7 +111,7 @@ Reglas al usarlas:
 - Por qué: patrón «El origen de la Panenka» (1 M con 2.400 subs): el origen de algo que todos conocen.
 - Pregunta: «¿Quién es el mejor pateador de penales de la historia?»
 
-### F10. Por qué la pelota era blanca y negra — Short
+### F10. Por qué la pelota era blanca y negra — Short · **HECHO**
 - ES: «La pelota era blanca y negra por culpa de la televisión» (55)
 - EN: «The Football Was Black and White Because of TV» (46)
 - Datos:
@@ -121,7 +121,7 @@ Reglas al usarlas:
 - Por qué: patrón «La red del arco NO es para frenar la pelota» (669 mil con 1.060 subs).
 - Pregunta: «¿Cuál es la pelota de Mundial más linda?»
 
-### F11. La atajada de Higuita no valía: era offside — Short
+### F11. La atajada de Higuita no valía: era offside — Short · **HECHO**
 - ES: «La atajada más famosa de Higuita no valía: era offside» (54)
 - EN: «Higuita's Famous Scorpion Kick Didn't Even Count» (48)
 - Datos:
@@ -131,7 +131,7 @@ Reglas al usarlas:
 - Por qué: «Solo René Higuita podía hacer esto» hizo 1,2 M con 3.430 subs; nuestro giro distinto: «no valía».
 - Pregunta: «¿El mejor arquero loco de la historia?»
 
-### F12. Messi y el tratamiento que pagó el Barça — Short
+### F12. Messi y el tratamiento que pagó el Barça — Short · **HECHO**
 - ES: «Messi necesitaba inyecciones para crecer y las pagó el Barça» (60)
 - EN: «Messi Needed Growth Injections... Barcelona Paid for Them» (57)
 - Datos:
@@ -141,7 +141,7 @@ Reglas al usarlas:
 - Por qué: historia de superación con el nombre más buscado. Completa la serie Messi (servilleta, debut, primer gol).
 - Pregunta: «¿Qué hubiera pasado si el Barça no lo fichaba?»
 
-### F13. El gol más rápido de los Mundiales: 11 segundos — Short
+### F13. El gol más rápido de los Mundiales: 11 segundos — Short · **HECHO**
 - ES: «El gol más rápido de los Mundiales fue a los 11 segundos» (56)
 - EN: «The Fastest Goal in World Cup History Took 11 Seconds» (53)
 - Datos:
@@ -166,7 +166,7 @@ Reglas al usarlas:
 
 ## 2. Misterios / historia (Lo Que Ocultó la Historia / What History Hid)
 
-### M1. JonBenét Ramsey: la serie n.º 1 de Netflix y 30 años sin resolver — Short + largo opcional · TENDENCIA
+### M1. JonBenét Ramsey: la serie n.º 1 de Netflix y 30 años sin resolver — Short + largo opcional · TENDENCIA · **HECHO**
 - ES: «La nota de rescate pedía justo el bono que había cobrado el padre» (65)
 - EN: «The Ransom Note Asked for His Exact Bonus: $118,000» (51)
 - Datos:
@@ -177,7 +177,7 @@ Reglas al usarlas:
 - Por qué: tendencia n.º 1 + 30.º aniversario el 26/12. **Cuidado**: la víctima es una nena de 6 años → tono respetuoso, nada morboso, sin fotos de la nena en la miniatura (usar la casa o la nota), y no acusar a nadie.
 - Pregunta: «¿Creés que algún día se resuelve?»
 
-### M2. Papá Noel existió y sus huesos fueron robados — Largo «La verdad de la Navidad» + 3 Shorts · NAVIDAD
+### M2. Papá Noel existió y sus huesos fueron robados — Largo «La verdad de la Navidad» + 3 Shorts · NAVIDAD · **HECHO**
 - ES (largo): «Lo que nadie te contó de Papá Noel (todo es real)» (49)
 - EN (largo): «The Real Story of Santa Claus Nobody Tells You» (46)
 - Short 1 ES: «Papá Noel existió y 47 marineros le robaron los huesos» (54) / EN: «Santa Was Real... and 47 Sailors Stole His Bones» (48)
@@ -188,7 +188,7 @@ Reglas al usarlas:
 - Por qué: Navidad = búsquedas enormes; nombre famosísimo con un dato que nadie conoce.
 - Pregunta: «¿A qué edad te enteraste de lo de Papá Noel?»
 
-### M3. Coca-Cola no inventó al Papá Noel rojo — Short · NAVIDAD
+### M3. Coca-Cola no inventó al Papá Noel rojo — Short · NAVIDAD · **HECHO**
 - ES: «Coca-Cola no inventó a Papá Noel rojo (el mito que todos creen)» (63)
 - EN: «Coca-Cola Did NOT Make Santa Red (The Myth Everyone Believes)» (61)
 - Datos:
@@ -198,7 +198,7 @@ Reglas al usarlas:
 - Por qué: un mito famoso desmentido + una marca famosa. Publicar del 20 al 24/12.
 - Pregunta: «¿Qué otro mito de la Navidad creías?»
 
-### M4. La Odisea de Nolan: Troya existió y su descubridor la dinamitó — Short · TENDENCIA
+### M4. La Odisea de Nolan: Troya existió y su descubridor la dinamitó — Short · TENDENCIA · **HECHO**
 - ES: «Encontró la Troya de La Odisea y la destruyó con dinamita» (57)
 - EN: «He Found the Real Troy... Then Blew It Up With Dynamite» (55)
 - Datos:
@@ -209,7 +209,7 @@ Reglas al usarlas:
 - Por qué: la película más vista del año (nombre famoso) + un giro increíble. Miniatura: foto libre de las ruinas de Troya o del caballo de Troya de Çanakkale (Wikimedia), nada de la película.
 - Pregunta: «¿Creés que la guerra de Troya pasó de verdad?»
 
-### M5. El faro de las islas Flannan: 3 fareros desaparecieron (película con Gerard Butler) — Short o largo · ANIVERSARIO dic. 1900
+### M5. El faro de las islas Flannan: 3 fareros desaparecieron (película con Gerard Butler) — Short o largo · ANIVERSARIO dic. 1900 · **HECHO**
 - ES: «3 fareros desaparecieron de una isla y nadie sabe por qué» (57)
 - EN: «3 Lighthouse Keepers Vanished From an Island in 1900» (52)
 - Datos:
@@ -220,7 +220,7 @@ Reglas al usarlas:
 - Por qué: misterio clásico sin resolver + cara famosa (Butler) + aniversario esta semana. Ojo: el «diario» con frases dramáticas es un invento posterior → no usarlo.
 - Pregunta: «¿Qué creés que les pasó?»
 
-### M6. El Vuelo 19: el avión que salió a buscarlos también desapareció — Short
+### M6. El Vuelo 19: el avión que salió a buscarlos también desapareció — Short · **HECHO**
 - ES: «Desaparecieron 5 aviones y el que fue a buscarlos también» (57)
 - EN: «5 Planes Vanished... and the Rescue Plane Vanished Too» (54)
 - Datos:
@@ -230,7 +230,7 @@ Reglas al usarlas:
 - Por qué: el Triángulo de las Bermudas siempre funciona. Contar la explicación (se quedaron sin combustible) al final: misterio + respuesta.
 - Pregunta: «¿Creés en el Triángulo de las Bermudas?»
 
-### M7. D.B. Cooper: el único secuestro aéreo sin resolver — Short
+### M7. D.B. Cooper: el único secuestro aéreo sin resolver — Short · **HECHO**
 - ES: «Secuestró un avión, saltó con 200.000 dólares y desapareció» (59)
 - EN: «He Hijacked a Plane, Jumped With $200,000 and Vanished» (54)
 - Datos:
@@ -240,7 +240,7 @@ Reglas al usarlas:
 - Por qué: es el outlier más grande de misterios (5 M con 8.160 subs). Hacerlo con nuestro estilo, sin copiar.
 - Pregunta: «¿Sobrevivió al salto?»
 
-### M8. Apolo 8: leyeron la Biblia desde la Luna en Nochebuena — Short · NAVIDAD (24/12)
+### M8. Apolo 8: leyeron la Biblia desde la Luna en Nochebuena — Short · NAVIDAD (24/12) · **HECHO**
 - ES: «En Nochebuena de 1968, mil millones escucharon a la Luna» (56)
 - EN: «On Christmas Eve 1968, a Billion People Heard From the Moon» (59)
 - Datos:
@@ -269,7 +269,7 @@ Reglas al usarlas:
 - Por qué: aprovecha el Short de Tutankamón (de lo más visto en misterios-es). Decir «en 2025», no «esta semana».
 - Pregunta: «¿Qué tumba falta encontrar?» (Cleopatra, Alejandro Magno…)
 
-### M11. El hormigón romano que se repara solo — Short
+### M11. El hormigón romano que se repara solo — Short · **HECHO**
 - ES: «Los romanos hacían un cemento que se reparaba solo» (50)
 - EN: «Roman Concrete Could Heal Its Own Cracks (MIT Proved It)» (56)
 - Datos:
@@ -289,7 +289,7 @@ Reglas al usarlas:
 - Por qué: patrón «Why the Mongols Never Conquered India» (2,5 M con 4.230 subs), con otro país.
 - Pregunta: «¿Los mongoles hubieran conquistado Japón sin las tormentas?»
 
-### M13. La foto del almuerzo en el rascacielos: nadie sabe quiénes son — Short
+### M13. La foto del almuerzo en el rascacielos: nadie sabe quiénes son — Short · **HECHO**
 - ES: «La foto más famosa de Nueva York y nadie sabe quiénes son» (57)
 - EN: «New York's Most Famous Photo... Nobody Knows Who They Are» (57)
 - Datos:
@@ -300,7 +300,7 @@ Reglas al usarlas:
 - Por qué: patrón «Historical Photos That Scientists Can't Explain» (1,4 M).
 - Pregunta: «¿Vos te sentarías ahí?»
 
-### M14. Ötzi: el asesinato más antiguo resuelto por rayos X — Short
+### M14. Ötzi: el asesinato más antiguo resuelto por rayos X — Short · **HECHO**
 - ES: «Lo mataron hace 5.300 años y la flecha sigue en su espalda» (58)
 - EN: «Murdered 5,300 Years Ago... the Arrow Is Still in Him» (53)
 - Datos:
@@ -309,7 +309,7 @@ Reglas al usarlas:
   - Poco antes había comido carne de íbice (cabra montés), confirmado por ADN. — [Wikipedia](https://www.wikipedia.org/wiki/Otzi), [Museo de Ötzi](https://www.iceman.it/en/the-mummy/)
 - Pregunta: «¿Quién creés que lo mató?»
 
-### M15. Roanoke: 115 colonos desaparecidos y una palabra tallada — Short
+### M15. Roanoke: 115 colonos desaparecidos y una palabra tallada — Short · **HECHO**
 - ES: «Desaparecieron 115 personas y solo dejaron una palabra» (54)
 - EN: «115 Colonists Vanished and Left Only One Word Behind» (52)
 - Datos:
@@ -336,7 +336,7 @@ Reglas al usarlas:
 - Por qué: publicar del 22 al 24/12; une Navidad, historia y fútbol (sirve para los 2 nichos).
 - Pregunta: «Elegí: ¿salías a la tierra de nadie o te quedabas en la trinchera?»
 
-### S2. ¿Sobrevivirías al Apolo 13? — Short o largo
+### S2. ¿Sobrevivirías al Apolo 13? — Short o largo · **HECHO**
 - ES: «¿Sobrevivirías al Apolo 13? Se les acababa el aire» (50)
 - EN: «Could You Survive Apollo 13? They Were Running Out of Air» (57)
 - Datos:
@@ -346,7 +346,7 @@ Reglas al usarlas:
 - Por qué: película famosa + espacio (outlier «sin traje en el espacio», 278 mil con 363 subs). Formato «Elegí A o B» con el filtro.
 - Pregunta: «¿Qué hubieras usado vos para arreglar el filtro?»
 
-### S3. ¿Sobrevivirías al Hindenburg? (la mayoría sobrevivió) — Short
+### S3. ¿Sobrevivirías al Hindenburg? (la mayoría sobrevivió) — Short · **HECHO**
 - ES: «¿Sobrevivirías al Hindenburg? Ardió en 34 segundos» (50)
 - EN: «Could You Survive the Hindenburg? It Burned in 34 Seconds» (57)
 - Datos:
@@ -356,7 +356,7 @@ Reglas al usarlas:
 - Por qué: giro sorpresa (casi 2 de cada 3 sobrevivieron), ideal para «Elegí A o B: ¿saltás o te quedás?».
 - Pregunta: «¿Saltabas o te quedabas adentro?»
 
-### S4. ¿Sobrevivirías a una avalancha? Elegí A o B — Short
+### S4. ¿Sobrevivirías a una avalancha? Elegí A o B — Short · **HECHO**
 - ES: «¿Sobrevivirías a una avalancha? Tenés solo 18 minutos» (53)
 - EN: «Could You Survive an Avalanche? You Have 18 Minutes» (51)
 - Datos:
@@ -365,7 +365,7 @@ Reglas al usarlas:
 - Por qué: patrón «¿Sobrevivirías a un TSUNAMI/HURACÁN? Elige A o B» (W-Studio, 200-340 mil). Temporada de nieve en el norte.
 - Pregunta: «¿Elegiste A o B?»
 
-### S5. ¿Sobrevivirías a la zona de la muerte del Everest? — Short
+### S5. ¿Sobrevivirías a la zona de la muerte del Everest? — Short · **HECHO**
 - ES: «¿Sobrevivirías en la zona de la muerte del Everest?» (51)
 - EN: «Could You Survive Everest's Death Zone? (8,000 m)» (49)
 - Datos:
@@ -374,7 +374,7 @@ Reglas al usarlas:
   - Bajar un cuerpo lleva entre 6 y 10 sherpas y casi un día entero. — [AccuWeather](https://www.accuweather.com/en/leisure-recreation/dead-bodies-are-left-behind-on-mount-everest-so-why-are-hundreds-of-climbers-heading-into-the-death-zone-this-spring/1646287)
 - Pregunta: «¿Subirías al Everest?»
 
-### S6. ¿Sobrevivirías al entrenamiento espartano? — Short o largo
+### S6. ¿Sobrevivirías al entrenamiento espartano? — Short o largo · **HECHO**
 - ES: «¿Sobrevivirías al entrenamiento espartano? Empezaba a los 7» (59)
 - EN: «Could You Survive Spartan Training? It Started at Age 7» (55)
 - Datos:
@@ -384,7 +384,7 @@ Reglas al usarlas:
 - Por qué: «300» es universal; mismo formato que el de vikingos y gladiadores.
 - Pregunta: «¿Hasta qué edad durabas?»
 
-### S7. ¿Sobrevivirías como legionario romano? — Short
+### S7. ¿Sobrevivirías como legionario romano? — Short · **HECHO**
 - ES: «¿Sobrevivirías como legionario? Un fuerte cada noche» (52)
 - EN: «Could You Survive as a Roman Legionary? A Fort Every Night» (58)
 - Datos:
@@ -393,7 +393,7 @@ Reglas al usarlas:
 - Por qué: los outliers «Romans built a fortress every night» (1,9 M) y «Why Roman Soldiers Stood on Their Shields» (57 mil con 57 subs).
 - Pregunta: «¿Aguantabas la primera marcha?»
 
-### S8. ¿Sobrevivirías construyendo la Gran Muralla china? — Short
+### S8. ¿Sobrevivirías construyendo la Gran Muralla china? — Short · **HECHO**
 - ES: «¿Sobrevivirías construyendo la Gran Muralla china?» (50)
 - EN: «Could You Survive Building the Great Wall of China?» (51)
 - Datos:
@@ -403,7 +403,7 @@ Reglas al usarlas:
 - Por qué: misma fórmula que «¿Sobrevivirías un día construyendo las pirámides?» (452, nuestro mejor Short de stickman).
 - Pregunta: «¿Pirámides o Gran Muralla: dónde durabas más?»
 
-### S9. ¿Sobrevivirías a que te entierren vivo en 1800? — Short
+### S9. ¿Sobrevivirías a que te entierren vivo en 1800? — Short · **HECHO**
 - ES: «En 1800 te enterraban con una campana por si estabas vivo» (57)
 - EN: «In the 1800s, Coffins Had Bells in Case You Were Alive» (54)
 - Datos:
@@ -413,7 +413,7 @@ Reglas al usarlas:
 - Por qué: el outlier más grande de stickman: «What to do if you wake up in a coffin?» (2,4 M con 2.580 subs); nuestro giro es histórico.
 - Pregunta: «¿Te harían falta la campana o el tubo para comer?»
 
-### S10. ¿Sobrevivirías al viaje del Mayflower? — Short · ANIVERSARIO (llegaron a Plymouth en dic. 1620)
+### S10. ¿Sobrevivirías al viaje del Mayflower? — Short · ANIVERSARIO (llegaron a Plymouth en dic. 1620) · **HECHO**
 - ES: «¿Sobrevivirías al Mayflower? La mitad no pasó el invierno» (57)
 - EN: «Could You Survive the Mayflower? Half Didn't See Spring» (55)
 - Datos:
@@ -422,7 +422,7 @@ Reglas al usarlas:
 - Por qué: fuerte en EN (público de EE. UU.). Decir «casi la mitad» (45 de 102).
 - Pregunta: «¿Te subías al barco?»
 
-### S11. ¿Sobrevivirías al Gran Incendio de Londres? — Short
+### S11. ¿Sobrevivirías al Gran Incendio de Londres? — Short · **HECHO**
 - ES: «Se quemaron 13.200 casas y solo se registraron 6 muertos» (56)
 - EN: «13,200 Houses Burned... and Only 6 Deaths Were Recorded» (55)
 - Datos:
@@ -439,7 +439,7 @@ Reglas al usarlas:
 - Por qué: patrón «¿Sobrevivirías a un día en los 80?» (480 mil): una época concreta.
 - Pregunta: «¿Cuántas horas aguantabas?»
 
-### S13. ¿Sobrevivirías a eyectarte de un avión de combate? — Short
+### S13. ¿Sobrevivirías a eyectarte de un avión de combate? — Short · **HECHO**
 - ES: «¿Sobrevivirías si te eyectás de un avión de combate?» (52)
 - EN: «Could You Survive Ejecting From a Fighter Jet?» (46)
 - Datos:
@@ -491,7 +491,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 
 ### Fútbol
 
-### F15. A Cristiano le pusieron «Ronaldo» por Ronald Reagan — Short · TENDENCIA (Cristiano a 9 de los 1.000)
+### F15. A Cristiano le pusieron «Ronaldo» por Ronald Reagan — Short · TENDENCIA (Cristiano a 9 de los 1.000) · **HECHO**
 - ES: «A Cristiano le pusieron Ronaldo por un presidente de EE. UU.» (60)
 - EN: «Cristiano Ronaldo Was Named After a US President» (48)
 - Datos:
@@ -501,7 +501,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: Cristiano es lo que más rinde y el nombre es un dato que casi nadie sabe. Muñeco: camiseta de Portugal + Reagan en placa (foto libre de Wikimedia).
 - Pregunta: «¿Sabías esto? ¿Qué otro dato de Cristiano querés?»
 
-### F16. Messi hizo 91 goles en un año y nadie lo pudo igualar — Short · ANIVERSARIO 22/12 (2012)
+### F16. Messi hizo 91 goles en un año y nadie lo pudo igualar — Short · ANIVERSARIO 22/12 (2012) · **HECHO**
 - ES: «Messi hizo 91 goles en un año y nadie pudo igualarlo» (52)
 - EN: «Messi Scored 91 Goals in One Year. No One Has Come Close» (56)
 - Datos:
@@ -511,7 +511,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: aniversario exacto + récord de Messi (formato «Mbappé le robó un récord», 1.052). Camiseta azulgrana 2012. Publicar el 21 o 22/12.
 - Pregunta: «¿Alguien va a superar los 91 de Messi?»
 
-### F17. El Boxing Day de los 66 goles en un solo día (1963) — Short · NAVIDAD (publicar 25-26/12)
+### F17. El Boxing Day de los 66 goles en un solo día (1963) — Short · NAVIDAD (publicar 25-26/12) · **HECHO**
 - ES: «Navidad de 1963: 66 goles en un día y un 10-1 histórico» (55)
 - EN: «Boxing Day 1963: 66 Goals in a Single Day» (41) → mejor: «66 Goals in One Day: The Craziest Boxing Day Ever» (49)
 - Datos:
@@ -523,7 +523,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: dato concreto + Navidad + gancho del Boxing Day de este año. Fuerte en EN.
 - Pregunta: «¿Cuál fue la goleada más grande que viste?»
 
-### F18. El niño de la camiseta de bolsa que conoció a Messi — Short · NAVIDAD (emotivo)
+### F18. El niño de la camiseta de bolsa que conoció a Messi — Short · NAVIDAD (emotivo) · **HECHO**
 - ES: «Se hizo la camiseta de Messi con una bolsa y Messi lo conoció» (61)
 - EN: «He Made a Messi Shirt From a Plastic Bag. Then He Met Messi» (59)
 - Datos:
@@ -534,7 +534,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: historia emotiva de Messi para Navidad; muy compartible. Muñeco del nene con la bolsa celeste y blanca.
 - Pregunta: «¿Qué harías por conocer a tu ídolo?»
 
-### F19. Mbappé tenía 19 años y le ganó a Messi como Pelé — Short
+### F19. Mbappé tenía 19 años y le ganó a Messi como Pelé — Short · **HECHO**
 - ES: «Mbappé tenía 19 años, eliminó a Messi e igualó a Pelé» (53)
 - EN: «Mbappé Was 19 When He Knocked Out Messi Like Pelé» (49)
 - Datos:
@@ -544,7 +544,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: Mbappé + Messi + Pelé en un título. Muñecos: Francia azul vs Argentina albiceleste.
 - Pregunta: «¿Mbappé va a terminar mejor que Messi?»
 
-### F20. Ronaldo convulsionó horas antes de la final del 98 y jugó — Short (o largo «misterios del fútbol»)
+### F20. Ronaldo convulsionó horas antes de la final del 98 y jugó — Short (o largo «misterios del fútbol») · **HECHO**
 - ES: «Ronaldo convulsionó horas antes de la final del 98... y jugó» (60)
 - EN: «Ronaldo Had a Seizure Hours Before the World Cup Final» (54)
 - Datos:
@@ -555,7 +555,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: «Ronaldo Nazario tragic story» hizo 1,1 M en outliers; misterio + Mundial. Camiseta amarilla de Brasil.
 - Pregunta: «¿Lo tendrían que haber hecho jugar?»
 
-### F21. Haaland metió 9 goles en un solo partido de Mundial — Short
+### F21. Haaland metió 9 goles en un solo partido de Mundial — Short · **HECHO**
 - ES: «Haaland metió 9 goles en un solo partido de un Mundial» (54)
 - EN: «Haaland Scored 9 Goals in a Single World Cup Game» (49)
 - Datos:
@@ -566,7 +566,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: dato concreto + giro final («y quedaron afuera»). Camiseta roja de Noruega.
 - Pregunta: «¿Haaland o Mbappé?»
 
-### F22. Zlatan le dijo que no al Arsenal: «Zlatan no hace pruebas» — Short
+### F22. Zlatan le dijo que no al Arsenal: «Zlatan no hace pruebas» — Short · **HECHO**
 - ES: «El Arsenal le pidió una prueba a Zlatan y él dijo que no» (56)
 - EN: «Arsenal Asked Zlatan for a Trial. He Said No» (44) → mejor: «Arsenal Wanted Zlatan on Trial. His Answer Was Legendary» (56)
 - Datos:
@@ -576,7 +576,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: personaje enorme + frase viral (formato «la venganza más fría»).
 - Pregunta: «¿Zlatan hizo bien o se equivocó?»
 
-### F23. Cristiano subastó su Balón de Oro para ayudar a chicos enfermos — Short · NAVIDAD (24/12)
+### F23. Cristiano subastó su Balón de Oro para ayudar a chicos enfermos — Short · NAVIDAD (24/12) · **HECHO**
 - ES: «Cristiano subastó su Balón de Oro para ayudar a chicos enfermos» (63)
 - EN: «Ronaldo Sold His Ballon d'Or and Gave the Money Away» (52)
 - Datos:
@@ -586,7 +586,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: Cristiano + gesto solidario (como «Mbappé donó todo», que funcionó). Publicar en Nochebuena.
 - Pregunta: «¿Vos venderías tu Balón de Oro?»
 
-### F24. Maradona jugó en un potrero embarrado para salvar a un nene — Short
+### F24. Maradona jugó en un potrero embarrado para salvar a un nene — Short · **HECHO**
 - ES: «Maradona jugó en el barro, contra su club, para salvar a un nene» (64)
 - EN: «Maradona Played in a Mud Field to Save a Sick Child» (51)
 - Datos:
@@ -613,7 +613,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 
 ### Misterios / historia
 
-### M16. Cayó 3 km de un avión en Nochebuena y sobrevivió sola en la selva — Short · ANIVERSARIO 24/12 (1971)
+### M16. Cayó 3 km de un avión en Nochebuena y sobrevivió sola en la selva — Short · ANIVERSARIO 24/12 (1971) · **HECHO**
 - ES: «Cayó 3 km de un avión en Nochebuena y sobrevivió 11 días» (56)
 - EN: «She Fell 2 Miles From a Plane on Christmas Eve and Survived» (59)
 - Datos:
@@ -624,7 +624,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: sobrevivientes = lo que más rinde en misterios-es (dos bombas, 1.022). Fecha exacta: publicar el 23 o 24/12.
 - Pregunta: «¿Vos hubieras aguantado 11 días?»
 
-### M17. Una nena de 10 años salvó una playa del tsunami por una clase de geografía — Short · ANIVERSARIO 26/12 (2004)
+### M17. Una nena de 10 años salvó una playa del tsunami por una clase de geografía — Short · ANIVERSARIO 26/12 (2004) · **HECHO**
 - ES: «Una nena de 10 años salvó a 100 personas del tsunami de 2004» (60)
 - EN: «A 10-Year-Old Saved 100 People From the 2004 Tsunami» (52)
 - Datos:
@@ -635,7 +635,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: héroe inesperado + aniversario + lección útil (la señal del mar). Publicar el 25-26/12.
 - Pregunta: «¿Sabías esta señal de un tsunami?»
 
-### M18. Robaron el cadáver de Chaplin y pidieron rescate — Short · ANIVERSARIO 25/12 (murió en 1977)
+### M18. Robaron el cadáver de Chaplin y pidieron rescate — Short · ANIVERSARIO 25/12 (murió en 1977) · **HECHO**
 - ES: «Chaplin murió en Navidad y después robaron su cadáver» (53)
 - EN: «Charlie Chaplin Died on Christmas. Then His Body Was Stolen» (59)
 - Datos:
@@ -646,7 +646,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: celebridad + crimen real + Navidad (formato «huesos de Papá Noel»). Foto libre de Chaplin (dominio público).
 - Pregunta: «¿Qué hubieras hecho vos: pagar o no?»
 
-### M19. Van Gogh no se cortó un pedacito: se cortó casi toda la oreja — Short · ANIVERSARIO 23/12 (1888)
+### M19. Van Gogh no se cortó un pedacito: se cortó casi toda la oreja — Short · ANIVERSARIO 23/12 (1888) · **HECHO**
 - ES: «Van Gogh se cortó casi toda la oreja y se la dio a una chica» (60)
 - EN: «Van Gogh Cut Off Almost His Whole Ear and Gave It Away» (54)
 - Datos:
@@ -657,7 +657,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: nombre archifamoso + «lo que no te contaron» + fecha exacta. Autorretrato con la oreja vendada (dominio público).
 - Pregunta: «¿Sabías que fue casi toda la oreja?»
 
-### M20. Rasputín: el «inmortal» que no envenenaron — Short · ANIVERSARIO 30/12 (1916)
+### M20. Rasputín: el «inmortal» que no envenenaron — Short · ANIVERSARIO 30/12 (1916) · **HECHO**
 - ES: «Rasputín no sobrevivió al veneno: la autopsia lo desmiente» (58)
 - EN: «Rasputin 'Survived' Poison? His Autopsy Says Otherwise» (54)
 - Datos:
@@ -679,7 +679,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: científica famosísima + dato «imposible» real. Combina con el éxito de Chernóbil en el canal.
 - Pregunta: «¿Te animarías a tocarlos?»
 
-### M22. Dostoievski frente al pelotón: lo perdonaron en el último segundo — Short · ANIVERSARIO 22/12 (1849)
+### M22. Dostoievski frente al pelotón: lo perdonaron en el último segundo — Short · ANIVERSARIO 22/12 (1849) · **HECHO**
 - ES: «Iban a fusilar a Dostoievski y lo frenaron en el último segundo» (63)
 - EN: «Dostoevsky Faced a Firing Squad... Then Came the Twist» (54)
 - Datos:
@@ -690,7 +690,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: giro brutal + escritor famoso + fecha exacta. Publicar el 21-22/12.
 - Pregunta: «¿Qué es peor: el castigo o el simulacro?»
 
-### M23. Inglaterra prohibió la Navidad durante 13 años — Short · NAVIDAD (antes del 25/12)
+### M23. Inglaterra prohibió la Navidad durante 13 años — Short · NAVIDAD (antes del 25/12) · **HECHO**
 - ES: «Inglaterra prohibió la Navidad y mandó soldados a vigilar» (57)
 - EN: «England Banned Christmas, and Soldiers Enforced It» (50)
 - Datos:
@@ -703,7 +703,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 
 ### Stickman
 
-### S14. Napoleón no era bajito: fue propaganda británica — Short · MITO
+### S14. Napoleón no era bajito: fue propaganda británica — Short · MITO · **HECHO**
 - ES: «Napoleón no era bajito: el mito lo inventaron los ingleses» (58)
 - EN: «Napoleon Wasn't Short: The British Made That Up» (47)
 - Datos:
@@ -713,7 +713,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: formato «mitos que todos creen» (vikingos: 802 vistas, el mejor). Muñeco con bicornio.
 - Pregunta: «¿Qué otro mito de la historia querés que desmintamos?»
 
-### S15. María Antonieta nunca dijo «que coman pasteles» — Short · MITO
+### S15. María Antonieta nunca dijo «que coman pasteles» — Short · MITO · **HECHO**
 - ES: «María Antonieta nunca dijo “que coman pasteles”» (47)
 - EN: «Marie Antoinette Never Said 'Let Them Eat Cake'» (47)
 - Datos:
@@ -733,7 +733,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: en LatAm y España el 6/1 es enorme; mito «que todos creen». Publicar entre el 2 y el 5/1.
 - Pregunta: «¿En tu casa vienen los Reyes o Papá Noel?»
 
-### S17. Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides — Short · MITO/DATO
+### S17. Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides — Short · MITO/DATO · **HECHO**
 - ES: «Cleopatra vivió más cerca de la llegada a la Luna que de las pirámides» (69, muy largo) → usar: «Cleopatra vivió más cerca del iPhone que de las pirámides» (57) (también es cierto: del 30 a. C. al iPhone de 2007 hay ~2.040 años; a la pirámide, ~2.530)
 - EN: «Cleopatra Lived Closer to the Moon Landing Than the Pyramids» (60)
 - Datos:
@@ -742,7 +742,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: dato que vuela la cabeza + personaje famoso; sirve de remate «el mito: Cleopatra egipcia».
 - Pregunta: «¿Qué dato de la historia te voló la cabeza?»
 
-### S18. Los caballeros no necesitaban una grúa para subirse al caballo — Short · MITO
+### S18. Los caballeros no necesitaban una grúa para subirse al caballo — Short · MITO · **HECHO**
 - ES: «Los caballeros no necesitaban grúa para subir al caballo» (56)
 - EN: «Knights Didn't Need a Crane to Get on Their Horses» (50)
 - Datos:
@@ -752,7 +752,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: mito visual ideal para stickman (muñeco colgando de una grúa vs. saltando al caballo).
 - Pregunta: «¿Aguantarías un día con 25 kg de armadura?»
 
-### S19. Los ninjas no se vestían de negro — Short · MITO
+### S19. Los ninjas no se vestían de negro — Short · MITO · **HECHO**
 - ES: «Los ninjas no se vestían de negro: eso salió del teatro» (55)
 - EN: «Ninjas Didn't Wear Black: That Came From Theater» (48)
 - Datos:
@@ -762,7 +762,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: mito + estética que encanta (Naruto, videojuegos). Muñeco que cambia de traje.
 - Pregunta: «¿Ninja o samurái?»
 
-### S20. ¿Sobrevivirías a las Saturnales, la «Navidad» romana? — Short · NAVIDAD (publicar antes del 23/12)
+### S20. ¿Sobrevivirías a las Saturnales, la «Navidad» romana? — Short · NAVIDAD (publicar antes del 23/12) · **HECHO**
 - ES: «¿Sobrevivirías a la Navidad romana? Los esclavos mandaban» (57)
 - EN: «Could You Survive a Roman Christmas? Slaves Were in Charge» (58)
 - Datos:
@@ -773,7 +773,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: une el formato «¿Sobrevivirías?» con Navidad y Roma (el legionario y el Coliseo funcionaron). Elegí A o B: ¿amo o esclavo?
 - Pregunta: «¿Qué elegías ser en las Saturnales: amo o esclavo?»
 
-### S21. Cayó 10.000 metros sin paracaídas y sobrevivió — Short · RÉCORD · 10 AÑOS DE SU MUERTE (23/12/2016)
+### S21. Cayó 10.000 metros sin paracaídas y sobrevivió — Short · RÉCORD · 10 AÑOS DE SU MUERTE (23/12/2016) · **HECHO**
 - ES: «¿Sobrevivirías a caer 10.000 m sin paracaídas? Ella sí» (54)
 - EN: «Could You Survive a 33,000 ft Fall? She Did» (43) → mejor: «She Fell 33,000 Feet Without a Parachute and Survived» (53)
 - Datos:
@@ -839,7 +839,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [UEFA](https://uefa.com/uefachampionsleague/news/0205-0e82d2d62e2b-0be3d86e0eec-1000--messi-makes-it-four-fifa-ballon-d-or-wins-in-a-row)
 - Pregunta: «¿Alguien va a ganar 4 seguidos otra vez?»
 
-### F30. El grito de Cristiano en la gala del Balón de Oro — Short · ANIVERSARIO 12/1 (2015)
+### F30. El grito de Cristiano en la gala del Balón de Oro — Short · ANIVERSARIO 12/1 (2015) · **HECHO**
 - ES: «Cristiano gritó en plena gala del Balón de Oro y se hizo meme» (61) · EN: «Ronaldo Screamed on Stage at the Ballon d'Or and Went Viral» (59)
 - Gancho: «Ganó el Balón de Oro y terminó el discurso gritando.»
 - Datos:
@@ -869,7 +869,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [CBS Sports](https://www.cbssports.com/soccer/news/how-did-pele-get-his-nickname-two-childhood-tales-told-by-o-rei-who-was-named-after-american-thomas-edison)
 - Pregunta: «¿Pelé, Maradona o Messi?» (no el mismo día que «Pelé 3 Mundiales», en espera para el 24/12)
 
-### F33. ¿Pelé paró una guerra? — Short · MITO/LEYENDA (publicar después de F32)
+### F33. ¿Pelé paró una guerra? — Short · MITO/LEYENDA (publicar después de F32) · **HECHO**
 - ES: «¿Pelé paró una guerra? La historia que nadie pudo comprobar» (59) · EN: «Did Pelé Really Stop a War? Nobody Has Ever Proved It» (53)
 - Gancho: «CNN, Time y The Guardian lo contaron. ¿Pasó de verdad?»
 - Datos:
@@ -880,7 +880,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [Global Voices](https://globalvoices.org/2015/10/16/did-pele-stop-the-bloodiest-civil-war-in-nigerias-history-for-48-hours/)
 - Pregunta: «¿Vos le creés a la leyenda?»
 
-### F34. El tiro libre de Ronaldinho a Inglaterra y la roja — Short · CLÁSICO
+### F34. El tiro libre de Ronaldinho a Inglaterra y la roja — Short · CLÁSICO · **HECHO**
 - ES: «Ronaldinho eliminó a Inglaterra de tiro libre... y lo echaron» (61) · EN: «Ronaldinho Knocked Out England With a Free Kick... Then a Red» (61)
 - Gancho: «¿Fue un centro o la quiso poner ahí? Nadie se pone de acuerdo.»
 - Datos:
@@ -912,7 +912,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 
 ### Misterios / historia (misterios-es / misterios-en) — ganchos más fuertes
 
-### M24. Encontraron el Titanic durante una misión secreta — Short · TITANIC
+### M24. Encontraron el Titanic durante una misión secreta — Short · TITANIC · **HECHO**
 - ES: «Encontraron el Titanic durante una misión secreta de la Marina» (62) · EN: «The Titanic Was Found During a Secret Navy Mission» (50)
 - Gancho: «Buscaban dos submarinos nucleares… y apareció el Titanic.»
 - Datos:
@@ -922,7 +922,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [National Geographic](https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard)
 - Pregunta: «¿Qué otro secreto creés que esconde el Titanic?»
 
-### M25. La llave de los binoculares del Titanic — Short · TITANIC (no el mismo día que M24)
+### M25. La llave de los binoculares del Titanic — Short · TITANIC (no el mismo día que M24) · **HECHO**
 - ES: «Una llave olvidada dejó al Titanic sin binoculares» (50) · EN: «A Forgotten Key Left the Titanic Without Binoculars» (51)
 - Gancho: «El oficial se bajó del barco con la llave en el bolsillo.»
 - Datos:
@@ -932,7 +932,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [Wikipedia: David Blair](https://en.wikipedia.org/wiki/David_Blair_(mariner))
 - Pregunta: «¿Con binoculares se salvaba el Titanic?»
 
-### M26. Robaron el cerebro de Einstein — Short · EINSTEIN
+### M26. Robaron el cerebro de Einstein — Short · EINSTEIN · **HECHO**
 - ES: «Robaron el cerebro de Einstein y lo guardaron 40 años en frascos» (64) · EN: «Einstein's Brain Was Stolen and Kept in Jars for Decades» (56)
 - Gancho: «El médico de la autopsia se llevó el cerebro a su casa.»
 - Datos:
@@ -982,7 +982,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [History.com](https://www.history.com/articles/julius-caesar-pirate-kidnap-legend)
 - Pregunta: «¿Vos qué hacías en el lugar de César?»
 
-### M31. La «pata de elefante» de Chernóbil — Short · CHERNÓBIL (lo que mejor rinde)
+### M31. La «pata de elefante» de Chernóbil — Short · CHERNÓBIL (lo que mejor rinde) · **HECHO**
 - ES: «La «pata de elefante» de Chernóbil te mataba en 5 minutos» (57) · EN: «Chernobyl's "Elephant's Foot" Could Kill You in 5 Minutes» (57)
 - Gancho: «Es el objeto más peligroso del mundo y está en Chernóbil.»
 - Datos:
@@ -1024,7 +1024,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [World History Encyclopedia](https://www.worldhistory.org/Thor/)
 - Pregunta: «¿Thor rubio o pelirrojo?» (muñeco que cambia de pelo; usar como 1.er capítulo de prueba en stickman-en)
 
-### S23. La Gran Muralla no se ve desde el espacio — Short · MITO · «Mitos que todos creen #11»
+### S23. La Gran Muralla no se ve desde el espacio — Short · MITO · «Mitos que todos creen #11» · **HECHO**
 - ES: «La Gran Muralla no se ve desde el espacio (lo dijo un chino)» (60) · EN: «You Can't See the Great Wall of China From Space» (48)
 - Gancho: «El primer astronauta chino la buscó y no la vio.»
 - Datos:
@@ -1176,7 +1176,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [Dragon Ball Wiki: Final Flash](https://dragonball.fandom.com/wiki/Final_Flash)
 - Motor: naruto + vegeta (fondo `forest:night`).
 
-### A10. Vegeta nunca dijo «más de 9000» — Short · DATO · «Secretos del anime #2 / Anime Secrets #2»
+### A10. Vegeta nunca dijo «más de 9000» — Short · DATO · «Secretos del anime #2 / Anime Secrets #2» · **HECHO**
 - ES: «El «más de 9000» de Vegeta en realidad era 8000» (47) · EN: «Vegeta Never Said "Over 9000": It Was Actually 8000» (51)
 - Gancho: «El meme más famoso de Dragon Ball tiene un error.»
 - Datos:
@@ -1192,3 +1192,272 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Stickman: S22 Thor/Loki (Doomsday en cines) · S23 Gran Muralla · S24 Julio César.
 - Anime: A1 Naruto vs Sasuke (Shadow Rising) · A2 Roger vs Barbablanca · A3 Goku vs Vegeta.
 - Misterios: el Sargento Stubby, el perro más condecorado de la Primera Guerra (lo pidieron en los comentarios de misterios-es, 24/12).
+
+---
+
+## Tanda 26/12/2026
+
+**Por qué estos temas.** Según `data/stats/latest.json` (25/12, 23:38 UTC), lo que rompió el techo fue «¿Cuánto durarías frente a la Pata
+de Elefante de Chernóbil?»: **5.562** vistas en stickman-es (mediana del canal: 765) y **1.588** en stickman-en (mediana: 5). «¿Cuánto
+durarías en el agua helada del Titanic?» hizo 646 y 300 en menos de 3 horas; el mismo día que la Pata, el Titanic contado como historia quedó
+en 837. La fórmula es pregunta que te pone en peligro + lugar que conoce todo el mundo + remate real. Los outliers (24/12) dicen lo mismo:
+«Could You Survive Ejecting From a Fighter Jet?» 1,66 M con 4.770 subs, personajes de Marvel dentro del Sol 1,15 M con 292 subs, la isla
+Sentinel del Norte 704 mil con 855 subs. En fútbol, lo que más rinde de lo nuevo es una jugada famosísima recreada en 3D (chilena de Cristiano 1.703,
+gol del siglo 1.631; mediana 1.045), y entre los outliers están Higuita en 3D (2,4 M) y el origen de la Panenka (1,07 M). En anime-en, los nombres
+gigantes (Goku, One Piece) andan por las 1.150; anime-es sigue sin arrancar con cualquier tema. En misterios-es pasaron las 1.000 Chernóbil,
+Tutankamón, Troya y las dos bombas (caso famosísimo + dato que choca), y lo nuevo con fotos reales (Stonehenge 310, Chaplin 294)
+está muy por encima de la mediana (71).
+
+Cruzado con `scripts/done`, `queue`, `viejos` (títulos y Shorts sueltos) y con las listas de arriba. En los temas viejos, la marca
+**HECHO** en el título quiere decir publicado o ya programado (está en `scripts/done`). Las cifras salen de resultados de búsqueda, no de
+leer cada página entera: **releer la fuente antes de escribir el guion**, sobre todo donde dice «ojo».
+
+**Fechas útiles**
+- **Cristiano, 992 goles (le faltan 8):** marcó en la final de la Supercopa saudí del 23/12. Próximos: Al Wasl (27/12) y Al Hilal (1/1). Al llegar a
+  995, Short express. Ojo: la cifra de 992 la vimos en un solo medio y otros siguen en 991; el calendario también es de un solo medio. — [Extra](https://www.extra.ec/noticia/deportes/cristiano-ronaldo-marca-gol-992-guia-nassr-titulo-supercopa-arabia-171756.html), [El Comercio](https://www.elcomercio.com/deportes/futbol/cristiano-ronaldo-todos-goles-carrera/)
+- **7/1** Tesla (M35) · **15/1** Dalia Negra, 80 años (M37) · **25/1** patada de Cantona (F39) y Al Capone (M32) · **12/2** cumpleaños de Lincoln (M36).
+- **2 al 6/2** Supercopa de España en Estambul: Barcelona-Atlético (2/2) y Real Sociedad-Real Madrid (3/2). Buena semana para F37. — [RFEF](https://rfef.es/es/noticias/estambul-sede-de-la-supercopa-de-espana-2027), [Excélsior](https://www.excelsior.com.mx/deportes/rfef-confirma-sedes-fechas-y-horarios-para-supercopa-espana-2027)
+- **Febrero** estreno de *The One Piece* en Netflix (A13) · **27/2** Día de Pokémon (A14) · *Avengers: Doomsday* sigue en cines (A12).
+
+### Stickman (stickman-es / stickman-en) — serie «¿Cuánto durarías?», libre desde el 22/1
+
+### S29. ¿Cuánto durarías en el techo de Chernóbil? — Short · CHERNÓBIL (secuela del que mejor rindió)
+- ES: «¿Cuánto durarías en el techo de Chernóbil? 90 segundos» (54)
+- EN: «How Long Would You Last on Chernobyl's Roof? 90 Seconds» (55)
+- Datos:
+  - Los soldados que subían a palear los escombros sólo podían estar entre 40 y 90 segundos. — [Wikipedia: liquidadores](https://wikipedia.com/wiki/Chernobyl_liquidator), [Chernobyl Gallery](https://www.chernobylgallery.com/chernobyl-disaster/liquidators/)
+  - Antes probaron con robots, pero la radiación les quemaba la electrónica. — [Chernobyl Story](https://chernobylstory.com/blog/chernobyl-robots), [Hackaday](https://hackaday.com/2026/08/07/chernobyls-robots-or-the-hackathon-from-hell/)
+  - **Remate:** como las máquinas no aguantaban, mandaron personas y las llamaron «biorrobots»: sacaron cerca del 90 % de los escombros. — [Wikipedia: liquidadores](https://wikipedia.com/wiki/Chernobyl_liquidator)
+  - Ojo: cuántos fueron cambia según la fuente (3.828 o unos 5.000) → decir «miles». La dosis también (límite de 20 rem según el general Tarakanov; promedio de 25 rem según Wikipedia) → no dar cifra.
+- Por qué: mismo lugar que el Short de 5.562 vistas. «Les daban 90 segundos en el techo de Chernóbil» (misterios-es, estilo viejo, 711 vistas) fue fuerte: **se puede rehacer en 3D**, y acá cambia a la pregunta de la serie.
+- Pregunta: «¿Subías por 90 segundos?»
+
+### S30. ¿Cuánto durarías si se rompe la ventana del avión? — Short · SITUACIÓN QUE TODOS IMAGINARON
+- ES: «¿Cuánto durarías si se rompe la ventana del avión?» (50)
+- EN: «How Long Would You Last If a Plane Window Blew Out?» (51)
+- Datos:
+  - A 35.000 pies (unos 10.700 m) sin oxígeno tenés, en promedio, entre 30 y 60 segundos de lucidez; si la descompresión es de golpe, se reduce a cerca de la mitad. — [FAA](https://www.faa.gov/pilots/training/airman_education/topics_of_interest/hypoxia), [Flight Safety Foundation](https://flightsafety.org/asw-article/for-lack-of-a-mask/), [Wikipedia](https://en.wikipedia.org/wiki/Time_of_useful_consciousness)
+  - Pasó: el 10/6/1990, en el vuelo 5390 de British Airways, se voló el parabrisas de la cabina a unos 17.000 pies y el capitán Tim Lancaster quedó con medio cuerpo afuera. — [Wikipedia](https://en.wikipedia.org/wiki/British_Airways_Flight_5390)
+  - La tripulación lo sostuvo de las piernas unos 20 minutos, hasta aterrizar en Southampton. — [MiGFlug](https://migflug.com/afterburner/british-airways-5390-windscreen-blowout-pilot-survived/)
+  - **Remate:** todos lo daban por muerto, sobrevivió y volvió a volar en menos de cinco meses. La causa: 84 tornillos un poquito más chicos de lo debido (0,66 mm). — [Wikipedia](https://en.wikipedia.org/wiki/British_Airways_Flight_5390)
+  - Ojo: fue el parabrisas de la cabina, no una ventanilla de pasajero → decirlo así.
+- Por qué: casi todos volaron alguna vez; el de eyectarse de un avión hizo 1,66 M en un canal chico.
+- Pregunta: «¿Ventanilla o pasillo después de ver esto?»
+
+### S31. ¿Cuánto durarías en los Andes? — Short · CRUCE CON «LA SOCIEDAD DE LA NIEVE»
+- ES: «¿Cuánto durarías en los Andes sin comida? Ellos, 72 días» (56)
+- EN: «How Long Would You Last in the Andes? They Lasted 72 Days» (57)
+- Datos:
+  - El 13/10/1972 se estrelló un avión uruguayo con 45 personas; 72 días después quedaban 16 vivas. — [History.com](https://www.history.com/articles/miracle-andes-disaster-survival), [National Geographic](https://www.nationalgeographic.com/premium/article/flight-571-andes-crash-true-story)
+  - La búsqueda se suspendió a los 8 días y ellos se enteraron por una radio a pilas. — [Wikipedia](https://en.wikipedia.com/wiki/Eduardo_Strauch), [Mental Floss](https://www.mentalfloss.com/history/uruguayan-air-force-flight-571-plane-crash-facts)
+  - **Remate:** nadie los encontró: Parrado y Canessa cruzaron la cordillera caminando hasta dar con un arriero, y volvieron por los otros 14. — [History.com](https://www.history.com/articles/miracle-andes-disaster-survival)
+  - Ojo: la caminata figura como de 9, 10 o 12 días → «más de una semana». El día de la noticia por radio, 10 u 11. No encontramos una temperatura confiable (aparece −34 °C sin fuente clara) → no usarla.
+- Por qué: caso conocidísimo en Latinoamérica por la película. Tono respetuoso: hay sobrevivientes y familias; lo que comieron se dice en una frase, sin mostrarlo.
+- Pregunta: «¿Vos salías a buscar ayuda o esperabas?»
+
+### S32. ¿Cuánto durarías en la isla Sentinel del Norte? — Short · LUGAR PROHIBIDO
+- ES: «¿Cuánto durarías en la isla Sentinel? Está prohibido pisarla» (60)
+- EN: «How Long Would You Last on North Sentinel Island?» (49)
+- Datos:
+  - En 2018 murió John Allen Chau, un misionero que pagó a unos pescadores para que lo acercaran. — [Wikipedia](https://en.wikipedia.org/wiki/John_Allen_Chau)
+  - En 2006 mataron a dos pescadores cuyo bote se acercó sin querer. — [Wikipedia](https://en.wikipedia.org/wiki/John_Allen_Chau)
+  - Días después del tsunami de 2004, un helicóptero fue a ver si seguían vivos: le respondieron a flechazos. — [National Geographic](https://www.nationalgeographic.com/culture/article/north-sentinel-islanders-live-in-isolation), [NBC](https://www.nbcnews.com/id/wbna6793511)
+  - **Remate:** en 2025 un estadounidense desembarcó, estuvo unos 5 minutos, dejó un coco y una lata de gaseosa cola… y lo arrestaron. — [CBS](https://www.cbsnews.com/amp/news/us-tourist-remote-tribe-forbidden-north-sentinel-island-india), [Business Standard](https://www.business-standard.com/india-news/us-citizen-arrested-north-sentinel-island-andaman-mykhailo-polyakov-125040300772_1.html)
+  - Ojo: la zona prohibida figura como 5 km, 3 millas o 5 millas náuticas → «está prohibido acercarse».
+- Por qué: un documental del tema hizo 704 mil vistas con 855 subs. Se parece a la Isla de las Serpientes (9/1): dejar un par de semanas en el medio. No burlarse de los isleños: defienden su casa.
+- Pregunta: «¿Hay que dejarlos en paz para siempre?»
+
+### S33. ¿Cuánto durarías cerca del Sol? — Short · ESPACIO
+- ES: «¿Cuánto durarías cerca del Sol? Esta nave sí que aguanta» (56)
+- EN: «How Long Would You Last Near the Sun? This Probe Survives» (57)
+- Datos:
+  - El 24/12/2024 la sonda Parker pasó a unos 6,1 millones de km del Sol, a casi 700.000 km/h: nada hecho por humanos estuvo más cerca de una estrella. — [NASA](https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/), [Johns Hopkins](https://hub.jhu.edu/2025/01/02/parker-solar-probe-makes-closest-pass-to-sun)
+  - Su escudo llega a unos 930-980 °C, aunque la corona pasa el millón de grados Fahrenheit. — [NASA, junio de 2026](https://science.nasa.gov/blogs/parker-solar-probe/2026/06/11/parker-solar-probe-makes-28th-close-pass-of-sun/)
+  - **Remate:** detrás del escudo, los instrumentos están a temperatura ambiente (unos 29 °C). — [NASA](https://science.nasa.gov/missions/parker-solar-probe/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/)
+  - Ojo: **no encontramos cuánto aguantaría una persona**. Buscar una fuente antes del guion; si no aparece, no inventar segundos.
+- Por qué: «How Long MCU Characters Can Survive Inside the Sun?» hizo 1,15 M con 292 subs.
+- Pregunta: «¿Sol, Venus o agujero negro: cuál elegís?»
+
+### S34. ¿Cuánto durarías cayendo por las cataratas del Niágara? — Short · LUGAR FAMOSO
+- ES: «¿Cuánto durarías cayendo por las cataratas del Niágara?» (55)
+- EN: «How Long Would You Last Going Over Niagara Falls?» (49)
+- Datos:
+  - Son 51 metros de caída. La primera que sobrevivió fue Annie Edson Taylor, una maestra que se tiró en un barril el 24/10/1901, el día que cumplía 63. — [Guinness](https://www.guinnessworldrecords.com/news/2026/4/miraculous-but-tragic-tale-of-the-first-person-to-survive-a-drop-over-niagara-falls.html), [History.com](https://www.history.com/this-day-in-history/october-24/first-barrel-ride-down-niagara-falls)
+  - En 1960 cayó Roger Woodward, de 7 años, sólo con un chaleco salvavidas, y sobrevivió. — [Yahoo](https://ca.news.yahoo.com/tightropes-barrel-plunges-jet-ski-212343375.html)
+  - **Remate:** ella lo hizo para hacerse rica, el representante le robó el barril y murió pobre. — [Wikipedia](https://en.wikipedia.org/wiki/Annie_Edson_Taylor), [Guinness](https://www.guinnessworldrecords.com/news/2026/4/miraculous-but-tragic-tale-of-the-first-person-to-survive-a-drop-over-niagara-falls.html)
+  - Ojo: una enciclopedia le da 43 años en vez de 63. La prueba previa con un gato se cuenta de formas distintas → «cuentan que». En el accidente de 1960 murió un adulto: no hacer chistes con esa parte.
+- Pregunta: «¿Barril o chaleco salvavidas?»
+
+### S35. ¿Cuánto durarías atrapado bajo tierra? — Short · LOS 33 MINEROS DE CHILE
+- ES: «¿Cuánto durarías atrapado bajo tierra? 33 mineros, 69 días» (58)
+- EN: «How Long Would You Last Trapped Underground? They Did 69 Days» (61)
+- Datos:
+  - En 2010, 33 mineros quedaron atrapados a unos 700 metros de profundidad, en Chile. — [Wikipedia](https://www.wikipedia.org/wiki/Los_33), [Live Science](https://www.livescience.com/11169-chile-collapse-facts-amazing-survival-story.html)
+  - Los primeros 17 días comieron dos cucharaditas de atún, un sorbo de leche y media galletita cada 48 horas. — [Maclean's](https://macleans.ca/news/world/voices-from-the-underground/), [Wikipedia: salud](https://www.wikipedia.com/wiki/Health_issues_during_the_2010_Copiap%C3%B3_mining_accident)
+  - Una sonda volvió con un papel: «Estamos bien en el refugio los 33». — [Wikipedia](https://www.wikipedia.org/wiki/Los_33)
+  - **Remate:** a los 69 días salieron los 33 vivos (13/10/2010). — [History.com](https://www.history.com/this-day-in-history/october-13/chilean-miners-are-rescued-after-69-days-underground)
+  - Ojo: la ración exacta cambia un poco según el medio → «dos cucharaditas de atún cada dos días».
+- Pregunta: «¿Qué era lo primero que comías al salir?»
+
+### S36. La Estatua de la Libertad era marrón — Short · DATO (no es de la serie)
+- ES: «La Estatua de la Libertad era marrón y se pensó para Egipto» (59)
+- EN: «The Statue of Liberty Was Brown and Meant for Egypt» (51)
+- Datos:
+  - Es de cobre: en 1886 se inauguró de color marrón rojizo y se puso verde con los años, por el aire y la sal. — [History.com](https://history.com/articles/statue-of-liberty-green-color-change), [Snopes](https://www.snopes.com/fact-check/statue-liberty-different-color/)
+  - La gente se había encariñado con el verde y protestó cuando la quisieron volver a su color. — [Mental Floss](https://www.mentalfloss.com/history/statue-of-liberty-originally-different-color)
+  - **Remate:** Bartholdi había diseñado antes una campesina egipcia con una antorcha, como faro para el canal de Suez. Se lo rechazaron por caro y recicló la idea. — [Smithsonian](https://www.smithsonianmag.com/smart-news/statue-liberty-was-originally-muslim-woman-180957377/), [Wikipedia](https://en.wikipedia.org/wiki/Egypt_Carrying_the_Light_to_Asia)
+  - Ojo: totalmente verde en 1906 o hacia 1920, según la fuente → «en unos 20 o 30 años». No decir «era una mujer musulmana»: las fuentes hablan de una campesina egipcia.
+- Por qué: monumento que conoce todo el mundo y cambio de color muy visual en 3D (parecido a «Hulk no era verde»).
+- Pregunta: «¿Te gusta más marrón o verde?»
+
+### Fútbol (futbol-es / futbol-en) — libre desde el 22/1
+
+### F37. Messi dejó a Boateng en el piso — Short · JUGADA EN 3D · fecha útil 2/2 (juega el Barça en Estambul)
+- ES: «Messi dejó a Boateng en el piso y el mundo se volvió loco» (57)
+- EN: «Messi Left Boateng on the Floor and Broke the Internet» (54)
+- Datos:
+  - Semifinal de ida de la Champions, 6/5/2015: Barcelona 3, Bayern 0. Messi metió dos goles, a los 77 y a los 80 minutos. — [Bayern](https://fcbayern.com/en/news/matchreports/2015/05/match-report-fc-barcelona---fc-bayern-060515), [Fox Sports](https://www.foxsports.com/stories/soccer/on-this-day-in-2015-lionel-messi-floored-jerome-boateng-in-the-champions-league)
+  - En el segundo, un cambio de dirección tiró a Boateng al piso y Messi se la picó a Neuer. — [Sports Illustrated](https://www.si.com/soccer/2016/05/06/messi-boateng-goal-champions-league-barcelona-bayern)
+  - **Remate:** le llenaron de burlas hasta la página de Wikipedia, y cinco años después él mismo se lo tomó con humor. — [Sports Mole](https://www.sportsmole.co.uk/off-the-pitch/barcelona/champions-league/news/boateng-mocked-on-wikipedia-page_221428.html), [Sports Illustrated](https://www.si.com/soccer/2020/05/06/jerome-boateng-lionel-messi-highlight-barcelona-bayern-munich-tweet)
+  - Ojo: circula una frase de Neuer sobre «quién manda»; no la encontramos en ninguna fuente → no usarla.
+- Por qué: Messi + jugada famosísima recreada en 3D, que es lo que más rinde hoy en futbol-es.
+- Pregunta: «¿El mejor gol de Messi en la Champions?»
+
+### F38. La chilena de Zlatan a Inglaterra — Short · JUGADA EN 3D
+- ES: «Zlatan hizo una chilena desde casi 30 metros contra Inglaterra» (62)
+- EN: «Zlatan's 30-Yard Bicycle Kick Against England Was Unreal» (56)
+- Datos:
+  - Suecia 4, Inglaterra 2, amistoso del 14/11/2012: los cuatro goles fueron de Ibrahimović, en la inauguración del estadio. — [Goal](https://www.goal.com/en/news/ibrahimovic-bicycle-kick-vs-england-zlatan-sensational-goal/bltcaca692d6ae95c57)
+  - **Remate:** fue tan tarde en el año que no entró en la votación de 2012; compitió en la de 2013 y ganó el Puskás con el 48,7 % de los votos. — [Bleacher Report](https://bleacherreport.com/articles/1921757-zlatan-ibrahimovic-wins-2013-puskas-award-for-goal-vs-england), [Sports Illustrated](https://www.si.com/soccer/2014/01/13/ibrahimovic-wins-fifa-puskas-award-for-audacious-overhead-kick-vs-england)
+  - Ojo: la distancia va de 30 a 35 yardas (27 a 32 m) → «casi 30 metros».
+- Por qué: la chilena de Cristiano es el Short más visto de futbol-es (1.703) y la animación se puede reusar. Zlatan ya hizo 989 con el estilo viejo.
+- Pregunta: «¿Chilena de Zlatan o de Cristiano?»
+
+### F39. La patada de Cantona a un hincha — Short · ANIVERSARIO 25/1 (1995)
+- ES: «Cantona le pegó una patada voladora a un hincha en la tribuna» (61)
+- EN: «Cantona Kung-Fu Kicked a Fan and Got Banned for 8 Months» (56)
+- Datos:
+  - 25/1/1995, Crystal Palace 1, Manchester United 1: lo echaron y, camino al vestuario, saltó a la tribuna contra un hincha que lo insultaba. — [ESPN](https://global.espn.com/football/story/_/id/37411974/when-manchester-united-eric-cantona-attacked-fan-crystal-palace-rewind-1995), [RTÉ](https://www.rte.ie/sport/soccer/2025/0125/1492847-cantonas-kung-fu-man-u-moment-30-years-on)
+  - Lo suspendieron ocho meses y lo condenaron a dos semanas de cárcel, que en la apelación quedaron en 120 horas de trabajo comunitario. — [Irish News](https://ie.irishnews.com/sport/soccer/eric-cantonas-kung-fu-kick-30-years-on-from-the-moment-that-shocked-football-OSSPUPPLYRLE7DRNFSPRN42XMI), [FourFourTwo](https://www.fourfourtwo.com/features/what-happened-to-the-man-eric-cantona-kung-fu-kicked)
+  - **Remate:** al hincha también lo castigaron: multa de 500 libras y un año sin entrar a los estadios. — [FourFourTwo](https://www.fourfourtwo.com/features/what-happened-to-the-man-eric-cantona-kung-fu-kicked)
+  - Ojo: la multa a Cantona figura como 20.000 o 30.000 libras, y un medio dice 150 horas → no dar la multa. La famosa frase de las gaviotas no apareció en lo que leímos → verificarla antes de usarla.
+- Por qué: momento viral de todas las épocas y muy visual en 3D. Contarlo sin festejar la agresión.
+- Pregunta: «¿Ocho meses fue mucho o poco?»
+
+### F40. La Panenka nació por apuestas de chocolate — Short · ORIGEN DE ALGO QUE TODOS CONOCEN
+- ES: «El penal a lo Panenka nació por unas apuestas de chocolate» (58)
+- EN: «The Panenka Penalty Started With Bets for Chocolate» (51)
+- Datos:
+  - Panenka lo practicó unos dos años, apostando monedas y chocolate. — [ITV](https://itv.com/news/2016-05-17/panenka-talks-about-that-penalty-40-years-on)
+  - Final de la Euro 1976, en Belgrado: 2-2 y penales. Hoeness la tiró por arriba y Panenka definió picándola al medio: Checoslovaquia 5, Alemania Federal 3. — [UEFA](https://www.uefa.com/uefaeuro/history/news/0253-0d815ab6fc23-b770aa854a6b-1000)
+  - **Remate:** Panenka cuenta que Maier, el arquero, lo odió tanto que tenía una foto suya en el blanco de los dardos. — [FourFourTwo](https://www.fourfourtwo.com/person/player/my-penalty-in-1976-changed-everything-but-sepp-maier-hated-me-he-had-a-photo-of-me-on-his-dartboard-antonin-panenka-on-footballs-most-famous-ever-penalty)
+  - Para sumar un nombre latino: el Loco Abreu la picó contra Ghana en 2010 y metió a Uruguay en semifinales. — [FIFA](https://inside.fifa.com/es/news/cuando-el-loco-hizo-honor-a-su-apodo)
+  - Ojo: circula que las apuestas eran por cerveza y una frase de Pelé («genio o loco»); no las encontramos → no usarlas.
+- Por qué: «El origen de la Panenka» hizo 1,07 M con 3.600 subs.
+- Pregunta: «¿Vos la picabas en una final?»
+
+> De reserva: la mano de Suárez contra Ghana, **se puede rehacer en 3D** (estilo viejo: 2 vistas en futbol-es, pero 656 en futbol-en). —
+> [ESPN](https://espndeportes.espn.com/futbol/mundial/nota/_/id/15381793/mano-luis-suarez-uruguay-vs-ghana-mundial-2010-voz-protagonistas-entre-instinto-valio-la-pena)
+
+### Anime (anime-es / anime-en) — libre desde el 23/1 · los «versus» de arriba (A1-A9) ya no van: el canal es de curiosidades reales
+
+### A11. Cell existe porque un editor se quejó — Short · DRAGON BALL
+- ES: «Cell existe porque un editor odiaba a los villanos de Goku» (58)
+- EN: «Cell Exists Because an Editor Hated Dragon Ball's Villains» (58)
+- Datos:
+  - Los villanos iban a ser los androides 19 y 20. Torishima, el ex editor de Toriyama, lo llamó para quejarse: ¿un gordo y un viejo? — [Kanzenshuu](https://www.kanzenshuu.com/forum/viewtopic.php?p=1411601), [Vida Extra](https://www.vidaextra.com/series/solo-viejo-gordo-arco-celula-dragon-ball-tiene-villanos-culpa-mano-derecha-toriyama)
+  - Toriyama sacó a 17 y 18, y tampoco le gustaron. Entonces inventó a Cell. — [Wikipedia: Cell](https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Cell_(Dragon_Ball))
+  - **Remate:** ni así alcanzó: a su editor de ese momento, Kondo, la primera forma de Cell le pareció demasiado fea. — [Vida Extra](https://www.vidaextra.com/series/solo-viejo-gordo-arco-celula-dragon-ball-tiene-villanos-culpa-mano-derecha-toriyama)
+  - Ojo: muchas notas mezclan a los dos editores. El que criticó a los androides fue Torishima (ya no era su editor); lo de «feo» fue Kondo. Las frases exactas llegan traducidas → contarlas sin comillas.
+- Por qué: Goku es lo que mejor anda en anime-en y la escena es fácil: un dibujante, un teléfono y un editor que nunca está conforme.
+- Pregunta: «¿Cell, Freezer o Majin Buu?»
+
+### A12. Sony le dijo que no a casi todo Marvel — Short · TENDENCIA (Avengers: Doomsday en cines)
+- ES: «Sony rechazó a casi todo Marvel por 25 millones de dólares» (58)
+- EN: «Sony Turned Down Almost All of Marvel for $25 Million» (53)
+- Datos:
+  - En 1998, Marvel venía de la quiebra y le ofreció a Sony los derechos de cine de casi todos sus personajes (Iron Man, Thor, Pantera Negra…) por 25 millones de dólares. — [Quartz](https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998), [Gizmodo](https://gizmodo.com/sony-very-nearly-had-the-movie-rights-to-almost-every-m-1823042491)
+  - Los jefes contestaron que a nadie le importaban los otros personajes y compraron sólo a Spider-Man, por unos 10 millones. — [Quartz](https://qz.com/1209392/sony-turned-down-the-rights-to-black-panther-and-the-avengers-in-1998), [SlashFilm](https://www.slashfilm.com/sony-marvel-deal/)
+  - **Remate:** *Avengers: Doomsday* juntó unos 975 millones en el mundo en su primer fin de semana. — [Disney](https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/)
+  - Ojo: X-Men y los 4 Fantásticos no estaban en la oferta → siempre «casi todo». Lo de Spider-Man figura como 10 o 7 millones → «unos 10». Todo sale del libro *The Big Picture*, de Ben Fritz: citarlo.
+- Por qué: publicar mientras la película esté en cines.
+- Pregunta: «¿El peor negocio de la historia?»
+
+### A13. One Piece empieza de cero — Short · ESTRENO FEBRERO 2027
+- ES: «One Piece empieza de cero en Netflix: 7 capítulos y 5 horas» (59)
+- EN: «One Piece Is Starting Over: 7 Episodes, 5 Hours, on Netflix» (59)
+- Datos:
+  - *The One Piece*, de WIT Studio, se estrena en Netflix en febrero de 2027, con 7 capítulos juntos y unos 300 minutos. — [Netflix](https://www.netflix.com/tudum/articles/the-one-piece-release-date), [ANN](https://www.animenewsnetwork.com/news/2026-05-05/the-one-piece-anime-remake-unveils-300-minute-february-2027-global-debut/.237099)
+  - Cuenta los primeros 50 capítulos del manga, hasta que Luffy conoce a Sanji. — [Hypebeast](https://hypebeast.com/2026/12/netflix-the-one-piece-trailer-premiere-release-date-announcement-info), [Netflix](https://www.netflix.com/tudum/articles/the-one-piece-release-date)
+  - **Remate:** según el productor George Wada, la idea salió de Oda, que veía que la obra se había vuelto larguísima (el anime original va por más de 1.100 capítulos). — [Outlook Respawn](https://respawn.outlookindia.com/pop-culture/pop-culture-news/the-one-piece-release-date-cast-episodes-and-more), [ANN](https://www.animenewsnetwork.com/news/2026-08-23/one-piece-announces-2-new-anime-films/.240878)
+  - Ojo: el día (4/2) lo vimos sólo en Hypebeast → confirmarlo en Netflix. Una nota vieja decía que llegaba hasta Loguetown: descartado. Revisar la cita de Wada antes de afirmar que Oda «lo pidió»: lo que vimos es que la idea salió de un comentario suyo.
+- Por qué: One Piece rinde en anime-en y va a estar en todos lados esa semana. Subirlo 2-3 días antes del estreno.
+- Pregunta: «¿Empezarías One Piece de cero?»
+
+### A14. Mew era un secreto — Short · fecha útil 27/2 (Día de Pokémon)
+- ES: «Mew era un secreto: lo metieron en Pokémon a último momento» (59)
+- EN: «Mew Was a Secret: They Sneaked It Into Pokémon at the End» (57)
+- Datos:
+  - Al terminar Pokémon Rojo y Verde sacaron las herramientas de prueba y quedaron libres unos 300 bytes. El programador Shigeki Morimoto metió ahí a Mew. — [Bulbapedia](https://m.bulbapedia.bulbagarden.net/wiki/Mew), [Wikipedia](https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon))
+  - Ya les habían dicho que no tocaran más el juego. Morimoto reconoció después que hoy sería impensable. — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Red_and_Green_beta), [Kotaku](https://kotaku.com/that-time-some-players-thought-mew-was-under-a-truck-in-1792716938)
+  - **Remate:** se corrió la voz, hicieron un sorteo para 20 personas y el Pokémon escondido ayudó a que el juego explotara. — [GameSpot](https://www.gamespot.com/articles/how-mew-saved-pokemon/1100-6490812)
+  - Ojo: los 300 bytes son lo que contó Morimoto; Bulbapedia señala que en el cartucho sobraba más lugar → «según contó él».
+- Pregunta: «¿Vos también buscaste a Mew abajo del camión?»
+
+> De reserva: *El viaje de Chihiro* ganó el Oscar en 2003 y Miyazaki no fue: en 2009 contó que no quería visitar un país que estaba
+> bombardeando Irak. Sirve para la semana de los Oscar. — [Cartoon Brew](https://www.cartoonbrew.com/anime/miyazakis-quiet-protest-15318.html), [Mental Floss](https://www.mentalfloss.com/entertainment/movies/hayao-miyazaki-facts)
+
+### Misterios / historia (misterios-es / misterios-en) — libre desde el 7/1 · con fotos reales
+
+### M34. La foto del iceberg del Titanic — Short · TITANIC
+- ES: «¿Este iceberg hundió al Titanic? La foto existe de verdad» (57)
+- EN: «Is This the Iceberg That Sank the Titanic? See the Photo» (56)
+- Datos:
+  - En la mañana del 15/4/1912, horas después del hundimiento, el jefe de camareros del barco *Prinz Adalbert* fotografió un iceberg en la zona. — [Rare Historical Photos](https://rarehistoricalphotos.com/iceberg-sunk-titanic-1912/), [Titanic Inquiry](https://www.titanicinquiry.org/ships/prinzadalbert.php)
+  - **Dato que choca:** anotó que en un costado se veía pintura roja, como si lo hubiera rozado un barco. — [Live Science](https://www.livescience.com/52551-titanic-iceberg-photo-auction.html), [Kottke](https://kottke.org/15/10/a-photo-of-the-iceberg-that-sank-the-titanic)
+  - **Remate:** no es la única candidata: el capitán De Carteret y un pasajero del *Bremen* (Stephan Rehorek, el 20/4) fotografiaron otros icebergs. — [Gizmodo](https://gizmodo.com/whatever-happened-to-the-iceberg-that-sank-the-titanic-5901952)
+  - Ojo: **nadie puede probar cuál fue** y hay quien duda de que la pintura se pegue al hielo → va siempre como pregunta. Alguna nota fecha la foto el 16/4.
+- Fotos: `File:Titanic iceberg.jpg` (dominio público en EE. UU., según una copia de la ficha: [espejo](https://download.osmand.net/wiki/File:Titanic_iceberg.jpg)) + las del Titanic que ya usamos. Las otras dos candidatas: revisar licencia.
+- Por qué: el Titanic es de lo más fuerte del canal y la foto sola ya es la miniatura.
+- Pregunta: «¿Creés que es este?»
+
+### M35. El Gobierno se llevó los papeles de Tesla — Short · ANIVERSARIO 7/1 (1943)
+- ES: «Tesla murió solo y el Gobierno se llevó todos sus papeles» (57)
+- EN: «Tesla Died Alone, Then the Government Took His Papers» (53)
+- Datos:
+  - Murió el 7/1/1943, a los 86 años, pobre, en la habitación 3327 del hotel New Yorker. — [Wikibooks](https://en.wikibooks.org/wiki/Nikola_Tesla/Later_years), [Rare Historical Photos](https://rarehistoricalphotos.com/?p=3426)
+  - A los dos días, la Oficina de Propiedad Extranjera se llevó sus cosas, aunque era ciudadano estadounidense. — [PBS](https://www.pbs.org/tesla/ll/ll_mispapers.html), [History.com](https://history.com/articles/nikola-tesla-files-declassified-fbi)
+  - **Remate:** el ingeniero que revisó los papeles era John G. Trump, tío de Donald Trump. Concluyó que eran sobre todo especulaciones, sin nada nuevo que funcionara. — [History.com](https://history.com/articles/nikola-tesla-files-declassified-fbi), [catálogo del FBI](https://teslauniverse.com/nikola-tesla/documents/nikola-tesla-fbi-files/175)
+  - Ojo: los días exactos de la revisión no coinciden (su carta es del 30/1/1943) → «ese mismo mes». Si se devolvió todo sigue en discusión. No afirmar que hubo un «rayo de la muerte» real ni un encubrimiento. Lo de Trump, como dato y sin opinar de política.
+- Fotos: `File:Nikola Tesla, with his equipment Wellcome M0014782.jpg` y `File:Tesla Colorado Springs lab-12 million volts.jpg` (dominio público en EE. UU., según sus fichas). Ojo: la versión «restoration1» de la primera es CC BY 4.0 → pide crédito. — [ficha](https://www.wikipedia.com/wiki/File:Tesla_Colorado_Springs_lab-12_million_volts.jpg)
+- Por qué: nombre gigante, fecha exacta y un remate que nadie espera.
+- Pregunta: «¿Qué creés que había en esos papeles?»
+
+### M36. Quisieron robar el cuerpo de Lincoln — Short · fecha útil 12/2 (cumpleaños de Lincoln)
+- ES: «Quisieron robar el cuerpo de Lincoln para pedir un rescate» (58)
+- EN: «They Tried to Steal Lincoln's Body and Demand a Ransom» (54)
+- Datos:
+  - El 7/11/1876, noche de elecciones, una banda de falsificadores entró en su tumba. Querían 200.000 dólares y que soltaran a un cómplice. — [Servicio de Parques (NPS)](https://www.nps.gov/articles/000/a-plot-to-steal-the-remains-of-president-lincoln.htm), [Servicio Secreto](https://secretservice.gov/newsroom/releases/2018/11/moments-history-us-secret-service-successfully-thwart-attempt-steal)
+  - Llegaron a mover el ataúd, pero el Servicio Secreto ya estaba avisado. Les dieron apenas un año de cárcel: robar un cuerpo no era delito federal. — [NPS](https://www.nps.gov/articles/000/a-plot-to-steal-the-remains-of-president-lincoln.htm), [History Collection](https://historycollection.com/abraham-lincoln-grave-body-theft-attempt-1876/)
+  - **Remate:** en 1901 lo enterraron en una jaula de acero bajo toneladas de cemento. Antes abrieron el ataúd para asegurarse de que fuera él: 23 personas lo vieron, y una era un chico. — [Encyclopedia.com](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/lincoln-exhumation), [Historia del condado de Sangamon](https://sangamoncountyhistory.org/?p=5088)
+  - Ojo: el chico (Fleetwood Lindley) figura con 13 o 14 años; nació el 4/4/1887, así que tenía 14. Fue el último testigo en morir (1963), no «el último que lo vio». La cantidad de testigos y la de cemento también varían.
+- Fotos: retratos de Lincoln y de su tumba en Springfield (del siglo XIX, casi seguro en dominio público en Wikimedia y en la Biblioteca del Congreso; no pudimos abrir las fichas).
+- Por qué: mismo patrón que el robo del cuerpo de Chaplin (294 en horas, mediana 71), con alguien todavía más famoso. No ponerlos en la misma semana.
+- Pregunta: «¿Lo habrías mirado?»
+
+### M37. La Dalia Negra cumple 80 años sin resolver — Short · ANIVERSARIO 15/1 (1947)
+- ES: «Dalia Negra: 80 años después, nadie sabe quién la mató» (54)
+- EN: «The Black Dahlia Case Turns 80 and Nobody Has Solved It» (55)
+- Datos:
+  - En enero de 1947 encontraron en Los Ángeles el cuerpo de Elizabeth Short, de 22 años. — [FBI](https://www.fbi.gov/news/stories/2006/october/dahlia_102006/), [Wikipedia](https://wikipedia.com/wiki/Black_Dahlia)
+  - **Dato que choca:** el FBI la identificó en 56 minutos, con huellas borrosas que mandaron por una especie de fax antiguo. Las tenía por un arresto de 1943. — [FBI](https://www.fbi.gov/news/stories/2006/october/dahlia_102006/)
+  - Confesó muchísima gente que no había sido. — [History.com](https://www.history.com/articles/who-killed-the-black-dahlia), [Mental Floss](https://www.mentalfloss.com/crime/the-black-dahlia-murder-facts)
+  - **Remate:** la policía todavía revisa pistas nuevas, como una ficha de huellas de 1943 de un ex novio. — [Fox News](https://www.foxnews.com/us/black-dahlia-breakthrough-lapd-examines-new-fingerprint-tied-victims-ex-boyfriend)
+  - Ojo: las confesiones falsas van de «decenas» a más de 500 → «decenas». Lo del ex novio lo dice un investigador privado y la policía **no lo confirmó** → no nombrarlo ni acusarlo. El día (15/1) y la edad, confirmarlos en la nota del FBI. Buscar novedades justo antes de publicar.
+- Fotos: la ficha policial de 1943 (`File:Black Dahlia Mugshot.jpg`; Mental Floss la cita como dominio público en Wikimedia, falta ver la ficha). **Nunca fotos de la escena.**
+- Por qué: caso mundialmente famoso y aniversario redondo. Va último porque es el más delicado: tono serio y sin detalles violentos, para no perder la publicidad.
+- Pregunta: «¿Se va a resolver algún día?»
+
+> De reserva, con fotos en dominio público muy fuertes: «La madre migrante» (1936; la foto la pagó el Estado, así que nadie cobró derechos, y a ella la identificaron
+> recién en 1978) — [Wikipedia](https://en.wikipedia.org/wiki/Migrant_Mother), [History.com](https://history.com/articles/migrant-mother-new-deal-great-depression) — y la bandera de
+> Iwo Jima (la Infantería de Marina corrigió dos veces quiénes salen: en 2016 y en 2019) — [NPR](https://www.npr.org/sections/thetwo-way/2016/06/23/483235411/marines-confirm-decades-old-case-of-mistaken-identity-in-iwo-jima-photo), [CBS](https://www.cbsnews.com/news/iwo-jima-photo-identities-marines-say-second-soldier-who-raised-flag-was-harold-p-keller-not-rene-gagnon).
