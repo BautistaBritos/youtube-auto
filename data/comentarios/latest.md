@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-26 · 👍1 · «¿A) esconderte o B) correr? Decime cuál elegiste sin mentir.
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías en Pompeya el día que explotó el volcán? #s](https://youtu.be/akDGPWf2RH4)
+- **stickman-en** 2026-12-26 · 👍0 · «A) hide or B) run? Tell me which one you chose, be honest.
+👇 And comment what you want to see next: we make the most requested ones.» — en [How long would you last in Pompeii on eruption day? #shorts](https://youtu.be/1OJY7r2XHCE)
+- **misterios-en** 2026-12-26 · 👍0 · «Do you think binoculars would have saved the ship?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Key That Could Have Saved the Titanic Left in a Pocket #](https://youtu.be/bDVLa8IJeDQ)
+- **misterios-es** 2026-12-26 · 👍0 · «¿Creés que con los binoculares se salvaban?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La llave que pudo salvar al Titanic se fue en un bolsillo #s](https://youtu.be/6uTtwelDz3E)
 - **misterios-es** 2026-12-26 · 👍0 · «¿Vos lo habrías devuelto o lo habrías estudiado?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Robaron el cerebro de Einstein y apareció en una caja #short](https://youtu.be/tUuokJ_8noU)
 - **misterios-en** 2026-12-26 · 👍0 · «Would you have given it back or studied it?
