@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-26 · 👍0 · «¿Vos con cuál te quedás, con el gris o con el verde?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Hulk no era verde: el error de imprenta que lo cambió #short](https://youtu.be/9KNlLhacLoQ)
 - **stickman-es** 2026-12-26 · 👍1 · «¿A) esconderte o B) correr? Decime cuál elegiste sin mentir.
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías en Pompeya el día que explotó el volcán? #s](https://youtu.be/akDGPWf2RH4)
 - **stickman-en** 2026-12-26 · 👍0 · «A) hide or B) run? Tell me which one you chose, be honest.
