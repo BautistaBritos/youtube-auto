@@ -1,0 +1,26 @@
+{
+ "id": "sentinel-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "sentinel",
+ "title": "¿Cuánto durarías en la isla más prohibida del mundo?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías en la isla más prohibida del mundo?",
+  "Se llama Sentinel del Norte, y está en la India. Ahí vive un pueblo que no quiere visitas. De nadie.",
+  "Acercarte es ilegal: tenés que quedarte a más de cinco kilómetros.",
+  "En dos mil cuatro, después del tsunami, mandaron un helicóptero a ver si estaban vivos. ¿La respuesta? ¡Un flechazo!",
+  "Dos años después, dos pescadores se durmieron en su bote. La corriente los llevó a la isla. Nunca volvieron.",
+  "Suscribite, que el verdadero peligro no es el que pensás.",
+  "En dos mil dieciocho, un joven llegó a escondidas. El primer día lo echaron a flechazos. Al otro día volvió... y no salió más.",
+  "Pero ojo: el peligro sos vos. Viven tan aislados, que un simple virus tuyo podría matarlos a todos.",
+  "Por eso la India decidió dejarlos en paz.",
+  "¿Vos te acercarías? Comentalo.",
+  "Y antes de subirte al bote, pensalo:"
+ ]
+}
