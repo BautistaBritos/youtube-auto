@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-26 · 👍0 · «¿Vos sabías que si el mar se retira hay que correr?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La nena de 10 años que salvó a 100 personas del tsunami #sho](https://youtu.be/OHdZTLP2kEc)
 - **futbol-en** 2026-12-25 · 👍0 · «Rigoberto Rivas pls!!!!» — en [The Hand of God in 3D: was Maradona a genius or a cheat? #sh](https://youtu.be/nvDQeJ2Iunw)
 - **anime-en** 2026-12-25 · 👍0 · «Did you know the flash was Pikachu's attack?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The Pokémon Episode That Sent Hundreds of Kids to the Hospit](https://youtu.be/VvJbstkJ21E)
