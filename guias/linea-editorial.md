@@ -118,6 +118,11 @@ Patrones vistos (dic. 2026):
 - «Fuego contra rayo» (pelea de personajes desconocidos) quedó en 229: confirma el pedido del dueño, sólo curiosidades y casos reales con nombre famoso.
 - La versión en español de un tema puede tardar 1-2 días en despegar en un canal nuevo: no sacar conclusiones a las 24 h.
 
+### Mejora de motor del 26/12
+- `yt/tres/tropico.mjs`: `palmera(escala, inclinación)` con hojas que caen (antes se cerraban como un tulipán) y `silueta({color, lado, arco})` para mostrar gente real a lo lejos con respeto, sin caricatura.
+- Muñecos sentados: el motor ya los apoya solo; no bajar `root.position.y`, alcanza con `lL/lR:[84,4,80]`.
+- Pueblos reales, víctimas y tragedias: siluetas o lugar vacío, sin nombre ni retrato de la víctima, y el remate explica por qué hay que respetarlos.
+
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
 - Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.

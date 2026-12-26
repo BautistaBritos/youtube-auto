@@ -1255,7 +1255,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: caso conocidísimo en Latinoamérica por la película. Tono respetuoso: hay sobrevivientes y familias; lo que comieron se dice en una frase, sin mostrarlo.
 - Pregunta: «¿Vos salías a buscar ayuda o esperabas?»
 
-### S32. ¿Cuánto durarías en la isla Sentinel del Norte? — Short · LUGAR PROHIBIDO
+### S32. HECHO (14/1) ¿Cuánto durarías en la isla Sentinel del Norte? — Short · LUGAR PROHIBIDO
 - ES: «¿Cuánto durarías en la isla Sentinel? Está prohibido pisarla» (60)
 - EN: «How Long Would You Last on North Sentinel Island?» (49)
 - Datos:
