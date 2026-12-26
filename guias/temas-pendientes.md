@@ -668,7 +668,7 @@ sin confirmar). Si marca, Short rápido «Cristiano está a X goles» el mismo d
 - Por qué: mito que todos creen + personaje famoso (canción de Boney M., Anastasia). Publicar el 29-30/12.
 - Pregunta: «¿Rasputín era un místico o un estafador?»
 
-### M21. Los cuadernos de Marie Curie siguen siendo radiactivos — Short · ANIVERSARIO 26/12 (1898, anuncio del radio)
+### M21. HECHO (8/1). Los cuadernos de Marie Curie siguen siendo radiactivos — Short · ANIVERSARIO 26/12 (1898, anuncio del radio)
 - ES: «Los cuadernos de Marie Curie siguen siendo radiactivos hoy» (58)
 - EN: «Marie Curie's Notebooks Are Still Radioactive Today» (51)
 - Datos:
@@ -1421,7 +1421,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: el Titanic es de lo más fuerte del canal y la foto sola ya es la miniatura.
 - Pregunta: «¿Creés que es este?»
 
-### M35. El Gobierno se llevó los papeles de Tesla — Short · ANIVERSARIO 7/1 (1943)
+### M35. HECHO (7/1). El Gobierno se llevó los papeles de Tesla — Short · ANIVERSARIO 7/1 (1943)
 - ES: «Tesla murió solo y el Gobierno se llevó todos sus papeles» (57)
 - EN: «Tesla Died Alone, Then the Government Took His Papers» (53)
 - Datos:
