@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-26 · 👍0 · «Which one are you picking, gray or green?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Hulk Wasn't Green: The Printing Problem That Changed Him #sh](https://youtu.be/-AMAMlxSuio)
+- **futbol-en** 2026-12-26 · 👍0 · «Who will Ronaldo score goal number 1,000 against?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ronaldo Is 8 Goals Away From What No Star Has Ever Done #sho](https://youtu.be/s1B3t9y58WA)
 - **futbol-es** 2026-12-26 · 👍0 · «¿A quién le va a meter Cristiano el gol 1.000?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Cristiano le faltan 8 goles para lo que ninguna estrella l](https://youtu.be/qLCZHnlLkDk)
 - **anime-es** 2026-12-26 · 👍0 · «¿Vos con cuál te quedás, con el gris o con el verde?
