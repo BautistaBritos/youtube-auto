@@ -1,28 +1,29 @@
 # Motor 3D (yt/tres)
 
-Aprobado por el dueño el 23/12/2026: es el único motor con el que se sube. three.js en Chromium sin GPU, gratis, corre en GitHub Actions.
+Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en GitHub Actions (~4-5 cuadros/s con 4 núcleos).
 
-- Guion: `scripts/tres/<id>.json` (`lang`, `channel`, `escena`, `title`, `voces`, `lineas`, `plan`). La última línea es el puente al gancho.
-- Voz: `python -m yt.tres.voz` (todo el texto de una vez = entonación natural). `python -m yt.tres.audio voz` recorta silencios; `mezcla` arma música y efectos propios y deja -14 LUFS.
-- `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60]`; con `--cuadros 1,2,3 --w 540` saca imágenes para revisar.
-- Mundos y personajes: `figura.mjs` (muñeco), `elenco.mjs`, `estadio.mjs`, `barco.mjs`, `anime.mjs` (luchadores), `pelo.mjs` (peinados: cola, volcada, rafaga, larga), `poderes.mjs`.
-- Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`).
-- `motor.subs(t, pal, {...})` dibuja los subtítulos y, cuando la voz dice "suscribite/subscribe", el botón animado (`boton:0` lo apaga).
+- Guion: `scripts/tres/<id>.json` (`lineas`, `voces`, `escena`). Voz: `python -m yt.tres.voz` (todo el texto de una vez = entonación más natural).
+- `python -m yt.tres.audio voz` recorta silencios muertos; `... mezcla` arma música, ambiente y efectos propios (sintetizados) y deja -14 LUFS.
+- `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60] [--cuadros 1,2,3 --w 540]` (con `--cuadros` saca imágenes para revisar).
+- `figura.mjs`: muñeco articulado (poses, carrera, caras). `elenco.mjs`: personajes. `estadio.mjs`, `barco.mjs`: mundos reutilizables.
+- `vida.mjs` (automático en todas las escenas): el muñeco de cara más grande que mira a cámara y tiene `boca` ≥ .08 habla con la voz real (la curva la calcula `audio.py voz`) y acompaña los acentos con cabeza y cejas; todos respiran, pestañean y mueven la mirada. `boca` marca cuánto se abre, ya no hace falta animarla con senos. Para apagarlo: `mudo:1` (no habla) o `quieto:1` (nada) en las opciones del muñeco; las estatuas (piel cambiada de material) ya quedan quietas.
+- `tomas.mjs`: `taller` + `monta` arman una escena como lista de tomas con carteles (así se hacen todas las nuevas).
+- `bichos.mjs`: `Vibora` (repta, se enrosca, cuelga de una rama) y `Pajaro` (vuela, se marea). Ejemplo: `escenas/serpientes.mjs`. Falta: perro, gato, tiburón.
+- `escenas/venus.mjs`: suelo de lajas volcánicas, tambor que se aplasta (deforma la malla), lluvia que se evapora y sonda con paracaídas, para reusar en temas de espacio.
+- Contraste: si el muñeco es naranja, el fondo no puede ser naranja. Oscurecer lo de atrás antes que cambiarle la ropa.
+- Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`). Una toma nueva cada 1,5-3 s.
+- Revisar SIEMPRE una hoja de ~24 cuadros antes del render completo: encuadre, textos encimados, luces quemadas.
 
-## Dos idiomas con la misma escena
-- Escenas nuevas: `EN = voz.lang==='en'`, `tr('texto es','text en')` y anclas con las dos palabras. Que `pw` falle si no encuentra la palabra.
-- Escenas viejas (gol, llave, pata, brasa): diccionarios de `ingles.mjs`.
+Estado: aprobado por el dueño. Es el único motor para videos nuevos.
 
 ## Fotos vivas (misterios)
-- `escena: "fotos"` + `plan: "<nombre>"` → `planes/<nombre>.json`: una lista de tomas con línea `l`, palabra ancla `w`, archivo `f`, movimiento `mov`, carteles, contadores y efectos. Textos y anclas como `[es, en]`.
-- Material: `scripts/material/<nombre>.json` → flujo "Material realista" → `previews/material/<nombre>/` (imagen, profundidad y `registro.json` con licencias). Las imágenes propias empiezan con `r-`.
-- Cupo gratis: unas 19 imágenes por día; vuelve a las 00:00 UTC.
-- Rótulos automáticos: "Recreación con IA" / "Foto real de archivo". Créditos y declaración de contenido sintético también. Nunca imágenes realistas de una persona real haciendo algo.
 
-## Encolar
-`scripts/generadores/tres_cola.py`: `encolar(id, "2026-12-24", gancho, descripción, pregunta, hashtags, tags, hora="16:00", serie=("Nombre", 2))`.
-`hora` es UTC y fija `publish_at`: dos Shorts del mismo canal separados por 3 horas o más.
+- `yt/tres/fotos.mjs`: la cámara se mueve dentro de fotos reales o imágenes realistas usando su mapa de profundidad (foco, agua, niebla, polvo, película). Ejemplo: `escenas/foto_llave_titanic.mjs`. Sin muñecos, tono serio.
+- Material: `scripts/material/<id>.json` (búsquedas de Commons + pedidos de imágenes) → flujo "Material realista" → `previews/material/<id>/` (jpg + `.prof.png` + `registro.json` con licencias).
+- Imágenes: `flux-2-klein-4b` rinde unas 15 por día con el cupo gratis; `klein-9b` es apenas mejor y rinde la mitad. El cupo vuelve a las 00:00 UTC.
+- Cada imagen generada lleva el rótulo "Recreación con IA" y cada foto de época "Foto real de archivo". Nunca hacer imágenes realistas de una persona real haciendo algo.
 
-## Tiempos en GitHub
-- GitHub renderiza ~4 veces más lento que una PC: anime ~30 min por Short, estadio hasta ~100 min. Por eso `render.yml` usa tres máquinas por canal (`PARTE=i/3`, reparto fijo por nombre de archivo) y `PRESUPUESTO_MIN` evita arrancar un video que no llegaría a terminar.
-- Encolar con al menos 8 horas de margen antes de `publish_at`.
+## Peleas de anime
+
+- `yt/tres/anime.mjs` (luchadores), `pelo.mjs` (pelo por mechones), `poderes.mjs` (auras, rayos, ondas, rocas). Ejemplo: `escenas/brasa_tormenta.mjs`.
+- Los luchadores son originales nuestros (Brasa, Tormenta): nombre, diseño y poderes propios.

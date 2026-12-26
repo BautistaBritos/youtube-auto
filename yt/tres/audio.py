@@ -25,6 +25,24 @@ def escribir(p, a):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2" if a.ndim > 1 else "1", "-i", "-", str(p)], input=a.tobytes(), check=True)
 
 
+def boca_voz(a, hz=50):
+    """Mueve la boca con la voz real: por cada 1/50 s, cuánto se abre (energía de la zona de las vocales) y qué forma toma (100 = ancha, «e/i»; 0 = redonda, «o/u»)."""
+    n, h = 2048, SR // hz
+    x = np.pad(np.asarray(a, np.float64), n // 2)
+    f, v = np.fft.rfftfreq(n, 1 / SR), np.hanning(n)
+    P = np.array([np.abs(np.fft.rfft(x[i * h:i * h + n] * v)) ** 2 for i in range(len(a) // h)])
+    banda = lambda lo, hi: P[:, (f >= lo) & (f < hi)].sum(1)
+    e = np.sqrt(banda(250, 1300))
+    e = np.minimum(1, e / (np.percentile(e, 92) + 1e-9)) ** .7
+    piso = np.array([e[max(0, i - 7):i + 8].min() for i in range(len(e))])  # marca el cierre entre sílabas aunque la voz no llegue al silencio
+    ab = np.convolve(np.clip(e - .45 * piso, 0, 1) / (1 - .45 * piso), [.25, .5, .25], "same")
+    r = np.log10((banda(1600, 3200) + 1e-9) / (banda(250, 900) + 1e-9))
+    voc = r[e > .35] if (e > .35).any() else r
+    fo = np.clip(.5 + (r - np.median(voc)) / (4 * voc.std() + 1e-9), 0, 1) * np.minimum(1, e * 3) + .5 * (1 - np.minimum(1, e * 3))
+    fo = np.convolve(np.pad(fo, 2, mode="edge"), np.ones(5) / 5, "valid")
+    return {"hz": hz, "abre": [int(round(q * 100)) for q in ab], "forma": [int(round(q * 100)) for q in fo]}
+
+
 def ajustar_voz(mp3, js, sal, pausa=.26, entre=.3):
     """Recorta los silencios largos entre frases (las voces dejan ~0,8 s) y corre los tiempos de las palabras."""
     a, d = leer(mp3), json.loads(Path(js).read_text(encoding="utf-8"))
@@ -47,8 +65,9 @@ def ajustar_voz(mp3, js, sal, pausa=.26, entre=.3):
         pos = z
     mover = lambda t: round(t - sum(min(max(t - i, 0), z - i) for i, z in cortes), 3)
     fx = lambda ws: [[mover(x[0]), mover(x[1]), x[2]] for x in ws]
-    escribir(sal + ".wav", np.concatenate(out))
-    Path(sal + ".json").write_text(json.dumps({"palabras": fx(w), "lineas": [fx(x) for x in d["lineas"]]}, ensure_ascii=False), encoding="utf-8")
+    out = np.concatenate(out)
+    escribir(sal + ".wav", out)
+    Path(sal + ".json").write_text(json.dumps({"palabras": fx(w), "lineas": [fx(x) for x in d["lineas"]], "boca": boca_voz(out)}, ensure_ascii=False), encoding="utf-8")
 
 
 rng = np.random.default_rng(7)
