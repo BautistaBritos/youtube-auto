@@ -6,6 +6,7 @@ Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en Git
 - `python -m yt.tres.audio voz` recorta silencios muertos; `... mezcla` arma música, ambiente y efectos propios (sintetizados) y deja -14 LUFS.
 - `node yt/tres/render.mjs <escena> <voz.json> <salida.mp4> [--fps 60] [--cuadros 1,2,3 --w 540]` (con `--cuadros` saca imágenes para revisar).
 - `figura.mjs`: muñeco articulado (poses, carrera, caras). `elenco.mjs`: personajes. `estadio.mjs`, `barco.mjs`: mundos reutilizables.
+- `vida.mjs` (automático en todas las escenas): el muñeco de cara más grande que mira a cámara y tiene `boca` ≥ .08 habla con la voz real (la curva la calcula `audio.py voz`) y acompaña los acentos con cabeza y cejas; todos respiran, pestañean y mueven la mirada. `boca` marca cuánto se abre, ya no hace falta animarla con senos. Para apagarlo: `mudo:1` (no habla) o `quieto:1` (nada) en las opciones del muñeco; las estatuas (piel cambiada de material) ya quedan quietas.
 - `tomas.mjs`: `taller` + `monta` arman una escena como lista de tomas con carteles (así se hacen todas las nuevas).
 - `bichos.mjs`: `Vibora` (repta, se enrosca, cuelga de una rama) y `Pajaro` (vuela, se marea). Ejemplo: `escenas/serpientes.mjs`. Falta: perro, gato, tiburón.
 - `escenas/venus.mjs`: suelo de lajas volcánicas, tambor que se aplasta (deforma la malla), lluvia que se evapora y sonda con paracaídas, para reusar en temas de espacio.

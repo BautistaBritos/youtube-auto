@@ -1,6 +1,6 @@
 // Muñeco 3D articulado tipo figura de vinilo: cabeza grande, extremidades continuas (tubo doblado), cara con expresiones,
 // pelo por estilos y ropa con textura propia (camiseta con número, rayas, etc.). Mira hacia +Z; su izquierda es +X.
-import {T,V,clamp,lerp,smooth,hash,D2R,mat,mesh,tex,group} from './lib.mjs';
+import {T,V,clamp,lerp,smooth,hash,D2R,mat,mesh,tex,group,inv} from './lib.mjs';import {registra} from './vida.mjs';
 const S=26;
 export class Tubo{ // extremidad: P0 -> P1 (codo/rodilla) -> P2, con radio y color por tramo
   constructor(prof){this.prof=prof;const n=prof.length;const g=new T.BufferGeometry();this.pos=new Float32Array(n*(S+1)*3);this.nor=new Float32Array(n*(S+1)*3);const col=new Float32Array(n*(S+1)*3),ix=[];
@@ -67,7 +67,7 @@ export class Figura{
     const guante=o.guantes?mat(o.guantes,.6):sk,hs=o.guantes?1.35:1;const mano=()=>{const g=group(mesh(new T.SphereGeometry(.056,18,14),guante,{s:[.72,1.05,1],p:[0,-.03,0]}),mesh(new T.CapsuleGeometry(.018,.035,4,8),guante,{p:[0,-.025,.05],r:[.7,0,0]}));for(let i=0;i<4;i++)g.add(mesh(new T.CapsuleGeometry(.0165,.036,4,8),guante,{p:[0,-.088,-.036+i*.024],r:[-.12+i*.06,0,0]}));g.scale.setScalar(hs*1.12);return g};
     for(const k of[-1,1])this.up.add(mesh(new T.SphereGeometry(.0785,20,16),mat(manga,.68),{p:[k*.208*e,.394,0],s:[1,1,.98]}));this.mL=mano();this.mR=mano();this.mR.scale.x*=-1;this.up.add(this.mL,this.mR);
     const bota=()=>{const m=mat(bot,.35);return group(mesh(new T.SphereGeometry(.07,20,14),m,{s:[.86,.72,1.72],p:[0,-.012,.05]}),mesh(new T.SphereGeometry(.062,16,12),m,{s:[.95,1,1],p:[0,.012,-.022]}),mesh(new T.BoxGeometry(.1,.018,.22),mat(o.suela||'#f2f2f2',.5),{p:[0,-.047,.045],s:[.92,1,.98]}))};
-    this.pL=bota();this.pR=bota();this.root.add(this.pL,this.pR);this.cabeza(o,sk,piel)}
+    this.pL=bota();this.pR=bota();this.root.add(this.pL,this.pR);this.cabeza(o,sk,piel);registra(this)}
   tinte(c,u){this.sk.color.copy(this.piel0).lerp(new T.Color(c),u)}
   cabeza(o,sk,piel){const h=this.h=new T.Group();this.up.add(h);const hg=new T.SphereGeometry(1,40,30),p=hg.attributes.position;this.ax=.212;this.ay=.246;this.az=.218;
     for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);const j=y<0?1-.2*Math.pow(-y,1.4)-(o.flaco||0)*.1*-y:1;x*=j;z*=y<0?1-.08*y*y:1;if(z>0)z*=1-.05*(1-x*x);p.setXYZ(i,x*this.ax,y*this.ay,z*this.az)}
@@ -80,7 +80,7 @@ export class Figura{
     this.boca=this.bocaGeo('#4a1014',28);this.dien=this.bocaGeo('#ffffff',28);h.add(this.boca,this.dien);this.pelo(o.pelo||{},h);
     if(o.barba){const b=mat(o.barba.color,.9);if(o.barba.tipo==='bigote'){for(const s of[-1,1])h.add(mesh(new T.CapsuleGeometry(.018,.055,4,10),b,{p:[s*.034,-.068,.208],r:[0,s*.25,Math.PI/2+s*.28]}))}else for(let i=0;i<150;i++){const a=(i/149-.5)*2.9,v=-.4-hash(i)*.5;const r=Math.sqrt(1-v*v);if(Math.abs(a)<.62&&v>-.72)continue;h.add(mesh(new T.SphereGeometry(.022,8,6),b,{p:[Math.sin(a)*r*this.ax*.98,v*this.ay*1.02,Math.cos(a)*r*this.az*1.02],cast:false}))}}
     h.scale.setScalar(o.cab||1.06)}
-  bocaGeo(c,n){const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*2*3),3));const ix=[];for(let i=0;i<n-1;i++)ix.push(i*2,i*2+1,i*2+2,i*2+2,i*2+1,i*2+3);g.setIndex(ix);const m=mesh(g,new T.MeshBasicMaterial({color:c,side:T.DoubleSide}),{cast:false});m.frustumCulled=false;m.n=n;return m}
+  bocaGeo(c,n,q=5){const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*q*3),3));const ix=[];for(let i=0;i<n-1;i++)for(let j=0;j<q-1;j++){const a=i*q+j;ix.push(a,a+1,a+q,a+q,a+1,a+q+1)};g.setIndex(ix);const m=mesh(g,new T.MeshBasicMaterial({color:c,side:T.DoubleSide}),{cast:false});m.frustumCulled=false;m.n=n;m.q=q;return m}
   zc(x,y){const j=y<0?1-.2*Math.pow(-y/this.ay,1.4):1,q=x/(this.ax*j),r=y/this.ay;return this.az*(y<0?1-.08*r*r:1)*Math.sqrt(Math.max(0,1-q*q-r*r))*(1-.05*(1-q*q))}
   pelo(o,h){if(o.tipo==='pelado')return;const m=mat(o.color||'#2a1c12',o.brillo??.72),n=o.tipo;const casco=(k,ini,o2={})=>{const g=new T.SphereGeometry(1,36,26),p=g.attributes.position;for(let i=0;i<p.count;i++){let x=p.getX(i),y=p.getY(i),z=p.getZ(i);const lim=z>.1?ini:lerp(ini,o2.nuca??-.42,clamp((.1-z)/.75));let r=k+(o2.rug||.012)*Math.sin(x*17+y*9)*Math.cos(z*15);if(y<lim)r=.9;p.setXYZ(i,x*this.ax*r*1.01,y*this.ay*r,z*this.az*r)}g.computeVertexNormals();h.add(mesh(g,m))};
     if(n==='rulos'){casco(1.06,.62);const N=o.n||230,ig=new T.InstancedMesh(new T.IcosahedronGeometry(1,2),m,N);ig.castShadow=ig.receiveShadow=true;const O=new T.Object3D();let c=0;for(let i=0;i<N*2&&c<N;i++){const y=1-1.62*(i+.5)/(N*1.62),a=i*2.39996,r=Math.sqrt(Math.max(0,1-y*y)),x=Math.cos(a)*r,z=Math.sin(a)*r;const lim=z>.15?.66:lerp(.66,o.nuca??-.55,clamp((.15-z)/.6));if(y<lim||y<-.62)continue;const k=1.1+hash(i)*.1+(o.vol||0);O.position.set(x*this.ax*k*1.02,y*this.ay*k,z*this.az*k);O.scale.setScalar(.036+hash(i+5)*.017);O.rotation.set(hash(i)*6,hash(i+1)*6,0);O.updateMatrix();ig.setMatrixAt(c++,O.matrix)}ig.count=c;h.add(ig)}
@@ -100,9 +100,9 @@ export class Figura{
     const q=new T.Quaternion();[[this.mL,aL],[this.mR,aR]].forEach(([m,a])=>{m.position.copy(a[2]);q.setFromUnitVectors(V(0,-1,0),a[3].clone().normalize());m.quaternion.copy(q)});
     const H=p.head||[0,0];this.h.position.set(0,.545,.012);this.h.rotation.set((H[0])*D2R-(tumba?0:lean*.55),(H[1]||0)*D2R-(p.tw||0)*D2R*.6,(p.hr||0)*D2R);this.h.translateY(.2);this.cara(f)}
   // cara: {boca:abre 0..1, sonrie -1..1, ancho, mira:[x,y], ceja:sube, enojo, cierra}
-  cara(f={}){const {boca:o=0,sonrie:s=.2,ancho:w=.07,mira:g=[0,0],ceja=0,enojo=0,cierra=.12,t=0}=f;const ph=(t*.37+(this.o.semilla||0)*.61)%1,bl=ph<.035?Math.sin(ph/.035*Math.PI):0,c=clamp(cierra+bl,0,1);
+  cara(f={}){const {boca:o=0,sonrie:s=.2,ancho:w=.07,mira:g=[0,0],ceja=0,enojo=0,cierra=.12,t=0,pest}=f;this.cf=f;const ph=(t*.37+(this.o.semilla||0)*.61)%1,bl=pest??(ph<.035?Math.sin(ph/.035*Math.PI):0),c=clamp(cierra+bl,0,1);
     this.ojo.forEach(p=>{p.position.x=clamp(g[0],-1,1)*.015;p.position.y=clamp(g[1],-1,1)*.015;p.position.z=.0185-Math.hypot(...g)*.002});this.par.forEach((l,i)=>{l.rotation.x=lerp(-1.25,1.05,c);l.rotation.z=(i?-1:1)*enojo*-.34});
     this.cej.forEach((b,i)=>{const k=i?1:-1;b.position.y=.103+ceja*.026-enojo*.016;b.rotation.set(.1,0,Math.PI/2-k*(.1-enojo*.5+ceja*.16));b.position.x=k*(.08-enojo*.008)});
-    const B=(m,fa,fb,dz)=>{const a=m.geometry.attributes.position,n=m.n;for(let i=0;i<n;i++){const u=i/(n-1)*2-1,x=u*w,k=Math.sqrt(Math.max(0,1-u*u)),my=-.102+s*u*u*.034-s*.012,h=.006+o*.074,y0=my+h*.38*k,y1=my-h*.62*k,ya=lerp(y0,y1,fa),yb=lerp(y0,y1,fb);a.setXYZ(i*2,x,ya,this.zc(x,ya)+dz);a.setXYZ(i*2+1,x,yb,this.zc(x,yb)+dz)}a.needsUpdate=true};
-    B(this.boca,0,1,.0035);B(this.dien,.05,o>.12?.36:.05,.0048)}
+    const B=(m,fa,fb,dz)=>{const a=m.geometry.attributes.position,n=m.n,q=m.q;for(let i=0;i<n;i++){const u=i/(n-1)*2-1,x=u*w,k=Math.sqrt(Math.max(0,1-u*u)),my=-.102+s*u*u*.034-s*.012,h=.006+o*.074,y0=my+h*.38*k,y1=my-h*.62*k,ya=lerp(y0,y1,fa),yb=lerp(y0,y1,fb);for(let j=0;j<q;j++){const y=lerp(ya,yb,j/(q-1));a.setXYZ(i*q+j,x,y,this.zc(x,y)+dz)}}a.needsUpdate=true};
+    B(this.boca,0,1,.0035);B(this.dien,.05,lerp(.05,.36,smooth(inv(.07,.17,o))),.0048)}
 }
