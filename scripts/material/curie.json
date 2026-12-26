@@ -1,0 +1,57 @@
+{
+ "id": "curie",
+ "por_busqueda": 4,
+ "commons": [
+  "wiki:Marie Curie",
+  "Category:Marie Curie",
+  "wiki:Pierre Curie",
+  "wiki:Radium",
+  "Category:Notebooks of Marie Curie",
+  "Marie Curie notebook",
+  "Marie Curie laboratory",
+  "Pierre et Marie Curie laboratoire",
+  "Panthéon tombe Curie"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-caja",
+   "p": "An old handwritten laboratory notebook with a worn brown leather cover resting inside an open grey lead-lined box in a dark archive room, faint cold light, blurred writing. No people."
+  },
+  {
+   "n": "r-brillo",
+   "p": "A dark wooden shed laboratory at night around 1900, rows of small glass vials on shelves glowing with faint blue-green light, mysterious and beautiful. No people."
+  },
+  {
+   "n": "r-tubo",
+   "p": "Close-up of a dark early 1900s laboratory coat pocket with a small glass test tube sticking out that glows faint blue-green, dim room. No face."
+  },
+  {
+   "n": "r-galpon",
+   "p": "A shabby wooden shed laboratory in Paris around 1900 with a glass roof, big iron cauldrons, tables covered with glass flasks, dusty daylight. No people."
+  },
+  {
+   "n": "r-guantes",
+   "p": "Close-up of hands in white protective gloves carefully opening an old brown notebook on a table, archive lamp light, blurred handwriting. No face."
+  },
+  {
+   "n": "r-vidrio",
+   "p": "An old open notebook displayed inside a museum glass case, dark elegant exhibition hall, soft spotlight, silhouette of a visitor seen from behind. Blurred writing."
+  },
+  {
+   "n": "r-hospital",
+   "p": "An empty 1930s sanatorium room in the French Alps, white iron bed, window with snowy mountains, pale morning light. No people."
+  },
+  {
+   "n": "r-medidor",
+   "p": "A vintage yellow Geiger counter next to an old closed notebook on a dark wooden table, dramatic side light. No text."
+  }
+ ]
+}

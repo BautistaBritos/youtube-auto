@@ -1,0 +1,27 @@
+{
+ "id": "curie-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "curie",
+ "title": "Los cuadernos de Marie Curie todavía son radiactivos",
+ "lineas": [
+  "Los cuadernos de Marie Curie todavía son radiactivos.",
+  "Y lo van a seguir siendo por miles de años.",
+  "En mil ochocientos noventa y ocho, ella y su marido, Pierre, descubrieron el radio. Un metal que brilla en la oscuridad.",
+  "Les fascinaba. Y nadie sabía lo peligroso que era. Marie llevaba tubitos de radio en el bolsillo.",
+  "Suscribite, que ahora viene lo más increíble.",
+  "Ganó dos premios Nobel, en dos ciencias distintas. Hasta hoy, nadie más lo logró.",
+  "Pero en mil novecientos treinta y cuatro murió de una anemia. Los médicos culparon a la radiación.",
+  "Hoy, sus cuadernos están en París, en cajas con plomo. Y su ataúd, también tiene plomo.",
+  "¿Se pueden ver? Sí. Detrás de un vidrio no pasa nada. El problema es tocarlos.",
+  "¿Vos te animarías? Comentalo.",
+  "Porque más de cien años después,"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

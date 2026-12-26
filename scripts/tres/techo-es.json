@@ -1,0 +1,24 @@
+{
+ "id": "techo-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "techo",
+ "title": "¿Cuánto durarías en el techo de Chernóbil? Tenían 90 segundos",
+ "lineas": [
+  "¿Cuánto durarías en el techo de Chernóbil?",
+  "En mil novecientos ochenta y seis, quedó cubierto de pedazos del reactor. Y había que sacarlos ya.",
+  "Primero mandaron robots. Y la radiación les quemó los circuitos.",
+  "Entonces subieron soldados. Con una pala y un delantal de plomo hecho a mano.",
+  "¿Cuánto tiempo tenían? ¡Noventa segundos! Suscribite, y contá conmigo.",
+  "Salís corriendo. Cargás un pedazo de grafito. Lo tirás al agujero del reactor. ¡Y afuera! Que ya sube otro.",
+  "Así pasaron más de tres mil hombres. Les decían los biorrobots.",
+  "¿Vos hubieras subido? Sí o no. Comentalo.",
+  "Pero pensalo bien, porque allá arriba:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ]
+}
