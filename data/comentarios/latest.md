@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-26 · 👍0 · «¿A quién le va a meter Cristiano el gol 1.000?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [A Cristiano le faltan 8 goles para lo que ninguna estrella l](https://youtu.be/qLCZHnlLkDk)
 - **anime-es** 2026-12-26 · 👍0 · «¿Vos con cuál te quedás, con el gris o con el verde?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Hulk no era verde: el error de imprenta que lo cambió #short](https://youtu.be/9KNlLhacLoQ)
 - **stickman-es** 2026-12-26 · 👍1 · «¿A) esconderte o B) correr? Decime cuál elegiste sin mentir.
