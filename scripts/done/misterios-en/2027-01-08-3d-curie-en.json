@@ -76,5 +76,14 @@
       "plan": "curie"
     }
   ],
-  "publish_at": "2027-01-08T22:00:00Z"
+  "publish_at": "2027-01-08T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "o_2Eiz_AloY"
+    ],
+    "rendered_at": "2026-12-26T02:45:14Z",
+    "publish_at": {
+      "o_2Eiz_AloY": "2027-01-08T22:00:00Z"
+    }
+  }
 }
