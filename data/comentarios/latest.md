@@ -23,7 +23,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 - **futbol-es** 2026-12-25 · 👍0 · «O este» — en [La hinchada de la Juve aplaudió de pie a Cristiano por esto ](https://youtu.be/Cxe2hK4bPPY)
 - **anime-en** 2026-12-24 · 👍0 · «What's your favorite anime transformation?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Why Does Goku Turn Blond? Toriyama's Real Reason #shorts](https://youtu.be/ekbEirm5gJM)
-- **stickman-en** 2026-12-24 · 👍0 · «Where should we test your survival next?
+- **stickman-en** 2026-12-24 · 👍1 · «Where should we test your survival next?
 👇 And comment what you want to see next: we make the most requested ones.» — en [How long would you last next to Chernobyl's Elephant's Foot?](https://youtu.be/qrSjYQ2lWAE)
 - **misterios-en** 2026-12-24 · 👍0 · «So what do you think: by land or by sea?
 👇 And comment what you want to see next: we make the most requested ones.» — en [One Stonehenge stone traveled 400+ miles. Nobody knows how #](https://youtu.be/TG0mNkwlPms)
