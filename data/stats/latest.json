@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-26T04:06Z",
+ "generated": "2026-12-26T04:17Z",
  "channels": {
   "anime-en": {
    "subs": 34,
-   "views": 11078,
+   "views": 11061,
    "videos": [
     {
      "id": "UgfkPd3mn-Q",
@@ -714,7 +714,7 @@
   },
   "anime-es": {
    "subs": 0,
-   "views": 36,
+   "views": 51,
    "videos": [
     {
      "id": "iWb5pm9cGAs",
@@ -777,12 +777,12 @@
      "lang": "es"
     },
     {
-     "id": "UlrByxoGDmY",
-     "title": "¿Qué pasaría si Goku no se golpeaba la cabeza de bebé? #shorts",
-     "published": "2026-12-22T12:24:05Z",
-     "secs": 41,
+     "id": "8_RygjAZy3U",
+     "title": "¿Por qué Goku se vuelve rubio? El motivo real de Toriyama #shorts",
+     "published": "2026-12-24T21:30:02Z",
+     "secs": 31,
      "views": 4,
-     "likes": 0,
+     "likes": 1,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -792,12 +792,12 @@
      "lang": "es"
     },
     {
-     "id": "8_RygjAZy3U",
-     "title": "¿Por qué Goku se vuelve rubio? El motivo real de Toriyama #shorts",
-     "published": "2026-12-24T21:30:02Z",
-     "secs": 31,
-     "views": 2,
-     "likes": 1,
+     "id": "UlrByxoGDmY",
+     "title": "¿Qué pasaría si Goku no se golpeaba la cabeza de bebé? #shorts",
+     "published": "2026-12-22T12:24:05Z",
+     "secs": 41,
+     "views": 4,
+     "likes": 0,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -2208,12 +2208,12 @@
      "lang": "en"
     },
     {
-     "id": "CYFKqqHVJeQ",
-     "title": "Messi and Ronaldo: 8 Secrets Almost Nobody Knows",
-     "published": "2026-12-21T19:28:45Z",
-     "secs": 253,
-     "views": 257,
-     "likes": 1,
+     "id": "UuaosrYO-ks",
+     "title": "His House Caught Fire, 2 Days Later He Humiliated United #shorts",
+     "published": "2026-12-18T14:49:11Z",
+     "secs": 33,
+     "views": 256,
+     "likes": 0,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -2223,12 +2223,12 @@
      "lang": "en"
     },
     {
-     "id": "UuaosrYO-ks",
-     "title": "His House Caught Fire, 2 Days Later He Humiliated United #shorts",
-     "published": "2026-12-18T14:49:11Z",
-     "secs": 33,
-     "views": 256,
-     "likes": 0,
+     "id": "CYFKqqHVJeQ",
+     "title": "Messi and Ronaldo: 8 Secrets Almost Nobody Knows",
+     "published": "2026-12-21T19:28:45Z",
+     "secs": 253,
+     "views": 254,
+     "likes": 1,
      "comments": 1,
      "privacy": "public",
      "upload": "processed",
@@ -2953,7 +2953,7 @@
      "title": "La hinchada de la Juve aplaudió de pie a Cristiano por esto #shorts",
      "published": "2026-12-24T20:00:37Z",
      "secs": 30,
-     "views": 1760,
+     "views": 1762,
      "likes": 10,
      "comments": 5,
      "privacy": "public",
@@ -5601,21 +5601,6 @@
      "lang": "es"
     },
     {
-     "id": "yhve9UtcnYM",
-     "title": "Murió el que abrió la tumba y El Cairo se quedó a oscuras #shorts",
-     "published": "2026-12-17T05:59:25Z",
-     "secs": 34,
-     "views": 737,
-     "likes": 10,
-     "comments": 0,
-     "privacy": "public",
-     "upload": "processed",
-     "kids": false,
-     "rejection": null,
-     "region": null,
-     "lang": "es"
-    },
-    {
      "id": "gZg_9b5KNaI",
      "title": "Les daban 90 segundos en el techo de Chernóbil #shorts",
      "published": "2026-12-18T05:23:55Z",
@@ -5635,7 +5620,7 @@
      "title": "Robaron el cuerpo de Chaplin y pidieron una fortuna por él #shorts",
      "published": "2026-12-25T21:00:17Z",
      "secs": 36,
-     "views": 606,
+     "views": 615,
      "likes": 8,
      "comments": 1,
      "privacy": "public",
@@ -6096,6 +6081,21 @@
      "lang": "es"
     },
     {
+     "id": "v01D_QQ6HCM",
+     "title": "La maldición de Tutankamón la inventaron los diarios #shorts",
+     "published": "2026-12-17T05:59:10Z",
+     "secs": 36,
+     "views": 8,
+     "likes": 1,
+     "comments": 0,
+     "privacy": "public",
+     "upload": "processed",
+     "kids": false,
+     "rejection": null,
+     "region": null,
+     "lang": "es"
+    },
+    {
      "id": "Xqrb6M21lw4",
      "title": "Un barco apareció vacío: 10 personas desaparecidas #shorts",
      "published": "2026-12-16T00:58:21Z",
@@ -6284,6 +6284,21 @@
      "likes": 1,
      "comments": 0,
      "privacy": "public",
+     "upload": "processed",
+     "kids": false,
+     "rejection": null,
+     "region": null,
+     "lang": "es"
+    },
+    {
+     "id": "HnKjNvyKMm0",
+     "title": "Tesla murió solo y el Gobierno se llevó todos sus papeles #shorts",
+     "published": "2026-12-26T04:15:57Z",
+     "secs": 47,
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "privacy": "private",
      "upload": "processed",
      "kids": false,
      "rejection": null,
@@ -6564,14 +6579,14 @@
   },
   "stickman-en": {
    "subs": 4,
-   "views": 3076,
+   "views": 2687,
    "videos": [
     {
      "id": "qrSjYQ2lWAE",
      "title": "How long would you last next to Chernobyl's Elephant's Foot? #shorts",
      "published": "2026-12-24T21:10:31Z",
      "secs": 30,
-     "views": 1687,
+     "views": 1683,
      "likes": 20,
      "comments": 1,
      "privacy": "public",
@@ -7920,14 +7935,14 @@
   },
   "stickman-es": {
    "subs": 36,
-   "views": 30755,
+   "views": 32460,
    "videos": [
     {
      "id": "k8AOOCStOTw",
      "title": "¿Cuánto durarías frente a la Pata de Elefante de Chernóbil? #shorts",
      "published": "2026-12-24T12:04:20Z",
      "secs": 30,
-     "views": 6808,
+     "views": 6824,
      "likes": 98,
      "comments": 1,
      "privacy": "public",
@@ -8167,7 +8182,7 @@
      "title": "¿Cuánto durarías en el agua helada del Titanic? #shorts",
      "published": "2026-12-25T21:00:17Z",
      "secs": 30,
-     "views": 880,
+     "views": 881,
      "likes": 14,
      "comments": 1,
      "privacy": "public",
