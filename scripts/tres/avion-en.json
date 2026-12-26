@@ -1,0 +1,26 @@
+{
+ "id": "avion-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "avion",
+ "title": "How Long Would You Last If a Plane Window Blew Out?",
+ "lineas": [
+  "How long would you last if a plane window blew out?",
+  "The air rushes out in an instant. And outside, it's more than sixty degrees below zero.",
+  "At thirty-five thousand feet, there's barely any oxygen. You have less than thirty seconds to put on your mask.",
+  "Sounds exaggerated? This really happened. In nineteen ninety, a plane lost its windshield.",
+  "And the captain got sucked out through the hole. Half his body was outside!",
+  "Subscribe, because what the crew did is incredible.",
+  "They grabbed him by the legs. For twenty minutes! They thought he was dead, but they never let go.",
+  "The copilot landed. And the captain, was alive! In less than five months, he was flying again.",
+  "The cause? A few bolts, less than a millimeter too thin.",
+  "Window or aisle? Comment below.",
+  "But before you choose, think about it:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ]
+}

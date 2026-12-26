@@ -1,0 +1,26 @@
+{
+ "id": "avion-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "avion",
+ "title": "¿Cuánto durarías si se rompe la ventana del avión?",
+ "lineas": [
+  "¿Cuánto durarías si se rompe la ventana del avión?",
+  "El aire sale de golpe. Y afuera hace más de cincuenta grados bajo cero.",
+  "A once mil metros casi no hay oxígeno. Tenés menos de treinta segundos para ponerte la máscara.",
+  "¿Te parece exagerado? Esto pasó de verdad. En mil novecientos noventa, a un avión se le voló el parabrisas.",
+  "Y el capitán salió chupado por el agujero. ¡Medio cuerpo afuera!",
+  "Suscribite, que lo que hizo la tripulación es increíble.",
+  "Lo agarraron de las piernas. ¡Veinte minutos! Creían que estaba muerto, pero nunca lo soltaron.",
+  "El copiloto aterrizó. Y el capitán, ¡estaba vivo! En menos de cinco meses, volaba de nuevo.",
+  "¿La culpa? Unos tornillos, menos de un milímetro más finos.",
+  "¿Ventanilla o pasillo? Comentalo.",
+  "Pero antes de elegir, pensalo bien:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ]
+}
