@@ -81,5 +81,14 @@
     "name": "Secretos del anime",
     "n": 32
   },
-  "publish_at": "2027-01-08T16:30:00Z"
+  "publish_at": "2027-01-08T16:30:00Z",
+  "result": {
+    "short_ids": [
+      "H9kMymlXkq0"
+    ],
+    "rendered_at": "2026-12-26T01:52:35Z",
+    "publish_at": {
+      "H9kMymlXkq0": "2027-01-08T16:30:00Z"
+    }
+  }
 }
