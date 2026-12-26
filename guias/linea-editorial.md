@@ -113,6 +113,11 @@ Patrones vistos (dic. 2026):
 - Decisión: «¿Cuánto durarías?» va TODOS los días a las 21:00 UTC en stickman-es y stickman-en (reprogramado del 28/12 al 6/1). Hay que hacer capítulos nuevos para el 8/1 en adelante, siempre con lugares o casos famosos.
 - anime-es (0-7 vistas) y misterios-en (27) siguen sin arrancar.
 
+- 26/12 (16:45 UTC) · ANIME-ES ARRANCÓ: pasó de 55 a 2.570 vistas en un día y sumó sus 2 primeros suscriptores. «¿Por qué Goku se vuelve rubio?» 1.283 (30 likes) y «El capítulo de Pokémon que mandó a cientos de chicos al hospital» 1.011 en 19 h; los versus viejos, mediana 3. Lo que funciona: curiosidad real + nombre gigantesco (Goku, Pokémon). Decisión: DOS por día en anime-es desde el 27/12 (16:30 y 21:30 UTC), adelantando los que estaban del 11 al 22/1.
+- Estilo nuevo a 48 h: Pata de Elefante 7.466 en stickman-es y 1.704 en stickman-en (medianas viejas 765 y 5) y sigue sumando; Titanic helado 900 y 711 en 20 h. Fútbol-es: chilena de Cristiano 1.796, gol del siglo 1.657, Ronaldinho 1.243 (mediana 1.045). Fútbol-en: 955-1.195 (mediana 737). Misterios-es: Chaplin 689 en 20 h, tsunami 280 en 4 h, Stonehenge 335 (mediana 63). Misterios-en sigue sin arrancar (4-32).
+- «Fuego contra rayo» (pelea de personajes desconocidos) quedó en 229: confirma el pedido del dueño, sólo curiosidades y casos reales con nombre famoso.
+- La versión en español de un tema puede tardar 1-2 días en despegar en un canal nuevo: no sacar conclusiones a las 24 h.
+
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
 - Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.
