@@ -1278,7 +1278,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: «How Long MCU Characters Can Survive Inside the Sun?» hizo 1,15 M con 292 subs.
 - Pregunta: «¿Sol, Venus o agujero negro: cuál elegís?»
 
-### S34. ¿Cuánto durarías cayendo por las cataratas del Niágara? — Short · LUGAR FAMOSO
+### S34. ¿Cuánto durarías cayendo por las cataratas del Niágara? — Short · LUGAR FAMOSO · HECHO (13/1)
 - ES: «¿Cuánto durarías cayendo por las cataratas del Niágara?» (55)
 - EN: «How Long Would You Last Going Over Niagara Falls?» (49)
 - Datos:
@@ -1361,7 +1361,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 
 ### Anime (anime-es / anime-en) — libre desde el 23/1 · los «versus» de arriba (A1-A9) ya no van: el canal es de curiosidades reales
 
-### A11. Cell existe porque un editor se quejó — Short · DRAGON BALL
+### A11. Cell existe porque un editor se quejó — Short · DRAGON BALL · HECHO (9/1)
 - ES: «Cell existe porque un editor odiaba a los villanos de Goku» (58)
 - EN: «Cell Exists Because an Editor Hated Dragon Ball's Villains» (58)
 - Datos:
