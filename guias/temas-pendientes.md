@@ -1232,7 +1232,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: mismo lugar que el Short de 5.562 vistas. «Les daban 90 segundos en el techo de Chernóbil» (misterios-es, estilo viejo, 711 vistas) fue fuerte: **se puede rehacer en 3D**, y acá cambia a la pregunta de la serie.
 - Pregunta: «¿Subías por 90 segundos?»
 
-### S30. ¿Cuánto durarías si se rompe la ventana del avión? — Short · SITUACIÓN QUE TODOS IMAGINARON
+### S30. ¿Cuánto durarías si se rompe la ventana del avión? — Short · SITUACIÓN QUE TODOS IMAGINARON · HECHO (7/1)
 - ES: «¿Cuánto durarías si se rompe la ventana del avión?» (50)
 - EN: «How Long Would You Last If a Plane Window Blew Out?» (51)
 - Datos:
@@ -1323,7 +1323,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: Messi + jugada famosísima recreada en 3D, que es lo que más rinde hoy en futbol-es.
 - Pregunta: «¿El mejor gol de Messi en la Champions?»
 
-### F38. La chilena de Zlatan a Inglaterra — Short · JUGADA EN 3D
+### F38. La chilena de Zlatan a Inglaterra — Short · JUGADA EN 3D · HECHO (13/1)
 - ES: «Zlatan hizo una chilena desde casi 30 metros contra Inglaterra» (62)
 - EN: «Zlatan's 30-Yard Bicycle Kick Against England Was Unreal» (56)
 - Datos:
