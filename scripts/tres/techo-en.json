@@ -1,0 +1,24 @@
+{
+ "id": "techo-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "techo",
+ "title": "How Long Would You Last on Chernobyl's Roof? They Had 90 Seconds",
+ "lineas": [
+  "How long would you last on Chernobyl's roof?",
+  "In nineteen eighty-six, it was covered in chunks of the reactor. And someone had to clear it, fast.",
+  "First, they sent robots. And the radiation fried their circuits.",
+  "So they sent soldiers. With a shovel, and a handmade lead apron.",
+  "How much time did they have? Ninety seconds! Subscribe, and count with me.",
+  "You run out. You scoop up a piece of graphite. You throw it into the reactor hole. And get out! Because the next guy is coming.",
+  "More than three thousand men did it. They were called bio-robots.",
+  "Would you have gone up there? Yes or no. Comment below.",
+  "But think twice, because up there:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ]
+}

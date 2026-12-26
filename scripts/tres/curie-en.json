@@ -1,0 +1,27 @@
+{
+ "id": "curie-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "curie",
+ "title": "Marie Curie's Notebooks Are Still Radioactive Today",
+ "lineas": [
+  "Marie Curie's notebooks are still radioactive.",
+  "And they will be for thousands of years.",
+  "In eighteen ninety-eight, she and her husband, Pierre, discovered radium. A metal that glows in the dark.",
+  "They were fascinated. And nobody knew how dangerous it was. Marie carried little tubes of radium in her pocket.",
+  "Subscribe, because here comes the most incredible part.",
+  "She won two Nobel Prizes, in two different sciences. To this day, nobody else has done it.",
+  "But in nineteen thirty-four, she died of anemia. Her doctors blamed the radiation.",
+  "Today, her notebooks are in Paris, in lead-lined boxes. And her coffin is lined with lead, too.",
+  "Can you see them? Yes. Behind glass, they're harmless. The problem is touching them.",
+  "Would you dare? Comment below.",
+  "Because more than a hundred years later,"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}
