@@ -1,0 +1,862 @@
+{
+"dir": "/previews/material/curie/",
+"cortes": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"planos": [
+{
+"l": 0,
+"f": "r-caja",
+"c": [
+[
+0.5,
+0.47,
+1.0
+],
+[
+0.5,
+0.46,
+1.45
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"¿QUÉ TIENEN?",
+"WHAT'S INSIDE?"
+],
+"fx": [
+[
+"golpe_grave",
+0.08,
+0
+]
+],
+"amb": [
+[
+"sotano",
+0.08
+]
+]
+},
+{
+"l": 0,
+"f": "wiki-marie-curie-12",
+"c": [
+[
+0.46,
+0.62,
+1.15
+],
+[
+0.45,
+0.67,
+1.7
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Foto real · Marie Curie, años 20 · Henri Manuel",
+"Real photo · Marie Curie, 1920s · Henri Manuel"
+],
+"w": [
+"marie",
+"still"
+],
+"cartel": [
+"¡RADIACTIVOS!",
+"RADIOACTIVE!"
+],
+"fx": [
+[
+"geiger",
+0.07,
+0.5
+]
+]
+},
+{
+"l": 1,
+"f": "r-guantes",
+"c": [
+[
+0.55,
+0.5,
+1.0
+],
+[
+0.5,
+0.55,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"MILES DE AÑOS",
+"THOUSANDS OF YEARS"
+],
+"fx": [
+[
+"zas",
+0.07,
+0
+]
+]
+},
+{
+"l": 2,
+"f": "wiki-marie-curie-9",
+"c": [
+[
+0.5,
+0.55,
+1.0
+],
+[
+0.5,
+0.62,
+1.25
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Pierre y Marie Curie · Smithsonian",
+"Real photo · Pierre and Marie Curie · Smithsonian"
+],
+"cartel": [
+"AÑO 1898",
+"YEAR 1898"
+],
+"fx": [
+[
+"toque",
+0.09,
+0
+]
+]
+},
+{
+"l": 2,
+"f": "wiki-marie-curie-10",
+"c": [
+[
+0.3,
+0.6,
+1.05
+],
+[
+0.72,
+0.55,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · los Curie en su laboratorio, hacia 1904",
+"Real photo · the Curies in their lab, c. 1904"
+],
+"w": [
+"descubrieron",
+"discovered"
+],
+"cartel": [
+"DESCUBREN EL RADIO",
+"THEY DISCOVER RADIUM"
+]
+},
+{
+"l": 2,
+"f": "r-brillo",
+"c": [
+[
+0.45,
+0.5,
+1.0
+],
+[
+0.3,
+0.48,
+1.5
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"metal",
+"metal"
+],
+"cartel": [
+"¡BRILLA SOLO!",
+"IT GLOWS!"
+],
+"fx": [
+[
+"brillo",
+0.1,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "r-galpon",
+"c": [
+[
+0.5,
+0.55,
+1.0
+],
+[
+0.55,
+0.42,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"LES FASCINABA",
+"FASCINATED"
+],
+"amb": [
+[
+"viento",
+0.06
+]
+]
+},
+{
+"l": 3,
+"f": "wiki-marie-curie-10",
+"c": [
+[
+0.72,
+0.55,
+1.2
+],
+[
+0.82,
+0.57,
+2.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · los Curie en su laboratorio, hacia 1904",
+"Real photo · the Curies in their lab, c. 1904"
+],
+"w": [
+"nadie",
+"nobody"
+],
+"cartel": [
+"NADIE SABÍA EL PELIGRO",
+"NOBODY KNEW THE DANGER"
+],
+"fx": [
+[
+"latido",
+0.12,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "r-tubo",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.58,
+0.54,
+1.8
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"llevaba",
+"carried"
+],
+"cartel": [
+"¡EN EL BOLSILLO!",
+"IN HER POCKET!"
+],
+"fx": [
+[
+"golpe_grave",
+0.12,
+0
+]
+]
+},
+{
+"l": 4,
+"f": "wiki-marie-curie-6",
+"c": [
+[
+0.55,
+0.55,
+1.0
+],
+[
+0.62,
+0.62,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Marie Curie, 1903",
+"Real photo · Marie Curie, 1903"
+],
+"cartel": [
+"LO MÁS INCREÍBLE",
+"THE INCREDIBLE PART"
+]
+},
+{
+"l": 5,
+"f": "wiki-marie-curie-7",
+"c": [
+[
+0.27,
+0.5,
+1.0
+],
+[
+0.75,
+0.58,
+1.45
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · su diploma del Nobel de Química, 1911",
+"Real photo · her Nobel Prize in Chemistry, 1911"
+],
+"cartel": [
+"¡2 PREMIOS NOBEL!",
+"2 NOBEL PRIZES!"
+],
+"fx": [
+[
+"campana",
+0.08,
+0
+]
+]
+},
+{
+"l": 5,
+"f": "wiki-marie-curie-1",
+"c": [
+[
+0.5,
+0.45,
+1.0
+],
+[
+0.64,
+0.42,
+2.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Conferencia Solvay, 1911 · B. Couprie",
+"Real photo · Solvay Conference, 1911 · B. Couprie"
+],
+"w": [
+"hasta",
+"day"
+],
+"cartel": [
+"NADIE MÁS LO LOGRÓ",
+"NOBODY ELSE DID IT"
+],
+"fx": [
+[
+"zas",
+0.07,
+0
+]
+]
+},
+{
+"l": 6,
+"f": "r-hospital",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.42,
+0.58,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"AÑO 1934",
+"YEAR 1934"
+],
+"amb": [
+[
+"viento",
+0.09
+]
+]
+},
+{
+"l": 6,
+"f": "wiki-marie-curie-12",
+"c": [
+[
+0.45,
+0.67,
+1.8
+],
+[
+0.46,
+0.6,
+1.1
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Marie Curie, años 20 · Henri Manuel",
+"Real photo · Marie Curie, 1920s · Henri Manuel"
+],
+"w": [
+"médicos",
+"doctors"
+],
+"cartel": [
+"CULPARON A LA RADIACIÓN",
+"BLAMED ON RADIATION"
+],
+"fx": [
+[
+"golpe_grave",
+0.13,
+0
+]
+]
+},
+{
+"l": 7,
+"f": "r-caja",
+"c": [
+[
+0.5,
+0.44,
+1.5
+],
+[
+0.5,
+0.5,
+1.05
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"CAJAS CON PLOMO",
+"LEAD-LINED BOXES"
+],
+"fx": [
+[
+"crujido",
+0.08,
+0
+]
+]
+},
+{
+"l": 7,
+"f": "wiki-marie-curie-6",
+"c": [
+[
+0.6,
+0.62,
+1.5
+],
+[
+0.55,
+0.55,
+1.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Marie Curie, 1903",
+"Real photo · Marie Curie, 1903"
+],
+"w": [
+"ataúd",
+"coffin"
+],
+"cartel": [
+"EL ATAÚD, TAMBIÉN",
+"HER COFFIN TOO"
+],
+"fx": [
+[
+"golpe_grave",
+0.12,
+0
+]
+]
+},
+{
+"l": 8,
+"f": "r-vidrio",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.45,
+0.44,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"¿SE PUEDEN VER?",
+"CAN YOU SEE THEM?"
+],
+"fx": [
+[
+"toque",
+0.09,
+0
+]
+]
+},
+{
+"l": 8,
+"f": "r-guantes",
+"c": [
+[
+0.55,
+0.5,
+1.15
+],
+[
+0.6,
+0.6,
+1.7
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"problema",
+"problem"
+],
+"cartel": [
+"¡NO LOS TOQUES!",
+"DON'T TOUCH THEM!"
+],
+"fx": [
+[
+"geiger",
+0.07,
+0
+]
+]
+},
+{
+"l": 9,
+"f": "wiki-marie-curie-9",
+"c": [
+[
+0.62,
+0.68,
+1.6
+],
+[
+0.5,
+0.58,
+1.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Pierre y Marie Curie · Smithsonian",
+"Real photo · Pierre and Marie Curie · Smithsonian"
+],
+"cartel": [
+"¿TE ANIMARÍAS?",
+"WOULD YOU DARE?"
+]
+},
+{
+"l": 10,
+"f": "r-caja",
+"c": [
+[
+0.5,
+0.46,
+1.9
+],
+[
+0.5,
+0.47,
+1.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"100 AÑOS DESPUÉS…",
+"100 YEARS LATER…"
+],
+"fx": [
+[
+"subida_corta",
+0.08,
+0
+]
+],
+"amb": [
+[
+"sotano",
+0.08
+]
+]
+}
+]
+}
