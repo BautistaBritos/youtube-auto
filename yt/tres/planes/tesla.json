@@ -1,0 +1,896 @@
+{
+"dir": "/previews/material/tesla/",
+"cortes": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"planos": [
+{
+"l": 0,
+"f": "wiki-nikola-tesla-8",
+"c": [
+[
+0.45,
+0.6,
+1.0
+],
+[
+0.43,
+0.68,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Nikola Tesla, hacia 1890 · N. Sarony",
+"Real photo · Nikola Tesla, c. 1890 · N. Sarony"
+],
+"cartel": [
+"MURIÓ SOLO",
+"HE DIED ALONE"
+],
+"fx": [
+[
+"golpe_grave",
+0.08,
+0
+]
+]
+},
+{
+"l": 0,
+"f": "r-agentes",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.5,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"gobierno",
+"government"
+],
+"cartel": [
+"¿QUÉ BUSCABAN?",
+"WHAT DID THEY WANT?"
+],
+"fx": [
+[
+"paso",
+0.1,
+0
+],
+[
+"paso",
+0.1,
+0.45
+]
+]
+},
+{
+"l": 1,
+"f": "r-hotel",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.45,
+0.55,
+1.3
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"7 DE ENERO DE 1943",
+"JANUARY 7, 1943"
+],
+"amb": [
+[
+"viento",
+0.09
+]
+]
+},
+{
+"l": 1,
+"f": "wiki-nikola-tesla-4",
+"c": [
+[
+0.5,
+0.63,
+1.35
+],
+[
+0.5,
+0.69,
+1.6
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · la habitación hoy, 2021 · Spaceboyjosh",
+"Real photo · the room today, 2021 · Spaceboyjosh"
+],
+"w": [
+"habitación",
+"hotel"
+],
+"cartel": [
+"HABITACIÓN 3327",
+"ROOM 3327"
+],
+"fx": [
+[
+"toque",
+0.09,
+0
+]
+]
+},
+{
+"l": 2,
+"f": "r-puerta",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.75,
+0.52,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"AHÍ MURIÓ",
+"HE DIED HERE"
+],
+"fx": [
+[
+"crujido",
+0.08,
+0
+]
+]
+},
+{
+"l": 2,
+"f": "wiki-nikola-tesla-10",
+"c": [
+[
+0.62,
+0.5,
+1.0
+],
+[
+0.66,
+0.48,
+1.25
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Mark Twain en el laboratorio de Tesla, 1894",
+"Real photo · Mark Twain in Tesla's lab, 1894"
+],
+"w": [
+"genio",
+"genius"
+],
+"cartel": [
+"MARK TWAIN, EN SU LABORATORIO",
+"MARK TWAIN IN HIS LAB"
+],
+"fx": [
+[
+"brillo",
+0.09,
+0
+]
+]
+},
+{
+"l": 2,
+"f": "wiki-nikola-tesla-2",
+"c": [
+[
+0.5,
+0.6,
+1.0
+],
+[
+0.5,
+0.7,
+1.5
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Foto real · Nikola Tesla, hacia 1896",
+"Real photo · Nikola Tesla, c. 1896"
+],
+"w": [
+"ochenta",
+"eighty"
+],
+"cartel": [
+"86 AÑOS, SIN PLATA",
+"86 AND BROKE"
+]
+},
+{
+"l": 3,
+"f": "r-papeles",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.4,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"¿UN ARMA SECRETA?",
+"A SECRET WEAPON?"
+],
+"fx": [
+[
+"latido",
+0.12,
+0
+]
+]
+},
+{
+"l": 3,
+"f": "r-rayo",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.68,
+1.45
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"rayo",
+"death"
+],
+"cartel": [
+"EL RAYO DE LA MUERTE",
+"THE DEATH RAY"
+],
+"fx": [
+[
+"golpe_grave",
+0.14,
+0
+]
+]
+},
+{
+"l": 4,
+"f": "r-agentes",
+"c": [
+[
+0.5,
+0.55,
+1.5
+],
+[
+0.5,
+0.5,
+1.0
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"2 DÍAS DESPUÉS",
+"2 DAYS LATER"
+],
+"fx": [
+[
+"paso",
+0.1,
+0.1
+],
+[
+"paso",
+0.1,
+0.55
+],
+[
+"paso",
+0.1,
+1.0
+]
+]
+},
+{
+"l": 4,
+"f": "r-valija",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.45,
+0.5,
+1.4
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"llevan",
+"take"
+],
+"cartel": [
+"SE LLEVAN TODO",
+"THEY TAKE IT ALL"
+],
+"fx": [
+[
+"zas",
+0.07,
+0
+]
+]
+},
+{
+"l": 5,
+"f": "wiki-nikola-tesla-7",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.6,
+0.42,
+1.5
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · su laboratorio en Colorado Springs, 1899",
+"Real photo · his Colorado Springs lab, 1899"
+],
+"cartel": [
+"¿QUIÉN LAS REVISÓ?",
+"WHO WENT THROUGH IT?"
+]
+},
+{
+"l": 6,
+"f": "r-deposito",
+"c": [
+[
+0.5,
+0.5,
+1.0
+],
+[
+0.5,
+0.42,
+1.35
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"cartel": [
+"UN INGENIERO DEL MIT",
+"AN MIT ENGINEER"
+]
+},
+{
+"l": 6,
+"f": "r-valija",
+"c": [
+[
+0.55,
+0.48,
+1.3
+],
+[
+0.6,
+0.48,
+1.8
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"john",
+"john"
+],
+"cartel": [
+"JOHN TRUMP",
+"JOHN TRUMP"
+],
+"fx": [
+[
+"toque",
+0.09,
+0
+]
+]
+},
+{
+"l": 6,
+"f": "r-papeles",
+"c": [
+[
+0.5,
+0.4,
+1.7
+],
+[
+0.5,
+0.5,
+1.05
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"tío",
+"donald"
+],
+"cartel": [
+"¡EL TÍO DE DONALD TRUMP!",
+"DONALD TRUMP'S UNCLE!"
+],
+"fx": [
+[
+"golpe_grave",
+0.13,
+0
+]
+]
+},
+{
+"l": 7,
+"f": "category-nikola-tesla-3",
+"c": [
+[
+0.5,
+0.55,
+1.0
+],
+[
+0.5,
+0.42,
+1.4
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · una patente de Tesla, 1891 · Museo Nikola Tesla",
+"Real photo · a Tesla patent, 1891 · Nikola Tesla Museum"
+],
+"cartel": [
+"«NADA PELIGROSO»",
+"“NOTHING DANGEROUS”"
+],
+"fx": [
+[
+"campana",
+0.07,
+0
+]
+]
+},
+{
+"l": 7,
+"f": "category-nikola-tesla-1",
+"c": [
+[
+0.5,
+0.7,
+1.1
+],
+[
+0.5,
+0.4,
+1.35
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Foto real · otra patente suya, 1928 · Museo Nikola Tesla",
+"Real photo · another Tesla patent, 1928 · Nikola Tesla Museum"
+],
+"w": [
+"ideas",
+"ideas"
+],
+"cartel": [
+"SOLO IDEAS",
+"JUST IDEAS"
+]
+},
+{
+"l": 8,
+"f": "wiki-nikola-tesla-2",
+"c": [
+[
+0.5,
+0.7,
+1.7
+],
+[
+0.5,
+0.62,
+1.1
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Nikola Tesla, hacia 1896",
+"Real photo · Nikola Tesla, c. 1896"
+],
+"cartel": [
+"¿LE CREYERON?",
+"DID THEY BELIEVE IT?"
+],
+"fx": [
+[
+"latido",
+0.12,
+0
+]
+]
+},
+{
+"l": 8,
+"f": "r-deposito",
+"c": [
+[
+0.5,
+0.42,
+1.4
+],
+[
+0.5,
+0.5,
+1.0
+]
+],
+"of": [
+[
+0.03,
+0
+],
+[
+-0.03,
+0
+]
+],
+"credito": [
+"Recreación con IA",
+"AI recreation"
+],
+"w": [
+"ochenta",
+"eighty"
+],
+"cartel": [
+"80 AÑOS DESPUÉS",
+"80 YEARS LATER"
+],
+"amb": [
+[
+"sotano",
+0.08
+]
+]
+},
+{
+"l": 9,
+"f": "category-photographs-of-nikola-tes-2",
+"c": [
+[
+0.47,
+0.55,
+1.55
+],
+[
+0.47,
+0.63,
+2.1
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Nikola Tesla, 1904 · Burr McIntosh",
+"Real photo · Nikola Tesla, 1904 · Burr McIntosh"
+],
+"cartel": [
+"¿VOS QUÉ PENSÁS?",
+"WHAT DO YOU THINK?"
+]
+},
+{
+"l": 10,
+"f": "wiki-nikola-tesla-8",
+"c": [
+[
+0.42,
+0.7,
+1.9
+],
+[
+0.45,
+0.6,
+1.0
+]
+],
+"of": [
+[
+-0.03,
+0
+],
+[
+0.03,
+0
+]
+],
+"credito": [
+"Foto real · Nikola Tesla, hacia 1890 · N. Sarony",
+"Real photo · Nikola Tesla, c. 1890 · N. Sarony"
+],
+"cartel": [
+"LO ÚNICO SEGURO…",
+"THE ONLY SURE THING…"
+],
+"fx": [
+[
+"subida_corta",
+0.08,
+0
+]
+]
+}
+]
+}
