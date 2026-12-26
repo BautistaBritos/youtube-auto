@@ -1,0 +1,26 @@
+{
+ "id": "niagara-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "niagara",
+ "title": "How Long Would You Last Going Over Niagara Falls?",
+ "lineas": [
+  "How long would you last going over Niagara Falls?",
+  "It's a hundred and sixty-seven feet. Like falling from a seventeen story building, with a river on top of you.",
+  "In nineteen oh one, a schoolteacher said: I'll do it. Her name was Annie Taylor, and that day she turned sixty-three.",
+  "She got into a barrel, with a mattress inside... and over she went!",
+  "Subscribe, because you won't believe how it ended.",
+  "She came out alive! With just a cut on her head. She was the first person to ever do it.",
+  "She wanted to get rich. But her manager stole the barrel, and she died poor.",
+  "And in nineteen sixty, a seven year old boy went over. No barrel. Just a life jacket! And he survived too.",
+  "But be careful: others were not that lucky.",
+  "Barrel, or life jacket? Comment below.",
+  "And before you choose, think about it:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ]
+}
