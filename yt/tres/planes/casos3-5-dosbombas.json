@@ -239,14 +239,14 @@
   },
   {
    "l": 10,
-   "f": "dosbombas/category-atomic-bombing-of-nagasak-11",
+   "f": "dosbombas/category-atomic-bombing-of-nagasak-3",
    "credito": [
-    "Foto real · grullas por la paz, Nagasaki",
-    "Real photo · peace cranes, Nagasaki"
+    "Foto real · Nagasaki, 1945",
+    "Real photo · Nagasaki, 1945"
    ],
-   "y": 0.5,
-   "z": 1.0,
-   "mov": "entra",
+   "y": 0.62,
+   "z": 1.45,
+   "mov": "sale",
    "a": 0.5
   },
   {

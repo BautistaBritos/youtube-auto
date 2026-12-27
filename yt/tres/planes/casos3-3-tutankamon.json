@@ -155,9 +155,9 @@
     "Foto real · Carnarvon, Evelyn y Carter, 1922",
     "Real photo · Carnarvon, Evelyn and Carter, 1922"
    ],
-   "y": 0.5,
-   "z": 1.05,
-   "mov": "izq"
+   "y": 0.72,
+   "z": 1.0,
+   "mov": "sale"
   },
   {
    "l": 6,
@@ -208,8 +208,8 @@
     "Foto real · Carnarvon, Evelyn y Carter, 1922",
     "Real photo · Carnarvon, Evelyn and Carter, 1922"
    ],
-   "y": 0.62,
-   "z": 1.45,
+   "y": 0.72,
+   "z": 1.12,
    "mov": "entra",
    "a": 0.55
   },
