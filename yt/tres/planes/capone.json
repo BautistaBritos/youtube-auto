@@ -577,8 +577,8 @@
     ]
    ],
    "credito": [
-    "Foto real · Alcatraz · D. Ramey Logan (CC BY 2.5)",
-    "Real photo · Alcatraz (CC BY 2.5)"
+    "Foto real · Alcatraz · David Corby (CC BY 2.5)",
+    "Real photo · Alcatraz · David Corby (CC BY 2.5)"
    ],
    "cartel": [
     "ALCATRAZ",
@@ -589,6 +589,10 @@
      "mar",
      0.05
     ]
+   ],
+   "entera": [
+    -1,
+    1
    ]
   },
   {
