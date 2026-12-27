@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-en** 2026-12-27 · 👍0 · «Could that key have saved the Titanic, or is it just a legend?
+👇 And comment what you want to see next: we make the most requested ones.» — en [5 True Cases That Sound Fake: Titanic, Einstein and Chaplin](https://youtu.be/VFajz14shS4)
+- **futbol-es** 2026-12-27 · 👍0 · «¿Yamal va a llegar a los 900 goles de Messi?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Yamal llegó a los 50 goles antes que Messi, Mbappé y Haaland](https://youtu.be/VaN8szH3AXI)
+- **futbol-en** 2026-12-27 · 👍0 · «Will Yamal ever reach Messi's 900 goals?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Yamal Hit 50 Goals Younger Than Messi, Mbappé and Haaland #s](https://youtu.be/S641DwG_CSc)
+- **anime-en** 2026-12-27 · 👍0 · «What do you think the One Piece is?
+👇 And comment what you want to see next: we make the most requested ones.» — en [One Piece's Secret Is Really at the Bottom of the Sea #short](https://youtu.be/UE5m9hGrz8U)
 - **futbol-en** 2026-12-27 · 👍0 · «Both, honestly. Trying a scorpion kick in a match takes genius-level confidence and a little bit of madness.» — en [Higuita's Scorpion Kick: The Craziest Save Didn't Count #sho](https://youtu.be/dMRkV_h4_EE)
 - **anime-es** 2026-12-27 · 👍0 · «¿Qué creés que es el One Piece?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El secreto de One Piece está hundido en el mar de verdad #sh](https://youtu.be/okqzmxN3U1E)
