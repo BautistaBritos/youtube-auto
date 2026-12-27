@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-27 · 👍1 · «MARADONA THE BEST OF ALL TIMES 
+ D10S» — en [Maradona vs 5 Englishmen: the goal of the century in 3D #sho](https://youtu.be/4_RmY1Yu2Iw)
 - **anime-en** 2026-12-27 · 👍0 · «Was it the worst deal in movie history?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Sony Turned Down Almost All of Marvel for $25 Million #short](https://youtu.be/jef_obuLd0g)
 - **anime-es** 2026-12-27 · 👍0 · «¿Fue el peor negocio de la historia del cine?
