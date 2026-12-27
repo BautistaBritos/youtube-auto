@@ -1463,3 +1463,5 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 > Iwo Jima (la Infantería de Marina corrigió dos veces quiénes salen: en 2016 y en 2019) — [NPR](https://www.npr.org/sections/thetwo-way/2016/06/23/483235411/marines-confirm-decades-old-case-of-mistaken-identity-in-iwo-jima-photo), [CBS](https://www.cbsnews.com/news/iwo-jima-photo-identities-marines-say-second-soldier-who-raised-flag-was-harold-p-keller-not-rene-gagnon).
 
 - HECHO (3D, 11/1): Freezer nació de los especuladores inmobiliarios (anime es/en, #35).
+
+- 27/12: HECHO en misterios: el iceberg del Titanic (10/1) y la foto de Nessie (11/1). HECHO largo de stickman 3 (14/1).

@@ -138,3 +138,5 @@ Patrones vistos (dic. 2026):
 - Todo tiene que ver con lo que se cuenta: un partido → estadio (`stadium`/`pitch`); hotel, casa, oficina → `room`; gala o palacio → `gala`; museo, teatro o armería → `museum`; selva, playa o montaña sólo si la historia pasa ahí.
 - El `ai` (fondo IA) describe el lugar real de la escena, y el `scene` (dibujado) es el respaldo cuando no hay IA: los dos tienen que coincidir. Nunca dejar el escenario por defecto (selva) en un video de fútbol.
 - Cámara: pocos zooms y con sentido, siempre al personaje del que se habla (estilo limpio).
+
+- 27/12, motor de fotos: `entera` muestra la foto apaisada completa como copia de época sobre su fondo desenfocado; usarla en el gancho y el cierre cuando el video trata de una foto.
