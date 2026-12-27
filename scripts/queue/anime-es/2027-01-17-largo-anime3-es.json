@@ -1,0 +1,273 @@
+{
+ "id": "2027-01-17-largo-anime3-es",
+ "channel": "anime-es",
+ "engine": "tres",
+ "title": "8 secretos de Demon Slayer, Pokémon y Dragon Ball",
+ "description": "Nadie sabe quién creó Demon Slayer: se dibuja como un cocodrilo con anteojos. Mew no tenía que existir y lo escondieron en secreto. Freezer está basado en vendedores de terrenos, los cinco minutos de Namek duraron casi una hora y a Toriyama se le olvidó un personaje entero. Ocho secretos reales del anime, contados de la ocho a la uno.\n\nAnimación original con personajes propios. Este canal no está afiliado a los autores ni a los estudios de las series mencionadas.",
+ "comment_q": "¿Cuál de los ocho te sorprendió más? Poné el número.",
+ "hashtags": [
+  "#anime",
+  "#demonslayer",
+  "#kimetsunoyaiba",
+  "#pokemon",
+  "#dragonball",
+  "#naruto",
+  "#onepiece",
+  "#onepunchman",
+  "#goku",
+  "#freezer",
+  "#mew",
+  "#otaku",
+  "#curiosidadesanime"
+ ],
+ "tags": [
+  "demon slayer",
+  "kimetsu no yaiba",
+  "quien creo demon slayer",
+  "koyoharu gotouge",
+  "mew pokemon",
+  "mew secreto",
+  "freezer dragon ball",
+  "namek 5 minutos",
+  "naruto vincha",
+  "masashi kishimoto",
+  "one punch man manga",
+  "eiichiro oda",
+  "estatuas one piece",
+  "akira toriyama",
+  "lunch dragon ball",
+  "secretos del anime",
+  "curiosidades de anime",
+  "datos de anime",
+  "anime oculto"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "anime-largo3/coc",
+    0.495,
+    0.42,
+    1.75
+   ],
+   [
+    "anime-largo3/mew",
+    0.5,
+    0.3,
+    1.2
+   ],
+   [
+    "anime-largo3/fre-es",
+    0.485,
+    0.55,
+    1.7
+   ]
+  ],
+  "texto": [
+   "8 SECRETOS DEL ANIME",
+   "QUE NADIE TE DICE"
+  ]
+ },
+ "thumbnail_text": "8 SECRETOS DEL ANIME QUE NADIE TE DICE",
+ "publish_at": "2027-01-17T20:00:00Z",
+ "voz": [
+  "es-MX-JorgeNeural",
+  "+14%"
+ ],
+ "partes": [
+  {
+   "titulo": "Apertura",
+   "audio": "previews/tres/voz/largo-anime3-0-intro-es/es-MX-JorgeNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "cocodrilo",
+     "k": 0,
+     "d": 0.4,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "mew",
+     "k": 3,
+     "d": 1.4,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "freezer",
+     "k": 6,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 3,
+     "i": "namek",
+     "k": 3,
+     "d": 0.8,
+     "v": 0.8
+    },
+    {
+     "l": 4,
+     "i": "onepunch",
+     "k": 2,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 5,
+     "i": "cocodrilo",
+     "k": 2,
+     "d": 0.3,
+     "v": 0.7
+    }
+   ],
+   "lineas": [
+    "Un cocodrilo que vendió doscientos millones de mangas.",
+    "Un Pokémon que nadie tenía que encontrar.",
+    "Un villano basado en vendedores de terrenos.",
+    "Y los cinco minutos más largos de la historia.",
+    "Ocho secretos del anime que casi nadie conoce, y son todos de verdad.",
+    "De la ocho a la uno. Y en la número uno, nadie sabe quién es."
+   ]
+  },
+  {
+   "titulo": "8. El personaje que Toriyama se olvidó",
+   "audio": "previews/tres/voz/largo-anime3-1-lunch-es/es-MX-JorgeNeural",
+   "escena": "lunch",
+   "num": 8,
+   "lineas": [
+    "Número ocho. Un personaje de Dragon Ball desapareció porque su autor se la olvidó.",
+    "Se llamaba Lunch, que en inglés es almuerzo. Era buenísima, tranquila, un amor.",
+    "Hasta que estornudaba. ¡Achís! Y se volvía rubia, y furiosa.",
+    "Fijate qué locura: cambiaba de pelo y de carácter, ¡muchos años antes que Goku!",
+    "Pero de un día para el otro, no apareció más. ¿Por qué? Atención, que lo contó el propio autor.",
+    "Akira Toriyama confesó la verdad: ¡se había olvidado de ella!",
+    "Y cuando se acordó, inventó una excusa: que se fue a buscar a Ten Shin Han.",
+    "¿Qué personaje olvidado querés que vuelva? Yo quiero de vuelta a Lunch.",
+    "Toriyama se olvidaba de las cosas. Kishimoto, en cambio, estaba agotado."
+   ]
+  },
+  {
+   "titulo": "7. La vincha de Naruto",
+   "audio": "previews/tres/voz/largo-anime3-2-vincha-es/es-MX-JorgeNeural",
+   "escena": "vincha",
+   "num": 7,
+   "lineas": [
+    "Número siete. La vincha de Naruto existe porque su autor estaba cansado.",
+    "En los primeros bocetos de Masashi Kishimoto no había vincha. ¡Naruto usaba antiparras!",
+    "El problema: cada vidrio, cada reflejo, cada correa. Una y otra vez, todas las semanas.",
+    "Cuentan que le llevaba demasiado tiempo. Y un autor de manga duerme poquísimo.",
+    "Entonces pensó: ¿y si es una tira de tela con una chapita? ¡Listo! Atención, que esto no termina acá.",
+    "Esa chapita le sirvió para algo mejor: con un símbolo, ya sabés de qué aldea es cada ninja.",
+    "Y si mirás el capítulo uno, ¡todavía tiene las antiparras! ¿Vos tuviste la vincha? Yo sí.",
+    "Eso fue para ahorrar tiempo. Ahora, los que lo estiraron:"
+   ]
+  },
+  {
+   "titulo": "6. Los 5 minutos de Namek",
+   "audio": "previews/tres/voz/largo-anime3-3-namek-es/es-MX-JorgeNeural",
+   "escena": "namek",
+   "num": 6,
+   "lineas": [
+    "Número seis. Los cinco minutos más largos de la historia son de Dragon Ball.",
+    "Freezer ataca el planeta Namek, y le avisa a Goku: en cinco minutos, explota.",
+    "Cinco minutos. Lo que tardás en hacerte unos fideos instantáneos.",
+    "Pero pasa un capítulo. Y otro. Y otro más. ¡Y el planeta sigue ahí!",
+    "Fueron unos diez capítulos. Los chicos esperaron dos meses. Atención, que te cuento por qué.",
+    "Un fanático lo cronometró: esos cinco minutos duraron ¡casi una hora!",
+    "¿Y por qué? Porque el anime iba más rápido que el manga, y había que estirarlo.",
+    "O sea: mientras Goku gritaba, el autor dibujaba lo que venía.",
+    "¿Qué pelea se te hizo eterna? A mí, esta. Y la que sigue es todo lo contrario: dura una sola piña."
+   ]
+  },
+  {
+   "titulo": "5. Los dibujos de One Punch Man",
+   "audio": "previews/tres/voz/largo-anime3-4-onepunch-es/es-MX-JorgeNeural",
+   "escena": "onepunch",
+   "num": 5,
+   "lineas": [
+    "Número cinco. One Punch Man empezó con dibujos horribles. Y conquistó el mundo.",
+    "Dos mil nueve. Un japonés que firma como One sube su cómic a internet. Y dibujaba, más o menos, así.",
+    "Pero la idea era genial: un héroe tan fuerte, que gana siempre de una sola piña. ¡Y se aburre!",
+    "Lo leen millones. Entre ellos, un dibujante profesional buenísimo: Yusuke Murata.",
+    "Un día, Murata termina en el hospital, y cree que se va a morir. Atención, que ahora viene lo mejor.",
+    "Y piensa: quiero dibujar lo que de verdad me gusta. Se cura, ¡y le escribe a One!",
+    "Sale la versión nueva: la misma historia, con dibujos impresionantes. Y después, el anime.",
+    "¿Qué importa más, la historia o el dibujo? Para mí, la historia.",
+    "Y ahora, de un héroe aburrido, a un villano que vende terrenos."
+   ]
+  },
+  {
+   "titulo": "4. Freezer y los terrenos",
+   "audio": "previews/tres/voz/largo-anime3-5-freezer-es/es-MX-JorgeNeural",
+   "escena": "freezer",
+   "num": 4,
+   "lineas": [
+    "Número cuatro. Freezer está basado en vendedores de terrenos. De verdad.",
+    "A fines de los ochenta, en Japón, el precio de la tierra se volvió una locura.",
+    "Y aparecieron especuladores, que echaban a la gente para vender el terreno más caro.",
+    "Akira Toriyama lo veía, y pensó: son la peor gente que existe.",
+    "Así que creó al peor de todos... pero en el espacio.",
+    "Atención, que ahora vas a mirar a Freezer con otros ojos.",
+    "Porque, ¿a qué se dedica Freezer? Llega a un planeta, saca a todos, y lo vende al que más paga.",
+    "¡Es una inmobiliaria galáctica! Y Vegeta era uno de sus empleados.",
+    "¿Freezer es el mejor villano de Dragon Ball? Para mí, sí.",
+    "Freezer se quedaba con todo. El que sigue hizo al revés: lo regaló."
+   ]
+  },
+  {
+   "titulo": "3. Las estatuas de One Piece",
+   "audio": "previews/tres/voz/largo-anime3-6-estatuas-es/es-MX-JorgeNeural",
+   "escena": "estatuas",
+   "num": 3,
+   "lineas": [
+    "Número tres. El creador de One Piece regaló una fortuna, sin pedir nada.",
+    "En dos mil dieciséis, un terremoto golpeó Kumamoto, la provincia de Japón donde nació Eiichiro Oda.",
+    "Oda mandó ochocientos millones de yenes para reconstruirla. ¡Y una parte la donó a nombre de Luffy!",
+    "Kumamoto quiso darle las gracias, y tuvo una idea enorme. Atención, que es hermosa.",
+    "Repartió diez estatuas de bronce por las zonas golpeadas: ¡la tripulación completa!",
+    "Para verlas a todas hay que recorrer pueblos, montañas y playas, como si siguieras un mapa del tesoro.",
+    "¿Vos a quién irías a buscar primero? Yo, a Chopper.",
+    "Esas estatuas las puede ver cualquiera. Al que sigue, lo escondieron:"
+   ]
+  },
+  {
+   "titulo": "2. El Pokémon escondido",
+   "audio": "previews/tres/voz/largo-anime3-7-mew-es/es-MX-JorgeNeural",
+   "escena": "mew",
+   "num": 2,
+   "lineas": [
+    "Número dos. Mew no tenía que existir. Lo escondieron en secreto.",
+    "Japón, mil novecientos noventa y seis. El primer Pokémon está listo, y la orden es clara: ¡nadie toca nada más!",
+    "Pero al borrar las herramientas de prueba, quedó un huequito: trescientos bytes. Casi nada.",
+    "Y el programador, Shigeki Morimoto, hizo una travesura: metió ahí al Pokémon número ciento cincuenta y uno.",
+    "Era una broma entre ellos. Atención, que ahora se les va de las manos.",
+    "Por un error del juego, a algunos chicos... ¡les apareció! Y el rumor explotó.",
+    "Entonces hicieron un sorteo: Mew, para solo veinte personas. Y Pokémon se volvió una locura.",
+    "¿Vos también lo buscaste abajo del camión? Yo, mil veces.",
+    "Y si te gustan los secretos, falta el más grande de todos."
+   ]
+  },
+  {
+   "titulo": "1. El cocodrilo de Demon Slayer",
+   "audio": "previews/tres/voz/largo-anime3-8-cocodrilo-es/es-MX-JorgeNeural",
+   "escena": "cocodrilo",
+   "num": 1,
+   "lineas": [
+    "Y la número uno. Demon Slayer lo creó un cocodrilo con anteojos.",
+    "Bueno, así se dibuja. Porque nadie sabe quién es.",
+    "Nunca mostró la cara. No va a los eventos. Y firma con un nombre inventado: Koyoharu Gotouge.",
+    "Y no es un manga cualquiera: hay más de doscientos millones de copias.",
+    "¿Y la película? Recaudó más que El viaje de Chihiro. ¡Récord en Japón!",
+    "Atención, que ahora viene el secreto de Tanjiro.",
+    "La primera idea era tan oscura que le pidieron un protagonista más luminoso. ¡Y así nació Tanjiro!",
+    "Y en la cima del éxito, hizo algo rarísimo: lo terminó. Veintitrés tomos, y chau.",
+    "¿Vos mostrarías la cara? Comentalo, y contame cuál de los ocho te sorprendió más.",
+    "Y si querés más secretos del anime, suscribite: hay uno nuevo todos los días."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}

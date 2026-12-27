@@ -1,0 +1,273 @@
+{
+ "id": "2027-01-17-largo-anime3-en",
+ "channel": "anime-en",
+ "engine": "tres",
+ "title": "8 Secrets of Demon Slayer, Pokemon and Dragon Ball",
+ "description": "Nobody knows who created Demon Slayer: the author draws a crocodile with glasses as a self-portrait. Mew was never supposed to exist, and was hidden in secret. Frieza is based on real estate sharks, the five minutes of Namek lasted almost an hour, and Toriyama forgot a whole character. Eight true anime secrets, counted down from eight to one.\n\nOriginal animation with our own characters. This channel is not affiliated with the authors or studios of the series mentioned.",
+ "comment_q": "Which of the eight surprised you most? Drop the number.",
+ "hashtags": [
+  "#anime",
+  "#demonslayer",
+  "#kimetsunoyaiba",
+  "#pokemon",
+  "#dragonball",
+  "#naruto",
+  "#onepiece",
+  "#onepunchman",
+  "#goku",
+  "#frieza",
+  "#mew",
+  "#otaku",
+  "#animefacts"
+ ],
+ "tags": [
+  "demon slayer",
+  "kimetsu no yaiba",
+  "who created demon slayer",
+  "koyoharu gotouge",
+  "mew pokemon",
+  "mew secret",
+  "frieza dragon ball",
+  "namek 5 minutes",
+  "naruto headband",
+  "masashi kishimoto",
+  "one punch man manga",
+  "eiichiro oda",
+  "one piece statues",
+  "akira toriyama",
+  "launch dragon ball",
+  "anime secrets",
+  "anime facts",
+  "anime trivia",
+  "anime uncovered"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "anime-largo3/coc",
+    0.495,
+    0.42,
+    1.75
+   ],
+   [
+    "anime-largo3/mew",
+    0.5,
+    0.3,
+    1.2
+   ],
+   [
+    "anime-largo3/fre-en",
+    0.485,
+    0.55,
+    1.7
+   ]
+  ],
+  "texto": [
+   "8 ANIME SECRETS",
+   "NOBODY TELLS YOU"
+  ]
+ },
+ "thumbnail_text": "8 ANIME SECRETS NOBODY TELLS YOU",
+ "publish_at": "2027-01-17T19:00:00Z",
+ "voz": [
+  "en-US-AndrewMultilingualNeural",
+  "+7%"
+ ],
+ "partes": [
+  {
+   "titulo": "Intro",
+   "audio": "previews/tres/voz/largo-anime3-0-intro-en/en-US-AndrewMultilingualNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "cocodrilo",
+     "k": 0,
+     "d": 0.4,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "mew",
+     "k": 3,
+     "d": 1.4,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "freezer",
+     "k": 6,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 3,
+     "i": "namek",
+     "k": 3,
+     "d": 0.8,
+     "v": 0.8
+    },
+    {
+     "l": 4,
+     "i": "onepunch",
+     "k": 2,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 5,
+     "i": "cocodrilo",
+     "k": 2,
+     "d": 0.3,
+     "v": 0.7
+    }
+   ],
+   "lineas": [
+    "A crocodile that sold two hundred million manga.",
+    "A Pokemon that nobody was supposed to find.",
+    "A villain based on real estate sharks.",
+    "And the longest five minutes in history.",
+    "Eight anime secrets that almost nobody knows, and they are all true.",
+    "From eight to one. And in number one, nobody knows who it is."
+   ]
+  },
+  {
+   "titulo": "8. The character Toriyama forgot",
+   "audio": "previews/tres/voz/largo-anime3-1-lunch-en/en-US-AndrewMultilingualNeural",
+   "escena": "lunch",
+   "num": 8,
+   "lineas": [
+    "Number eight. A Dragon Ball character disappeared because her author forgot about her.",
+    "In Japan, she was called Lunch, just like the meal. She was sweet, calm, a total angel.",
+    "Until she sneezed. Achoo! And she turned blonde, and furious.",
+    "And look how crazy: she changed her hair and her mood, many years before Goku!",
+    "But from one day to the next, she was gone. Why? Listen, because the author himself told the story.",
+    "Akira Toriyama confessed the truth: he had forgotten about her!",
+    "And when he remembered, he made up an excuse: she went off chasing Tien Shinhan.",
+    "Which forgotten character do you want back? I want Lunch back.",
+    "Toriyama forgot things. Kishimoto, on the other hand, was exhausted."
+   ]
+  },
+  {
+   "titulo": "7. Naruto's headband",
+   "audio": "previews/tres/voz/largo-anime3-2-vincha-en/en-US-AndrewMultilingualNeural",
+   "escena": "vincha",
+   "num": 7,
+   "lineas": [
+    "Number seven. The Naruto headband exists because its author was tired.",
+    "In the first sketches by Masashi Kishimoto there was no headband. Naruto wore goggles!",
+    "The problem: every lens, every reflection, every strap. Again and again, every single week.",
+    "The story goes that it took far too long. And a manga author barely sleeps.",
+    "So he thought: what if it is a strip of cloth with a metal plate? Done! Listen, because it does not end here.",
+    "That plate was good for something better: with one symbol, you know which village every ninja is from.",
+    "And if you watch episode one, he still has the goggles! Did you own the headband? I did.",
+    "That was to save time. Now, the ones who stretched it:"
+   ]
+  },
+  {
+   "titulo": "6. The 5 minutes of Namek",
+   "audio": "previews/tres/voz/largo-anime3-3-namek-en/en-US-AndrewMultilingualNeural",
+   "escena": "namek",
+   "num": 6,
+   "lineas": [
+    "Number six. The longest five minutes in history are from Dragon Ball.",
+    "Frieza attacks planet Namek, and warns Goku: in five minutes, it explodes.",
+    "Five minutes. About as long as it takes to make instant noodles.",
+    "But an episode goes by. And another one. And another one. And the planet is still there!",
+    "It took about ten episodes. Kids waited for two months. Listen, and I'll tell you why.",
+    "A fan timed it: those five minutes lasted almost an hour!",
+    "And why? Because the anime was moving faster than the manga, and they had to stretch it.",
+    "So while Goku was screaming, the author was drawing what came next.",
+    "Which fight felt endless to you? For me, this one. And the next one is the opposite: it takes a single punch."
+   ]
+  },
+  {
+   "titulo": "5. The drawings of One Punch Man",
+   "audio": "previews/tres/voz/largo-anime3-4-onepunch-en/en-US-AndrewMultilingualNeural",
+   "escena": "onepunch",
+   "num": 5,
+   "lineas": [
+    "Number five. One Punch Man started with terrible drawings. And it conquered the world.",
+    "Two thousand nine. A Japanese guy who signs as One posts his comic online. And he drew, more or less, like this.",
+    "But the idea was genius: a hero so strong, he always wins with a single punch. And he's bored!",
+    "Millions read it. Among them, an amazing professional artist: Yusuke Murata.",
+    "One day, Murata ends up in the hospital, and thinks he is going to die. Listen, because here comes the best part.",
+    "And he thinks: I want to draw what I truly love. He recovers, and he writes to One!",
+    "The new version comes out: the same story, with stunning drawings. And then, the anime.",
+    "What matters more, the story or the drawings? For me, the story.",
+    "And now, from a bored hero, to a villain who sells land."
+   ]
+  },
+  {
+   "titulo": "4. Frieza and real estate",
+   "audio": "previews/tres/voz/largo-anime3-5-freezer-en/en-US-AndrewMultilingualNeural",
+   "escena": "freezer",
+   "num": 4,
+   "lineas": [
+    "Number four. Frieza is based on real estate sharks. For real.",
+    "In the late eighties, in Japan, the price of land went completely crazy.",
+    "And speculators showed up, pushing people out so they could sell the land for more.",
+    "Akira Toriyama saw it, and thought: these are the worst people of all.",
+    "So he created the worst one of them... but in space.",
+    "Listen, because you'll never look at Frieza the same way.",
+    "Because, what does Frieza actually do? He shows up on a planet, gets rid of everyone, and sells it to the highest bidder.",
+    "It's a galactic real estate agency! And Vegeta was one of his employees.",
+    "Is Frieza the best villain in Dragon Ball? For me, yes.",
+    "Frieza took everything. The next one did the opposite: he gave it away."
+   ]
+  },
+  {
+   "titulo": "3. The One Piece statues",
+   "audio": "previews/tres/voz/largo-anime3-6-estatuas-en/en-US-AndrewMultilingualNeural",
+   "escena": "estatuas",
+   "num": 3,
+   "lineas": [
+    "Number three. The creator of One Piece gave away a fortune, no strings attached.",
+    "In twenty sixteen, an earthquake hit Kumamoto, the part of Japan where Eiichiro Oda was born.",
+    "Oda sent eight hundred million yen to help rebuild it. And part of it was donated in Luffy's name!",
+    "Kumamoto wanted to thank him, and came up with a huge idea. Listen, because it's beautiful.",
+    "They placed ten bronze statues across the areas that were hit: the whole crew!",
+    "To see them all, you have to travel through towns, mountains and beaches, like following a treasure map.",
+    "Who would you look for first? I'd go for Chopper.",
+    "Anyone can see those statues. The next one was hidden:"
+   ]
+  },
+  {
+   "titulo": "2. The hidden Pokemon",
+   "audio": "previews/tres/voz/largo-anime3-7-mew-en/en-US-AndrewMultilingualNeural",
+   "escena": "mew",
+   "num": 2,
+   "lineas": [
+    "Number two. Mew was never supposed to exist. They hid it in secret.",
+    "Japan, nineteen ninety-six. The first Pokemon game is finished, and the order is clear: nobody touches anything!",
+    "But when they deleted the testing tools, a tiny gap was left: three hundred bytes. Almost nothing.",
+    "So a programmer, Shigeki Morimoto, pulled a prank: he slipped in Pokemon number one hundred and fifty-one.",
+    "It was an inside joke. Listen, because it is about to get out of hand.",
+    "Because of a glitch, some kids... actually found it! And the rumor exploded.",
+    "So they ran a contest: Mew, for only twenty people. And Pokemon went crazy.",
+    "Did you look for it under the truck too? I did, a thousand times.",
+    "And if you like secrets, the biggest one of all is next."
+   ]
+  },
+  {
+   "titulo": "1. The Demon Slayer crocodile",
+   "audio": "previews/tres/voz/largo-anime3-8-cocodrilo-en/en-US-AndrewMultilingualNeural",
+   "escena": "cocodrilo",
+   "num": 1,
+   "lineas": [
+    "And number one. Demon Slayer was created by a crocodile with glasses.",
+    "Well, that's the self-portrait. Because nobody knows who it is.",
+    "No face. No public events. And the name is made up: Koyoharu Gotouge.",
+    "And this isn't just any manga: there are over two hundred million copies.",
+    "And the movie? It earned more than Spirited Away. A record in Japan!",
+    "Listen, because here comes Tanjiro's secret.",
+    "The first idea was so dark, they asked for a brighter hero. And that's how Tanjiro was born!",
+    "And at the very top, the author did something really strange: ended it. Twenty-three volumes, and goodbye.",
+    "Would you show your face? Tell me in the comments, and tell me which of the eight surprised you most.",
+    "And if you want more anime secrets, subscribe: there's a new one every day."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}
