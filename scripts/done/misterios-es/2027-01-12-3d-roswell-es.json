@@ -1,0 +1,90 @@
+{
+  "id": "2027-01-12-3d-roswell-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "¿Qué se estrelló en Roswell? El Gobierno mintió 47 años",
+  "description": "El 8 de julio de 1947 el diario Roswell Daily Record publicó que el ejército de Estados Unidos había capturado un plato volador. Al día siguiente dijeron que era un globo del clima. En 1994 la Fuerza Aérea admitió que los restos eran del Proyecto Mogul, globos secretos para detectar pruebas nucleares soviéticas, y en 1997 explicó los relatos de cuerpos con muñecos de prueba de los años cincuenta. Fotos: Fort Worth Star-Telegram (dominio público y CC BY-SA 4.0), Roswell Daily Record e informes de la Fuerza Aérea (dominio público), museo: Billy Hathorn (CC BY-SA 3.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+  "comment_q": "¿Vos les creés a la explicación del globo o fue otra cosa?",
+  "hashtags": [
+    "#roswell",
+    "#ovni",
+    "#extraterrestres",
+    "#misterio",
+    "#alien",
+    "#area51",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "roswell",
+    "caso roswell",
+    "que paso en roswell",
+    "ovni roswell",
+    "extraterrestres roswell",
+    "proyecto mogul",
+    "plato volador 1947",
+    "jesse marcel",
+    "ovnis reales",
+    "area 51",
+    "secretos del gobierno",
+    "aliens",
+    "misterios de la historia",
+    "casos reales",
+    "historia real",
+    "lo que oculto la historia",
+    "misterios",
+    "historia",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Qué se estrelló en Roswell? El Gobierno mintió 47 años",
+      "hook": "¿QUÉ CAYÓ?",
+      "description": "El 8 de julio de 1947 el diario Roswell Daily Record publicó que el ejército de Estados Unidos había capturado un plato volador. Al día siguiente dijeron que era un globo del clima. En 1994 la Fuerza Aérea admitió que los restos eran del Proyecto Mogul, globos secretos para detectar pruebas nucleares soviéticas, y en 1997 explicó los relatos de cuerpos con muñecos de prueba de los años cincuenta. Fotos: Fort Worth Star-Telegram (dominio público y CC BY-SA 4.0), Roswell Daily Record e informes de la Fuerza Aérea (dominio público), museo: Billy Hathorn (CC BY-SA 3.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+      "comment_q": "¿Vos les creés a la explicación del globo o fue otra cosa?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "¿Qué se estrelló de verdad en Roswell?",
+        "Julio de mil novecientos cuarenta y siete. El ejército de Estados Unidos anuncia que tiene un plato volador.",
+        "Sale en la tapa del diario. Pero al otro día se desdicen: era un globo del clima.",
+        "¿Y los restos? Goma, palitos y papel metalizado.",
+        "Pero mentían. No era un globo cualquiera.",
+        "Suscribite, porque tardaron casi cincuenta años en admitirlo.",
+        "Era el Proyecto Mogul: globos secretos, para espiar las pruebas nucleares soviéticas.",
+        "¿Y los extraterrestres? Según la Fuerza Aérea, eran muñecos de prueba, que tiraban desde el cielo.",
+        "Hay un problema: esos muñecos son de los años cincuenta. Por eso, muchos no les creen.",
+        "¿Vos les creés? Comentalo.",
+        "Porque la pregunta sigue siendo la misma:"
+      ],
+      "credits": [],
+      "plan": "roswell"
+    }
+  ],
+  "publish_at": "2027-01-12T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "CiYRAS4aTAI"
+    ],
+    "rendered_at": "2026-12-27T18:57:15Z",
+    "publish_at": {
+      "CiYRAS4aTAI": "2027-01-12T21:00:00Z"
+    }
+  }
+}
