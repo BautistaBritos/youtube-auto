@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-27 · 👍0 · «¿Higuita era un genio o estaba loco?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Higuita y el escorpión: la atajada más loca ni valía #shorts](https://youtu.be/NGKKd2Fbe4o)
 - **futbol-en** 2026-12-27 · 👍1 · «MARADONA THE BEST OF ALL TIMES 
  D10S» — en [Maradona vs 5 Englishmen: the goal of the century in 3D #sho](https://youtu.be/4_RmY1Yu2Iw)
 - **anime-en** 2026-12-27 · 👍0 · «Was it the worst deal in movie history?
