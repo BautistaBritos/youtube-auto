@@ -1,0 +1,63 @@
+{
+ "id": "largo-futbol3-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+9%"
+  ]
+ ],
+ "lineas": [
+  "Una pierna que salvó un Mundial.",
+  "Una polilla que consoló a Cristiano.",
+  "Un campeón del mundo, en el piso, por culpa de Messi.",
+  "Y un gol que cambió un campeonato en un segundo.",
+  "Ocho historias del fútbol que parecen inventadas, y pasaron de verdad.",
+  "De la ocho a la uno. Y en la número uno, Messi baña a un bebé."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "dibu",
+   "k": 4,
+   "d": 1.6,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "polilla",
+   "k": 3,
+   "d": 0.6,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "boateng",
+   "k": 3,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "aguero",
+   "k": 5,
+   "d": 0.6,
+   "v": 0.9
+  },
+  {
+   "l": 4,
+   "i": "siuu",
+   "k": 2,
+   "d": 0.4,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "banera",
+   "k": 2,
+   "d": 3.4,
+   "v": 0.7
+  }
+ ]
+}
