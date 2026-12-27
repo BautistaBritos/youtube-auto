@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime3-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Un cocodrilo que vendió doscientos millones de mangas.",
+  "Un Pokémon que nadie tenía que encontrar.",
+  "Un villano basado en vendedores de terrenos.",
+  "Y los cinco minutos más largos de la historia.",
+  "Ocho secretos del anime que casi nadie conoce, y son todos de verdad.",
+  "De la ocho a la uno. Y en la número uno, nadie sabe quién es."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "cocodrilo",
+   "k": 0,
+   "d": 0.4,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "mew",
+   "k": 3,
+   "d": 1.4,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "freezer",
+   "k": 6,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "namek",
+   "k": 3,
+   "d": 0.8,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "onepunch",
+   "k": 2,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "cocodrilo",
+   "k": 2,
+   "d": 0.3,
+   "v": 0.7
+  }
+ ]
+}

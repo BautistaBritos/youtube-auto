@@ -1,0 +1,109 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "dosbombas/hiroshima-atomic-cloud-2",
+   "credito": [
+    "Foto real · Hiroshima, 6/8/1945",
+    "Real photo · Hiroshima, August 6, 1945"
+   ],
+   "y": 0.45,
+   "z": 1.05,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "rasputin/wiki-grigori-rasputin-2",
+   "credito": [
+    "Foto real · Rasputín, década de 1910",
+    "Real photo · Rasputin, 1910s"
+   ],
+   "y": 0.68,
+   "z": 1.1,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "tutankamon/tutankhamun-mask-2",
+   "credito": [
+    "Máscara de Tutankamón",
+    "Mask of Tutankhamun"
+   ],
+   "y": 0.6,
+   "z": 1.1,
+   "mov": "entra"
+  },
+  {
+   "l": 3,
+   "f": "monalisa/louvre-1911-paris-1",
+   "credito": [
+    "Foto real · la pared vacía, Louvre, 1911",
+    "Real photo · the empty wall, Louvre, 1911"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "f": "nessie/wiki-loch-ness-monster-4",
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "y": 0.55,
+   "z": 1.05,
+   "mov": "entra"
+  },
+  {
+   "l": 5,
+   "f": "rasputin/tsarevich-alexei-nikolaevich-1",
+   "credito": [
+    "Foto real · la familia imperial rusa, 1913",
+    "Real photo · the Russian imperial family, 1913"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "der",
+   "cartel": [
+    "CINCO CASOS REALES",
+    "FIVE REAL CASES"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "dosbombas/hiroshima-aftermath-1945-1",
+   "credito": [
+    "Foto real · Hiroshima después de la bomba",
+    "Real photo · Hiroshima after the bomb"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5,
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ]
+  }
+ ]
+}

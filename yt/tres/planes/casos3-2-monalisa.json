@@ -1,0 +1,244 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "monalisa/mona-lisa-leonardo-da-vinci-louvre-1",
+   "credito": [
+    "La Gioconda, de Leonardo da Vinci",
+    "Mona Lisa, by Leonardo da Vinci"
+   ],
+   "y": 0.75,
+   "z": 1.05,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ],
+   "cap": [
+    "4",
+    [
+     "EL ROBO DE LA MONA LISA",
+     "THE MONA LISA HEIST"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "monalisa/louvre-salon-carr-3",
+   "credito": [
+    "Pintura del siglo XIX",
+    "19th-century painting"
+   ],
+   "y": 0.45,
+   "z": 1.05,
+   "mov": "der",
+   "cartel": [
+    "21 DE AGOSTO DE 1911",
+    "AUGUST 21, 1911"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "monalisa/r-pasillo",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 2,
+   "f": "monalisa/louvre-1911-paris-1",
+   "credito": [
+    "Foto real · la pared vacía, Louvre, 1911",
+    "Real photo · the empty wall, Louvre, 1911"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 2,
+   "f": "monalisa/r-estudio",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 3,
+   "f": "monalisa/louvre-1911-paris-2",
+   "credito": [
+    "«Mona Lisa en el Louvre», Louis Béroud, 1911",
+    "“Mona Lisa at the Louvre”, Louis Béroud, 1911"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "f": "monalisa/louvre-1911-paris-1",
+   "credito": [
+    "Foto real · la pared vacía, Louvre, 1911",
+    "Real photo · the empty wall, Louvre, 1911"
+   ],
+   "y": 0.62,
+   "z": 1.3,
+   "mov": "sale",
+   "cartel": [
+    "LA PARED VACÍA",
+    "THE EMPTY WALL"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "monalisa/guillaume-apollinaire-portrait-3",
+   "credito": [
+    "Foto real · Apollinaire, 1918",
+    "Real photo · Apollinaire, 1918"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "izq"
+  },
+  {
+   "l": 5,
+   "f": "monalisa/pablo-picasso-1912-1",
+   "credito": [
+    "Foto real · Picasso, 1912",
+    "Real photo · Picasso, 1912"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.45,
+   "cartel": [
+    "¿PICASSO?",
+    "PICASSO?"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "monalisa/vincenzo-peruggia-1",
+   "credito": [
+    "Foto real · ficha policial, 1909",
+    "Real photo · police file, 1909"
+   ],
+   "y": 0.62,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "monalisa/vincenzo-peruggia-2",
+   "credito": [
+    "Foto real · ficha policial, 1909",
+    "Real photo · police file, 1909"
+   ],
+   "y": 0.62,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.5,
+   "cartel": [
+    "LE CREYERON",
+    "THEY BELIEVED HIM"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "monalisa/r-pieza",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 7,
+   "f": "monalisa/r-baul",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.4,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "EN UN BAÚL",
+    "IN A TRUNK"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "monalisa/mona-lisa-uffizi-1913-1",
+   "credito": [
+    "Foto real · Florencia, diciembre de 1913",
+    "Real photo · Florence, December 1913"
+   ],
+   "y": 0.65,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "DICIEMBRE DE 1913",
+    "DECEMBER 1913"
+   ]
+  },
+  {
+   "l": 9,
+   "f": "monalisa/vincenzo-peruggia-3",
+   "credito": [
+    "Diario Excelsior, 1913",
+    "Excelsior newspaper, 1913"
+   ],
+   "y": 0.47,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 9,
+   "f": "monalisa/crowd-mona-lisa-louvre-1",
+   "credito": [
+    "Foto real · Louvre, 2026 · J. Lupyan",
+    "Real photo · Louvre, 2026 · J. Lupyan"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq",
+   "a": 0.5
+  }
+ ]
+}

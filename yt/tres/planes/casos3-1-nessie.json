@@ -1,0 +1,253 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "nessie/wiki-loch-ness-monster-4",
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ],
+   "cap": [
+    "5",
+    [
+     "LA FOTO DEL LAGO NESS",
+     "THE LOCH NESS PHOTO"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "nessie/wiki-loch-ness-2",
+   "credito": [
+    "Foto real · castillo de Urquhart · Sam Fentress (CC BY-SA 2.0)",
+    "Real photo · Urquhart Castle · Sam Fentress (CC BY-SA 2.0)"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 1,
+   "f": "nessie/category-loch-ness-4",
+   "credito": [
+    "Foto real · Lago Ness · Balon Greyjoy (CC BY-SA 3.0)",
+    "Real photo · Loch Ness · Balon Greyjoy (CC BY-SA 3.0)"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq",
+   "a": 0.5,
+   "cartel": [
+    "+200 METROS",
+    "700+ FEET DEEP"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "nessie/wiki-loch-ness-5",
+   "credito": [
+    "Foto real · Lago Ness · G. J. Kingsley (CC BY-SA 3.0)",
+    "Real photo · Loch Ness · G. J. Kingsley (CC BY-SA 3.0)"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq"
+  },
+  {
+   "l": 2,
+   "f": "nessie/wiki-loch-ness-monster-1",
+   "credito": [
+    "Dibujo de prensa, 1934 · avistaje de A. Grant",
+    "Press sketch, 1934 · A. Grant sighting"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "1933",
+    "1933"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "nessie/r-cazador",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 3,
+   "f": "nessie/r-huella",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.4,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "¡HUELLAS!",
+    "FOOTPRINTS!"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "nessie/r-pata",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "UN HIPOPÓTAMO",
+    "A HIPPO"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "nessie/category-loch-ness-8",
+   "credito": [
+    "Foto real · Lago Ness · Chris Heaton (CC BY-SA 2.0)",
+    "Real photo · Loch Ness · Chris Heaton (CC BY-SA 2.0)"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der"
+  },
+  {
+   "l": 5,
+   "f": "nessie/r-lago",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 6,
+   "f": "nessie/r-juguete",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 6,
+   "f": "nessie/r-flota",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "UN JUGUETE",
+    "A TOY"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "nessie/wiki-loch-ness-monster-4",
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "y": 0.5,
+   "z": 1.25,
+   "mov": "sale"
+  },
+  {
+   "l": 8,
+   "f": "nessie/r-anciano",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "60 AÑOS DESPUÉS",
+    "60 YEARS LATER"
+   ]
+  },
+  {
+   "l": 9,
+   "f": "nessie/category-loch-ness-6",
+   "credito": [
+    "Foto real · Lago Ness · Eirian Evans (CC BY-SA 2.0)",
+    "Real photo · Loch Ness · Eirian Evans (CC BY-SA 2.0)"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq"
+  },
+  {
+   "l": 9,
+   "f": "nessie/r-hondo",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.85,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "ANGUILAS",
+    "EELS"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "nessie/wiki-loch-ness-monster-5",
+   "credito": [
+    "Foto real · Nessie de parque · StaraBlazkova (CC BY-SA 3.0)",
+    "Real photo · Park Nessie · StaraBlazkova (CC BY-SA 3.0)"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra"
+  }
+ ]
+}

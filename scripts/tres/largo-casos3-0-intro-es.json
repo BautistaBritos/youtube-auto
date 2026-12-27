@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos3-0-intro-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "Apertura",
+ "escena": "fotos",
+ "plan": "casos3-0-intro",
+ "lineas": [
+  "Un hombre que sobrevivió a las dos bombas atómicas.",
+  "Un místico al que, según dicen, no lo mataba ni el veneno.",
+  "La maldición de un faraón, y el mosquito que la empezó.",
+  "El día que el Louvre perdió a la Mona Lisa, y tardó un día en enterarse.",
+  "Y la foto que hizo creer a medio mundo en un monstruo.",
+  "Cinco casos reales, con fotos reales. Van del cinco al uno, y el número uno tiene el final más increíble de todos."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

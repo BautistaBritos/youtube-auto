@@ -1,0 +1,26 @@
+{
+ "id": "largo-casos3-3-tutankamon-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "LA MALDICIÓN DE TUTANKAMÓN",
+ "escena": "fotos",
+ "plan": "casos3-3-tutankamon",
+ "lineas": [
+  "Número tres. La maldición de Tutankamón.",
+  "Egipto, noviembre de mil novecientos veintidós. Howard Carter lleva años buscando una tumba. Lord Carnarvon, el que paga todo, ya está perdiendo la paciencia.",
+  "Y entonces aparece un escalón. Y después, otro. Al final hay una puerta sellada.",
+  "Carter hace un agujero y mete una vela. ¿Ve algo?, le preguntan. Sí, dice. Cosas maravillosas.",
+  "Había más de cinco mil objetos. Sacarlos y catalogarlos les llevó casi diez años.",
+  "Pero menos de cinco meses después, Lord Carnarvon muere en El Cairo. Lo había picado un mosquito, se cortó la picadura al afeitarse y se le infectó. Todavía no existía la penicilina.",
+  "Justo él le había vendido la exclusiva del descubrimiento a un solo diario, el Times. A los demás les faltaba una noticia. Y la encontraron: la maldición del faraón.",
+  "Hasta Arthur Conan Doyle, el creador de Sherlock Holmes, habló de espíritus que cuidaban la tumba.",
+  "En dos mil dos, un investigador australiano hizo las cuentas. Los que estuvieron ahí murieron, en promedio, a los setenta años. La hija de Carnarvon, que entró con ellos, vivió hasta mil novecientos ochenta.",
+  "¿Y Carter, el que abrió la puerta? Vivió dieciséis años más. No lo mató ninguna maldición."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

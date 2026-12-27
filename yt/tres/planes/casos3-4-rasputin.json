@@ -1,0 +1,252 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "rasputin/wiki-grigori-rasputin-2",
+   "credito": [
+    "Foto real · Rasputín, década de 1910",
+    "Real photo · Rasputin, 1910s"
+   ],
+   "y": 0.66,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ],
+   "cap": [
+    "2",
+    [
+     "LA MUERTE DE RASPUTÍN",
+     "THE DEATH OF RASPUTIN"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "rasputin/wiki-grigori-rasputin-3",
+   "credito": [
+    "Foto real · Pokróvskoe, 1912, en colores originales",
+    "Real photo · Pokrovskoe, 1912, original color"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 1,
+   "f": "rasputin/tsarevich-alexei-nikolaevich-1",
+   "credito": [
+    "Foto real · la familia imperial rusa, 1913",
+    "Real photo · the Russian imperial family, 1913"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 2,
+   "f": "rasputin/tsarevich-alexei-nikolaevich-2",
+   "credito": [
+    "Foto real · el zarévich Alexéi, 1913",
+    "Real photo · Tsarevich Alexei, 1913"
+   ],
+   "y": 0.7,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 3,
+   "f": "rasputin/wiki-grigori-rasputin-2",
+   "credito": [
+    "Foto real · Rasputín, década de 1910",
+    "Real photo · Rasputin, 1910s"
+   ],
+   "y": 0.72,
+   "z": 1.4,
+   "mov": "sale"
+  },
+  {
+   "l": 4,
+   "f": "rasputin/wiki-felix-yusupov-3",
+   "credito": [
+    "Foto real · Félix Yusúpov, 1914",
+    "Real photo · Felix Yusupov, 1914"
+   ],
+   "y": 0.9,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "f": "rasputin/wiki-felix-yusupov-4",
+   "credito": [
+    "Foto real · el palacio Yusúpov, 2012 · A. Savin",
+    "Real photo · Yusupov Palace, 2012 · A. Savin"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq",
+   "a": 0.5,
+   "cartel": [
+    "DICIEMBRE DE 1916",
+    "DECEMBER 1916"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "rasputin/r-pasteles",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 5,
+   "f": "rasputin/r-sotano",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.5,
+   "cartel": [
+    "CIANURO",
+    "CYANIDE"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "rasputin/r-invitado",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "latido",
+     0.1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "rasputin/r-rio",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 7,
+   "f": "rasputin/r-memorias",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "LA CONTÓ EL ASESINO",
+    "TOLD BY THE KILLER"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "rasputin/r-autopsia",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "SIN VENENO",
+    "NO POISON"
+   ]
+  },
+  {
+   "l": 9,
+   "f": "rasputin/r-cine",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.45,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 9,
+   "f": "rasputin/wiki-felix-yusupov-2",
+   "credito": [
+    "Foto real · Irina y Félix Yusúpov",
+    "Real photo · Irina and Felix Yusupov"
+   ],
+   "y": 0.75,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.4
+  },
+  {
+   "l": 10,
+   "f": "rasputin/r-juicio",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "«PURA COINCIDENCIA»",
+    "“PURELY COINCIDENTAL”"
+   ]
+  },
+  {
+   "l": 11,
+   "f": "rasputin/wiki-grigori-rasputin-1",
+   "credito": [
+    "Foto real · el puente desde donde lo tiraron, 2007",
+    "Real photo · the bridge he was thrown from, 2007"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  }
+ ]
+}
