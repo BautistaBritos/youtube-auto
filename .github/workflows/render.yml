@@ -50,7 +50,14 @@ jobs:
       matrix:   # una máquina por guion
         g: ${{ fromJSON(needs.lista.outputs.guiones) }}
     steps: &pasos
+      - uses: actions/checkout@v4  # a veces la descarga se cuelga: a los 6 minutos se corta y se prueba otra vez
+        id: repo
+        timeout-minutes: 6
+        continue-on-error: true
+        with:
+          ref: main   # la punta de main al arrancar, no el commit del push: si esta ejecución esperó en fila, ve lo que ya subió la anterior
       - uses: actions/checkout@v4
+        if: steps.repo.outcome != 'success'
         with:
           ref: main   # la punta de main al arrancar, no el commit del push: si esta ejecución esperó en fila, ve lo que ya subió la anterior
 
@@ -176,7 +183,14 @@ jobs:
       matrix:
         g: ${{ fromJSON(needs.lista.outputs.capitulos) }}
     steps:
+      - uses: actions/checkout@v4  # a veces la descarga se cuelga: a los 6 minutos se corta y se prueba otra vez
+        id: repo
+        timeout-minutes: 6
+        continue-on-error: true
+        with:
+          ref: main
       - uses: actions/checkout@v4
+        if: steps.repo.outcome != 'success'
         with:
           ref: main
       - id: q

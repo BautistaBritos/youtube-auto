@@ -8,8 +8,14 @@ on:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
+      - uses: actions/checkout@v4  # a veces la descarga se cuelga: a los 6 minutos se corta y se prueba otra vez
+        id: repo
+        timeout-minutes: 6
+        continue-on-error: true
       - uses: actions/checkout@v4
+        if: steps.repo.outcome != 'success'
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
