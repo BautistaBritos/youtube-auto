@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-27 · 👍0 · «Did you watch it as a kid? Who was your favorite?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Why the Pitch in Captain Tsubasa Never Seemed to End #shorts](https://youtu.be/B3uhUBzTug4)
 - **stickman-es** 2026-12-27 · 👍0 · «¿Vos qué creés que fue?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La epidemia de baile de 1518: cientos no podían parar #short](https://youtu.be/iI8mDThhX98)
 - **stickman-en** 2026-12-27 · 👍0 · «Would you work there for bread and beer, yes or no?
