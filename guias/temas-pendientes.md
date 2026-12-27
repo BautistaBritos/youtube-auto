@@ -952,7 +952,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [PBS NOVA](https://www.pbs.org/wgbh/nova/lochness/legend3.html)
 - Pregunta: «¿Creés que hay algo en el Lago Ness?»
 
-### M28. El ovni de Roswell era un globo espía — Short · CASO FAMOSO
+### M28. El ovni de Roswell era un globo espía — Short · CASO FAMOSO · **HECHO (27/12)**
 - ES: «El ovni de Roswell era un globo espía (lo admitió EE. UU.)» (58) · EN: «The Roswell UFO Was a Secret Spy Balloon (the US Admitted It)» (61)
 - Gancho: «Los "extraterrestres" de Roswell eran muñecos de prueba.»
 - Datos:
@@ -1244,7 +1244,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: casi todos volaron alguna vez; el de eyectarse de un avión hizo 1,66 M en un canal chico.
 - Pregunta: «¿Ventanilla o pasillo después de ver esto?»
 
-### S31. ¿Cuánto durarías en los Andes? — Short · CRUCE CON «LA SOCIEDAD DE LA NIEVE»
+### S31. ¿Cuánto durarías en los Andes? — Short · CRUCE CON «LA SOCIEDAD DE LA NIEVE» · **HECHO (27/12)**
 - ES: «¿Cuánto durarías en los Andes sin comida? Ellos, 72 días» (56)
 - EN: «How Long Would You Last in the Andes? They Lasted 72 Days» (57)
 - Datos:
@@ -1465,3 +1465,5 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - HECHO (3D, 11/1): Freezer nació de los especuladores inmobiliarios (anime es/en, #35).
 
 - 27/12: HECHO en misterios: el iceberg del Titanic (10/1) y la foto de Nessie (11/1). HECHO largo de stickman 3 (14/1).
+
+- 27/12: hechos también Yamal 50 goles (fútbol, 27/12) y quién creó Demon Slayer (anime #36, 3/1). Material de Al Capone (M32) pedido y listo en `previews/material/capone/` cuando termine «Material realista».

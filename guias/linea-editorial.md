@@ -118,6 +118,19 @@ Patrones vistos (dic. 2026):
 - «Fuego contra rayo» (pelea de personajes desconocidos) quedó en 229: confirma el pedido del dueño, sólo curiosidades y casos reales con nombre famoso.
 - La versión en español de un tema puede tardar 1-2 días en despegar en un canal nuevo: no sacar conclusiones a las 24 h.
 
+- 27/12 (16:45 UTC) · «¿CUÁNTO DURARÍAS?» SIGUE SIENDO LO MEJOR: Pompeya hizo 2.136 en unas 19 h en stickman-es (mediana vieja 765) y Titanic helado 1.048. Seguir con un lugar o caso famosísimo por día.
+- anime-es sigue creciendo (5.376 vistas, 5 suscriptores): Hulk 1.403, Goku 1.323, Sony contra Marvel 1.296 en 17 h, Pokémon 1.058 (mediana vieja 3). anime-en parejo: Pokémon 1.173, Goku 1.115, Sony 967, Hulk 860. O sea: curiosidad real con nombre gigante, también Marvel de vez en cuando.
+- Fútbol, estilo nuevo contra mediana vieja (1.045 es, 737 en): Cristiano 992 1.203 y 38 likes en menos de un día, Mano de Dios 1.113 es y 1.068 en, gol 66 966 es y 406 en, Ronaldo 862 en. Rinde lo que está pasando hoy (récord de Cristiano) y los nombres eternos.
+- misterios-es: tsunami 810 y Chaplin 753 (mediana vieja 63), Einstein 356. La llave del Titanic, 18: título muy parecido a otro ya publicado; no repetir tema en el mismo canal. misterios-en (<40) y stickman-en (Pompeya 22, Titanic 763) siguen irregulares: no sacar conclusiones antes de 48 h.
+- Fecha caliente: el 3/1/2027 Demon Slayer promete anuncio; el Short del cocodrilo (quién lo creó) sale ese día. Cristiano está en 992: a los 995 y a los 1.000, Short exprés.
+
+### Mejora de motor del 27/12 (tarde)
+- `yt/tres/nieve.mjs`: montaña nevada completa para reutilizar: `pico`, `cordillera`, `nevado`, `ventisca().cae(t, viento)`, `gorroLana(f)`, `bufanda(f)`, `fuselaje`, `avioncito().gira(t)`, `helicoptero(color)` y `caballo().trote(fase, k)`. Con nieve usar exposición ~.86: con más se queman las caras.
+- `yt/tres/bichos.mjs`: `cocodrilo(f)` convierte un muñeco en cocodrilo con boina y anteojos; la mandíbula sigue sola a la voz. Sirve de modelo para otros animales que hablan.
+- `yt/tres/bano.mjs`: Messi bañando al bebé Lamine Yamal, listo para reutilizar.
+- Jinetes: `arr.g.position.y = lomo - arr.root.position.y + .12`, después de `pone` (si no, queda parado arriba del caballo).
+- Soles con rayos: nunca disco rojo con rayos blancos y rojos (es una bandera con historia sensible); sol amarillo sobre cielo celeste.
+
 ### Mejora de motor del 26/12
 - `yt/tres/tropico.mjs`: `palmera(escala, inclinación)` con hojas que caen (antes se cerraban como un tulipán) y `silueta({color, lado, arco})` para mostrar gente real a lo lejos con respeto, sin caricatura.
 - Muñecos sentados: el motor ya los apoya solo; no bajar `root.position.y`, alcanza con `lL/lR:[84,4,80]`.
