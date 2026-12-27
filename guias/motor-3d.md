@@ -27,3 +27,5 @@ Estado: aprobado por el dueño. Es el único motor para videos nuevos.
 
 - `yt/tres/anime.mjs` (luchadores), `pelo.mjs` (pelo por mechones), `poderes.mjs` (auras, rayos, ondas, rocas). Ejemplo: `escenas/brasa_tormenta.mjs`.
 - Los luchadores son originales nuestros (Brasa, Tormenta): nombre, diseño y poderes propios.
+
+- **Foto entera (27/12):** en un plan de fotos, `"entera":[-1.5,.8]` muestra la foto apaisada completa como copia de papel (inclinación desde/hasta en grados) sobre su propio fondo desenfocado y oscuro. Usarla cuando lo importante no entra en vertical (barcos, paisajes, la foto que da título al video).
