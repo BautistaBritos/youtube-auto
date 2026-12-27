@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-27 · 👍0 · «¿Fue el peor negocio de la historia del cine?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sony rechazó a casi todo Marvel por 25 millones de dólares #](https://youtu.be/uQqLS4VNR68)
 - **anime-en** 2026-12-26 · 👍0 · «Which one are you picking, gray or green?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Hulk Wasn't Green: The Printing Problem That Changed Him #sh](https://youtu.be/-AMAMlxSuio)
 - **futbol-en** 2026-12-26 · 👍0 · «Who will Ronaldo score goal number 1,000 against?
