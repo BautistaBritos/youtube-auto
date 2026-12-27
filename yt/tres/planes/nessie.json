@@ -1,0 +1,907 @@
+{
+ "dir": "/previews/material/nessie/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "wiki-loch-ness-monster-4",
+   "c": [
+    [
+     0.52,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.55,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "cartel": [
+    "¡ERA UN JUGUETE!",
+    "IT WAS A TOY!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.08,
+     0.1
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "wiki-loch-ness-6",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.42,
+     0.6,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Mapa · E. Gaba, NordNordWest (CC BY-SA 3.0)",
+    "Map · E. Gaba, NordNordWest (CC BY-SA 3.0)"
+   ],
+   "cartel": [
+    "ESCOCIA, 1933",
+    "SCOTLAND, 1933"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "r-cazador",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "contrata",
+    "hires"
+   ],
+   "cartel": [
+    "UN CAZADOR",
+    "A BIG GAME HUNTER"
+   ],
+   "fx": [
+    [
+     "paso",
+     0.07,
+     0.1
+    ],
+    [
+     "paso",
+     0.07,
+     0.6
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "r-lago",
+   "c": [
+    [
+     0.5,
+     0.55,
+     1.35
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "monstruo",
+    "monster"
+   ],
+   "cartel": [
+    "¡A BUSCAR AL MONSTRUO!",
+    "FIND THE MONSTER!"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-huella",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¡HUELLAS ENORMES!",
+    "GIANT FOOTPRINTS!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-pata",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.5,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "museo",
+    "museum"
+   ],
+   "cartel": [
+    "EL MUSEO LAS REVISA",
+    "A MUSEUM CHECKS THEM"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-pata",
+   "c": [
+    [
+     0.42,
+     0.45,
+     1.7
+    ],
+    [
+     0.42,
+     0.42,
+     2.1
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "hipopótamo",
+    "hippo's"
+   ],
+   "cartel": [
+    "¡ERAN DE HIPOPÓTAMO!",
+    "IT WAS A HIPPO!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-cazador",
+   "c": [
+    [
+     0.5,
+     0.62,
+     1.7
+    ],
+    [
+     0.5,
+     0.55,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "EN RIDÍCULO",
+    "HUMILIATED"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.08,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-juguete",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.47,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "UN SUBMARINO DE JUGUETE",
+    "A TOY SUBMARINE"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-juguete",
+   "c": [
+    [
+     0.45,
+     0.55,
+     1.5
+    ],
+    [
+     0.45,
+     0.63,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "cabeza",
+    "head"
+   ],
+   "cartel": [
+    "¡Y UNA CABEZA DE MASILLA!",
+    "AND A PUTTY HEAD!"
+   ],
+   "fx": [
+    [
+     "burbuja",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "r-flota",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.45
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "AL AGUA…",
+    "INTO THE WATER…"
+   ],
+   "fx": [
+    [
+     "salpicon",
+     0.05,
+     0.15
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "wiki-loch-ness-monster-4",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.35
+    ],
+    [
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "cartel": [
+    "LA PRESENTA UN MÉDICO",
+    "A DOCTOR PRESENTS IT"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ],
+   "entera": [
+    1.4,
+    -1
+   ]
+  },
+  {
+   "l": 6,
+   "f": "wiki-loch-ness-monster-4",
+   "c": [
+    [
+     0.55,
+     0.6,
+     1.3
+    ],
+    [
+     0.57,
+     0.62,
+     1.8
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "w": [
+    "publica",
+    "prints"
+   ],
+   "cartel": [
+    "DAILY MAIL, 21/4/1934",
+    "DAILY MAIL, APRIL 21, 1934"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "wiki-loch-ness-monster-1",
+   "c": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.45,
+     0.6,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Dibujo de prensa, 1934 · avistaje de A. Grant",
+    "Press sketch, 1934 · A. Grant sighting"
+   ],
+   "w": [
+    "millones",
+    "millions"
+   ],
+   "cartel": [
+    "MILLONES LA CREEN",
+    "MILLIONS BELIEVE IT"
+   ],
+   "fx": [
+    [
+     "brillo",
+     0.05,
+     0
+    ]
+   ],
+   "entera": [
+    -1.5,
+    1
+   ]
+  },
+  {
+   "l": 7,
+   "f": "wiki-loch-ness-2",
+   "c": [
+    [
+     0.6,
+     0.5,
+     1.0
+    ],
+    [
+     0.66,
+     0.35,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · castillo de Urquhart · Sam Fentress (CC BY-SA 2.0)",
+    "Real photo · Urquhart Castle · Sam Fentress (CC BY-SA 2.0)"
+   ],
+   "cartel": [
+    "60 AÑOS DESPUÉS…",
+    "60 YEARS LATER…"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.06
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "r-anciano",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "hijastro",
+    "stepson"
+   ],
+   "cartel": [
+    "CONTÓ LA VERDAD",
+    "HE TOLD THE TRUTH"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "wiki-loch-ness-5",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lago Ness, 2009 · G. J. Kingsley (CC BY-SA 3.0)",
+    "Real photo · Loch Ness, 2009 · G. J. Kingsley (CC BY-SA 3.0)"
+   ],
+   "cartel": [
+    "ALGUNOS DUDAN",
+    "SOME HAVE DOUBTS"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "category-loch-ness-9",
+   "c": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el lago desde el aire, 2025 · Bmazerolles (CC BY 4.0)",
+    "Real photo · the loch from the air, 2025 · Bmazerolles (CC BY 4.0)"
+   ],
+   "w": [
+    "monstruo",
+    "monster"
+   ],
+   "cartel": [
+    "NADIE LO ENCONTRÓ",
+    "NOBODY FOUND IT"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "r-hondo",
+   "c": [
+    [
+     0.5,
+     0.65,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¿HAY ALGO AHÍ ABAJO?",
+    "IS SOMETHING DOWN THERE?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.08,
+     0.1
+    ]
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.06
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "wiki-loch-ness-monster-4",
+   "c": [
+    [
+     0.57,
+     0.62,
+     2.0
+    ],
+    [
+     0.52,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la «foto del cirujano», 1934 · M. A. Wetherell",
+    "Real photo · the “surgeon's photo”, 1934 · M. A. Wetherell"
+   ],
+   "cartel": [
+    "ACORDATE…",
+    "REMEMBER…"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.06,
+     0
+    ]
+   ]
+  }
+ ]
+}
