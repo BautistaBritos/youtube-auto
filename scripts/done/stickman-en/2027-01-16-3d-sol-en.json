@@ -79,5 +79,14 @@
     "name": "How Long Would You Last?",
     "n": 22
   },
-  "publish_at": "2027-01-16T21:00:00Z"
+  "publish_at": "2027-01-16T21:00:00Z",
+  "result": {
+    "short_ids": [
+      "Be6YiByZD9Q"
+    ],
+    "rendered_at": "2026-12-27T01:11:21Z",
+    "publish_at": {
+      "Be6YiByZD9Q": "2027-01-16T21:00:00Z"
+    }
+  }
 }
