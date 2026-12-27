@@ -1,0 +1,23 @@
+{
+ "id": "largo-stick3-4-techo-es",
+ "escena": "techo",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número cinco. ¿Cuánto durarías en el techo de Chernóbil?",
+  "En mil novecientos ochenta y seis, quedó cubierto de pedazos del reactor. Y había que sacarlos ya.",
+  "Primero mandaron robots. Y la radiación les quemó los circuitos.",
+  "Entonces subieron soldados. Con una pala y un delantal de plomo hecho a mano.",
+  "¿Cuánto tiempo tenían? ¡Noventa segundos! Atención, y contá conmigo.",
+  "Salís corriendo. Cargás un pedazo de grafito. Lo tirás al agujero del reactor. ¡Y afuera! Que ya sube otro.",
+  "Así pasaron más de tres mil hombres. Les decían los biorrobots.",
+  "¿Vos hubieras subido? Sí o no. Comentalo.",
+  "Acá tenías noventa segundos. En la que sigue, la caída dura unos tres."
+ ],
+ "num": 5
+}

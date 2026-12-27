@@ -1,0 +1,25 @@
+{
+ "id": "largo-stick3-2-mineros-en",
+ "escena": "mineros",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "Number seven. How long would you last trapped underground?",
+  "Chile, twenty ten. A mine collapses, and thirty-three miners are stuck twenty-three hundred feet down.",
+  "Outside, nobody knows if they're alive. And inside, there's almost no food.",
+  "Every two days, each man eats two spoonfuls of tuna, a sip of milk and a cracker.",
+  "They hold on for seventeen days. Until a drill breaks through the ceiling.",
+  "And they tie a note to it: We are fine in the shelter, the thirty-three of us.",
+  "But the hardest part is next: getting them out.",
+  "They drilled a very long shaft, and sent down a capsule just twenty-one inches wide. One man at a time!",
+  "And after sixty-nine days underground, all thirty-three came out alive!",
+  "What's the first thing you would eat? For me, a whole barbecue.",
+  "Down there, there were no lights. The next one has sun, a beach... and arrows."
+ ],
+ "num": 7
+}
