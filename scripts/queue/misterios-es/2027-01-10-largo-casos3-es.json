@@ -1,0 +1,190 @@
+{
+ "id": "2027-01-10-largo-casos3-es",
+ "channel": "misterios-es",
+ "engine": "tres",
+ "title": "5 casos reales: Rasputín, Tutankamón y la Mona Lisa robada",
+ "description": "¿A Rasputín no lo mataba ni el veneno? ¿Existió la maldición de Tutankamón? ¿Qué hay detrás de la foto del monstruo del Lago Ness, y cómo se robaron la Mona Lisa sin que nadie se diera cuenta por un día? Y en el número uno, la historia de Tsutomu Yamaguchi, el hombre que sobrevivió a las bombas de Hiroshima y Nagasaki. Cinco casos reales, con fotos reales. Las recreaciones hechas con IA están marcadas en pantalla.\n\nFotos: Harry Burton, Boissonnas et Eggler, archivos de época y ejércitos aliados (dominio público); Louvre: J. Lupyan (CC0); Lago Ness: Sam Fentress, Eirian Evans y Chris Heaton (CC BY-SA 2.0), Balon Greyjoy, G. J. Kingsley y StaraBlazkova (CC BY-SA 3.0); palacio Yusúpov: A. Savin (CC BY-SA 3.0); máscara: Dawid Wdowczyk (CC BY 4.0) y Roland Unger; mosquito: Balaram Mahalder (CC BY-SA 3.0); navaja: Toxophilus (CC BY-SA 4.0); Hiroshima hoy: Oilstreet (CC BY 2.5) y SElefant (CC BY-SA 3.0); demás vistas: autores de Wikimedia Commons (licencias CC).",
+ "comment_q": "¿Cuál de los cinco te sorprendió más? Poné el número.",
+ "hashtags": [
+  "#rasputin",
+  "#tutankamon",
+  "#monalisa",
+  "#lagoness",
+  "#nessie",
+  "#hiroshima",
+  "#historia",
+  "#misterios",
+  "#casosreales",
+  "#historiareal",
+  "#curiosidades",
+  "#sabiasque",
+  "#documental"
+ ],
+ "tags": [
+  "rasputin",
+  "muerte de rasputin",
+  "maldicion de tutankamon",
+  "tutankamon",
+  "howard carter",
+  "robo de la mona lisa",
+  "vincenzo peruggia",
+  "monstruo del lago ness",
+  "foto del cirujano",
+  "nessie",
+  "tsutomu yamaguchi",
+  "hiroshima y nagasaki",
+  "casos reales",
+  "historias reales",
+  "misterios de la historia",
+  "misterios resueltos",
+  "curiosidades de la historia",
+  "lo que oculto la historia"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "rasputin/wiki-grigori-rasputin-2",
+    0.5,
+    0.3,
+    1.15
+   ],
+   [
+    "tutankamon/tutankhamun-mask-2",
+    0.5,
+    0.3,
+    1.1
+   ],
+   [
+    "nessie/wiki-loch-ness-monster-4",
+    0.56,
+    0.45,
+    1.15
+   ]
+  ],
+  "texto": [
+   "5 CASOS REALES",
+   "LA VERDAD OCULTA"
+  ]
+ },
+ "thumbnail_text": "5 CASOS REALES LA VERDAD OCULTA",
+ "publish_at": "2027-01-10T20:00:00Z",
+ "voz": [
+  "es-MX-JorgeNeural",
+  "+4%"
+ ],
+ "partes": [
+  {
+   "titulo": "Apertura",
+   "audio": "previews/tres/voz/largo-casos3-0-intro-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-0-intro",
+   "lineas": [
+    "Un hombre que sobrevivió a las dos bombas atómicas.",
+    "Un místico al que, según dicen, no lo mataba ni el veneno.",
+    "La maldición de un faraón, y el mosquito que la empezó.",
+    "El día que el Louvre perdió a la Mona Lisa, y tardó un día en enterarse.",
+    "Y la foto que hizo creer a medio mundo en un monstruo.",
+    "Cinco casos reales, con fotos reales. Van del cinco al uno, y el número uno tiene el final más increíble de todos."
+   ]
+  },
+  {
+   "titulo": "5. La foto del Lago Ness",
+   "audio": "previews/tres/voz/largo-casos3-1-nessie-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-1-nessie",
+   "lineas": [
+    "Número cinco. La foto más famosa del Lago Ness.",
+    "El lago está en el norte de Escocia. Es largo, angosto y muy oscuro, y en algunas partes tiene más de doscientos metros de profundidad.",
+    "En mil novecientos treinta y tres, un diario local cuenta que una pareja vio algo enorme moviéndose en el agua. Y empieza la fiebre del monstruo.",
+    "El Daily Mail contrata a un cazador de animales salvajes, Marmaduke Wetherell. En pocos días, encuentra huellas gigantes en la orilla.",
+    "El museo de Londres las analiza. Eran de una pata de hipopótamo. Disecada.",
+    "El cazador queda en ridículo en todos los diarios. Y según contó después su familia, juró vengarse: si quieren un monstruo, les vamos a dar un monstruo.",
+    "Su hijastro consigue un submarino de juguete, le pega un cuello y una cabeza de masilla, y lo ponen a flotar.",
+    "Para que les crean, la foto la presenta un médico respetado de Londres. Por eso se la conoce como la foto del cirujano.",
+    "Durante sesenta años fue la gran prueba. Hasta que el hijastro, ya con unos noventa, contó la verdad.",
+    "Hace unos años, científicos buscaron rastros de ADN en más de doscientas muestras de agua del lago. ¿Qué encontraron? Muchísimas anguilas. Y ningún monstruo.",
+    "Así que el monstruo más famoso del mundo le debe su foto a un hombre ofendido, y a un juguete."
+   ]
+  },
+  {
+   "titulo": "4. El robo de la Mona Lisa",
+   "audio": "previews/tres/voz/largo-casos3-2-monalisa-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-2-monalisa",
+   "lineas": [
+    "Número cuatro. El robo de la Mona Lisa.",
+    "Lunes veintiuno de agosto de mil novecientos once. El Louvre está cerrado al público. Un hombre descuelga el cuadro, lo saca del marco, lo esconde bajo la ropa y se va caminando.",
+    "Nadie se da cuenta hasta el día siguiente. Los guardias ven el hueco, pero creen que se la llevaron para sacarle fotos.",
+    "El que preguntó fue un pintor, Louis Béroud, que iba siempre a retratar esa sala. Este cuadro es suyo.",
+    "Cuando el museo vuelve a abrir, pasa algo rarísimo: miles de personas hacen fila para mirar la pared vacía. Entre ellos, un joven Franz Kafka.",
+    "La policía mete preso al poeta Apollinaire, e interroga a su amigo, un tal Pablo Picasso. Ninguno de los dos había sido.",
+    "Lo increíble es que también hablaron con el ladrón. Se llamaba Vincenzo Peruggia, y había trabajado en el museo. Hasta había ayudado a hacer el vidrio que protegía el cuadro. Le creyeron.",
+    "Más de dos años después, le ofrece el cuadro a un anticuario de Florencia. Lo había tenido todo ese tiempo en su pieza de París, en un baúl.",
+    "El director de los Uffizi confirma que es la verdadera, y lo detienen. Peruggia dice que solo quería devolverla a Italia.",
+    "Estuvo preso menos de un año. Y la Mona Lisa, que antes conocían sobre todo los expertos, volvió convertida en el cuadro más famoso del mundo."
+   ]
+  },
+  {
+   "titulo": "3. La maldición de Tutankamón",
+   "audio": "previews/tres/voz/largo-casos3-3-tutankamon-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-3-tutankamon",
+   "lineas": [
+    "Número tres. La maldición de Tutankamón.",
+    "Egipto, noviembre de mil novecientos veintidós. Howard Carter lleva años buscando una tumba. Lord Carnarvon, el que paga todo, ya está perdiendo la paciencia.",
+    "Y entonces aparece un escalón. Y después, otro. Al final hay una puerta sellada.",
+    "Carter hace un agujero y mete una vela. ¿Ve algo?, le preguntan. Sí, dice. Cosas maravillosas.",
+    "Había más de cinco mil objetos. Sacarlos y catalogarlos les llevó casi diez años.",
+    "Pero menos de cinco meses después, Lord Carnarvon muere en El Cairo. Lo había picado un mosquito, se cortó la picadura al afeitarse y se le infectó. Todavía no existía la penicilina.",
+    "Justo él le había vendido la exclusiva del descubrimiento a un solo diario, el Times. A los demás les faltaba una noticia. Y la encontraron: la maldición del faraón.",
+    "Hasta Arthur Conan Doyle, el creador de Sherlock Holmes, habló de espíritus que cuidaban la tumba.",
+    "En dos mil dos, un investigador australiano hizo las cuentas. Los que estuvieron ahí murieron, en promedio, a los setenta años. La hija de Carnarvon, que entró con ellos, vivió hasta mil novecientos ochenta.",
+    "¿Y Carter, el que abrió la puerta? Vivió dieciséis años más. No lo mató ninguna maldición."
+   ]
+  },
+  {
+   "titulo": "2. La muerte de Rasputín",
+   "audio": "previews/tres/voz/largo-casos3-4-rasputin-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-4-rasputin",
+   "lineas": [
+    "Número dos. El hombre que no se moría.",
+    "Grigori Rasputín había nacido en este pueblo de Siberia. Era un campesino con fama de curar con la mirada, y terminó entrando al palacio de los zares.",
+    "El motivo era este nene: Alexéi, el heredero. Tenía hemofilia, y cualquier golpe podía matarlo. Su madre estaba convencida de que solo Rasputín lo calmaba.",
+    "Rusia estaba en guerra, y muchos nobles creían que ese hombre estaba manejando al país. Decidieron sacarlo del medio.",
+    "Diciembre de mil novecientos dieciséis. El príncipe Félix Yusúpov, uno de los hombres más ricos de Rusia, lo invita a su palacio.",
+    "Según contó Yusúpov, le sirvió pasteles y vino con cianuro. Rasputín comió, tomó, y le pidió que cantara algo con la guitarra.",
+    "Entonces le disparó. Bajó a revisar el cuerpo, y Rasputín abrió los ojos y se le tiró encima. Le dispararon otra vez en el patio, y lo tiraron a un río helado.",
+    "Es una historia tremenda. Con un problema: la contó el asesino.",
+    "La autopsia no encontró rastros de veneno. Lo que encontró fueron disparos. Uno, en la frente.",
+    "Y falta la mejor parte. En mil novecientos treinta y dos, Hollywood hizo una película. Irina, la esposa de Yusúpov, sintió que un personaje era ella y la dejaba muy mal parada. Hizo juicio, y ganó una fortuna.",
+    "Por ese juicio, hoy tantas películas terminan con el mismo cartel: cualquier parecido con la realidad es pura coincidencia.",
+    "Si te gustan estos casos, suscribite, porque falta el número uno. Y es el más increíble de todos."
+   ]
+  },
+  {
+   "titulo": "1. El hombre de las dos bombas",
+   "audio": "previews/tres/voz/largo-casos3-5-dosbombas-es/es-MX-JorgeNeural",
+   "escena": "fotos",
+   "plan": "casos3-5-dosbombas",
+   "lineas": [
+    "Número uno. El hombre de las dos bombas.",
+    "Tsutomu Yamaguchi tenía veintinueve años y diseñaba barcos. Llevaba tres meses trabajando en Hiroshima, y el seis de agosto de mil novecientos cuarenta y cinco volvía a su casa, con su esposa y su bebé.",
+    "A las ocho y cuarto de la mañana, vio un avión muy alto. Y algo que caía.",
+    "Estaba a tres kilómetros.",
+    "La explosión lo levantó del piso. Quedó casi sordo, y con medio cuerpo quemado. Esa noche durmió en un refugio.",
+    "Al día siguiente cruzó la ciudad destruida hasta la estación. Y aunque parezca mentira, había trenes. Subió al que iba a su casa.",
+    "¿Y dónde vivía? En Nagasaki.",
+    "Nueve de agosto. Se presenta a trabajar, todo vendado. Su jefe no le cree. Una sola bomba no puede destruir una ciudad entera, le dice.",
+    "Y en ese momento, la oficina se llena de una luz blanca.",
+    "Años después lo contó así: pensé que el hongo me había seguido desde Hiroshima.",
+    "Se salvó otra vez. ¿Y su familia? Cuando cayó la bomba, su esposa y el bebé habían salido. Estaban buscando una pomada para sus quemaduras.",
+    "Las heridas de la primera bomba quizás les salvaron la vida en la segunda.",
+    "Japón lo reconoció oficialmente recién en dos mil nueve. Murió al año siguiente, a los noventa y tres, después de pedir durante años que esas armas no se usaran nunca más.",
+    "¿Cuál de los cinco te sorprendió más? Contame en los comentarios. Y si querés más casos reales, ya sabés: hay uno nuevo todos los días."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}

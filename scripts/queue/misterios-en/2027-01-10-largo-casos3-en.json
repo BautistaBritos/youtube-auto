@@ -1,0 +1,194 @@
+{
+ "id": "2027-01-10-largo-casos3-en",
+ "channel": "misterios-en",
+ "engine": "tres",
+ "title": "5 Real Cases: Rasputin, King Tut and the Stolen Mona Lisa",
+ "description": "Could poison really not kill Rasputin? Was the curse of Tutankhamun real? What is behind the most famous photo of the Loch Ness Monster, and how did the Mona Lisa get stolen without anyone noticing for a whole day? And at number one, the story of Tsutomu Yamaguchi, the man who survived both Hiroshima and Nagasaki. Five real cases, with real photos. AI recreations are labeled on screen.\n\nPhotos: Harry Burton, Boissonnas et Eggler, period archives and Allied forces (public domain); Louvre: J. Lupyan (CC0); Loch Ness: Sam Fentress, Eirian Evans and Chris Heaton (CC BY-SA 2.0), Balon Greyjoy, G. J. Kingsley and StaraBlazkova (CC BY-SA 3.0); Yusupov Palace: A. Savin (CC BY-SA 3.0); mask: Dawid Wdowczyk (CC BY 4.0) and Roland Unger; mosquito: Balaram Mahalder (CC BY-SA 3.0); razor: Toxophilus (CC BY-SA 4.0); Hiroshima today: Oilstreet (CC BY 2.5) and SElefant (CC BY-SA 3.0); other views: Wikimedia Commons authors (CC licenses).",
+ "comment_q": "Which of the five surprised you most? Drop the number.",
+ "hashtags": [
+  "#rasputin",
+  "#tutankhamun",
+  "#monalisa",
+  "#lochness",
+  "#nessie",
+  "#hiroshima",
+  "#history",
+  "#mystery",
+  "#truestory",
+  "#realstories",
+  "#historyfacts",
+  "#didyouknow",
+  "#documentary"
+ ],
+ "tags": [
+  "rasputin",
+  "death of rasputin",
+  "curse of tutankhamun",
+  "king tut curse",
+  "howard carter",
+  "mona lisa stolen",
+  "vincenzo peruggia",
+  "loch ness monster",
+  "surgeons photo",
+  "nessie",
+  "tsutomu yamaguchi",
+  "hiroshima and nagasaki",
+  "real cases",
+  "true stories",
+  "history mysteries",
+  "solved mysteries",
+  "history facts",
+  "what history hid",
+  "rasputin death",
+  "mona lisa stolen 1911",
+  "hiroshima survivor",
+  "true history stories"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "rasputin/wiki-grigori-rasputin-2",
+    0.5,
+    0.3,
+    1.15
+   ],
+   [
+    "tutankamon/tutankhamun-mask-2",
+    0.5,
+    0.3,
+    1.1
+   ],
+   [
+    "nessie/wiki-loch-ness-monster-4",
+    0.56,
+    0.45,
+    1.15
+   ]
+  ],
+  "texto": [
+   "5 REAL CASES",
+   "THE HIDDEN TRUTH"
+  ]
+ },
+ "thumbnail_text": "5 REAL CASES THE HIDDEN TRUTH",
+ "publish_at": "2027-01-10T19:00:00Z",
+ "voz": [
+  "en-US-AndrewMultilingualNeural",
+  "-1%"
+ ],
+ "partes": [
+  {
+   "titulo": "Opening",
+   "audio": "previews/tres/voz/largo-casos3-0-intro-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-0-intro",
+   "lineas": [
+    "A man who survived both atomic bombs.",
+    "A mystic who, they say, not even poison could kill.",
+    "The curse of a pharaoh, and the mosquito that started it.",
+    "The day the Louvre lost the Mona Lisa, and took a whole day to notice.",
+    "And the photo that made half the world believe in a monster.",
+    "Five real cases, with real photos. We go from five to one, and number one has the most incredible ending of them all."
+   ]
+  },
+  {
+   "titulo": "5. The Loch Ness photo",
+   "audio": "previews/tres/voz/largo-casos3-1-nessie-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-1-nessie",
+   "lineas": [
+    "Number five. The most famous photo of Loch Ness.",
+    "The loch is in the north of Scotland. It is long, narrow and very dark, and in some places it is more than seven hundred feet deep.",
+    "In nineteen thirty-three, a local newspaper reports that a couple saw something huge moving in the water. And monster fever begins.",
+    "The Daily Mail hires a big game hunter, Marmaduke Wetherell. Within days, he finds giant footprints on the shore.",
+    "A museum in London examines them. They came from a hippopotamus foot. A stuffed one.",
+    "The hunter is ridiculed in every newspaper. And according to his family, he swore revenge: if they want a monster, we'll give them a monster.",
+    "His stepson gets a toy submarine, sticks on a neck and a head made of putty, and they set it afloat.",
+    "So that people believe it, a respected London doctor presents the photo. That's why it's known as the surgeon's photo.",
+    "For sixty years it was the great proof. Until the stepson, at around ninety, told the truth.",
+    "A few years ago, scientists searched for traces of DNA in more than two hundred samples of water from the loch. What did they find? A huge number of eels. And no monster.",
+    "So the most famous monster in the world owes its photo to one offended man, and a toy."
+   ]
+  },
+  {
+   "titulo": "4. The Mona Lisa heist",
+   "audio": "previews/tres/voz/largo-casos3-2-monalisa-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-2-monalisa",
+   "lineas": [
+    "Number four. The theft of the Mona Lisa.",
+    "Monday, August twenty-first, nineteen eleven. The Louvre is closed to the public. A man takes the painting off the wall, removes it from its frame, hides it under his clothes and walks out.",
+    "Nobody notices until the next day. The guards see the gap, but they think it was taken away to be photographed.",
+    "The one who asked was a painter, Louis Béroud, who often painted that very room. This picture is his.",
+    "When the museum reopens, something very strange happens: thousands of people line up to look at the empty wall. Among them, a young Franz Kafka.",
+    "The police lock up the poet Apollinaire, and question his friend, a man named Pablo Picasso. Neither of them did it.",
+    "The incredible part is that they also talked to the thief. His name was Vincenzo Peruggia, and he had worked at the museum. He had even helped build the glass case that protected the painting. They believed him.",
+    "More than two years later, he offers the painting to an art dealer in Florence. He had kept it all that time in his room in Paris, in a trunk.",
+    "The director of the Uffizi confirms it's the real one, and he is arrested. Peruggia says he only wanted to bring it back to Italy.",
+    "He spent less than a year in jail. And the Mona Lisa, once known mostly by experts, came back as the most famous painting in the world."
+   ]
+  },
+  {
+   "titulo": "3. The curse of Tutankhamun",
+   "audio": "previews/tres/voz/largo-casos3-3-tutankamon-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-3-tutankamon",
+   "lineas": [
+    "Number three. The curse of Tutankhamun.",
+    "Egypt, November nineteen twenty-two. Howard Carter has been looking for a tomb for years. Lord Carnarvon, the man paying for it all, is running out of patience.",
+    "And then, a step appears. And then another. At the bottom there is a sealed door.",
+    "Carter makes a hole and holds up a candle. Can you see anything?, they ask. Yes, he says. Wonderful things.",
+    "There were more than five thousand objects. Taking them out and cataloguing them took almost ten years.",
+    "But less than five months later, Lord Carnarvon dies in Cairo. A mosquito had bitten him, he cut the bite while shaving, and it got infected. Penicillin did not exist yet.",
+    "He had sold the exclusive on the discovery to a single newspaper, The Times. The others needed a story. And they found one: the curse of the pharaoh.",
+    "Even Arthur Conan Doyle, the creator of Sherlock Holmes, spoke of spirits guarding the tomb.",
+    "In two thousand two, an Australian researcher did the math. The people who were there died, on average, at seventy. Carnarvon's daughter, who went in with them, lived until nineteen eighty.",
+    "And Carter, the man who opened the door? He lived sixteen more years. No curse ever got him."
+   ]
+  },
+  {
+   "titulo": "2. The death of Rasputin",
+   "audio": "previews/tres/voz/largo-casos3-4-rasputin-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-4-rasputin",
+   "lineas": [
+    "Number two. The man who wouldn't die.",
+    "Grigori Rasputin was born in this village in Siberia. He was a peasant who was said to heal with his eyes, and he ended up inside the palace of the tsars.",
+    "The reason was this boy: Alexei, the heir. He had hemophilia, and any bump could kill him. His mother was convinced that only Rasputin could soothe him.",
+    "Russia was at war, and many nobles believed that this man was running the country. They decided to get rid of him.",
+    "December nineteen sixteen. Prince Felix Yusupov, one of the richest men in Russia, invites him to his palace.",
+    "As Yusupov told it, he served him cakes and wine laced with cyanide. Rasputin ate, drank, and asked him to sing something on the guitar.",
+    "So he shot him. He went down to check the body, and Rasputin opened his eyes and lunged at him. They shot him again in the courtyard, and threw him into a frozen river.",
+    "It's an incredible story. With one problem: it was told by the killer.",
+    "The autopsy found no trace of poison. What it did find were gunshots. One of them, to the forehead.",
+    "And here's the best part. In nineteen thirty-two, Hollywood made a movie. Irina, Yusupov's wife, felt that one character was her, and that it ruined her name. She sued, and won a fortune.",
+    "Because of that lawsuit, so many movies today end with the same notice: any resemblance to real persons is purely coincidental.",
+    "If you like these cases, subscribe, because number one is next. And it's the most incredible of them all."
+   ]
+  },
+  {
+   "titulo": "1. The man of the two bombs",
+   "audio": "previews/tres/voz/largo-casos3-5-dosbombas-en/en-US-AndrewMultilingualNeural",
+   "escena": "fotos",
+   "plan": "casos3-5-dosbombas",
+   "lineas": [
+    "Number one. The man of the two bombs.",
+    "Tsutomu Yamaguchi was twenty-nine and designed ships. He had spent three months working in Hiroshima, and on August sixth, nineteen forty-five, he was finally going home to his wife and baby.",
+    "At a quarter past eight in the morning, he saw a plane, very high up. And something falling.",
+    "He was less than two miles away.",
+    "The blast lifted him off the ground. He was left almost deaf, with half his body burned. That night he slept in a shelter.",
+    "The next day he crossed the ruined city to the station. And hard as it is to believe, there were trains. He got on the one that went home.",
+    "And where did he live? In Nagasaki.",
+    "August ninth. He shows up for work, covered in bandages. His boss doesn't believe him. A single bomb can't destroy a whole city, he says.",
+    "And at that moment, the office fills with white light.",
+    "Years later he put it like this: I thought the mushroom cloud had followed me from Hiroshima.",
+    "He survived again. And his family? When the bomb fell, his wife and the baby had gone out. They were looking for an ointment for his burns.",
+    "The wounds from the first bomb may have saved their lives in the second.",
+    "Japan officially recognized him only in two thousand nine. He died the following year, at ninety-three, after spending years asking for those weapons never to be used again.",
+    "Which of the five surprised you most? Tell me in the comments. And if you want more real cases, you know where to find us: there is a new one every day."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}

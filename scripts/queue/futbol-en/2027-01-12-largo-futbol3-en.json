@@ -1,0 +1,274 @@
+{
+ "id": "2027-01-12-largo-futbol3-en",
+ "channel": "futbol-en",
+ "engine": "tres",
+ "title": "8 Messi, Ronaldo and Yamal Stories That Sound Made Up",
+ "description": "Messi bathing the baby who later beat him in a World Cup final, the moth that comforted Cristiano Ronaldo in the middle of a final, Dibu Martinez's leg in the last minute in Qatar, Aguero's 93:20 goal, Zlatan's thirty yard bicycle kick and the penalty that started with chocolate bets. Eight true football stories, counted down from eight to one. Scenes recreated with 3D characters.",
+ "comment_q": "Which of the eight did you like best? Drop the number.",
+ "hashtags": [
+  "#football",
+  "#soccer",
+  "#messi",
+  "#ronaldo",
+  "#cr7",
+  "#lamineyamal",
+  "#dibumartinez",
+  "#aguero",
+  "#zlatan",
+  "#siuu",
+  "#worldcup",
+  "#championsleague",
+  "#footballstories"
+ ],
+ "tags": [
+  "football stories",
+  "soccer stories",
+  "messi and lamine yamal",
+  "messi baby yamal photo",
+  "cristiano ronaldo moth",
+  "ronaldo siuu",
+  "dibu martinez save",
+  "kolo muani",
+  "world cup final 2022",
+  "aguero 93:20",
+  "manchester city 2012",
+  "zlatan bicycle kick england",
+  "messi boateng",
+  "panenka penalty",
+  "euro 2016 final",
+  "football facts",
+  "greatest goals",
+  "football uncovered"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "futbol-largo3/ban",
+    0.475,
+    0.5,
+    1.32
+   ],
+   [
+    "futbol-largo3/pol",
+    0.52,
+    0.3,
+    1.15
+   ],
+   [
+    "futbol-largo3/dib",
+    0.51,
+    0.42,
+    1.75
+   ]
+  ],
+  "texto": [
+   "8 TRUE STORIES",
+   "THAT SOUND MADE UP"
+  ]
+ },
+ "thumbnail_text": "8 TRUE STORIES THAT SOUND MADE UP",
+ "publish_at": "2027-01-12T19:00:00Z",
+ "voz": [
+  "en-US-AndrewMultilingualNeural",
+  "+7%"
+ ],
+ "partes": [
+  {
+   "titulo": "Intro",
+   "audio": "previews/tres/voz/largo-futbol3-0-intro-en/en-US-AndrewMultilingualNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "dibu",
+     "k": 4,
+     "d": 1.6,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "polilla",
+     "k": 3,
+     "d": 0.6,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "boateng",
+     "k": 3,
+     "d": 1.0,
+     "v": 0.8
+    },
+    {
+     "l": 3,
+     "i": "aguero",
+     "k": 5,
+     "d": 0.6,
+     "v": 0.9
+    },
+    {
+     "l": 4,
+     "i": "siuu",
+     "k": 2,
+     "d": 0.4,
+     "v": 0.8
+    },
+    {
+     "l": 5,
+     "i": "banera",
+     "k": 2,
+     "d": 3.4,
+     "v": 0.7
+    }
+   ],
+   "lineas": [
+    "One leg that saved a World Cup.",
+    "A moth that comforted Cristiano.",
+    "A world champion on the floor, because of Messi.",
+    "And a goal that changed a title in one second.",
+    "Eight football stories that sound made up, and really happened.",
+    "From eight to one. And in number one, Messi gives a baby a bath."
+   ]
+  },
+  {
+   "titulo": "8. The SIUU was an accident",
+   "audio": "previews/tres/voz/largo-futbol3-1-siuu-en/en-US-AndrewMultilingualNeural",
+   "escena": "siuu",
+   "num": 8,
+   "lineas": [
+    "Number eight. Cristiano's siuu was born by accident, in a friendly.",
+    "August, twenty thirteen, in Miami. Real Madrid is playing Chelsea.",
+    "Cristiano scores, runs, jumps, spins in the air, and screams!",
+    "Did he rehearse it? Not at all: he said it just came out naturally. And the word is simply yes, in Spanish.",
+    "But the crowd went crazy, so he kept doing it. Listen, because here comes the best part.",
+    "He wins the Ballon d'Or, and screams it at the gala, with Messi sitting right there!",
+    "And one day, at a tennis tournament, the crowd screams it at Andy Murray. He thought they were booing him!",
+    "What is the best goal celebration ever? I vote for Bebeto, rocking the baby.",
+    "And from one jump to another. But this one, with his back to the goal."
+   ]
+  },
+  {
+   "titulo": "7. Zlatan's bicycle kick",
+   "audio": "previews/tres/voz/largo-futbol3-2-zlatan-en/en-US-AndrewMultilingualNeural",
+   "escena": "zlatan",
+   "num": 7,
+   "lineas": [
+    "Number seven. How did Zlatan score a bicycle kick from thirty yards?",
+    "Sweden against England, twenty twelve. It was the first game at a new stadium, and Zlatan already had three goals.",
+    "Minute ninety. A long ball. The goalkeeper, Hart, runs out and heads it away.",
+    "The ball hangs in the air. Zlatan is miles out, with his back to the goal. And look what he tries.",
+    "He jumps... he turns... and it's a bicycle kick! What a goal!",
+    "But the strangest part is next.",
+    "It was so late in the year, that it missed the award for the best goal of twenty twelve.",
+    "So what did FIFA do? They put it in the next year's award. And Zlatan won it anyway!",
+    "Final score: Sweden four, England two. All four, by Zlatan.",
+    "Which bicycle kick was better? Zlatan's, or Cristiano's? I can't choose.",
+    "Zlatan hit that one with everything. The next guy did the exact opposite."
+   ]
+  },
+  {
+   "titulo": "6. Panenka and the chocolate bets",
+   "audio": "previews/tres/voz/largo-futbol3-3-panenka-en/en-US-AndrewMultilingualNeural",
+   "escena": "panenka",
+   "num": 6,
+   "lineas": [
+    "Number six. The Panenka penalty started with bets for chocolate.",
+    "Antonin Panenka used to stay after training, taking penalties against his goalkeeper. And they bet chocolate and beer.",
+    "But the keeper was really good, and at first he saved a lot of them.",
+    "Until Panenka thought: the keeper always dives. So what if I chip it, nice and slow, down the middle?",
+    "It worked so well that he put on weight from all the chocolate he won.",
+    "Listen, because now there's something bigger at stake.",
+    "The nineteen seventy-six Euro final, against West Germany. If he scores this one, they're champions.",
+    "He runs up... the keeper dives... and the ball floats right in!",
+    "And Maier, the goalkeeper? According to Panenka, he put his photo on a dartboard.",
+    "Would you try it in a final? No way for me.",
+    "And from a soft penalty, to a final with tears, and a guest with wings."
+   ]
+  },
+  {
+   "titulo": "5. Cristiano's moth",
+   "audio": "previews/tres/voz/largo-futbol3-4-polilla-en/en-US-AndrewMultilingualNeural",
+   "escena": "polilla",
+   "num": 5,
+   "lineas": [
+    "Number five. When Cristiano cried in the final, a moth came to comfort him.",
+    "Paris, the Euro twenty sixteen final. Portugal against France, and France are at home.",
+    "Eight minutes in, a huge knock to the knee! Cristiano tries, comes back, goes down, and bursts into tears.",
+    "And then she shows up: a moth lands on his face, right next to the tear.",
+    "Where did it come from? The night before, the stadium lights were left on, and thousands flew in. Listen, because the best part is next.",
+    "He leaves on a stretcher. But he limps back to the bench, and shouts next to the coach like a second coach.",
+    "In extra time, Eder shoots from far out, and scores! Portugal are champions, and Cristiano lifts the cup. Was it a lucky moth? I say yes.",
+    "Cristiano managed to get up. The next guy is still on the floor."
+   ]
+  },
+  {
+   "titulo": "4. Messi drops Boateng",
+   "audio": "previews/tres/voz/largo-futbol3-5-boateng-en/en-US-AndrewMultilingualNeural",
+   "escena": "boateng",
+   "num": 4,
+   "lineas": [
+    "Number four. What did Messi do to Boateng to put him on the floor?",
+    "Champions League semifinal, twenty fifteen. Barcelona against Guardiola's Bayern.",
+    "Minute eighty. Messi runs at a world champion: Boateng.",
+    "He fakes inside... he goes outside... and Boateng falls over on his own!",
+    "Only Neuer is left, the best keeper in the world. And Messi chips him, with his right foot! What a goal!",
+    "Listen, because here comes the cruel part.",
+    "The internet destroyed him. They even edited his Wikipedia page: it said he had died at the Camp Nou.",
+    "But five years later, he got his revenge in a tweet: \"I'm going to watch the twenty fourteen World Cup final.\"",
+    "And who won that final? Germany, with Boateng. Against who? Against Messi.",
+    "So who had the last laugh, Messi or Boateng? I'd call it a draw.",
+    "And if you think that was cruel, wait until you see what happened to United."
+   ]
+  },
+  {
+   "titulo": "3. Aguero, 93:20",
+   "audio": "previews/tres/voz/largo-futbol3-6-aguero-en/en-US-AndrewMultilingualNeural",
+   "escena": "aguero",
+   "num": 3,
+   "lineas": [
+    "Number three. United were already champions, until Sergio Aguero showed up.",
+    "Last day of the season, twenty twelve. City need to win, and they are losing two to one in minute ninety!",
+    "In another stadium, United have already won. Their players wait on the grass to celebrate.",
+    "Some City fans walk out crying. And suddenly, a corner, a header from Dzeko, two to two!",
+    "One more. Balotelli pokes it from the ground. Listen, and watch the clock.",
+    "Aguero takes a touch, hits it with his right, goal! Minute ninety three, second twenty.",
+    "City were champions after forty four years. Is it the best ending ever? Hold on, there are still two to go.",
+    "That was a last minute goal. Now, a last minute save:"
+   ]
+  },
+  {
+   "titulo": "2. Dibu's leg",
+   "audio": "previews/tres/voz/largo-futbol3-7-dibu-en/en-US-AndrewMultilingualNeural",
+   "escena": "dibu",
+   "num": 2,
+   "lineas": [
+    "Number two. One leg saved the World Cup for Messi.",
+    "The final in Qatar. Argentina and France are tied at three, with less than a minute left in extra time.",
+    "A long ball flies in, and Kolo Muani is all alone against Dibu Martinez!",
+    "If he scores, France are champions. If he scores, Messi never wins his World Cup.",
+    "Dibu does not dive. He makes himself huge, stretches out his left leg, and saves it! Listen, because it wasn't over.",
+    "Then came the penalties. Dibu stops one from Coman, and Tchouameni shoots wide.",
+    "Kolo Muani said he will think about that play for the rest of his life. Was it the greatest save ever? For me, yes.",
+    "Messi won that World Cup. The next one was taken from him by a baby."
+   ]
+  },
+  {
+   "titulo": "1. Messi and baby Lamine Yamal",
+   "audio": "previews/tres/voz/largo-futbol3-8-banera-en/en-US-AndrewMultilingualNeural",
+   "escena": "banera",
+   "num": 1,
+   "lineas": [
+    "And number one. Messi bathed the baby who beat him in a World Cup final.",
+    "The year is two thousand seven. Barcelona players were posing with babies for a UNICEF charity calendar.",
+    "There was a raffle, and Messi, who was twenty, got a baby just a few months old: Lamine Yamal.",
+    "Messi was so shy he barely dared to touch him. And the baby was crying, until a rubber duck showed up.",
+    "Listen, because here comes the crazy part.",
+    "Nineteen years later, they met in the World Cup final, Spain against Argentina. And the baby won!",
+    "Will Lamine be better than Messi, yes or no? And tell me in the comments which of the eight was your favorite.",
+    "If you want more stories like these, subscribe: there's a new one every day."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}
