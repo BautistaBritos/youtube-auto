@@ -1,0 +1,83 @@
+{
+  "id": "2027-01-16-3d-sol-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías cerca del Sol? Esta nave sí que aguanta",
+  "description": "Con un traje espacial común, que aguanta unos 120 grados, el calor te dejaría llegar a unos 5 millones de kilómetros del Sol. Pero la radiación podría matarte mucho antes. La que sí llegó fue la sonda Parker, de la NASA: el 24 de diciembre de 2024 pasó a 6,1 millones de kilómetros, a unos 692.000 km/h. Su escudo soporta cerca de 1.000 grados, y detrás los instrumentos quedan casi a temperatura ambiente. Son cálculos aproximados. Escenas recreadas con muñecos 3D.",
+  "comment_q": "¿Cuál elegís: el Sol, Venus o un agujero negro?",
+  "hashtags": [
+    "#sol",
+    "#espacio",
+    "#nasa",
+    "#parkersolarprobe",
+    "#ciencia",
+    "#astronauta",
+    "#datoscuriosos",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "el sol",
+    "cerca del sol",
+    "sonda parker",
+    "parker solar probe",
+    "nasa",
+    "que pasa si te acercas al sol",
+    "temperatura del sol",
+    "traje espacial",
+    "espacio",
+    "ciencia",
+    "cuanto durarias",
+    "historia real",
+    "datos curiosos",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías cerca del Sol? Esta nave sí que aguanta",
+      "hook": "¡A 6 MILLONES DE KM!",
+      "description": "Con un traje espacial común, que aguanta unos 120 grados, el calor te dejaría llegar a unos 5 millones de kilómetros del Sol. Pero la radiación podría matarte mucho antes. La que sí llegó fue la sonda Parker, de la NASA: el 24 de diciembre de 2024 pasó a 6,1 millones de kilómetros, a unos 692.000 km/h. Su escudo soporta cerca de 1.000 grados, y detrás los instrumentos quedan casi a temperatura ambiente. Son cálculos aproximados. Escenas recreadas con muñecos 3D.",
+      "comment_q": "¿Cuál elegís: el Sol, Venus o un agujero negro?",
+      "escena": "sol",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías cerca del Sol?",
+        "Salís con un traje espacial común. Aguanta unos ciento veinte grados.",
+        "Solo por el calor, podrías acercarte a unos cinco millones de kilómetros. Ahí, el Sol se ve treinta veces más grande.",
+        "Pero no llegás. La radiación podría matarte mucho antes, a mitad de camino.",
+        "Suscribite, que algo sí llegó.",
+        "En dos mil veinticuatro, la sonda Parker pasó a seis millones de kilómetros del Sol.",
+        "Iba a casi setecientos mil por hora. ¡Así, de Buenos Aires a Madrid tardás menos de un minuto!",
+        "Su escudo llega a casi mil grados. ¿Y atrás del escudo? ¡Veintinueve! Como un día de playa.",
+        "¿El Sol, Venus o un agujero negro? ¿Cuál elegís? Comentalo.",
+        "Ponete protector solar, y pensalo:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 22
+  },
+  "publish_at": "2027-01-16T21:00:00Z"
+}
