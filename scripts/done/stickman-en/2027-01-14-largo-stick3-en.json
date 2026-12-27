@@ -1,0 +1,294 @@
+{
+  "id": "2027-01-14-largo-stick3-en",
+  "channel": "stickman-en",
+  "engine": "tres",
+  "title": "33 Miners, Niagara Falls and the Sun: How Long Would You Last?",
+  "description": "How long would you last adrift at sea? Or with 2,300 feet of rock above you, like Chile's 33 miners? Or on Chernobyl's roof, where shifts were ninety seconds long? Eight extreme places, with the true stories of the people who came back: the castaway who drifted for 438 days, the teacher who went over Niagara in a barrel and the probe that got closer to the Sun than anything else. Figures for places with no human case are rough estimates. Do not try any of this. Scenes recreated with 3D characters.",
+  "comment_q": "How many of the eight would you have survived? Drop your number.",
+  "hashtags": [
+    "#33miners",
+    "#niagarafalls",
+    "#chernobyl",
+    "#venus",
+    "#sun",
+    "#space",
+    "#survival",
+    "#history",
+    "#truestory",
+    "#howlongwouldyoulast",
+    "#funfacts",
+    "#facts",
+    "#stickman"
+  ],
+  "tags": [
+    "how long would you last",
+    "33 miners",
+    "chilean miners",
+    "niagara falls",
+    "annie taylor",
+    "chernobyl roof",
+    "bio robots",
+    "venus",
+    "mariana trench",
+    "parker solar probe",
+    "the sun",
+    "north sentinel island",
+    "forbidden island",
+    "438 days",
+    "jose salvador alvarenga",
+    "survival",
+    "deadly places",
+    "true stories",
+    "true survival stories",
+    "chernobyl",
+    "what if",
+    "chile mine rescue",
+    "space facts",
+    "extreme places on earth",
+    "could you survive",
+    "stickman vs history"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "stick-largo3/nia",
+        0.49,
+        0.55,
+        1.9
+      ],
+      [
+        "stick-largo3/sol",
+        0.5,
+        0.52,
+        1.35
+      ],
+      [
+        "stick-largo3/tec",
+        0.5,
+        0.62,
+        1.35
+      ]
+    ],
+    "texto": [
+      "HOW LONG WOULD YOU LAST?",
+      "8 EXTREME PLACES"
+    ]
+  },
+  "thumbnail_text": "HOW LONG WOULD YOU LAST? 8 EXTREME PLACES",
+  "publish_at": "2027-01-14T19:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+7%"
+  ],
+  "partes": [
+    {
+      "titulo": "Eight places",
+      "audio": "previews/tres/voz/largo-stick3-0-intro-en/en-US-AndrewMultilingualNeural",
+      "escena": "montaje",
+      "monta": [
+        {
+          "l": 0,
+          "i": "mineros",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 1,
+          "i": "niagara",
+          "k": 3,
+          "d": 1.6,
+          "v": 0.8
+        },
+        {
+          "l": 2,
+          "i": "techo",
+          "k": 5,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 3,
+          "i": "sol",
+          "k": 0,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 4,
+          "i": "venus",
+          "k": 1,
+          "d": 0,
+          "v": 0.8
+        },
+        {
+          "l": 5,
+          "i": "naufrago",
+          "k": 5,
+          "d": 2,
+          "v": 0.8
+        }
+      ],
+      "lineas": [
+        "How long would you last trapped almost half a mile underground?",
+        "And going over Niagara Falls?",
+        "And up on Chernobyl's roof?",
+        "And right next to the Sun?",
+        "Eight places, and each one is more extreme than the last.",
+        "And from some of them, somebody came back to tell the story."
+      ]
+    },
+    {
+      "titulo": "8. Lost at sea",
+      "audio": "previews/tres/voz/largo-stick3-1-naufrago-en/en-US-AndrewMultilingualNeural",
+      "escena": "naufrago",
+      "num": 8,
+      "lineas": [
+        "Number eight. How long would you last lost in the middle of the sea?",
+        "Without fresh water, about three days. And if you drink seawater, even less!",
+        "In twenty twelve, a fisherman named José Salvador Alvarenga left Mexico, and a storm killed his engine.",
+        "He ate raw fish, birds and turtles, and drank rainwater.",
+        "He counted time by watching the moon. Listen, because the craziest part is coming.",
+        "He drifted across almost the entire Pacific. After four hundred and thirty-eight days he saw an island, and swam to it!",
+        "About six thousand miles, in a small fishing boat. What would you miss the most? For me, a fridge.",
+        "Out there, at least, you had air and sky. In the next one, not even that."
+      ]
+    },
+    {
+      "titulo": "7. Trapped underground",
+      "audio": "previews/tres/voz/largo-stick3-2-mineros-en/en-US-AndrewMultilingualNeural",
+      "escena": "mineros",
+      "num": 7,
+      "lineas": [
+        "Number seven. How long would you last trapped underground?",
+        "Chile, twenty ten. A mine collapses, and thirty-three miners are stuck twenty-three hundred feet down.",
+        "Outside, nobody knows if they're alive. And inside, there's almost no food.",
+        "Every two days, each man eats two spoonfuls of tuna, a sip of milk and a cracker.",
+        "They hold on for seventeen days. Until a drill breaks through the ceiling.",
+        "And they tie a note to it: We are fine in the shelter, the thirty-three of us.",
+        "But the hardest part is next: getting them out.",
+        "They drilled a very long shaft, and sent down a capsule just twenty-one inches wide. One man at a time!",
+        "And after sixty-nine days underground, all thirty-three came out alive!",
+        "What's the first thing you would eat? For me, a whole barbecue.",
+        "Down there, there were no lights. The next one has sun, a beach... and arrows."
+      ]
+    },
+    {
+      "titulo": "6. The forbidden island",
+      "audio": "previews/tres/voz/largo-stick3-3-sentinel-en/en-US-AndrewMultilingualNeural",
+      "escena": "sentinel",
+      "num": 6,
+      "lineas": [
+        "Number six. How long would you last on the world's most forbidden island?",
+        "It's called North Sentinel, and it belongs to India. The people who live there don't want visitors. Not one.",
+        "Getting close is illegal: you have to stay more than three miles away.",
+        "In two thousand four, after the tsunami, a helicopter went to check if they were alive. The answer? An arrow!",
+        "Two years later, two fishermen fell asleep in their boat. The current took them to the island. They never came back.",
+        "Subscribe, because the real danger isn't what you think.",
+        "In twenty eighteen, a young man sneaked in. On the first day, arrows drove him away. The next day he went back... and never left.",
+        "But here's the thing: the danger is you. They're so isolated that a simple virus of yours could kill them all.",
+        "That's why India decided to leave them alone.",
+        "Would you get any closer? Not me, not even in a picture.",
+        "On that island, they won't let you in. On the next one, they send you in. With a shovel."
+      ]
+    },
+    {
+      "titulo": "5. Chernobyl's roof",
+      "audio": "previews/tres/voz/largo-stick3-4-techo-en/en-US-AndrewMultilingualNeural",
+      "escena": "techo",
+      "num": 5,
+      "lineas": [
+        "Number five. How long would you last on Chernobyl's roof?",
+        "In nineteen eighty-six, it was covered in chunks of the reactor. And someone had to clear it, fast.",
+        "First, they sent robots. And the radiation fried their circuits.",
+        "So they sent soldiers. With a shovel, and a handmade lead apron.",
+        "How much time did they have? Ninety seconds! Listen, and count with me.",
+        "You run out. You scoop up a piece of graphite. You throw it into the reactor hole. And get out! Because the next guy is coming.",
+        "More than three thousand men did it. They were called bio-robots.",
+        "Would you have gone up there? Yes or no. Comment below.",
+        "Up there you had ninety seconds. In the next one, the fall takes about three."
+      ]
+    },
+    {
+      "titulo": "4. Niagara Falls",
+      "audio": "previews/tres/voz/largo-stick3-5-niagara-en/en-US-AndrewMultilingualNeural",
+      "escena": "niagara",
+      "num": 4,
+      "lineas": [
+        "Number four. How long would you last going over Niagara Falls?",
+        "It's a hundred and sixty-seven feet. Like falling from a seventeen story building, with a river on top of you.",
+        "In nineteen oh one, a schoolteacher said: I'll do it. Her name was Annie Taylor, and that day she turned sixty-three.",
+        "She got into a barrel, with a mattress inside... and over she went!",
+        "And you won't believe how it ended.",
+        "She came out alive! With just a cut on her head. She was the first person to ever do it.",
+        "She wanted to get rich. But her manager stole the barrel, and she died poor.",
+        "And in nineteen sixty, a seven year old boy went over. No barrel. Just a life jacket! And he survived too.",
+        "But be careful: others were not that lucky.",
+        "Barrel, or life jacket? Pick one.",
+        "People came back from there. From the next one, nobody has. Because nobody has gone yet."
+      ]
+    },
+    {
+      "titulo": "3. Venus",
+      "audio": "previews/tres/voz/largo-stick3-6-venus-en/en-US-AndrewMultilingualNeural",
+      "escena": "venus",
+      "num": 3,
+      "lineas": [
+        "Number three. How long would you last on Venus?",
+        "The ground is eight hundred and sixty degrees. Lead turns into soup there.",
+        "And the air crushes you like being three thousand feet under the sea.",
+        "You, with no suit? Less than a minute, according to a University of Leicester calculation.",
+        "In nineteen eighty-two, a Soviet robot landed there, built to last half an hour. Listen, because here comes the crazy part.",
+        "It lasted one hundred and twenty-seven minutes! And it sent the first color photos from Venus.",
+        "And yes, it rains acid there. But it's so hot that it evaporates before it hits the ground.",
+        "Where would you go, Mars or Venus? Comment below.",
+        "And if that sounded like a lot of pressure, wait for the next one. It's right here, on Earth."
+      ]
+    },
+    {
+      "titulo": "2. The Mariana Trench",
+      "audio": "previews/tres/voz/largo-stick3-7-fosa-en/en-US-AndrewMultilingualNeural",
+      "escena": "fosa",
+      "num": 2,
+      "lineas": [
+        "Number two. How long would you last at the bottom of the ocean?",
+        "The Mariana Trench: almost seven miles down. If you drop Everest in there, the water covers it!",
+        "At thirty feet, your ears already hurt. At six hundred, there is almost no light left.",
+        "The scuba record is over one thousand feet. Going down took him fifteen minutes. And coming back up? More than thirteen hours!",
+        "Listen, and keep going down. At the bottom, it is like having a car sitting on every fingernail.",
+        "So you would not last one second. And guess what? There is life down there: little critters that look like shrimp!",
+        "Very few people have made it, and always inside a steel ball. Would you go down, yes or no? No way for me.",
+        "And from the darkest place of all, we go to the brightest."
+      ]
+    },
+    {
+      "titulo": "1. The Sun",
+      "audio": "previews/tres/voz/largo-stick3-8-sol-en/en-US-AndrewMultilingualNeural",
+      "escena": "sol",
+      "num": 1,
+      "lineas": [
+        "And number one. How long would you last near the Sun?",
+        "You head out in a regular spacesuit. It can take about two hundred fifty degrees.",
+        "Going by heat alone, you could get within about three million miles. From there, the Sun looks thirty times bigger.",
+        "But you'd never make it. Radiation could kill you long before that, about halfway there.",
+        "But something did make it.",
+        "In twenty twenty-four, the Parker probe flew within four million miles of the Sun.",
+        "It was going about four hundred thirty thousand miles an hour. That's New York to London in thirty seconds!",
+        "Its shield gets to almost eighteen hundred degrees. And behind the shield? Eighty-five! Like a day at the beach.",
+        "The Sun, Venus or a black hole? And how many of the eight would you have survived? Drop your number in the comments.",
+        "Put on some sunscreen, and subscribe: I'm sending you somewhere worse very soon."
+      ]
+    }
+  ],
+  "segments": [],
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-27T03:15:18Z",
+    "duration": 389.0280000000001,
+    "video_id": "sWvV-6rBYow",
+    "publish_at": {
+      "sWvV-6rBYow": "2027-01-14T19:00:00Z"
+    }
+  }
+}
