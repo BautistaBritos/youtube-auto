@@ -1,0 +1,27 @@
+{
+ "id": "nessie-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "nessie",
+ "title": "La foto más famosa del Lago Ness era un submarino de juguete",
+ "lineas": [
+  "La foto más famosa del Lago Ness era un juguete.",
+  "Escocia, mil novecientos treinta y tres. Un diario contrata a un cazador, para encontrar al monstruo.",
+  "Y el cazador encuentra huellas enormes. Pero un museo las revisa: eran de una pata de hipopótamo... disecada.",
+  "El cazador queda en ridículo. Y decide vengarse del diario.",
+  "Su hijastro toma un submarino de juguete, y le pega una cabeza y un cuello de masilla.",
+  "Suscribite, porque el truco engañó al mundo.",
+  "Le dan la foto a un médico respetado, para que la presente él. El diario la publica, y millones la creen.",
+  "Pasaron sesenta años. Y el hijastro, ya con unos noventa, contó la verdad.",
+  "Algunos todavía dudan de esa confesión. Pero al monstruo, nadie lo encontró.",
+  "¿Vos creés que hay algo ahí abajo? Comentalo.",
+  "Pero antes de contestar, acordate:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "mineros-en",
+ "lang": "en",
+ "channel": "stickman-en",
+ "escena": "mineros",
+ "title": "How Long Would You Last Trapped Underground? They Did 69 Days",
+ "lineas": [
+  "How long would you last trapped underground?",
+  "Chile, twenty ten. A mine collapses, and thirty-three miners are stuck twenty-three hundred feet down.",
+  "Outside, nobody knows if they're alive. And inside, there's almost no food.",
+  "Every two days, each man eats two spoonfuls of tuna, a sip of milk and a cracker.",
+  "They hold on for seventeen days. Until a drill breaks through the ceiling.",
+  "And they tie a note to it: We are fine in the shelter, the thirty-three of us.",
+  "Subscribe, because the hardest part is next: getting them out.",
+  "They drilled a very long shaft, and sent down a capsule just twenty-one inches wide. One man at a time!",
+  "And after sixty-nine days underground, all thirty-three came out alive!",
+  "What's the first thing you would eat? Tell me in the comments.",
+  "Now turn off the lights, and think about it:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+12%"
+  ]
+ ]
+}
