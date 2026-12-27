@@ -1,0 +1,27 @@
+{
+ "id": "nessie-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "nessie",
+ "title": "The Most Famous Loch Ness Photo Was a Toy Submarine",
+ "lineas": [
+  "The most famous Loch Ness photo was a toy.",
+  "Scotland, nineteen thirty-three. A newspaper hires a big game hunter to find the monster.",
+  "And the hunter finds giant footprints. But a museum checks them: they came from a hippo's foot... a stuffed one.",
+  "The hunter is humiliated. And he decides to get back at the newspaper.",
+  "His stepson takes a toy submarine, and adds a head and neck made of putty.",
+  "Subscribe, because the trick fooled the world.",
+  "They give the photo to a respected doctor, so he can present it. The paper prints it, and millions believe it.",
+  "Sixty years went by. And the stepson, by then around ninety, told the truth.",
+  "Some people still doubt that confession. But the monster? Nobody has ever found it.",
+  "Do you think there's something down there? Tell me in the comments.",
+  "But before you answer, remember:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "nessie",
+ "por_busqueda": 4,
+ "commons": [
+  "wiki:Loch Ness Monster",
+  "wiki:Loch Ness",
+  "Category:Loch Ness",
+  "Category:Urquhart Castle",
+  "Loch Ness 1930s",
+  "Category:Loch Ness Monster",
+  "hippopotamus foot"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-lago",
+   "p": "A dark misty Scottish loch at dawn, still black water, distant hills, a small dinghy, 1930s mood, mysterious. No people."
+  },
+  {
+   "n": "r-huella",
+   "p": "Giant round three-toed footprints pressed in wet shingle on the shore of a dark lake, 1930s flash photo look, low angle. No people."
+  },
+  {
+   "n": "r-pata",
+   "p": "An old taxidermy hippopotamus foot umbrella stand on a wooden desk in a dusty 1930s museum office, magnifying glass next to it. No people, no text."
+  },
+  {
+   "n": "r-cazador",
+   "p": "A big game hunter in 1930s tweed coat and hat seen from behind, walking along the shore of a misty Scottish lake with a camera case. No face."
+  },
+  {
+   "n": "r-juguete",
+   "p": "A 1930s tin toy submarine on a wooden workbench with a small sculpted long neck and tiny head made of grey putty attached on top, tools around, warm lamp. No people, no text."
+  },
+  {
+   "n": "r-flota",
+   "p": "A small toy with a long thin neck and tiny head floating on calm grey lake water with ripples around, seen from the shore, grainy black and white 1930s photo look. No people."
+  },
+  {
+   "n": "r-anciano",
+   "p": "Close-up of very old wrinkled hands holding a small old tin toy submarine, warm window light. No face."
+  },
+  {
+   "n": "r-hondo",
+   "p": "Underwater view looking down into the pitch dark depths of a lake, faint light rays from the surface, unsettling emptiness. No creature, no people."
+  }
+ ]
+}

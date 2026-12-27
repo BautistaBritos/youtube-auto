@@ -1,0 +1,25 @@
+{
+ "id": "sol-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "sol",
+ "title": "¿Cuánto durarías cerca del Sol? Esta nave sí que aguanta",
+ "lineas": [
+  "¿Cuánto durarías cerca del Sol?",
+  "Salís con un traje espacial común. Aguanta unos ciento veinte grados.",
+  "Solo por el calor, podrías acercarte a unos cinco millones de kilómetros. Ahí, el Sol se ve treinta veces más grande.",
+  "Pero no llegás. La radiación podría matarte mucho antes, a mitad de camino.",
+  "Suscribite, que algo sí llegó.",
+  "En dos mil veinticuatro, la sonda Parker pasó a seis millones de kilómetros del Sol.",
+  "Iba a casi setecientos mil por hora. ¡Así, de Buenos Aires a Madrid tardás menos de un minuto!",
+  "Su escudo llega a casi mil grados. ¿Y atrás del escudo? ¡Veintinueve! Como un día de playa.",
+  "¿El Sol, Venus o un agujero negro? ¿Cuál elegís? Comentalo.",
+  "Ponete protector solar, y pensalo:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ]
+}

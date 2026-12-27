@@ -1,0 +1,27 @@
+{
+ "id": "iceberg-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "plan": "iceberg",
+ "title": "¿Este iceberg hundió al Titanic? La foto existe de verdad",
+ "lineas": [
+  "¿Este es el iceberg que hundió al Titanic?",
+  "La foto es real. Se sacó el quince de abril de mil novecientos doce, pocas horas después del hundimiento.",
+  "La sacó el jefe de camareros de otro barco, el Prinz Adalbert. Y todavía no sabía nada del Titanic.",
+  "Pero algo le llamó la atención. En un costado del hielo, había una mancha de pintura roja.",
+  "Como si un barco lo hubiera rozado.",
+  "Suscribite, porque hay otra foto.",
+  "Esta es de otro capitán. Mostró un iceberg enorme, en la misma zona, dos días antes de la tragedia.",
+  "¿Cuál de los dos fue? Nadie pudo probarlo. Y el hielo se derritió hace más de cien años.",
+  "Aun así, en dos mil quince, la foto de la pintura roja se vendió en una subasta por miles de libras.",
+  "¿Vos creés que es este? Comentalo.",
+  "Miralo una vez más, y decime:"
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ]
+}

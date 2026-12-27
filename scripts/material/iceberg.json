@@ -1,0 +1,40 @@
+{
+ "id": "iceberg",
+ "por_busqueda": 4,
+ "commons": [
+  "wiki:RMS Titanic",
+  "Category:Icebergs in the North Atlantic",
+  "SS Prinz Adalbert",
+  "iceberg Greenland sea"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-noche",
+   "p": "A huge pale iceberg looming out of a pitch black calm North Atlantic night under many stars, seen from sea level, eerie, cinematic. No ships, no people."
+  },
+  {
+   "n": "r-pintura",
+   "p": "Close-up of the side of a massive blue-white iceberg at dawn with a long horizontal streak of red ship paint scraped along the ice near the waterline, cold sea. No people, no text."
+  },
+  {
+   "n": "r-camarero",
+   "p": "A 1912 ship steward in white jacket seen from behind on a steamship deck at dawn, holding an old folding camera towards a distant iceberg on a calm sea. No face."
+  },
+  {
+   "n": "r-derrite",
+   "p": "A small melting iceberg remnant floating alone in a wide grey ocean at sunset, water dripping, melancholic. No people."
+  },
+  {
+   "n": "r-subasta",
+   "p": "An old black and white photograph of an iceberg in a wooden frame displayed on an easel in a dark elegant auction room, spotlight, blurred audience silhouettes. No text."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "iceberg-en",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "plan": "iceberg",
+ "title": "Is This the Iceberg That Sank the Titanic? See the Photo",
+ "lineas": [
+  "Is this the iceberg that sank the Titanic?",
+  "The photo is real. It was taken on April fifteenth, nineteen twelve, just hours after the sinking.",
+  "The chief steward of another ship, the Prinz Adalbert, took it. And he hadn't heard about the Titanic yet.",
+  "But something caught his eye. On one side of the ice, there was a streak of red paint.",
+  "As if a ship had scraped against it.",
+  "Subscribe, because there's another photo.",
+  "This one is from another captain. It shows a huge iceberg in the same area, two days before the disaster.",
+  "So which one was it? Nobody could ever prove it. And the ice melted more than a hundred years ago.",
+  "Even so, in twenty fifteen, the red paint photo sold at auction for thousands of pounds.",
+  "Do you think this is the one? Tell me in the comments.",
+  "Look at it one more time, and tell me:"
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ]
+}
