@@ -1,0 +1,863 @@
+{
+ "dir": "/previews/material/capone/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "wiki-al-capone-2",
+   "c": [
+    [
+     0.5,
+     0.75,
+     1.0
+    ],
+    [
+     0.5,
+     0.85,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Al Capone, 1930 · FBI de Chicago",
+    "Real photo · Al Capone, 1930 · Chicago FBI"
+   ],
+   "cartel": [
+    "NO CAYÓ POR MATAR",
+    "NOT FOR MURDER"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "r-calle",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "CHICAGO, AÑOS 20",
+    "CHICAGO, 1920s"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "category-mug-shots-of-al-capone-2",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.65,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · ficha policial, 1929 · Pensilvania",
+    "Real photo · mugshot, 1929 · Pennsylvania"
+   ],
+   "w": [
+    "jefe",
+    "runs"
+   ],
+   "cartel": [
+    "EL JEFE DE LA MAFIA",
+    "THE MOB BOSS"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "category-mug-shots-of-al-capone-4",
+   "c": [
+    [
+     0.72,
+     0.5,
+     1.0
+    ],
+    [
+     0.74,
+     0.5,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · ficha policial de Miami, 1930",
+    "Real photo · Miami mugshot, 1930"
+   ],
+   "w": [
+    "nadie",
+    "nobody"
+   ],
+   "cartel": [
+    "¡Y SE RÍE!",
+    "AND HE'S SMILING!"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ],
+   "entera": [
+    1.2,
+    -1
+   ]
+  },
+  {
+   "l": 2,
+   "f": "wiki-al-capone-10",
+   "c": [
+    [
+     0.35,
+     0.6,
+     1.0
+    ],
+    [
+     0.6,
+     0.6,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su comedor en Chicago, febrero de 1931",
+    "Real photo · his soup kitchen in Chicago, February 1931"
+   ],
+   "cartel": [
+    "¡ESTE COMEDOR ERA SUYO!",
+    "THIS WAS HIS!"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "wiki-al-capone-10",
+   "c": [
+    [
+     0.45,
+     0.85,
+     1.5
+    ],
+    [
+     0.4,
+     0.9,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su comedor en Chicago, febrero de 1931",
+    "Real photo · his soup kitchen in Chicago, February 1931"
+   ],
+   "w": [
+    "muchos",
+    "many"
+   ],
+   "cartel": [
+    "GRATIS",
+    "FREE"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-libros",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "UN AGENTE REVISA TODO",
+    "AN AGENT CHECKS IT ALL"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-libros",
+   "c": [
+    [
+     0.6,
+     0.35,
+     1.6
+    ],
+    [
+     0.6,
+     0.32,
+     2.1
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "¡?llevaba",
+    "hadn't"
+   ],
+   "cartel": [
+    "¡NO PAGABA IMPUESTOS!",
+    "HE PAID NO TAXES!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-jurado",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "EL JUICIO, 1931",
+    "THE TRIAL, 1931"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "category-mug-shots-of-al-capone-8",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.05
+    ],
+    [
+     0.5,
+     0.72,
+     1.7
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · ficha policial de Chicago, 1931 (CC BY-SA 3.0)",
+    "Real photo · Chicago mugshot, 1931 (CC BY-SA 3.0)"
+   ],
+   "w": [
+    "capone"
+   ],
+   "cartel": [
+    "¡TIENE LA LISTA DEL JURADO!",
+    "HE HAS THE JURY LIST!"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.08,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "category-al-capone-12",
+   "c": [
+    [
+     0.5,
+     0.7,
+     1.0
+    ],
+    [
+     0.5,
+     0.8,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Al Capone, 1930 · FBI de Chicago",
+    "Real photo · Al Capone, 1930 · Chicago FBI"
+   ],
+   "cartel": [
+    "PERO EL JUEZ…",
+    "BUT THE JUDGE…"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "r-jurado",
+   "c": [
+    [
+     0.45,
+     0.35,
+     1.5
+    ],
+    [
+     0.45,
+     0.32,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¡CAMBIA TODO EL JURADO!",
+    "HE SWITCHES THE JURY!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0.35
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "wiki-al-capone-6",
+   "c": [
+    [
+     0.5,
+     0.7,
+     1.0
+    ],
+    [
+     0.4,
+     0.8,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Su ficha del FBI, 1932",
+    "His FBI file, 1932"
+   ],
+   "cartel": [
+    "11 AÑOS DE CÁRCEL",
+    "11 YEARS IN PRISON"
+   ],
+   "fx": [
+    [
+     "martillo",
+     0.07,
+     0.15
+    ]
+   ],
+   "entera": [
+    -1.2,
+    1
+   ]
+  },
+  {
+   "l": 8,
+   "f": "wiki-al-capone-11",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.5,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Alcatraz · D. Ramey Logan (CC BY 2.5)",
+    "Real photo · Alcatraz (CC BY 2.5)"
+   ],
+   "cartel": [
+    "ALCATRAZ",
+    "ALCATRAZ"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "category-mug-shots-of-al-capone-6",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · preso n.º 85, Alcatraz, 1934",
+    "Real photo · prisoner no. 85, Alcatraz, 1934"
+   ],
+   "w": [
+    "número",
+    "number"
+   ],
+   "cartel": [
+    "PRESO N.º 85",
+    "PRISONER No. 85"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "r-celda",
+   "c": [
+    [
+     0.55,
+     0.42,
+     1.15
+    ],
+    [
+     0.62,
+     0.42,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "tocando",
+    "playing"
+   ],
+   "cartel": [
+    "¡TOCABA EL BANJO!",
+    "HE PLAYED THE BANJO!"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "category-mug-shots-of-al-capone-1",
+   "c": [
+    [
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     0.25,
+     0.52,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · 7/1/1939, ya enfermo · prisión de Terminal Island",
+    "Real photo · January 7, 1939, already ill · Terminal Island prison"
+   ],
+   "cartel": [
+    "1939, YA ENFERMO",
+    "1939, ALREADY ILL"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "wiki-al-capone-9",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su tumba · Bence27",
+    "Real photo · his grave · Bence27"
+   ],
+   "w": [
+    "muere",
+    "dies"
+   ],
+   "cartel": [
+    "1899 – 1947",
+    "1899 – 1947"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.05
+    ]
+   ],
+   "entera": [
+    1.2,
+    -1
+   ]
+  },
+  {
+   "l": 10,
+   "f": "category-mug-shots-of-al-capone-2",
+   "c": [
+    [
+     0.5,
+     0.65,
+     1.3
+    ],
+    [
+     0.5,
+     0.72,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · ficha policial, 1929 · Pensilvania",
+    "Real photo · mugshot, 1929 · Pennsylvania"
+   ],
+   "cartel": [
+    "¿ES JUSTO?",
+    "WAS IT FAIR?"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 11,
+   "f": "wiki-al-capone-2",
+   "c": [
+    [
+     0.5,
+     0.85,
+     1.5
+    ],
+    [
+     0.5,
+     0.75,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Al Capone, 1930 · FBI de Chicago",
+    "Real photo · Al Capone, 1930 · Chicago FBI"
+   ],
+   "cartel": [
+    "AUNQUE NO LO CREAS…",
+    "BELIEVE IT OR NOT…"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.05,
+     0
+    ]
+   ]
+  }
+ ]
+}
