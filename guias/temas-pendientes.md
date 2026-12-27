@@ -1467,3 +1467,5 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - 27/12: HECHO en misterios: el iceberg del Titanic (10/1) y la foto de Nessie (11/1). HECHO largo de stickman 3 (14/1).
 
 - 27/12: hechos también Yamal 50 goles (fútbol, 27/12) y quién creó Demon Slayer (anime #36, 3/1). Material de Al Capone (M32) pedido y listo en `previews/material/capone/` cuando termine «Material realista».
+
+- 27/12: hechos Andes (stickman, «¿Cuánto durarías?» #23, 17/1), Roswell (misterios, 12/1) y los terceros largos de misterios (10/1), fútbol (12/1) y anime (17/1). Próximos números: anime #37, «¿Cuánto durarías?» #24.

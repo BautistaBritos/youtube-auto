@@ -131,6 +131,13 @@ Patrones vistos (dic. 2026):
 - Jinetes: `arr.g.position.y = lomo - arr.root.position.y + .12`, después de `pone` (si no, queda parado arriba del caballo).
 - Soles con rayos: nunca disco rojo con rayos blancos y rojos (es una bandera con historia sensible); sol amarillo sobre cielo celeste.
 
+### Mejora de motor del 27/12 (noche)
+- Capítulos de largos: si el remate cambia y falta la palabra que busca la escena («comentalo», «suscribite»), `pw` usa el comienzo de la última frase en vez de cortar el render. Los carteles que hablan del Short («¿tu casa?», «acordate…») llevan su versión con `voz.num`.
+- Marcadores de fútbol en 16:9: tamaño `Q = W>H ? H*.72 : W`; si no, salen gigantes.
+- Fotos en Shorts (`c:[x,y,zoom]`): la `y` va de abajo (0) hacia arriba (1). Para que se vea una cara que está arriba en la foto, y = .8 o más.
+- Recreaciones de muñecos de prueba: pedir «mannequin with a blank faceless smooth plastic head, visible metal joints»; con «dummy» sale una persona real. Regenerar una sola imagen tarda un minuto con `material.yml -f ids=<caso> -f buscar_min=0`.
+- `actualizar.yml` y `render.yml`: si la descarga del repo se cuelga, a los 6 minutos se corta y se reintenta sola.
+
 ### Mejora de motor del 26/12
 - `yt/tres/tropico.mjs`: `palmera(escala, inclinación)` con hojas que caen (antes se cerraban como un tulipán) y `silueta({color, lado, arco})` para mostrar gente real a lo lejos con respeto, sin caricatura.
 - Muñecos sentados: el motor ya los apoya solo; no bajar `root.position.y`, alcanza con `lL/lR:[84,4,80]`.
