@@ -942,7 +942,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [NPR](https://www.npr.org/2005/04/18/4602913/the-long-strange-journey-of-einsteins-brain)
 - Pregunta: «¿Para qué querría alguien el cerebro de Einstein?» (sirve de cruce con el mito de Einstein de stickman, que rindió 653)
 
-### M27. La foto del monstruo del Lago Ness era un juguete — Short · CASO RESUELTO
+### M27. La foto del monstruo del Lago Ness era un juguete — Short · CASO RESUELTO — HECHO (3D, 11/1)
 - ES: «La foto más famosa del monstruo del Lago Ness era un juguete» (60) · EN: «The Most Famous Loch Ness Photo Was a Toy Submarine» (51)
 - Gancho: «60 años engañó al mundo. Era un submarino de juguete.»
 - Datos:
@@ -1267,7 +1267,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: un documental del tema hizo 704 mil vistas con 855 subs. Se parece a la Isla de las Serpientes (9/1): dejar un par de semanas en el medio. No burlarse de los isleños: defienden su casa.
 - Pregunta: «¿Hay que dejarlos en paz para siempre?»
 
-### S33. ¿Cuánto durarías cerca del Sol? — Short · ESPACIO
+### S33. ¿Cuánto durarías cerca del Sol? — Short · ESPACIO — HECHO (3D, 16/1)
 - ES: «¿Cuánto durarías cerca del Sol? Esta nave sí que aguanta» (56)
 - EN: «How Long Would You Last Near the Sun? This Probe Survives» (57)
 - Datos:
@@ -1288,7 +1288,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
   - Ojo: una enciclopedia le da 43 años en vez de 63. La prueba previa con un gato se cuenta de formas distintas → «cuentan que». En el accidente de 1960 murió un adulto: no hacer chistes con esa parte.
 - Pregunta: «¿Barril o chaleco salvavidas?»
 
-### S35. ¿Cuánto durarías atrapado bajo tierra? — Short · LOS 33 MINEROS DE CHILE
+### S35. ¿Cuánto durarías atrapado bajo tierra? — Short · LOS 33 MINEROS DE CHILE — HECHO (3D, 15/1)
 - ES: «¿Cuánto durarías atrapado bajo tierra? 33 mineros, 69 días» (58)
 - EN: «How Long Would You Last Trapped Underground? They Did 69 Days» (61)
 - Datos:
@@ -1344,7 +1344,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: momento viral de todas las épocas y muy visual en 3D. Contarlo sin festejar la agresión.
 - Pregunta: «¿Ocho meses fue mucho o poco?»
 
-### F40. La Panenka nació por apuestas de chocolate — Short · ORIGEN DE ALGO QUE TODOS CONOCEN
+### F40. La Panenka nació por apuestas de chocolate — Short · ORIGEN DE ALGO QUE TODOS CONOCEN — HECHO (3D, 15/1)
 - ES: «El penal a lo Panenka nació por unas apuestas de chocolate» (58)
 - EN: «The Panenka Penalty Started With Bets for Chocolate» (51)
 - Datos:
@@ -1409,7 +1409,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 
 ### Misterios / historia (misterios-es / misterios-en) — libre desde el 7/1 · con fotos reales
 
-### M34. La foto del iceberg del Titanic — Short · TITANIC
+### M34. La foto del iceberg del Titanic — Short · TITANIC — HECHO (3D, 10/1)
 - ES: «¿Este iceberg hundió al Titanic? La foto existe de verdad» (57)
 - EN: «Is This the Iceberg That Sank the Titanic? See the Photo» (56)
 - Datos:
@@ -1461,3 +1461,5 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 > De reserva, con fotos en dominio público muy fuertes: «La madre migrante» (1936; la foto la pagó el Estado, así que nadie cobró derechos, y a ella la identificaron
 > recién en 1978) — [Wikipedia](https://en.wikipedia.org/wiki/Migrant_Mother), [History.com](https://history.com/articles/migrant-mother-new-deal-great-depression) — y la bandera de
 > Iwo Jima (la Infantería de Marina corrigió dos veces quiénes salen: en 2016 y en 2019) — [NPR](https://www.npr.org/sections/thetwo-way/2016/06/23/483235411/marines-confirm-decades-old-case-of-mistaken-identity-in-iwo-jima-photo), [CBS](https://www.cbsnews.com/news/iwo-jima-photo-identities-marines-say-second-soldier-who-raised-flag-was-harold-p-keller-not-rene-gagnon).
+
+- HECHO (3D, 11/1): Freezer nació de los especuladores inmobiliarios (anime es/en, #35).

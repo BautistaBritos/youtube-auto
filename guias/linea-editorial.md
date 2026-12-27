@@ -123,6 +123,12 @@ Patrones vistos (dic. 2026):
 - Muñecos sentados: el motor ya los apoya solo; no bajar `root.position.y`, alcanza con `lL/lR:[84,4,80]`.
 - Pueblos reales, víctimas y tragedias: siluetas o lugar vacío, sin nombre ni retrato de la víctima, y el remate explica por qué hay que respetarlos.
 
+### Mejora de motor del 27/12
+- `yt/tres/atmos.mjs`: `haz(largo, radio, color, alfa)` es un cono de luz con volumen (`.luz(k)`) y `polvillo(n, [w,h,d], [x,y,z])` es polvo flotando (`.vive(t)`). Cuidado: con arena o pared clara queman la imagen; usar colores oscuros y alfa baja.
+- `yt/tres/espacio.mjs`: `solazo` (Sol con superficie viva y corona), `tierra`, `lugar(lon, lat, r)` para marcar ciudades, `traje` de astronauta y `sonda`.
+- Carteles con poste: el poste va detrás del cartel (z -.03), si no atraviesa las letras.
+- En los festejos, los compañeros van detrás del protagonista y todos de frente a la cámara.
+
 ### Temas: siempre famosos (pedido del usuario, 21/12)
 - Cada Short o video tiene que ser de algo o alguien MUY conocido: Messi, Cristiano, Mbappé, Maradona, Mundiales, Champions; Titanic, Chernóbil, Tutankamón, vikingos, Napoleón; One Piece, Naruto, Dragon Ball, Marvel. No importa que ya haya miles de videos del tema: lo famoso se busca y se recomienda más.
 - Nada de temas o jugadores poco conocidos elegidos al azar. Los pedidos de los comentarios se hacen solo si el personaje es famoso (Taremi sí, de a uno; Andy Najar no: casi nadie lo busca), y cada tanto, no siempre.
