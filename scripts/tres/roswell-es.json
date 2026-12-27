@@ -1,0 +1,27 @@
+{
+ "id": "roswell-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "title": "¿Qué se estrelló en Roswell? El Gobierno mintió 47 años",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "¿Qué se estrelló de verdad en Roswell?",
+  "Julio de mil novecientos cuarenta y siete. El ejército de Estados Unidos anuncia que tiene un plato volador.",
+  "Sale en la tapa del diario. Pero al otro día se desdicen: era un globo del clima.",
+  "¿Y los restos? Goma, palitos y papel metalizado.",
+  "Pero mentían. No era un globo cualquiera.",
+  "Suscribite, porque tardaron casi cincuenta años en admitirlo.",
+  "Era el Proyecto Mogul: globos secretos, para espiar las pruebas nucleares soviéticas.",
+  "¿Y los extraterrestres? Según la Fuerza Aérea, eran muñecos de prueba, que tiraban desde el cielo.",
+  "Hay un problema: esos muñecos son de los años cincuenta. Por eso, muchos no les creen.",
+  "¿Vos les creés? Comentalo.",
+  "Porque la pregunta sigue siendo la misma:"
+ ],
+ "plan": "roswell"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "roswell",
+ "por_busqueda": 4,
+ "commons": [
+  "wiki:Roswell incident",
+  "Category:Roswell UFO incident",
+  "Project Mogul",
+  "wiki:Project Mogul",
+  "Roswell Daily Record 1947",
+  "anthropomorphic dummy Air Force parachute",
+  "Category:Roswell, New Mexico"
+ ],
+ "medida": [
+  768,
+  1344
+ ],
+ "modelos": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "estilo": "Photorealistic period film still, shot on 35mm film, natural materials, cinematic low-key lighting, fine film grain, high detail. No text, no letters, no watermark.",
+ "ia": [
+  {
+   "n": "r-desierto",
+   "p": "A lonely New Mexico desert ranch at dusk in 1947, storm clouds, scattered shiny foil debris and broken sticks on dry ground stretching to the horizon, low angle. No people."
+  },
+  {
+   "n": "r-restos",
+   "p": "Close-up of crumpled silver foil paper, thin broken balsa wood sticks and torn grey rubber strips on dry desert soil, 1947, dramatic side light. No people, no text."
+  },
+  {
+   "n": "r-ranchero",
+   "p": "A 1940s ranch hand in a cowboy hat seen from behind, standing in a dry New Mexico field looking at scattered shiny debris, huge sky. No face."
+  },
+  {
+   "n": "r-globos",
+   "p": "A long train of many translucent white high-altitude balloons tied one above another rising into a clear blue desert sky, seen from the ground, 1947. No people, no text."
+  },
+  {
+   "n": "r-archivo",
+   "p": "A stack of old top secret folders and a desk lamp in a dark 1990s government archive room, a hand in a suit sleeve opening a folder, film noir. No readable text, no face."
+  },
+  {
+   "n": "r-muneco",
+   "p": "A 1950s air force crash test dummy with a plain smooth head hanging from a parachute high over an empty desert, bright sky, seen from below, documentary photo look. No people."
+  }
+ ]
+}
