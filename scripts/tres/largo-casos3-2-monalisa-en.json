@@ -1,0 +1,26 @@
+{
+ "id": "largo-casos3-2-monalisa-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE MONA LISA HEIST",
+ "escena": "fotos",
+ "plan": "casos3-2-monalisa",
+ "lineas": [
+  "Number four. The theft of the Mona Lisa.",
+  "Monday, August twenty-first, nineteen eleven. The Louvre is closed to the public. A man takes the painting off the wall, removes it from its frame, hides it under his clothes and walks out.",
+  "Nobody notices until the next day. The guards see the gap, but they think it was taken away to be photographed.",
+  "The one who asked was a painter, Louis Béroud, who often painted that very room. This picture is his.",
+  "When the museum reopens, something very strange happens: thousands of people line up to look at the empty wall. Among them, a young Franz Kafka.",
+  "The police lock up the poet Apollinaire, and question his friend, a man named Pablo Picasso. Neither of them did it.",
+  "The incredible part is that they also talked to the thief. His name was Vincenzo Peruggia, and he had worked at the museum. He had even helped build the glass case that protected the painting. They believed him.",
+  "More than two years later, he offers the painting to an art dealer in Florence. He had kept it all that time in his room in Paris, in a trunk.",
+  "The director of the Uffizi confirms it's the real one, and he is arrested. Peruggia says he only wanted to bring it back to Italy.",
+  "He spent less than a year in jail. And the Mona Lisa, once known mostly by experts, came back as the most famous painting in the world."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

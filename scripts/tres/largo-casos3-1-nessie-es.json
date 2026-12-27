@@ -1,0 +1,27 @@
+{
+ "id": "largo-casos3-1-nessie-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "LA FOTO DEL LAGO NESS",
+ "escena": "fotos",
+ "plan": "casos3-1-nessie",
+ "lineas": [
+  "Número cinco. La foto más famosa del Lago Ness.",
+  "El lago está en el norte de Escocia. Es largo, angosto y muy oscuro, y en algunas partes tiene más de doscientos metros de profundidad.",
+  "En mil novecientos treinta y tres, un diario local cuenta que una pareja vio algo enorme moviéndose en el agua. Y empieza la fiebre del monstruo.",
+  "El Daily Mail contrata a un cazador de animales salvajes, Marmaduke Wetherell. En pocos días, encuentra huellas gigantes en la orilla.",
+  "El museo de Londres las analiza. Eran de una pata de hipopótamo. Disecada.",
+  "El cazador queda en ridículo en todos los diarios. Y según contó después su familia, juró vengarse: si quieren un monstruo, les vamos a dar un monstruo.",
+  "Su hijastro consigue un submarino de juguete, le pega un cuello y una cabeza de masilla, y lo ponen a flotar.",
+  "Para que les crean, la foto la presenta un médico respetado de Londres. Por eso se la conoce como la foto del cirujano.",
+  "Durante sesenta años fue la gran prueba. Hasta que el hijastro, ya con unos noventa, contó la verdad.",
+  "Hace unos años, científicos buscaron rastros de ADN en más de doscientas muestras de agua del lago. ¿Qué encontraron? Muchísimas anguilas. Y ningún monstruo.",
+  "Así que el monstruo más famoso del mundo le debe su foto a un hombre ofendido, y a un juguete."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

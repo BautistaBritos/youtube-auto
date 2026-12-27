@@ -1,0 +1,22 @@
+{
+ "id": "largo-casos3-0-intro-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "Opening",
+ "escena": "fotos",
+ "plan": "casos3-0-intro",
+ "lineas": [
+  "A man who survived both atomic bombs.",
+  "A mystic who, they say, not even poison could kill.",
+  "The curse of a pharaoh, and the mosquito that started it.",
+  "The day the Louvre lost the Mona Lisa, and took a whole day to notice.",
+  "And the photo that made half the world believe in a monster.",
+  "Five stories we all got wrong. We go from five to one, and in number one, a man's burns save a baby."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "dosbombas/wiki-atomic-bombings-of-hiroshima-8",
+   "credito": [
+    "Foto real · Hiroshima y Nagasaki, agosto de 1945",
+    "Real photo · Hiroshima and Nagasaki, August 1945"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ],
+   "cap": [
+    "1",
+    [
+     "EL HOMBRE DE LAS DOS BOMBAS",
+     "THE MAN OF THE TWO BOMBS"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "dosbombas/r-maleta",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "6 DE AGOSTO DE 1945",
+    "AUGUST 6, 1945"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "dosbombas/wiki-atomic-bombings-of-hiroshima-6",
+   "credito": [
+    "Foto real · Hiroshima antes de la bomba",
+    "Real photo · Hiroshima before the bomb"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 2,
+   "f": "dosbombas/r-avion",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "8:15",
+    "8:15 A.M."
+   ]
+  },
+  {
+   "l": 3,
+   "f": "dosbombas/hiroshima-atomic-cloud-1",
+   "credito": [
+    "Foto real · Hiroshima, 6/8/1945",
+    "Real photo · Hiroshima, August 6, 1945"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "dosbombas/hiroshima-atomic-cloud-4",
+   "credito": [
+    "Foto real · Hiroshima, 6/8/1945 · Masami Oki",
+    "Real photo · Hiroshima, August 6, 1945 · Masami Oki"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 4,
+   "f": "dosbombas/r-refugio",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 5,
+   "f": "dosbombas/hiroshima-aftermath-1945-1",
+   "credito": [
+    "Foto real · Hiroshima después de la bomba",
+    "Real photo · Hiroshima after the bomb"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "der"
+  },
+  {
+   "l": 5,
+   "f": "dosbombas/r-tren",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 6,
+   "f": "dosbombas/category-atomic-bombing-of-nagasak-3",
+   "credito": [
+    "Foto real · Nagasaki, 1945",
+    "Real photo · Nagasaki, 1945"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "entra",
+   "cartel": [
+    "NAGASAKI",
+    "NAGASAKI"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "dosbombas/r-jefe",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.55,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "9 DE AGOSTO",
+    "AUGUST 9"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "dosbombas/r-oficina",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.6
+  },
+  {
+   "l": 8,
+   "f": "dosbombas/r-oficina",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.25,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0.6
+    ]
+   ]
+  },
+  {
+   "l": 9,
+   "f": "dosbombas/hiroshima-atomic-cloud-1",
+   "credito": [
+    "Foto real · la nube de Hiroshima, 6/8/1945",
+    "Real photo · the Hiroshima cloud, August 6, 1945"
+   ],
+   "y": 0.62,
+   "z": 1.2,
+   "mov": "sale"
+  },
+  {
+   "l": 10,
+   "f": "dosbombas/category-atomic-bombing-of-nagasak-3",
+   "credito": [
+    "Foto real · Nagasaki, 1945",
+    "Real photo · Nagasaki, 1945"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  },
+  {
+   "l": 10,
+   "f": "dosbombas/category-atomic-bombing-of-nagasak-11",
+   "credito": [
+    "Foto real · grullas por la paz, Nagasaki",
+    "Real photo · peace cranes, Nagasaki"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 11,
+   "f": "dosbombas/category-atomic-bombing-of-nagasak-11",
+   "credito": [
+    "Foto real · grullas por la paz, Nagasaki",
+    "Real photo · peace cranes, Nagasaki"
+   ],
+   "y": 0.5,
+   "z": 1.3,
+   "mov": "der"
+  },
+  {
+   "l": 12,
+   "f": "dosbombas/r-viejo",
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "cartel": [
+    "VIVIÓ 93 AÑOS",
+    "HE LIVED TO 93"
+   ]
+  },
+  {
+   "l": 12,
+   "f": "dosbombas/wiki-hiroshima-peace-memorial-7",
+   "credito": [
+    "Foto real · Hiroshima hoy · Oilstreet (CC BY 2.5)",
+    "Real photo · Hiroshima today · Oilstreet (CC BY 2.5)"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.5
+  },
+  {
+   "l": 13,
+   "f": "dosbombas/wiki-hiroshima-peace-memorial-5",
+   "credito": [
+    "Foto real · Hiroshima hoy · SElefant (CC BY-SA 3.0)",
+    "Real photo · Hiroshima today · SElefant (CC BY-SA 3.0)"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq"
+  }
+ ]
+}

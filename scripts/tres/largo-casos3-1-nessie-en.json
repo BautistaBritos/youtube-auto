@@ -1,0 +1,27 @@
+{
+ "id": "largo-casos3-1-nessie-en",
+ "channel": "misterios-en",
+ "lang": "en",
+ "title": "THE LOCH NESS PHOTO",
+ "escena": "fotos",
+ "plan": "casos3-1-nessie",
+ "lineas": [
+  "Number five. The most famous photo of Loch Ness.",
+  "The loch is in the north of Scotland. It is long, narrow and very dark, and in some places it is more than seven hundred feet deep.",
+  "In nineteen thirty-three, a local newspaper reports that a couple saw something huge moving in the water. And monster fever begins.",
+  "The Daily Mail hires a big game hunter, Marmaduke Wetherell. Within days, he finds giant footprints on the shore.",
+  "A museum in London examines them. They came from a hippopotamus foot. A stuffed one.",
+  "The hunter is ridiculed in every newspaper. And according to his family, he swore revenge: if they want a monster, we'll give them a monster.",
+  "His stepson gets a toy submarine, sticks on a neck and a head made of putty, and they set it afloat.",
+  "So that people believe it, a respected London doctor presents the photo. That's why it's known as the surgeon's photo.",
+  "For sixty years it was the great proof. Until the stepson, at around ninety, told the truth.",
+  "A few years ago, scientists searched for traces of DNA in more than two hundred samples of water from the loch. What did they find? A huge number of eels. And no monster.",
+  "So the most famous monster in the world owes its photo to one offended man, and a toy."
+ ],
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "-1%"
+  ]
+ ]
+}

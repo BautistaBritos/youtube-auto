@@ -1,0 +1,26 @@
+{
+ "id": "largo-casos3-2-monalisa-es",
+ "channel": "misterios-es",
+ "lang": "es",
+ "title": "EL ROBO DE LA MONA LISA",
+ "escena": "fotos",
+ "plan": "casos3-2-monalisa",
+ "lineas": [
+  "Número cuatro. El robo de la Mona Lisa.",
+  "Lunes veintiuno de agosto de mil novecientos once. El Louvre está cerrado al público. Un hombre descuelga el cuadro, lo saca del marco, lo esconde bajo la ropa y se va caminando.",
+  "Nadie se da cuenta hasta el día siguiente. Los guardias ven el hueco, pero creen que se la llevaron para sacarle fotos.",
+  "El que preguntó fue un pintor, Louis Béroud, que iba siempre a retratar esa sala. Este cuadro es suyo.",
+  "Cuando el museo vuelve a abrir, pasa algo rarísimo: miles de personas hacen fila para mirar la pared vacía. Entre ellos, un joven Franz Kafka.",
+  "La policía mete preso al poeta Apollinaire, e interroga a su amigo, un tal Pablo Picasso. Ninguno de los dos había sido.",
+  "Lo increíble es que también hablaron con el ladrón. Se llamaba Vincenzo Peruggia, y había trabajado en el museo. Hasta había ayudado a hacer el vidrio que protegía el cuadro. Le creyeron.",
+  "Más de dos años después, le ofrece el cuadro a un anticuario de Florencia. Lo había tenido todo ese tiempo en su pieza de París, en un baúl.",
+  "El director de los Uffizi confirma que es la verdadera, y lo detienen. Peruggia dice que solo quería devolverla a Italia.",
+  "Estuvo preso menos de un año. Y la Mona Lisa, que antes conocían sobre todo los expertos, volvió convertida en el cuadro más famoso del mundo."
+ ],
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+4%"
+  ]
+ ]
+}

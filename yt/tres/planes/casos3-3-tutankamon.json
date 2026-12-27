@@ -1,0 +1,228 @@
+{
+ "dir": "/previews/material/",
+ "cola": 0.75,
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "tutankamon/tutankhamun-mask-1",
+   "credito": [
+    "Máscara de Tutankamón",
+    "Mask of Tutankhamun"
+   ],
+   "y": 0.6,
+   "z": 1.05,
+   "mov": "entra",
+   "fx": [
+    [
+     "golpe_grave",
+     0.12,
+     0
+    ]
+   ],
+   "cap": [
+    "3",
+    [
+     "LA MALDICIÓN DE TUTANKAMÓN",
+     "THE CURSE OF TUTANKHAMUN"
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tutankamon/burton-tutankhamun-tomb-photograph-1",
+   "credito": [
+    "Foto real · Valle de los Reyes, 1922",
+    "Real photo · Valley of the Kings, 1922"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der",
+   "cartel": [
+    "NOVIEMBRE DE 1922",
+    "NOVEMBER 1922"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "tutankamon/lord-carnarvon-1",
+   "credito": [
+    "Foto real · Lord Carnarvon",
+    "Real photo · Lord Carnarvon"
+   ],
+   "y": 0.6,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 2,
+   "f": "tutankamon/tutankhamun-tomb-harry-burton-1",
+   "credito": [
+    "Foto real · la excavación, 1922",
+    "Real photo · the excavation, 1922"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq"
+  },
+  {
+   "l": 3,
+   "f": "tutankamon/tutankhamun-antechamber-1",
+   "credito": [
+    "Foto real · la tumba, 1922 · Harry Burton",
+    "Real photo · the tomb, 1922 · Harry Burton"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "fx": [
+    [
+     "brillo",
+     0.08,
+     0
+    ]
+   ],
+   "cartel": [
+    "COSAS MARAVILLOSAS",
+    "WONDERFUL THINGS"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "tutankamon/tutankhamun-antechamber-2",
+   "credito": [
+    "Foto real · la tumba, 1922 · Harry Burton",
+    "Real photo · the tomb, 1922 · Harry Burton"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der",
+   "cartel": [
+    "+5.000 OBJETOS",
+    "5,000+ OBJECTS"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "tutankamon/burton-tutankhamun-tomb-photograph-2",
+   "credito": [
+    "Foto real · sacando los objetos, 1922",
+    "Real photo · carrying out the objects, 1922"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq",
+   "a": 0.55
+  },
+  {
+   "l": 5,
+   "f": "tutankamon/mosquito-macro-3",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra"
+  },
+  {
+   "l": 5,
+   "f": "tutankamon/straight-razor-vintage-2",
+   "credito": [
+    "Foto ilustrativa",
+    "Illustrative photo"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.45
+  },
+  {
+   "l": 6,
+   "f": "tutankamon/carter-carnarvon-evelyn-herbert-19-1",
+   "credito": [
+    "Foto real · Carnarvon, Evelyn y Carter, 1922",
+    "Real photo · Carnarvon, Evelyn and Carter, 1922"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "izq"
+  },
+  {
+   "l": 6,
+   "f": "tutankamon/tuts-tomb-opened-1",
+   "credito": [
+    "Foto real · The Times, 1925",
+    "Real photo · The Times, 1925"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "entra",
+   "a": 0.55,
+   "cartel": [
+    "LA MALDICIÓN",
+    "THE CURSE"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "tutankamon/kv62-3",
+   "credito": [
+    "Foto real · la tumba hoy",
+    "Real photo · the tomb today"
+   ],
+   "y": 0.5,
+   "z": 1.05,
+   "mov": "der"
+  },
+  {
+   "l": 8,
+   "f": "tutankamon/kv62-2",
+   "credito": [
+    "Foto real · la tumba hoy",
+    "Real photo · the tomb today"
+   ],
+   "y": 0.5,
+   "z": 1.0,
+   "mov": "izq",
+   "cartel": [
+    "70 AÑOS DE PROMEDIO",
+    "AVERAGE AGE: 70"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "tutankamon/carter-carnarvon-evelyn-herbert-19-1",
+   "credito": [
+    "Foto real · Carnarvon, Evelyn y Carter, 1922",
+    "Real photo · Carnarvon, Evelyn and Carter, 1922"
+   ],
+   "y": 0.62,
+   "z": 1.45,
+   "mov": "entra",
+   "a": 0.55
+  },
+  {
+   "l": 9,
+   "f": "tutankamon/howard-carter-tutankhamun-3",
+   "credito": [
+    "Foto real · Howard Carter, c. 1924",
+    "Real photo · Howard Carter, c. 1924"
+   ],
+   "y": 0.65,
+   "z": 1.0,
+   "mov": "entra"
+  }
+ ]
+}
