@@ -2,6 +2,14 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-27 · 👍0 · «¿Vos qué creés que fue?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La epidemia de baile de 1518: cientos no podían parar #short](https://youtu.be/iI8mDThhX98)
+- **stickman-en** 2026-12-27 · 👍0 · «Would you work there for bread and beer, yes or no?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Slaves Didn't Build the Pyramids: A Horse Found the Proof #s](https://youtu.be/PNC5eib7zFo)
+- **futbol-en** 2026-12-27 · 👍0 · «Was Higuita a genius or just crazy?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Higuita's Scorpion Kick: The Craziest Save Didn't Count #sho](https://youtu.be/dMRkV_h4_EE)
+- **anime-es** 2026-12-27 · 👍0 · «¿Vos la veías de chico? ¿Quién era tu favorito?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Por qué la cancha de los Supercampeones no terminaba nunca #](https://youtu.be/ujeHNVDYOKM)
 - **futbol-es** 2026-12-27 · 👍0 · «¿Higuita era un genio o estaba loco?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Higuita y el escorpión: la atajada más loca ni valía #shorts](https://youtu.be/NGKKd2Fbe4o)
 - **futbol-en** 2026-12-27 · 👍1 · «MARADONA THE BEST OF ALL TIMES 
