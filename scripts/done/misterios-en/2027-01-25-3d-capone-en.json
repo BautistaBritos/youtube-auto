@@ -78,5 +78,14 @@
       "plan": "capone"
     }
   ],
-  "publish_at": "2027-01-25T22:00:00Z"
+  "publish_at": "2027-01-25T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "zsZMoqbf7l0"
+    ],
+    "rendered_at": "2026-12-27T20:14:55Z",
+    "publish_at": {
+      "zsZMoqbf7l0": "2027-01-25T22:00:00Z"
+    }
+  }
 }
