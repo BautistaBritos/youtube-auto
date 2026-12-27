@@ -77,5 +77,14 @@
       "plan": "nessie"
     }
   ],
-  "publish_at": "2027-01-11T22:00:00Z"
+  "publish_at": "2027-01-11T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "xGeErvY_wmk"
+    ],
+    "rendered_at": "2026-12-27T02:29:55Z",
+    "publish_at": {
+      "xGeErvY_wmk": "2027-01-11T22:00:00Z"
+    }
+  }
 }
