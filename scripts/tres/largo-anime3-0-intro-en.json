@@ -1,0 +1,63 @@
+{
+ "id": "largo-anime3-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "A crocodile that sold two hundred million manga.",
+  "A Pokemon that nobody was supposed to find.",
+  "A villain based on real estate sharks.",
+  "And the longest five minutes in history.",
+  "Eight anime secrets that almost nobody knows, and they are all true.",
+  "From eight to one. And in number one, nobody knows who it is."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "cocodrilo",
+   "k": 0,
+   "d": 0.4,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "mew",
+   "k": 3,
+   "d": 1.4,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "freezer",
+   "k": 6,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "namek",
+   "k": 3,
+   "d": 0.8,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "onepunch",
+   "k": 2,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "cocodrilo",
+   "k": 2,
+   "d": 0.3,
+   "v": 0.7
+  }
+ ]
+}
