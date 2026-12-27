@@ -1,0 +1,284 @@
+{
+ "id": "2027-01-14-largo-stick3-es",
+ "channel": "stickman-es",
+ "engine": "tres",
+ "title": "33 mineros, el Niágara y el Sol: ¿cuánto durarías vos?",
+ "description": "¿Cuánto durarías a la deriva en el mar? ¿Y con setecientos metros de piedra arriba, como los 33 mineros de Chile? ¿Y en el techo de Chernóbil, donde los turnos eran de noventa segundos? Ocho lugares extremos, con los casos reales de los que volvieron para contarlo: el náufrago de los 438 días, la maestra que se tiró por el Niágara en un barril y la sonda que se acercó al Sol más que nadie. Las cifras de los lugares sin caso humano son cálculos aproximados. No intentes nada de esto. Escenas recreadas con muñecos 3D.",
+ "comment_q": "¿A cuántos de los ocho hubieras sobrevivido? Poné tu número.",
+ "hashtags": [
+  "#33mineros",
+  "#niagara",
+  "#chernobyl",
+  "#venus",
+  "#sol",
+  "#espacio",
+  "#supervivencia",
+  "#historia",
+  "#historiareal",
+  "#cuantodurarias",
+  "#datoscuriosos",
+  "#curiosidades",
+  "#stickman"
+ ],
+ "tags": [
+  "cuanto durarias",
+  "33 mineros",
+  "mineros de chile",
+  "cataratas del niagara",
+  "annie taylor",
+  "techo de chernobil",
+  "biorrobots",
+  "venus",
+  "fosa de las marianas",
+  "sonda parker",
+  "el sol",
+  "sentinel del norte",
+  "isla prohibida",
+  "naufrago 438 dias",
+  "jose salvador alvarenga",
+  "supervivencia",
+  "lugares mortales",
+  "historias reales",
+  "casos reales de supervivencia",
+  "chernobil",
+  "que pasa si",
+  "rescate de los 33",
+  "curiosidades del espacio",
+  "sobrevivir a todo",
+  "stickman vs la historia"
+ ],
+ "mini": {
+  "fotos": [
+   [
+    "stick-largo3/nia",
+    0.49,
+    0.55,
+    1.9
+   ],
+   [
+    "stick-largo3/sol",
+    0.5,
+    0.52,
+    1.35
+   ],
+   [
+    "stick-largo3/tec",
+    0.5,
+    0.62,
+    1.35
+   ]
+  ],
+  "texto": [
+   "¿CUÁNTO DURARÍAS?",
+   "8 LUGARES EXTREMOS"
+  ]
+ },
+ "thumbnail_text": "¿CUÁNTO DURARÍAS? 8 LUGARES EXTREMOS",
+ "publish_at": "2027-01-14T20:00:00Z",
+ "voz": [
+  "es-MX-JorgeNeural",
+  "+14%"
+ ],
+ "partes": [
+  {
+   "titulo": "Ocho lugares",
+   "audio": "previews/tres/voz/largo-stick3-0-intro-es/es-MX-JorgeNeural",
+   "escena": "montaje",
+   "monta": [
+    {
+     "l": 0,
+     "i": "mineros",
+     "k": 0,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 1,
+     "i": "niagara",
+     "k": 3,
+     "d": 1.6,
+     "v": 0.8
+    },
+    {
+     "l": 2,
+     "i": "techo",
+     "k": 5,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 3,
+     "i": "sol",
+     "k": 0,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 4,
+     "i": "venus",
+     "k": 1,
+     "d": 0,
+     "v": 0.8
+    },
+    {
+     "l": 5,
+     "i": "naufrago",
+     "k": 5,
+     "d": 2,
+     "v": 0.8
+    }
+   ],
+   "lineas": [
+    "¿Cuánto durarías con setecientos metros de piedra arriba?",
+    "¿Y cayendo por las cataratas del Niágara?",
+    "¿Y arriba del techo de Chernóbil?",
+    "¿Y a un paso del Sol?",
+    "Ocho lugares, y cada uno es más extremo que el anterior.",
+    "Y en varios, alguien volvió para contarlo."
+   ]
+  },
+  {
+   "titulo": "8. Perdido en el mar",
+   "audio": "previews/tres/voz/largo-stick3-1-naufrago-es/es-MX-JorgeNeural",
+   "escena": "naufrago",
+   "num": 8,
+   "lineas": [
+    "Número ocho. ¿Cuánto durarías perdido en el medio del mar?",
+    "Sin agua dulce, unos tres días. Y si tomás agua de mar, ¡todavía menos!",
+    "En dos mil doce, el pescador José Salvador Alvarenga salió de México, y una tormenta lo dejó sin motor.",
+    "Comía pescado crudo, aves y tortugas, y tomaba agua de lluvia.",
+    "Contaba el tiempo mirando la luna. Atención, que falta lo más increíble.",
+    "Cruzó casi todo el Pacífico a la deriva. A los cuatrocientos treinta y ocho días vio una isla, ¡y llegó nadando!",
+    "Fueron unos diez mil kilómetros, en una lancha. ¿Qué es lo que más extrañarías? Yo, una heladera.",
+    "Acá, por lo menos, había aire y cielo. En la que sigue, ni eso."
+   ]
+  },
+  {
+   "titulo": "7. Atrapado bajo tierra",
+   "audio": "previews/tres/voz/largo-stick3-2-mineros-es/es-MX-JorgeNeural",
+   "escena": "mineros",
+   "num": 7,
+   "lineas": [
+    "Número siete. ¿Cuánto durarías atrapado bajo tierra?",
+    "Chile, dos mil diez. Una mina se derrumba, y treinta y tres mineros quedan a setecientos metros de profundidad.",
+    "Afuera, nadie sabe si están vivos. Y adentro, casi no hay comida.",
+    "Cada dos días, cada uno come dos cucharadas de atún, un trago de leche y una galletita.",
+    "Así aguantan diecisiete días. Hasta que un taladro atraviesa el techo.",
+    "Y le atan un papel: Estamos bien en el refugio, los treinta y tres.",
+    "Atención, que falta lo más difícil: sacarlos.",
+    "Hicieron un pozo larguísimo, y bajaron una cápsula de cincuenta y cuatro centímetros de ancho. ¡Subían de a uno!",
+    "Y después de sesenta y nueve días bajo tierra, ¡salieron los treinta y tres, vivos!",
+    "¿Qué sería lo primero que comerías al salir? Yo, un asado entero.",
+    "Ahí abajo faltaba la luz. En la que sigue hay sol, hay playa... y hay flechas."
+   ]
+  },
+  {
+   "titulo": "6. La isla prohibida",
+   "audio": "previews/tres/voz/largo-stick3-3-sentinel-es/es-MX-JorgeNeural",
+   "escena": "sentinel",
+   "num": 6,
+   "lineas": [
+    "Número seis. ¿Cuánto durarías en la isla más prohibida del mundo?",
+    "Se llama Sentinel del Norte, y está en la India. Ahí vive un pueblo que no quiere visitas. De nadie.",
+    "Acercarte es ilegal: tenés que quedarte a más de cinco kilómetros.",
+    "En dos mil cuatro, después del tsunami, mandaron un helicóptero a ver si estaban vivos. ¿La respuesta? ¡Un flechazo!",
+    "Dos años después, dos pescadores se durmieron en su bote. La corriente los llevó a la isla. Nunca volvieron.",
+    "Suscribite, que el verdadero peligro no es el que pensás.",
+    "En dos mil dieciocho, un joven llegó a escondidas. El primer día lo echaron a flechazos. Al otro día volvió... y no salió más.",
+    "Pero ojo: el peligro sos vos. Viven tan aislados, que un simple virus tuyo podría matarlos a todos.",
+    "Por eso la India decidió dejarlos en paz.",
+    "¿Vos te acercarías? Yo, ni en foto.",
+    "En esa isla no te dejan entrar. En la que sigue, te mandan. Y con una pala."
+   ]
+  },
+  {
+   "titulo": "5. El techo de Chernóbil",
+   "audio": "previews/tres/voz/largo-stick3-4-techo-es/es-MX-JorgeNeural",
+   "escena": "techo",
+   "num": 5,
+   "lineas": [
+    "Número cinco. ¿Cuánto durarías en el techo de Chernóbil?",
+    "En mil novecientos ochenta y seis, quedó cubierto de pedazos del reactor. Y había que sacarlos ya.",
+    "Primero mandaron robots. Y la radiación les quemó los circuitos.",
+    "Entonces subieron soldados. Con una pala y un delantal de plomo hecho a mano.",
+    "¿Cuánto tiempo tenían? ¡Noventa segundos! Atención, y contá conmigo.",
+    "Salís corriendo. Cargás un pedazo de grafito. Lo tirás al agujero del reactor. ¡Y afuera! Que ya sube otro.",
+    "Así pasaron más de tres mil hombres. Les decían los biorrobots.",
+    "¿Vos hubieras subido? Sí o no. Comentalo.",
+    "Acá tenías noventa segundos. En la que sigue, la caída dura unos tres."
+   ]
+  },
+  {
+   "titulo": "4. Las cataratas del Niágara",
+   "audio": "previews/tres/voz/largo-stick3-5-niagara-es/es-MX-JorgeNeural",
+   "escena": "niagara",
+   "num": 4,
+   "lineas": [
+    "Número cuatro. ¿Cuánto durarías cayendo por las cataratas del Niágara?",
+    "Son cincuenta y un metros. Como caer de un edificio de diecisiete pisos, con un río encima.",
+    "En mil novecientos uno, una maestra dijo: yo me animo. Se llamaba Annie Taylor, y ese día cumplía sesenta y tres años.",
+    "Se metió en un barril, con un colchón adentro... ¡y se tiró!",
+    "Atención, que no te imaginás cómo terminó.",
+    "¡Salió viva! Apenas con un corte en la cabeza. Fue la primera persona en lograrlo.",
+    "Ella quería hacerse rica. Pero su representante le robó el barril, y murió pobre.",
+    "Y en mil novecientos sesenta, cayó un nene de siete años. Sin barril. ¡Solo con un chaleco salvavidas! Y también se salvó.",
+    "Pero ojo: otros no tuvieron esa suerte.",
+    "¿Barril, o chaleco salvavidas? Elegí uno.",
+    "De ahí volvió gente. De la que sigue, nadie. Porque todavía no fue nadie."
+   ]
+  },
+  {
+   "titulo": "3. Venus",
+   "audio": "previews/tres/voz/largo-stick3-6-venus-es/es-MX-JorgeNeural",
+   "escena": "venus",
+   "num": 3,
+   "lineas": [
+    "Número tres. ¿Cuánto durarías en Venus?",
+    "El suelo está a cuatrocientos sesenta grados. Ahí, el plomo es sopa.",
+    "Y el aire te aplasta como si estuvieras a novecientos metros bajo el mar.",
+    "¿Vos, sin traje? Menos de un minuto, según un cálculo de la Universidad de Leicester.",
+    "En mil novecientos ochenta y dos bajó un robot soviético, hecho para aguantar media hora. Atención, que ahora viene lo increíble.",
+    "¡Aguantó ciento veintisiete minutos! Y mandó las primeras fotos en color de Venus.",
+    "Y sí, ahí llueve ácido. Pero hace tanto calor que se evapora antes de tocar el piso.",
+    "¿Vos a dónde irías, a Marte o a Venus? Comentalo.",
+    "Y si eso te pareció mucha presión, esperá a la que sigue. Es acá, en la Tierra."
+   ]
+  },
+  {
+   "titulo": "2. La fosa de las Marianas",
+   "audio": "previews/tres/voz/largo-stick3-7-fosa-es/es-MX-JorgeNeural",
+   "escena": "fosa",
+   "num": 2,
+   "lineas": [
+    "Número dos. ¿Cuánto durarías en el fondo del mar, sin submarino?",
+    "Fosa de las Marianas: casi once kilómetros para abajo. ¡Si metés el Everest adentro, queda tapado!",
+    "A los diez metros ya te aprietan los oídos. A los doscientos, casi no queda luz.",
+    "El récord con tanque es de trescientos treinta y dos metros. Bajar le llevó quince minutos. ¿Y subir? ¡Más de trece horas!",
+    "Atención, y seguí bajando. En el fondo, es como tener un auto apoyado en cada uña.",
+    "O sea que no durarías ni un segundo. ¿Y sabés qué? Ahí abajo hay vida: ¡unos bichitos parecidos a los camarones!",
+    "Muy poca gente llegó, y siempre adentro de una bola de acero. ¿Vos bajarías, sí o no? Yo, ni loco.",
+    "Y del lugar más oscuro de todos, nos vamos al más brillante."
+   ]
+  },
+  {
+   "titulo": "1. El Sol",
+   "audio": "previews/tres/voz/largo-stick3-8-sol-es/es-MX-JorgeNeural",
+   "escena": "sol",
+   "num": 1,
+   "lineas": [
+    "Y la número uno. ¿Cuánto durarías cerca del Sol?",
+    "Salís con un traje espacial común. Aguanta unos ciento veinte grados.",
+    "Solo por el calor, podrías acercarte a unos cinco millones de kilómetros. Ahí, el Sol se ve treinta veces más grande.",
+    "Pero no llegás. La radiación podría matarte mucho antes, a mitad de camino.",
+    "Atención, que algo sí llegó.",
+    "En dos mil veinticuatro, la sonda Parker pasó a seis millones de kilómetros del Sol.",
+    "Iba a casi setecientos mil por hora. ¡Así, de Buenos Aires a Madrid tardás menos de un minuto!",
+    "Su escudo llega a casi mil grados. ¿Y atrás del escudo? ¡Veintinueve! Como un día de playa.",
+    "¿El Sol, Venus o un agujero negro? ¿Y a cuántos de los ocho hubieras sobrevivido? Poné tu número en los comentarios.",
+    "Ponete protector solar, y suscribite: muy pronto te mando a un lugar peor."
+   ]
+  }
+ ],
+ "segments": [],
+ "shorts": []
+}
