@@ -2,6 +2,12 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-27 · 👍0 · «¿A dónde vamos en el próximo: Marte, Chernóbil o el Sáhara?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías en la cima del Everest sin oxígeno? #shorts](https://youtu.be/7oTHxOfm94g)
+- **stickman-en** 2026-12-27 · 👍0 · «Where do we go next: Mars, Chernobyl or the Sahara?
+👇 And comment what you want to see next: we make the most requested ones.» — en [How Long Would You Last on Top of Everest Without Oxygen? #s](https://youtu.be/V3SK6QMXbQI)
+- **misterios-es** 2026-12-27 · 👍0 · «¿La llave pudo salvar al Titanic o es una leyenda?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [5 casos reales que cuesta creer: Titanic, Einstein y Chaplin](https://youtu.be/nCgGjj6HenA)
 - **anime-es** 2026-12-27 · 👍0 · «👍👍👍👍» — en [Por qué la cancha de los Supercampeones no terminaba nunca #](https://youtu.be/ujeHNVDYOKM)
 - **anime-en** 2026-12-27 · 👍0 · «Did you watch it as a kid? Who was your favorite?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Why the Pitch in Captain Tsubasa Never Seemed to End #shorts](https://youtu.be/B3uhUBzTug4)
