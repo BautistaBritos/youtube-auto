@@ -1,0 +1,28 @@
+{
+ "id": "capone-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "title": "Al Capone era intocable... y cayó por no pagar impuestos",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Al Capone no cayó por matar. Cayó por esto.",
+  "Chicago, años veinte. Todos saben que es el jefe de la mafia. Pero nadie lo puede probar.",
+  "Hasta tiene un comedor gratis para los desocupados, y muchos lo quieren.",
+  "Pero un agente revisa sus cuentas, y encuentra un detalle: ¡llevaba años sin pagar impuestos!",
+  "Van a juicio. Y el agente descubre algo peor: Capone ya tiene la lista del jurado.",
+  "Suscribite, porque lo que hace el juez es genial.",
+  "El día del juicio, a último momento, ¡cambia el jurado entero!",
+  "Octubre de mil novecientos treinta y uno: once años de cárcel.",
+  "Termina en Alcatraz, con el número ochenta y cinco. Tocando el banjo, en la banda de los presos.",
+  "Sale enfermo, y muere en mil novecientos cuarenta y siete, sin poder.",
+  "¿A vos te parece justo? Comentalo.",
+  "Porque, aunque suene increíble:"
+ ],
+ "plan": "capone"
+}
