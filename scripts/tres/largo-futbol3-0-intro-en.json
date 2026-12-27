@@ -1,0 +1,63 @@
+{
+ "id": "largo-futbol3-0-intro-en",
+ "escena": "montaje",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+7%"
+  ]
+ ],
+ "lineas": [
+  "One leg that saved a World Cup.",
+  "A moth that comforted Cristiano.",
+  "A world champion on the floor, because of Messi.",
+  "And a goal that changed a title in one second.",
+  "Eight football stories that sound made up, and really happened.",
+  "From eight to one. And in number one, Messi gives a baby a bath."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "dibu",
+   "k": 4,
+   "d": 1.6,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "polilla",
+   "k": 3,
+   "d": 0.6,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "boateng",
+   "k": 3,
+   "d": 1.0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "aguero",
+   "k": 5,
+   "d": 0.6,
+   "v": 0.9
+  },
+  {
+   "l": 4,
+   "i": "siuu",
+   "k": 2,
+   "d": 0.4,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "banera",
+   "k": 2,
+   "d": 3.4,
+   "v": 0.7
+  }
+ ]
+}
