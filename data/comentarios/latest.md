@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-27 · 👍0 · «Was it the worst deal in movie history?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Sony Turned Down Almost All of Marvel for $25 Million #short](https://youtu.be/jef_obuLd0g)
 - **anime-es** 2026-12-27 · 👍0 · «¿Fue el peor negocio de la historia del cine?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Sony rechazó a casi todo Marvel por 25 millones de dólares #](https://youtu.be/uQqLS4VNR68)
 - **anime-en** 2026-12-26 · 👍0 · «Which one are you picking, gray or green?
