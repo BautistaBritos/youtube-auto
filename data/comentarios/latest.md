@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-27 · 👍0 · «👍👍👍👍» — en [Por qué la cancha de los Supercampeones no terminaba nunca #](https://youtu.be/ujeHNVDYOKM)
 - **anime-en** 2026-12-27 · 👍0 · «Did you watch it as a kid? Who was your favorite?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Why the Pitch in Captain Tsubasa Never Seemed to End #shorts](https://youtu.be/B3uhUBzTug4)
 - **stickman-es** 2026-12-27 · 👍0 · «¿Vos qué creés que fue?
@@ -48,7 +49,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 👇 And comment what you want to see next: we make the most requested ones.» — en [The 10-Year-Old Girl Who Saved 100 People From a Tsunami #sh](https://youtu.be/yjvpGJ9QWLo)
 - **misterios-es** 2026-12-26 · 👍0 · «¿Vos sabías que si el mar se retira hay que correr?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La nena de 10 años que salvó a 100 personas del tsunami #sho](https://youtu.be/OHdZTLP2kEc)
-- **futbol-en** 2026-12-25 · 👍0 · «Rigoberto Rivas pls!!!!» — en [The Hand of God in 3D: was Maradona a genius or a cheat? #sh](https://youtu.be/nvDQeJ2Iunw)
+- **futbol-en** 2026-12-25 · 👍1 · «Rigoberto Rivas pls!!!!» — en [The Hand of God in 3D: was Maradona a genius or a cheat? #sh](https://youtu.be/nvDQeJ2Iunw)
 - **anime-en** 2026-12-25 · 👍0 · «Did you know the flash was Pikachu's attack?
 👇 And comment what you want to see next: we make the most requested ones.» — en [The Pokémon Episode That Sent Hundreds of Kids to the Hospit](https://youtu.be/VvJbstkJ21E)
 - **stickman-es** 2026-12-25 · 👍0 · «¿A qué desastre sobrevivimos en el próximo: Pompeya, el Everest o Marte?
