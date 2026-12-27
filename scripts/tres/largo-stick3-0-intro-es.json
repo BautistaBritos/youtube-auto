@@ -1,0 +1,63 @@
+{
+ "id": "largo-stick3-0-intro-es",
+ "escena": "montaje",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías con setecientos metros de piedra arriba?",
+  "¿Y cayendo por las cataratas del Niágara?",
+  "¿Y arriba del techo de Chernóbil?",
+  "¿Y a un paso del Sol?",
+  "Ocho lugares, y cada uno es más extremo que el anterior.",
+  "Y en varios, alguien volvió para contarlo."
+ ],
+ "monta": [
+  {
+   "l": 0,
+   "i": "mineros",
+   "k": 2,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 1,
+   "i": "niagara",
+   "k": 3,
+   "d": 1.6,
+   "v": 0.8
+  },
+  {
+   "l": 2,
+   "i": "techo",
+   "k": 5,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 3,
+   "i": "sol",
+   "k": 0,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 4,
+   "i": "venus",
+   "k": 1,
+   "d": 0,
+   "v": 0.8
+  },
+  {
+   "l": 5,
+   "i": "naufrago",
+   "k": 5,
+   "d": 2,
+   "v": 0.8
+  }
+ ]
+}

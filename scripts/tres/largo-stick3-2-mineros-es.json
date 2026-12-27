@@ -1,0 +1,25 @@
+{
+ "id": "largo-stick3-2-mineros-es",
+ "escena": "mineros",
+ "lang": "es",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Número siete. ¿Cuánto durarías atrapado bajo tierra?",
+  "Chile, dos mil diez. Una mina se derrumba, y treinta y tres mineros quedan a setecientos metros de profundidad.",
+  "Afuera, nadie sabe si están vivos. Y adentro, casi no hay comida.",
+  "Cada dos días, cada uno come dos cucharadas de atún, un trago de leche y una galletita.",
+  "Así aguantan diecisiete días. Hasta que un taladro atraviesa el techo.",
+  "Y le atan un papel: Estamos bien en el refugio, los treinta y tres.",
+  "Atención, que falta lo más difícil: sacarlos.",
+  "Hicieron un pozo larguísimo, y bajaron una cápsula de cincuenta y cuatro centímetros de ancho. ¡Subían de a uno!",
+  "Y después de sesenta y nueve días bajo tierra, ¡salieron los treinta y tres, vivos!",
+  "¿Qué sería lo primero que comerías al salir? Yo, un asado entero.",
+  "Ahí abajo faltaba la luz. En la que sigue hay sol, hay playa... y hay flechas."
+ ],
+ "num": 7
+}
