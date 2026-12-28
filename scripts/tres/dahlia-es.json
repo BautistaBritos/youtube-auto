@@ -1,0 +1,27 @@
+{
+ "id": "dahlia",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "title": "Dalia Negra: 80 años después, nadie sabe quién la mató",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Dalia Negra: ochenta años después, nadie sabe quién la mató.",
+  "Enero de 1947, Los Ángeles. Encuentran el cuerpo de una mujer, y nadie sabe quién es.",
+  "La policía manda sus huellas a Washington, por una especie de fax antiguo.",
+  "Cincuenta y seis minutos después, el FBI tiene un nombre: Elizabeth Short. Tenía veintidós años.",
+  "Los diarios la llamaron la Dalia Negra, y el caso fue tapa todos los días.",
+  "Suscribite, porque acá todo se complica.",
+  "Decenas de personas dijeron: fui yo. Eran confesiones falsas.",
+  "Investigaron a más de ciento cincuenta sospechosos. Nunca acusaron a nadie.",
+  "Y hoy, el caso sigue abierto.",
+  "¿Se va a resolver algún día? Comentá qué pensás.",
+  "Porque, por ahora:"
+ ],
+ "plan": "dahlia"
+}
