@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-30-3d-violetc-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "La mujer que sobrevivió al Titanic y a sus dos hermanos",
+  "description": "Violet Jessop nació en Argentina, cerca de Bahía Blanca, en 1887. Era camarera a bordo del Olympic cuando chocó con el crucero Hawke en 1911, se salvó del Titanic en 1912 con un bebé en brazos, y en 1916 era enfermera en el Britannic, el tercer barco gemelo, cuando se hundió por una mina. Saltó del bote para que no la agarraran las hélices y se golpeó la cabeza: años más tarde supo que se había fracturado el cráneo. Y siguió trabajando en barcos.",
+  "comment_q": "¿Vos te subirías a un barco con Violet?",
+  "hashtags": [
+    "#titanic",
+    "#violetjessop",
+    "#britannic",
+    "#olympic",
+    "#barcos",
+    "#naufragio",
+    "#argentina",
+    "#casoreal",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "titanic",
+    "violet jessop",
+    "sobreviviente del titanic",
+    "britannic",
+    "olympic",
+    "mujer que sobrevivio al titanic y al britannic",
+    "la mujer insumergible",
+    "hermano del titanic",
+    "naufragio",
+    "argentina en el titanic",
+    "historia real",
+    "datos curiosos",
+    "curiosidades de la historia",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La mujer que sobrevivió al Titanic y a sus dos hermanos",
+      "hook": "¡SE SALVÓ TRES VECES!",
+      "description": "Violet Jessop nació en Argentina, cerca de Bahía Blanca, en 1887. Era camarera a bordo del Olympic cuando chocó con el crucero Hawke en 1911, se salvó del Titanic en 1912 con un bebé en brazos, y en 1916 era enfermera en el Britannic, el tercer barco gemelo, cuando se hundió por una mina. Saltó del bote para que no la agarraran las hélices y se golpeó la cabeza: años más tarde supo que se había fracturado el cráneo. Y siguió trabajando en barcos.",
+      "comment_q": "¿Vos te subirías a un barco con Violet?",
+      "escena": "violet",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+25%"
+      ],
+      "lineas": [
+        "Esta mujer sobrevivió al Titanic, ¡y también a su barco gemelo!",
+        "Violet Jessop nació en Argentina, y era camarera de barco.",
+        "Primero, el Olympic, hermano del Titanic: choca contra un buque de guerra. Se salva.",
+        "Al año siguiente, el Titanic. Un iceberg. La mandan a un bote, con un bebé en brazos. Se salva.",
+        "Años después es enfermera en el Britannic. ¡Y explota una mina! Suscribite, que falta lo peor.",
+        "Su bote va hacia las hélices. Salta al agua, y se golpea la cabeza.",
+        "¡Y se salva otra vez! Años más tarde, un médico le encontró el cráneo fracturado.",
+        "¿Y qué hizo? ¡Siguió trabajando en barcos! ¿Vos viajarías con ella?",
+        "Porque, aunque parezca mentira,"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2026-12-30T21:00:00Z",
+  "reemplaza": {
+    "id": "0jFDxSl2sd8",
+    "archivo": "scripts/done/stickman-es/2027-01-18-3d-violet-es.json"
+  }
+}
