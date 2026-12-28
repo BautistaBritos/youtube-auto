@@ -55,8 +55,8 @@ def main():
             yt = client(cred)
             for i in range(0, len(ids), 50):
                 for v in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", []):
+                    print(f"   {v['id']}: {v['status']['privacyStatus']}, fecha {v['status'].get('publishAt', 'ninguna')}")
                     if (v["status"].get("publishAt") or "9999")[:10] < str(dt.date.today() + dt.timedelta(days=365)):
-                        print(ch["id"])
                         saca_fecha(yt, v["id"], ch)
             print(f"{ch['id']}: {len(ids)} reemplazados revisados")
         except Exception as e:  # noqa: BLE001
