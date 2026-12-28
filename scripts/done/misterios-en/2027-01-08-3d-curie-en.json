@@ -50,7 +50,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Marie Curie's Notebooks Are Still Radioactive Today",
+      "title": "Marie Curie Is Buried in a Lead-Lined Coffin",
       "hook": "RADIOACTIVE!",
       "description": "Marie Curie's lab notebooks are kept at the National Library of France in lead-lined boxes, because they are still contaminated with radium, which takes about 1,600 years to lose half of its radioactivity. Marie and Pierre Curie discovered radium in 1898. She won the Nobel Prize in Physics in 1903 and in Chemistry in 1911, and died in 1934 of aplastic anemia. Photos: public domain, Nobel Foundation, Smithsonian, Henri Manuel and Benjamin Couprie, via Wikimedia Commons. Some scenes are AI recreations, labelled on screen.",
       "comment_q": "Would you dare to touch Marie Curie's notebooks?",
@@ -85,5 +85,6 @@
     "publish_at": {
       "o_2Eiz_AloY": "2027-01-08T22:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

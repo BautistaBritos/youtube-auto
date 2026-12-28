@@ -50,7 +50,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Los cuadernos de Marie Curie todavía son radiactivos",
+      "title": "Marie Curie está enterrada en un ataúd con plomo",
       "hook": "¡RADIACTIVOS!",
       "description": "Los cuadernos de laboratorio de Marie Curie se guardan en la Biblioteca Nacional de Francia, en cajas con plomo, porque siguen contaminados con radio, que tarda unos 1.600 años en perder la mitad de su radiactividad. Marie y Pierre Curie descubrieron el radio en 1898. Ella ganó el Nobel de Física en 1903 y el de Química en 1911, y murió en 1934 de una anemia aplásica. Fotos: dominio público, Nobel Foundation, Smithsonian, Henri Manuel y Benjamin Couprie, vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
       "comment_q": "¿Vos te animarías a tocar los cuadernos de Marie Curie?",
@@ -85,5 +85,6 @@
     "publish_at": {
       "7gb56dYEwng": "2027-01-08T21:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

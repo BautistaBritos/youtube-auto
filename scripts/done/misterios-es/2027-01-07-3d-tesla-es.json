@@ -50,7 +50,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Tesla murió solo y el Gobierno se llevó todos sus papeles",
+      "title": "El tío de Trump revisó los papeles de Tesla cuando murió",
       "hook": "¿QUÉ HABÍA?",
       "description": "Nikola Tesla murió el 7 de enero de 1943 en la habitación 3327 del hotel New Yorker, a los 86 años. La Oficina de Custodia de Bienes Extranjeros se llevó sus cosas y las revisó John G. Trump, ingeniero del MIT y tío de Donald Trump. Su conclusión: eran ideas sobre todo especulativas, sin métodos que funcionaran. En 1952 sus pertenencias fueron a Belgrado, donde hoy está el Museo Nikola Tesla. Fotos: dominio público; placa: Spaceboyjosh (CC BY-SA 4.0); patentes: Museo Nikola Tesla (CC BY-SA 4.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
       "comment_q": "¿Vos creés que Tesla tenía de verdad un arma secreta?",
@@ -85,5 +85,6 @@
     "publish_at": {
       "HnKjNvyKMm0": "2027-01-07T21:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

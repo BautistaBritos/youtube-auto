@@ -51,7 +51,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El Hindenburg ardió en segundos, y la mayoría se salvó",
+      "title": "Hindenburg: el chico de 14 años que saltó del fuego",
       "hook": "¡SE SALVARON!",
       "description": "El 6 de mayo de 1937 el dirigible Hindenburg se incendió al llegar a Lakehurst, Nueva Jersey. Iban 97 personas a bordo y 62 sobrevivieron; murieron 35, más una persona en tierra. Werner Franz, de 14 años, trabajaba a bordo: lo empapó un tanque de agua, saltó por una compuerta y salió ileso. Fotos: Murray Becker (AP), Sam Shere, Gus Pasquarella, Wide World Photos y US Navy (dominio público); comedor: Bundesarchiv, Bild 147-0640, O. V. Stetten (CC BY-SA 3.0 de); interior: Nationaal Archief, vía Wikimedia Commons.",
       "comment_q": "¿Vos hubieras saltado?",
@@ -84,5 +84,6 @@
     "publish_at": {
       "50gnDP33j0A": "2026-12-29T21:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

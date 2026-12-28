@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Akira Called the Tokyo Olympics Thirty Years Early",
+      "title": "The Akira Sign That Wanted the Tokyo Olympics Cancelled",
       "hook": "TOKYO 2020",
       "description": "Akira came out in 1988 and shows a future Tokyo getting ready for the 2020 Olympic Games, with a sign that says 147 days to go and graffiti asking to cancel them. In 2013 Tokyo won the 2020 Games, and on February 28 of that year, 147 days before the opening, the phrase was trending in Japan. Original characters, city and sign; no footage from the movie.",
       "comment_q": "Coincidence or prediction?",
@@ -90,5 +90,5 @@
       "c_lqkUZxuLo": "2026-12-30T22:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

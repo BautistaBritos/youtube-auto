@@ -50,7 +50,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Tesla Died Alone, Then the Government Took His Papers",
+      "title": "Trump's Uncle Checked Nikola Tesla's Papers After He Died",
       "hook": "WHAT WAS INSIDE?",
       "description": "Nikola Tesla died on January 7, 1943 in room 3327 of the Hotel New Yorker, at 86. The Office of Alien Property took his belongings, and they were examined by John G. Trump, an MIT engineer and Donald Trump's uncle. His conclusion: mostly speculative ideas, with no workable methods. In 1952 his belongings went to Belgrade, home of today's Nikola Tesla Museum. Photos: public domain; plaque: Spaceboyjosh (CC BY-SA 4.0); patents: Nikola Tesla Museum (CC BY-SA 4.0), via Wikimedia Commons. Some scenes are AI recreations, labelled on screen.",
       "comment_q": "Do you think Tesla really had a secret weapon?",
@@ -85,5 +85,6 @@
     "publish_at": {
       "cv9QEIXgFGc": "2027-01-07T22:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

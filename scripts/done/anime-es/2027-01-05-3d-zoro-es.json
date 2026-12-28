@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El Zoro de One Piece existió, y terminó mucho peor",
+      "title": "El pirata real detrás de Zoro de One Piece (y su final)",
       "hook": "¡EXISTIÓ!",
       "description": "François l'Olonnais, el Olonés, fue un pirata francés del siglo XVII. En japonés su apodo suena Roronoa, el apellido que Eiichiro Oda le puso a Zoro en One Piece. Según las crónicas, sobrevivió a una emboscada haciéndose el muerto y escapó vestido de soldado; murió en 1669 en la zona de Panamá, y la leyenda dice que se lo comieron. Personajes propios; no hay imágenes del anime.",
       "comment_q": "¿Quién gana: Zoro o Mihawk?",
@@ -89,5 +89,5 @@
       "1wYLKqHoreQ": "2027-01-01T19:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

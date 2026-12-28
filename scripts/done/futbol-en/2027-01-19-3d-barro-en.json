@@ -48,7 +48,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Maradona Played in the Mud to Save a Little Boy's Life",
+      "title": "Maradona Defied Napoli to Save a Little Boy's Life",
       "hook": "IN THE MUD!",
       "description": "In 1985, while at Napoli, Diego Maradona played a charity match in Acerra, a poor town near Naples, to raise money for a little boy's surgery. The club did not want him to risk it, so he paid the insurance himself. It was raining, the pitch was pure mud, and he played as if it were a final.",
       "comment_q": "Which star would do that today?",
@@ -81,5 +81,5 @@
       "dPk0aiXN7ZQ": "2026-12-31T17:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

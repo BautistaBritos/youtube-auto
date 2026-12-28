@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Marco Polo Did Not Bring Pasta From China to Italy",
+      "title": "Who Made Up the Story That Marco Polo Brought Pasta?",
       "hook": "FAKE!",
       "description": "Marco Polo came back to Venice in 1295, but Italy was already eating pasta: in 1154 the geographer Al-Idrisi wrote that Trabia, in Sicily, was making it and exporting it, and in Genoa an inventory from 1279 mentions a basket of macaroni. The tale was made famous by a magazine for American pasta makers, the Macaroni Journal.",
       "comment_q": "Pasta with sauce or with butter?",
@@ -85,5 +85,5 @@
       "3M0iE9Tbfzw": "2027-01-09T17:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

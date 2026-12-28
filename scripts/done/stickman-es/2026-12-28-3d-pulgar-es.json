@@ -52,7 +52,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El pulgar abajo de los gladiadores: nadie sabe si existió",
+      "title": "Gladiador: el famoso pulgar abajo salió de un cuadro",
       "hook": "¿PULGAR ABAJO? NADIE SABE",
       "description": "Los textos romanos hablan de un pulgar girado (pollice verso), pero no aclaran hacia dónde. El pulgar abajo se hizo famoso por un cuadro de Jean-Léon Gérôme de 1872, el mismo que le mostraron a Ridley Scott antes de filmar Gladiador.",
       "comment_q": "¿El gladiador se salva o no? Votá",
@@ -84,5 +84,5 @@
       "It8FpcrcpkQ": "2027-01-02T16:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

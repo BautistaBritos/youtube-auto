@@ -49,7 +49,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "The Panenka Penalty Started With Bets for Chocolate",
+      "title": "Panenka's Penalty: From Chocolate Bets to Winning the Euros",
       "hook": "FOR CHOCOLATE!",
       "description": "Antonín Panenka used to stay after training taking penalties against his club's goalkeeper, Zdeněk Hruška, and they bet chocolate and beer. He kept losing, so he thought of chipping it softly down the middle, because the keeper always dives. On June 20, 1976, in the Euro final, he did it against Sepp Maier and Czechoslovakia beat West Germany. The dartboard story comes from Panenka himself. Scenes recreated with 3D characters; kits are approximate.",
       "comment_q": "Would you try a Panenka in a final?",
@@ -84,5 +84,5 @@
       "aBTqHCJtQeE": "2027-01-05T01:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

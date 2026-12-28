@@ -48,7 +48,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El penal a lo Panenka nació por unas apuestas de chocolate",
+      "title": "El penal de Panenka: de apostar chocolate a ganar la Eurocopa",
       "hook": "¡POR CHOCOLATE!",
       "description": "Antonín Panenka se quedaba después de entrenar pateando penales contra el arquero de su club, Zdeněk Hruška, y apostaban chocolate y cerveza. Como perdía seguido, pensó en picarla suave al medio, porque el arquero siempre se tira. El 20 de junio de 1976, en la final de la Eurocopa, la hizo ante Sepp Maier y Checoslovaquia le ganó a Alemania Federal. Lo de los dardos lo contó el propio Panenka. Escenas recreadas con muñecos 3D; la ropa es aproximada.",
       "comment_q": "¿Vos la picarías en una final?",
@@ -83,5 +83,5 @@
       "hQ5ZrNNwCro": "2027-01-05T01:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

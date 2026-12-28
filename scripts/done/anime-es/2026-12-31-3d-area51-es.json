@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Dos millones iban a correr como Naruto contra el Área 51",
+      "title": "La broma de Naruto que hizo reaccionar a la Fuerza Aérea",
       "hook": "2.000.000",
       "description": "En 2019, un joven creó en broma un evento para entrar al Área 51 corriendo como Naruto, y se anotaron unos dos millones de personas. La Fuerza Aérea de Estados Unidos pidió que nadie se acercara. A la puerta llegaron muy pocos, y uno pasó corriendo como Naruto atrás de un periodista, en vivo. Personajes propios; no hay imágenes del anime.",
       "comment_q": "¿Vos hubieras ido, sí o no?",
@@ -90,5 +90,5 @@
       "RLBHC84a4Oc": "2026-12-30T16:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

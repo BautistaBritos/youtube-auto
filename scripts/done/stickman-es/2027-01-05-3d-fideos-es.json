@@ -52,7 +52,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Marco Polo no llevó los fideos de China a Italia",
+      "title": "Quién inventó que Marco Polo trajo los fideos de China",
       "hook": "¡MENTIRA!",
       "description": "Marco Polo volvió a Venecia en 1295, pero en Italia ya se comía pasta: en 1154 el geógrafo Al-Idrisi escribió que en Trabia, Sicilia, la fabricaban y la exportaban, y en Génova un inventario de 1279 menciona una canasta de macarrones. El cuento lo hizo famoso una revista de fabricantes de fideos de Estados Unidos, el Macaroni Journal.",
       "comment_q": "¿Fideos con salsa o con manteca?",
@@ -84,5 +84,5 @@
       "wJ61RxV7CiY": "2027-01-03T16:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

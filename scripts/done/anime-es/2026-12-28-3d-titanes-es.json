@@ -54,7 +54,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Los titanes de Attack on Titan nacieron por un borracho",
+      "title": "El cliente borracho que inspiró Attack on Titan",
       "hook": "NACIERON POR UN BORRACHO",
       "description": "Hajime Isayama contó en la televisión japonesa que la idea de los titanes de Attack on Titan le surgió con un cliente borracho en el cibercafé donde trabajaba. La Shonen Jump lo rechazó y otra editorial publicó el manga, que vendió más de cien millones de copias. Personajes originales del canal.",
       "comment_q": "¿Qué titán te dio más miedo?",
@@ -89,5 +89,6 @@
     "publish_at": {
       "-B8sruoo0Rg": "2026-12-28T21:30:00Z"
     }
-  }
+  },
+  "update_title": true
 }

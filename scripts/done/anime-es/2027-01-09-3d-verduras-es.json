@@ -54,7 +54,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Los guerreros de Dragon Ball tienen nombre de verdura",
+      "title": "Vegeta, Broly y Goku: el chiste escondido en sus nombres",
       "hook": "¡VERDURAS!",
       "description": "Akira Toriyama armó los nombres de los saiyajin con verduras: Vegeta viene de vegetal, Kakaroto de carrot (zanahoria), Raditz de rabanito, Nappa del repollo chino y Broly del brócoli. Saiyajin sale de yasai, verdura en japonés, con las sílabas dadas vuelta. La familia de Freezer es todo frío, y la de Bulma, ropa interior. Personajes propios; no hay imágenes del anime.",
       "comment_q": "¿Cuál te sorprendió más?",
@@ -90,5 +90,5 @@
       "A0Nu0ZV9RWQ": "2027-01-03T21:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

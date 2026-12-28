@@ -55,7 +55,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "The Gladiator Thumbs Down: Nobody Knows If It Was Real",
+      "title": "Gladiator's Famous Thumbs Down Came From a Painting",
       "hook": "THUMBS DOWN? NOBODY KNOWS",
       "description": "Roman texts mention a turned thumb (pollice verso) but never say which way. The thumbs down became famous because of an 1872 painting by Jean-Léon Gérôme, the same one shown to Ridley Scott before he made Gladiator.",
       "comment_q": "Does the gladiator live or not? Vote",
@@ -87,5 +87,5 @@
       "OEzRZEFTrgE": "2027-01-07T17:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

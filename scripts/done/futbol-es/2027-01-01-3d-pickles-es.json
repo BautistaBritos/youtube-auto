@@ -50,7 +50,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Robaron la Copa del Mundo y la encontró un perro",
+      "title": "Pickles, el perro que encontró la Copa del Mundo robada",
       "hook": "¡LA ENCONTRÓ ÉL!",
       "description": "Londres, 1966: a cuatro meses del Mundial, alguien se roba la Copa Jules Rimet de una exposición. Una semana después, un perro llamado Pickles la encuentra envuelta en diario mientras paseaba con su dueño, David Corbett. En 1983 la robaron de nuevo, en Río de Janeiro, y nunca la recuperaron.",
       "comment_q": "¿Vos dónde creés que está la Copa: la fundieron o alguien la tiene?",
@@ -83,5 +83,5 @@
       "tQNXQvhF_xI": "2026-12-30T01:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

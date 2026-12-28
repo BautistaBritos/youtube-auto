@@ -52,7 +52,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "The Hindenburg Burned in Seconds, and Most People Survived",
+      "title": "Hindenburg: The 14-Year-Old Who Jumped Out of the Fire",
       "hook": "THEY SURVIVED!",
       "description": "On May 6, 1937, the airship Hindenburg caught fire as it reached Lakehurst, New Jersey. There were 97 people on board and 62 survived; 35 died, plus one person on the ground. Werner Franz, 14, worked on board: a water tank soaked him, he jumped through a hatch and walked away unharmed. Photos: Murray Becker (AP), Sam Shere, Gus Pasquarella, Wide World Photos and US Navy (public domain); dining room: Bundesarchiv, Bild 147-0640, O. V. Stetten (CC BY-SA 3.0 de); interior: Nationaal Archief, via Wikimedia Commons.",
       "comment_q": "Would you have jumped?",
@@ -85,5 +85,6 @@
     "publish_at": {
       "EYJE6jtv2hk": "2026-12-29T22:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

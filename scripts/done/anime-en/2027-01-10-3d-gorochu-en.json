@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Pikachu Had One More Evolution, and It Got Deleted",
+      "title": "Gorochu: The Pikachu Evolution That Pokémon Deleted",
       "hook": "DELETED!",
       "description": "Atsuko Nishida, the designer of Pikachu, revealed in 2018 that after Raichu there was going to be Gorochu, with fangs and two horns. Ken Sugimori explained it was cut for game balance, not for its looks. Nishida also said Pikachu started as a daifuku with ears, and that the cheeks come from squirrels. Original creatures; no Pokemon footage.",
       "comment_q": "Would you have liked to see it in the game?",
@@ -89,5 +89,5 @@
       "FtJqOxVGzSc": "2027-01-04T17:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

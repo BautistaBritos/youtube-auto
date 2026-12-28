@@ -47,7 +47,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Maradona jugó en el barro para salvarle la vida a un nene",
+      "title": "Maradona desobedeció al Napoli para salvar a un nene",
       "hook": "¡EN EL BARRO!",
       "description": "En 1985, con el Napoli, Diego Maradona jugó un partido a beneficio en Acerra, un pueblo humilde cerca de Nápoles, para juntar plata para la operación de un nene. El club no quería que se arriesgara y él pagó el seguro de su bolsillo. Llovía y la cancha era puro barro, y jugó igual como si fuera una final.",
       "comment_q": "¿Qué crack de hoy haría algo así?",
@@ -80,5 +80,5 @@
       "3a4ddYApCU8": "2026-12-31T16:00:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

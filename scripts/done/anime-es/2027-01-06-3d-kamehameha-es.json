@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El Kamehameha de Goku es el nombre de un rey de verdad",
+      "title": "Goku grita el nombre de un rey cada vez que hace el Kamehameha",
       "hook": "¡UN REY!",
       "description": "Kamehameha I fue el guerrero que unificó las islas de Hawái hacia 1810. Según se cuenta, a Akira Toriyama no se le ocurría un nombre para el ataque de Dragon Ball y fue su esposa la que propuso «Kamehameha». Además, «kame» es tortuga en japonés, justo para la técnica del maestro de las tortugas. Personajes propios; no hay imágenes del anime.",
       "comment_q": "¿Alguna vez intentaste hacer un Kamehameha?",
@@ -89,5 +89,5 @@
       "NJy12uZoraM": "2027-01-02T00:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

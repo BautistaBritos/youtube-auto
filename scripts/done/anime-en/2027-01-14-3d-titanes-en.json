@@ -52,7 +52,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Attack on Titan Exists Because of a Drunk Customer",
+      "title": "The Drunk Stranger Who Inspired Attack on Titan",
       "hook": "A DRUNK GUY DID IT!",
       "description": "Hajime Isayama, the author of Attack on Titan (Shingeki no Kyojin), said on Japanese TV that the idea for the Titans came when he was working nights at an internet cafe and a drunk customer grabbed him by the collar: it was a person, but there was no way to communicate. Isayama grew up in Hita, a town surrounded by mountains, and today there are statues of his characters in front of the Oyama Dam. Original characters; no footage from the anime.",
       "comment_q": "What would you have done with that drunk guy?",
@@ -88,5 +88,5 @@
       "LKdNYMGmlbo": "2027-03-14T22:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

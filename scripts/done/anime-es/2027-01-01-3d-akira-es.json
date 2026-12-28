@@ -53,7 +53,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "Akira acertó los Juegos Olímpicos de Tokio treinta años antes",
+      "title": "El cartel de Akira que pedía cancelar los Juegos de Tokio",
       "hook": "TOKIO 2020",
       "description": "Akira se estrenó en 1988 y muestra una Tokio del futuro que se prepara para los Juegos Olímpicos de 2020, con un cartel que dice que faltan 147 días y un grafiti que pide cancelarlos. En 2013 Tokio ganó la sede de 2020, y el 28 de febrero de ese año, a 147 días de la inauguración, la frase fue tendencia en Japón. Personajes, ciudad y cartel propios; no hay imágenes de la película.",
       "comment_q": "¿Casualidad o predicción?",
@@ -90,5 +90,5 @@
       "J_GeJ6YhqAg": "2026-12-30T21:30:00Z"
     }
   },
-  "update_date": true
+  "update_title": true
 }

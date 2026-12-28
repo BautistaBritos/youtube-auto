@@ -5,6 +5,7 @@ Lee del guion:
   "title"/"description"/"hashtags"/"tags" (video largo, solo si "update_long": true)
   "update_thumbnail": true -> regenera "thumbnails" y reemplaza la del video largo
   "update_date": true -> solo mueve la publicación programada a "publish_at" (no toca nada más)
+  "update_title": true -> solo cambia el título de los Shorts
   shorts[i]: "title", "description", "publish": "now" | "YYYY-MM-DDTHH:MM:SSZ" | "private"
 Los IDs salen de result.video_id / result.short_ids.
 """
@@ -97,6 +98,18 @@ def run(path: Path, log=print):
             except Exception as e:  # noqa: BLE001
                 ok = False
                 log(f"   ✗ fecha {vid}: {e}")
+        return ok
+    if data.get("update_title"):  # solo el título del Short: descripción (con créditos), tags y fecha quedan como están en YouTube
+        for sh, sid in zip(data.get("shorts", []), r.get("short_ids", [])):
+            try:
+                v = yt.videos().list(part="snippet,status", id=sid).execute()["items"][0]
+                sn = {k: v["snippet"][k] for k in ("description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in v["snippet"]}
+                sn["title"] = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
+                n = yt.videos().update(part="snippet", body={"id": sid, "snippet": sn}).execute()["snippet"]
+                log(f"   ✓ {sid}: «{v['snippet']['title']}» → «{n['title']}» (sale {v['status'].get('publishAt', 'ya publicado')}; descripción {'igual' if n['description'] == v['snippet']['description'] else 'CAMBIÓ'})")
+            except Exception as e:  # noqa: BLE001
+                ok = False
+                log(f"   ✗ título {sid}: {e}")
         return ok
     for sh, sid in zip(data.get("shorts", []) if data.get("update_shorts", True) else [], r.get("short_ids", [])):
         title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
