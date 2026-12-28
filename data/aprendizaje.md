@@ -1,4 +1,4 @@
-# Qué funciona en nuestros canales — 2026-12-28 15:30 UTC
+# Qué funciona en nuestros canales — 2026-12-28 15:32 UTC
 
 Lo arma `python -m yt.aprende`. «x2,0» = el doble de la mediana de los últimos 40 Shorts de ese canal (con 24 h o más publicados).
 
