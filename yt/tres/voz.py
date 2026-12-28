@@ -3,6 +3,7 @@
 python -m yt.tres.voz scripts/tres/x.json ...   -> previews/tres/voz/<id>/<voz>.mp3 + .json
 """
 import json
+import os
 import re
 import sys
 import time
@@ -29,12 +30,16 @@ def por_linea(lineas, words):
     return out
 
 
+def hecha(d, voz, rate):
+    f = (OUT / d["id"] / voz).with_suffix(".json")
+    ya = json.loads(f.read_text()) if f.exists() else {}
+    return ya.get("texto") == d["lineas"] and ya.get("rate", rate) == rate
+
+
 def una(d, voz, rate):
     base = OUT / d["id"] / voz
-    if base.with_suffix(".json").exists():
-        ya = json.loads(base.with_suffix(".json").read_text())
-        if ya["texto"] == d["lineas"] and ya.get("rate", rate) == rate:
-            return
+    if hecha(d, voz, rate):
+        return
     base.parent.mkdir(parents=True, exist_ok=True)
     dur, words = synthesize(" ".join(d["lineas"]), {"voice": voz}, base.with_suffix(".mp3"), rate=rate, pitch="+0Hz")
     base.with_suffix(".json").write_text(json.dumps({"voz": voz, "rate": rate, "lang": d.get("lang", "es"), "dur": dur, "texto": d["lineas"], "palabras": words,
@@ -53,6 +58,10 @@ def intenta(x):
 def main(files):
     """Si el servicio de voz corta, sigue con las demás y reintenta al final (hasta 4 vueltas)."""
     faltan = [(d, v, r) for d in (json.loads(Path(f).read_text(encoding="utf-8")) for f in files) for v, r in d["voces"]]
+    faltan = [x for x in faltan if not hecha(*x)]
+    if os.environ.get("PARTE"):   # «1/4»: esta máquina hace la segunda de cuatro partes
+        i, n = map(int, os.environ["PARTE"].split("/"))
+        faltan = faltan[i::n]
     for vuelta in range(4):
         with ThreadPoolExecutor(3) as ex:
             faltan = [x for x in ex.map(intenta, faltan) if x]
