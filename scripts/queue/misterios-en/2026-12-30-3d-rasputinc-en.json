@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-30-3d-rasputinc-en",
+  "channel": "misterios-en",
+  "engine": "tres",
+  "title": "Rasputin Didn't Survive the Poison: What the Autopsy Said",
+  "description": "Grigori Rasputin died on December 30, 1916 at Prince Felix Yusupov's palace in Saint Petersburg. The story of the cyanide cakes comes from Yusupov's own memoir; the autopsy found no poison, but it did find three gunshots, one in the forehead. The original report was lost. In 1934, Irina Yusupova won a lawsuit against MGM over the movie “Rasputin and the Empress”, and the “any resemblance to real people” notice became common after that. Photos: public domain, via Wikimedia Commons; palace: A. Savin (CC BY-SA 3.0). Some scenes are AI recreations, labelled on screen.",
+  "comment_q": "Was Rasputin a mystic or a con man?",
+  "hashtags": [
+    "#rasputin",
+    "#russia",
+    "#romanov",
+    "#tsar",
+    "#anastasia",
+    "#yusupov",
+    "#hollywood",
+    "#mystery",
+    "#truestory",
+    "#history",
+    "#historicalphotos",
+    "#didyouknow",
+    "#documentary",
+    "#shorts"
+  ],
+  "tags": [
+    "rasputin",
+    "rasputin death",
+    "rasputin poison",
+    "rasputin autopsy",
+    "felix yusupov",
+    "romanovs",
+    "last tsar of russia",
+    "anastasia",
+    "any resemblance to actual persons is purely coincidental",
+    "mysteries of history",
+    "true story",
+    "real cases",
+    "what history hid",
+    "mystery",
+    "history",
+    "unsolved mysteries",
+    "mysteries",
+    "hidden history",
+    "documentary",
+    "historical photos",
+    "did you know",
+    "mystery shorts",
+    "true mysteries"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Rasputin Didn't Survive the Poison: What the Autopsy Said",
+      "hook": "IMMORTAL?",
+      "description": "Grigori Rasputin died on December 30, 1916 at Prince Felix Yusupov's palace in Saint Petersburg. The story of the cyanide cakes comes from Yusupov's own memoir; the autopsy found no poison, but it did find three gunshots, one in the forehead. The original report was lost. In 1934, Irina Yusupova won a lawsuit against MGM over the movie “Rasputin and the Empress”, and the “any resemblance to real people” notice became common after that. Photos: public domain, via Wikimedia Commons; palace: A. Savin (CC BY-SA 3.0). Some scenes are AI recreations, labelled on screen.",
+      "comment_q": "Was Rasputin a mystic or a con man?",
+      "escena": "fotos",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "They say not even poison could kill Rasputin.",
+        "He won over Russia's last royal family by calming their sick son.",
+        "One night in nineteen sixteen, Prince Yusupov invited him over. To kill him.",
+        "He fed him cyanide cakes. And nothing! He shot him. And he got back up! In the end, they threw him into a river.",
+        "Unbelievable? Subscribe, because here comes what almost nobody tells.",
+        "That story comes from the killer's own memoir. And the autopsy found no poison: it found three gunshots.",
+        "Hollywood made the movie, the prince's wife sued, and won!",
+        "That's why movies say any resemblance is purely coincidental.",
+        "A mystic or a con man? Comment below.",
+        "Because more than a hundred years later,"
+      ],
+      "credits": [],
+      "plan": "rasputin-c"
+    }
+  ],
+  "publish_at": "2026-12-30T22:00:00Z",
+  "reemplaza": {
+    "id": "Ix5rOiCyMIc",
+    "archivo": "scripts/done/misterios-en/2026-12-30-3d-rasputin-en.json"
+  }
+}
