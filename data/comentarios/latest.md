@@ -33,7 +33,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Por qué la cancha de los Supercampeones no terminaba nunca #](https://youtu.be/ujeHNVDYOKM)
 - **futbol-es** 2026-12-27 · 👍0 · «¿Higuita era un genio o estaba loco?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Higuita y el escorpión: la atajada más loca ni valía #shorts](https://youtu.be/NGKKd2Fbe4o)
-- **futbol-en** 2026-12-27 · 👍1 · «MARADONA THE BEST OF ALL TIMES 
+- **futbol-en** 2026-12-27 · 👍0 · «MARADONA THE BEST OF ALL TIMES 
  D10S» — en [Maradona vs 5 Englishmen: the goal of the century in 3D #sho](https://youtu.be/4_RmY1Yu2Iw)
 - **anime-en** 2026-12-27 · 👍0 · «Was it the worst deal in movie history?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Sony Turned Down Almost All of Marvel for $25 Million #short](https://youtu.be/jef_obuLd0g)
