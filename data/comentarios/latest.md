@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-en** 2026-12-28 · 👍0 · «Would you have gone up on Chernobyl's roof?
+👇 And comment what you want to see next: we make the most requested ones.» — en [How Long Would You Last on Chernobyl's Roof? They Had 90 Sec](https://youtu.be/cZIqjpcp9_Y)
+- **misterios-es** 2026-12-28 · 👍0 · «¿Vos te animarías a entrar a la tumba?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [La maldición de Tutankamón: la verdad sobre las muertes #sho](https://youtu.be/GtmXl8aDQSA)
 - **stickman-es** 2026-12-28 · 👍0 · «¿Vos hubieras subido al techo de Chernóbil?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [¿Cuánto durarías en el techo de Chernóbil? Tenían 90 segundo](https://youtu.be/NBBjgk8aQkw)
 - **stickman-es** 2026-12-28 · 👍1 · «QUE» — en [La ola de melaza que arrasó Boston en 1919 fue real #shorts](https://youtu.be/5Ts-XsV0reQ)
