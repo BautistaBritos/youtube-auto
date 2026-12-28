@@ -79,5 +79,14 @@
   "reemplaza": {
     "id": "50gnDP33j0A",
     "archivo": "scripts/done/misterios-es/2026-12-29-3d-hindenburg-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "GaaWCPC0qNY"
+    ],
+    "rendered_at": "2026-12-28T17:03:14Z",
+    "publish_at": {
+      "GaaWCPC0qNY": "2026-12-29T21:00:00Z"
+    }
   }
 }
