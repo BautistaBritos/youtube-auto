@@ -80,5 +80,14 @@
   "reemplaza": {
     "id": "3lXjltdQ9GU",
     "archivo": "scripts/done/misterios-es/2026-12-28-3d-tutankamon-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "GtmXl8aDQSA"
+    ],
+    "rendered_at": "2026-12-28T16:54:03Z",
+    "publish_at": {
+      "GtmXl8aDQSA": "2026-12-28T21:00:00Z"
+    }
   }
 }
