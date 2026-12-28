@@ -7,6 +7,8 @@ python -m yt.retirados   -> revisa todos los canales (corre solo cada hora en es
 """
 import datetime as dt
 import json
+import os
+import time
 
 from .config import ROOT, all_channels
 from .upload import client, credentials_for
@@ -31,7 +33,11 @@ def saca_fecha(yt, vid, ch, log=print):
     if st and st.get("publishAt"):
         pone(privacyStatus="unlisted")
         pone(privacyStatus="private")
-        st = estado(yt, vid)
+        for espera in (3, 10, 25):   # YouTube tarda unos segundos en mostrar que la fecha ya no está
+            time.sleep(espera)
+            st = estado(yt, vid)
+            if not st.get("publishAt") and st["privacyStatus"] == "private":
+                break
         if st.get("publishAt") or st["privacyStatus"] != "private":
             lejos = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=700)).strftime("%Y-%m-%dT%H:%M:%SZ")
             pone(privacyStatus="private", publishAt=lejos)
@@ -42,6 +48,8 @@ def saca_fecha(yt, vid, ch, log=print):
 
 def main():
     mal = 0
+    # Los que quedaron con la fecha lejana se vuelven a intentar una vez por día (o al lanzarlo a mano), para no gastar cupo cada hora
+    repaso = os.getenv("GITHUB_EVENT_NAME") == "workflow_dispatch" or dt.datetime.now(dt.timezone.utc).hour == 12
     for ch in all_channels():
         ids = []
         for f in (ROOT / "scripts" / "done" / ch["id"]).glob("*.json"):
@@ -56,7 +64,8 @@ def main():
             for i in range(0, len(ids), 50):
                 for v in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", []):
                     print(f"   {v['id']}: {v['status']['privacyStatus']}, fecha {v['status'].get('publishAt', 'ninguna')}")
-                    if (v["status"].get("publishAt") or "9999")[:10] < str(dt.date.today() + dt.timedelta(days=365)):
+                    fecha = v["status"].get("publishAt")
+                    if fecha and (repaso or fecha[:10] < str(dt.date.today() + dt.timedelta(days=365))):
                         saca_fecha(yt, v["id"], ch)
             print(f"{ch['id']}: {len(ids)} reemplazados revisados")
         except Exception as e:  # noqa: BLE001
