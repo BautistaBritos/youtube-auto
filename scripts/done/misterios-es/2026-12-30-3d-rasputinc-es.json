@@ -78,5 +78,14 @@
   "reemplaza": {
     "id": "gu0B0fKx4bM",
     "archivo": "scripts/done/misterios-es/2026-12-30-3d-rasputin-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "SS0HfLt2N_A"
+    ],
+    "rendered_at": "2026-12-28T17:05:07Z",
+    "publish_at": {
+      "SS0HfLt2N_A": "2026-12-30T21:00:00Z"
+    }
   }
 }
