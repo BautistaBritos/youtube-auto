@@ -1,0 +1,38 @@
+name: Tanda diaria de versiones cortas
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "12 8 * * *"   # el cupo de YouTube se renueva a las 08:00 UTC
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: encorto
+
+jobs:
+  encolar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pyyaml
+      - name: Encolar y pedir el render
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m yt.encorto --dia
+          git config user.name "render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/queue
+          if git diff --cached --quiet; then echo "nada para hoy"; exit 0; fi
+          git commit -q -m "Cola: versiones cortas del día [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*4)); done
+          gh workflow run render.yml --ref main -R ${{ github.repository }}

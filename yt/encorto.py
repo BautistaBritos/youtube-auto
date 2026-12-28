@@ -2,6 +2,7 @@
 
 python -m yt.encorto                       -> lista lo que falta, por fecha
 python -m yt.encorto anastasia-es ...      -> los encola con la misma fecha, título y descripción
+python -m yt.encorto --dia                 -> encola la tanda del día (POR_DIA por canal, primero lo que sale antes); lo corre encorto.yml
 
 El texto corto está en scripts/tres/<tema>c-<idioma>.json y el plan de fotos en yt/tres/planes/<tema>-c.json. Al subirse el nuevo,
 build.py deja el viejo privado y sin fecha. Si el viejo ya se publicó, no se sube otro igual.
@@ -11,6 +12,9 @@ import json
 import sys
 
 from .config import ROOT
+
+
+POR_DIA = {"misterios-es": 4, "misterios-en": 4}   # el resto 2: hay que dejar cupo de YouTube para los 3 nuevos de cada noche
 
 
 def busca(a):
@@ -66,7 +70,16 @@ def encola(a):
 _st = ROOT / "docs" / "stats.json"
 VIVO = {v["id"]: v for c in json.loads(_st.read_text(encoding="utf-8"))["channels"].values() for v in c["videos"]} if _st.exists() else {}
 if __name__ == "__main__":
-    if sys.argv[1:]:
+    if sys.argv[1:] == ["--dia"]:
+        pronto = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=4)).strftime("%Y-%m-%dT%H:%M:%SZ")   # con menos de 4 h no llega a renderizar
+        van = {}
+        for f in (ROOT / "scripts" / "queue").glob("*/*c-e[sn].json"):   # lo que ya esté esperando cuenta para el cupo
+            van[f.parent.name] = van.get(f.parent.name, 0) + ('"reemplaza"' in f.read_text(encoding="utf-8"))
+        for pa, canal, a in lista():
+            if pa > pronto and van.get(canal, 0) < POR_DIA.get(canal, 2):
+                van[canal] = van.get(canal, 0) + 1
+                encola(a)
+    elif sys.argv[1:]:
         for a in sys.argv[1:]:
             encola(a)
     else:
