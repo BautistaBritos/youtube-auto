@@ -75,5 +75,14 @@
       "plan": "dahlia"
     }
   ],
-  "publish_at": "2027-01-15T22:00:00Z"
+  "publish_at": "2027-01-15T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "9y8QhK2Dm8w"
+    ],
+    "rendered_at": "2026-12-28T02:06:03Z",
+    "publish_at": {
+      "9y8QhK2Dm8w": "2027-01-15T22:00:00Z"
+    }
+  }
 }
