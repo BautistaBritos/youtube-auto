@@ -31,8 +31,10 @@ def por_linea(lineas, words):
 
 def una(d, voz, rate):
     base = OUT / d["id"] / voz
-    if base.with_suffix(".json").exists() and json.loads(base.with_suffix(".json").read_text())["texto"] == d["lineas"]:
-        return
+    if base.with_suffix(".json").exists():
+        ya = json.loads(base.with_suffix(".json").read_text())
+        if ya["texto"] == d["lineas"] and ya.get("rate", rate) == rate:
+            return
     base.parent.mkdir(parents=True, exist_ok=True)
     dur, words = synthesize(" ".join(d["lineas"]), {"voice": voz}, base.with_suffix(".mp3"), rate=rate, pitch="+0Hz")
     base.with_suffix(".json").write_text(json.dumps({"voz": voz, "rate": rate, "lang": d.get("lang", "es"), "dur": dur, "texto": d["lineas"], "palabras": words,
