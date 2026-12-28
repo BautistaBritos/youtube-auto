@@ -1,0 +1,808 @@
+{
+ "dir": "/previews/material/iceberg/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.47,
+     0.55,
+     1.0
+    ],
+    [
+     0.47,
+     0.6,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "cartel": [
+    "¿ES ESTE?",
+    "IS THIS THE ONE?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.08,
+     0.1
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ],
+   "entera": [
+    -1.5,
+    0.8
+   ]
+  },
+  {
+   "l": 1,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.3,
+     0.45,
+     1.7
+    ],
+    [
+     0.7,
+     0.45,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "cartel": [
+    "FOTO REAL",
+    "REAL PHOTO"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "titanic-lifeboat-1912-carpathia-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.42,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · un bote del Titanic, 15/4/1912",
+    "Real photo · a Titanic lifeboat, April 15, 1912"
+   ],
+   "w": [
+    "quince",
+    "april"
+   ],
+   "cartel": [
+    "15 DE ABRIL DE 1912",
+    "APRIL 15, 1912"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.06
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "ned-parfett-titanic-newspaper-boy-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.55,
+     0.42,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Londres, abril de 1912",
+    "Real photo · London, April 1912"
+   ],
+   "w": [
+    "horas",
+    "hours"
+   ],
+   "cartel": [
+    "POCAS HORAS DESPUÉS",
+    "JUST HOURS LATER"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-camarero",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "LA SACÓ UN CAMARERO",
+    "A STEWARD TOOK IT"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0.5
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.06
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "rms-titanic-departing-southampton-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.68,
+     0.5,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el Titanic, 10/4/1912 · F. G. O. Stuart",
+    "Real photo · the Titanic, April 10, 1912 · F. G. O. Stuart"
+   ],
+   "w": [
+    "todavía",
+    "hadn't"
+   ],
+   "cartel": [
+    "NO SABÍA NADA",
+    "HE DIDN'T KNOW"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ],
+   "entera": [
+    1.4,
+    -0.8
+   ]
+  },
+  {
+   "l": 3,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.1
+    ],
+    [
+     0.4,
+     0.42,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "cartel": [
+    "ALGO RARO…",
+    "SOMETHING ODD…"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.08,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-pintura",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "mancha",
+    "streak"
+   ],
+   "cartel": [
+    "¡PINTURA ROJA!",
+    "RED PAINT!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.1,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-pintura",
+   "c": [
+    [
+     0.6,
+     0.45,
+     1.7
+    ],
+    [
+     0.4,
+     0.45,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¿LO ROZÓ UN BARCO?",
+    "A SHIP SCRAPED IT?"
+   ],
+   "fx": [
+    [
+     "crujido",
+     0.07,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "titanic-iceberg-1912-photograph-4",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.62,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · iceberg en la zona, 1912 · Louis Ogden",
+    "Real photo · iceberg near the site, 1912 · Louis Ogden"
+   ],
+   "cartel": [
+    "HAY OTRA FOTO",
+    "THERE'S ANOTHER PHOTO"
+   ],
+   "entera": [
+    -1.2,
+    1.2
+   ]
+  },
+  {
+   "l": 6,
+   "f": "titanic-iceberg-1912-photograph-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.62,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · capitán W. F. Wood, 12/4/1912",
+    "Real photo · Captain W. F. Wood, April 12, 1912"
+   ],
+   "cartel": [
+    "LA DE OTRO CAPITÁN",
+    "ANOTHER CAPTAIN'S PHOTO"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ],
+   "entera": [
+    1.5,
+    -0.6
+   ]
+  },
+  {
+   "l": 6,
+   "f": "titanic-iceberg-1912-photograph-2",
+   "c": [
+    [
+     0.4,
+     0.3,
+     1.7
+    ],
+    [
+     0.62,
+     0.28,
+     1.8
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · capitán W. F. Wood, 12/4/1912",
+    "Real photo · Captain W. F. Wood, April 12, 1912"
+   ],
+   "w": [
+    "dos",
+    "two"
+   ],
+   "cartel": [
+    "DOS DÍAS ANTES",
+    "TWO DAYS BEFORE"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "r-noche",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¿CUÁL FUE?",
+    "WHICH ONE?"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.08,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "r-derrite",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.35
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "hielo",
+    "ice"
+   ],
+   "cartel": [
+    "YA SE DERRITIÓ",
+    "IT MELTED AWAY"
+   ],
+   "amb": [
+    [
+     "mar",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "r-subasta",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.52,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "SUBASTA, 2015",
+    "AUCTION, 2015"
+   ],
+   "fx": [
+    [
+     "martillo",
+     0.07,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.6,
+     0.5,
+     1.8
+    ],
+    [
+     0.45,
+     0.5,
+     1.1
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "w": [
+    "miles",
+    "thousands"
+   ],
+   "cartel": [
+    "MILES DE LIBRAS",
+    "THOUSANDS OF POUNDS"
+   ],
+   "fx": [
+    [
+     "brillo",
+     0.06,
+     0
+    ]
+   ],
+   "entera": [
+    1.5,
+    -0.5
+   ]
+  },
+  {
+   "l": 9,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.3,
+     0.45,
+     1.6
+    ],
+    [
+     0.6,
+     0.5,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "cartel": [
+    "¿SÍ O NO?",
+    "YES OR NO?"
+   ]
+  },
+  {
+   "l": 10,
+   "f": "titanic-iceberg-1912-photograph-1",
+   "c": [
+    [
+     0.6,
+     0.5,
+     1.9
+    ],
+    [
+     0.47,
+     0.55,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · desde el Prinz Adalbert, 15/4/1912",
+    "Real photo · taken from the Prinz Adalbert, April 15, 1912"
+   ],
+   "cartel": [
+    "MIRALO BIEN…",
+    "LOOK CLOSELY…"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.06,
+     0
+    ]
+   ],
+   "entera": [
+    0.8,
+    -1.5
+   ]
+  }
+ ]
+}

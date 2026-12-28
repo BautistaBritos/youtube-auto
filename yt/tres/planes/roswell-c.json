@@ -1,0 +1,898 @@
+{
+ "dir": "/previews/material/roswell/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "r-desierto",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.6,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¿QUÉ CAYÓ ACÁ?",
+    "WHAT FELL HERE?"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "category-roswell-ufo-incident-7",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.68,
+     0.45,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Mapa del informe de la Fuerza Aérea de EE. UU.",
+    "Map from the US Air Force report"
+   ],
+   "cartel": [
+    "NUEVO MÉXICO, 1947",
+    "NEW MEXICO, 1947"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.06,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "r-ranchero",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "ejército",
+    "us"
+   ],
+   "cartel": [
+    "EN EL CAMPO DE UN GRANJERO",
+    "ON A RANCHER'S LAND"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "wiki-roswell-incident-2",
+   "c": [
+    [
+     0.64,
+     0.3,
+     1.0
+    ],
+    [
+     0.64,
+     0.3,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Roswell Daily Record, 8/7/1947",
+    "Real photo · Roswell Daily Record, July 8, 1947"
+   ],
+   "w": [
+    "plato",
+    "flying"
+   ],
+   "cartel": [
+    "¡UN PLATO VOLADOR!",
+    "A FLYING SAUCER!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0.1
+    ]
+   ],
+   "entera": [
+    -1.2,
+    1
+   ]
+  },
+  {
+   "l": 2,
+   "f": "wiki-roswell-incident-2",
+   "c": [
+    [
+     0.35,
+     0.35,
+     1.15
+    ],
+    [
+     0.72,
+     0.35,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Roswell Daily Record, 8/7/1947",
+    "Real photo · Roswell Daily Record, July 8, 1947"
+   ],
+   "cartel": [
+    "¡EN LA TAPA!",
+    "FRONT PAGE NEWS!"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "category-roswell-ufo-incident-1",
+   "c": [
+    [
+     0.3,
+     0.9,
+     1.0
+    ],
+    [
+     0.3,
+     0.88,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · general Roger Ramey, 8/7/1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)",
+    "Real photo · General Roger Ramey, July 8, 1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)"
+   ],
+   "w": [
+    "desdicen",
+    "take"
+   ],
+   "cartel": [
+    "AL OTRO DÍA…",
+    "THE NEXT DAY…"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "category-roswell-ufo-incident-1",
+   "c": [
+    [
+     0.35,
+     0.85,
+     1.4
+    ],
+    [
+     0.6,
+     0.45,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · general Roger Ramey, 8/7/1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)",
+    "Real photo · General Roger Ramey, July 8, 1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)"
+   ],
+   "w": [
+    "globo",
+    "weather"
+   ],
+   "cartel": [
+    "“ERA UN GLOBO”",
+    "“JUST A BALLOON”"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "wiki-roswell-incident-1",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.6,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · mayor Jesse Marcel, 8/7/1947 · Fort Worth Star-Telegram",
+    "Real photo · Major Jesse Marcel, July 8, 1947 · Fort Worth Star-Telegram"
+   ],
+   "cartel": [
+    "LOS RESTOS REALES",
+    "THE REAL DEBRIS"
+   ],
+   "fx": [
+    [
+     "camara",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "r-restos",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "goma",
+    "rubber"
+   ],
+   "cartel": [
+    "GOMA, PALITOS Y PAPEL",
+    "RUBBER, STICKS AND FOIL"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ],
+    [
+     "toque",
+     0.05,
+     0.5
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "category-roswell-ufo-incident-5",
+   "c": [
+    [
+     0.5,
+     0.8,
+     1.05
+    ],
+    [
+     0.5,
+     0.72,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · los restos, 8/7/1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)",
+    "Real photo · the debris, July 8, 1947 · Fort Worth Star-Telegram (CC BY-SA 4.0)"
+   ],
+   "cartel": [
+    "¡PERO MENTÍAN!",
+    "BUT THEY LIED!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "r-archivo",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "CASI 50 AÑOS CALLADOS",
+    "ALMOST 50 YEARS OF SILENCE"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "wiki-roswell-incident-5",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.4,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Informe de la Fuerza Aérea de EE. UU.",
+    "US Air Force report"
+   ],
+   "cartel": [
+    "PROYECTO MOGUL",
+    "PROJECT MOGUL"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.05,
+     0
+    ]
+   ],
+   "entera": [
+    -1.2,
+    1
+   ]
+  },
+  {
+   "l": 6,
+   "f": "r-globos",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.35,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "globos",
+    "secret"
+   ],
+   "cartel": [
+    "GLOBOS SECRETOS",
+    "SECRET BALLOONS"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "r-globos",
+   "c": [
+    [
+     0.5,
+     0.3,
+     1.5
+    ],
+    [
+     0.5,
+     0.2,
+     2.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "espiar",
+    "spy"
+   ],
+   "cartel": [
+    "PARA ESPIAR A LA URSS",
+    "TO SPY ON THE USSR"
+   ],
+   "fx": [
+    [
+     "geiger",
+     0.05,
+     0.3
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "wiki-roswell-incident-6",
+   "c": [
+    [
+     0.25,
+     0.5,
+     1.0
+    ],
+    [
+     0.2,
+     0.5,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Museo OVNI de Roswell · Billy Hathorn (CC BY-SA 3.0)",
+    "Real photo · UFO Museum, Roswell · Billy Hathorn (CC BY-SA 3.0)"
+   ],
+   "cartel": [
+    "¿Y LOS EXTRATERRESTRES?",
+    "AND THE ALIENS?"
+   ],
+   "fx": [
+    [
+     "brillo",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "r-maniqui",
+   "c": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.78,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "muñecos",
+    "test"
+   ],
+   "cartel": [
+    "¡MUÑECOS DE PRUEBA!",
+    "TEST DUMMIES!"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.06
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "r-maniquies",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "HAY UN PROBLEMA…",
+    "ONE PROBLEM…"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "wiki-roswell-incident-4",
+   "c": [
+    [
+     0.5,
+     0.4,
+     1.0
+    ],
+    [
+     0.55,
+     0.5,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Informe de la Fuerza Aérea de EE. UU., 1997",
+    "US Air Force report, 1997"
+   ],
+   "w": [
+    "cincuenta",
+    "fifties"
+   ],
+   "cartel": [
+    "¡SON DE LOS AÑOS 50!",
+    "THEY'RE FROM THE 1950s!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.09,
+     0
+    ]
+   ],
+   "entera": [
+    1.2,
+    -1
+   ]
+  },
+  {
+   "l": 9,
+   "f": "wiki-roswell-incident-1",
+   "c": [
+    [
+     0.45,
+     0.7,
+     1.15
+    ],
+    [
+     0.45,
+     0.8,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · mayor Jesse Marcel, 8/7/1947 · Fort Worth Star-Telegram",
+    "Real photo · Major Jesse Marcel, July 8, 1947 · Fort Worth Star-Telegram"
+   ],
+   "cartel": [
+    "¿VOS LES CREÉS?",
+    "DO YOU BELIEVE THEM?"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "r-desierto",
+   "c": [
+    [
+     0.5,
+     0.62,
+     1.6
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "LA PREGUNTA SIGUE…",
+    "STILL THE QUESTION…"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.05,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.07
+    ]
+   ]
+  }
+ ]
+}

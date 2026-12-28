@@ -85,7 +85,7 @@ def main():
             for f in sorted((ROOT / "scripts" / "done" / ch["id"]).glob("*.json")):
                 d = json.loads(f.read_text(encoding="utf-8"))
                 res = d.get("result") or {}
-                if (res.get("rendered_at") or "") < hace:
+                if (res.get("rendered_at") or "") < hace or res.get("reemplazado_por"):
                     continue
                 ids = ([res["video_id"]] if res.get("video_id") else []) + list(res.get("short_ids") or [])
                 q = d.get("comment_q") or ((d.get("shorts") or [{}])[0].get("comment_q"))

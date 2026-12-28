@@ -1,0 +1,900 @@
+{
+ "dir": "/previews/material/apolo13/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "apollo-13-crew-2",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.52,
+     0.38,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.22,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 0,
+   "f": "wiki-apollo-13-6",
+   "c": [
+    [
+     0.55,
+     0.55,
+     1.0
+    ],
+    [
+     0.6,
+     0.62,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el filtro casero a bordo, 15/4/1970",
+    "Real photo · the homemade filter on board, April 15, 1970"
+   ],
+   "w": [
+    "cinta",
+    "duct"
+   ],
+   "cartel": [
+    "¡CINTA ADHESIVA!",
+    "DUCT TAPE!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "apollo-13-launch-2",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.45,
+     0.35,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · despegue del Apolo 13",
+    "Real photo · Apollo 13 launch"
+   ],
+   "cartel": [
+    "ABRIL DE 1970",
+    "APRIL 1970"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.14
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "apollo-13-moon-far-side-1",
+   "c": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.72,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "w": [
+    "luna",
+    "moon"
+   ],
+   "cartel": [
+    "RUMBO A LA LUNA",
+    "ON THE WAY TO THE MOON"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "wiki-apollo-13-11",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.05
+    ],
+    [
+     0.5,
+     0.35,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la nave Apolo 13 en la fábrica, 1969",
+    "Real photo · the Apollo 13 ship at the factory, 1969"
+   ],
+   "w": [
+    "explota",
+    "oxygen"
+   ],
+   "cartel": [
+    "¡EXPLOTA UN TANQUE!",
+    "A TANK EXPLODES!"
+   ],
+   "fx": [
+    [
+     "disparo",
+     0.14,
+     0
+    ],
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "apollo-13-earth-from-space-1",
+   "c": [
+    [
+     0.55,
+     0.52,
+     1.0
+    ],
+    [
+     0.58,
+     0.5,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto ilustrativa · NASA",
+    "Illustrative photo · NASA"
+   ],
+   "cartel": [
+    "+300.000 KM",
+    "200,000 MILES AWAY"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.14
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "nasa-s70-34902",
+   "c": [
+    [
+     0.4,
+     0.4,
+     1.0
+    ],
+    [
+     0.45,
+     0.42,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "w": [
+    "luz",
+    "power"
+   ],
+   "cartel": [
+    "SIN LUZ Y SIN AIRE",
+    "NO POWER, NO AIR"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.16,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "apollo-13-lunar-module-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.52,
+     0.48,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "cartel": [
+    "EL MÓDULO LUNAR",
+    "THE LUNAR MODULE"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "apollo-13-lunar-module-4",
+   "c": [
+    [
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     0.4,
+     0.42,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "w": [
+    "dos",
+    "two"
+   ],
+   "cartel": [
+    "PARA 2 PERSONAS",
+    "BUILT FOR 2"
+   ]
+  },
+  {
+   "l": 3,
+   "f": "apollo-13-crew-2",
+   "c": [
+    [
+     0.5,
+     0.35,
+     1.2
+    ],
+    [
+     0.5,
+     0.38,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "w": [
+    "ellos",
+    "were"
+   ],
+   "cartel": [
+    "¡Y ERAN 3!",
+    "THEY WERE 3!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "nasa-s70-34627",
+   "c": [
+    [
+     0.72,
+     0.4,
+     1.0
+    ],
+    [
+     0.75,
+     0.38,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "cartel": [
+    "UN ENEMIGO INVISIBLE",
+    "AN INVISIBLE ENEMY"
+   ],
+   "amb": [
+    [
+     "sotano",
+     0.14
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "apollo-13-crew-2",
+   "c": [
+    [
+     0.52,
+     0.68,
+     1.4
+    ],
+    [
+     0.54,
+     0.74,
+     1.8
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ],
+   "w": [
+    "respiración",
+    "breath"
+   ],
+   "cartel": [
+    "SU PROPIO AIRE",
+    "THEIR OWN BREATH"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.18,
+     0.05
+    ]
+   ],
+   "bn": 1
+  },
+  {
+   "l": 4,
+   "f": "nasa-s70-35368",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.45,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "w": [
+    "suscribite",
+    "subscribe"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "wiki-apollo-13-6",
+   "c": [
+    [
+     0.45,
+     0.35,
+     1.15
+    ],
+    [
+     0.62,
+     0.38,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el filtro casero a bordo, 15/4/1970",
+    "Real photo · the homemade filter on board, April 15, 1970"
+   ],
+   "cartel": [
+    "FILTROS CUADRADOS",
+    "SQUARE FILTERS"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "apollo-13-lunar-module-4",
+   "c": [
+    [
+     0.42,
+     0.5,
+     1.7
+    ],
+    [
+     0.4,
+     0.5,
+     2.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el módulo lunar del Apolo 13",
+    "Real photo · Apollo 13's lunar module"
+   ],
+   "w": [
+    "redondo",
+    "round"
+   ],
+   "cartel": [
+    "AGUJERO REDONDO",
+    "ROUND HOLE"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.2,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "nasa-s70-34902",
+   "c": [
+    [
+     0.6,
+     0.45,
+     1.1
+    ],
+    [
+     0.55,
+     0.55,
+     1.45
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "cartel": [
+    "LO INVENTAN EN HOUSTON",
+    "HOUSTON INVENTS IT"
+   ]
+  },
+  {
+   "l": 6,
+   "f": "wiki-apollo-13-6",
+   "c": [
+    [
+     0.58,
+     0.62,
+     1.7
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · el filtro casero a bordo, 15/4/1970",
+    "Real photo · the homemade filter on board, April 15, 1970"
+   ],
+   "w": [
+    "bolsas",
+    "bags"
+   ],
+   "cartel": [
+    "BOLSAS, CARTÓN Y CINTA",
+    "BAGS, CARDBOARD, TAPE"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.14,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "nasa-s70-35368",
+   "c": [
+    [
+     0.6,
+     0.45,
+     1.25
+    ],
+    [
+     0.4,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · control de la misión, abril de 1970",
+    "Real photo · Mission Control, April 1970"
+   ],
+   "cartel": [
+    "PASO A PASO, POR RADIO",
+    "STEP BY STEP, BY RADIO"
+   ],
+   "amb": [
+    [
+     "geiger",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "apollo-13-splashdown-3",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.6,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · rescate del Apolo 13, 17/4/1970",
+    "Real photo · Apollo 13 recovery, April 17, 1970"
+   ],
+   "w": [
+    "funcionó",
+    "worked"
+   ],
+   "cartel": [
+    "¡FUNCIONÓ!",
+    "IT WORKED!"
+   ],
+   "fx": [
+    [
+     "aplauso",
+     0.12,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "apollo-13-recovery-iwo-jima-4",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     0.42,
+     0.4,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la tripulación a salvo, 17/4/1970",
+    "Real photo · the crew, safe, April 17, 1970"
+   ],
+   "w": [
+    "tres",
+    "three"
+   ],
+   "cartel": [
+    "LOS 3, VIVOS",
+    "ALL 3 ALIVE"
+   ],
+   "fx": [
+    [
+     "brillo",
+     0.13,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 8,
+   "f": "wiki-apollo-13-10",
+   "c": [
+    [
+     0.4,
+     0.4,
+     1.0
+    ],
+    [
+     0.42,
+     0.3,
+     1.12
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · la tripulación a salvo, 17/4/1970",
+    "Real photo · the crew, safe, April 17, 1970"
+   ],
+   "cartel": [
+    "¿VOS TE CALMABAS?",
+    "COULD YOU STAY CALM?"
+   ]
+  },
+  {
+   "l": 9,
+   "f": "apollo-13-crew-2",
+   "c": [
+    [
+     0.5,
+     0.4,
+     1.25
+    ],
+    [
+     0.5,
+     0.45,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Swigert, Lovell y Haise, 1970",
+    "Real photo · Swigert, Lovell and Haise, 1970"
+   ]
+  }
+ ]
+}

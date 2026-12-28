@@ -24,6 +24,10 @@ def main():
         cred = credentials_for(ch)
         if not cred:
             continue
+        retirados = set()
+        for f in (ROOT / "scripts" / "done" / ch["id"]).glob("*.json"):
+            r = json.loads(f.read_text(encoding="utf-8")).get("result") or {}
+            retirados |= set(r.get("short_ids") or []) if r.get("reemplazado_por") else set()
         try:
             yt = client(cred)
             c = yt.channels().list(part="contentDetails,statistics,snippet", mine=True).execute()["items"][0]
@@ -47,6 +51,7 @@ def main():
                                  "privacy": v["status"].get("privacyStatus"), "sale": v["status"].get("publishAt"), "upload": v["status"].get("uploadStatus"),
                                  "kids": v["status"].get("madeForKids"), "rejection": v["status"].get("rejectionReason"),
                                  "region": v["contentDetails"].get("regionRestriction"), "lang": v["snippet"].get("defaultAudioLanguage")})
+            vids = [v for v in vids if v["id"] not in retirados]  # reemplazados por una versión más corta: quedan privados, no van al panel
             vids.sort(key=lambda v: -v["views"])
             s = c["statistics"]
             out["channels"][ch["id"]] = {"subs": int(s.get("subscriberCount", 0)), "views": int(s.get("viewCount", 0)),

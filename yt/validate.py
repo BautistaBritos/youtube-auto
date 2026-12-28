@@ -78,10 +78,12 @@ def _check_tres(sh, where, errors, warnings):
         warnings.append(f"{where}: la última línea debería quedar abierta para empalmar con la primera")
     # medido en nuestros canales (guias/viralidad.md): 31-37 s rinde ~x1,7 y 42 s o más ~x0,3
     pal = sum(len(x.split()) for x in ls)
-    if not where.startswith("partes") and pal > 130:
-        errors.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): recortar a 115 o menos (~37 s)")
-    elif not where.startswith("partes") and pal > 116:
-        warnings.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): lo ideal es 95-115 (31-37 s)")
+    en = (sh.get("voz") or ["es"])[0].startswith("en")
+    seg = pal * (.305 if en else .33)  # el inglés sale un poco más rápido
+    if not where.startswith("partes") and seg > 42.5:
+        errors.append(f"{where}: {pal} palabras (~{seg:.0f} s): recortar a {120 if en else 112} o menos (~37 s)")
+    elif not where.startswith("partes") and seg > 39:
+        warnings.append(f"{where}: {pal} palabras (~{seg:.0f} s): lo ideal es 31-37 s")
 
 
 def validate_script(path: Path) -> tuple[list[str], list[str]]:

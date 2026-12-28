@@ -120,6 +120,25 @@ def _paused(ch_id):
     return False
 
 
+def _retira(data, ch, nuevo=None):
+    """Guion con "reemplaza": {"id": video viejo programado, "archivo": su guion en done}. Sin `nuevo`: dice si el viejo sigue sin publicarse.
+    Con `nuevo` (ya subido): deja el viejo privado y sin fecha, así nunca salen los dos. No se borra nada."""
+    r = data["reemplaza"]
+    yt = client(credentials_for(ch))
+    it = yt.videos().list(part="status", id=r["id"]).execute().get("items") or []
+    if not nuevo:
+        return not it or it[0]["status"]["privacyStatus"] == "private"
+    if it:
+        st = yt.videos().update(part="status", body={"id": r["id"], "status": {
+            "privacyStatus": "private", "embeddable": True, "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()["status"]
+        log(f"   ↩ {r['id']} retirado: {st['privacyStatus']}, fecha {st.get('publishAt', 'ninguna')}")
+    f = ROOT / r["archivo"]
+    if f.exists():
+        d = json.loads(f.read_text(encoding="utf-8"))
+        d["result"]["reemplazado_por"] = nuevo
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def process(path: Path, do_upload: bool) -> bool:
     errs, warns = validate_script(path)
     if errs:
@@ -143,6 +162,11 @@ def process(path: Path, do_upload: bool) -> bool:
     log(f"▶ {ch['id']} / {data['id']}: {data.get('title', '(solo Shorts)')}")
     for w in warns:
         log(f"   ! {w}")
+
+    if data.get("reemplaza") and do_upload and not (data.get("result_partial") or {}).get("short_ids") and not _retira(data, ch):
+        log("   el video que iba a reemplazar ya se publicó: no se sube otro igual")
+        path.unlink()
+        return True
 
     # Progreso guardado (si una corrida anterior subió algo y se cortó por cuota, se retoma)
     result = data.get("result_partial") or {}
@@ -281,6 +305,9 @@ def process(path: Path, do_upload: bool) -> bool:
                 if slot:
                     result.setdefault("publish_at", {})[sid] = slot
                     log(f"   🕒 programado para {slot} (horario del público)")
+                if data.get("reemplaza"):
+                    save_partial()
+                    _retira(data, ch, sid)
                 serie = sh.get("serie") or data.get("serie")
                 if serie:
                     try:

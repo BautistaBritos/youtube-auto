@@ -1,0 +1,797 @@
+{
+ "dir": "/previews/material/hindenburg/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "hindenburg-burning-lakehurst-1937-1",
+   "c": [
+    [
+     0.45,
+     0.512,
+     1.05
+    ],
+    [
+     0.55,
+     0.603,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.4,
+     0
+    ]
+   ],
+   "niebla": 0.15
+  },
+  {
+   "l": 0,
+   "f": "hindenburg-disaster-1",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.0
+    ],
+    [
+     0.42,
+     0.58,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "mayoría",
+    "most"
+   ],
+   "cartel": [
+    "LA MAYORÍA SE SALVÓ",
+    "MOST SURVIVED"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "lakehurst-naval-air-station-airshi-3",
+   "c": [
+    [
+     0.25,
+     0.571,
+     1.2
+    ],
+    [
+     0.45,
+     0.512,
+     1.05
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "cartel": [
+    "6 DE MAYO DE 1937",
+    "MAY 6, 1937"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.18
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "hindenburg-lakehurst-mooring-1",
+   "c": [
+    [
+     0.3,
+     0.512,
+     1.05
+    ],
+    [
+     0.52,
+     0.553,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "w": [
+    "dirigible",
+    "airship"
+   ],
+   "cartel": [
+    "245 METROS",
+    "804 FEET LONG"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "hindenburg-lakehurst-mooring-2",
+   "c": [
+    [
+     0.35,
+     0.488,
+     1.05
+    ],
+    [
+     0.55,
+     0.429,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 1936",
+    "Real photo · Lakehurst, 1936"
+   ],
+   "w": [
+    "jersey",
+    "jersey"
+   ]
+  },
+  {
+   "l": 1,
+   "f": "hindenburg-dining-room-1",
+   "c": [
+    [
+     0.35,
+     0.488,
+     1.05
+    ],
+    [
+     0.62,
+     0.45,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · comedor del Hindenburg",
+    "Real photo · Hindenburg dining room"
+   ],
+   "w": [
+    "noventa",
+    "ninety"
+   ],
+   "cartel": [
+    "97 PERSONAS A BORDO",
+    "97 PEOPLE ON BOARD"
+   ]
+  },
+  {
+   "l": 2,
+   "f": "lz-129-hindenburg-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.45,
+     0.603,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · en vuelo, 1936",
+    "Real photo · in flight, 1936"
+   ],
+   "cartel": [
+    "LLENO DE HIDRÓGENO",
+    "FULL OF HYDROGEN"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "hindenburg-disaster-2",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.02
+    ],
+    [
+     0.62,
+     0.675,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "repente",
+    "suddenly"
+   ],
+   "cartel": [
+    "¡FUEGO!",
+    "FIRE!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.45,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "hindenburg-disaster-1",
+   "c": [
+    [
+     0.45,
+     0.5,
+     1.02
+    ],
+    [
+     0.55,
+     0.357,
+     1.45
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "cartel": [
+    "MEDIO MINUTO",
+    "HALF A MINUTE"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.22,
+     0.2
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "hindenburg-wreckage-lakehurst-2",
+   "c": [
+    [
+     0.35,
+     0.488,
+     1.05
+    ],
+    [
+     0.5,
+     0.45,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "esqueleto",
+    "skeleton"
+   ],
+   "fx": [
+    [
+     "crujido",
+     0.25,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "hindenburg-disaster-3",
+   "c": [
+    [
+     0.4,
+     0.5,
+     1.05
+    ],
+    [
+     0.42,
+     0.45,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "cartel": [
+    "PARECE IMPOSIBLE",
+    "IT SEEMS IMPOSSIBLE"
+   ]
+  },
+  {
+   "l": 4,
+   "f": "hindenburg-crew-1937-1",
+   "c": [
+    [
+     0.3,
+     0.5,
+     1.05
+    ],
+    [
+     0.62,
+     0.5,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · tripulantes sobrevivientes",
+    "Real photo · surviving crew"
+   ],
+   "w": [
+    "sesenta",
+    "sixty"
+   ],
+   "cartel": [
+    "62 SOBREVIVIENTES",
+    "62 SURVIVORS"
+   ],
+   "fx": [
+    [
+     "campana",
+     0.16,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "hindenburg-burning-lakehurst-1937-1",
+   "c": [
+    [
+     0.6,
+     0.65,
+     1.5
+    ],
+    [
+     0.5,
+     0.553,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "suscribite",
+    "subscribe"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "hindenburg-interior-airship-2",
+   "c": [
+    [
+     0.35,
+     0.5,
+     1.05
+    ],
+    [
+     0.6,
+     0.5,
+     1.15
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · interior del Hindenburg",
+    "Real photo · inside the Hindenburg"
+   ],
+   "cartel": [
+    "WERNER, 14 AÑOS",
+    "WERNER, AGE 14"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "hindenburg-disaster-3",
+   "c": [
+    [
+     0.42,
+     0.55,
+     1.5
+    ],
+    [
+     0.45,
+     0.429,
+     1.2
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "rodeado",
+    "surrounded"
+   ],
+   "cartel": [
+    "RODEADO DE FUEGO",
+    "SURROUNDED BY FIRE"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 5,
+   "f": "hindenburg-disaster-2",
+   "c": [
+    [
+     0.5,
+     0.429,
+     1.2
+    ],
+    [
+     0.45,
+     0.5,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "w": [
+    "tanque",
+    "tank"
+   ],
+   "cartel": [
+    "¡AGUA!",
+    "WATER!"
+   ],
+   "fx": [
+    [
+     "burbuja",
+     0.2,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "hindenburg-wreckage-lakehurst-1",
+   "c": [
+    [
+     0.35,
+     0.643,
+     1.45
+    ],
+    [
+     0.55,
+     0.675,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "cartel": [
+    "SALTÓ",
+    "HE JUMPED"
+   ],
+   "fx": [
+    [
+     "zas",
+     0.14,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "hindenburg-crew-1937-1",
+   "c": [
+    [
+     0.62,
+     0.5,
+     1.1
+    ],
+    [
+     0.42,
+     0.45,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · tripulantes sobrevivientes",
+    "Real photo · surviving crew"
+   ],
+   "w": [
+    "corriendo",
+    "ran"
+   ],
+   "cartel": [
+    "CASI SIN UN RASGUÑO",
+    "BARELY A SCRATCH"
+   ]
+  },
+  {
+   "l": 7,
+   "f": "hindenburg-burning-lakehurst-1937-3",
+   "c": [
+    [
+     0.4,
+     0.512,
+     1.05
+    ],
+    [
+     0.55,
+     0.588,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "cartel": [
+    "¿VOS HUBIERAS SALTADO?",
+    "WOULD YOU JUMP?"
+   ]
+  },
+  {
+   "l": 8,
+   "f": "hindenburg-burning-lakehurst-1937-1",
+   "c": [
+    [
+     0.55,
+     0.6,
+     1.35
+    ],
+    [
+     0.45,
+     0.512,
+     1.05
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Lakehurst, 6/5/1937",
+    "Real photo · Lakehurst, May 6, 1937"
+   ],
+   "niebla": 0.15
+  }
+ ],
+ "y_ok": 1
+}
