@@ -84,5 +84,14 @@
   "reemplaza": {
     "id": "-s5aIV8W640",
     "archivo": "scripts/done/anime-en/2027-01-15-3d-ash-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "LFyf9PowWHg"
+    ],
+    "rendered_at": "2026-12-28T19:36:52Z",
+    "publish_at": {
+      "LFyf9PowWHg": "2026-12-29T20:00:00Z"
+    }
   }
 }
