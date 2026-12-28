@@ -123,20 +123,15 @@ def _paused(ch_id):
 def _retira(data, ch, nuevo=None):
     """Guion con "reemplaza": {"id": video viejo programado, "archivo": su guion en done}. Sin `nuevo`: dice si el viejo sigue sin publicarse.
     Con `nuevo` (ya subido): deja el viejo privado y sin fecha, así nunca salen los dos. No se borra nada."""
+    from .retirados import estado, saca_fecha
     r = data["reemplaza"]
     yt = client(credentials_for(ch))
-    it = yt.videos().list(part="status", id=r["id"]).execute().get("items") or []
     if not nuevo:
-        return not it or it[0]["status"]["privacyStatus"] == "private"
-    if it and it[0]["status"]["privacyStatus"] != "private":   # se publicó mientras se renderizaba el nuevo: queda ese, y el nuevo no sale
-        yt.videos().update(part="status", body={"id": nuevo, "status": {
-            "privacyStatus": "private", "embeddable": True, "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()
-        log(f"   ⚠ {r['id']} ya se publicó: {nuevo} queda privado y sin fecha")
+        st = estado(yt, r["id"])
+        return not st or st["privacyStatus"] == "private"
+    if not saca_fecha(yt, r["id"], ch, log):   # se publicó mientras se renderizaba el nuevo: queda ese, y el nuevo no sale
+        saca_fecha(yt, nuevo, ch, log)
         return
-    if it:
-        st = yt.videos().update(part="status", body={"id": r["id"], "status": {
-            "privacyStatus": "private", "embeddable": True, "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()["status"]
-        log(f"   ↩ {r['id']} retirado: {st['privacyStatus']}, fecha {st.get('publishAt', 'ninguna')}")
     f = ROOT / r["archivo"]
     if f.exists():
         d = json.loads(f.read_text(encoding="utf-8"))
