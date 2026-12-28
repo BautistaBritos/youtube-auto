@@ -1,9 +1,11 @@
 """Short con el motor 3D dentro de la fábrica: voz -> escena three.js -> mezcla. Lo usa yt.build con "engine": "tres"."""
 import json
 import os
+import shutil
 import subprocess
 from pathlib import Path
 
+from ..ffmpeg import probe_duration
 from ..tts import synthesize
 from .audio import ajustar_voz, mezclar
 from .voz import por_linea
@@ -58,14 +60,33 @@ def material(plan, lang="es"):
     return {"credits": cr, "ia": ia, "faltan": [f for f in usa for q in (f, f[:-4] + ".prof.png") if not (carpeta / q).exists()]}
 
 
+def voz_guardada(lineas, voz, rate):
+    """El mp3 de previews/tres/voz con exactamente este texto, voz y velocidad (y el audio entero), o None."""
+    for f in Path("previews/tres/voz").glob(f"*/{voz}.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        mp3 = f.with_suffix(".mp3")
+        if d.get("texto") == lineas and d.get("rate") == rate and mp3.exists():
+            try:
+                if abs(probe_duration(mp3) - d["dur"]) < .3:
+                    return mp3
+            except Exception:  # noqa: BLE001 — audio cortado: se pide de nuevo
+                pass
+
+
 def render_short(sh, ch, work, salida, log):
     work = Path(work)
     work.mkdir(parents=True, exist_ok=True)
     voz, rate = sh.get("voz") or [ch["voice"], ch.get("voice_rate_short", "+18%")]
     mp3, js = work / "voz.mp3", work / "voz.json"
-    dur, words = synthesize(" ".join(sh["lineas"]), {"voice": voz}, mp3, rate=rate, pitch="+0Hz")
-    js.write_text(json.dumps({"voz": voz, "rate": rate, "dur": dur, "texto": sh["lineas"], "palabras": words,
-                              "lineas": por_linea(sh["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
+    ya = voz_guardada(sh["lineas"], voz, rate)
+    if ya:   # la misma voz que se revisó al preparar el Short: no depende de que el servicio ande en este momento
+        shutil.copy(ya, mp3)
+        shutil.copy(ya.with_suffix(".json"), js)
+        log(f"   voz ya generada: {ya.parent.name}")
+    else:
+        dur, words = synthesize(" ".join(sh["lineas"]), {"voice": voz}, mp3, rate=rate, pitch="+0Hz")
+        js.write_text(json.dumps({"voz": voz, "rate": rate, "dur": dur, "texto": sh["lineas"], "palabras": words,
+                                  "lineas": por_linea(sh["lineas"], words)}, ensure_ascii=False), encoding="utf-8")
     base, mudo = work / "relato", work / "mudo.mp4"
     ajustar_voz(str(mp3), str(js), str(base))
     lang = ch.get("language", "es")
