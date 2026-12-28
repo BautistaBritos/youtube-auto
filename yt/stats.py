@@ -29,7 +29,7 @@ def main():
             c = yt.channels().list(part="contentDetails,statistics,snippet", mine=True).execute()["items"][0]
             pl = c["contentDetails"]["relatedPlaylists"]["uploads"]
             ids, tok = [], None
-            while len(ids) < 200:
+            while len(ids) < 1000:
                 r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
                 ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
                 tok = r.get("nextPageToken")
@@ -44,7 +44,7 @@ def main():
                     vids.append({"id": v["id"], "title": v["snippet"]["title"], "published": v["snippet"]["publishedAt"],
                                  "secs": _dur(v["contentDetails"]["duration"]), "views": int(st.get("viewCount", 0)),
                                  "likes": int(st.get("likeCount", 0)), "comments": int(st.get("commentCount", 0)),
-                                 "privacy": v["status"].get("privacyStatus"), "upload": v["status"].get("uploadStatus"),
+                                 "privacy": v["status"].get("privacyStatus"), "sale": v["status"].get("publishAt"), "upload": v["status"].get("uploadStatus"),
                                  "kids": v["status"].get("madeForKids"), "rejection": v["status"].get("rejectionReason"),
                                  "region": v["contentDetails"].get("regionRestriction"), "lang": v["snippet"].get("defaultAudioLanguage")})
             vids.sort(key=lambda v: -v["views"])

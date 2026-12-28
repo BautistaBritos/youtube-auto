@@ -45,18 +45,20 @@ const NAMES={"futbol-es":"Fútbol Oculto","futbol-en":"Football Uncovered","mist
  "misterios-en":"What History Hid","stickman-es":"Stickman vs la Historia","stickman-en":"Stickman vs History",
  "anime-es":"Anime Oculto","anime-en":"Anime Uncovered"};
 const ORDER=Object.keys(NAMES);
-let D=null, sel=localStorage.getItem("panel-ch")||"todos", sortKey="published", typeF="all";
+let D=null, sel=localStorage.getItem("panel-ch")||"todos", sortKey="published", typeF="all", verF="pub";
 const fmt=n=>(n||0).toLocaleString("es-AR");
 function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(s<3600)return Math.max(1,Math.round(s/60))+" min";
  if(s<86400)return Math.round(s/3600)+" h";return Math.round(s/86400)+" d"}
 const isShort=v=>(v.secs||0)<=180;
+const esPub=v=>v.privacy==="public"||!v.privacy;
+const cuando=iso=>new Date(iso).toLocaleString("es-AR",{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
 function today(v){const d=new Date(v.published),n=new Date();return (n-d)<86400000}
 function delta(ch,key){const h=D.history||{};const days=Object.keys(h).sort();if(days.length<2)return null;
  const a=h[days[days.length-2]][ch],b=h[days[days.length-1]][ch];return a&&b?b[key]-a[key]:null}
-function channelSummary(ch){const c=D.channels[ch];if(!c)return null;const vs=c.videos||[];
+function channelSummary(ch){const c=D.channels[ch];if(!c)return null;const vs=(c.videos||[]).filter(esPub),prog=(c.videos||[]).filter(v=>!esPub(v)),prox=prog.map(v=>v.sale).filter(Boolean).sort()[0];
  const sh=vs.filter(isShort),lg=vs.filter(v=>!isShort(v));const last=vs.reduce((m,v)=>!m||v.published>m.published?v:m,null);
  const top=[...vs].sort((a,b)=>b.views-a.views)[0];
- return {c,vs,sh,lg,last,top,today:vs.filter(today).length,likes:vs.reduce((s,v)=>s+(v.likes||0),0),coms:vs.reduce((s,v)=>s+(v.comments||0),0)}}
+ return {c,vs,prog,prox,sh,lg,last,top,today:vs.filter(today).length,likes:vs.reduce((s,v)=>s+(v.likes||0),0),coms:vs.reduce((s,v)=>s+(v.comments||0),0)}}
 function tabs(){const t=document.getElementById("tabs");t.innerHTML="";
  [["todos","Todos"],...ORDER.map(c=>[c,NAMES[c]])].forEach(([k,l])=>{const b=document.createElement("button");
   b.className="tab"+(sel===k?" on":"");b.textContent=l;b.onclick=()=>{sel=k;localStorage.setItem("panel-ch",k);render()};t.appendChild(b)})}
@@ -65,11 +67,12 @@ function kpis(list){const S=list.map(channelSummary).filter(Boolean);
  const ds=list.map(c=>delta(c,"subs")).filter(x=>x!==null);
  const last=S.map(x=>x.last).filter(Boolean).sort((a,b)=>b.published.localeCompare(a.published))[0];
  return `<div class="grid">
- <div class="k"><small>Vistas totales</small><b>${fmt(sum(x=>x.c.views))}</b>${dv.length?`<span class="up">+${fmt(dv.reduce((a,b)=>a+b,0))} desde ayer</span>`:""}</div>
- <div class="k"><small>Suscriptores</small><b>${fmt(sum(x=>x.c.subs))}</b>${ds.length?`<span class="up">+${fmt(ds.reduce((a,b)=>a+b,0))} desde ayer</span>`:""}</div>
- <div class="k"><small>Videos (Shorts / largos)</small><b>${fmt(sum(x=>x.vs.length))}</b><small>${fmt(sum(x=>x.sh.length))} / ${fmt(sum(x=>x.lg.length))}</small></div>
- <div class="k"><small>Subidos en 24 h</small><b>${fmt(sum(x=>x.today))}</b><small>último hace ${last?ago(last.published):"—"}</small></div>
+ <div class="k"><small>Vistas totales</small><b>${fmt(sum(x=>x.c.views))}</b>${dv.length?`<span class="up">+${fmt(dv.reduce((a,b)=>a+b,0))} hoy</span>`:""}</div>
+ <div class="k"><small>Suscriptores</small><b>${fmt(sum(x=>x.c.subs))}</b>${ds.length?`<span class="up">+${fmt(ds.reduce((a,b)=>a+b,0))} hoy</span>`:""}</div>
+ <div class="k"><small>Videos publicados (Shorts / largos)</small><b>${fmt(sum(x=>x.vs.length))}</b><small>${fmt(sum(x=>x.sh.length))} / ${fmt(sum(x=>x.lg.length))}</small></div>
+ <div class="k"><small>Publicados en 24 h</small><b>${fmt(sum(x=>x.today))}</b><small>último hace ${last?ago(last.published):"—"}</small></div>
  <div class="k"><small>Likes / comentarios</small><b>${fmt(sum(x=>x.likes))}</b><small>${fmt(sum(x=>x.coms))} comentarios</small></div>
+ <div class="k"><small>Programados (salen solos)</small><b>${fmt(sum(x=>x.prog.length))}</b><small>${(p=>p?"próximo: "+cuando(p):"")(S.map(x=>x.prox).filter(Boolean).sort()[0])}</small></div>
  <div class="k"><small>En cola / en espera</small><b>${fmt(sum(x=>x.c.queue||0))}</b><small>${fmt(sum(x=>x.c.waiting||0))} en espera</small></div>
  </div>`}
 function cards(){return `<div class="chs">${ORDER.map(ch=>{const s=channelSummary(ch);if(!s)return"";
@@ -78,21 +81,24 @@ function cards(){return `<div class="chs">${ORDER.map(ch=>{const s=channelSummar
  <div class="row"><span>Vistas</span><span>${fmt(s.c.views)}${dv!==null?` <span class="up">+${fmt(dv)}</span>`:""}</span></div>
  <div class="row"><span>Suscriptores</span><span>${fmt(s.c.subs)}</span></div>
  <div class="row"><span>Videos</span><span>${s.vs.length} (${s.sh.length} Shorts, ${s.lg.length} largos)</span></div>
- <div class="row"><span>Subidos en 24 h</span><span>${s.today} · último hace ${s.last?ago(s.last.published):"—"}</span></div>
+ <div class="row"><span>Programados</span><span>${s.prog.length}${s.prox?" · próximo "+cuando(s.prox):""}</span></div>
+ <div class="row"><span>Publicados en 24 h</span><span>${s.today} · último hace ${s.last?ago(s.last.published):"—"}</span></div>
  <div class="row"><span>En cola / espera</span><span>${s.c.queue||0} / ${s.c.waiting||0}</span></div>
  <div class="row mut"><span>Más visto</span><span>${s.top?fmt(s.top.views):"—"}</span></div>
  <div class="mut" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${s.top?s.top.title:""}</div></div>`}).join("")}</div>`}
 function table(list){let vs=list.flatMap(ch=>(D.channels[ch]?.videos||[]).map(v=>({...v,ch})));
+ const P=verF==="prog";vs=vs.filter(v=>esPub(v)!==P);
  if(typeF==="s")vs=vs.filter(isShort);if(typeF==="l")vs=vs.filter(v=>!isShort(v));
- vs.sort((a,b)=>sortKey==="published"?b.published.localeCompare(a.published):(b[sortKey]||0)-(a[sortKey]||0));
+ vs.sort((a,b)=>P?String(a.sale||"9").localeCompare(String(b.sale||"9")):sortKey==="published"?b.published.localeCompare(a.published):(b[sortKey]||0)-(a[sortKey]||0));
  const max=Math.max(1,...vs.map(v=>v.views||0));
  return `<div class="filters"><b>Videos</b>
+ <select onchange="verF=this.value;render()"><option value="pub"${P?"":" selected"}>Publicados</option><option value="prog"${P?" selected":""}>Programados</option></select>
  <select onchange="typeF=this.value;render()"><option value="all"${typeF==="all"?" selected":""}>Todos</option><option value="s"${typeF==="s"?" selected":""}>Shorts</option><option value="l"${typeF==="l"?" selected":""}>Largos</option></select>
  <select onchange="sortKey=this.value;render()">${[["published","Más nuevos"],["views","Más vistos"],["likes","Más likes"],["comments","Más comentarios"]].map(([k,l])=>`<option value="${k}"${sortKey===k?" selected":""}>${l}</option>`).join("")}</select>
  <span class="mut">${vs.length} videos</span></div>
- <table><thead><tr><th>Video</th>${list.length>1?"<th>Canal</th>":""}<th>Subido</th><th style="text-align:right">Vistas</th><th style="text-align:right">Likes</th><th style="text-align:right">Coment.</th></tr></thead><tbody>
- ${vs.slice(0,300).map(v=>`<tr><td><span class="pill ${isShort(v)?"s":"l"}">${isShort(v)?"Short":"Largo"}</span><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">${v.title.replace(/</g,"&lt;")}</a>${v.privacy!=="public"?` <span class="warn">(${v.privacy})</span>`:""}<div class="bar" style="width:${Math.max(1,100*(v.views||0)/max)}%"></div></td>
- ${list.length>1?`<td class="mut">${NAMES[v.ch]}</td>`:""}<td class="mut">hace ${ago(v.published)}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.likes)}</td><td class="n">${fmt(v.comments)}</td></tr>`).join("")}
+ <table><thead><tr><th>Video</th>${list.length>1?"<th>Canal</th>":""}<th>${P?"Sale":"Publicado"}</th><th style="text-align:right">Vistas</th><th style="text-align:right">Likes</th><th style="text-align:right">Coment.</th></tr></thead><tbody>
+ ${vs.slice(0,300).map(v=>`<tr><td><span class="pill ${isShort(v)?"s":"l"}">${isShort(v)?"Short":"Largo"}</span><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">${v.title.replace(/</g,"&lt;")}</a>${esPub(v)?"":` <span class="mut">(programado)</span>`}<div class="bar" style="width:${Math.max(1,100*(v.views||0)/max)}%"></div></td>
+ ${list.length>1?`<td class="mut">${NAMES[v.ch]}</td>`:""}<td class="mut" style="white-space:nowrap">${esPub(v)?"hace "+ago(v.published):v.sale?cuando(v.sale):"sin fecha"}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.likes)}</td><td class="n">${fmt(v.comments)}</td></tr>`).join("")}
  </tbody></table>`}
 function comments(list){const cs=(D.comments||[]).filter(c=>list.includes(c.canal)).slice(0,20);
  if(!cs.length)return"";const e=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");

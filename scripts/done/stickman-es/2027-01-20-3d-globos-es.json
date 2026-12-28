@@ -73,14 +73,15 @@
       "credits": []
     }
   ],
-  "publish_at": "2027-01-04T16:30:00Z",
+  "publish_at": "2026-12-31T21:00:00Z",
   "result": {
     "short_ids": [
       "GgF-7SPIGKI"
     ],
     "rendered_at": "2026-12-24T20:44:51Z",
     "publish_at": {
-      "GgF-7SPIGKI": "2027-01-04T16:30:00Z"
+      "GgF-7SPIGKI": "2026-12-31T21:00:00Z"
     }
-  }
+  },
+  "update_date": true
 }
