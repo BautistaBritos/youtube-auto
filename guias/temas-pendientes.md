@@ -1471,3 +1471,5 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - 27/12: hechos Andes (stickman, «¿Cuánto durarías?» #23, 17/1), Roswell (misterios, 12/1) y los terceros largos de misterios (10/1), fútbol (12/1) y anime (17/1). Próximos números: anime #37, «¿Cuánto durarías?» #24.
 
 - 27/12: hecho Al Capone (misterios, 25/1, aniversario de su muerte).
+
+- 28/12: hechos Downey y Marvel (anime #37, 28/12), mano de Suárez a Ghana (fútbol, 9/1) y Chernóbil hoy (stickman, «¿Cuánto durarías?» #24, 13/1). En proceso Anticitera (M33, 13/1) y Dalia Negra (M37, 15/1). Próximos números: anime #38, «¿Cuánto durarías?» #25.

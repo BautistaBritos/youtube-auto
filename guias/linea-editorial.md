@@ -160,3 +160,5 @@ Patrones vistos (dic. 2026):
 - Cámara: pocos zooms y con sentido, siempre al personaje del que se habla (estilo limpio).
 
 - 27/12, motor de fotos: `entera` muestra la foto apaisada completa como copia de época sobre su fondo desenfocado; usarla en el gancho y el cierre cuando el video trata de una foto.
+- 28/12, motor 3D: `yt/tres/aldea.mjs` trae piezas de campo para reusar: `gallina` (camina, picotea, aletea), `abuela(f)` (convierte un muñeco en abuela con pañuelo, canas y anteojos), `casita`, `noria`, `monoblock` abandonado, `hongo` y `radiacion`. `letrero` acepta `calado:1` para carteles recortados (triángulos, siluetas) sin fondo negro.
+- 28/12, día al aire libre: con cielo celeste más oscuro, menos brillo y pasto más saturado los muñecos se despegan del fondo; el fondo casi blanco los lavaba.
