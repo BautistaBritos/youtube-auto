@@ -81,5 +81,14 @@
   "reemplaza": {
     "id": "_YMtNt9Q8Sk",
     "archivo": "scripts/done/anime-en/2027-01-16-3d-onepunch-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "OQgntw1b900"
+    ],
+    "rendered_at": "2026-12-28T19:35:12Z",
+    "publish_at": {
+      "OQgntw1b900": "2026-12-30T01:00:00Z"
+    }
   }
 }
