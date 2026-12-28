@@ -1,0 +1,733 @@
+{
+ "dir": "/previews/material/dahlia/",
+ "cortes": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "planos": [
+  {
+   "l": 0,
+   "f": "wiki-black-dahlia-3",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.46,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Elizabeth Short · boletín de la policía, 1947",
+    "Real photo · Elizabeth Short · police bulletin, 1947"
+   ],
+   "cartel": [
+    "SIN RESOLVER",
+    "UNSOLVED"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.03
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "los-angeles-1947-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.05
+    ],
+    [
+     0.5,
+     0.6,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Ayuntamiento de Los Ángeles · L. A. Times (CC BY 4.0)",
+    "Real photo · Los Angeles City Hall · L. A. Times (CC BY 4.0)"
+   ],
+   "cartel": [
+    "LOS ÁNGELES, 1947",
+    "LOS ANGELES, 1947"
+   ],
+   "amb": [
+    [
+     "viento",
+     0.05
+    ]
+   ]
+  },
+  {
+   "l": 1,
+   "f": "r-calle",
+   "c": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.38,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "encuentran",
+    "body"
+   ],
+   "cartel": [
+    "¿QUIÉN ES?",
+    "WHO IS SHE?"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-huellas",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.5
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "SUS HUELLAS…",
+    "HER FINGERPRINTS…"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 2,
+   "f": "r-huellas",
+   "c": [
+    [
+     0.45,
+     0.45,
+     1.9
+    ],
+    [
+     0.55,
+     0.45,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "fax",
+    "fax"
+   ],
+   "cartel": [
+    "…POR «FAX»",
+    "…BY “FAX”"
+   ],
+   "fx": [
+    [
+     "tic",
+     0.06,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "category-los-angeles-in-the-1940s-6",
+   "c": [
+    [
+     0.35,
+     0.35,
+     1.6
+    ],
+    [
+     0.65,
+     0.35,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · coches en Los Ángeles, h. 1948 (CC BY-SA 3.0)",
+    "Real photo · cars in Los Angeles, c. 1948 (CC BY-SA 3.0)"
+   ],
+   "cartel": [
+    "56 MINUTOS DESPUÉS",
+    "56 MINUTES LATER"
+   ],
+   "fx": [
+    [
+     "tic",
+     0.06,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 3,
+   "f": "wiki-black-dahlia-3",
+   "c": [
+    [
+     0.5,
+     0.44,
+     1.2
+    ],
+    [
+     0.5,
+     0.42,
+     1.42
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Elizabeth Short · boletín de la policía, 1947",
+    "Real photo · Elizabeth Short · police bulletin, 1947"
+   ],
+   "w": [
+    "elizabeth",
+    "elizabeth"
+   ],
+   "cartel": [
+    "ELIZABETH SHORT, 22",
+    "ELIZABETH SHORT, 22"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-diario",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.42,
+     1.4
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "«LA DALIA NEGRA»",
+    "“THE BLACK DAHLIA”"
+   ],
+   "fx": [
+    [
+     "martillo",
+     0.05,
+     0.1
+    ]
+   ]
+  },
+  {
+   "l": 4,
+   "f": "r-diario",
+   "c": [
+    [
+     0.35,
+     0.35,
+     1.8
+    ],
+    [
+     0.6,
+     0.35,
+     1.6
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "tapa",
+    "front"
+   ],
+   "cartel": [
+    "TAPA TODOS LOS DÍAS",
+    "FRONT PAGE FOR WEEKS"
+   ]
+  },
+  {
+   "l": 5,
+   "f": "category-los-angeles-in-the-1940s-9",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.25
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Hollywood de noche · postal de época",
+    "Real photo · Hollywood at night · vintage postcard"
+   ],
+   "cartel": [
+    "SE COMPLICA…",
+    "IT GETS HARDER…"
+   ],
+   "entera": [
+    -1.2,
+    1
+   ]
+  },
+  {
+   "l": 6,
+   "f": "los-angeles-1947-1",
+   "c": [
+    [
+     0.5,
+     0.72,
+     1.7
+    ],
+    [
+     0.5,
+     0.6,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Ayuntamiento de Los Ángeles · L. A. Times (CC BY 4.0)",
+    "Real photo · Los Angeles City Hall · L. A. Times (CC BY 4.0)"
+   ],
+   "cartel": [
+    "«FUI YO»",
+    "“I DID IT”"
+   ],
+   "fx": [
+    [
+     "latido",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 6,
+   "f": "r-archivo",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.35
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "w": [
+    "confesiones|falsas",
+    "false|fake|lies"
+   ],
+   "cartel": [
+    "¡TODAS FALSAS!",
+    "ALL FALSE!"
+   ],
+   "fx": [
+    [
+     "golpe_grave",
+     0.07,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "r-archivo",
+   "c": [
+    [
+     0.5,
+     0.4,
+     1.4
+    ],
+    [
+     0.5,
+     0.4,
+     1.9
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "150+ SOSPECHOSOS",
+    "150+ SUSPECTS"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 7,
+   "f": "wiki-black-dahlia-2",
+   "c": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su certificado de defunción, 1947",
+    "Real photo · her death certificate, 1947"
+   ],
+   "w": [
+    "nunca",
+    "never|no"
+   ],
+   "cartel": [
+    "NINGÚN ACUSADO",
+    "NOBODY CHARGED"
+   ],
+   "entera": [
+    -1,
+    1
+   ]
+  },
+  {
+   "l": 8,
+   "f": "wiki-black-dahlia-1",
+   "c": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.3
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · su tumba · DarkCryst (CC BY 2.5)",
+    "Real photo · her grave · DarkCryst (CC BY 2.5)"
+   ],
+   "cartel": [
+    "SIGUE ABIERTO",
+    "STILL OPEN"
+   ],
+   "fx": [
+    [
+     "campana",
+     0.04,
+     0
+    ]
+   ],
+   "amb": [
+    [
+     "viento",
+     0.05
+    ]
+   ],
+   "entera": [
+    1,
+    -1
+   ]
+  },
+  {
+   "l": 9,
+   "f": "r-calle",
+   "c": [
+    [
+     0.5,
+     0.4,
+     1.35
+    ],
+    [
+     0.5,
+     0.45,
+     1.05
+    ]
+   ],
+   "of": [
+    [
+     -0.03,
+     0
+    ],
+    [
+     0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Recreación con IA",
+    "AI recreation"
+   ],
+   "cartel": [
+    "¿SE VA A RESOLVER?",
+    "WILL IT BE SOLVED?"
+   ],
+   "fx": [
+    [
+     "toque",
+     0.05,
+     0
+    ]
+   ]
+  },
+  {
+   "l": 10,
+   "f": "wiki-black-dahlia-3",
+   "c": [
+    [
+     0.5,
+     0.46,
+     1.25
+    ],
+    [
+     0.5,
+     0.5,
+     1.0
+    ]
+   ],
+   "of": [
+    [
+     0.03,
+     0
+    ],
+    [
+     -0.03,
+     0
+    ]
+   ],
+   "credito": [
+    "Foto real · Elizabeth Short · boletín de la policía, 1947",
+    "Real photo · Elizabeth Short · police bulletin, 1947"
+   ],
+   "cartel": [
+    "POR AHORA…",
+    "FOR NOW…"
+   ],
+   "fx": [
+    [
+     "subida_corta",
+     0.05,
+     0
+    ]
+   ]
+  }
+ ]
+}
