@@ -84,7 +84,7 @@ def synthesize(text: str, channel: dict, out_mp3: Path, retries: int = 5, rate: 
             try:
                 # con tope de tiempo: a veces el servicio deja la conexión abierta sin mandar nada y el trabajo queda colgado
                 words = asyncio.run(asyncio.wait_for(_edge(text, channel["voice"], rate or channel.get("voice_rate", "+0%"),
-                                                           pitch or channel.get("voice_pitch", "+0Hz"), out_mp3), 60 + len(text) / 20))
+                                                           pitch or channel.get("voice_pitch", "+0Hz"), out_mp3), 25 + len(text) / 20))
                 if out_mp3.stat().st_size > 1000:
                     break
             except Exception as e:  # noqa: BLE001
