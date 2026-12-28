@@ -39,19 +39,36 @@ def _fake(text, out_mp3: Path):
 
 
 def _align_punctuation(words, text):
-    """edge-tts devuelve palabras sin puntuación; la recuperamos del texto original."""
+    """edge-tts devuelve palabras sin puntuación; la recuperamos del texto original.
+
+    A veces junta varias en un solo aviso («Jurassic Park», «Enero de 1947»): se separan repartiendo el tiempo según el
+    largo; si no, el subtítulo pierde palabras y los cortes de cada línea se corren."""
+    norm = lambda x: re.sub(r"\W", "", x.lower())
     toks = text.split()
     out, i = [], 0
     for w in words:
-        clean = re.sub(r"\W", "", w[2].lower())
-        j = i
-        while j < len(toks) and j < i + 4:
-            if re.sub(r"\W", "", toks[j].lower()).startswith(clean[:3]) and clean:
-                w = [w[0], w[1], toks[j]]
-                i = j + 1
-                break
-            j += 1
-        out.append(w)
+        clean = norm(w[2])
+        for j in range(i, min(i + 4, len(toks))):
+            t = norm(toks[j])
+            if not (clean and t and (t.startswith(clean[:3]) or (" " in w[2] and clean.startswith(t)))):
+                continue
+            k, junto = j + 1, t
+            while k < len(toks) and junto != clean and clean.startswith(junto + norm(toks[k])):
+                junto += norm(toks[k])
+                k += 1
+            if junto != clean:
+                k = j + 1
+            partes = toks[j:k]
+            peso = [sum(4 if c.isdigit() else 1 for c in norm(q)) + .5 for q in partes]
+            t0, total = w[0], sum(peso)
+            for q, z in zip(partes, peso):
+                t1 = t0 + (w[1] - w[0]) * z / total
+                out.append([t0, t1, q])
+                t0 = t1
+            i = k
+            break
+        else:
+            out.append(w)
     return out
 
 
