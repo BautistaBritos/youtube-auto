@@ -8,6 +8,7 @@ Cada búsqueda gasta 100 de cuota de la API (una subida gasta 1.600): por eso so
 """
 import datetime as dt
 import json
+import statistics
 import sys
 
 from .config import ROOT, load_channel
@@ -22,7 +23,21 @@ BUSQUEDAS = {  # nicho: (canal cuya credencial se usa, [(búsqueda, idioma)])
                                   ("history mystery", "en"), ("history facts", "en")]),
     "stickman": ("stickman-es", [("sobrevivirias", "es"), ("stickman historia", "es"),
                                 ("could you survive", "en"), ("stickman history", "en")]),
+    "anime": ("anime-es", [("anime curiosidades", "es"), ("dragon ball curiosidades", "es"), ("anime facts", "en"), ("one piece facts", "en")]),
 }
+
+
+def multiplo(yt, x):
+    """(mediana de sus últimos 30 videos, veces que este la superó). Cuesta 2 de cuota. Con menos de 4 videos no dice nada."""
+    try:
+        r = yt.playlistItems().list(part="contentDetails", playlistId="UU" + x["ch"][2:], maxResults=30).execute()
+        ids = [i["contentDetails"]["videoId"] for i in r.get("items", []) if i["contentDetails"]["videoId"] != x["id"]]
+        vs = [int(v["statistics"].get("viewCount", 0)) for v in yt.videos().list(part="statistics", id=",".join(ids)).execute().get("items", [])]
+        med = statistics.median(vs) if len(vs) >= 4 else None
+        return (round(med), round(x["views"] / max(med, 1), 1)) if med is not None else (None, None)
+    except Exception as e:  # noqa: BLE001
+        print("sin mediana:", x["channel"], str(e)[:80])
+        return None, None
 
 
 def main(argv):
@@ -51,17 +66,21 @@ def main(argv):
                 views = int(v["statistics"].get("viewCount", 0))
                 if subs <= MAX_SUBS and views >= MIN_VIEWS:
                     out.append({"q": q, "lang": lang, "id": v["id"], "title": v["snippet"]["title"], "views": views,
+                                "ch": v["snippet"]["channelId"],
                                 "channel": c.get("snippet", {}).get("title", ""), "subs": subs,
                                 "ratio": round(views / max(subs, 1)), "dur": v["contentDetails"]["duration"],
                                 "published": v["snippet"]["publishedAt"][:10]})
-        res["niches"][nicho] = sorted(out, key=lambda x: -x["views"])[:30]
+        out = sorted(out, key=lambda x: -x["views"])[:30]
+        for x in out:  # cuántas veces superó a la mediana de su propio canal: separa el buen tema del canal que ya venía fuerte
+            x["mediana"], x["multiplo"] = multiplo(yt, x)
+        res["niches"][nicho] = sorted(out, key=lambda x: -(x["multiplo"] or 0))
     d = ROOT / "data" / "outliers"
     d.mkdir(parents=True, exist_ok=True)
     (d / "latest.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     md = [f"# Outliers (canales ≤{MAX_SUBS} subs, videos ≥{MIN_VIEWS} vistas, últimos {dias} días) — {res['generated']}"]
     for n, items in res["niches"].items():
         md.append(f"\n## {n}")
-        md += [f"- {x['views']:,} vistas · {x['subs']:,} subs · {x['dur']} · [{x['title']}](https://youtu.be/{x['id']}) — {x['channel']}"
+        md += [f"- {('x%s su canal · ' % x['multiplo']) if x.get('multiplo') else ''}{x['views']:,} vistas · {x['subs']:,} subs · {x['dur']} · [{x['title']}](https://youtu.be/{x['id']}) — {x['channel']}"
                for x in items]
     (d / "latest.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))

@@ -75,7 +75,7 @@ def render_largo(data, ch, work, salida, log, fps=24, w=1920):
 
 
 def miniatura(m, salida, lang="es"):
-    """Miniatura 1280x720: hasta 3 fotos en franjas inclinadas y dos renglones grandes. m = {"fotos": [[archivo, x, y, zoom]], "texto": [arriba, abajo]}"""
+    """Miniatura 1280x720: hasta 3 fotos en franjas inclinadas y una frase enorme (o dos renglones). m = {"fotos": [[archivo, x, y, zoom]], "texto": [frase] o [arriba, abajo]}"""
     W, H = 1280, 720
     lona, n = Image.new("RGB", (W, H), "#0a0b10"), len(m["fotos"])
     paso, inc = W / n, 60
@@ -97,7 +97,11 @@ def miniatura(m, salida, lang="es"):
     ImageDraw.Draw(som).rectangle([0, H * .56, W, H], fill=225)
     lona.paste(Image.new("RGB", (W, H), "#07080c"), (0, 0), som.filter(ImageFilter.GaussianBlur(70)))
     d = ImageDraw.Draw(lona)
-    for s, y, tam, col in ((m["texto"][0], H * .69, 104, "#ffffff"), (m["texto"][1], H * .865, 138, "#ffcf5a")):
+    if len(m["texto"]) == 1:  # una sola frase, enorme: 2-4 palabras que NO repitan el título (se lee chica en el celular)
+        renglones = ((m["texto"][0], H * .815, 230, "#ffcf5a"),)
+    else:
+        renglones = ((m["texto"][0], H * .69, 104, "#ffffff"), (m["texto"][1], H * .865, 138, "#ffcf5a"))
+    for s, y, tam, col in renglones:
         while ImageFont.truetype(ANTON, tam).getlength(s) > W * .94:
             tam -= 4
         d.text((W / 2, y), s, font=ImageFont.truetype(ANTON, tam), fill=col, anchor="mm", stroke_width=9, stroke_fill="#07080c")

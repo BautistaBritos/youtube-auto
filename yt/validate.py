@@ -3,6 +3,7 @@
 Uso:  python -m yt.validate [archivo.json ...]   (sin argumentos: toda la cola)
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -46,6 +47,43 @@ def _check_segments(segs, where, errors, engine=None):
             errors.append(f"{where}.segments[{i}]: 'visuals' debe ser lista de búsquedas (strings)")
 
 
+def _check_tres(sh, where, errors, warnings):
+    """Motor 3D: escena existente + líneas habladas; la última línea es el puente que empalma con la primera."""
+    esc = Path(__file__).parent / "tres" / "escenas" / f"{sh.get('escena')}.mjs"
+    if str(sh.get("escena", "_")).startswith("_") or not esc.exists():
+        errors.append(f"{where}: escena 3D desconocida {sh.get('escena')!r} (ver yt/tres/escenas)")
+    if esc.exists():
+        fx = set(re.findall(r"\bS\((?:[^()']|\([^()]*\))*?,'([a-z_]+)'", esc.read_text(encoding="utf-8")))
+        banco = (Path(__file__).parent / "tres" / "audio.py").read_text(encoding="utf-8")
+        banco = set(re.findall(r'"([a-z_]+)": ?(?:_?[a-z]+)', banco[banco.index("\nFX = "):banco.index("def musica(")]))
+        if fx - banco:
+            errors.append(f"{where}: efectos de sonido que no existen: {', '.join(sorted(fx - banco))}")
+    if sh.get("escena") == "fotos":
+        from .tres.corto import PLANES, material
+        if not (PLANES / f"{sh.get('plan')}.json").exists():
+            errors.append(f"{where}: falta el plan de tomas yt/tres/planes/{sh.get('plan')}.json")
+        elif material(sh["plan"])["faltan"]:
+            errors.append(f"{where}: faltan imágenes del plan: {', '.join(material(sh['plan'])['faltan'])}")
+    ls = sh.get("lineas")
+    if not isinstance(ls, list) or len(ls) < 4 or not all(isinstance(x, str) and x.strip() for x in ls):
+        errors.append(f"{where}: 'lineas' debe ser una lista de frases")
+        return
+    gancho = re.sub(r"^(y la |and )?(número|number) \S+\. ", "", ls[0], flags=re.I) if where.startswith("partes") else ls[0]  # en un largo, "Número tres." es el puesto
+    tope = 12
+    if where.startswith("partes") and where != "partes[0]":  # capítulo de un largo: cuenta la primera frase, no toda la línea
+        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 14
+    if len(gancho.split()) > tope:
+        errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo {tope})")
+    if ls[-1].rstrip().endswith((".", "!", "?")):
+        warnings.append(f"{where}: la última línea debería quedar abierta para empalmar con la primera")
+    # medido en nuestros canales (guias/viralidad.md): 31-37 s rinde ~x1,7 y 42 s o más ~x0,3
+    pal = sum(len(x.split()) for x in ls)
+    if not where.startswith("partes") and pal > 130:
+        errors.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): recortar a 115 o menos (~37 s)")
+    elif not where.startswith("partes") and pal > 116:
+        warnings.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): lo ideal es 95-115 (31-37 s)")
+
+
 def validate_script(path: Path) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
     try:
@@ -55,7 +93,7 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     ch = data.get("channel")
     if not ch or not (CHANNELS_DIR / f"{ch}.yaml").exists():
         errors.append(f"'channel' inválido: {ch!r}")
-    shorts_only = not data.get("segments")
+    shorts_only = not (data.get("segments") or data.get("partes"))
     if shorts_only and not data.get("shorts"):
         errors.append("el guion no tiene 'segments' (video largo) ni 'shorts'")
     for k in (("id",) if shorts_only else ("id", "title", "description", "thumbnail_text")):
@@ -93,11 +131,27 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         warnings.append("pocos hashtags: usá 12-15 (los 3 primeros son los que se ven)")
     if isinstance(tags, list) and len(",".join(tags)) < 300:
         warnings.append("pocas tags: aprovechá ~450 caracteres (caso, variantes, gancho famoso, nicho)")
-    if not shorts_only:
+    if data.get("partes"):
+        for i, p in enumerate(data["partes"]):
+            _check_tres({"escena": "fotos", **p}, f"partes[{i}]", errors, [])
+        frase = data.get("mini", {}).get("texto", [])
+        pals = lambda t: {x for x in re.findall(r"\w{4,}", t.lower())}
+        repite = pals(" ".join(frase)) & pals(data.get("title", ""))
+        if repite:
+            warnings.append(f"mini: la miniatura repite palabras del título ({', '.join(sorted(repite))}): tiene que decir algo distinto")
+        if sum(len(x.split()) for x in frase) > 4:
+            warnings.append("mini: más de 4 palabras no se leen en el celular")
+        if len(frase) not in (1, 2):
+            errors.append("falta 'mini' (miniatura): fotos y una frase de 2 a 4 palabras")
+        else:
+            for f in data["mini"]["fotos"]:
+                if not Path(f"previews/material/{f[0]}.jpg").exists():
+                    errors.append(f"mini: falta la foto {f[0]}")
+    elif not shorts_only:
         _check_segments(data.get("segments"), "video", errors, data.get("engine"))
     lang = (ch or "x-es").split("-")[-1]
-    if isinstance(data.get("segments"), list):
-        mins = _words(data["segments"]) / WPM.get(lang, 160)
+    if isinstance(data.get("segments"), list) and data["segments"] or data.get("partes"):
+        mins = sum(len(x.split()) for p in data.get("partes", []) for x in p["lineas"]) / WPM.get(lang, 160) or _words(data["segments"]) / WPM.get(lang, 160)
         if mins < 6:
             warnings.append(f"video largo de ~{mins:.1f} min (ideal 8-12 min)")
         if mins > 16:
@@ -106,6 +160,9 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
         where = f"shorts[{j}]"
         if not isinstance(sh.get("title"), str) or not sh["title"].strip():
             errors.append(f"{where}: falta 'title'")
+        if data.get("engine") == "tres":
+            _check_tres(sh, where, errors, warnings)
+            continue
         _check_segments(sh.get("segments"), where, errors, data.get("engine"))
         if isinstance(sh.get("segments"), list) and not any(sg.get("cta") for sg in sh["segments"]):
             warnings.append(f"{where}: sin bloque 'cta' (llamado a suscribirse a mitad del Short)")
@@ -132,11 +189,33 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def _repetidos(path, umbral=.36):
+    """Shorts 3D del mismo canal (hechos o en cola) que cuentan casi lo mismo que este."""
+    def pal(d):
+        return {w for w in re.findall(r"\w+", " ".join(d["shorts"][0]["lineas"][:-1] + [d["title"]]).lower()) if len(w) > 4}
+
+    def leer(f):
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        return d if d.get("engine") == "tres" and d.get("shorts") and d["shorts"][0].get("lineas") else None
+    d = leer(path)
+    if not d:
+        return []
+    a, out = pal(d), []
+    for f in sorted((QUEUE_DIR / d["channel"]).glob("*.json")) + sorted((QUEUE_DIR.parent / "done" / d["channel"]).glob("*.json")):
+        o = leer(f) if f.stem != Path(path).stem else None
+        b = pal(o) if o else set()
+        if b and len(a & b) / min(len(a), len(b)) >= umbral:
+            out.append(f"¿tema repetido? se parece a {f.name}: «{o['title']}»")
+    return out
+
+
 def main(argv):
     files = [Path(a) for a in argv] or sorted(QUEUE_DIR.rglob("*.json"))
     bad = 0
     for f in files:
         errs, warns = validate_script(f)
+        if not errs:
+            warns += _repetidos(f)
         status = "OK " if not errs else "ERR"
         print(f"[{status}] {f}")
         for e in errs:

@@ -4,6 +4,7 @@ Uso: python -m yt.actualizar scripts/done/<canal>/<id>.json [...]
 Lee del guion:
   "title"/"description"/"hashtags"/"tags" (video largo, solo si "update_long": true)
   "update_thumbnail": true -> regenera "thumbnails" y reemplaza la del video largo
+  "update_date": true -> solo mueve la publicación programada a "publish_at" (no toca nada más)
   shorts[i]: "title", "description", "publish": "now" | "YYYY-MM-DDTHH:MM:SSZ" | "private"
 Los IDs salen de result.video_id / result.short_ids.
 """
@@ -59,7 +60,12 @@ def run(path: Path, log=print):
     if data.get("update_thumbnail") and r.get("video_id"):  # rehace la miniatura y la reemplaza en YouTube
         from googleapiclient.http import MediaFileUpload
         from .miniatura import build_all
-        if data.get("stick_thumb"):
+        if data.get("mini"):  # videos largos del motor 3D
+            from .tres.largo import miniatura
+            sal = Path("out") / f"{data['id']}-thumb.jpg"
+            sal.parent.mkdir(exist_ok=True)
+            outs = [miniatura(data["mini"], sal, lang)]
+        elif data.get("stick_thumb"):
             from .stickman.thumb import make_stick_thumb
             outs = [make_stick_thumb(data["stick_thumb"], Path("out") / f"{data['id']}-thumb.jpg")]
         else:
@@ -81,6 +87,17 @@ def run(path: Path, log=print):
         except Exception as e:  # noqa: BLE001
             ok = False
             log(f"   ✗ largo {r['video_id']}: {e}")
+    if data.get("update_date"):  # solo mueve la fecha programada; no toca título, descripción ni tags
+        for vid in r.get("short_ids", []) or [r.get("video_id")]:
+            try:
+                st = yt.videos().update(part="status", body={"id": vid, "status": {
+                    "privacyStatus": "private", "publishAt": data["publish_at"], "embeddable": True, "publicStatsViewable": True,
+                    "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()["status"]
+                log(f"   ✓ {vid} → programado {st.get('publishAt')}")
+            except Exception as e:  # noqa: BLE001
+                ok = False
+                log(f"   ✗ fecha {vid}: {e}")
+        return ok
     for sh, sid in zip(data.get("shorts", []) if data.get("update_shorts", True) else [], r.get("short_ids", [])):
         title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"
         desc = sh.get("description", "").strip()
