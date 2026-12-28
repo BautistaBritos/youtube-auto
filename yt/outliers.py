@@ -28,13 +28,14 @@ BUSQUEDAS = {  # nicho: (canal cuya credencial se usa, [(búsqueda, idioma)])
 
 
 def multiplo(yt, x):
-    """(mediana de sus últimos 30 videos, veces que este la superó). Cuesta 2 de cuota. Con menos de 4 videos no dice nada."""
+    """(mediana de sus últimos 30 videos, veces que este la superó). Cuesta 2 de cuota. Con menos de 4 videos no dice nada.
+    Piso de 100: un canal con mediana 2 inflaría cualquier número."""
     try:
         r = yt.playlistItems().list(part="contentDetails", playlistId="UU" + x["ch"][2:], maxResults=30).execute()
         ids = [i["contentDetails"]["videoId"] for i in r.get("items", []) if i["contentDetails"]["videoId"] != x["id"]]
         vs = [int(v["statistics"].get("viewCount", 0)) for v in yt.videos().list(part="statistics", id=",".join(ids)).execute().get("items", [])]
         med = statistics.median(vs) if len(vs) >= 4 else None
-        return (round(med), round(x["views"] / max(med, 1), 1)) if med is not None else (None, None)
+        return (round(med), round(x["views"] / max(med, 100), 1)) if med is not None else (None, None)
     except Exception as e:  # noqa: BLE001
         print("sin mediana:", x["channel"], str(e)[:80])
         return None, None
