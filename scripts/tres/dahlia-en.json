@@ -1,0 +1,27 @@
+{
+ "id": "dahlia",
+ "lang": "en",
+ "channel": "misterios-en",
+ "escena": "fotos",
+ "title": "The Black Dahlia Case Turns 80 and Nobody Has Solved It",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ]
+ ],
+ "lineas": [
+  "The Black Dahlia: eighty years later, nobody knows who killed her.",
+  "January 1947, Los Angeles. A woman's body is found, and nobody knows who she is.",
+  "The police send her fingerprints to Washington, on a kind of early fax machine.",
+  "Fifty-six minutes later, the FBI has a name: Elizabeth Short. She was twenty-two.",
+  "The newspapers called her the Black Dahlia, and the case was front-page news for weeks.",
+  "Subscribe, because this is where it gets complicated.",
+  "Dozens of people said: it was me. The confessions were false.",
+  "More than a hundred and fifty suspects were investigated. Nobody was ever charged.",
+  "And today, the case is still open.",
+  "Will it ever be solved? Tell me what you think.",
+  "Because, for now:"
+ ],
+ "plan": "dahlia"
+}
