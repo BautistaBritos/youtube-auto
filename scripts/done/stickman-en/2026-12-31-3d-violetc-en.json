@@ -79,5 +79,14 @@
   "reemplaza": {
     "id": "jiYZjgMetNI",
     "archivo": "scripts/done/stickman-en/2027-01-18-3d-violet-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "ErEOTWR2AZM"
+    ],
+    "rendered_at": "2026-12-28T18:26:13Z",
+    "publish_at": {
+      "ErEOTWR2AZM": "2026-12-31T17:00:00Z"
+    }
   }
 }
