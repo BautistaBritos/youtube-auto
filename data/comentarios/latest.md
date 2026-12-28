@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-28 · 👍1 · «QUE» — en [La ola de melaza que arrasó Boston en 1919 fue real #shorts](https://youtu.be/5Ts-XsV0reQ)
 - **futbol-en** 2026-12-28 · 👍0 · «Rigoberto rivas! And his career in Honduras national team and his contribucións» — en [Higuita's Scorpion Kick: The Craziest Save Didn't Count #sho](https://youtu.be/dMRkV_h4_EE)
 - **misterios-en** 2026-12-27 · 👍0 · «Could that key have saved the Titanic, or is it just a legend?
 👇 And comment what you want to see next: we make the most requested ones.» — en [5 True Cases That Sound Fake: Titanic, Einstein and Chaplin](https://youtu.be/VFajz14shS4)
