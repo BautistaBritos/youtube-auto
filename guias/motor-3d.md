@@ -8,7 +8,8 @@ Shorts con escenas 3D reales: three.js en Chromium sin GPU, gratis, corre en Git
 - `figura.mjs`: muñeco articulado (poses, carrera, caras). `elenco.mjs`: personajes. `estadio.mjs`, `barco.mjs`: mundos reutilizables.
 - `vida.mjs` (automático en todas las escenas): el muñeco de cara más grande que mira a cámara y tiene `boca` ≥ .08 habla con la voz real (la curva la calcula `audio.py voz`) y acompaña los acentos con cabeza y cejas; todos respiran, pestañean y mueven la mirada. `boca` marca cuánto se abre, ya no hace falta animarla con senos. Para apagarlo: `mudo:1` (no habla) o `quieto:1` (nada) en las opciones del muñeco; las estatuas (piel cambiada de material) ya quedan quietas.
 - `tomas.mjs`: `taller` + `monta` arman una escena como lista de tomas con carteles (así se hacen todas las nuevas).
-- `bichos.mjs`: `Vibora` (repta, se enrosca, cuelga de una rama) y `Pajaro` (vuela, se marea). Ejemplo: `escenas/serpientes.mjs`. Falta: perro, gato, tiburón.
+- `bichos.mjs`: `Vibora` (repta, se enrosca, cuelga de una rama) y `Pajaro` (vuela, se marea). Ejemplo: `escenas/serpientes.mjs`. Falta: perro, gato, tiburón. `peludo(o)`: criatura de bosque propia (`g.pon(X,Y,Z,ry,k,{t,boca,triste,saluda,salta})`).
+- `aldea.mjs`: gallina, abuela, casita, noria, monoblock, hongo, radiación. `monumentos.mjs`: estatua con pátina, pedestal, escudo, moneda, galera, fez, pirámide. `escenas/estambul.mjs`: molde de partido con marcador y varios goles.
 - `escenas/venus.mjs`: suelo de lajas volcánicas, tambor que se aplasta (deforma la malla), lluvia que se evapora y sonda con paracaídas, para reusar en temas de espacio.
 - Contraste: si el muñeco es naranja, el fondo no puede ser naranja. Oscurecer lo de atrás antes que cambiarle la ropa.
 - Escena = función del tiempo, sincronizada con palabras de la voz (`pw(linea, /palabra/)`). Una toma nueva cada 1,5-3 s.
