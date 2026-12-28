@@ -2,6 +2,10 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-28 · 👍0 · «Primero» — en [¿Pelé frenó una guerra con un partido? Esto dicen los diario](https://youtu.be/ZJKkI8T4Wds)
+- **stickman-en** 2026-12-28 · 👍0 · «Depends on the pay» — en [How Long Would You Last on Chernobyl's Roof? They Had 90 Sec](https://youtu.be/cZIqjpcp9_Y)
+- **misterios-en** 2026-12-28 · 👍0 · «Would you dare to go into the tomb?
+👇 And comment what you want to see next: we make the most requested ones.» — en [The Curse of Tutankhamun: The Truth About the Deaths #shorts](https://youtu.be/eTmtY7DN428)
 - **stickman-en** 2026-12-28 · 👍0 · «Would you have gone up on Chernobyl's roof?
 👇 And comment what you want to see next: we make the most requested ones.» — en [How Long Would You Last on Chernobyl's Roof? They Had 90 Sec](https://youtu.be/cZIqjpcp9_Y)
 - **misterios-es** 2026-12-28 · 👍0 · «¿Vos te animarías a entrar a la tumba?
