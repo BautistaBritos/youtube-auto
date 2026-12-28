@@ -63,8 +63,7 @@
       ]
     ],
     "texto": [
-      "8 SECRETOS DEL ANIME",
-      "QUE NADIE TE DICE"
+      "NADIE SABE QUIÉN ES"
     ]
   },
   "thumbnail_text": "8 SECRETOS DEL ANIME QUE NADIE TE DICE",
@@ -278,5 +277,7 @@
     "publish_at": {
       "29OzA4WXahE": "2027-01-17T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

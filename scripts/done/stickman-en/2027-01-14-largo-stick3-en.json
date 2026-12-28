@@ -70,8 +70,7 @@
       ]
     ],
     "texto": [
-      "HOW LONG WOULD YOU LAST?",
-      "8 EXTREME PLACES"
+      "69 DAYS BELOW"
     ]
   },
   "thumbnail_text": "HOW LONG WOULD YOU LAST? 8 EXTREME PLACES",
@@ -290,5 +289,7 @@
     "publish_at": {
       "sWvV-6rBYow": "2027-01-14T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

@@ -8,7 +8,10 @@ description: Cómo escribir, armar y probar Shorts para los 8 canales (fútbol, 
 Leer antes `guias/linea-editorial.md` (títulos, hashtags, tags) y `guias/motor-3d.md` (motor, escenas, fotos vivas, cola).
 Los motores `stickman`, `muneco` y las imágenes con zoom están retirados: todo Short nuevo es `"engine": "tres"`.
 
-## 1. Estructura (28-40 s, 8-10 líneas, una toma nueva cada 1,5-3 s)
+Antes de elegir tema y escribir: `guias/viralidad.md` y `data/aprendizaje.md` (medido en nuestros canales).
+
+## 1. Estructura (31-37 s = 95-115 palabras, 8-10 líneas, una toma nueva cada 1,5-3 s)
+0. **Cinco ganchos, uno queda**: escribirlos con fórmulas distintas (`.claude/skills/yt-script/hooks.json`) y elegir el que tenga el nombre más grande y la idea más rara.
 1. **Gancho desde el cuadro 0**: 1ª línea ≤ 12 palabras, con nombre famoso + pregunta o dato imposible, y la imagen más fuerte
    del video ya en movimiento (la pelota cayendo al ángulo, no una presentación). Cartel grande con la misma pregunta.
 2. **Contexto en una sola línea**: lugar, año, qué está en juego.

@@ -63,8 +63,7 @@
       ]
     ],
     "texto": [
-      "8 ANIME SECRETS",
-      "NOBODY TELLS YOU"
+      "NOBODY KNOWS WHO"
     ]
   },
   "thumbnail_text": "8 ANIME SECRETS NOBODY TELLS YOU",
@@ -278,5 +277,7 @@
     "publish_at": {
       "_91873gJJGs": "2027-01-17T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

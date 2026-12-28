@@ -68,8 +68,7 @@
       ]
     ],
     "texto": [
-      "8 TRUE STORIES",
-      "YOU WON'T BELIEVE"
+      "HE QUIT!"
     ]
   },
   "partes": [
@@ -271,5 +270,7 @@
     "publish_at": {
       "HOQJswgmvts": "2027-01-05T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

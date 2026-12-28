@@ -69,8 +69,7 @@
       ]
     ],
     "texto": [
-      "¿CUÁNTO DURARÍAS?",
-      "8 LUGARES EXTREMOS"
+      "69 DÍAS ABAJO"
     ]
   },
   "thumbnail_text": "¿CUÁNTO DURARÍAS? 8 LUGARES EXTREMOS",
@@ -289,5 +288,7 @@
     "publish_at": {
       "28mZCUMmSX4": "2027-01-14T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

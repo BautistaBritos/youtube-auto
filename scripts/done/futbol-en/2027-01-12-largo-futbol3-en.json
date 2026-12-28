@@ -62,8 +62,7 @@
       ]
     ],
     "texto": [
-      "8 TRUE STORIES",
-      "THAT SOUND MADE UP"
+      "WHY IS HE CRYING?"
     ]
   },
   "thumbnail_text": "8 TRUE STORIES THAT SOUND MADE UP",
@@ -279,5 +278,7 @@
     "publish_at": {
       "e657fUdxTZA": "2027-01-12T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

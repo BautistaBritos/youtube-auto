@@ -67,8 +67,7 @@
       ]
     ],
     "texto": [
-      "PIKACHU, GOKU Y NARUTO",
-      "8 SECRETOS REALES"
+      "LA BORRARON"
     ]
   },
   "partes": [
@@ -268,5 +267,7 @@
     "publish_at": {
       "65lLQkPm-Vg": "2027-01-10T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

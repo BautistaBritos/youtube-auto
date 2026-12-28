@@ -4,6 +4,7 @@ Fábrica automática de videos de YouTube (4 canales: misterios/finanzas × es/e
 
 - **Línea editorial (leer siempre antes de escribir o cambiar algo): `guias/linea-editorial.md`.**
   Títulos y miniaturas bien llamativos con personajes/cosas famosas, videos dinámicos, curiosidades en auge.
+- **Viralidad y retención (leer antes de elegir temas o escribir): `guias/viralidad.md`** — qué usar de las skills `yt-*`, con lo medido en nuestros canales. Datos frescos: `python -m yt.aprende` → `data/aprendizaje.md` (lo nuestro) y `data/outliers/latest.md` (virales de canales chicos). La voz: `guias/voz.md`.
 - Escribir guiones del día: seguir `prompts/sesion-diaria.md`.
 - Código del render en `yt/` (Python + ffmpeg). Probar sin red: `TTS_ENGINE=fake python -m yt.build --no-upload archivo.json`.
 - Validar la cola: `python -m yt.validate`.

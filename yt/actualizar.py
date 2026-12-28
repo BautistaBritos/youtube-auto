@@ -60,7 +60,12 @@ def run(path: Path, log=print):
     if data.get("update_thumbnail") and r.get("video_id"):  # rehace la miniatura y la reemplaza en YouTube
         from googleapiclient.http import MediaFileUpload
         from .miniatura import build_all
-        if data.get("stick_thumb"):
+        if data.get("mini"):  # videos largos del motor 3D
+            from .tres.largo import miniatura
+            sal = Path("out") / f"{data['id']}-thumb.jpg"
+            sal.parent.mkdir(exist_ok=True)
+            outs = [miniatura(data["mini"], sal, lang)]
+        elif data.get("stick_thumb"):
             from .stickman.thumb import make_stick_thumb
             outs = [make_stick_thumb(data["stick_thumb"], Path("out") / f"{data['id']}-thumb.jpg")]
         else:

@@ -66,8 +66,7 @@
       ]
     ],
     "texto": [
-      "PIKACHU, GOKU, NARUTO",
-      "8 REAL SECRETS"
+      "THEY DELETED IT"
     ]
   },
   "partes": [
@@ -267,5 +266,7 @@
     "publish_at": {
       "bKzIyLqy1_4": "2027-01-10T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

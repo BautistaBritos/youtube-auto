@@ -70,8 +70,7 @@
       ]
     ],
     "texto": [
-      "8 HISTORIAS DEL FÚTBOL",
-      "QUE PARECEN MENTIRA"
+      "¡FUE CON LA MANO!"
     ]
   },
   "partes": [
@@ -279,5 +278,7 @@
     "publish_at": {
       "MYnlDennVbo": "2026-12-29T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

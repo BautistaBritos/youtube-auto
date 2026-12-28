@@ -67,8 +67,7 @@
       ]
     ],
     "texto": [
-      "HOW LONG WOULD YOU LAST?",
-      "8 DEADLY PLACES"
+      "YOU GET 15 SECONDS"
     ]
   },
   "partes": [
@@ -274,5 +273,7 @@
     "publish_at": {
       "_oIW2GPf2Hw": "2027-01-07T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

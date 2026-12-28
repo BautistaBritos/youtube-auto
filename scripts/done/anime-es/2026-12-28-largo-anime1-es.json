@@ -69,8 +69,7 @@
       ]
     ],
     "texto": [
-      "8 SECRETOS DEL ANIME",
-      "QUE NADIE TE CONTÓ"
+      "LO PROHIBIERON"
     ]
   },
   "partes": [
@@ -273,5 +272,7 @@
     "publish_at": {
       "mlQ7MzC2EDQ": "2026-12-28T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

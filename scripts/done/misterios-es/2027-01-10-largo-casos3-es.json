@@ -62,8 +62,7 @@
       ]
     ],
     "texto": [
-      "5 CASOS REALES",
-      "LA VERDAD OCULTA"
+      "¿FOTO FALSA?"
     ]
   },
   "thumbnail_text": "5 CASOS REALES LA VERDAD OCULTA",
@@ -195,5 +194,7 @@
     "publish_at": {
       "UeeYACGTlQo": "2027-01-10T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

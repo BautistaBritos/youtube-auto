@@ -68,8 +68,7 @@
       ]
     ],
     "texto": [
-      "¿CUÁNTO DURARÍAS?",
-      "8 LUGARES MORTALES"
+      "TENÉS 15 SEGUNDOS"
     ]
   },
   "partes": [
@@ -275,5 +274,7 @@
     "publish_at": {
       "1iEE6xL4YoI": "2027-01-07T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

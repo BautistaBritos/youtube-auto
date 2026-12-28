@@ -69,8 +69,7 @@
       ]
     ],
     "texto": [
-      "5 TRUE CASES",
-      "THAT SOUND FAKE"
+      "THEY STOLE IT!"
     ]
   },
   "partes": [
@@ -200,5 +199,7 @@
     "publish_at": {
       "VFajz14shS4": "2026-12-27T22:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

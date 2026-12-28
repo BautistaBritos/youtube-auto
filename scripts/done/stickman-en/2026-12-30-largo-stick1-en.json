@@ -72,8 +72,7 @@
       ]
     ],
     "texto": [
-      "8 FAMOUS STORIES",
-      "TRUE OR FALSE?"
+      "THEY LIED TO YOU"
     ]
   },
   "partes": [
@@ -317,5 +316,7 @@
     "publish_at": {
       "Z-MInDUBu10": "2026-12-30T19:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

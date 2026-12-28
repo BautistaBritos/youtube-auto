@@ -64,8 +64,7 @@
       ]
     ],
     "texto": [
-      "5 CASOS REALES",
-      "CON FOTOS REALES"
+      "NUNCA APARECIERON"
     ]
   },
   "thumbnail_text": "5 CASOS REALES CON FOTOS REALES",
@@ -208,5 +207,7 @@
     "publish_at": {
       "Rb5tU78lcZM": "2027-01-03T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }

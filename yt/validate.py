@@ -76,6 +76,12 @@ def _check_tres(sh, where, errors, warnings):
         errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo {tope})")
     if ls[-1].rstrip().endswith((".", "!", "?")):
         warnings.append(f"{where}: la última línea debería quedar abierta para empalmar con la primera")
+    # medido en nuestros canales (guias/viralidad.md): 31-37 s rinde ~x1,7 y 42 s o más ~x0,3
+    pal = sum(len(x.split()) for x in ls)
+    if not where.startswith("partes") and pal > 130:
+        errors.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): recortar a 115 o menos (~37 s)")
+    elif not where.startswith("partes") and pal > 116:
+        warnings.append(f"{where}: {pal} palabras (~{pal * .32:.0f} s): lo ideal es 95-115 (31-37 s)")
 
 
 def validate_script(path: Path) -> tuple[list[str], list[str]]:
@@ -128,8 +134,15 @@ def validate_script(path: Path) -> tuple[list[str], list[str]]:
     if data.get("partes"):
         for i, p in enumerate(data["partes"]):
             _check_tres({"escena": "fotos", **p}, f"partes[{i}]", errors, [])
-        if len(data.get("mini", {}).get("texto", [])) != 2:
-            errors.append("falta 'mini' (miniatura): fotos y dos renglones de texto")
+        frase = data.get("mini", {}).get("texto", [])
+        pals = lambda t: {x for x in re.findall(r"\w{4,}", t.lower())}
+        repite = pals(" ".join(frase)) & pals(data.get("title", ""))
+        if repite:
+            warnings.append(f"mini: la miniatura repite palabras del título ({', '.join(sorted(repite))}): tiene que decir algo distinto")
+        if sum(len(x.split()) for x in frase) > 4:
+            warnings.append("mini: más de 4 palabras no se leen en el celular")
+        if len(frase) not in (1, 2):
+            errors.append("falta 'mini' (miniatura): fotos y una frase de 2 a 4 palabras")
         else:
             for f in data["mini"]["fotos"]:
                 if not Path(f"previews/material/{f[0]}.jpg").exists():

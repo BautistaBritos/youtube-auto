@@ -62,8 +62,7 @@
       ]
     ],
     "texto": [
-      "8 HISTORIAS REALES",
-      "QUE PARECEN MENTIRA"
+      "¿POR QUÉ LLORA?"
     ]
   },
   "thumbnail_text": "8 HISTORIAS REALES QUE PARECEN MENTIRA",
@@ -279,5 +278,7 @@
     "publish_at": {
       "dCvmu_6lMRU": "2027-01-12T20:00:00Z"
     }
-  }
+  },
+  "update_thumbnail": true,
+  "update_shorts": false
 }
