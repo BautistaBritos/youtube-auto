@@ -128,6 +128,11 @@ def _retira(data, ch, nuevo=None):
     it = yt.videos().list(part="status", id=r["id"]).execute().get("items") or []
     if not nuevo:
         return not it or it[0]["status"]["privacyStatus"] == "private"
+    if it and it[0]["status"]["privacyStatus"] != "private":   # se publicó mientras se renderizaba el nuevo: queda ese, y el nuevo no sale
+        yt.videos().update(part="status", body={"id": nuevo, "status": {
+            "privacyStatus": "private", "embeddable": True, "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()
+        log(f"   ⚠ {r['id']} ya se publicó: {nuevo} queda privado y sin fecha")
+        return
     if it:
         st = yt.videos().update(part="status", body={"id": r["id"], "status": {
             "privacyStatus": "private", "embeddable": True, "selfDeclaredMadeForKids": bool(ch["upload"].get("made_for_kids", False))}}).execute()["status"]
@@ -305,9 +310,6 @@ def process(path: Path, do_upload: bool) -> bool:
                 if slot:
                     result.setdefault("publish_at", {})[sid] = slot
                     log(f"   🕒 programado para {slot} (horario del público)")
-                if data.get("reemplaza"):
-                    save_partial()
-                    _retira(data, ch, sid)
                 serie = sh.get("serie") or data.get("serie")
                 if serie:
                     try:
@@ -316,6 +318,8 @@ def process(path: Path, do_upload: bool) -> bool:
                     except Exception as e:  # noqa: BLE001
                         log(f"   (no se pudo agregar a la lista de la serie: {str(e)[:150]})")
                 save_partial()
+            if data.get("reemplaza") and result.get("short_ids"):   # fuera del bucle: si algo falla acá, al reintentar se retira igual
+                _retira(data, ch, result["short_ids"][0])
         except Exception as e:  # noqa: BLE001
             if "quota" in str(e).lower() or "uploadLimitExceeded" in str(e) or "number of videos" in str(e):
                 save_partial()
