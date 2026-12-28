@@ -318,6 +318,38 @@
   ],
   "NAMA Machine d'Anticythère": [],
   "Antikythera mechanism fragment A": [],
-  "Total solar eclipse corona": []
+  "Total solar eclipse corona": [],
+  "recortes del estudio de 2021": [
+   {
+    "archivo": "pieza-real.jpg",
+    "titulo": "File:41598 2021 84310 Fig4 HTML.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2006,
+    "alto": 2437,
+    "autor": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+    "fecha": "2021-03-12",
+    "desc": "Evidence from Fragments A &amp; D. Reconstructed plates and gear. (a) Photograph of Fragment A, showing pillars on the periphery of b1 and features on Spokes A, B, C, D. (b) X-ray CT of long pillar. (c–d) X-ray CT of short pillars. (b–d) are from an improved X"
+   },
+   {
+    "archivo": "pieza-rayos.jpg",
+    "titulo": "File:41598 2021 84310 Fig4 HTML.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2006,
+    "alto": 2437,
+    "autor": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+    "fecha": "2021-03-12",
+    "desc": "Evidence from Fragments A &amp; D. Reconstructed plates and gear. (a) Photograph of Fragment A, showing pillars on the periphery of b1 and features on Spokes A, B, C, D. (b) X-ray CT of long pillar. (c–d) X-ray CT of short pillars. (b–d) are from an improved X"
+   },
+   {
+    "archivo": "pieza-detalle.jpg",
+    "titulo": "File:41598 2021 84310 Fig4 HTML.jpg",
+    "licencia": "CC BY 4.0",
+    "ancho": 2006,
+    "alto": 2437,
+    "autor": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+    "fecha": "2021-03-12",
+    "desc": "Evidence from Fragments A &amp; D. Reconstructed plates and gear. (a) Photograph of Fragment A, showing pillars on the periphery of b1 and features on Spokes A, B, C, D. (b) X-ray CT of long pillar. (c–d) X-ray CT of short pillars. (b–d) are from an improved X"
+   }
+  ]
  }
 }
