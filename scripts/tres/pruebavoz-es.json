@@ -1,0 +1,36 @@
+{
+ "id": "pruebavoz-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-BrianMultilingualNeural",
+   "+8%"
+  ],
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+8%"
+  ],
+  [
+   "en-US-AvaMultilingualNeural",
+   "+8%"
+  ],
+  [
+   "en-US-EmmaMultilingualNeural",
+   "+8%"
+  ],
+  [
+   "es-MX-DaliaNeural",
+   "+8%"
+  ],
+  [
+   "es-AR-TomasNeural",
+   "+8%"
+  ]
+ ],
+ "lineas": [
+  "En este juego de Roblox hay que sobrevivir noventa y nueve noches.",
+  "Y yo ya iba por la noventa y ocho. ¡Me faltaba una sola!",
+  "El fuego se hizo chiquito. Más chiquito. Y se apagó.",
+  "Abrí un ojo... y el monstruo estaba ahí, con los brazos llenos de leña."
+ ]
+}
