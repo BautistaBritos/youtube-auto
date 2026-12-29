@@ -87,5 +87,14 @@
   "reemplaza": {
     "id": "nl6kfG9fp14",
     "archivo": "scripts/done/anime-es/2027-01-09-3d-insecto-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "29pT6QrL7S0"
+    ],
+    "rendered_at": "2026-12-29T12:13:37Z",
+    "publish_at": {
+      "29pT6QrL7S0": "2027-01-03T19:00:00Z"
+    }
   }
 }
