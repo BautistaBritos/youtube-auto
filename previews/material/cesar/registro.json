@@ -1,0 +1,339 @@
+{
+ "ia": {
+  "r-abordaje.jpg": "ok form 3.1s 809 KB",
+  "r-piratas.jpg": "ok form 3.2s 809 KB",
+  "r-plata.jpg": "ok form 3.3s 723 KB",
+  "r-poemas.jpg": "ok form 2.4s 745 KB",
+  "r-isla.jpg": "ok form 3.5s 940 KB",
+  "r-flota.jpg": "ok form 2.5s 768 KB",
+  "r-cruces.jpg": "ok form 2.4s 817 KB",
+  "r-escritor.jpg": "ok form 2.4s 691 KB"
+ },
+ "commons": {
+  "wiki:Julius Caesar": [
+   {
+    "archivo": "wiki-julius-caesar-1.jpg",
+    "titulo": "File:(Venice) Pompey the Great, Museo Archeologico Nazionale.jpg",
+    "licencia": "Public domain",
+    "ancho": 7531,
+    "alto": 11424,
+    "autor": "Didier Descouens",
+    "fecha": "Taken on 11 May 2023",
+    "desc": "Bust of Pompey being exhibited in Museo Archeologico Nazionale, Italy."
+   },
+   {
+    "archivo": "wiki-julius-caesar-2.jpg",
+    "titulo": "File:Brutus & L. Plaetorius Cestianus, denarius, 42 BC, RRC 508-3.jpg",
+    "licencia": "CC BY-SA 2.5",
+    "ancho": 800,
+    "alto": 396,
+    "autor": "CNG",
+    "fecha": "2016-01-05",
+    "desc": "The Republicans. Brutus. Late summer-autumn 42 BC. AR Denarius (18mm, 3.59 g, 12h). Military mint traveling with Brutus and Cassius in western Asia Minor or northern Greece; L. Plaetorius Cestianus, magistrate. Bare head of Brutus right; BRVT above, IMP to rig"
+   },
+   {
+    "archivo": "wiki-julius-caesar-3.jpg",
+    "titulo": "File:Cato Volubilis bronze bust.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 982,
+    "alto": 1238,
+    "autor": "Prioryman",
+    "fecha": "2012-09-29",
+    "desc": "Bronze bust of Cato the Younger from the Archaeological Museum of Rabat, Morocco. Found in the House of Venus, Volubilis."
+   },
+   {
+    "archivo": "wiki-julius-caesar-4.jpg",
+    "titulo": "File:Cesar Dictator Perpetuo denier Gallica 23528 revers.jpg",
+    "licencia": "Public domain",
+    "ancho": 2004,
+    "alto": 2004,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "-44",
+    "desc": "Denier à l'effigie de Jules César lauré, 43 av-J.C. Argent, 4,01 gr. Revers : L BUCA (Lucius Buca) - Caducée et faisceau entrecroisés, accostés de deux mains jointes, une hache et un globe.. RRC 480/6 – B.37 (Julia) – CRR.1063 - Collection BnF : REP-4805"
+   },
+   {
+    "archivo": "wiki-julius-caesar-5.jpg",
+    "titulo": "File:Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png",
+    "licencia": "Public domain",
+    "ancho": 2072,
+    "alto": 1349,
+    "autor": "Cesare Maccari",
+    "fecha": "1889date QS:P571,+1889-00-00T00:00:00Z/9",
+    "desc": "A fresco by Cesare Maccari (1840-1919) depicting Roman senator Cicero (106-43 BCE) denouncing Catiline's conspiracy to overthrow the Republic in the Roman senate. (Palazzo Madama, Rome)."
+   },
+   {
+    "archivo": "wiki-julius-caesar-6.jpg",
+    "titulo": "File:Cleopatra and Caesar by Jean-Leon-Gerome.jpg",
+    "licencia": "Public domain",
+    "ancho": 911,
+    "alto": 1321,
+    "autor": "Jean-Léon Gérôme",
+    "fecha": "1866",
+    "desc": "كليوباترا وقيصر (1866)، لوحة للرسام جان ليون جيروم"
+   },
+   {
+    "archivo": "wiki-julius-caesar-7.jpg",
+    "titulo": "File:Commentarii de Bello Gallico.jpg",
+    "licencia": "Public domain",
+    "ancho": 640,
+    "alto": 509,
+    "autor": "",
+    "fecha": "",
+    "desc": ""
+   },
+   {
+    "archivo": "wiki-julius-caesar-8.jpg",
+    "titulo": "File:Gaius Cassius Longinus and Lentulus Spinther. 42 BC. AR Denarius.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 600,
+    "alto": 274,
+    "autor": "",
+    "fecha": "",
+    "desc": ""
+   },
+   {
+    "archivo": "wiki-julius-caesar-9.jpg",
+    "titulo": "File:Gaius Julius Caesar, denarius, 44 BC, RRC 480-10.jpg",
+    "licencia": "CC BY-SA 2.5",
+    "ancho": 800,
+    "alto": 414,
+    "autor": "CNG",
+    "fecha": "2010-09-15",
+    "desc": "Julius Caesar \nFebruary-March 44 BC. AR Denarius (19mm, 3.70 g, 6h). Lifetime issue. Rome mint. P. Sepullius Macer, moneyer. Wreathed head right / Venus Victrix standing left, holding Victory and scepter, shield set on ground to right. Crawford 480/10; Alföldi"
+   },
+   {
+    "archivo": "wiki-julius-caesar-10.jpg",
+    "titulo": "File:Gaius Julius Caesar, denarius, 44 BC, RRC 480-3.jpg",
+    "licencia": "CC BY-SA 2.5",
+    "ancho": 800,
+    "alto": 402,
+    "autor": "CNG",
+    "fecha": "2017-05-10",
+    "desc": "The Caesarians. Julius Caesar. January-February 44 BC. AR Denarius (18mm, 3.45 g, 3h). Lifetime issue. Rome mint; M. Mettius, moneyer. Wreathed head right; lituus and simpulum to left; CAESAR IM[P] downward to right / Venus Victrix standing left, holding Victo"
+   },
+   {
+    "archivo": "wiki-julius-caesar-11.jpg",
+    "titulo": "File:Jean-Léon Gérôme - The Death of Caesar - Walters 37884.jpg",
+    "licencia": "Public domain",
+    "ancho": 1798,
+    "alto": 1057,
+    "autor": "Jean-Léon Gérôme",
+    "fecha": "between 1859 and 1867date QS:P571,+1850-",
+    "desc": "Julius Caesar was assassinated in Rome on the Ides of March (March 15), 44 BC. Characteristically, Gérôme has depicted not the incident itself, but its immediate aftermath. The illusion of reality that Gérôme imparted to his paintings with his smooth, polished"
+   },
+   {
+    "archivo": "wiki-julius-caesar-12.jpg",
+    "titulo": "File:Julii Caesaris quae exstant.tif",
+    "licencia": "Public domain",
+    "ancho": 3400,
+    "alto": 4884,
+    "autor": "Julius Caesar",
+    "fecha": "",
+    "desc": "Julii Caesaris quae exstant [C. Iulii Caesaris quae extant]"
+   }
+  ],
+  "Category:Busts of Julius Caesar": [
+   {
+    "archivo": "category-busts-of-julius-caesar-1.jpg",
+    "titulo": "File:0 Vaux-le-Vicomte - Grand Salon - Buste de César.JPG",
+    "licencia": "CC BY 4.0",
+    "ancho": 2165,
+    "alto": 3255,
+    "autor": "Jean-Pol GRANDMONT",
+    "fecha": "2013-07-09",
+    "desc": "Buste de César, copie d’antique en marbre réalisée au XVIIe siècle en Italie pour orner le Grand Salon du château de  Vaux-le-Vicomte -  Maincy (Seine-et-Marne, France)."
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-2.jpg",
+    "titulo": "File:King of the Eburones - Marble Julius Caesar.jpg",
+    "licencia": "CC BY 2.0",
+    "ancho": 1992,
+    "alto": 2988,
+    "autor": "vintagedept",
+    "fecha": "2010-03-07 16:04:46",
+    "desc": "This image was uploaded as part of Wiki Loves e-textbooks contest in Poland."
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-3.jpg",
+    "titulo": "File:Biblioteca Pública do Estado 01 Julius Caesar.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3216,
+    "alto": 4288,
+    "autor": "Eugenio Hansen, OFS",
+    "fecha": "2014-01-26 14:45:32",
+    "desc": "Biblioteca Pública do Estado"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-4.jpg",
+    "titulo": "File:Bust of Caesar from Duesternstrasse 43-51, Hamburg.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 2242,
+    "alto": 4052,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "17th centurydate QS:P571,+1650-00-00T00:",
+    "desc": "Eine von 4 \"Weltherrscher\"-Büsten, die ursprünglich die Fassade eines Hauses in der Düsternstraße verzierten und nach dessen Abbruch 1906 an das MHG gingen.Die Büste \"Caesar\" ist die vierte von links vom Betrachter aus gesehen."
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-5.jpg",
+    "titulo": "File:Bust of Julius Caesar outside the Old Orangery in Łazienki Park.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "ancho": 3450,
+    "alto": 4661,
+    "autor": "Ethan Doyle White",
+    "fecha": "2019-08-03 15:23:43",
+    "desc": "Bust of Julius Caesar outside the Old Orangery in Łazienki Park, Warsaw."
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-6.jpg",
+    "titulo": "File:Buste de César.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3000,
+    "alto": 4000,
+    "autor": "Tinodela",
+    "fecha": "2011-08-19",
+    "desc": "Buste de César au château de Vaux le Vicomte."
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-7.jpg",
+    "titulo": "File:Buste van Julius Caesar, GD005659.jpg",
+    "licencia": "Public domain",
+    "ancho": 3779,
+    "alto": 3225,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "Unknown date",
+    "desc": "TitleBuste van Julius CaesarPublisherHamburg: A. Krüss.SeriesEuroPhot. Archaeology. Ancient. Sculptures. BustEuroPhot. Archeologie. Oudheid. Beeldhouwkunst. BusteExtent1 glasdia ; 100 x 85 mm.SlideLanguageUndeterminedTypographical detailsglass slide(s)Addition"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-8.jpg",
+    "titulo": "File:Buste van Julius Caesar, GD017958.jpg",
+    "licencia": "Public domain",
+    "ancho": 3769,
+    "alto": 3199,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "Unknown date",
+    "desc": "TitleBuste van Julius CaesarSeriesEuroPhot. Archaeology. Ancient. Sculptures. BustEuroPhot. Archeologie. Oudheid. Beeldhouwkunst. BusteExtent1 glasdia ; 100 x 85 mm.SlideLanguageUndeterminedTypographical detailsglass slide(s)Additional infoGeneral note: Fotogr"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-9.jpg",
+    "titulo": "File:Buste van Julius Caesar, GD017959.jpg",
+    "licencia": "Public domain",
+    "ancho": 3782,
+    "alto": 3190,
+    "autor": "Unknown authorUnknown author",
+    "fecha": "Unknown date",
+    "desc": "TitleBuste van Julius CaesarSeriesEuroPhot. Archaeology. Ancient. Sculptures. BustEuroPhot. Archeologie. Oudheid. Beeldhouwkunst. BusteExtent1 glasdia ; 100 x 85 mm.SlideLanguageUndeterminedTypographical detailsglass slide(s)Additional infoGeneral note: Fotogr"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-10.jpg",
+    "titulo": "File:Cesare - La guerra gallica, traduzione di Eugenio Giovannetti, Firenze, Le Monnier, 1939 (page 1 crop).jpg",
+    "licencia": "Public domain",
+    "ancho": 853,
+    "alto": 1166,
+    "autor": "Gaio Giulio Cesare, Eugenio Giovannetti",
+    "fecha": "1939",
+    "desc": "C. Giulio Cesare, La guerra gallica, traduzione di Eugenio Giovannetti, Firenze, Le Monnier, 1939"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-11.jpg",
+    "titulo": "File:Château de Versailles, cour de marbre, buste de Jules César, Vdse 120 01.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3456,
+    "alto": 2304,
+    "autor": "Coyau",
+    "fecha": "2011-04-19 09:14:49",
+    "desc": "Château de Versailles, cour de marbre. Buste de Jules César. Numéro d'inventaire : Vdse 120"
+   },
+   {
+    "archivo": "category-busts-of-julius-caesar-12.jpg",
+    "titulo": "File:Château de Versailles, cour de marbre, buste de Jules César, Vdse 120 02.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 3456,
+    "alto": 2304,
+    "autor": "Coyau",
+    "fecha": "2011-04-19 09:21:39",
+    "desc": "Château de Versailles, cour de marbre. Buste de Jules César. Numéro d'inventaire : Vdse 120"
+   }
+  ],
+  "Tusculum portrait Julius Caesar": [
+   {
+    "archivo": "tusculum-portrait-julius-caesar-1.jpg",
+    "titulo": "File:The \"Tusculum portrait\", a rare bust of Julius Caesar in his lifetime, 45 - 43 BC, Moi, Auguste, Empereur de Rome exhibition, Grand Palais, Paris - 14628246546.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "ancho": 2981,
+    "alto": 4595,
+    "autor": "Following Hadrian",
+    "fecha": "2014-07-12 11:25:04",
+    "desc": "Turin, Museum of Antiquities."
+   },
+   {
+    "archivo": "tusculum-portrait-julius-caesar-2.jpg",
+    "titulo": "File:Retrato de Julio César (26724093101).jpg",
+    "licencia": "Public domain",
+    "ancho": 1984,
+    "alto": 3500,
+    "autor": "Ángel M. Felicísimo from Mérida, España",
+    "fecha": "",
+    "desc": "The Tusculum portrait, a contemporary Roman sculpture of Julius Caesar located in the Archaeological Museum of Turin, Italy"
+   },
+   {
+    "archivo": "tusculum-portrait-julius-caesar-3.jpg",
+    "titulo": "File:Retrato de Julio César (26724093101) (cropped).jpg",
+    "licencia": "Public domain",
+    "ancho": 1752,
+    "alto": 2379,
+    "autor": "Ángel M. Felicísimo from Mérida, España",
+    "fecha": "",
+    "desc": "Portrait of Julius Caesar"
+   },
+   {
+    "archivo": "tusculum-portrait-julius-caesar-4.jpg",
+    "titulo": "File:Head of Julius Caesar from Tusculum MAntTorino 2089 n01.jpg",
+    "licencia": "Public domain",
+    "ancho": 4592,
+    "alto": 6888,
+    "autor": "Marie-Lan Taÿ Pamart",
+    "fecha": "",
+    "desc": ""
+   },
+   {
+    "archivo": "tusculum-portrait-julius-caesar-5.jpg",
+    "titulo": "File:Head of Julius Caesar from Tusculum MAntTorino 2089 n02.jpg",
+    "licencia": "Public domain",
+    "ancho": 4429,
+    "alto": 6648,
+    "autor": "Marie-Lan Taÿ Pamart",
+    "fecha": "",
+    "desc": ""
+   }
+  ],
+  "wiki:Cilician pirates": [
+   {
+    "archivo": "wiki-cilician-pirates-1.jpg",
+    "titulo": "File:M443922 Julius-Caesar-taken-prisoner-by-Cilician-pirates-while-crossing-the-Aegean-Sea-c75-BC.jpg",
+    "licencia": "Public domain",
+    "ancho": 492,
+    "alto": 512,
+    "autor": "Henri De Montaut",
+    "fecha": "1865",
+    "desc": "Caesar with the pirates"
+   }
+  ],
+  "Category:Pharmakonisi": [],
+  "Roman warship relief": [],
+  "wiki:Bireme": [
+   {
+    "archivo": "wiki-bireme-1.jpg",
+    "titulo": "File:AssyrianWarship.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "ancho": 1197,
+    "alto": 874,
+    "autor": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+    "fecha": "13 August 2005 (according to Exif data)",
+    "desc": "This Phoenician warship was depicted by Assyrians in their palace of Niniveh. It is a bireme (dieris/Greek διήρης), with two levels of oars. Shields are fastened around the superstructure, as on the fortifications of some city walls. The pointed bow is either "
+   }
+  ],
+  "Plutarch portrait bust": [],
+  "Category:Coins of Julius Caesar": [],
+  "Caesar pirates engraving": []
+ }
+}
