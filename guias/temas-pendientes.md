@@ -972,7 +972,7 @@ Tendencias y fechas (dic. 2026 / ene. 2027):
 - Fuente: [Harvard Medical School](https://hms.harvard.edu/news/ancient-dna-challenges-stories-told-about-pompeii-victims)
 - Pregunta: «¿Qué otra historia de Pompeya será mentira?»
 
-### M30. Unos piratas secuestraron a Julio César — Short · ROMA · fecha útil 10/1 (Rubicón)
+### M30. [HECHO 29/12] Unos piratas secuestraron a Julio César — Short · ROMA · fecha útil 10/1 (Rubicón)
 - ES: «Piratas secuestraron a Julio César y él pidió más rescate» (57) · EN: «Pirates Kidnapped Julius Caesar... He Demanded a Bigger Ransom» (62)
 - Gancho: «Le pidieron 20 de oro. Él dijo: "valgo 50".»
 - Datos:
@@ -1394,7 +1394,7 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - Por qué: One Piece rinde en anime-en y va a estar en todos lados esa semana. Subirlo 2-3 días antes del estreno.
 - Pregunta: «¿Empezarías One Piece de cero?»
 
-### A14. Mew era un secreto — Short · fecha útil 27/2 (Día de Pokémon)
+### A14. [HECHO 26/12] Mew era un secreto — Short · fecha útil 27/2 (Día de Pokémon)
 - ES: «Mew era un secreto: lo metieron en Pokémon a último momento» (59)
 - EN: «Mew Was a Secret: They Sneaked It Into Pokémon at the End» (57)
 - Datos:
@@ -1480,3 +1480,241 @@ leer cada página entera: **releer la fuente antes de escribir el guion**, sobre
 - **Fútbol**: Real Madrid vs Barcelona, la verdad de los trofeos (4,5 M) · Messi y Cristiano juntos en un mismo dato (varios de 2 M) · Ronaldo Nazario y sus rodillas (1,1 M) · Cristiano Jr. y Thiago (menores: sólo el dato público, sin nada personal).
 - **Anime**: por qué la tripulación de Shanks no usa frutas del diablo (242 mil, canal de 644 subs) · los colores del anime de los 90 (331 mil) · canciones indias escondidas en animes (740 mil). La bandana de Naruto hizo 5,8 M: la nuestra ya está programada.
 - **Misterios**: la tregua de Navidad (9,8 M): la nuestra sin nombre famoso ni guerra concreta hizo 142; rehacerla para diciembre con «Primera Guerra Mundial» en la primera frase · Benz y el primer auto (650 mil): el viaje de Bertha Benz.
+
+## Actualización 29/12/2026
+
+14 temas nuevos (4 fútbol, 4 stickman, 4 anime, 2 misterios), ordenados por potencial dentro de cada canal. Cruzados con `scripts/done`, `queue`, los
+outliers del 28/12 y todo lo de arriba. **Las cifras salen de resultados de búsqueda, no de leer cada página entera** (casi todos los
+sitios están bloqueados desde acá): releer la fuente antes de escribir el guion, sobre todo donde dice «ojo».
+
+**Los 5 con más potencial:** S37 (T. rex) · A15 (Kadabra, 27/2) · F41 (Messi y Cristiano en el ajedrez, 5/2) · S38 (Robinson Crusoe, 2/2) · A16 (Luffy brasileño).
+
+**Fechas útiles (enero y febrero de 2027)**
+- **20/1** cumpleaños 97 de Buzz Aldrin (S39) · **2/2** rescate del Robinson Crusoe real (S38) · **5/2** cumplen años Cristiano (42) y Neymar (35) (F41) · **6/2** récord de frío (S40) y golf en la Luna (M38).
+- **15/2** botinazo a Beckham (F44), 20 años de *Naruto Shippuden* (A18) y estreno de *La Cenicienta* en 1950 (A17) · **17/2** 90 años de la caída del andamio del Golden Gate (M39).
+- **27/2** Día de Pokémon (A15; A14, Mew, ya está hecho). *Pokémon Winds* y *Waves* salen en 2027, sin día confirmado. — [Nintendo](https://www.nintendo.com/us/store/products/pokemon-waves-switch-2/), [Engadget](https://www.engadget.com/gaming/nintendo/pokemon-winds-and-waves-are-coming-to-switch-2-in-2027-152248895.html)
+- Anime de enero: *One Punch Man* 3, parte 2, y *Mashle* 3 figuran para el 9/1, según guías que no coinciden en la plataforma → confirmar. — [Fandomwire](https://fandomwire.com/best-winter-2027-anime-on-crunchyroll-ranked/), [Anime Corner](https://animecorner.me/17-new-anime-to-watch-in-winter-2027/)
+
+### Stickman (stickman-es / stickman-en) — tres de la serie «¿Cuánto durarías?» y un dato
+
+### S37. ¿Cuánto durarías si te corre un T. rex? — Short · SERIE · cruce con Jurassic Park
+- ES: «¿Cuánto durarías si te corre un T. rex? Él no podía correr»
+- EN: «How Long Would You Last Against a T. rex? It Couldn't Run»
+- Gancho ES: «Te persigue un T. rex. Tenés una ventaja: no puede correr.» / EN: «A T. rex is chasing you. Good news: it can't run.»
+- Datos:
+  - Un estudio de la Universidad de Manchester (2017) simuló su esqueleto: si corría, se arriesgaba a romperse los huesos de las patas. Sólo podía caminar rápido. — [Universidad de Manchester](https://www.manchester.ac.uk/about/news/tyrannosaurus-rex-couldnt-run-says-new-research/), [PubMed](https://pubmed.ncbi.nlm.nih.gov/28740745/), [CBC](https://www.cbc.ca/lite/story/1.4210161)
+  - La persecución al jeep de *Jurassic Park* no podía pasar a velocidad de ruta, según el paleontólogo John Hutchinson. — [National Geographic](https://www.nationalgeographic.com/news/2017/07/tyrannosaur-trex-running-speed/)
+  - **Giro:** quedarte quieto tampoco sirve. Lo de que «sólo ve lo que se mueve» es de la película: tenía una de las mejores vistas de la naturaleza. — [Science News](https://sciencenews.org/article/sight-saur-eyes-t-rex-vision-was-among-natures-best), [Mental Floss](https://www.mentalfloss.com/science/paleontology/it-true-t-rex-could-only-see-things-were-moving)
+  - **Remate:** un adulto sin entrenar corre a unos 19-24 km/h, pero sólo unos segundos. O llegás rápido a un escondite, o te alcanza caminando. — [Marathon Handbook](https://marathonhandbook.com/how-fast-can-the-average-human-run/), [Science Insights](https://scienceinsights.org/how-fast-can-the-average-human-run/)
+  - Ojo: **la velocidad máxima no coincide** según el medio: 18 km/h (CBC), unos 20 (National Geographic) o casi 28 ([SN Explores](https://www.snexplores.org/article/t-rex-may-not-have-been-able-run-it-was-still-pretty-fast), [Newsweek](https://newsweek.com/t-rex-couldnt-run-break-legs-638094)). Por eso unos titulan «le ganabas» y otros «alcanzaría a casi todos» → decir «entre 18 y 28» y no asegurar que te salvás. Es un modelo, no una certeza. La fuente del sprint humano es floja.
+- Qué se muestra: muñeco corriendo, T. rex propio (reusar `dinos.mjs`) que camina a zancadas con un velocímetro al lado, jeep genérico que se aleja, el muñeco «congelado» y el T. rex mirándolo de frente.
+- Por qué: los dinosaurios de supervivencia hicieron 545 mil y «Would You Survive a Punch…» 3,3 M en canales chicos. No repite «la época de los dinosaurios» (un día entero) ni el velocirraptor (tamaño).
+- comment_q ES: «¿Corrés, te escondés o te quedás quieto?» / EN: «Run, hide or stand still?»
+- Fecha ideal: sin fecha; apenas haya lugar (desde el 5/1).
+
+### S38. ¿Cuánto durarías en la isla de Robinson Crusoe? — Short · SERIE · ANIVERSARIO 2/2 (1709)
+- ES: «¿Cuánto durarías en la isla de Robinson Crusoe? Él, 4 años»
+- EN: «Robinson Crusoe Was Real: How Long Would You Last There?»
+- Gancho ES: «Robinson Crusoe existió, y pidió que lo dejaran en la isla.» / EN: «The real Robinson Crusoe asked to be left on that island.»
+- Datos:
+  - Alexander Selkirk estuvo solo cuatro años y cuatro meses en una isla del Pacífico, hoy de Chile. Lo rescataron el 2/2/1709 y se lo suele señalar como la inspiración de Robinson Crusoe (1719). — [World History](https://www.worldhistory.org/Alexander_Selkirk/), [National Geographic](https://education.nationalgeographic.org/resource/rescue-real-life-robinson-crusoe/)
+  - No naufragó: el barco hacía agua, él lo creyó inseguro y pidió bajarse. — [World History](https://www.worldhistory.org/Alexander_Selkirk/), [Britannica 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Selkirk,_Alexander)
+  - De noche las ratas le mordían los pies. Les dio carne de cabra a los gatos, los amansó y ellos lo cuidaron. — [crónica de Woodes Rogers, Universidad Lehigh](https://exhibits.lib.lehigh.edu/exhibits/show/crusoe-300/science-environment/woodes-rodgers), [Museo Marítimo de Greenwich](https://www.rmg.co.uk/stories/maritime-history/curatorial/dealing-self-isolation-desert-island-guide-real-robinson-crusoe)
+  - **Remate:** tenía razón: el barco se hundió, y los que se salvaron terminaron presos de los españoles. — [Wikipedia: Cinque Ports](https://EN.wikipedia.com/wiki/Cinque_Ports_(1703_ship)), [World History](https://www.worldhistory.org/Alexander_Selkirk/)
+  - Extra: desde 1966 la isla se llama Robinson Crusoe. — [Wikipedia](https://en.wikipedia.org/wiki/Robinson_Crusoe_Island)
+  - Ojo: algunas fuentes dan el 31/1 o el 1/2. Los sobrevivientes van de 6 o 7 a 18 → «los pocos que se salvaron». Lo de los «cientos» de gatos lo contó él mismo, por boca de Rogers → «según contó». Que inspiró el libro es lo aceptado, pero Defoe no lo dejó escrito en lo que vimos → «se cree que inspiró».
+- Qué se muestra: isla con palmeras y sierra (reusar `tropico.mjs`), discusión en el barco, barba que crece con el contador de años, ratas y gatos en la choza, el barco hundiéndose a lo lejos.
+- Por qué: mismo molde que «perdido en el mar 438 días» y los Andes, con un nombre que conoce todo el mundo, y guiño a Chile.
+- comment_q ES: «¿Qué tres cosas te llevabas a la isla?» / EN: «Which three things would you bring to the island?»
+- Fecha ideal: 2/2.
+
+### S39. La birome que salvó a los del Apolo 11 — Short · DATO (no es de la serie) · CUMPLEAÑOS DE ALDRIN 20/1
+- ES: «Apolo 11: se rompió una llave y los salvó un simple marcador»
+- EN: «Apollo 11 Was Nearly Stuck on the Moon: a Pen Saved Them»
+- Gancho ES: «Aldrin, en la Luna: se rompió la llave para volver a casa.» / EN: «On the Moon, the switch to fly home snapped off.»
+- Datos:
+  - Encontraron en el piso del módulo la llave rota del interruptor que daba corriente al motor para despegar de la Luna. — [History.com](https://history.com/articles/buzz-aldrin-moon-landing-accident), [Time](https://time.com/5630838/how-neil-and-buzz-almost-were-stranded-on-the-moon-in-1969)
+  - Aldrin metió la punta de un marcador en el agujero. Era de plástico: con algo de metal podía haber un cortocircuito. — [ABC News](https://abcnews.com/Politics/50-years-pen-saved-apollo-11/story?id=64228723), [Smithsonian](https://www.smithsonianmag.com/smart-news/buzz-aldrin-used-this-humble-felt-tip-pen-to-save-the-apollo-ii-astronauts-it-just-sold-for-more-than-850000-180989142/)
+  - **Remate:** en julio de 2026 el marcador y la llave rota se vendieron por 857.600 dólares. — [collectSPACE](https://www.collectspace.com/news/news-071526a-buzz-aldrin-apollo-11-pen-switch-sothebys-auction.html), [Smithsonian](https://www.smithsonianmag.com/smart-news/buzz-aldrin-used-this-humble-felt-tip-pen-to-save-the-apollo-ii-astronauts-it-just-sold-for-more-than-850000-180989142/)
+  - Aldrin nació el 20/1/1930. — [Astronomy](https://www.astronomy.com/today-in-the-history-of-astronomy/jan-20-1930-the-birth-of-buzz-aldrin)
+  - Ojo: no fue la famosa «lapicera espacial» Fisher (es un mito): era un marcador común. El historiador jefe de la NASA aclara que habrían buscado otra forma si fallaba → no decir «sin eso morían». Que la rompieron con las mochilas es lo que creen los historiadores. Aldrin tiene 96 años: chequear novedades antes de publicar.
+- Qué se muestra: módulo lunar por dentro, dos astronautas (reusar `espacio.mjs`), panel con el agujero, el marcador entrando como llave, despegue y martillo de subasta.
+- Por qué: nombre gigante, objeto de todos los días y noticia de este año. Puede ir también a misterios con fotos de la NASA, pero no en la misma semana.
+- comment_q ES: «¿Vos qué hubieras metido en ese agujero?» / EN: «What would you have stuck in there?»
+- Fecha ideal: 20/1.
+
+### S40. ¿Cuánto durarías en el pueblo más frío del mundo? — Short · SERIE · ANIVERSARIO 6/2 (1933)
+- ES: «¿Cuánto durarías en el pueblo más frío del mundo? 67 bajo cero»
+- EN: «How Long Would You Last in the World's Coldest Town? -90°F»
+- Gancho ES: «En este pueblo de Siberia, el jardín de tu casa te congela.» / EN: «In this Siberian town, your own backyard can freeze you.»
+- Datos:
+  - Oymyakon, en Siberia: 67,7 grados bajo cero el 6/2/1933, el récord de un lugar habitado. — [Guinness](https://www.guinnessworldrecords.com/world-records/lowest-temperature-inhabited.html), [Organización Meteorológica Mundial](https://wmo.int/asu-map?map=Temp_014)
+  - Con una sensación térmica de 55 bajo cero o menos, la piel descubierta se congela en menos de dos minutos. — [Gobierno de Canadá](https://www.canada.ca/en/services/environment/weather/severeweather/wind-chill-index.html), [CBC](https://www.cbc.ca/1.1209140)
+  - Dejan los autos prendidos para que no se congelen y el baño suele estar afuera, porque las cañerías se congelan. — [Autoevolution](https://www.autoevolution.com/news/cars-of-oymyakon-what-does-it-take-to-keep-them-running-in-extreme-cold-178013.html), [ScienceAlert](https://www.sciencealert.com/this-is-how-intense-life-gets-when-you-live-in-the-coldest-village-on-the-planet)
+  - **Remate:** los chicos van igual a la escuela: sólo la cierran para todos pasados los 55 bajo cero. — [Explorersweb](https://explorersweb.com/worlds-coldest-town-school-day-off/), [Moscow Times](https://themoscowtimes.com/news/in-russia-you-freeze-on-your-way-to-school-59675)
+  - Ojo: Verjoyansk comparte el récord (1892), y la OMM lo anota como −67,8. El límite de la escuela es 52, 53 (los más chicos) o 55 según la fuente → «más de 50 bajo cero». La tabla canadiense es de sensación térmica, no de temperatura. No usar los «−71» que circulan. En 2018 murieron dos hombres de la zona cuando se les rompió el auto: no usarlo como chiste.
+- Qué se muestra: pueblo nevado (reusar `nieve.mjs`), termómetro que se queda sin números, pestañas blancas, auto echando vapor, baño afuera, nene con mochila entrando a la escuela.
+- Por qué: molde de la serie con fecha exacta. Va último porque el nombre del pueblo no es famoso: vender «el pueblo más frío del mundo».
+- comment_q ES: «¿Cuál es el mayor frío que pasaste?» / EN: «What's the coldest you've ever been?»
+- Fecha ideal: 6/2.
+
+### Fútbol (futbol-es / futbol-en)
+
+### F41. La foto de Messi y Cristiano jugando al ajedrez — Short · MESSI + CRISTIANO · fecha útil 5/2 (cumpleaños de Cristiano)
+- ES: «Messi y Cristiano jugaron al ajedrez... ¿sin estar juntos?»
+- EN: «Messi and Ronaldo's Chess Photo: Were They Even Together?»
+- Gancho ES: «La foto más famosa de Messi y Cristiano esconde un truco.» / EN: «The most famous Messi and Ronaldo photo hides a trick.»
+- Datos:
+  - La sacó Annie Leibovitz para Louis Vuitton y salió justo antes del Mundial 2022. — [Sports Illustrated](https://www.si.com/extra-mustard/2022/11/20/photo-lionel-messi-cristiano-ronaldo-playing-chess-viral-world-cup), [Olympics.com](https://olympics.com/en/news/lionel-messi-cristiano-ronaldo-chess-picture-louis-vuitton-instagram)
+  - En un detrás de escena que la marca subió y después borró, se ve que los fotografía por separado. — [FourFourTwo](https://www.fourfourtwo.com/news/iconic-image-of-lionel-messi-and-cristiano-ronaldo-playing-chess-looks-like-photoshop)
+  - El tablero es una partida real: Carlsen contra Nakamura, Noruega 2017. Lo confirmó el propio Carlsen. — [Chess.com](https://www.chess.com/news/view/messi-ronaldo-play-chess-in-louis-vuitton-campaign), [esports.gg](https://esports.gg/news/chess/magnus-carlsen-reacts-to-messi-ronaldo-photo)
+  - **Remate:** esa partida terminó en tablas: empate, como la discusión de quién es mejor. — [chess24](https://new.chess24.com/wall/news/chess-photo-becomes-most-liked-instagram-post-ever)
+  - Ojo: lo de «por separado» lo cuenta un medio a partir de un video borrado; **no vimos confirmación de la marca** → «parece que», y el título va como pregunta. El empate lo vimos en una sola fuente: confirmarlo en la base de partidas (ronda 3, 8/6/2017). Que Messi o Cristiano «ganaban» en el tablero es teoría de fans → no usarla.
+- Qué se muestra: los dos muñecos frente a una valija a cuadros con piezas; se corta la mitad de la imagen y cada uno queda solo en su estudio; tablero 3D con la posición y cartel «TABLAS». No mostrar la foto original (tiene derechos).
+- Por qué: «Messi y Cristiano juntos en un mismo dato» es lo que más explota en los outliers (1,6 M, 2,4 M y 2,5 M).
+- comment_q ES: «¿Quién le gana al ajedrez: Messi o Cristiano?» / EN: «Who wins at chess: Messi or Ronaldo?»
+- Fecha ideal: 5/2 (Cristiano cumple 42 y Neymar 35, el mismo día). — [UEFA](https://www.uefa.com/uefachampionsleague/news/newsid=2207154.html), [El Comercio](https://www.elcomercio.com/deportes/futbol/ronaldo-neymar-craks-cumpleanos-futbol/)
+
+### F42. Pelé fue expulsado y se tuvo que ir el árbitro — Short · DECISIÓN RARÍSIMA
+- ES: «Pelé fue expulsado... y el que se tuvo que ir fue el árbitro»
+- EN: «Pelé Was Sent Off, but the Referee Was the One Who Left»
+- Gancho ES: «Echaron a Pelé, y el estadio echó al árbitro.» / EN: «The ref sent Pelé off. The crowd sent the ref off.»
+- Datos:
+  - 17/7/1968, Bogotá: amistoso del Santos contra la selección colombiana que iba a los Juegos Olímpicos. El árbitro, Guillermo «Chato» Velásquez, lo expulsó. — [El Espectador](https://www.elespectador.com/deportes/futbol-colombiano/el-dia-que-el-chato-velasquez-expulso-a-pele-2/), [RPP](https://rpp.pe/futbol/futbol-mundial/pele-el-dia-que-fue-expulsado-pero-el-publico-pidio-su-regreso-y-forzo-la-salida-de-arbitro-colombiano-noticia-1456977)
+  - La gente había pagado para ver a Pelé y explotó. Los dirigentes sacaron al árbitro y Pelé volvió a jugar. — [Portafolio](https://www.portafolio.co/tendencias/pele-el-dia-que-el-chato-velasquez-lo-echo-en-bogota-576287), [ESPN](https://espndeportes.espn.com/futbol/mundial/nota/_/id/15436961/rafa-ramos-pele-expulsar-arbitro)
+  - **Remate:** Santos ganó 4 a 2, pero el árbitro los denunció y el plantel terminó en una comisaría. — [Noticias RCN](https://www.noticiasrcn.com/deportes/con-demanda-y-roja-el-dia-que-pele-jugo-en-el-campin-436884), [El Tiempo](https://www.eltiempo.com/deportes/futbol-internacional/pele-el-dia-que-lo-expulso-el-chato-vel%C3%A1squez-en-el-camp%C3%ADn-722984)
+  - Ojo: Velásquez decía que **a él no lo expulsaron** ([Las2orillas](https://www.las2orillas.co/?p=46499)) → «se tuvo que ir». No coinciden en el motivo (insultos o protesta por un gol o un penal). **No mostrar tarjeta roja:** se estrenaron en el Mundial de 1970 ([Wikipedia](https://en.wikipedia.org/wiki/Penalty_card)). Hubo golpes al árbitro: contarlo sin festejarlo.
+- Qué se muestra: Pelé de blanco (Santos), árbitro señalando el vestuario, tribuna agitada, el árbitro saliendo con la valijita mientras Pelé entra, mostrador de comisaría con todo el equipo sentado.
+- Por qué: «una decisión rarísima de una figura enorme» es lo que rompe el techo en futbol-es (Higuita 2.437, Cristiano y la Juve 1.955). Suma público de Colombia.
+- comment_q ES: «¿Estuvo bien que Pelé volviera a la cancha?» / EN: «Should Pelé have been allowed back?»
+- Fecha ideal: sin fecha.
+
+### F43. La camiseta de Maradona salió de una tienda mexicana — Short · MARADONA
+- ES: «Maradona usó una camiseta comprada de apuro y vale 9 millones»
+- EN: «Maradona's $9 Million Shirt Was Bought Last-Minute in a Shop»
+- Gancho ES: «Argentina compró en México las camisetas para jugar contra Inglaterra.» / EN: «Argentina bought their England match shirts from a local shop.»
+- Datos:
+  - Mundial 86: para los cuartos, Argentina necesitaba una camiseta azul más liviana. Bilardo mandó a Rubén Moschella a buscarla por la Ciudad de México. — [Quartz](https://qz.com/713688/the-story-behind-the-jersey-diego-maradona-wore-30-years-ago-for-his-hand-of-god-goal), [Goal](https://www.goal.com/en/lists/icons-tepito-azteca-argentina-1986-world-cup-jerseys/blt4fd3878976683887)
+  - Volvió con dos modelos y Maradona eligió: con esa le ganaban a Inglaterra. — [ESPN](https://espndeportes.espn.com/futbol/mundial/nota/_/id/10314555/diego-maradona-seleccion-argentina-camiseta-mano-de-dios-subasta-historia), [Wikipedia](https://www.wikiwand.com/en/articles/Argentina_v_England_(1986_FIFA_World_Cup))
+  - A las apuradas les cosieron un escudo improvisado y les plancharon los números. — [El Gráfico](https://www.elgrafico.com.ar/articulo/1088/4944/la-historia-de-la-camiseta-azul-contra-los-ingleses), [Quartz](https://qz.com/713688/the-story-behind-the-jersey-diego-maradona-wore-30-years-ago-for-his-hand-of-god-goal)
+  - **Remate:** en 2022 se subastó por 9,3 millones de dólares. — [NPR](https://www.npr.org/2022/05/04/1096725190/maradona-hand-of-god-world-cup-shirt-auction), [ESPN](https://www.espn.com/soccer/story/37628109/)
+  - Ojo: **lo de Tepito es la versión más contada, no un hecho cerrado**: Reuters habla de versiones que compiten ([The Star](https://www.thestar.com.my/sport/football/2026/06/24/soccer-maradona-tepito-and-the-mystery-behind-a-9-million-shirt)) y [Récord](https://www.record.com.mx/historia/a-14-dias-argentina-y-su-picardia-latinoamericana-sus-playeras-para-mexico-86-las-consiguio-en-tepito-mixcalco-o-de-una-tienda-oficial-2026052804463157838) da tres lugares → «en la Ciudad de México; muchos dicen que en Tepito». No decir «trucha»: varias fuentes dicen que eran Le Coq Sportif viejas. La familia sostiene que la subastada es la del primer tiempo, y Sotheby's lo niega. No confirmamos que los números fueran de fútbol americano → no usarlo.
+- Qué se muestra: utilero corriendo entre puestos de colores, Diego señalando una de dos camisetas, máquina de coser y plancha, salida al Azteca (reusar la escena del gol del siglo), martillo de subasta.
+- Por qué: Maradona ya hizo 1.695 y 1.607 en 3D; acá la novedad es el detrás de escena.
+- comment_q ES: «¿Cuál es la camiseta más linda de la historia?» / EN: «What's the best football shirt ever?»
+- Fecha ideal: sin fecha; dejar una semana de distancia con otro Maradona.
+
+### F44. El botinazo de Ferguson a Beckham — Short · ANIVERSARIO 15/2 (2003)
+- ES: «Beckham recibió un botinazo de Ferguson y se fue al Madrid»
+- EN: «Beckham Got a Boot to the Face From Ferguson, Then Left»
+- Gancho ES: «El técnico pateó un botín y le dio a Beckham.» / EN: «His manager kicked a boot. It hit Beckham's eyebrow.»
+- Datos:
+  - 15/2/2003: el United perdió 2 a 0 con el Arsenal por la FA Cup. En el vestuario, Ferguson pateó un botín que voló y le pegó a Beckham arriba del ojo izquierdo. — [Flashscore](https://www.flashscore.com/news/soccer-premier-league-flashback-beckham-vs-ferguson-the-story-of-the-infamous-boot-incident/plQxk1sh), [FourFourTwo](https://www.fourfourtwo.com/features/manchester-united-exclusive-carlos-queiroz-reveals-the-truth-about-the-flying-boot-incident-that-injured-david-beckham-following-arsenal-loss)
+  - Beckham contó que lo fue a encarar y lo tuvieron que frenar sus compañeros. — [Irish Examiner](https://www.irishexaminer.com/sport/soccer/arid-30111720.html)
+  - Ferguson dijo que fue un accidente: ni probando «cien o un millón de veces» le volvía a salir. — [Irish Times](https://www.irishtimes.com/news/ferguson-plays-down-beckham-incident-1.462373), [RTÉ](https://www.rte.ie/sport/soccer/2003/0218/170649-manutd)
+  - **Remate:** meses después, Beckham ya era del Real Madrid. — [Goal](https://www.goal.com/en/news/why-did-david-beckham-leave-manchester-united/8680hkv2z89n1ti6pbrqp0a8o)
+  - Ojo: Ferguson habló de un raspón y otros de dos puntos → «le cortó la ceja», sin contar puntos. Queiroz dice que el botín pegó antes en una mesa. No decir que lo vendieron *por* el botinazo: Ferguson dio otros motivos. Dejar claro que **no fue a propósito**, según los dos.
+- Qué se muestra: vestuario rojo, técnico pateando la pila de ropa, botín en cámara lenta girando, Beckham con una curita, corte a la camiseta blanca del Madrid.
+- Por qué: anécdota famosísima, objeto volador y fecha exacta. Sirve más en futbol-en.
+- comment_q ES: «¿Vos te quedabas en el United después de eso?» / EN: «Would you have stayed at United after that?»
+- Fecha ideal: 15/2.
+
+> De reserva, verificado: Ronaldinho jugó el torneo de la cárcel en Paraguay en 2020 y el premio era un lechón (los goles varían, 5 o 6, según el medio). Contarlo sin burla: estaba detenido por
+> pasaportes falsos. — [Corriere dello Sport](https://www.corrieredellosport.it/news/calcio/2020/03/14-67855678/ronaldinho_trionfa_anche_in_carcere_in_premio_un_maiale/), [Primicias](https://primicias.ec/noticias/jugada/ronaldinho-campeon-futsal-carcel-paraguaya), [La FM](https://www.lafm.com.co/internacional/un-cerdo-el-curioso-premio-que-recibio-ronaldinho-por-ganar-torneo-en-la-carcel)
+
+### Anime (anime-es / anime-en)
+
+### A15. Pokémon escondió a Kadabra veinte años — Short · DÍA DE POKÉMON 27/2
+- ES: «Pokémon borró la carta de Kadabra 20 años por culpa de un mago»
+- EN: «Pokémon Hid Kadabra's Card for 20 Years Because of a Magician»
+- Gancho ES: «Un mago famoso hizo desaparecer a un Pokémon. De verdad.» / EN: «A famous magician made a Pokémon disappear. For real.»
+- Datos:
+  - En 2000, Uri Geller, famoso por doblar cucharas, demandó a Nintendo: decía que Kadabra, que lleva una cuchara, lo copiaba. Su nombre japonés se parece a «Geller». — [GameSpot](https://www.gamespot.com/articles/psychic-sues-nintendo/1100-2649784/), [GamesRadar](https://www.gamesradar.com/uri-geller-is-truly-sorry-for-his-feud-with-nintendo-about-the-origins-of-pokemon-kadabra/)
+  - La última carta de Kadabra es de 2002. En 2008, un director del anime confirmó que no volvía sin un acuerdo con él. — [Siliconera](https://www.siliconera.com/kadabra-unbanned-from-pokemon-trading-card-game-after-20-years/), [NME](https://www.nme.com/news/uri-geller-apologises-to-pokemon-tcg-fans-as-kadabra-returns-after-22-year-lawsuit-3388292)
+  - **Giro:** en 2020 Geller pidió perdón y le dio permiso a Nintendo. — [SoraNews24](https://soranews24.com/2020/11/30/welcome-back-kadabara-self-claimed-psychic-gives-blessing-for-pokemon-card-20-years-after-lawsuit/), [Jerusalem Post](https://jpost.com/israel-news/culture/uri-geller-allows-pokemon-to-release-kadabra-trading-cards-650556)
+  - **Remate:** Kadabra volvió a las cartas en 2023 y Geller escribió: «Fui un tonto». — [PC Gamer](https://pcgamer.com/nintendo-brings-back-rare-pokemon-card-23-years-later-after-famous-magician-drops-lawsuit-i-was-a-fool), [NME](https://www.nme.com/news/uri-geller-apologises-to-pokemon-tcg-fans-as-kadabra-returns-after-22-year-lawsuit-3388292)
+  - Ojo: es la carta, no el Pokémon: en los juegos siguió → decir siempre «la carta». El monto figura como 80, 97 o 100 millones → no darlo. No coinciden en cómo terminó el juicio → no decir que lo ganó. La demanda también hablaba de símbolos nazis: no hace falta mencionarlo.
+- Qué se muestra: muñeco mago con cuchara que se dobla, carta en blanco con silueta tapada y signo de pregunta (no dibujar a Kadabra), abogado con carpeta, álbum con un hueco y calendario de 2002 a 2023.
+- Por qué: Pokémon rinde en los dos canales (1.173 y 1.058) y es una historia con villano, giro y final feliz.
+- comment_q ES: «¿Vos tenías la carta de Kadabra?» / EN: «Did you ever own a Kadabra card?»
+- Fecha ideal: 26 o 27/2.
+
+### A16. Luffy sería brasileño, y lo dijo el creador — Short · ONE PIECE · semana del estreno en Netflix
+- ES: «One Piece: Luffy sería brasileño, y lo dijo su propio creador»
+- EN: «One Piece's Luffy Would Be Brazilian, Says His Own Creator»
+- Gancho ES: «¿De qué país es Luffy? El creador ya contestó.» / EN: «What country is Luffy from? His creator actually answered.»
+- Datos:
+  - En la sección de preguntas del tomo 56, un lector le preguntó a Eiichiro Oda de qué país serían los Sombrero de Paja en el mundo real. — [Popverse](https://www.thepopverse.com/tv-annime-manga-one-piece-straw-hat-pirate-nationality-ethnicity-guide-oda-sbs), [Kotaku](https://kotaku.com/the-real-world-nationalities-of-one-piece-characters-1729134030)
+  - Contestó por el aspecto de cada uno: Luffy, Brasil; Nami, Suecia; Sanji, Francia; Robin, Rusia; Chopper, Canadá; Brook, Austria. — [Sportskeeda](https://www.sportskeeda.com/anime/one-piece-characters-nationalities-origin-countries-luffy-nami-zoro-revealed), [We Got This Covered](https://wegotthiscovered.com/anime/where-are-one-piece-characters-from-the-straw-hats-nationalities-in-the-real-world/)
+  - **Remate:** en uno de los mangas más famosos de Japón, el único japonés de esa tripulación es Zoro. — [Popverse](https://www.thepopverse.com/tv-annime-manga-one-piece-straw-hat-pirate-nationality-ethnicity-guide-oda-sbs), [SoraNews24](https://soranews24.com/2015/10/01/one-piece-characters-nationalities-revealed-but-fans-have-mixed-opinions)
+  - Ojo: a Usopp Oda le puso «África», sin país (hay listas que ponen otra cosa) → saltearlo. Lo de Franky (Estados Unidos) lo vimos en una sola lista. Jinbe todavía no estaba. En la historia no son de esos países: es un juego del autor → «serían». La lista completa conviene mirarla en el tomo 56.
+- Qué se muestra: muñecos piratas propios (sin copiar los diseños) parados sobre un globo terráqueo, cada uno plantando una bandera; carta de un lector que llega a un escritorio de dibujante.
+- Por qué: One Piece rinde y el dato invita a pelearse en los comentarios. Complementa A13 (estreno en febrero de *The One Piece*).
+- comment_q ES: «¿Qué personaje sería de tu país?» / EN: «Which character would be from your country?»
+- Fecha ideal: 6 al 12/2, unos días después de A13.
+
+### A17. Majin Boo se llama así por La Cenicienta — Short · DRAGON BALL + DISNEY · fecha útil 15/2 (estreno de 1950)
+- ES: «Majin Boo, el villano de Goku, se llama así por La Cenicienta»
+- EN: «Dragon Ball's Majin Buu Got His Name From Disney's Cinderella»
+- Gancho ES: «El villano rosa de Goku se llama como un hechizo de Disney.» / EN: «Goku's scariest villain is named after a Disney song.»
+- Datos:
+  - Los magos Bibidi y Babidi y el monstruo Boo: si juntás los tres nombres, tenés «Bibidi Babidi Bu», el hechizo del hada madrina de *La Cenicienta*. — [Wikipedia: Majin Buu](https://en.wikipedia.org/wiki/Majin_Buu), [MeinMMO](https://mein-mmo.de/en/dragon-ball-boo-inspiration-disney-film,1126838), [SensaCine](https://www.sensacine.com.mx/noticias/noticia-1000047961/)
+  - La película se estrenó el 15/2/1950, con Disney muy endeudado, y le salvó las cuentas. — [History.com](https://www.history.com/this-day-in-history/february-15/disneys-cinderella-opens), [Wikipedia](https://en.wikipedia.org/wiki/Cinderella_(1950_film))
+  - **Remate:** en el manga, Bibidi crea a Boo. Pero en 2014 Toriyama aclaró que no: Boo existía desde mucho antes. — [ComicBook](https://comicbook.com/anime/amp/news/dragon-ball-majin-buu-origin/), [Sportskeeda](https://sportskeeda.com/anime/who-created-majin-buu-dragon-ball-daima-s-recent-retcon-explained)
+  - Ojo: los tres nombres juntos no dejan muchas dudas, pero **no encontramos la frase de Toriyama** que lo explique, y una wiki de fans dice «muy probablemente» → no poner en su boca «lo saqué de Disney». Es el nombre, no el personaje: aclararlo en la primera frase. El 15/2 fue el estreno en Boston; en el resto del país, en marzo. No cantar ni usar la melodía (tiene derechos).
+- Qué se muestra: hada madrina propia con varita, calabaza que se vuelve carroza, tres carteles (BIBIDI, BABIDI, BOO) que se juntan, monstruo rosa genérico en sombra, escritorio de dibujante.
+- Por qué: junta los dos nombres más grandes del anime y de Disney. Goku hizo 1.339 y 1.115. Cuidar la distancia con «los guerreros de Dragon Ball tienen nombre de verdura».
+- comment_q ES: «¿Boo gordo o Boo flaco?» / EN: «Fat Buu or Kid Buu?»
+- Fecha ideal: 15/2; si choca con A18, el 14/2.
+
+### A18. Kakashi tardó más de 15 años en mostrar la cara — Short · NARUTO · 15/2: 20 AÑOS DE SHIPPUDEN
+- ES: «Naruto escondió la cara de Kakashi 15 años... y la regaló»
+- EN: «Naruto Hid Kakashi's Face for 15 Years, Then Gave It Away»
+- Gancho ES: «¿Qué escondía Kakashi abajo de la máscara? Tardaron 15 años.» / EN: «What was under Kakashi's mask? Fans waited 15 years.»
+- Datos:
+  - En 2004, un capítulo entero del anime trató de verle la cara. Al final se saca la máscara… y abajo tiene otra máscara. — [Looper](https://looper.com/178757/the-reason-you-almost-never-see-kakashis-face-in-naruto), [TVmaze](https://www.tvmaze.com/episodes/45106/naruto-2004-09-15-gotta-see-gotta-know-kakashi-senseis-true-face)
+  - Kishimoto la mostró recién en abril de 2015, con el manga ya terminado: en un librito gratis para los que iban a una exposición en Tokio. — [Anime News Network](https://Animenewsnetwork.Com/interest/2015-04-25/kakashi-full-face-finally-revealed-for-all-the-world-to-see/.87519), [Otaku USA](https://otakuusamagazine.com/naruto-art-exhibition-reveals-kakashis-face-new-character/)
+  - **Remate:** no escondía nada: una cara normal, con un lunar. El anime la mostró en 2016, en el episodio 469 de *Shippuden*. — [Looper](https://looper.com/178757/the-reason-you-almost-never-see-kakashis-face-in-naruto), [Anime News Network](https://www.animenewsnetwork.com/review/naruto-shippuden/episode-469/.104780)
+  - *Shippuden* se estrenó el 15/2/2007. — [Wikipedia](https://en.wikipedia.org/wiki/Naruto:_Shippuden_season_1)
+  - Ojo: los «más de 15 años» se cuentan desde que empezó el manga (1999) hasta 2015. No vimos ningún festejo oficial por los 20 años → no anunciarlo. Sobre el motivo de la máscara, varias notas dicen que Kishimoto la puso para darle un aire misterioso de ninja ([Sportskeeda](https://sportskeeda.com/anime/why-kakashi-always-wearing-mask-naruto-explained), [Looper](https://looper.com/443059/the-real-reason-kakashi-wears-a-mask-in-naruto)); lo de la hemorragia nasal es un chiste de una serie derivada → no darlo como oficial. «La regaló» = el librito era gratis con la entrada a la exposición.
+- Qué se muestra: ninja propio de pelo gris con media cara tapada, tres chicos espiándolo, máscara que cae y deja otra máscara, fila en un museo y librito abierto con la cara tapada por el brillo.
+- Por qué: la vincha de Naruto hizo 5,8 M en un canal chico. Naruto tiene manga nuevo en 2027.
+- comment_q ES: «¿Vos cómo te imaginabas la cara de Kakashi?» / EN: «What did you think was under the mask?»
+- Fecha ideal: 15/2.
+
+### Misterios / historia (misterios-es / misterios-en) — con fotos reales
+
+### M38. El que jugó al golf en la Luna — Short · ANIVERSARIO 6/2 (1971)
+- ES: «Jugó al golf en la Luna, y 50 años después midieron el tiro»
+- EN: «He Played Golf on the Moon. It Took 50 Years to Measure It»
+- Gancho ES: «Un astronauta llevó pelotas de golf a la Luna en una media.» / EN: «An astronaut took golf balls to the Moon in a sock.»
+- Datos:
+  - 6/2/1971, Apolo 14: Alan Shepard armó un palo con una herramienta de la NASA y le pegó a dos pelotas de golf. — [USGA](https://www.usga.org/content/usga/home-page/articles/2021/02/shepard-moon-club-50th-anniversary-usga-museum.html), [Astronomy](https://www.astronomy.com/today-in-the-history-of-astronomy/feb-6-1971-teeing-off-on-the-moon/)
+  - Las había llevado escondidas en una media. La segunda, dijo, volaba «millas y millas y millas». — [Irish Golfer](https://irishgolfer.ie/latest-golf-news/2021/02/05/how-far-did-shepard-hit-his-moon-shot-50-years-ago-this-week/), [Fox News](https://www.foxnews.com/science/golf-on-the-moon-how-alan-shepard-tricked-nasa-and-hit-the-most-famous-shot-in-history), [Astronomy](https://www.astronomy.com/observing/alan-shepard-smacked-golf-balls-on-the-moon-and-now-we-know-where-they-landed/)
+  - **Giro:** 50 años después, un especialista mejoró las fotos y midió los tiros: unos 22 metros el primero y 37 el segundo (24 y 40 yardas). — [USGA](https://www.usga.org/content/usga/home-page/articles/2021/02/shepard-moon-club-50th-anniversary-usga-museum.html), [Space.com](https://www.space.com/apollo-14-moon-landing-golf-shot-analysis)
+  - **Remate:** las pelotas siguen ahí, donde cayeron. — [Astronomy](https://www.astronomy.com/observing/alan-shepard-smacked-golf-balls-on-the-moon-and-now-we-know-where-they-landed/), [Euronews](https://www.euronews.com/2021/02/05/has-a-50-year-old-mystery-about-playing-golf-on-the-moon-finally-been-solved)
+  - Ojo: no decir que mintió: lo de las «millas» fue en broma, y él mismo calculó después unas 200 yardas (180 metros). No fue del todo a escondidas: el director del centro espacial le había dado permiso de mala gana ([USGA](https://www.usga.org/content/usga/home-page/articles/2026/01/55-years-moon-club-usga-golf-museum-wghof.html)) → «casi nadie lo sabía». Hay una nota vieja que calculaba más de una milla: quedó superada. Pegaba con una sola mano, por el traje.
+- Fotos: las de la NASA de Apolo 14 son de dominio público. Existe `AS14-66-9232` (Shepard con la bandera): [NASA](https://science.nasa.gov/resource/astronaut-alan-shepard-during-apollo-14-eva-on-the-moon), [DVIDS, dominio público](https://www.dvidshub.net/image/839076/apollo-14-mission-image-astronaut-alan-b-shepard-jr-commander-apollo-14-lunar-landing-mission-stands). Commons está bloqueado desde acá: buscar ahí «Apollo 14» y «Alan Shepard» y ver la ficha. **No usar** las imágenes mejoradas de 2021 (son de su autor) ni la foto del palo en el museo sin mirar la licencia.
+- Por qué: la Luna la conoce todo el mundo, la imagen es absurda y el giro es resolver el dato con las fotos.
+- comment_q ES: «¿Qué deporte jugarías en la Luna?» / EN: «What sport would you play on the Moon?»
+- Fecha ideal: 6/2.
+
+### M39. La red del Golden Gate — Short · 90 AÑOS EL 17/2 (1937)
+- ES: «El Golden Gate salvó a 19 hombres con una red... hasta que falló»
+- EN: «The Golden Gate Bridge Net Saved 19 Men Until It Failed»
+- Gancho ES: «Se cayeron del Golden Gate y fundaron un club.» / EN: «They fell off the Golden Gate Bridge and started a club.»
+- Datos:
+  - Mientras lo construían, colgaron abajo una red de seguridad de 130.000 dólares, una locura para la época. — [Smithsonian](https://www.smithsonianmag.com/smart-news/on-this-day-in-1933-the-lethal-construction-of-the-golden-gate-bridge-began-in-san-francisco-180985773/), [History UK](https://www.history.co.uk/articles/golden-gate-bridge-construction-workers-net)
+  - Salvó a 19 obreros, que armaron el «Club a Mitad de Camino del Infierno». — [PBS](https://www.pbs.org/wgbh/americanexperience/features/goldengate-workers), [Wikipedia](https://en.wikipedia.org/wiki/Half_Way_to_Hell_Club)
+  - **Giro:** el 17/2/1937, a tres meses de inaugurarlo, cayó un andamio de unas 5 toneladas, rompió la red y murieron 10 hombres. — [ABC7](https://abc7news.com/archive/8547481/), [placa histórica, HMDB](https://www.hmdb.org/m.asp?m=176574)
+  - **Remate:** algunos cayeron con el andamio y vivieron para contarlo, como «Slim» Lambert. Tres meses después, el 27/5, el puente se abrió al público. — [distrito del Golden Gate](https://goldengate.org/exhibits/all-in-a-days-work), [NPR](https://www.npr.org/2012/05/27/153778083/75-years-later-building-the-golden-gate-bridge)
+  - Ojo: esa misma página del distrito dice 12 en un lugar, contra 10 en la mayoría → «diez». Cuántos cayeron (12 o 13) y cuántos se salvaron (uno o dos) también cambia → «algunos»; releer la historia de Lambert antes de nombrarlo. No decir que fue la primera red del mundo ni que echaban a los que saltaban: no lo encontramos. Tono serio y sin bromas en la segunda mitad. **No mencionar los suicidios del puente.**
+- Fotos: hay de dominio público del puente en obra: aérea del 19/5/1936 del [Archivo Nacional de EE. UU.](https://www.docsteach.org/documents/document/construction-golden-gate-bridge) («Public Domain»), la de julio de 1934 y el relevamiento HAER CA-31 en la [Biblioteca del Congreso](https://www.loc.gov/item/ca1355), y una del Servicio de Parques que [History Hit](https://www.historyhit.com/?p=1504) acredita como dominio público. **Las de la red con obreros que vimos tienen dueño** (AP, Biblioteca Pública de San Francisco) → recrear la red en 3D o con imagen propia. No pudimos abrir Commons.
+- Por qué: puente famosísimo, aniversario redondo y patrón de sobrevivientes, que es lo que rinde en misterios-es. Los puentes también explotan (1,08 M con 921 subs).
+- comment_q ES: «¿Trabajarías a esa altura?» / EN: «Would you work at that height?»
+- Fecha ideal: 17/2.
+
+> De reserva, con fotos de la NASA en dominio público: «La foto más famosa del hombre en la Luna no es de Armstrong»: es Aldrin, y Armstrong aparece sólo en el reflejo del casco, porque llevaba la
+> cámara; suyas casi no hay. Ojo: las fuentes no coinciden en cuántas. — [NASA](https://nssdc.gsfc.nasa.gov/imgcat/html/object_page/a11_h_40_5903.html), [Space.com](https://www.space.com/17308-neil-armstrong-photo-legacy-rare-views.html)
+
+**Hechos la noche del 29/12:** Beckham y los botines de Charlie · Cristiano 2,56 m · calentamiento de Maradona · gladiadores (serie #25) · Krakatoa (serie #26) · Thor vestido de novia · Pikachu/Clefairy (anime #39) · Goku/Gohan (anime #40) · Spider-Man rechazado (anime #41) · Julio César y los piratas.
