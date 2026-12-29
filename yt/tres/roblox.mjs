@@ -82,3 +82,26 @@ export const PLANO={cara:[4.6,4.0,1.98,1.98],medio:[6.2,5.6,1.9,1.72],entero:[8.
 export const plano=(R,tipo,x,z,k,t,o={})=>{const[a,b,h,m]=PLANO[tipo],e=o.d||1,dx=o.dx??.25,dy=o.dy||0;R.toma([x+dx,h+dy+(o.alto||0),z+(o.sale?b:a)*e],[x+dx*.4,h+dy+(o.alto||0),z+(o.sale?a:b)*e],[x,m+dy,z],[x,m+dy,z],o.fov||46,t,o.rapido?easeOut(k):k,{s:o.s||0})};
 // todos los momentos en que suena una palabra
 export const veces=(voz,li,re)=>voz.lineas[li].filter(w=>re.test(w[2].toLowerCase().replace(/[^\p{L}]/gu,''))).map(w=>w[0]);
+// ---------- serie "En este pueblo": barrio + interior y atajos que comparten todos los capítulos ----------
+export function pueblo(R){const{s,amb,pw,l,golpeCam,tr,B}=R,M=R.mapa(barrio(R)),I=R.mapa(interior(R));
+ const P={M,I,q:(li,es,en,d=.08)=>pw(li,es,en)-d,
+  cal(k='dia',X=0){M.g.visible=true;M.nubes.color.set({dia:'#ffffff',tarde:'#ffe2dc',noche:'#5468b4',negra:'#26305c'}[k]);amb(LUZ[k],X,1)},
+  den(q,no){I.g.visible=true;I.pon(q);amb(no?{...LUZ.noche,hem:['#90a4f0','#3a3260',.8]}:{...LUZ.dia,hem:['#ffe9c8','#b88a5a',.55]},0,1)},
+  gol:(t,...ts)=>ts.reduce((a,t0)=>a+(t>t0?golpeCam(t-t0,.08):0),0),K:(b,k)=>b.h.scale.setScalar(k),J:(...f)=>()=>f.forEach(g=>g&&g()),
+  hud:(t,t0,q,o={})=>()=>t>t0-.02&&R.hud(q,null,back(clamp((t-t0+.02)/.18)),{s:70,c:'#ffe14d',...o}),
+  chat:(b,q,t,a,b2,o={})=>()=>R.chat(b,q,B.ap(t,a,b2),{s:60,...o})};return P}
+// pinta a un muñeco entero (k 0..1) sin tocar la cara; con c=null vuelve a sus colores
+const tc=new T.Color();
+export function tinte(b,c,k=1){b.mats||=(()=>{const L=new Set();b.g.traverse(o=>{const m=o.material;if(m&&m.isMeshStandardMaterial&&!m.map&&!m.transparent)L.add(m)});return[...L].map(m=>[m,m.color.clone(),m.color.getHSL({}).l])})();for(const[m,o,L]of b.mats){m.color.copy(o);if(c)m.color.lerp(tc.set(c).multiplyScalar(.5+.5*L),k)}}
+// ---------- comida ----------
+export const COMIDA={
+ pizza:(r=.42)=>{const g=group(mesh(new T.CylinderGeometry(r,r,.07,34),plast('#d89040',.8)),mesh(new T.CylinderGeometry(r*.88,r*.88,.08,34),plast('#ffcf4a',.6),{p:[0,.008,0]}));for(let i=0;i<8;i++){const a=i*2.4,q=r*.72*Math.sqrt((i+.6)/8);g.add(mesh(new T.CylinderGeometry(r*.13,r*.13,.03,16),plast('#d8362a',.6),{p:[Math.cos(a)*q,.055,Math.sin(a)*q]}))}return g},
+ dona:(r=.3,c='#ff8ac8')=>{const g=group(mesh(new T.TorusGeometry(r,r*.48,14,28),plast('#d89a58',.7),{r:[PI/2,0,0]}),mesh(new T.TorusGeometry(r,r*.5,14,28),plast(c,.35),{r:[PI/2,0,0],p:[0,r*.12,0],s:[1,1,.8]}));for(let i=0;i<12;i++){const a=i*.7;g.add(cub(r*.2,r*.07,r*.07,['#fff','#ffe14d','#5ac8ff','#7af07a'][i%4],[Math.cos(a)*r*(1+.2*(hash(i)-.5)),r*.53,Math.sin(a)*r*(1+.2*(hash(i)-.5))],{rad:.01,r:[0,i,0]}))}return g},
+ huevo:(r=.3)=>group(mesh(new T.SphereGeometry(r,20,16),plast('#fff4e4',.4),{s:[.8,1.05,.8]})),
+ brocoli:(r=.36)=>{const g=group(mesh(new T.CylinderGeometry(r*.34,r*.26,r*1.2,12),plast('#a8d86a',.7),{p:[0,r*.1,0]}));for(let i=0;i<8;i++){const a=i*.9;g.add(mesh(new T.SphereGeometry(r*(i<7?.42:.56),10,8).toNonIndexed(),plast(['#2f9a3a','#3cae46'][i%2],.95),{p:[i<7?Math.cos(a)*r*.5:0,r*(i<7?.85:1.1),i<7?Math.sin(a)*r*.5:0]}))}return g},
+ panqueque:(r=.36)=>group(...[0,1,2].map(i=>mesh(new T.CylinderGeometry(r,r,.1,28),plast(['#e0a050','#eab060'][i%2],.8),{p:[.03*(i%2),i*.11,0]})),cub(.14,.08,.14,'#fff2a0',[0,.31,0],{rad:.03})),
+ torta:(r=.34)=>{const g=group(mesh(new T.CylinderGeometry(r,r,r*.9,28),plast('#ff9ac8',.6),{p:[0,r*.45,0]}),mesh(new T.CylinderGeometry(r*1.04,r*1.04,r*.22,28),plast('#fff',.4),{p:[0,r*.92,0]}));for(let i=0;i<6;i++)g.add(mesh(new T.SphereGeometry(r*.14,10,8),plast('#e8203a',.3),{p:[Math.cos(i*1.047)*r*.7,r*1.1,Math.sin(i*1.047)*r*.7]}));return g},
+ galleta:(r=.28)=>{const g=group(mesh(new T.CylinderGeometry(r,r,.09,24),plast('#d8984a',.85)));for(let i=0;i<7;i++){const a=i*2.4,q=r*.75*Math.sqrt((i+.5)/7);g.add(cub(.07,.06,.07,'#4a2410',[Math.cos(a)*q,.05,Math.sin(a)*q],{rad:.02}))}return g},
+ hamburguesa:(r=.32)=>group(mesh(new T.CylinderGeometry(r,r*.94,r*.36,26),plast('#e0983a',.6),{p:[0,r*.18,0]}),mesh(new T.CylinderGeometry(r*1.05,r*1.05,r*.26,26),plast('#6a3418',.8),{p:[0,r*.5,0]}),cub(r*1.9,r*.08,r*1.9,'#ffd23a',[0,r*.67,0],{rad:.01,r:[0,.6,0]}),mesh(new T.CylinderGeometry(r*1.1,r*1.1,r*.1,18),plast('#5ac84a',.8),{p:[0,r*.76,0]}),mesh(new T.SphereGeometry(r,24,14,0,7,0,PI/2),plast('#eaa448',.5),{p:[0,r*.8,0],s:[1,.75,1]}))};
+// lluvia de cosas: g.anima(t, {z, ancho, vel}); caen, rebotan y quedan un rato
+export function lluvia(tipos,n=34){const g=group(),L=[];for(let i=0;i<n;i++){const q=tipos[i%tipos.length](.24+.12*hash(i));g.add(q);L.push(q)}g.anima=(t,o={})=>L.forEach((q,i)=>{const T0=1.5+.5*hash(i+3),u=((t*(o.vel||1)+hash(i+11)*T0*7)%T0)/T0,cae=.72,X=(hash(i*3+Math.floor((t*(o.vel||1)+hash(i+11)*T0*7)/T0)*17)-.5)*(o.ancho||7),Z=(o.z||0)+(hash(i*5+2)-.55)*(o.hondo||5);const y=u<cae?lerp(8.5,.15,u/cae):.15+.5*Math.sin((u-cae)/(1-cae)*PI);q.position.set(X,y,Z);q.rotation.set(t*2.4*(hash(i)-.2)*(u<cae?1:0),t*2+i,.3);const k=u>.94?(1-u)/.06:1;q.scale.setScalar(Math.max(.01,k))});return g}
