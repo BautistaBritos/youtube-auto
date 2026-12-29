@@ -75,5 +75,14 @@
   "reemplaza": {
     "id": "rys_rkNm5I4",
     "archivo": "scripts/done/futbol-en/2027-01-09-3d-suarezghana-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "PcEnK4VFTGw"
+    ],
+    "rendered_at": "2026-12-29T12:50:28Z",
+    "publish_at": {
+      "PcEnK4VFTGw": "2027-01-03T17:00:00Z"
+    }
   }
 }
