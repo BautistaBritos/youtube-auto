@@ -70,8 +70,8 @@ def _check_tres(sh, where, errors, warnings):
         return
     gancho = re.sub(r"^(y la |and )?(número|number) \S+\. ", "", ls[0], flags=re.I) if where.startswith("partes") else ls[0]  # en un largo, "Número tres." es el puesto
     tope = 12
-    if where.startswith("partes") and where != "partes[0]":  # capítulo de un largo: cuenta la primera frase, no toda la línea
-        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 14
+    if sh.get("historia") or (where.startswith("partes") and where != "partes[0]"):  # cuento de Roblox o capítulo de un largo: cuenta la primera frase, no toda la línea
+        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 14 if where.startswith("partes") else 16
     if len(gancho.split()) > tope:
         errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo {tope})")
     if ls[-1].rstrip().endswith((".", "!", "?")):
@@ -80,6 +80,10 @@ def _check_tres(sh, where, errors, warnings):
     pal = sum(len(x.split()) for x in ls)
     en = (sh.get("voz") or ["es"])[0].startswith("en")
     seg = pal * (.305 if en else .33)  # el inglés sale un poco más rápido
+    if sh.get("historia"):   # cuentos con principio, nudo y desenlace: en ese rubro los que explotan duran 85-160 s (data/outliers, roblox)
+        if seg > 100:
+            errors.append(f"{where}: {pal} palabras (~{seg:.0f} s): un cuento va hasta ~95 s")
+        return
     if not where.startswith("partes") and seg > 42.5:
         errors.append(f"{where}: {pal} palabras (~{seg:.0f} s): recortar a {120 if en else 112} o menos (~37 s)")
     elif not where.startswith("partes") and seg > 39:

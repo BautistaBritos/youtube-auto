@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+12%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "I told him: bye, friend. And for the first time, he said something different.",
   "He gave me an apple and said: thank you. You were the only one who said hi.",
   "And people still tell me that..."
+ ],
+ "emo": [
+  "n i",
+  "n",
+  "t n",
+  "r t",
+  "a",
+  "t u",
+  "a t",
+  "t i",
+  "r t",
+  "i"
  ]
 }

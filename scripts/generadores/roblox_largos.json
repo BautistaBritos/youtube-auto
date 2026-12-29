@@ -1,0 +1,99 @@
+{
+ "pueblo": {
+  "partes": [
+   "pueblo0",
+   "cabezon",
+   "lluvia",
+   "sombra",
+   "congelado",
+   "colores",
+   "silencio",
+   "numero",
+   "pueblo8"
+  ],
+  "es": {
+   "t": "Viví 7 días en el pueblo más raro de Roblox",
+   "d": "Me mudé al pueblo más raro de Roblox: cada mañana hay una regla nueva. El primer día, si mentís te crece la cabeza. Después llovió comida, las sombras cobraron vida, todos se congelaron... y el día 6 bajó un gigante de la montaña. ¿Te animás a quedarte los siete días?",
+   "hs": "enestepueblo inthistown brookhaven roleplay 7dias juegosderoblox",
+   "tg": "en este pueblo, en este pueblo roblox, 7 dias en roblox, in this town roblox, brookhaven historia, pelicula de roblox, roblox pelicula completa, historias largas de roblox",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-pueblo-1",
+      0.42,
+      0.52,
+      1.05
+     ],
+     [
+      "roblox/mini-pueblo-3",
+      0.62,
+      0.36,
+      1.0
+     ],
+     [
+      "roblox/mini-pueblo-2",
+      0.5,
+      0.5,
+      1.0
+     ]
+    ],
+    "texto": [
+     "¡NO TE MUDES!"
+    ]
+   },
+   "titulos": [
+    "El pueblo más raro",
+    "Día 1: si mentís, te crece la cabeza",
+    "Día 2: llueve comida",
+    "Día 3: las sombras vivas",
+    "Día 4: todos congelados",
+    "Día 5: el chico gris",
+    "Día 6: no hagas ruido",
+    "Día 7: el número de amigos",
+    "Día 8: la última regla"
+   ]
+  },
+  "en": {
+   "t": "I Spent 7 Days in the Weirdest Town in Roblox",
+   "d": "I moved to the weirdest town in Roblox: every morning there's a new rule. On day one, your head grows when you lie. Then it rained food, shadows came to life, everyone froze... and on day 6 a giant came down from the mountain. Will you stay for all seven days?",
+   "hs": "inthistown brookhaven roleplay 7days robloxgames",
+   "tg": "in this town, in this town roblox, 7 days in roblox, brookhaven story, roblox full movie, long roblox story, roblox town",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-pueblo-1",
+      0.42,
+      0.52,
+      1.05
+     ],
+     [
+      "roblox/mini-pueblo-3",
+      0.62,
+      0.36,
+      1.0
+     ],
+     [
+      "roblox/mini-pueblo-2",
+      0.5,
+      0.5,
+      1.0
+     ]
+    ],
+    "texto": [
+     "DON'T MOVE HERE!"
+    ]
+   },
+   "titulos": [
+    "The weirdest town",
+    "Day 1: lie and your head grows",
+    "Day 2: it rains food",
+    "Day 3: living shadows",
+    "Day 4: everyone is frozen",
+    "Day 5: the gray kid",
+    "Day 6: don't make a sound",
+    "Day 7: the friend number",
+    "Day 8: the last rule"
+   ]
+  }
+ }
+}

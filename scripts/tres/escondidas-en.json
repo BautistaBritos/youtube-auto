@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+12%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "There was a kid behind a tree. He'd been hiding for two days!",
   "And he said: now it's my turn to count. Run!",
   "And that's how..."
+ ],
+ "emo": [
+  "a",
+  "g",
+  "n a a g",
+  "n i s",
+  "a",
+  "s i g",
+  "t p",
+  "n g",
+  "a u",
+  "a"
  ]
 }

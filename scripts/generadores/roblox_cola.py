@@ -26,7 +26,8 @@ def main(a):
         hs = ["#" + h for h in dict.fromkeys((m["hs"] + " " + HS[g]).split())][:15]
         desc = m["d"] + "\n\n" + FIN[g]
         o = {"id": f"{cuando[:10]}-rb-{idl}", "channel": f"roblox-{g}", "engine": "tres", "title": m["t"], "description": desc, "hashtags": hs, "tags": tags, "segments": [],
-             "shorts": [{"title": m["t"], "hook": m["h"], "description": desc, "escena": k, "voz": d["voces"][0], "lineas": d["lineas"], "credits": []}],
+             "shorts": [{"title": m["t"], "hook": m["h"], "description": desc, "escena": k, "voz": d["voces"][0], "lineas": d["lineas"], "credits": [],
+                         **({"historia": True} if sum(len(x.split()) for x in d["lineas"]) > 125 else {})}],
              "serie": {"name": SERIE[g], "n": T[k]["n"]}, "publish_at": cuando + ":00Z"}
         p = Path(f"scripts/queue/roblox-{g}/{o['id']}.json")
         p.parent.mkdir(parents=True, exist_ok=True)
