@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-29 · 👍0 · «Did you see him win?
+👇 And comment what you want to see next: we make the most requested ones.» — en [Ash Took 25 Years to Become Pokémon World Champion #shorts](https://youtu.be/LFyf9PowWHg)
 - **stickman-es** 2026-12-29 · 👍0 · «❤❤❤si
 😊😊😊» — en [¿Cuánto durarías perdido en el desierto del Sahara? #shorts](https://youtu.be/fxvHKLo9qY4)
 - **stickman-es** 2026-12-29 · 👍0 · «So lo sabía bro» — en [¿Cuánto durarías perdido en el desierto del Sahara? #shorts](https://youtu.be/fxvHKLo9qY4)
