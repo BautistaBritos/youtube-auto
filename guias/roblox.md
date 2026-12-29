@@ -12,7 +12,7 @@
 - Elenco fijo: Tino (protagonista), Luna, la abuela. Los demás se inventan por episodio (`extra(i,{...})`, `Bicho`).
 - Nunca: el logo de Roblox, los colores del muñeco por defecto, personajes de juegos ajenos o de otros canales, promesas de Robux gratis, miedo de verdad, violencia, datos personales.
 - Los canales están declarados «para niños»: no hay comentarios, así que no se piden. En la descripción va siempre «Historia original de ficción… No es contenido oficial de Roblox».
-- 95-110 palabras. Voz (elegida por el usuario, los dos idiomas): en-US-AndrewMultilingualNeural +10 %, SIEMPRE actuada: en `scripts/tres/<id>.json` va `"emo"` con una letra por frase: n normal, a alegre, g grito, u susto, s secreto, t triste, i intriga, r pícaro, p pregunta. El campo `oido` del json de la voz dice cuánto se entiende (mirar lo que marque «distinto»).
+- Cuentos cortos: 95-110 palabras. Voz (elegida por el usuario, los dos idiomas): en-US-AndrewMultilingualNeural +10 %, SIEMPRE actuada: en `scripts/tres/<id>.json` va `"emo"` con una letra por frase: n normal, a alegre, g grito, u susto, s secreto, t triste, i intriga, r pícaro, p pregunta. El campo `oido` del json de la voz dice cuánto se entiende (mirar lo que marque «distinto»).
 
 **Cómo se hace uno**
 1. `scripts/tres/<id>-<es|en>.json` en la rama `motor-3d` (con `git push` se genera la voz).
@@ -22,7 +22,11 @@
 
 **Horarios (UTC):** es 15:00, 16:30, 18:00, 19:30, 21:00, 22:15, 23:30, 01:00 · en 16:00, 17:30, 19:00, 20:30, 22:00, 23:30, 01:00, 02:00.
 
-**Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Próximo número: 11.
+**Serie «En este pueblo de Roblox» / «In this Roblox town»** (la que más rinde hoy en canales chicos, ver `data/outliers/latest.md`): una regla absurda por pueblo, contada en ~80 s (200-235 palabras, se marca sola con `historia` y el validador la acepta). Molde: regla → tres ejemplos graciosos → le sale mal a Tino o llega alguien distinto → suscripción → todos se equivocan con él → giro con ternura → fiesta → última línea que empalma con la primera. En `roblox.mjs`: `pueblo(R)` (cal, den, hud, chat, q), `plano(R,tipo,x,z,k,t)`, `tinte`, `COMIDA`, `lluvia`, `perrito`, `veces`. Los personajes que hablan de cerca van con la cámara apuntando más abajo: la boca tiene que quedar arriba del subtítulo.
+
+**Largos** (16:9, 8-10 min): siete historias del pueblo como «DÍA 1…7» con apertura y cierre propios. Textos en `scripts/generadores/roblox_largos.json`; `python3 -m scripts.generadores.roblox_largo <clave> <es|en> <AAAA-MM-DDTHH:MM>`. Corta solo la frase puente y los «suscribite» repetidos.
+
+**Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Pueblo: 11 cabezon, 12 lluvia, 13 sombra, 14 congelado, 15 colores, 16 silencio, 17 numero, 18 dibujo, 19 lava, 20 perros. Próximo número: 21.
 
 **Ideas:** Blox Fruits (fruta equivocada), Murder Mystery 2 (el sheriff que no quería), papá entra a Roblox, el jugador nivel 1 más bueno, concierto de K-pop, Brookhaven a las 3 AM, el hermanito, Grow a Garden, la mascota que nadie quería, compilados largos (8 a 10 min) con las mejores historias.
 
