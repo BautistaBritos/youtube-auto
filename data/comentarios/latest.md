@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-28 · 👍0 · «¿Iron Man o Doctor Doom?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Marvel no quiso a Robert Downey Jr. como Iron Man a ningún p](https://youtu.be/gjPYUr3bEg0)
 - **futbol-es** 2026-12-28 · 👍0 · «Primero» — en [¿Pelé frenó una guerra con un partido? Esto dicen los diario](https://youtu.be/ZJKkI8T4Wds)
 - **stickman-en** 2026-12-28 · 👍0 · «Depends on the pay» — en [How Long Would You Last on Chernobyl's Roof? They Had 90 Sec](https://youtu.be/cZIqjpcp9_Y)
 - **misterios-en** 2026-12-28 · 👍0 · «Would you dare to go into the tomb?
@@ -796,22 +798,3 @@ Luffy is cooked» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](http
 - **stickman-en** 2026-12-15 · 👍2 · «so good!» — en [Could You Survive 24 Hours With Dinosaurs? #shorts](https://youtu.be/IqYt4CC9bzM)
 - **stickman-es** 2026-12-15 · 👍2 · «BUENISIMO!!» — en [¿Sobrevivirías 24 horas con dinosaurios? #shorts](https://youtu.be/8y4-sTs3P8c)
 - **stickman-es** 2026-12-15 · 👍2 · «BUENISIMO!!!» — en [¿Sobrevivirías 24 horas en Pompeya? #shorts](https://youtu.be/xjbe1tnUL2Q)
-- **misterios-en** 2026-12-14 · 👍1 · «holy moly macarroni» — en [Frozen Solved a 60-Year-Old Mystery: Dyatlov Pass](https://youtu.be/4xvoCV_5or4)
-- **misterios-en** 2026-12-14 · 👍1 · «interesting» — en [They Ran Barefoot Into -30°C… and No One Knows Why #shorts](https://youtu.be/u7hgDlLxorc)
-- **misterios-en** 2026-12-14 · 👍1 · «god» — en [Frozen Solved a 60-Year-Old Mystery #shorts](https://youtu.be/HN82i2g9BUk)
-- **misterios-en** 2026-12-14 · 👍1 · «good one» — en [A Back Pain Saved Him From the Dyatlov Pass #shorts](https://youtu.be/bVKnEva02vI)
-- **misterios-es** 2026-12-14 · 👍1 · «increible historia» — en [Sobrevivió al Titanic borracho (y sale en la película)](https://youtu.be/Xxu2yRQ-4wo)
-- **misterios-es** 2026-12-14 · 👍1 · «muy interesante!!!!» — en [Sobrevivió al Titanic borracho (y sale en la película)](https://youtu.be/Xxu2yRQ-4wo)
-- **misterios-es** 2026-12-14 · 👍1 · «realmente me puse esto para dormir y me quede despierto para terminar el video» — en [Frozen resolvió un misterio de 60 años: el Paso Dyatlov](https://youtu.be/XSNSHE07fnU)
-- **misterios-es** 2026-12-14 · 👍1 · «muy bueno!!!!» — en [Frozen resolvió un misterio de 60 años: el Paso Dyatlov](https://youtu.be/XSNSHE07fnU)
-- **misterios-en** 2026-12-14 · 👍1 · «AMAZING VIDEO!» — en [Frozen Solved a 60-Year-Old Mystery: Dyatlov Pass](https://youtu.be/4xvoCV_5or4)
-- **misterios-en** 2026-12-14 · 👍1 · «this is so good!!!!!!» — en [Frozen Solved a 60-Year-Old Mystery: Dyatlov Pass](https://youtu.be/4xvoCV_5or4)
-- **misterios-es** 2026-12-14 · 👍2 · «ME ENCANTO!! MASS!!» — en [Huyeron descalzos a -30 °C y nadie sabe por qué #shorts](https://youtu.be/goZ0y7dlvhs)
-- **misterios-es** 2026-12-14 · 👍2 · «LOCURINISDI!!!» — en [Frozen resolvió un misterio de 60 años #shorts](https://youtu.be/cLow94r-600)
-- **misterios-es** 2026-12-14 · 👍2 · «LOCURA!» — en [Se salvó del Paso Dyatlov por un dolor de espalda #shorts](https://youtu.be/cPuQ23CKnSg)
-- **misterios-es** 2026-12-14 · 👍1 · «LOCURA!!! MUY BUENOO!!!!» — en [Frozen resolvió un misterio de 60 años: el Paso Dyatlov](https://youtu.be/XSNSHE07fnU)
-- **misterios-en** 2026-12-14 · 👍3 · «Good!» — en [Frozen Solved a 60-Year-Old Mystery #shorts](https://youtu.be/HN82i2g9BUk)
-- **misterios-en** 2026-12-14 · 👍3 · «So good! More videos!!» — en [A Back Pain Saved Him From the Dyatlov Pass #shorts](https://youtu.be/bVKnEva02vI)
-- **misterios-en** 2026-12-14 · 👍3 · «More videos pls!!!!!!!!!» — en [They Ran Barefoot Into -30°C… and No One Knows Why #shorts](https://youtu.be/u7hgDlLxorc)
-- **misterios-en** 2026-12-14 · 👍1 · «Muy BUENOOOO!!!!!!!» — en [Frozen Solved a 60-Year-Old Mystery: Dyatlov Pass](https://youtu.be/4xvoCV_5or4)
-- **misterios-es** 2026-12-14 · 👍1 · «Nah man, una locura» — en [Frozen resolvió un misterio de 60 años: el Paso Dyatlov](https://youtu.be/XSNSHE07fnU)
