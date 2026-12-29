@@ -18,8 +18,8 @@ YT = {
     "stickman-es": ("Stickman vs la Historia", "@stickmanvslahistoria"),
     "futbol-es": ("Fútbol Oculto", "@secretosfutboloculto"),
     # enlace por id: sigue sirviendo aunque se cambie el nombre o el @ del canal
-    "roblox-es": ("Tino Cubo", "@whathistoryhidstories"),
-    "roblox-en": ("Tino Cube", "@stickmanvshistory-tv"),
+    "roblox-es": ("Tino Cubo", "channel/UCUkfwg5n1uZaSYNq6nhj6CA"),
+    "roblox-en": ("Tino Cube", "channel/UCETEIYrQq9MowJlSF0I94RQ"),
     "futbol-en": ("Football Uncovered", "@footballuncovered_en"),
 }
 MID = {"es": "¡Seguinos para más! Y suscribite a {n} en YouTube, que ahí están los videos completos.",
