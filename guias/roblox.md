@@ -2,7 +2,7 @@
 
 `roblox-es` («Tino Cubo») y `roblox-en` («Tino Cube») usan las cuentas que eran Misterios y Stickman en inglés. Los videos viejos están en privado; la lista para volver atrás está en `data/archivo/`.
 
-**EN PAUSA (29/12, pedido del usuario):** no subir nada a estos dos canales hasta que cambie nombre, foto e identificador, elija la voz en español y decida la audiencia. Los episodios listos están en `scripts/espera/roblox-*`; para lanzarlos se regenera la fecha con `roblox_cola` y van a `scripts/queue/`.
+**ACTIVOS desde el 29/12 a la noche:** el usuario ya cambió nombre e identificador (@tinocubo y @tinocube), eligió la voz y quedan declarados «para niños». Se sube todo lo que se pueda.
 
 **Qué son:** historias cortas de ficción para chicos, con personajes de bloques propios y juegos de Roblox del momento nombrados en la voz y el título.
 
@@ -12,7 +12,7 @@
 - Elenco fijo: Tino (protagonista), Luna, la abuela. Los demás se inventan por episodio (`extra(i,{...})`, `Bicho`).
 - Nunca: el logo de Roblox, los colores del muñeco por defecto, personajes de juegos ajenos o de otros canales, promesas de Robux gratis, miedo de verdad, violencia, datos personales.
 - Los canales están declarados «para niños»: no hay comentarios, así que no se piden. En la descripción va siempre «Historia original de ficción… No es contenido oficial de Roblox».
-- 95-110 palabras. Voces: es-MX-JorgeNeural +18 %, en-US-AndrewMultilingualNeural +12/14 %.
+- 95-110 palabras. Voz (elegida por el usuario, los dos idiomas): en-US-AndrewMultilingualNeural +10 %, SIEMPRE actuada: en `scripts/tres/<id>.json` va `"emo"` con una letra por frase: n normal, a alegre, g grito, u susto, s secreto, t triste, i intriga, r pícaro, p pregunta. El campo `oido` del json de la voz dice cuánto se entiende (mirar lo que marque «distinto»).
 
 **Cómo se hace uno**
 1. `scripts/tres/<id>-<es|en>.json` en la rama `motor-3d` (con `git push` se genera la voz).
@@ -25,3 +25,5 @@
 **Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Próximo número: 11.
 
 **Ideas:** Blox Fruits (fruta equivocada), Murder Mystery 2 (el sheriff que no quería), papá entra a Roblox, el jugador nivel 1 más bueno, concierto de K-pop, Brookhaven a las 3 AM, el hermanito, Grow a Garden, la mascota que nadie quería, compilados largos (8 a 10 min) con las mejores historias.
+
+**Para entrar en YouTube Kids** (lo decide YouTube, nadie lo garantiza): final con un valor claro (amistad, compartir, valentía), nada de compras, retos peligrosos, burlas ni engaños; título que cumpla lo que promete; historia que se entienda sola; pocas llamadas a suscribirse (una por Short). Fuente: https://support.google.com/youtube/answer/10774223
