@@ -1,4 +1,4 @@
-# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-28T21:39Z
+# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-29T22:29Z
 
 ## futbol
 - x5442.5 su canal · 5,562,257 vistas · 3,340 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
@@ -127,3 +127,19 @@
 - x5.2 su canal · 168,540 vistas · 6,540 subs · PT1M26S · [Naruto facts you didn't know! #anime](https://youtu.be/kujf1XJIpsI) — Minato Namikaze
 - x3.1 su canal · 202,715 vistas · 10,000 subs · PT55S · [La rubia de Dragon Ball que Toriyama "olvidó" 🤧 #shorts](https://youtu.be/tzzuKy3_3wU) — Mundo Anime PRO
 - x2.8 su canal · 138,150 vistas · 7,600 subs · PT43S · [como usar o teletransporte do goku na vida real! 🎅 #anime #dragonball #goku](https://youtu.be/2A3I_o96CfA) — Rabisco Épico
+
+## roblox
+- x622.7 su canal · 1,399,282 vistas · 1,010 subs · PT14S · [Brookhaven has changed so much..](https://youtu.be/G4dtZkQ2rwg) — Cherriexx
+- x212.8 su canal · 2,972,826 vistas · 7,780 subs · PT58S · [RANKING THE SADDEST ROBLOX MOMENTS PT.3... 😭💔 (GETS CRAZIER EVERY TIME)](https://youtu.be/hGDER-a8UJw) — RagdollCentral
+- x210.3 su canal · 13,295,731 vistas · 9,500 subs · PT8S · [omii was wrong #roblox #memes #funny #animation](https://youtu.be/CXQ4lRJl9ik) — Rk_cartoon_1
+- x136.2 su canal · 1,989,373 vistas · 3,700 subs · PT28S · [Worst car accident #roblox #ragdollsoccer #fyp #famous #dontflop #soccer #carcrash #caraccident](https://youtu.be/oMHsD0bBB6Q) — 𝓡𝓐𝓖𝓓𝓞𝓛𝓛 𝓡𝓞𝓝𝓐𝓛𝓓�
+- x134.8 su canal · 351,950 vistas · 3,370 subs · PT20M42S · [ME ENAMORÉ DE UNA CRIMINAL SUPER TURBIA EN BROOKHAVEN | 👍🧡 Draki Compilación #roblox #brookhaven](https://youtu.be/-lX4NWCR9DE) — Draki Roblox 
+- x133.1 su canal · 1,072,439 vistas · 9,090 subs · PT1M52S · [En este pueblo cada vez que dicen tu NOMBRE ganas 1 DÓLAR 💵](https://youtu.be/QQ5HKAOy-Kw) — JugandoconSantaClaus
+- x129.1 su canal · 4,143,948 vistas · 6,380 subs · PT31S · [#minecraft #roblox #actuación #animation](https://youtu.be/84CCKA0vC0Q) — lukai
+- x113.8 su canal · 2,261,660 vistas · 5,160 subs · PT1M55S · [My brother never made it under the foot… 💔 #roblox #sad #missing](https://youtu.be/pXJoLyRx0hI) — UNEEKLY
+- x105.8 su canal · 3,147,474 vistas · 1,690 subs · PT1M53S · [Photo📸](https://youtu.be/3qvVt00BOYc) — Crovvle
+- x93.1 su canal · 2,580,943 vistas · 9,280 subs · PT2M6S · [NO LE DES UN PAÑUELO 😭](https://youtu.be/heDQYFIANyU) — DARKOUS
+- x85.2 su canal · 2,336,255 vistas · 8,760 subs · PT2M39S · [Got Locked in a Photo Booth | In this town... #roblox #inthistown #robloxstory #lover #animated](https://youtu.be/IdZ8itxXVzY) — RemyStories
+- x82.0 su canal · 1,255,762 vistas · 1,780 subs · PT2M30S · [My Mom Forgot Him Because She Loved Him Most ☔💔](https://youtu.be/F17VB7c5QCo) — THE LUNEX
+- x70.2 su canal · 1,364,974 vistas · 4,940 subs · PT10M28S · [In This Town, EVERYONE Has a RANK | Roblox Animation](https://youtu.be/Rl4Epr6kbdY) — Koozo
+- x57.5 su canal · 1,552,847 vistas · 3,900 subs · PT23S · [It's not that deep bruh 💀 #roblox #scary #ragdollphysics #ragdolls #shorts](https://youtu.be/gbt8cjTXy30) — CAMonman
