@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-29 · 👍0 · «❤❤❤si
+😊😊😊» — en [¿Cuánto durarías perdido en el desierto del Sahara? #shorts](https://youtu.be/fxvHKLo9qY4)
 - **stickman-es** 2026-12-29 · 👍0 · «So lo sabía bro» — en [¿Cuánto durarías perdido en el desierto del Sahara? #shorts](https://youtu.be/fxvHKLo9qY4)
 - **stickman-es** 2026-12-29 · 👍0 · «Si» — en [¿Cuánto durarías perdido en el desierto del Sahara? #shorts](https://youtu.be/fxvHKLo9qY4)
 - **stickman-es** 2026-12-29 · 👍0 · «Yo elegiría monje dibujando caracoles, lo del fútbol medieval me parece peligrosísimo.» — en [¿Sobrevivirías en la Edad Media?](https://youtu.be/CSic7uq-2_0)
