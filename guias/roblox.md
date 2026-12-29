@@ -20,7 +20,12 @@
 3. Hoja de cuadros en los dos idiomas, sonido medido.
 4. Textos en `scripts/generadores/roblox_textos.json` y `python3 -m scripts.generadores.roblox_cola <id>-<lang> <AAAA-MM-DDTHH:MM> …`.
 
-**Horarios (UTC):** es 15:00, 16:30, 18:00, 19:30, 21:00, 22:15, 23:30, 01:00 · en 16:00, 17:30, 19:00, 20:30, 22:00, 23:30, 01:00, 02:00.
+**Horarios** (pedido del usuario el 29/12: son chicos y están de vacaciones, así que de mañana a la tarde, no de noche). En UTC:
+- es (de 9:30 a 20:00 de Argentina): 12:30, 14:00, 15:30, 17:00, 18:30, 20:00, 21:30, 23:00.
+- en (de 9:00 a 19:30 de Nueva York): 14:00, 15:30, 17:00, 18:30, 20:00, 21:30, 23:00, 00:30.
+- Largos: es 14:00, en 15:00, preferiblemente sábado o domingo.
+- Cuando vuelven las clases (Estados Unidos y México, primera quincena de enero; Argentina, marzo), entre semana correr todo a la salida de la escuela y dejar la mañana para el fin de semana.
+- Cada semana mirar «Hora de salida» en `data/aprendizaje.md` (vistas a las 24 h por franja y por canal) y mover los horarios hacia lo que rinda. Vale para los ocho canales.
 
 **Serie «En este pueblo de Roblox» / «In this Roblox town»** (la que más rinde hoy en canales chicos, ver `data/outliers/latest.md`): una regla absurda por pueblo, contada en ~80 s (200-235 palabras, se marca sola con `historia` y el validador la acepta). Molde: regla → tres ejemplos graciosos → le sale mal a Tino o llega alguien distinto → suscripción → todos se equivocan con él → giro con ternura → fiesta → última línea que empalma con la primera. En `roblox.mjs`: `pueblo(R)` (cal, den, hud, chat, q), `plano(R,tipo,x,z,k,t)`, `tinte`, `COMIDA`, `lluvia`, `perrito`, `veces`. Los personajes que hablan de cerca van con la cámara apuntando más abajo: la boca tiene que quedar arriba del subtítulo.
 

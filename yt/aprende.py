@@ -45,7 +45,7 @@ def videos():
             lin = sh.get("lineas") or [x.get("text", "") for x in sh.get("segments", [])] or [sh.get("hook", "")]
             horas = (ahora - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 3600
             out.append({"c": c, "id": vid, "t": re.sub(r"\s*#shorts", "", v["title"], flags=re.I), "g": lin[0], "v": v["views"], "secs": v["secs"],
-                        "h": horas, "likes": v["likes"], "com": v["comments"], "nuevo": "-3d-" in f.name, "hecho": (s.get("result") or {}).get("rendered_at", "")})
+                        "h": horas, "likes": v["likes"], "com": v["comments"], "nuevo": "-3d-" in f.name or "-rb-" in f.name, "hora": (dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00")).hour - 3) % 24, "hecho": (s.get("result") or {}).get("rendered_at", "")})
     return out
 
 
@@ -92,6 +92,32 @@ def parejo(rs):
     return md
 
 
+FRANJAS = (("madrugada (0-7)", 0, 7), ("mañana (7-12)", 7, 12), ("tarde (12-18)", 12, 18), ("noche (18-24)", 18, 24))  # hora argentina
+
+
+def por_hora(rs):
+    """¿A qué hora conviene publicar? Vistas a las 24 h de salir, por franja y por canal, contra la mediana del canal."""
+    f = ROOT / "data" / "stats" / "horas.json"
+    H = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    md = ["", "## Hora de salida (hora argentina), vistas a las 24 h", "",
+          "Contra la mediana del propio canal. Con menos de 5 Shorts en la franja es sólo una pista. Entre paréntesis, cuántos Shorts.", "",
+          "| Canal | Mediana | " + " | ".join(n for n, *_ in FRANJAS) + " |", "|---|---|" + "---|" * len(FRANJAS)]
+    por = collections.defaultdict(list)
+    for r in rs:
+        if "24" in H.get(r["id"], {}):
+            por[r["c"]].append((r["hora"], H[r["id"]]["24"]))
+    for c, q in sorted(por.items()):
+        med = st.median(x for _, x in q)
+        if len(q) < 6 or med < 50:
+            continue
+        cel = []
+        for _, a, b in FRANJAS:
+            v = [x for h, x in q if a <= h < b]
+            cel.append(f"x{st.median(v) / med:.2f} ({len(v)})" if len(v) >= 2 else "—")
+        md.append(f"| {c} | {med:.0f} | " + " | ".join(cel) + " |")
+    return md
+
+
 def main():
     todos = [r for r in videos() if r["h"] >= 24 and r["secs"] <= 180]
     grupo = collections.defaultdict(list)
@@ -128,6 +154,7 @@ def main():
            "| Rasgo | Videos | Rinde | Azar |", "|---|---|---|---|"]
     md += [f"| {n} | {k} | x{x:.2f} | {100 * p:.0f} % |" for x, n, k, p in rasgos(usar)] if len(usar) > 30 else ["| (pocos datos) | | | |"]
     md += parejo([r for r in todos if r["h"] < 24 * 21])
+    md += por_hora([r for r in todos if r["h"] < 24 * 21 and r["nuevo"]])
     (ROOT / "data" / "aprendizaje.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
