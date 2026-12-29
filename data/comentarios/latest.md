@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-29 · 👍0 · «Yo elegiría monje dibujando caracoles, lo del fútbol medieval me parece peligrosísimo.» — en [¿Sobrevivirías en la Edad Media?](https://youtu.be/CSic7uq-2_0)
 - **anime-en** 2026-12-29 · 👍0 · «Iron Man or Doctor Doom?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Marvel Refused to Hire Robert Downey Jr. as Iron Man #shorts](https://youtu.be/poEMZrb-b_8)
 - **anime-es** 2026-12-28 · 👍0 · «¿Iron Man o Doctor Doom?
