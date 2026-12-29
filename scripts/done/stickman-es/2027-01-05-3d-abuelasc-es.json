@@ -82,5 +82,14 @@
   "reemplaza": {
     "id": "0IsfGy_WXu0",
     "archivo": "scripts/done/stickman-es/2027-01-13-3d-abuelas-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "kTdufaLaYIs"
+    ],
+    "rendered_at": "2026-12-29T13:00:57Z",
+    "publish_at": {
+      "kTdufaLaYIs": "2027-01-05T16:30:00Z"
+    }
   }
 }
