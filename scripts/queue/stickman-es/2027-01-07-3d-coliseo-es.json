@@ -1,0 +1,83 @@
+{
+  "id": "2027-01-07-3d-coliseo-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías como gladiador en el Coliseo de Roma?",
+  "description": "Las peleas de gladiadores casi nunca eran a muerte: había árbitro, y si mataban a un gladiador alguien lo tenía que pagar. En los registros de Pompeya moría más o menos uno de cada cinco que perdían. El campeón Flamma peleó 34 veces, ganó 21 y murió a los 30: lo cuenta su tumba, que le hizo un compañero.",
+  "comment_q": "¿Espada y escudo, o red y tridente?",
+  "hashtags": [
+    "#gladiador",
+    "#coliseo",
+    "#roma",
+    "#imperioromano",
+    "#gladiadores",
+    "#flamma",
+    "#pompeya",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "gladiadores",
+    "coliseo romano",
+    "cuanto durarias",
+    "como peleaban los gladiadores",
+    "flamma",
+    "imperio romano",
+    "roma antigua",
+    "pompeya",
+    "gladiador",
+    "mitos de roma",
+    "coliseo de roma",
+    "stickman vs la historia",
+    "stickman",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías como gladiador en el Coliseo de Roma?",
+      "hook": "¡CASI NUNCA ERA A MUERTE!",
+      "description": "Las peleas de gladiadores casi nunca eran a muerte: había árbitro, y si mataban a un gladiador alguien lo tenía que pagar. En los registros de Pompeya moría más o menos uno de cada cinco que perdían. El campeón Flamma peleó 34 veces, ganó 21 y murió a los 30: lo cuenta su tumba, que le hizo un compañero.",
+      "comment_q": "¿Espada y escudo, o red y tridente?",
+      "escena": "coliseo",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías como gladiador en el Coliseo romano?",
+        "Cincuenta mil personas gritan, y se abre la puerta.",
+        "Primera sorpresa: casi nunca era a muerte. Había un árbitro.",
+        "Porque un gladiador salía carísimo. Si te mataban, alguien lo tenía que pagar.",
+        "Pero ojo: en los registros de Pompeya, moría uno de cada cinco que perdían.",
+        "Suscribite, que ahora viene el campeón.",
+        "Se llamaba Flamma. Peleó treinta y cuatro veces, ¡y ganó veintiuna!",
+        "¿Y cuando perdía? El público lo perdonaba. Le pasó cuatro veces.",
+        "Murió a los treinta. Lo sabemos por su tumba: se la hizo un compañero.",
+        "¿Qué elegís? ¿Espada y escudo, o red y tridente? Comentalo.",
+        "Y antes de entrar, pensalo bien:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 25
+  },
+  "publish_at": "2027-01-07T16:30:00Z"
+}
