@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-29 · 👍0 · «» — en [Vegeta Never Said 9000: Dragon Ball's Most Famous Mistake #s](https://youtu.be/jDoqBQU3lQ4)
+- **anime-en** 2026-12-29 · 👍0 · «» — en [Vegeta Never Said 9000: Dragon Ball's Most Famous Mistake #s](https://youtu.be/jDoqBQU3lQ4)
 - **misterios-es** 2026-12-29 · 👍0 · «¿Vos hubieras saltado?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Hindenburg: el chico de 14 años que saltó del fuego #shorts](https://youtu.be/GaaWCPC0qNY)
 - **anime-en** 2026-12-29 · 👍0 · «Did you see him win?
