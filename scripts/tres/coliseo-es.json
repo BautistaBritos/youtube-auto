@@ -1,0 +1,26 @@
+{
+ "id": "coliseo-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "coliseo",
+ "title": "¿Cuánto durarías como gladiador en el Coliseo de Roma?",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías como gladiador en el Coliseo romano?",
+  "Cincuenta mil personas gritan, y se abre la puerta.",
+  "Primera sorpresa: casi nunca era a muerte. Había un árbitro.",
+  "Porque un gladiador salía carísimo. Si te mataban, alguien lo tenía que pagar.",
+  "Pero ojo: en los registros de Pompeya, moría uno de cada cinco que perdían.",
+  "Suscribite, que ahora viene el campeón.",
+  "Se llamaba Flamma. Peleó treinta y cuatro veces, ¡y ganó veintiuna!",
+  "¿Y cuando perdía? El público lo perdonaba. Le pasó cuatro veces.",
+  "Murió a los treinta. Lo sabemos por su tumba: se la hizo un compañero.",
+  "¿Qué elegís? ¿Espada y escudo, o red y tridente? Comentalo.",
+  "Y antes de entrar, pensalo bien:"
+ ]
+}

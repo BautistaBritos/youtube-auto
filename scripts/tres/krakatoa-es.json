@@ -1,0 +1,26 @@
+{
+ "id": "krakatoa-es",
+ "lang": "es",
+ "channel": "stickman-es",
+ "escena": "krakatoa",
+ "title": "¿Cuánto durarías cerca del Krakatoa? El ruido más fuerte",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+20%"
+  ]
+ ],
+ "lineas": [
+  "¿Cuánto durarías al lado del Krakatoa, el volcán más ruidoso?",
+  "Indonesia, 1883. El volcán explota, y se escucha a casi cinco mil kilómetros.",
+  "Es como si algo explotara en Buenos Aires, ¡y lo oyeran en Colombia!",
+  "A sesenta kilómetros, a más de medio barco se le rompieron los tímpanos.",
+  "Suscribite, porque el ruido no era lo peor.",
+  "Lo peor era el mar: olas de más de treinta metros, como diez pisos.",
+  "A un barco lo dejaron en plena selva.",
+  "Murieron más de treinta y seis mil personas.",
+  "Y la onda de la explosión le dio la vuelta al mundo. ¡Más de tres veces!",
+  "¿A cuántos kilómetros te pondrías vos? Comentalo.",
+  "Y antes de contestar, pensalo bien:"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "id": "cesar-es",
+ "lang": "es",
+ "channel": "misterios-es",
+ "escena": "fotos",
+ "title": "Julio César, secuestrado por piratas: pidió más rescate",
+ "voces": [
+  [
+   "es-MX-JorgeNeural",
+   "+14%"
+  ]
+ ],
+ "lineas": [
+  "Unos piratas secuestraron a Julio César. Y él se les rió.",
+  "Año 75 antes de Cristo. César tiene unos veinticinco años, y viaja en barco.",
+  "Los piratas piden veinte talentos de plata. Y él: ¿no saben a quién tienen? Pidan cincuenta.",
+  "Pasó treinta y ocho días con ellos. Les leía sus poemas, y si no aplaudían, los trataba de ignorantes.",
+  "Y les prometía: cuando salga, los voy a crucificar. Ellos se reían.",
+  "Suscribite, porque no era un chiste.",
+  "Pagaron, y quedó libre. Consiguió barcos, volvió... y los encontró en el mismo lugar.",
+  "Y cumplió su promesa.",
+  "Lo cuenta Plutarco, más de un siglo después. Puede tener algo de leyenda.",
+  "¿Vos le hubieras creído? Comentalo.",
+  "Porque así empezó todo:"
+ ],
+ "plan": "cesar"
+}
