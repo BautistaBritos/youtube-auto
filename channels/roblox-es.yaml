@@ -1,0 +1,33 @@
+# Canal de historias de Roblox (español). Reemplaza a misterios-en (misma cuenta y mismo token; los videos viejos quedaron privados: data/archivo/misterios-en.json)
+id: roblox-es
+enabled: true
+reemplaza_a: misterios-en
+language: es
+niche: roblox
+voice: es-MX-JorgeNeural
+voice_rate: "+18%"
+voice_rate_short: "+18%"
+voice_pitch: "+0Hz"
+tiktok_hashtags: "#roblox #robloxstory #brookhaven #fyp"
+style:
+  accent: "#FFD400"
+upload:
+  token_secret: YT_TOKEN_MISTERIOS_EN
+  category_id: "20"
+  privacy: public
+  default_language: es
+  made_for_kids: true   # contenido para chicos: es obligatorio marcarlo (sin comentarios ni anuncios personalizados)
+  publish_window_utc: ["15:00", "01:00"]
+marca:
+  country: AR
+  banner: assets/branding/banner-roblox-es.jpg
+  keywords: [roblox, historias de roblox, roblox en español, brookhaven, 99 noches en el bosque, steal an egg, obby, adopt me, animacion roblox, cuentos de roblox, tino cubo, shorts de roblox]
+  description: |
+    ¡Hola! Soy Tino, y te cuento las historias más locas, divertidas y emocionantes que pasan adentro de Roblox.
+
+    🟦 Un Short nuevo todos los días: Brookhaven, 99 Noches en el Bosque, obbys, escuelas, mascotas, huevos y mucho más.
+    🎬 Todas las historias, los personajes y la animación son originales, hechos por nosotros.
+
+    🔔 Suscribite y activá la campanita para no perderte la próxima historia.
+
+    Canal hecho por fans. No es un canal oficial de Roblox ni está patrocinado por Roblox Corporation.

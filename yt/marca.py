@@ -36,6 +36,14 @@ def main(chid):
         bs.setdefault("image", {})["bannerExternalUrl"] = r["url"]
         print(f"   banner subido")
     yt.channels().update(part="brandingSettings", body={"id": it["id"], "brandingSettings": bs}).execute()
+    kids = bool(ch.get("upload", {}).get("made_for_kids"))
+    if kids:   # todo el canal queda declarado como contenido para chicos
+        try:
+            yt.channels().update(part="status", body={"id": it["id"], "status": {"selfDeclaredMadeForKids": True}}).execute()
+            print("   canal declarado para niños")
+        except Exception as e:  # noqa: BLE001
+            print(f"   ! audiencia del canal: {str(e)[:200]} (cada video ya va declarado)")
+    print(f"   id del canal: {it['id']}")
     print(f"✓ {chid}: marca actualizada en «{it['snippet']['title']}»")
 
 

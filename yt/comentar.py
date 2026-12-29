@@ -36,7 +36,7 @@ def deduplicar():
     hechos = json.loads((P / "hechos.json").read_text(encoding="utf-8"))
     for ch in all_channels():
         cred = credentials_for(ch)
-        if not cred:
+        if not cred or ch.get("upload", {}).get("made_for_kids"):   # los videos para chicos no tienen comentarios
             continue
         try:
             yt = client(cred, comments=True)
@@ -75,7 +75,7 @@ def main():
     hace = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).strftime("%Y-%m-%dT")
     for ch in all_channels():
         cred = credentials_for(ch)
-        if not cred:
+        if not cred or ch.get("upload", {}).get("made_for_kids"):   # los videos para chicos no tienen comentarios
             continue
         lang = ch.get("language", "es")
         try:

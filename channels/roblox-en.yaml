@@ -1,0 +1,33 @@
+# Canal de historias de Roblox (inglés). Reemplaza a stickman-en (misma cuenta y mismo token; los videos viejos quedaron privados: data/archivo/stickman-en.json)
+id: roblox-en
+enabled: true
+reemplaza_a: stickman-en
+language: en
+niche: roblox
+voice: en-US-AndrewMultilingualNeural
+voice_rate: "+14%"
+voice_rate_short: "+14%"
+voice_pitch: "+0Hz"
+tiktok_hashtags: "#roblox #robloxstory #brookhaven #fyp"
+style:
+  accent: "#FFD400"
+upload:
+  token_secret: YT_TOKEN_STICKMAN_EN
+  category_id: "20"
+  privacy: public
+  default_language: en
+  made_for_kids: true   # contenido para chicos: es obligatorio marcarlo (sin comentarios ni anuncios personalizados)
+  publish_window_utc: ["15:00", "01:00"]
+marca:
+  country: US
+  banner: assets/branding/banner-roblox-en.jpg
+  keywords: [roblox, roblox story, roblox stories, brookhaven, 99 nights in the forest, steal an egg, obby, adopt me, roblox animation, roblox shorts, tino cube, funny roblox]
+  description: |
+    Hi! I'm Tino, and I tell the craziest, funniest and most emotional stories that happen inside Roblox.
+
+    🟦 A new Short every day: Brookhaven, 99 Nights in the Forest, obbies, schools, pets, eggs and much more.
+    🎬 Every story, character and animation is original, made by us.
+
+    🔔 Subscribe and turn on notifications so you never miss the next story.
+
+    Fan-made channel. Not an official Roblox channel and not sponsored by Roblox Corporation.

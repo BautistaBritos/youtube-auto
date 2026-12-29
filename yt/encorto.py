@@ -39,6 +39,8 @@ def lista():
             continue
         d = json.loads(g.read_text(encoding="utf-8"))
         vid = d["result"]["short_ids"][0]
+        if not (ROOT / "channels" / f"{d['channel']}.yaml").exists():   # canal reconvertido: ya no se sube ahí
+            continue
         pa = fecha(d, vid)
         en_cola = list((ROOT / "scripts" / "queue").glob(f"*/*-3d-{k}-{lang}.json"))
         if pa > ahora and not d["result"].get("reemplazado_por") and not en_cola:

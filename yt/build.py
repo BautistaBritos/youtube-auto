@@ -28,7 +28,7 @@ FULL_VIDEO = {"es": "🎬 Video completo:", "en": "🎬 Full video:"}
 
 
 
-PAR = {"misterios-es": "misterios-en", "stickman-es": "stickman-en", "futbol-es": "futbol-en"}
+PAR = {"roblox-es": "roblox-en", "futbol-es": "futbol-en"}
 PAR.update({v: k for k, v in list(PAR.items())})
 
 
@@ -60,6 +60,11 @@ def engagement(ch_id, lang, question=None):
     from .tiktok_variante import YT
     name, handle = YT.get(ch_id, ("", ""))
     other = YT.get(PAR.get(ch_id, ""), ("", ""))
+    if load_channel(ch_id).get("upload", {}).get("made_for_kids"):   # sin comentarios en videos para chicos: no se piden
+        txt = ["👍 Si te gustó la historia, dejá tu like.", "🔔 Suscribite para la próxima: ", f"🌎 También en inglés: {other[0]} "] if lang == "es" else \
+              ["👍 If you liked the story, leave a like.", "🔔 Subscribe for the next one: ", f"🌎 Also in Spanish: {other[0]} "]
+        lk = "https://www.youtube.com/"
+        return "\n".join([txt[0], txt[1] + lk + handle + "?sub_confirmation=1"] + ([txt[2] + lk + other[1]] if other[1] else []))
     lines = [f"💬 {question}"] if question else []
     if lang == "es":
         lines += ["👍 Si te sorprendió, dale like y dejá tu opinión en los comentarios: los leemos todos.",

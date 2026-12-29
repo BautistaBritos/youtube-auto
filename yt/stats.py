@@ -45,6 +45,9 @@ def main():
         for f in (ROOT / "scripts" / "done" / ch["id"]).glob("*.json"):
             r = json.loads(f.read_text(encoding="utf-8")).get("result") or {}
             retirados |= set(r.get("short_ids") or []) if r.get("reemplazado_por") else set()
+        arch = ROOT / "data" / "archivo" / f"{ch.get('reemplaza_a')}.json"   # canal reconvertido: lo viejo no va al panel
+        if arch.exists():
+            retirados |= {v["id"] for v in json.loads(arch.read_text(encoding="utf-8"))["videos"]}
         try:
             yt = client(cred)
             c = yt.channels().list(part="contentDetails,statistics,snippet", mine=True).execute()["items"][0]
