@@ -84,11 +84,18 @@ def actuada(d, voz, sal):
         fs, cs = frases(ln), em.split()
         if len(fs) != len(cs):
             raise ValueError(f"{d['id']} línea {i}: {len(fs)} frases y {len(cs)} emociones")
-        for k, (fr, e) in enumerate(zip(fs, cs)):
+        # frases seguidas con la misma emoción van juntas: suenan más naturales y las de una sola palabra no salen con acento inglés
+        gr = []
+        for fr, e in zip(fs, cs):
+            if gr and gr[-1][1] == e:
+                gr[-1][0].append(fr)
+            else:
+                gr.append(([fr], e))
+        for k, (juntas, e) in enumerate(gr):
             rate, pitch, vol = EMO[e]
-            dicho = fr
-            if e in FUERTE and fr[-1] == "." and not fr.endswith(".."):   # el énfasis sale de los signos; el subtítulo no cambia
-                dicho = ("¡" if d.get("lang", "es") == "es" else "") + fr[:-1] + "!"
+            fr = " ".join(juntas)
+            # el énfasis sale de los signos; el subtítulo no cambia
+            dicho = " ".join(("¡" if d.get("lang", "es") == "es" else "") + q[:-1] + "!" if e in FUERTE and q[-1] == "." and not q.endswith("..") else q for q in juntas)
             f, ws = _frase(dicho, voz, rate, pitch, d.get("lang", "es"))
             toks = [w for w in fr.split() if norm(w)]
             if len(ws) != len(toks):
@@ -100,7 +107,7 @@ def actuada(d, voz, sal):
             s[:n] *= np.linspace(0, 1, n)
             s[-n:] *= np.linspace(1, 0, n)
             words += [[round(t + w[0] - ini, 3), round(t + w[1] - ini, 3), q] for w, q in zip(ws, toks)]
-            hueco = .30 if fr.endswith("...") else .12 if k < len(fs) - 1 else .16
+            hueco = .30 if fr.endswith("...") else .12 if k < len(gr) - 1 else .16
             todo += [s, np.zeros(int(hueco * SR), np.float32)]
             t += len(s) / SR + int(hueco * SR) / SR
     escribir(sal, np.clip(np.concatenate(todo), -1, 1))
