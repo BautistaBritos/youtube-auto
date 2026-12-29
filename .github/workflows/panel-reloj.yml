@@ -1,7 +1,7 @@
 name: Reloj del panel
 
 # Los "schedule" de GitHub se atrasan horas (o se saltean). Este flujo queda corriendo y pide
-# actualizar las estadísticas cada 40 minutos; antes de las 6 h (límite de GitHub) se relanza solo.
+# actualizar las estadísticas cada 40 minutos y lanza la tanda diaria de versiones cortas; antes de las 6 h (límite de GitHub) se relanza solo.
 # El cron de abajo sólo sirve para revivirlo si la cadena se corta.
 on:
   workflow_dispatch:
@@ -27,6 +27,11 @@ jobs:
         run: |
           for i in $(seq 1 8); do
             gh workflow run stats.yml --ref main -R ${{ github.repository }} || true
+            # tanda diaria de versiones cortas: una por día, después de las 08:00 UTC
+            if [ "$(date -u +%-H)" -ge 8 ]; then
+              n=$(gh run list -w encorto.yml --created ">=$(date -u +%F)T08:00:00Z" -L 5 --json databaseId --jq length -R ${{ github.repository }} || echo 1)
+              [ "$n" = 0 ] && gh workflow run encorto.yml --ref main -R ${{ github.repository }} || true
+            fi
             sleep 2400
           done
       - name: Relanzarse

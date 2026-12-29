@@ -2,8 +2,7 @@ name: Tanda diaria de versiones cortas
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "12 8 * * *"   # el cupo de YouTube se renueva a las 08:00 UTC
+  # sin "schedule": GitHub lo salteó el 29/12. Lo pide panel-reloj.yml una vez por día, después de las 08:00 UTC (se renueva el cupo de YouTube)
 
 permissions:
   contents: write
