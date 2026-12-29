@@ -80,5 +80,14 @@
   "reemplaza": {
     "id": "ve6SCvp3Q1c",
     "archivo": "scripts/done/misterios-en/2026-12-31-3d-anastasia-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "3wg0JhEuUi0"
+    ],
+    "rendered_at": "2026-12-29T11:36:33Z",
+    "publish_at": {
+      "3wg0JhEuUi0": "2026-12-31T22:00:00Z"
+    }
   }
 }
