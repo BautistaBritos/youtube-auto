@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Ahora es más grande que mi base. Y cuando alguien viene a robarme...",
   "me agarra a mí, me mete en el nido, y se sienta arriba.",
   "Ahora el huevo soy yo. Todo porque..."
+ ],
+ "emo": [
+  "a",
+  "n",
+  "a a g u",
+  "r i",
+  "p",
+  "a",
+  "n a a g",
+  "g i",
+  "r",
+  "r i"
  ]
 }

@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Le hice el shawarma más grande del mundo. Con tres velitas. ¡Una por ojo!",
   "Ahora viene todas las noches. ¡Y trae a sus amigos!",
   "Así que si ves una fila de monstruos, es porque..."
+ ],
+ "emo": [
+  "i",
+  "i",
+  "n r n r",
+  "i u",
+  "a",
+  "i u i t",
+  "t t",
+  "a a g",
+  "a g",
+  "r"
  ]
 }

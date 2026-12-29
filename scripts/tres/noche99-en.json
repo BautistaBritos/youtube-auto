@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+14%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "I opened one eye... and the monster was right there, with his arms full of wood.",
   "He lit the fire, sat down next to me, and said: I'm scared of the dark too.",
   "So now you know:"
+ ],
+ "emo": [
+  "i",
+  "n a",
+  "i i s",
+  "n u",
+  "s s t",
+  "s t",
+  "a",
+  "i u",
+  "r",
+  "a"
  ]
 }
