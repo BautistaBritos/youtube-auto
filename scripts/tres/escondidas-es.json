@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Había un chico atrás de un árbol. ¡Escondido hacía dos días!",
   "Y me dijo: ahora me toca contar a mí. ¡Corré!",
   "Y así fue como..."
+ ],
+ "emo": [
+  "a",
+  "g",
+  "n a a g",
+  "n i s",
+  "a",
+  "s i g",
+  "t p",
+  "n g",
+  "a u",
+  "a"
  ]
 }

@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+14%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "We landed on the finish line! The prize was a crown. Just one.",
   "And he put it on me. He typed: I already won a friend.",
   "Now I help everyone, because..."
+ ],
+ "emo": [
+  "i",
+  "n t",
+  "n i",
+  "a p",
+  "i t",
+  "a",
+  "a g n",
+  "g a t",
+  "r t",
+  "a"
  ]
 }

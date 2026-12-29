@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+12%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "And guess who had his dog? My friend Luna!",
   "We gave him back. And now, the dragon belongs to all three of us.",
   "And it all started when..."
+ ],
+ "emo": [
+  "a",
+  "a g g a",
+  "i t",
+  "i t r",
+  "a",
+  "g t",
+  "t t",
+  "p g",
+  "a a",
+  "a"
  ]
 }

@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "¿Y sabés quién tenía a su perro? ¡Mi amiga Luna!",
   "Se lo devolvimos. Y el dragón, ahora, es de los tres.",
   "Y todo empezó cuando..."
+ ],
+ "emo": [
+  "a",
+  "a g g a",
+  "i t",
+  "i t r",
+  "a",
+  "g t",
+  "t t",
+  "p g",
+  "a a",
+  "a"
  ]
 }

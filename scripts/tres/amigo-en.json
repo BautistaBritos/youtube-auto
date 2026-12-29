@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+14%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "It was him! He forgot his password.",
   "Three years trying passwords! And you know what it was? My name.",
   "And I really thought that..."
+ ],
+ "emo": [
+  "t",
+  "a",
+  "n t",
+  "t t",
+  "a",
+  "n i i",
+  "i s i a",
+  "g r",
+  "g p r",
+  "r"
  ]
 }

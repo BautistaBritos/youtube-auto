@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q edge-tts
+      - run: pip install -q edge-tts numpy faster-whisper && (which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg))
       - run: python -m yt.tres.voz scripts/tres/*.json
         timeout-minutes: 35   # si se corta, igual se guarda lo hecho
         env:

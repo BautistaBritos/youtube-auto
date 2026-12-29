@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "¡Era él! Se había olvidado la contraseña.",
   "¡Tres años probando contraseñas! ¿Y sabés cuál era? Mi nombre.",
   "Y yo que pensaba que..."
+ ],
+ "emo": [
+  "t",
+  "a",
+  "n t",
+  "t t",
+  "a",
+  "n i i",
+  "i s i a",
+  "g r",
+  "g p r",
+  "r"
  ]
 }

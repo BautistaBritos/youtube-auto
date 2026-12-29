@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "¡Caímos en la meta! El premio era una corona. Para uno solo.",
   "Y él me la puso a mí. Me escribió: yo ya gané un amigo.",
   "Ahora ayudo a los demás, porque..."
+ ],
+ "emo": [
+  "i",
+  "n t",
+  "n i",
+  "a p",
+  "i t",
+  "a",
+  "a g n",
+  "g a t",
+  "r t",
+  "a"
  ]
 }

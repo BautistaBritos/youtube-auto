@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -16,5 +16,15 @@
   "Abrí la puerta... y adentro estaba el director.",
   "Despierto. Mirándome.",
   "Y me dijo bajito: ese de ahí afuera... no soy yo."
+ ],
+ "emo": [
+  "i",
+  "n a",
+  "i s",
+  "n p",
+  "u",
+  "i u",
+  "i s",
+  "s s"
  ]
 }

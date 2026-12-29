@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Le dije: chau, amigo. Y por primera vez, no dijo lo de siempre.",
   "Me dio una manzana y me dijo: gracias a vos. Eras el único que saludaba.",
   "Y todavía me dicen que..."
+ ],
+ "emo": [
+  "n i",
+  "n",
+  "t n",
+  "r t",
+  "a",
+  "t u",
+  "a t",
+  "t i",
+  "r t",
+  "i"
  ]
 }

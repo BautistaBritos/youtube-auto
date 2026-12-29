@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+12%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "I made him the biggest shawarma in the world. With three candles. One for each eye!",
   "Now he comes every night. And he brings his friends!",
   "So if you see a line of monsters, it's because..."
+ ],
+ "emo": [
+  "i",
+  "i",
+  "n r n r",
+  "i u",
+  "a",
+  "i u i t",
+  "t t",
+  "a a g",
+  "a g",
+  "r"
  ]
 }

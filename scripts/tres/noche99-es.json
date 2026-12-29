@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Abrí un ojo... y el monstruo estaba ahí, con los brazos llenos de leña.",
   "Prendió el fuego, se sentó al lado mío, y me dijo: yo también le tengo miedo a la oscuridad.",
   "Así que ya sabés:"
+ ],
+ "emo": [
+  "i",
+  "n a",
+  "i i s",
+  "n u",
+  "s s t",
+  "s t",
+  "a",
+  "i u",
+  "r",
+  "a"
  ]
 }

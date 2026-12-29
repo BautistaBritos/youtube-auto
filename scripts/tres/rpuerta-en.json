@@ -4,7 +4,7 @@
  "voces": [
   [
    "en-US-AndrewMultilingualNeural",
-   "+14%"
+   "+10%"
   ]
  ],
  "lineas": [
@@ -16,5 +16,15 @@
   "I opened the door... and the principal was inside.",
   "Wide awake. Staring at me.",
   "And he whispered: the one outside... that's not me."
+ ],
+ "emo": [
+  "i",
+  "n a",
+  "i s",
+  "n p",
+  "u",
+  "i u",
+  "i s",
+  "s s"
  ]
 }
