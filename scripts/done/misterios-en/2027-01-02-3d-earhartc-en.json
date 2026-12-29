@@ -77,5 +77,14 @@
   "reemplaza": {
     "id": "u0OzE4_ZxQM",
     "archivo": "scripts/done/misterios-en/2027-01-02-3d-earhart-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "YsjzggNWV_8"
+    ],
+    "rendered_at": "2026-12-29T11:43:44Z",
+    "publish_at": {
+      "YsjzggNWV_8": "2027-01-02T22:00:00Z"
+    }
   }
 }
