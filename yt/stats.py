@@ -16,10 +16,27 @@ def _dur(s):
     return h * 3600 + mi * 60 + se
 
 
+def marcas(antes, ahora, m):
+    """Vistas justo a las 12, 24 y 48 h de publicado (interpolando entre dos lecturas): lo único justo para comparar un Short con otro."""
+    lee = lambda s: dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    for c, x in ahora["channels"].items():
+        viejo = {v["id"]: v for v in antes.get("channels", {}).get(c, {}).get("videos", [])}
+        for v in x["videos"]:
+            a = viejo.get(v["id"])
+            if x.get("stale") or not a or v.get("privacy") != "public" or a.get("privacy") != "public":
+                continue
+            h0, h1 = ((lee(d["generated"]) - lee(v["published"])).total_seconds() / 3600 for d in (antes, ahora))
+            for h in (12, 24, 48):
+                if h0 <= h <= h1 and 0 < h1 - h0 < 8:
+                    m.setdefault(v["id"], {})[str(h)] = round(a["views"] + (v["views"] - a["views"]) * (h - h0) / (h1 - h0))
+    return m
+
+
 def main():
     out = {"generated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "channels": {}}
     lp = ROOT / "data" / "stats" / "latest.json"
-    prev = json.loads(lp.read_text(encoding="utf-8")).get("channels", {}) if lp.exists() else {}
+    antes = json.loads(lp.read_text(encoding="utf-8")) if lp.exists() else {}
+    prev = antes.get("channels", {})
     for ch in all_channels():
         cred = credentials_for(ch)
         if not cred:
@@ -65,6 +82,10 @@ def main():
                 out["channels"][ch["id"]] = {**prev[ch["id"]], "stale": True}
     p = ROOT / "data" / "stats"
     p.mkdir(parents=True, exist_ok=True)
+    if antes.get("generated"):
+        hp = p / "horas.json"
+        m = marcas(antes, out, json.loads(hp.read_text(encoding="utf-8")) if hp.exists() else {})
+        hp.write_text(json.dumps(m, separators=(",", ":"), sort_keys=True).replace("},", "},\n"), encoding="utf-8")
     (p / "latest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

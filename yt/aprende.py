@@ -45,7 +45,7 @@ def videos():
             lin = sh.get("lineas") or [x.get("text", "") for x in sh.get("segments", [])] or [sh.get("hook", "")]
             horas = (ahora - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 3600
             out.append({"c": c, "id": vid, "t": re.sub(r"\s*#shorts", "", v["title"], flags=re.I), "g": lin[0], "v": v["views"], "secs": v["secs"],
-                        "h": horas, "likes": v["likes"], "com": v["comments"], "nuevo": "-3d-" in f.name})
+                        "h": horas, "likes": v["likes"], "com": v["comments"], "nuevo": "-3d-" in f.name, "hecho": (s.get("result") or {}).get("rendered_at", "")})
     return out
 
 
@@ -61,6 +61,35 @@ def rasgos(q, vueltas=1000):
             k += abs(st.mean(z[:len(a)]) - st.mean(z[len(a):])) >= abs(dif)
         out.append((math.exp(dif), n, len(a), k / vueltas))
     return sorted(out, reverse=True)
+
+
+ARRANQUE = "2026-12-29T07:00Z"  # los renders desde esta hora abren con el protagonista de cerca y el subtítulo ya escrito
+
+
+def parejo(rs):
+    """Comparación justa: vistas a la misma cantidad de horas (data/stats/horas.json lo junta yt.stats)."""
+    f = ROOT / "data" / "stats" / "horas.json"
+    H = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    md = ["", "## A igual cantidad de horas (sólo estilo nuevo, canales que ya arrancaron)", "",
+          "Cada Short contra la mediana de su canal a esa misma hora. «Rompió la pared» = 40 % o más por encima (casi todos frenan cerca de las 1.000).", "",
+          "| Grupo | Horas | Shorts | Rinde (mediana) | Rompieron la pared |", "|---|---|---|---|---|"]
+    grupos = {"28-31 s": lambda r: r["secs"] <= 31, "32-37 s": lambda r: 32 <= r["secs"] <= 37, "38 s o más": lambda r: r["secs"] >= 38,
+              "arranque nuevo": lambda r: r["hecho"] >= ARRANQUE, "arranque de antes": lambda r: r["hecho"] < ARRANQUE}
+    for h in ("24", "48"):
+        por = collections.defaultdict(list)
+        for r in rs:
+            if r["nuevo"] and h in H.get(r["id"], {}):
+                por[r["c"]].append({**r, "x": H[r["id"]][h]})
+        q = []
+        for g in por.values():
+            med = st.median(r["x"] for r in g)
+            if len(g) >= 4 and med >= ARRANCAN:
+                q += [{**r, "x": r["x"] / med} for r in g]
+        for n, f in grupos.items():
+            v = [r["x"] for r in q if f(r)]
+            if v:
+                md.append(f"| {n} | {h} | {len(v)} | x{st.median(v):.2f} | {sum(x >= 1.4 for x in v)} de {len(v)} |")
+    return md
 
 
 def main():
@@ -98,6 +127,7 @@ def main():
            "Cada uno contra los de su canal y su estilo. «Azar» = probabilidad de ver esa diferencia por pura casualidad: sólo tomar en serio las de menos de 5 %.", "",
            "| Rasgo | Videos | Rinde | Azar |", "|---|---|---|---|"]
     md += [f"| {n} | {k} | x{x:.2f} | {100 * p:.0f} % |" for x, n, k, p in rasgos(usar)] if len(usar) > 30 else ["| (pocos datos) | | | |"]
+    md += parejo([r for r in todos if r["h"] < 24 * 21])
     (ROOT / "data" / "aprendizaje.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
