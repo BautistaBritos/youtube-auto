@@ -1,0 +1,81 @@
+{
+  "id": "2027-01-02-3d-earhartc-en",
+  "channel": "misterios-en",
+  "engine": "tres",
+  "title": "Amelia Earhart's Last Message Before She Vanished",
+  "description": "On July 2, 1937, Amelia Earhart and her navigator Fred Noonan were looking for Howland Island, in the middle of the Pacific, on their flight around the world. The Coast Guard ship Itasca heard her louder and louder, but she could not find them. The search lasted more than two weeks and found nothing. Photos: public domain and NASA; clouds: Famartin (CC BY-SA 4.0), via Wikimedia Commons. Some scenes are AI recreations, labelled on screen.",
+  "comment_q": "What do you think happened to her?",
+  "hashtags": [
+    "#ameliaearhart",
+    "#aviation",
+    "#disappeared",
+    "#pacificocean",
+    "#airplane",
+    "#womeninhistory",
+    "#mystery",
+    "#truestory",
+    "#history",
+    "#historicalphotos",
+    "#didyouknow",
+    "#documentary",
+    "#shorts"
+  ],
+  "tags": [
+    "amelia earhart",
+    "amelia earhart last message",
+    "amelia earhart disappearance",
+    "howland island",
+    "nikumaroro",
+    "fred noonan",
+    "itasca",
+    "missing plane",
+    "1937",
+    "mysteries of history",
+    "true story",
+    "real cases",
+    "what history hid",
+    "mystery",
+    "history",
+    "unsolved mysteries",
+    "mysteries",
+    "hidden history",
+    "documentary",
+    "historical photos",
+    "did you know",
+    "mystery shorts",
+    "true mysteries"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Amelia Earhart's Last Message Before She Vanished",
+      "hook": "HER LAST MESSAGE",
+      "description": "On July 2, 1937, Amelia Earhart and her navigator Fred Noonan were looking for Howland Island, in the middle of the Pacific, on their flight around the world. The Coast Guard ship Itasca heard her louder and louder, but she could not find them. The search lasted more than two weeks and found nothing. Photos: public domain and NASA; clouds: Famartin (CC BY-SA 4.0), via Wikimedia Commons. Some scenes are AI recreations, labelled on screen.",
+      "comment_q": "What do you think happened to her?",
+      "escena": "fotos",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "This was one of Amelia Earhart's last messages.",
+        "We cannot see you. Gas is running low.",
+        "Nineteen thirty-seven. She wants to be the first woman to fly around the world.",
+        "With her navigator, she looks for Howland: a tiny island in the middle of the Pacific.",
+        "A ship hears her on the radio, louder and louder. But she cannot find it. Subscribe, because it gets stranger.",
+        "An hour later, one last message. And then, silence.",
+        "The Navy searched for over two weeks, with ships and planes. Nothing was ever found.",
+        "Some believe she crashed into the sea. Others, that she reached a desert island, where bones were found.",
+        "What do you think happened? Comment below.",
+        "The only certain thing is that"
+      ],
+      "credits": [],
+      "plan": "earhart-c"
+    }
+  ],
+  "publish_at": "2027-01-02T22:00:00Z",
+  "reemplaza": {
+    "id": "u0OzE4_ZxQM",
+    "archivo": "scripts/done/misterios-en/2027-01-02-3d-earhart-en.json"
+  }
+}

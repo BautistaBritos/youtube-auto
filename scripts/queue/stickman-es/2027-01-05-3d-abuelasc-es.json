@@ -1,0 +1,86 @@
+{
+  "id": "2027-01-05-3d-abuelasc-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías viviendo hoy en Chernóbil? Ellas, décadas",
+  "description": "Un día de visita guiada en Chernóbil suma más o menos la misma radiación que un vuelo largo, pero fuera del camino la tierra sigue contaminada y vivir en la zona está prohibido. Después de la explosión de 1986, unas 1.200 personas volvieron a escondidas a sus casas. La mayoría eran mujeres mayores, y todavía quedan algunas. Una de ellas le contó a la documentalista Holly Morris que la radiación no la asustaba, pero el hambre sí. Se dice que muchas vivieron más que los vecinos que se fueron; no hay un estudio definitivo. Escenas recreadas con muñecos 3D.",
+  "comment_q": "¿Vos volverías a tu casa?",
+  "hashtags": [
+    "#chernobyl",
+    "#chernobil",
+    "#radiacion",
+    "#ucrania",
+    "#historiareal",
+    "#supervivencia",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "chernobil hoy",
+    "chernobyl",
+    "abuelas de chernobil",
+    "vivir en chernobil",
+    "samosely",
+    "radiacion",
+    "zona de exclusion",
+    "pripyat",
+    "supervivencia",
+    "cuanto durarias",
+    "historia real",
+    "datos curiosos",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías viviendo hoy en Chernóbil? Ellas, décadas",
+      "hook": "¡ABUELAS!",
+      "description": "Un día de visita guiada en Chernóbil suma más o menos la misma radiación que un vuelo largo, pero fuera del camino la tierra sigue contaminada y vivir en la zona está prohibido. Después de la explosión de 1986, unas 1.200 personas volvieron a escondidas a sus casas. La mayoría eran mujeres mayores, y todavía quedan algunas. Una de ellas le contó a la documentalista Holly Morris que la radiación no la asustaba, pero el hambre sí. Se dice que muchas vivieron más que los vecinos que se fueron; no hay un estudio definitivo. Escenas recreadas con muñecos 3D.",
+      "comment_q": "¿Vos volverías a tu casa?",
+      "escena": "abuelas",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+25%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías viviendo hoy en Chernóbil?",
+        "Un día de visita, casi nada: más o menos como un vuelo largo.",
+        "Pero salís del camino, y el medidor se vuelve loco. La tierra sigue contaminada.",
+        "Nada de hongos, nada de frutos del bosque. Y está prohibido vivir ahí.",
+        "¿Prohibido? Suscribite, porque alguien no hizo caso.",
+        "Después de la explosión, unas mil doscientas personas volvieron. ¡A escondidas!",
+        "La mayoría, abuelas. Plantan papas, crían gallinas, y algunas siguen ahí, con más de setenta.",
+        "Una lo explicó así: la radiación no me asusta. El hambre, sí.",
+        "Y dicen que muchas vivieron más que los vecinos que se fueron.",
+        "¿Vos volverías? Sí, o ni loco. Comentalo.",
+        "Y ahora que lo sabés:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 24
+  },
+  "publish_at": "2027-01-05T16:30:00Z",
+  "reemplaza": {
+    "id": "0IsfGy_WXu0",
+    "archivo": "scripts/done/stickman-es/2027-01-13-3d-abuelas-es.json"
+  }
+}
