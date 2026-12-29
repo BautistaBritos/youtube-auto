@@ -16,10 +16,10 @@ jobs:
   voz:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    strategy:   # cuatro máquinas: el servicio de voz limita por dirección y a veces se cuelga
+    strategy:   # diez máquinas: el servicio de voz limita por dirección y a veces se cuelga
       fail-fast: false
       matrix:
-        parte: [0, 1, 2, 3]
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,7 +31,7 @@ jobs:
       - run: python -m yt.tres.voz scripts/tres/*.json
         timeout-minutes: 35   # si se corta, igual se guarda lo hecho
         env:
-          PARTE: ${{ matrix.parte }}/4
+          PARTE: ${{ matrix.parte }}/10
       - if: always()
         run: |
           git config user.name "render-bot"
