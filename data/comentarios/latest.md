@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-29 · 👍0 · «¿Vos hubieras saltado?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Hindenburg: el chico de 14 años que saltó del fuego #shorts](https://youtu.be/GaaWCPC0qNY)
 - **anime-en** 2026-12-29 · 👍0 · «Did you see him win?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Ash Took 25 Years to Become Pokémon World Champion #shorts](https://youtu.be/LFyf9PowWHg)
 - **stickman-es** 2026-12-29 · 👍0 · «❤❤❤si
