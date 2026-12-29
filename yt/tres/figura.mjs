@@ -66,7 +66,7 @@ export class Figura{
     this.aL=new Tubo(A);this.aR=new Tubo(A);this.lL=new Tubo(L);this.lR=new Tubo(L);this.up.add(this.aL.m,this.aR.m);this.root.add(this.lL.m,this.lR.m);
     const guante=o.guantes?mat(o.guantes,.6):sk,hs=o.guantes?1.35:1;const mano=()=>{const g=group(mesh(new T.SphereGeometry(.056,18,14),guante,{s:[.72,1.05,1],p:[0,-.03,0]}),mesh(new T.CapsuleGeometry(.018,.035,4,8),guante,{p:[0,-.025,.05],r:[.7,0,0]}));for(let i=0;i<4;i++)g.add(mesh(new T.CapsuleGeometry(.0165,.036,4,8),guante,{p:[0,-.088,-.036+i*.024],r:[-.12+i*.06,0,0]}));g.scale.setScalar(hs*1.12);return g};
     for(const k of[-1,1])this.up.add(mesh(new T.SphereGeometry(.0785,20,16),mat(manga,.68),{p:[k*.208*e,.394,0],s:[1,1,.98]}));this.mL=mano();this.mR=mano();this.mR.scale.x*=-1;this.up.add(this.mL,this.mR);
-    const bota=()=>{const m=mat(bot,.35);return group(mesh(new T.SphereGeometry(.07,20,14),m,{s:[.86,.72,1.72],p:[0,-.012,.05]}),mesh(new T.SphereGeometry(.062,16,12),m,{s:[.95,1,1],p:[0,.012,-.022]}),mesh(new T.BoxGeometry(.1,.018,.22),mat(o.suela||'#f2f2f2',.5),{p:[0,-.047,.045],s:[.92,1,.98]}))};
+    const bota=()=>{const m=mat(bot,.35);return group(mesh(new T.SphereGeometry(.07,20,14),m,{s:[.86,.72,1.72],p:[0,-.012,.05]}),mesh(new T.SphereGeometry(.062,16,12),m,{s:[.95,1,1],p:[0,.012,-.022]}),mesh(new T.CylinderGeometry(.05,.05,.02,24),mat(o.suela||'#f2f2f2',.5),{p:[0,-.047,.042],s:[1,1,2.1]}))};
     this.pL=bota();this.pR=bota();this.root.add(this.pL,this.pR);this.cabeza(o,sk,piel);registra(this)}
   tinte(c,u){this.sk.color.copy(this.piel0).lerp(new T.Color(c),u)}
   cabeza(o,sk,piel){const h=this.h=new T.Group();this.up.add(h);const hg=new T.SphereGeometry(1,40,30),p=hg.attributes.position;this.ax=.212;this.ay=.246;this.az=.218;
