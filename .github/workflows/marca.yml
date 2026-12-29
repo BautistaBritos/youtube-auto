@@ -7,6 +7,9 @@ on:
         description: "Canales separados por espacio (p. ej. anime-es anime-en)"
         required: true
         default: "anime-es anime-en"
+      identificadores:
+        description: "Opcional: en vez de cargar la marca, mirar si estos @ están libres (usa el primer canal)"
+        default: ""
 
 jobs:
   marca:
@@ -21,6 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Cargar marca
         env:
+          CANALES: ${{ inputs.canales }}
+          IDENT: ${{ inputs.identificadores }}
           YT_TOKEN_ANIME_ES: ${{ secrets.YT_TOKEN_ANIME_ES }}
           YT_TOKEN_ANIME_EN: ${{ secrets.YT_TOKEN_ANIME_EN }}
           YT_TOKEN_FUTBOL_ES: ${{ secrets.YT_TOKEN_FUTBOL_ES }}
@@ -29,4 +34,5 @@ jobs:
           YT_TOKEN_MISTERIOS_EN: ${{ secrets.YT_TOKEN_MISTERIOS_EN }}
           YT_TOKEN_STICKMAN_ES: ${{ secrets.YT_TOKEN_STICKMAN_ES }}
           YT_TOKEN_STICKMAN_EN: ${{ secrets.YT_TOKEN_STICKMAN_EN }}
-        run: python -m yt.marca ${{ inputs.canales }} | tee -a $GITHUB_STEP_SUMMARY
+        run: |
+          if [ -n "$IDENT" ]; then python -m yt.identificadores ${CANALES%% *} $IDENT; else python -m yt.marca $CANALES; fi | tee -a $GITHUB_STEP_SUMMARY
