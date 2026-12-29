@@ -4,13 +4,16 @@ import time
 
 from .config import ROOT
 
+RECONVERTIDOS = {"roblox-es", "roblox-en"}   # cuentas que cambiaron de tema: las vistas de los videos viejos (privados) no se cuentan
+
 
 def main():
     st = json.loads((ROOT / "data" / "stats" / "latest.json").read_text(encoding="utf-8"))
     for ch, c in st["channels"].items():
         # el total del canal que da YouTube llega con ~1 día de atraso: usar la suma de los videos si es mayor
         c["views_canal"] = c.get("views", 0)
-        c["views"] = max(c.get("views", 0), sum(v.get("views", 0) for v in c.get("videos", [])))
+        suma = sum(v.get("views", 0) for v in c.get("videos", []))
+        c["views"] = suma if ch in RECONVERTIDOS else max(c.get("views", 0), suma)   # canal reconvertido: solo cuentan los videos nuevos
         c["queue"] = len(list((ROOT / "scripts" / "queue" / ch).glob("*.json")))
         c["waiting"] = len(list((ROOT / "scripts" / "espera" / ch).glob("*.json")))
         c["paused"] = (ROOT / "scripts" / "queue" / ch / ".cuota-agotada").exists()
