@@ -3,8 +3,8 @@
  "lang": "es",
  "voces": [
   [
-   "es-MX-JorgeNeural",
-   "+18%"
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
   ]
  ],
  "lineas": [
@@ -18,5 +18,17 @@
   "Al otro día entré, y todos se habían cambiado el nombre. Nieto uno. Nieto dos. Nieto cuarenta y siete.",
   "¿Y yo? Llegué tarde. Soy Nieto cuarenta y ocho.",
   "Y todo porque un día..."
+ ],
+ "emo": [
+  "a",
+  "n g",
+  "n g",
+  "n a g",
+  "t t",
+  "r",
+  "a",
+  "n a a g",
+  "p t r",
+  "a"
  ]
 }
