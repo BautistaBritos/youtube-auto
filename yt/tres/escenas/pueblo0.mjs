@@ -1,0 +1,25 @@
+// Apertura del video largo: Tino se muda al pueblo donde cada mañana hay una regla nueva.
+import {T,clamp,lerp,smooth,easeOut,easeIn,back,hash,group,mesh,tex} from '../lib.mjs';
+import {rbx,pueblo,cub,plast,extra,plano,lluvia,COMIDA,papelitos} from '../roblox.mjs';const PI=Math.PI;
+export const cartel=(R,texto)=>{const c=R.cosa(group(cub(.16,1.5,.16,'#8a5a30',[-.8,.75,-.1],{rad:.04}),cub(.16,1.5,.16,'#8a5a30',[.8,.75,-.1],{rad:.04}),cub(2.5,1.4,.14,'#c8864a',[0,1.75,0],{rad:.05}),mesh(new T.PlaneGeometry(2.3,1.2),new T.MeshStandardMaterial({map:tex(1150,600,(q,w,h)=>{q.fillStyle='#fff6e0';q.fillRect(0,0,w,h);q.strokeStyle='#e8b060';q.lineWidth=18;q.strokeRect(9,9,w-18,h-18);q.fillStyle='#3a2010';q.textAlign='center';q.textBaseline='middle';const L=texto.split('\n');q.font=`900 ${L.length>2?112:132}px Montserrat`;L.forEach((s,i)=>q.fillText(s,w/2,h/2+(i-(L.length-1)/2)*150))}),roughness:.8}),{p:[0,1.75,.08],cast:false})));return c};
+export async function crear(voz,w0,h0){const R=rbx(voz,w0,h0,{R:13}),P=pueblo(R),{l,S,s,pon,golpeCam,tr,B}=R,{q,cal,den,gol,hud,chat,K}=P;
+ const tino=R.actor('tino'),luna=R.actor('luna'),abu=R.actor('abuela'),alc=R.actor('director'),N=[0,1,2,3].map(i=>R.actor(extra(i))),TODOS=[tino,luna,abu,alc,...N],cart=cartel(R,tr('CADA MAÑANA,\nUNA REGLA\nNUEVA','EVERY MORNING,\nA NEW\nRULE')),val=R.cosa(group(cub(.9,.75,.4,'#ff8a3a',[0,.5,0],{rad:.09}),cub(.92,.1,.42,'#d86a20',[0,.5,0],{rad:.03}),cub(.34,.1,.1,'#6b3a18',[0,.95,0],{rad:.04}))),LD=lluvia([r=>COMIDA.dona(r*.9),r=>COMIDA.brocoli(r)],30);R.cosa(LD);
+ const T_7=voz.lineas[0].filter(w=>/^(siete|seven)/i.test(w[2])).at(-1)[0]-.08,T_RAR=q(0,/^y$/,/^and$/),[T_CAS,T_ARB,T_ABU]=[q(2,/^casas/,/^houses/),q(2,/^árboles/,/^trees/),q(2,/^una$/,/^a$/)],T_DEC=q(3,/^decía/,/^it$/),T_CAB=q(4,/^con$/,/^with$/),T_ANI=q(6,/^te$/,/^will$/),T_VAM=q(6,/^vamos/,/^let's/);
+ const TO=[
+ [0,(k,t)=>{cal();LD.visible=true;LD.anima(t,{z:.4,ancho:8});pon(luna,-1.1,0,.6,10,'quieto','susto',t);K(luna,2.6);pon(tino,.7,0,1.7,-8,'susto','loco',t,{c:{sombra:0}});plano(R,'ancho',0,1.1,k,t,{dy:.3});return hud(t,.05,tr('7 DÍAS','7 DAYS'),{s:96})}],
+ [T_7,(k,t)=>{cal('noche');[[N[0],-1.3,1.0,60,'corre'],[N[1],1.3,1.0,-50,'camina'],[abu,.1,.5,0,'saluda']].forEach(([b,x,z,r,p])=>pon(b,x,0,z,r,p,'feliz',7));pon(tino,0,0,2.0,0,'quieto','susto',t,{c:{mira:[Math.sin(t*5),0]}});plano(R,'ancho',0,1.1,k,t,{dy:.1,rapido:1});return hud(t,T_7,tr('7 REGLAS','7 RULES'),{s:96})}],
+ [T_RAR,(k,t)=>{cal('tarde');LD.visible=true;LD.anima(t*1.2,{z:.8,ancho:5});pon(alc,-.75,0,1.0,14,'jarra','picaro',t);K(alc,2.2);pon(tino,.9,0,1.8,-14,'susto','loco',t,{c:{sombra:0}});plano(R,'entero',.05,1.2,k,t,{dy:.45,d:1.08,rapido:1});return hud(t,T_RAR+.1,'???',{s:96,c:'#ff5a4a'})}],
+ [l[1],(k,t)=>{cal();const u=smooth(clamp((t-l[1])/1.2));val.visible=true;val.position.set(lerp(-1.6,.75,u),0,1.7);val.rotation.y=.3;pon(tino,lerp(-2.4,0,u),0,1.6,u<1?70:0,u<1?'camina':'saluda','feliz',t,{habla:1});plano(R,'entero',0,1.4,k,t)}],
+ [l[2],(k,t)=>{cal();pon(tino,0,0,1.7,0,{aL:[8,8],aR:[8,8],head:[4,22*Math.sin(t*3),0]},'contento',t);plano(R,'medio',0,1.6,k,t)}],
+ [T_CAS,(k,t)=>{cal();R.toma([-3,3.4,8.5],[1,3.4,8.5],[-1,2.0,-4],[1,2.0,-4],46,t,k)}],
+ [T_ARB,(k,t)=>{cal();R.toma([4.2,2.6,4.5],[3.6,2.4,4.0],[3.2,1.5,-3.2],[3.2,1.5,-3.2],44,t,k)}],
+ [T_ABU,(k,t)=>{cal();pon(abu,0,0,1.4,0,'saluda','feliz',t);plano(R,'medio',0,1.4,k,t);return chat(abu,tr('¡Hola, vecino!','Hi, neighbor!'),t,T_ABU+.2,l[3],{s:58})}],
+ [l[3],(k,t)=>{cal();cart.visible=true;cart.position.set(.55,0,.9);cart.rotation.y=-.12;pon(tino,-1.0,0,1.7,130,{head:[4,0,0]},'duda',t);plano(R,'entero',0,1.2,k,t,{d:1.02})}],
+ [T_DEC,(k,t)=>{cal();cart.visible=true;cart.position.set(0,0,.9);R.toma([0,2.1,5.0],[0,1.95,4.0],[0,1.7,.9],[0,1.72,.9],46,t,k)}],
+ [l[4],(k,t)=>{cal();pon(tino,-.9,0,2.0,140,'quieto','duda',t);const u=clamp((t-l[4])/(T_CAB-l[4]));pon(N[1],lerp(3.0,.7,u),-0,.6,-60,'camina','contento',t);K(N[1],3.2);plano(R,'ancho',.1,1,k,t,{dy:.35})}],
+ [T_CAB,(k,t,u)=>{cal();pon(N[1],0,0,.8,0,'saluda','feliz',t);K(N[1],3.2);plano(R,'entero',0,.8,k,t,{dy:1.1,d:1.1,s:golpeCam(u,.07)});return chat(N[1],tr('¡Buen día!','Good morning!'),t,T_CAB+.35,l[5],{s:60})}],
+ [l[5],(k,t)=>{cal();val.visible=true;val.position.set(.7,0,1.5);pon(tino,0,0,1.7,0,'tiembla','loco',t,{c:{sombra:0}});plano(R,'medio',0,1.6,k,t)}],
+ [l[6],(k,t)=>{cal();pon(tino,0,0,1.6,0,'habla','picaro',t,{habla:1});plano(R,'medio',0,1.6,k,t)}],
+ [T_ANI,(k,t)=>{cal();pon(tino,0,0,1.9,0,{aR:[94,-20],aL:[12,14],lean:9},'contento',t,{habla:1});plano(R,'cara',0,1.8,k,t,{d:1.1})}],
+ [T_VAM,(k,t)=>{cal();pon(tino,0,0,1.6,0,'festeja','feliz',t);plano(R,'entero',0,1.5,k,t,{rapido:1})}]];
+ return R.arma(TO,{limpia:()=>TODOS.forEach(b=>K(b,1)),claves:/^(siete|días|reglas|rara|raro|roblox|abuela|cartel|regla|gigante|seven|days|rules|weirder|weirdest|grandma|sign|rule|giant)$/i,sonidos:[S(.05,'golpe_grave',.08),S(T_7,'golpe_grave',.08),S(T_RAR+.1,'golpe_grave',.1),S(T_CAS,'tic',.06),S(T_ARB,'tic',.06),S(T_ABU,'tic',.06),S(T_CAB,'golpe_grave',.1),S(T_VAM,'aplauso',.06)]})}

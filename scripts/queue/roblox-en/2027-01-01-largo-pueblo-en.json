@@ -1,0 +1,324 @@
+{
+  "id": "2027-01-01-largo-pueblo-en",
+  "channel": "roblox-en",
+  "engine": "tres",
+  "title": "I Spent 7 Days in the Weirdest Town in Roblox",
+  "description": "I moved to the weirdest town in Roblox: every morning there's a new rule. On day one, your head grows when you lie. Then it rained food, shadows came to life, everyone froze... and on day 6 a giant came down from the mountain. Will you stay for all seven days?\n\nAn original fictional story with our own characters, made by fans. Not official Roblox content.",
+  "hashtags": [
+    "#inthistown",
+    "#brookhaven",
+    "#roleplay",
+    "#7days",
+    "#robloxgames",
+    "#roblox",
+    "#robloxstory",
+    "#robloxstories",
+    "#robloxshorts",
+    "#robloxanimation",
+    "#tinocube",
+    "#3danimation",
+    "#shorts"
+  ],
+  "tags": [
+    "in this town",
+    "in this town roblox",
+    "7 days in roblox",
+    "brookhaven story",
+    "roblox full movie",
+    "long roblox story",
+    "roblox town",
+    "roblox",
+    "roblox story",
+    "roblox stories",
+    "roblox animation",
+    "roblox shorts",
+    "funny roblox",
+    "roblox short story",
+    "roblox for kids",
+    "tino cube",
+    "roblox games",
+    "animated roblox story",
+    "roblox cartoon",
+    "roblox movie"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "roblox/mini-pueblo-1",
+        0.42,
+        0.52,
+        1.05
+      ],
+      [
+        "roblox/mini-pueblo-3",
+        0.62,
+        0.36,
+        1.0
+      ],
+      [
+        "roblox/mini-pueblo-2",
+        0.5,
+        0.5,
+        1.0
+      ]
+    ],
+    "texto": [
+      "DON'T MOVE HERE!"
+    ]
+  },
+  "thumbnail_text": "DON'T MOVE HERE!",
+  "publish_at": "2027-01-01T15:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+10%"
+  ],
+  "partes": [
+    {
+      "titulo": "The weirdest town",
+      "escena": "pueblo0",
+      "lineas": [
+        "Seven days. Seven rules. And each one is weirder than the last.",
+        "My name is Tino, and I just moved to the weirdest town in Roblox.",
+        "It looked normal. Houses. Trees. A grandma.",
+        "But there was a sign in front of my house. It said: every morning, a new rule.",
+        "And five minutes later, I saw a neighbor with a giant head!",
+        "I should have run away.",
+        "But I stayed. Will you stay with me for all seven days? Let's start with day one!"
+      ],
+      "audio": "previews/tres/voz/pueblo0-en/en-US-AndrewMultilingualNeural",
+      "corta": []
+    },
+    {
+      "titulo": "Day 1: lie and your head grows",
+      "escena": "cabezon",
+      "lineas": [
+        "In this Roblox town, every time you lie, your head gets bigger.",
+        "At first, I laughed. So silly. Until my grandma asked me: did you do your homework?",
+        "I said yes. Boom!",
+        "My head was twice as big. Grandma wasn't even surprised. She said: are you sure?",
+        "I said: totally sure! Boom! I couldn't fit through the door.",
+        "School was even worse. The principal said: nothing scares me. Boom!",
+        "A kid said his uncle works at Roblox. Boom, boom, boom!",
+        "Subscribe if you've never told a lie... Hey, your head is growing!",
+        "And you know how to shrink it? By telling the truth.",
+        "So I started. I broke the vase. Smaller! I ate the cake. Even smaller!",
+        "But it wasn't back to normal. It was still a little big.",
+        "I had one lie left. The biggest one of all.",
+        "A month ago, I had a fight with my friend Luna. And I told everyone: I don't miss her.",
+        "I went to her house. I knocked on the door. She opened it... and she had the biggest head I've ever seen!",
+        "She looked at me. I looked at her. And we both said at the same time: I miss you!",
+        "Pop! Normal heads.",
+        "We laughed until it got dark. And then she told me: I love your hair. Boom!",
+        "So be careful, because..."
+      ],
+      "audio": "previews/tres/voz/cabezon-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 1
+    },
+    {
+      "titulo": "Day 2: it rains food",
+      "escena": "lluvia",
+      "lineas": [
+        "In this Roblox town, it rains whatever the mayor has for breakfast.",
+        "If he has donuts, it rains donuts. If he has eggs... better bring an umbrella!",
+        "On Monday, donuts. On Tuesday, pancakes. On Wednesday, he had soup. What a mess!",
+        "I walked around with my mouth open. Nobody had to cook.",
+        "Until one Thursday I looked up, and it started raining... broccoli.",
+        "Broccoli! Everywhere! One of them dented the baker's car.",
+        "On Friday, broccoli. On Saturday, broccoli. On Sunday... giant broccoli!",
+        "Subscribe, and maybe tomorrow it rains burgers.",
+        "People were so mad. They all yelled: eat something else!",
+        "So I snuck into the mayor's house. Very quietly. And I saw him.",
+        "A table for twenty people. And him, all alone, eating broccoli from a can.",
+        "I asked him: why broccoli? And he said: because it's all I know how to cook.",
+        "And because I have breakfast alone every day.",
+        "The next morning, at seven, there was a knock on his door.",
+        "It was the whole town. The baker with a cake. My grandma with cookies. And me with three pizzas!",
+        "We all ate together. And the mayor laughed for the first time.",
+        "And guess what happened outside?",
+        "It rained cake! It rained pizza! It rained cookies!",
+        "And the broccoli? I tried it. It was delicious. But don't tell anyone.",
+        "So if you ever see a cloud that smells like food, now you know:"
+      ],
+      "audio": "previews/tres/voz/lluvia-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 2
+    },
+    {
+      "titulo": "Day 3: living shadows",
+      "escena": "sombra",
+      "lineas": [
+        "In this Roblox town, your shadow does the things you're too shy to do.",
+        "I wanted to say hi to Luna. I got shy. And my shadow? It gave her a giant wave!",
+        "I said: I don't want any cake. My shadow was already eating it.",
+        "In class, I sat very still. My shadow was dancing on the desk.",
+        "So embarrassing! So I told it: stop it!",
+        "And it listened. It left.",
+        "At first, so peaceful. Nobody looked at me.",
+        "But then Luna asked me: do you want to play? I wanted to say yes. And I couldn't.",
+        "Subscribe, and maybe your shadow will do a little dance.",
+        "Friday was the talent show. I dreamed of singing. But I said: maybe not.",
+        "I sat in the last row. The lights went out. And a spotlight turned on.",
+        "Who was on the stage? My shadow!",
+        "It was just standing there. With the microphone. Shaking.",
+        "It opened its mouth. And nothing came out. Because a shadow has no voice.",
+        "Everybody started to leave.",
+        "So I stood up. My legs were shaking. I got on stage. And I sang.",
+        "I missed every note. And they gave me a standing ovation!",
+        "I looked at the floor. My shadow was right there, back at my feet. Doing the same thing as me.",
+        "Now we go everywhere together. And if you ever come to visit, look closely:"
+      ],
+      "audio": "previews/tres/voz/sombra-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        8,
+        -1
+      ],
+      "num": 3
+    },
+    {
+      "titulo": "Day 4: everyone is frozen",
+      "escena": "congelado",
+      "lineas": [
+        "In this Roblox town, when the bell rings, everybody freezes. Everybody, except me.",
+        "The first time, I was scared. Ding dong! And the baker froze with a pizza in the air.",
+        "I blew on his face. Nothing. I tickled him. Nothing!",
+        "And you know what I did? I ate the pizza.",
+        "The next day, I drew a mustache on Luna. I put sunglasses on my grandma. And I gave the mayor two pigtails!",
+        "Five minutes later the bell would ring again, and nobody ever noticed.",
+        "Subscribe before the bell rings, or you'll be frozen too.",
+        "Until one Tuesday, the bell didn't ring again.",
+        "One hour went by. The afternoon went by. It got dark.",
+        "I told Luna a joke. She didn't laugh. I asked my grandma for a snack. Nothing.",
+        "I had all the pizza in the world. And I ate it alone.",
+        "That's it! I ran up the bell tower. One hundred steps. Two hundred. Three hundred!",
+        "The rope was broken. I couldn't reach it, not even jumping.",
+        "So I took a running start, and I hit it with my head. Ding dong!",
+        "And the whole town started to move.",
+        "Luna touched her mustache. The mayor touched his pigtails. And they both yelled: Tino!",
+        "I have never been so happy to be in trouble.",
+        "I got a giant bump on my head. So let me warn you:"
+      ],
+      "audio": "previews/tres/voz/congelado-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 4
+    },
+    {
+      "titulo": "Day 5: the gray kid",
+      "escena": "colores",
+      "lineas": [
+        "In this Roblox town, you change color depending on how you feel.",
+        "If you're happy, yellow. If you're sad, blue. If you're angry... watch out, red!",
+        "Nobody can hide it here. I gave my grandma one sock. She said: I love it! And she turned green.",
+        "One day, a new kid came to town. And he was gray.",
+        "Nobody had ever seen gray. The baker locked his door. The mayor turned purple, he was so scared.",
+        "They said: don't talk to him, you'll catch it.",
+        "Subscribe if you're yellow today.",
+        "I made a funny face. Gray. I told him a joke. Gray. I smashed a cake on my face! Gray.",
+        "I asked him: what's wrong? And he said quietly: I don't know.",
+        "I didn't know what to say. So I sat next to him. And I said nothing.",
+        "A minute went by. Then another. And I looked at my hands.",
+        "I was gray too!",
+        "So I told him the truth. Sometimes, I don't know how I feel either.",
+        "He looked up. Really? Really.",
+        "And then a little dot showed up. Tiny. Yellow.",
+        "Then a blue one. A green one. An orange one! He lit up like a rainbow!",
+        "The whole town came to look. And the mayor asked: what color is that?",
+        "And he said: it's the color of having a friend.",
+        "Now everybody wants that color. But you can't buy it. So now you know:"
+      ],
+      "audio": "previews/tres/voz/colores-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 5
+    },
+    {
+      "titulo": "Day 6: don't make a sound",
+      "escena": "silencio",
+      "lineas": [
+        "In this Roblox town, nobody can make noise after eight o'clock. Nobody.",
+        "We walk on our tiptoes. The dogs whisper. And my grandma sneezes into a jar.",
+        "Because something lives on the mountain. Something huge. And if it hears a noise... it comes down.",
+        "Nobody has seen it. But we've all seen the footprints.",
+        "One night, I was in bed. So quiet. And my nose started to itch.",
+        "No. No. No. Achoo!",
+        "Every light turned on. Boom! Boom! Boom! The mountain was moving.",
+        "Subscribe... but quietly, it can hear you.",
+        "Everybody hid. And my door opened by itself.",
+        "It was giant. It had three eyes. And it leaned down to my face.",
+        "I was shaking. And it said: please, a little quieter.",
+        "What? It opened its hand. And there was a sleepy baby.",
+        "I've been trying to put him to sleep for a hundred years, it told me. And you are all so loud.",
+        "It wasn't a bad monster! It was a sleepy dad!",
+        "That night, the whole town came out. And we sang to him softly. All together.",
+        "The baby closed his little eyes. One. Two. Three.",
+        "And the giant cried with joy. But he cried quietly!",
+        "Now, during the day, we play with him. And during the day, we get really loud!",
+        "But when the sun goes down, remember:"
+      ],
+      "audio": "previews/tres/voz/silencio-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 6
+    },
+    {
+      "titulo": "Day 7: the friend number",
+      "escena": "numero",
+      "lineas": [
+        "In this Roblox town, everyone has a number above their head. It's how many friends you have.",
+        "The baker had fifty. The mayor had one thousand. One thousand!",
+        "And me? Zero.",
+        "The high numbers all sat together. I sat with a plant.",
+        "So I made a plan: get one thousand friends in a single day!",
+        "I gave away candy. Ten! I did flips. One hundred! I said yes to everything. Nine hundred ninety-nine!",
+        "I was famous! Everybody waved at me. But nobody knew my name.",
+        "Subscribe, I only need one more to reach a thousand.",
+        "That afternoon, I fell into a hole. I yelled: help! They all took a picture... and left.",
+        "Nine hundred. Five hundred. Ten. Zero.",
+        "It got dark. And I heard tiny footsteps.",
+        "It was a little girl, with a rope longer than she was. She pulled me out. She sat next to me. And she asked me: what's your name?",
+        "I looked above her head. She had a one. Just one friend.",
+        "I asked: who is it? And she pointed at me.",
+        "So I looked above my head. My zero was already a one!",
+        "The next day, the mayor came, the one with a thousand. And he asked us quietly: can I play with you?",
+        "Now there are three of us. And it's the highest number I've ever had!",
+        "So if you ever come to visit, remember:"
+      ],
+      "audio": "previews/tres/voz/numero-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 7
+    },
+    {
+      "titulo": "Day 8: the last rule",
+      "escena": "pueblo8",
+      "lineas": [
+        "On the eighth day, I woke up and ran to the door.",
+        "I wanted to see the new rule. But the sign was empty.",
+        "I went outside. Everybody was there! The mayor. Luna. The giant and his baby. The rainbow kid.",
+        "My grandma gave me a marker. And she said: today, you make the rule.",
+        "I thought about it for a long time. And I wrote.",
+        "In this town, nobody is left alone.",
+        "And that rule never changed again.",
+        "What rule would you make? Subscribe, because next time we're moving to a new town."
+      ],
+      "audio": "previews/tres/voz/pueblo8-en/en-US-AndrewMultilingualNeural",
+      "corta": []
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}
