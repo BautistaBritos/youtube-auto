@@ -2,6 +2,8 @@
 
 `roblox-es` («Tino Cubo») y `roblox-en` («Tino Cube») usan las cuentas que eran Misterios y Stickman en inglés. Los videos viejos están en privado; la lista para volver atrás está en `data/archivo/`.
 
+**EN PAUSA (29/12, pedido del usuario):** no subir nada a estos dos canales hasta que cambie nombre, foto e identificador, elija la voz en español y decida la audiencia. Los episodios listos están en `scripts/espera/roblox-*`; para lanzarlos se regenera la fecha con `roblox_cola` y van a `scripts/queue/`.
+
 **Qué son:** historias cortas de ficción para chicos, con personajes de bloques propios y juegos de Roblox del momento nombrados en la voz y el título.
 
 **Reglas**
