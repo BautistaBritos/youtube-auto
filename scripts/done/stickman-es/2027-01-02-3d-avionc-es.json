@@ -83,5 +83,14 @@
   "reemplaza": {
     "id": "ezqOp815iN8",
     "archivo": "scripts/done/stickman-es/2027-01-07-3d-avion-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "5EATAqAkQRs"
+    ],
+    "rendered_at": "2026-12-29T11:59:28Z",
+    "publish_at": {
+      "5EATAqAkQRs": "2027-01-02T18:45:00Z"
+    }
   }
 }
