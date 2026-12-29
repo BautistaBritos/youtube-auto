@@ -1,0 +1,25 @@
+# Canales de Roblox (desde el 29/12/2026)
+
+`roblox-es` («Tino Cubo») y `roblox-en` («Tino Cube») usan las cuentas que eran Misterios y Stickman en inglés. Los videos viejos están en privado; la lista para volver atrás está en `data/archivo/`.
+
+**Qué son:** historias cortas de ficción para chicos, con personajes de bloques propios y juegos de Roblox del momento nombrados en la voz y el título.
+
+**Reglas**
+- La primera frase nombra Roblox o el juego («En este juego de Roblox…», «En Adopt Me me ofrecieron…»).
+- Estructura: situación rara en 3 s → regla o deseo → algo sale mal → suscripción → giro → final gracioso o tierno → última línea abierta que empalma con la primera.
+- Elenco fijo: Tino (protagonista), Luna, la abuela. Los demás se inventan por episodio (`extra(i,{...})`, `Bicho`).
+- Nunca: el logo de Roblox, los colores del muñeco por defecto, personajes de juegos ajenos o de otros canales, promesas de Robux gratis, miedo de verdad, violencia, datos personales.
+- Los canales están declarados «para niños»: no hay comentarios, así que no se piden. En la descripción va siempre «Historia original de ficción… No es contenido oficial de Roblox».
+- 95-110 palabras. Voces: es-MX-JorgeNeural +18 %, en-US-AndrewMultilingualNeural +12/14 %.
+
+**Cómo se hace uno**
+1. `scripts/tres/<id>-<es|en>.json` en la rama `motor-3d` (con `git push` se genera la voz).
+2. Escena `yt/tres/escenas/<id>.mjs` con `rbx(voz,w0,h0)`: `R.actor`, `R.pon`, `R.toma`, `R.chat`, `R.hud`, `R.suscribite`, `R.arma`. Mapas: `barrio`, `bosque`, `obby`, `granja`. Corte cada ~1,6 s. Ejemplos: `shawarma.mjs`, `dragon.mjs`, `vendedor.mjs`.
+3. Hoja de cuadros en los dos idiomas, sonido medido.
+4. Textos en `scripts/generadores/roblox_textos.json` y `python3 -m scripts.generadores.roblox_cola <id>-<lang> <AAAA-MM-DDTHH:MM> …`.
+
+**Horarios (UTC):** es 15:00, 16:30, 18:00, 19:30, 21:00, 22:15, 23:30, 01:00 · en 16:00, 17:30, 19:00, 20:30, 22:00, 23:30, 01:00, 02:00.
+
+**Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Próximo número: 11.
+
+**Ideas:** Blox Fruits (fruta equivocada), Murder Mystery 2 (el sheriff que no quería), papá entra a Roblox, el jugador nivel 1 más bueno, concierto de K-pop, Brookhaven a las 3 AM, el hermanito, Grow a Garden, la mascota que nadie quería, compilados largos (8 a 10 min) con las mejores historias.
