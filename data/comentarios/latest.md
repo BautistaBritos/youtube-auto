@@ -254,7 +254,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 - **misterios-es** 2026-12-22 · 👍0 · «¿Sabías que fue casi toda la oreja?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Van Gogh se cortó casi toda la oreja y se la dio a una chica](https://youtu.be/eaF0STC_nCQ)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Quién fue más mago, Ronaldinho o Messi?
-👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [rWWWi4PqNGc](https://youtu.be/rWWWi4PqNGc)
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El Bernabéu aplaudió de pie a Ronaldinho: la historia comple](https://youtu.be/rWWWi4PqNGc)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Hoy pasaría algo así?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [En plena guerra, dejaron las armas para jugar al fútbol #sho](https://youtu.be/tHxJOuxG93M)
 - **anime-es** 2026-12-22 · 👍0 · «¿Naruto o Luffy?
