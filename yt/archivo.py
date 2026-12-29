@@ -35,6 +35,7 @@ def main(chid, volver=False):
     f = ROOT / "data" / "archivo" / f"{ch['reemplaza_a']}.json"
     yt = client(credentials_for(ch))
     ahora = {v["id"]: v for v in lista(yt)}
+    f.parent.mkdir(parents=True, exist_ok=True)
     if not f.exists():
         f.write_text(json.dumps({"canal": ch["reemplaza_a"], "id_canal": yt.channels().list(part="id", mine=True).execute()["items"][0]["id"], "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                                  "videos": list(ahora.values())}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
