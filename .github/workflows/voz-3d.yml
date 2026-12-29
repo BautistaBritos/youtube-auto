@@ -39,4 +39,4 @@ jobs:
           # si se cortó a la mitad quedan mp3 sin sus tiempos: no se guardan
           for f in $(git ls-files -mo --exclude-standard previews/tres/voz | grep mp3$); do [ -s "$f" ] && [ -f "${f%.mp3}.json" ] || rm -f "$f"; done
           git add previews/tres
-          git diff --cached --quiet || { git commit -q -m "Voces 3D [skip ci]"; for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null; sleep $((RANDOM % 9 + 2)); done; }
+          git diff --cached --quiet || { git commit -q -m "Voces 3D [skip ci]"; for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 9 + 2)); done; }
