@@ -57,8 +57,8 @@ def cortar(sal, info, lineas, quita, fps):
     if i["dur"] - a > .1:
         tramos.append((a, i["dur"]))
     dur = sum(z - a for a, z in tramos)
-    f = "".join(f"[0:v]trim={a:.3f}:{z:.3f},setpts=PTS-STARTPTS[v{k}];[0:a]atrim={a:.3f}:{z:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=.02,afade=t=out:st={z - a - .03:.3f}:d=.03[a{k}];" for k, (a, z) in enumerate(tramos))
-    f += "".join(f"[v{k}][a{k}]" for k in range(len(tramos))) + f"concat=n={len(tramos)}:v=1:a=1[v][w];[w]afade=t=out:st={dur - .3:.3f}:d=.3[a]"
+    f = "".join(f"[0:v]trim={a:.3f}:{z:.3f},setpts=PTS-STARTPTS[v{k}];[0:a]atrim={a:.3f}:{z:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={z - a - .03:.3f}:d=0.03[a{k}];" for k, (a, z) in enumerate(tramos))
+    f += "".join(f"[v{k}][a{k}]" for k in range(len(tramos))) + f"concat=n={len(tramos)}:v=1:a=1[v][w];[w]afade=t=out:st={dur - .3:.3f}:d=0.3[a]"
     tmp = sal.with_name(sal.stem + "-c.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sal), "-filter_complex", f, "-map", "[v]", "-map", "[a]", "-r", str(fps), "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(tmp)], check=True)
