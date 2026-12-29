@@ -238,7 +238,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 - **futbol-en** 2026-12-22 · 👍0 · «Was it a bad deal for Barça or for PSG?
 👇 And comment what you want to see next: we make the most requested ones.» — en [Neymar Cost €222 Million and Nobody Has Paid More Since #sho](https://youtu.be/KQrKV3Bxgao)
 - **anime-en** 2026-12-22 · 👍0 · «Did Naruto meeting Minato make you cry?
-👇 And comment what you want to see next: we make the most requested ones.» — en [q2JLCIBATb8](https://youtu.be/q2JLCIBATb8)
+👇 And comment what you want to see next: we make the most requested ones.» — en [Why Did Minato Seal the Nine-Tails Inside Naruto? #shorts](https://youtu.be/q2JLCIBATb8)
 - **misterios-es** 2026-12-22 · 👍0 · «¿Vos creés que hoy se podría robar?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Robaron la Mona Lisa y tardaron un día en darse cuenta #shor](https://youtu.be/ybVEP8ShoNg)
 - **futbol-es** 2026-12-22 · 👍0 · «¿Fue mal negocio para el Barça o para el PSG?
