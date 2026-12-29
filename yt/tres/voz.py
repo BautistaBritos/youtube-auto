@@ -147,6 +147,9 @@ def una(d, voz, rate):
     base.with_suffix(".json").write_text(json.dumps({"voz": voz, "rate": rate, "lang": d.get("lang", "es"), "dur": dur, "texto": d["lineas"], "palabras": words,
                                                      "lineas": por_linea(d["lineas"], words), **({"emo": d["emo"], "oido": oido(base.with_suffix(".mp3"), d["lineas"], d.get("lang", "es"))} if d.get("emo") else {})}, ensure_ascii=False), encoding="utf-8")
     print(d["id"], voz, round(dur, 1), "s", len(words), "palabras", flush=True)
+    if os.environ.get("GUARDA"):   # en GitHub: cada voz se sube apenas está
+        with CANDADO:
+            subprocess.run([*os.environ["GUARDA"].split(), d["id"]], timeout=240)
 
 
 def intenta(x):

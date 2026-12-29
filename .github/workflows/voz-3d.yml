@@ -13,7 +13,15 @@ permissions:
   contents: write
 
 jobs:
+  punto:   # todas las máquinas parten de la misma versión: si no, se reparten distinto lo que falta
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.s.outputs.sha }}
+    steps:
+      - id: s
+        run: echo "sha=$(git ls-remote ${{ github.server_url }}/${{ github.repository }} refs/heads/${{ github.ref_name }} | cut -f1)" >> "$GITHUB_OUTPUT"
   voz:
+    needs: punto
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:   # diez máquinas: el servicio de voz limita por dirección y a veces se cuelga
@@ -23,7 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.ref_name }}
+          ref: ${{ needs.punto.outputs.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -32,11 +40,11 @@ jobs:
         timeout-minutes: 35   # si se corta, igual se guarda lo hecho
         env:
           PARTE: ${{ matrix.parte }}/10
+          GUARDA: bash .github/guardar-voz.sh
       - if: always()
         run: |
           git config user.name "render-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # si se cortó a la mitad quedan mp3 sin sus tiempos: no se guardan
           for f in $(git ls-files -mo --exclude-standard previews/tres/voz | grep mp3$); do [ -s "$f" ] && [ -f "${f%.mp3}.json" ] || rm -f "$f"; done
-          git add previews/tres
-          git diff --cached --quiet || { git commit -q -m "Voces 3D [skip ci]"; for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 9 + 2)); done; }
+          git ls-files -mo --exclude-standard previews/tres/voz | xargs -r -n1 dirname | sort -u | xargs -r -n1 basename | xargs -r bash .github/guardar-voz.sh
