@@ -4,7 +4,7 @@ Para cada nicho y búsqueda: videos de los últimos N días ordenados por vistas
 suscriptores y muchas vistas. Deja data/outliers/latest.json y latest.md (lo usa la gestión diaria para elegir temas).
 Cada búsqueda gasta 100 de cuota de la API (una subida gasta 1.600): por eso son pocas y repartidas entre canales.
 
-  python -m yt.outliers [dias]
+  python -m yt.outliers [dias] [nicho ...]     (con nichos: actualiza solo esos y deja los demás como estaban)
 """
 import datetime as dt
 import json
@@ -24,6 +24,7 @@ BUSQUEDAS = {  # nicho: (canal cuya credencial se usa, [(búsqueda, idioma)])
     "stickman": ("stickman-es", [("sobrevivirias", "es"), ("stickman historia", "es"),
                                 ("could you survive", "en"), ("stickman history", "en")]),
     "anime": ("anime-es", [("anime curiosidades", "es"), ("dragon ball curiosidades", "es"), ("anime facts", "en"), ("one piece facts", "en")]),
+    "roblox": ("roblox-es", [("historias de roblox", "es"), ("roblox animacion", "es"), ("roblox story", "en"), ("roblox animation funny", "en"), ("brookhaven story", "en"), ("roblox sad story", "en")]),
 }
 
 
@@ -45,7 +46,12 @@ def main(argv):
     dias = int(argv[0]) if argv else 30
     desde = (dt.datetime.utcnow() - dt.timedelta(days=dias)).strftime("%Y-%m-%dT%H:%M:%SZ")
     res = {"generated": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ"), "days": dias, "niches": {}}
+    solo, previo = argv[1:], ROOT / "data" / "outliers" / "latest.json"
+    if solo and previo.exists():
+        res["niches"] = json.loads(previo.read_text(encoding="utf-8")).get("niches", {})
     for nicho, (ch_id, qs) in BUSQUEDAS.items():
+        if solo and nicho not in solo:
+            continue
         cred = credentials_for(load_channel(ch_id))
         if not cred:
             continue
