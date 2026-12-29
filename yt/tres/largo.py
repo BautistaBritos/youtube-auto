@@ -38,9 +38,32 @@ def parte(p, k, voz, lang, work, log, fps=24, w=1920):
                     "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=10800)
     mezclar(f"{base}.wav", str(info), str(mudo), str(sal))
     mudo.unlink()
+    if "corta" in p:
+        cortar(sal, info, json.loads(Path(f"{base}.json").read_text(encoding="utf-8"))["lineas"], p["corta"], fps)
     seg = json.loads(info.read_text())["dur"]
     log(f"   capítulo {k + 1}: {p.get('titulo', '')} · {seg:.0f} s")
     return sal, seg
+
+
+def cortar(sal, info, lineas, quita, fps):
+    """Historias que también son Shorts: en el largo sobran la frase puente del final (-1) y algún «suscribite» (su número de línea). Corta esas líneas enteras."""
+    n, i = len(lineas), json.loads(info.read_text(encoding="utf-8"))
+    ini = [ln[0][0] - .06 for ln in lineas] + [i["dur"]]
+    ini[0], tramos, a = 0., [], 0.
+    for q in sorted(x % n for x in quita):
+        if ini[q] > a:
+            tramos.append((a, ini[q]))
+        a = ini[q + 1]
+    if i["dur"] - a > .1:
+        tramos.append((a, i["dur"]))
+    dur = sum(z - a for a, z in tramos)
+    f = "".join(f"[0:v]trim={a:.3f}:{z:.3f},setpts=PTS-STARTPTS[v{k}];[0:a]atrim={a:.3f}:{z:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=.02,afade=t=out:st={z - a - .03:.3f}:d=.03[a{k}];" for k, (a, z) in enumerate(tramos))
+    f += "".join(f"[v{k}][a{k}]" for k in range(len(tramos))) + f"concat=n={len(tramos)}:v=1:a=1[v][w];[w]afade=t=out:st={dur - .3:.3f}:d=.3[a]"
+    tmp = sal.with_name(sal.stem + "-c.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sal), "-filter_complex", f, "-map", "[v]", "-map", "[a]", "-r", str(fps), "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", str(tmp)], check=True)
+    tmp.replace(sal)
+    info.write_text(json.dumps({**i, "dur": dur}), encoding="utf-8")
 
 
 def reloj(s):

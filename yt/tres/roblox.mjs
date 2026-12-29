@@ -41,10 +41,10 @@ export function rbx(voz,w0,h0,o={}){const B=base(voz,w0,h0),{m,x,W,H,cam,gt,C,L3
   // tarjeta oscura de juego, arriba: texto grande + dato chico
   hud(q,sub,k=1,z={}){if(k<=.01)return;const sz=z.s||62,Y=z.y||205;x.save();x.font=`900 ${sz}px Montserrat`;const w=Math.max(x.measureText(q).width,sub?x.measureText(sub).width*.68:0)+90,h=sub?sz*2.2:sz*1.55;x.translate(W/2,Y);x.scale(k,k);x.fillStyle='rgba(18,20,30,.78)';x.beginPath();x.roundRect(-w/2,-h/2,w,h,28);x.fill();x.strokeStyle='rgba(255,255,255,.22)';x.lineWidth=4;x.stroke();x.textAlign='center';x.textBaseline='middle';x.fillStyle=z.c||'#fff';x.fillText(q,0,sub?-sz*.38:4);if(sub){x.font=`800 ${sz*.64}px Montserrat`;x.fillStyle=z.c2||'#ffd23a';x.fillText(sub,0,sz*.55)}x.restore()},
   suscribite:(t,t0,t1)=>boton(B,t,t0,t1),
-  toma:(p0,p1,q0,q1,fov,t,u,z)=>C(L3(p0,p1,smooth(u)),L3(q0,q1,smooth(u)),fov,t,z),
+  toma:(p0,p1,q0,q1,fov,t,u,z)=>{const q=L3(q0,q1,smooth(u)),p=L3(p0,p1,smooth(u));C(m.ancho?p.map((a,i)=>q[i]+(a-q[i])*.88):p,q,fov,t,z)},   // en 16:9 se acerca un poco: el personaje llena más la pantalla
   golpeCam:(u,f=.05,v=7)=>f*Math.exp(-u*v),
   arma(TO,{claves=/$^/,sonidos=[],op={},musica='aventura',y,limpia}={}){TO.forEach((q,i)=>q.b=i<TO.length-1?TO[i+1][0]:dur);TO.forEach((q,i)=>{if(!(q[0]>=0)||q.b<=q[0])throw new Error('toma '+i+' fuera de orden: '+q[0]+' '+q.b)});
-   const dibujar=t=>{t=clamp(t,0,dur-1e-3);act.forEach(b=>{b.g.visible=false;b.g.rotation.set(0,0,0);b.g.scale.setScalar(1);if(b.o.esc||b.o.ancho)b.g.scale.set((b.o.esc||1)*(b.o.ancho||1),b.o.esc||1,(b.o.esc||1)*(b.o.ancho||1))});obj.forEach(g=>{g.visible=false;g.rotation.set(0,0,0);g.scale.setScalar(1)});mapas.forEach(M=>M.g.visible=false);limpia?.(t);const q=TO.findLast(q=>q[0]<=t+1e-6),r=q[1](inv(q[0],q.b,t),t,t-q[0])||{},post=typeof r==='function'?r:r.post;mapas.forEach(M=>M.g.visible&&M.anima?.(t));m.escena(s,cam,{brillo:.14,umbral:1.0,vin:.2,exp:.96,...op,...(r.op||{})});post?.();palabra(m,t,voz.palabras,claves,y??(m.ancho?.86:undefined))};
+   const dibujar=t=>{t=clamp(t,0,dur-1e-3);act.forEach(b=>{b.g.visible=false;b.g.rotation.set(0,0,0);b.g.scale.setScalar(1);if(b.o.esc||b.o.ancho)b.g.scale.set((b.o.esc||1)*(b.o.ancho||1),b.o.esc||1,(b.o.esc||1)*(b.o.ancho||1))});obj.forEach(g=>{g.visible=false;g.rotation.set(0,0,0);g.scale.setScalar(1)});mapas.forEach(M=>M.g.visible=false);limpia?.(t);const q=TO.findLast(q=>q[0]<=t+1e-6),r=q[1](inv(q[0],q.b,t),t,t-q[0])||{},post=typeof r==='function'?r:r.post;mapas.forEach(M=>M.g.visible&&M.anima?.(t));m.escena(s,cam,{brillo:.14,umbral:1.0,vin:.2,exp:.96,...op,...(r.op||{})});post?.();palabra(m,t,voz.palabras,claves,y??(m.ancho?.86:undefined));voz.num&&dia(R,t,voz.num)};
    return{motor:m,dur,arranque:0,sonidos:[...TO.map((q,i)=>S(q[0],'zas',i?.045:.06)),...sonidos],musica:{tipo:musica,cortes:[...TO.map(q=>q[0]),dur]},dibujar}}};
  return R}
 // ---------- piezas ----------
@@ -81,6 +81,8 @@ export function interior(R){const g=group(),pi=(c1,c2)=>studs(c1,[9,7],c2),piso=
 export const PLANO={cara:[4.6,4.0,1.98,1.98],medio:[6.2,5.6,1.9,1.72],entero:[8.2,7.6,1.9,1.45],ancho:[10.6,9.8,2.1,1.45],lejos:[14,12.6,2.6,1.6]};
 export const plano=(R,tipo,x,z,k,t,o={})=>{const[a,b,h,m]=PLANO[tipo],e=o.d||1,dx=o.dx??.25,dy=o.dy||0;R.toma([x+dx,h+dy+(o.alto||0),z+(o.sale?b:a)*e],[x+dx*.4,h+dy+(o.alto||0),z+(o.sale?a:b)*e],[x,m+dy,z],[x,m+dy,z],o.fov||46,t,o.rapido?easeOut(k):k,{s:o.s||0})};
 // todos los momentos en que suena una palabra
+// cartel de capítulo en los videos largos (voz.num): 'DÍA 3' grande al centro, un segundo y medio
+const dia=(R,t,n)=>{const{B,m,W,H}=R,k=B.ap(t,.05,1.75);if(k>.01){const x=R.x;x.save();x.translate(W/2,H*.2);x.scale(k,k);x.rotate(-.05);x.fillStyle='#ff3a4a';x.strokeStyle='#fff';x.lineWidth=12;const w=W*.27,h=H*.17;x.beginPath();x.roundRect(-w/2,-h/2,w,h,34);x.fill();x.stroke();x.fillStyle='#fff';x.font=`900 ${h*.62}px Montserrat`;x.textAlign='center';x.textBaseline='middle';x.fillText(B.tr('DÍA ','DAY ')+n,0,h*.04);x.restore()}};
 export const veces=(voz,li,re)=>voz.lineas[li].filter(w=>re.test(w[2].toLowerCase().replace(/[^\p{L}]/gu,''))).map(w=>w[0]);
 // ---------- serie "En este pueblo": barrio + interior y atajos que comparten todos los capítulos ----------
 export function pueblo(R){const{s,amb,pw,l,golpeCam,tr,B}=R,M=R.mapa(barrio(R)),I=R.mapa(interior(R));
