@@ -78,5 +78,14 @@
   "reemplaza": {
     "id": "Lze3yra-NXI",
     "archivo": "scripts/done/misterios-es/2027-01-01-3d-monalisa-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "DsfeNoz4YtQ"
+    ],
+    "rendered_at": "2026-12-29T11:38:49Z",
+    "publish_at": {
+      "DsfeNoz4YtQ": "2027-01-01T21:00:00Z"
+    }
   }
 }
