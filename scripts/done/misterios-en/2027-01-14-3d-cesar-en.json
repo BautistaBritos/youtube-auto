@@ -74,5 +74,14 @@
       "plan": "cesar"
     }
   ],
-  "publish_at": "2027-01-14T22:00:00Z"
+  "publish_at": "2027-01-14T22:00:00Z",
+  "result": {
+    "short_ids": [
+      "5zM-34QSLFw"
+    ],
+    "rendered_at": "2026-12-29T02:08:58Z",
+    "publish_at": {
+      "5zM-34QSLFw": "2027-01-14T22:00:00Z"
+    }
+  }
 }
