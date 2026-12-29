@@ -2,10 +2,11 @@
 import {T,V,clamp,lerp,inv,smooth,hash,mat,mesh,tex,group,sprite} from './lib.mjs';
 const PI=Math.PI;
 // lista: [inicio,(k,t,q)=>({des,exp,post,pub,anima})]; k lineal y q suave dentro de la toma
-export function montaC(B,A,lista,{limpia,sonidos=[],tipo='epica',cortes=[]}){const{m,W,H,x,pal,dur}=B,ini=lista.map(q=>q[0]);
+export function montaC(B,A,lista,{limpia,sonidos=[],tipo='epica',cortes=[],arranque}){const{m,W,H,x,pal,dur}=B,ini=lista.map(q=>q[0]);
  const dibujar=t=>{t=clamp(t,0,dur-1e-3);const i=Math.max(0,ini.findLastIndex(q=>q<=t+1e-6)),k=inv(ini[i],ini[i+1]??dur,t);A.limpia(0);limpia&&limpia(t);const r=lista[i][1](k,t,smooth(k))||{};A.pubs.forEach((p,j)=>p.g.visible=j===(r.pub||0));A.pubs[r.pub||0].anima(t,r.anima??1);A.cuadro(r.des??6,r.exp??1);r.post&&r.post();m.subs(t,pal,{y:H*.735,size:94})};
- return{motor:m,dur,sonidos,musica:{tipo,cortes:[...new Set([...ini,...cortes,dur])].sort((a,b)=>a-b)},dibujar}}
-export const destello=(B,u,f=.42)=>{const{x,W,H}=B;if(u>=0&&u<.14){x.fillStyle=`rgba(255,255,255,${f*(1-u/.14)})`;x.fillRect(0,0,W,H)}};
+ return{motor:m,dur,arranque,sonidos,musica:{tipo,cortes:[...new Set([...ini,...cortes,dur])].sort((a,b)=>a-b)},dibujar}}
+// en el arranque no va: el cuadro 0 es lo que se ve al deslizar y quedaría lavado
+export const destello=(B,u,f=.42)=>{const{x,W,H,m}=B;if(u>=0&&u<.14&&!(m?.ahora<.15)){x.fillStyle=`rgba(255,255,255,${f*(1-u/.14)})`;x.fillRect(0,0,W,H)}};
 // marcador de TV: a - b con cartelito abajo
 export const tablero=(B,t,a,b,{n1,n2,g1,g2,c1='#8fd0fa',c2='#ff8a7a',pie})=>{const{x,W,H}=B,Q=W>H?H*.72:W,k=clamp((t-a)/.2)*(1-clamp((t-b+.12)/.12));if(k<=0)return;const w=Q*.86,X=W/2-w/2,Y=H*.045,h=H*.088,f=(s,X,Y,px,mx,c)=>{x.fillStyle=c;x.font=`900 ${px}px Anton`;const q=x.measureText(s).width;if(q>mx)x.font=`900 ${px*mx/q}px Anton`;x.fillText(s,X,Y)};x.save();x.globalAlpha=k;x.fillStyle='rgba(12,16,34,.93)';x.beginPath();x.roundRect(X,Y,w,h,Q*.03);x.fill();if(pie){x.fillStyle='#ffd21f';x.beginPath();x.roundRect(X+w*.3,Y+h*.88,w*.4,h*.46,Q*.02);x.fill()}x.textBaseline='middle';x.textAlign='center';f(n1,X+w*.19,Y+h*.53,Q*.066,w*.32,c1);f(n2,X+w*.81,Y+h*.53,Q*.066,w*.32,c2);f(`${g1} - ${g2}`,X+w*.5,Y+h*.47,Q*.11,w*.26,'#fff');if(pie)f(pie,X+w*.5,Y+h*1.13,Q*.05,w*.37,'#101428');x.restore()};
 // botín grande con nombre en la lengüeta: ~1 de largo, punta hacia +X, la lengüeta mira a -X/arriba
