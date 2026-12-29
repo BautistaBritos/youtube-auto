@@ -82,5 +82,14 @@
   "reemplaza": {
     "id": "dospy6-tZoI",
     "archivo": "scripts/done/anime-en/2027-01-10-3d-funcion-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "zUJjNKstmiY"
+    ],
+    "rendered_at": "2026-12-29T13:01:09Z",
+    "publish_at": {
+      "zUJjNKstmiY": "2027-01-04T01:00:00Z"
+    }
   }
 }
