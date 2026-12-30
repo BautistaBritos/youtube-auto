@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-30 · 👍0 · «What matters more, the story or the drawings?
+👇 And comment what you want to see next: we make the most requested ones.» — en [One Punch Man Started as Terrible Drawings Online #shorts](https://youtu.be/OQgntw1b900)
 - **anime-en** 2026-12-29 · 👍0 · «» — en [Vegeta Never Said 9000: Dragon Ball's Most Famous Mistake #s](https://youtu.be/jDoqBQU3lQ4)
 - **anime-en** 2026-12-29 · 👍0 · «» — en [Vegeta Never Said 9000: Dragon Ball's Most Famous Mistake #s](https://youtu.be/jDoqBQU3lQ4)
 - **misterios-es** 2026-12-29 · 👍0 · «¿Vos hubieras saltado?
