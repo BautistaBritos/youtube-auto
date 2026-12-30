@@ -126,8 +126,10 @@ def _clara(f, ws, toks, dicho, voz, rate, pitch):
     def nota(g, w):
         o = oido(g, [" ".join(toks)], "es", max(0, w[0][0] - .05), w[-1][1] + .22)
         return o["parecido"] if o else 1.
-    mejor = (nota(f, ws), f, ws)
-    for guia in GUIAS:
+    primera = nota(f, ws)
+    mejor = (primera, f, ws)
+    lenta = f"{int(rate[:-1]) - 10:+d}%"   # último recurso: la misma frase un poco más despacio
+    for guia, rate in ((GUIAS[0], rate), (GUIAS[1], rate), (GUIAS[0], lenta)):
         if mejor[0] >= .8:
             break
         n = len([w for w in guia.split() if norm(w)])
@@ -137,6 +139,8 @@ def _clara(f, ws, toks, dicho, voz, rate, pitch):
             break
         if len(wg) == n + len(toks):
             mejor = max(mejor, (nota(g, wg[n:]), g, wg[n:]), key=lambda q: q[0])
+    if primera < .8:
+        print(f"   «{dicho}»: se entendía {primera:.2f}, quedó en {mejor[0]:.2f}", flush=True)
     return mejor[1:]
 
 
