@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-30 · 👍0 · «Myth» — en [8 Football Stories That Sound Fake: Messi, Maradona and Zida](https://youtu.be/SGHMnVuv7QY)
+- **futbol-en** 2026-12-30 · 👍0 · «Genius» — en [8 Football Stories That Sound Fake: Messi, Maradona and Zida](https://youtu.be/SGHMnVuv7QY)
 - **futbol-en** 2026-12-30 · 👍0 · «The best goal» — en [Roberto Carlos: The Free Kick That Physics Had to Explain #s](https://youtu.be/d8I7bDpT15Y)
 - **futbol-en** 2026-12-30 · 👍0 · «Basketball» — en [Roberto Carlos: The Free Kick That Physics Had to Explain #s](https://youtu.be/d8I7bDpT15Y)
 - **anime-en** 2026-12-30 · 👍0 · «What matters more, the story or the drawings?
