@@ -77,5 +77,14 @@
   "reemplaza": {
     "id": "LGgUPGqdZaA",
     "archivo": "scripts/done/misterios-es/2027-01-04-3d-challenger-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "ZjMHldh8XGY"
+    ],
+    "rendered_at": "2026-12-30T08:37:36Z",
+    "publish_at": {
+      "ZjMHldh8XGY": "2027-01-04T21:00:00Z"
+    }
   }
 }
