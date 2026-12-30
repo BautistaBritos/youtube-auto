@@ -83,5 +83,14 @@
   "reemplaza": {
     "id": "lElsNmu0urA",
     "archivo": "scripts/done/stickman-es/2027-01-13-3d-niagara-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "SbuWu8jF6Rc"
+    ],
+    "rendered_at": "2026-12-30T09:00:56Z",
+    "publish_at": {
+      "SbuWu8jF6Rc": "2027-01-05T18:45:00Z"
+    }
   }
 }
