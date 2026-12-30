@@ -1,0 +1,327 @@
+{
+  "id": "2027-01-01-largo-pueblo-es",
+  "channel": "roblox-es",
+  "engine": "tres",
+  "title": "Viví 7 días en el pueblo más raro de Roblox",
+  "description": "Me mudé al pueblo más raro de Roblox: cada mañana hay una regla nueva. El primer día, si mentís te crece la cabeza. Después llovió comida, las sombras cobraron vida, todos se congelaron... y el día 6 bajó un gigante de la montaña. ¿Te animás a quedarte los siete días?\n\nHistoria original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.",
+  "hashtags": [
+    "#enestepueblo",
+    "#inthistown",
+    "#brookhaven",
+    "#roleplay",
+    "#7dias",
+    "#juegosderoblox",
+    "#roblox",
+    "#historiasderoblox",
+    "#robloxespañol",
+    "#robloxshorts",
+    "#animacionroblox",
+    "#tinocubo",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "en este pueblo",
+    "en este pueblo roblox",
+    "7 dias en roblox",
+    "in this town roblox",
+    "brookhaven historia",
+    "pelicula de roblox",
+    "roblox pelicula completa",
+    "historias largas de roblox",
+    "roblox",
+    "historias de roblox",
+    "roblox en español",
+    "animacion de roblox",
+    "cuentos de roblox",
+    "roblox shorts",
+    "historia de roblox corta",
+    "roblox divertido",
+    "videos de roblox",
+    "roblox para niños",
+    "tino cubo",
+    "juegos de roblox",
+    "roblox animado",
+    "roblox gracioso"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "roblox/mini-pueblo-1",
+        0.42,
+        0.52,
+        1.05
+      ],
+      [
+        "roblox/mini-pueblo-3",
+        0.62,
+        0.36,
+        1.0
+      ],
+      [
+        "roblox/mini-pueblo-2",
+        0.5,
+        0.5,
+        1.0
+      ]
+    ],
+    "texto": [
+      "¡NO TE MUDES!"
+    ]
+  },
+  "thumbnail_text": "¡NO TE MUDES!",
+  "publish_at": "2027-01-01T14:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+10%"
+  ],
+  "partes": [
+    {
+      "titulo": "El pueblo más raro",
+      "escena": "pueblo0",
+      "lineas": [
+        "Siete días. Siete reglas. Y una más rara que la otra.",
+        "Me llamo Tino, y me acabo de mudar al pueblo más raro de Roblox.",
+        "Parecía normal. Casas. Árboles. Una abuela.",
+        "Pero en la puerta de mi casa había un cartel. Decía: cada mañana, una regla nueva.",
+        "¡Y a los cinco minutos vi a un vecino con la cabeza gigante!",
+        "Tendría que haber salido corriendo.",
+        "Pero me quedé. ¿Te animás a quedarte conmigo los siete días? ¡Vamos por el primero!"
+      ],
+      "audio": "previews/tres/voz/pueblo0-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    },
+    {
+      "titulo": "Día 1: si mentís, te crece la cabeza",
+      "escena": "cabezon",
+      "lineas": [
+        "En este pueblo de Roblox, si decís una mentira, te crece la cabeza.",
+        "Al principio me reí. Qué tontería. Hasta que mi abuela me preguntó: ¿hiciste la tarea?",
+        "Le dije que sí. ¡Pum!",
+        "La cabeza, el doble de grande. Mi abuela ni se sorprendió. Me dijo: ¿seguro?",
+        "Le dije: ¡segurísimo! ¡Pum! Ya no entraba por la puerta.",
+        "En la escuela era peor. El director decía: a mí no me da miedo nada. ¡Pum!",
+        "Un chico contó que su tío trabaja en Roblox. ¡Pum, pum, pum!",
+        "Suscribite si nunca dijiste una mentira... ¡Ey, te está creciendo la cabeza!",
+        "¿Y sabés cómo se achica? Diciendo la verdad.",
+        "Así que empecé. Yo rompí el florero. ¡Más chica! Yo me comí la torta. ¡Más chica!",
+        "Pero no volvía a ser normal. Seguía un poquito grande.",
+        "Me quedaba una mentira. La más grande de todas.",
+        "Hacía un mes me había peleado con mi amiga Luna. Y a todos les decía: no la extraño.",
+        "Fui hasta su casa. Golpeé la puerta. Me abrió... ¡y tenía la cabeza más grande que vi en mi vida!",
+        "Ella me miró. Yo la miré. Y los dos dijimos a la vez: ¡te extraño!",
+        "¡Plop! Cabezas normales.",
+        "Nos reímos hasta que se hizo de noche. Y ella me dijo: me encanta tu peinado. ¡Pum!",
+        "Así que tené cuidado, porque..."
+      ],
+      "audio": "previews/tres/voz/cabezon-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 1
+    },
+    {
+      "titulo": "Día 2: llueve comida",
+      "escena": "lluvia",
+      "lineas": [
+        "En este pueblo de Roblox, llueve lo que el alcalde desayuna.",
+        "Si desayuna donas, llueven donas. Si desayuna huevos... ¡mejor llevá paraguas!",
+        "El lunes, donas. El martes, panqueques. El miércoles desayunó sopa. ¡Qué desastre!",
+        "Yo salía con la boca abierta. Nadie tenía que cocinar.",
+        "Hasta que un jueves miré para arriba, y empezó a llover... brócoli.",
+        "¡Brócoli! ¡Por todos lados! Uno le abolló el auto al panadero.",
+        "El viernes, brócoli. El sábado, brócoli. El domingo... ¡brócoli gigante!",
+        "Suscribite, así mañana llueven hamburguesas.",
+        "La gente estaba furiosa. Todos gritaban: ¡que desayune otra cosa!",
+        "Así que me metí en la casa del alcalde. Despacito. Y lo vi.",
+        "Una mesa para veinte personas. Y él, solito, comiendo brócoli de una lata.",
+        "Le pregunté: ¿por qué brócoli? Y me dijo: porque no sé cocinar otra cosa.",
+        "Y porque todos los días desayuno solo.",
+        "Al otro día, a las siete, le tocaron la puerta.",
+        "Era el pueblo entero. El panadero con una torta. Mi abuela con galletas. ¡Y yo con tres pizzas!",
+        "Comimos todos juntos. Y el alcalde se rió por primera vez.",
+        "¿Y sabés qué pasó afuera?",
+        "¡Llovió torta! ¡Llovió pizza! ¡Llovieron galletas!",
+        "¿Y el brócoli? Lo probé. Estaba riquísimo. Pero no le digas a nadie.",
+        "Así que si ves una nube con olor a comida, ya sabés:"
+      ],
+      "audio": "previews/tres/voz/lluvia-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 2
+    },
+    {
+      "titulo": "Día 3: las sombras vivas",
+      "escena": "sombra",
+      "lineas": [
+        "En este pueblo de Roblox, tu sombra hace lo que vos no te animás a hacer.",
+        "Yo quería saludar a Luna. Me dio vergüenza. ¿Y mi sombra? ¡Le tiró un beso!",
+        "Yo dije: no quiero torta. Mi sombra ya se la estaba comiendo.",
+        "En clase me quedaba quietito. Mi sombra bailaba arriba del banco.",
+        "¡Qué vergüenza! Así que le dije: ¡quedate quieta!",
+        "Y me hizo caso. Se fue.",
+        "Al principio, qué tranquilidad. Nadie me miraba.",
+        "Pero Luna me preguntó: ¿querés jugar? Yo quería decir que sí. Y no me salió.",
+        "Suscribite, y capaz que tu sombra hace un bailecito.",
+        "El viernes era el show de talentos. Yo soñaba con cantar. Pero dije: mejor no.",
+        "Me senté en la última fila. Se apagaron las luces. Y se prendió un reflector.",
+        "¿Quién estaba en el escenario? ¡Mi sombra!",
+        "Estaba ahí paradita. Con el micrófono. Temblando.",
+        "Abrió la boca. Y no salió nada. Porque una sombra no tiene voz.",
+        "Todos se empezaron a ir.",
+        "Entonces me paré. Me temblaban las piernas. Subí. Y canté.",
+        "Desafiné todo. ¡Y me aplaudieron de pie!",
+        "Miré al piso. Mi sombra estaba ahí, pegada a mis pies. Haciendo lo mismo que yo.",
+        "Ahora vamos juntos a todos lados. Y si venís de visita, fijate bien:"
+      ],
+      "audio": "previews/tres/voz/sombra-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        8,
+        -1
+      ],
+      "num": 3
+    },
+    {
+      "titulo": "Día 4: todos congelados",
+      "escena": "congelado",
+      "lineas": [
+        "En este pueblo de Roblox, cuando suena la campana, todos se quedan congelados. Todos, menos yo.",
+        "La primera vez me asusté. ¡Talán! Y el panadero quedó con la pizza en el aire.",
+        "Le soplé la cara. Nada. Le hice cosquillas. ¡Nada!",
+        "¿Y sabés qué hice? Me comí la pizza.",
+        "Al otro día le dibujé un bigote a Luna. A mi abuela le puse anteojos de sol. ¡Y al alcalde le hice dos colitas!",
+        "A los cinco minutos la campana sonaba otra vez, y nadie se enteraba de nada.",
+        "Suscribite antes de que suene la campana, o te quedás congelado.",
+        "Hasta que un martes, la campana no volvió a sonar.",
+        "Pasó una hora. Pasó la tarde. Se hizo de noche.",
+        "Le conté un chiste a Luna. No se rió. Le pedí la merienda a mi abuela. Nada.",
+        "Tenía todas las pizzas del mundo. Y me las comí solo.",
+        "¡Basta! Subí corriendo a la torre. Cien escalones. Doscientos. ¡Trescientos!",
+        "La soga estaba cortada. No llegaba ni saltando.",
+        "Así que tomé carrera, y le di con la cabeza. ¡Talán!",
+        "Y el pueblo entero se empezó a mover.",
+        "Luna se tocó el bigote. El alcalde se tocó las colitas. Y los dos gritaron: ¡Tino!",
+        "Nunca me puso tan contento que me reten.",
+        "Me quedó un chichón enorme. Así que te aviso:"
+      ],
+      "audio": "previews/tres/voz/congelado-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 4
+    },
+    {
+      "titulo": "Día 5: el chico gris",
+      "escena": "colores",
+      "lineas": [
+        "En este pueblo de Roblox, cambiás de color según lo que sentís.",
+        "Si estás contento, amarillo. Si estás triste, azul. Si estás enojado... ¡cuidado, rojo!",
+        "Acá nadie puede disimular. Le regalé una media a mi abuela. Me dijo: ¡me encanta! Y se puso verde.",
+        "Un día llegó un chico nuevo. Y era gris.",
+        "Nadie había visto el gris. El panadero cerró la puerta. El alcalde se puso violeta del susto.",
+        "Decían: no le hablen, que se contagia.",
+        "Suscribite si hoy estás amarillo.",
+        "Yo le hice una mueca. Gris. Le conté un chiste. Gris. ¡Me tiré una torta en la cara! Gris.",
+        "Le pregunté: ¿qué te pasa? Y me dijo bajito: no sé.",
+        "No supe qué decir. Así que me senté al lado. Y no dije nada.",
+        "Pasó un rato. Y otro rato. Y me miré las manos.",
+        "¡Yo también estaba gris!",
+        "Entonces le dije la verdad. A veces yo tampoco sé qué me pasa.",
+        "Él levantó la cabeza. ¿En serio? En serio.",
+        "Y ahí le apareció un puntito. Chiquito. Amarillo.",
+        "Después uno azul. Uno verde. ¡Uno naranja! ¡Se prendió como un arcoíris!",
+        "El pueblo salió a mirar. Y el alcalde preguntó: ¿qué color es ese?",
+        "Y él dijo: es el de tener un amigo.",
+        "Ahora todos quieren ese color. Pero no se compra. Así que ya sabés:"
+      ],
+      "audio": "previews/tres/voz/colores-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 5
+    },
+    {
+      "titulo": "Día 6: no hagas ruido",
+      "escena": "silencio",
+      "lineas": [
+        "En este pueblo de Roblox, después de las ocho nadie puede hacer ruido. Nadie.",
+        "Caminamos en puntas de pie. Los perros ladran bajito. Y mi abuela estornuda adentro de un frasco.",
+        "Porque en la montaña vive algo. Algo enorme. Y si escucha un ruido... baja.",
+        "Nadie lo vio. Pero todos vimos las huellas.",
+        "Una noche yo estaba en la cama. Calladito. Y me empezó a picar la nariz.",
+        "No. No. No. ¡Achís!",
+        "Se prendieron todas las luces. ¡Pum! ¡Pum! ¡Pum! La montaña se movía.",
+        "Suscribite... pero despacito, que te escucha.",
+        "Todos se escondieron. Y mi puerta se abrió sola.",
+        "Era gigante. Tenía tres ojos. Y se agachó hasta mi cara.",
+        "Yo temblaba. Y me dijo: por favor, más bajito.",
+        "¿Cómo? Abrió la mano. Y tenía un bebé dormido.",
+        "Hace cien años que intento dormirlo, me dijo. Y ustedes hacen mucho ruido.",
+        "¡No era un monstruo malo! ¡Era un papá con sueño!",
+        "Esa noche salió todo el pueblo. Y le cantamos bajito. Todos juntos.",
+        "El bebé cerró los ojitos. Uno. Dos. Tres.",
+        "Y el gigante lloró de la emoción. ¡Pero lloró en silencio!",
+        "Ahora, de día, jugamos con él. ¡Y de día sí que hacemos ruido!",
+        "Pero cuando se hace de noche, acordate:"
+      ],
+      "audio": "previews/tres/voz/silencio-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 6
+    },
+    {
+      "titulo": "Día 7: el número de amigos",
+      "escena": "numero",
+      "lineas": [
+        "En este pueblo de Roblox, todos tienen un número arriba de la cabeza. Es la cantidad de amigos que tenés.",
+        "El panadero tenía cincuenta. El alcalde tenía mil. ¡Mil!",
+        "¿Y yo? Cero.",
+        "Los de número alto se sentaban todos juntos. Yo me sentaba con una planta.",
+        "Así que hice un plan: ¡conseguir mil amigos en un solo día!",
+        "Regalé caramelos. ¡Diez! Hice piruetas. ¡Cien! Dije a todo que sí. ¡Novecientos noventa y nueve!",
+        "¡Era famoso! Todos me saludaban. Pero nadie sabía mi nombre.",
+        "Suscribite, que me falta uno para llegar a mil.",
+        "Esa tarde me caí en un pozo. Grité: ¡ayuda! Todos me sacaron una foto... y se fueron.",
+        "Novecientos. Quinientos. Diez. Cero.",
+        "Se hizo de noche. Y escuché unos pasitos.",
+        "Era una nena, con una soga más larga que ella. Me sacó del pozo. Se sentó al lado mío. Y me preguntó: ¿cómo te llamás?",
+        "Miré arriba de su cabeza. Tenía un uno. Un solo amigo.",
+        "Le pregunté: ¿quién es? Y me señaló a mí.",
+        "Entonces miré arriba mío. ¡Mi cero ya era un uno!",
+        "Al otro día vino el alcalde, el de los mil. Y nos preguntó bajito: ¿puedo jugar con ustedes?",
+        "Ahora somos tres. ¡Y es el número más alto que tuve en mi vida!",
+        "Por eso, si venís de visita, acordate:"
+      ],
+      "audio": "previews/tres/voz/numero-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 7
+    },
+    {
+      "titulo": "Día 8: la última regla",
+      "escena": "pueblo8",
+      "lineas": [
+        "El octavo día me desperté y corrí a la puerta.",
+        "Quería ver la regla nueva. Pero el cartel estaba vacío.",
+        "Salí a la calle. ¡Estaban todos! El alcalde. Luna. El gigante con su bebé. El chico de colores.",
+        "Mi abuela me dio un marcador. Y me dijo: hoy la regla la ponés vos.",
+        "Lo pensé un montón. Y escribí.",
+        "En este pueblo, nadie se queda solo.",
+        "Y esa regla no cambió nunca más.",
+        "¿Qué regla pondrías vos? Suscribite, que la próxima vez nos mudamos a otro pueblo."
+      ],
+      "audio": "previews/tres/voz/pueblo8-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}
