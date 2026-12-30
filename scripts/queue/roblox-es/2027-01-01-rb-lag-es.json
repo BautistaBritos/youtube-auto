@@ -1,0 +1,76 @@
+{
+  "id": "2027-01-01-rb-lag-es",
+  "channel": "roblox-es",
+  "engine": "tres",
+  "title": "Mi ABUELA tiene el peor LAG de Roblox... y me ganó",
+  "description": "Empezó la carrera y mi abuela se quedó congelada como una estatua. Yo ya veía la meta... y de golpe le volvió el internet.\n\nHistoria original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.",
+  "hashtags": [
+    "#lag",
+    "#lagroblox",
+    "#abuela",
+    "#carrera",
+    "#internet",
+    "#humor",
+    "#juegosderoblox",
+    "#robloxanimacion",
+    "#roblox",
+    "#historiasderoblox",
+    "#robloxespañol",
+    "#robloxshorts",
+    "#animacionroblox",
+    "#tinocubo",
+    "#animacion3d"
+  ],
+  "tags": [
+    "lag roblox",
+    "lag en roblox",
+    "abuela juega roblox",
+    "carrera roblox",
+    "sin internet",
+    "abuela gamer",
+    "chistes de roblox",
+    "humor roblox",
+    "historias de roblox",
+    "roblox en español",
+    "roblox",
+    "animacion de roblox",
+    "cuentos de roblox",
+    "roblox shorts",
+    "historia de roblox corta",
+    "roblox divertido",
+    "videos de roblox",
+    "roblox para niños",
+    "tino cubo",
+    "juegos de roblox",
+    "roblox animado",
+    "roblox gracioso"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Mi ABUELA tiene el peor LAG de Roblox... y me ganó",
+      "hook": "LAG: 9999 ms",
+      "description": "Empezó la carrera y mi abuela se quedó congelada como una estatua. Yo ya veía la meta... y de golpe le volvió el internet.\n\nHistoria original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.",
+      "escena": "lag",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+10%"
+      ],
+      "lineas": [
+        "Mi abuela tiene el peor lag de todo Roblox.",
+        "Empezó la carrera, y ella se quedó dura como una estatua.",
+        "Yo salté, corrí, esquivé todo. ¡Ya veía la meta!",
+        "Y de golpe, le volvió el internet.",
+        "¡Y apareció en la meta, con la medalla puesta!",
+        "Le pregunté cómo hizo. Y me dijo: ¿qué carrera?",
+        "Nunca corras contra ella, porque..."
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "Historias de Roblox",
+    "n": 36
+  },
+  "publish_at": "2027-01-01T13:15:00Z"
+}
