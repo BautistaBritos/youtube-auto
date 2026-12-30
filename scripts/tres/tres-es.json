@@ -1,0 +1,32 @@
+{
+ "id": "tres-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "s u",
+  "i u",
+  "n r",
+  "a",
+  "s g",
+  "i g r",
+  "p t",
+  "n a",
+  "a i"
+ ],
+ "lineas": [
+  "Brookhaven, tres de la mañana. Y hay alguien en mi casa.",
+  "La luz de la cocina se prende y se apaga. Y algo golpea el piso, una y otra vez.",
+  "Llamé a mi amiga Luna. Vino con una sartén y un casco.",
+  "Suscribite, así no entro solo.",
+  "Abrimos la puerta despacito. Había una sombra enorme, ¡y saltaba!",
+  "Prendí la luz de golpe. ¡Era mi papá! Saltando solo, con el pijama al revés.",
+  "Le pregunté: papá, ¿qué estás haciendo? Y me dijo: practico, así mañana juego bien con vos.",
+  "Luna bajó la sartén, y yo bajé la linterna. Y nos pusimos a saltar los tres.",
+  "Saltamos hasta que salió el sol. Pero a la noche siguiente..."
+ ]
+}

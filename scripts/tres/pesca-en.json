@@ -1,0 +1,34 @@
+{
+ "id": "pesca-en",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "a",
+  "u g",
+  "g",
+  "n r g",
+  "a",
+  "u g",
+  "r r",
+  "i s",
+  "n a",
+  "a r"
+ ],
+ "lineas": [
+  "I caught something in Fish It, and it wasn't a fish.",
+  "The rod bent and the boat tilted. I almost fell into the water!",
+  "Luna was yelling: it's the sea monster, let it go!",
+  "I pulled even harder. And out came a boot. And after the boot, a foot!",
+  "Subscribe and I'll tell you whose it was.",
+  "I pulled one more time. And out came my grandma, with a snorkel and everything!",
+  "She said: sweetie, you scared my fish away. I've been chasing it for three hours.",
+  "Then the water went dark. Something giant was looking at us from below.",
+  "My grandma threw it a cookie. And the monster wagged its tail, like a puppy.",
+  "We rode home on the monster. And tomorrow we're going again, because last time..."
+ ]
+}

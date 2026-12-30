@@ -1,0 +1,34 @@
+{
+ "id": "pesca-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "a",
+  "u g",
+  "g",
+  "n r g",
+  "a",
+  "u g",
+  "r r",
+  "i s",
+  "n a",
+  "a r"
+ ],
+ "lineas": [
+  "Pesqué algo en Fish It, y no era un pez.",
+  "La caña se dobló y el barco se inclinó. ¡Casi me caigo al agua!",
+  "Luna gritaba: ¡es el monstruo del mar, soltalo!",
+  "Tiré con más fuerza todavía. Y salió una bota. Y atrás de la bota, ¡un pie!",
+  "Suscribite y te digo de quién era.",
+  "Tiré una vez más. ¡Y salió mi abuela, con snorkel y todo!",
+  "Me dijo: nene, me espantaste el pez. Hace tres horas que lo busco.",
+  "Entonces el agua se puso oscura. Algo gigante nos miraba desde abajo.",
+  "Mi abuela le tiró una galletita. Y el monstruo movió la cola, como un perrito.",
+  "Volvimos a casa arriba del monstruo. Y mañana salimos otra vez, porque la última vez..."
+ ]
+}
