@@ -2,7 +2,7 @@
   "id": "2027-01-02-3d-earhartc-es",
   "channel": "misterios-es",
   "engine": "tres",
-  "title": "El último mensaje de Amelia Earhart antes de desaparecer",
+  "title": "Amelia Earhart: la oían por radio y nadie la encontró",
   "description": "El 2 de julio de 1937, Amelia Earhart y su navegante Fred Noonan buscaban la isla Howland, en el medio del Pacífico, durante su vuelta al mundo. El guardacostas Itasca la escuchaba cada vez más fuerte, pero ella no los encontraba. La buscaron más de dos semanas, sin resultado. Fotos: dominio público y NASA; nubes: Famartin (CC BY-SA 4.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
   "comment_q": "¿Qué creés que le pasó?",
   "hashtags": [
@@ -48,7 +48,7 @@
   "segments": [],
   "shorts": [
     {
-      "title": "El último mensaje de Amelia Earhart antes de desaparecer",
+      "title": "Amelia Earhart: la oían por radio y nadie la encontró",
       "hook": "SU ÚLTIMO MENSAJE",
       "description": "El 2 de julio de 1937, Amelia Earhart y su navegante Fred Noonan buscaban la isla Howland, en el medio del Pacífico, durante su vuelta al mundo. El guardacostas Itasca la escuchaba cada vez más fuerte, pero ella no los encontraba. La buscaron más de dos semanas, sin resultado. Fotos: dominio público y NASA; nubes: Famartin (CC BY-SA 4.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
       "comment_q": "¿Qué creés que le pasó?",
@@ -86,5 +86,6 @@
     "publish_at": {
       "1i37e0RTjZQ": "2027-01-02T21:00:00Z"
     }
-  }
+  },
+  "update_title": true
 }

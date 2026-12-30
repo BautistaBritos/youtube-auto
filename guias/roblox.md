@@ -36,3 +36,9 @@
 **Ideas:** Murder Mystery 2 (el sheriff que no quería), el jugador nivel 1 más bueno, concierto de K-pop, Brookhaven a las 3 AM, el hermanito, la mascota que nadie quería, compilados largos (8 a 10 min) con las mejores historias.
 
 **Para entrar en YouTube Kids** (lo decide YouTube, nadie lo garantiza): final con un valor claro (amistad, compartir, valentía), nada de compras, retos peligrosos, burlas ni engaños; título que cumpla lo que promete; historia que se entienda sola; pocas llamadas a suscribirse (una por Short). Fuente: https://support.google.com/youtube/answer/10774223
+
+**Diario**
+- 30/12 (16:40 UTC), primer día: 12 Shorts públicos (6 por canal), 10 vistas en total. Revisado desde afuera con `verificar.yml`: los dos canales y todos los videos se ven, están procesados, sin restricciones, marcados «para niños» y en categoría Juegos. No hay falla técnica: YouTube todavía no los está mostrando. Referencia propia: anime-es estuvo varios días en 0-7 vistas por Short y pasó a ~1.000 cuando llegaron temas con nombre gigante. No sacar conclusiones antes de 48 h; si el 2-3/1 sigue igual, cambiar UNA cosa por vez.
+- PRUEBA para las historias 27 en adelante: en `data/outliers/latest.md` varios de los más vistos de Roblox en canales chicos son chistes de 8 a 30 s (x622, x210, x136, x129), no sólo cuentos. En cada tanda, 2 de las 6 piezas van como «chiste corto»: 15-22 s, una sola situación que se entiende sin sonido, remate visual y vuelta al principio, 40-60 palabras. Comparar contra los cuentos a las 48 h.
+- Otras ideas vistas ahí, para adaptar con historia propia: un pueblo donde todos tienen un rango a la vista, y uno donde pasa algo cada vez que dicen tu nombre.
+- Al reconvertir un canal, comparar `data/archivo/` contra TODOS los ids de `scripts/done/<canal viejo>`: el 30/12 había cinco Shorts viejos de stickman-en todavía programados en Tino Cube porque la lista de subidas de YouTube no los trajo.
