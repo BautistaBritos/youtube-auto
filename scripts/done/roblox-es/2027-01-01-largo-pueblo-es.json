@@ -323,5 +323,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-30T05:19:44Z",
+    "duration": 554.6719999999999,
+    "video_id": "RidlRPgQD-k",
+    "publish_at": {
+      "RidlRPgQD-k": "2027-01-01T14:00:00Z"
+    }
+  }
 }
