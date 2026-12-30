@@ -17,7 +17,7 @@
 **Cómo se hace uno**
 1. `scripts/tres/<id>-<es|en>.json` en la rama `motor-3d` (con `git push` se genera la voz).
 2. Escena `yt/tres/escenas/<id>.mjs` con `rbx(voz,w0,h0)`: `R.actor`, `R.pon`, `R.toma`, `R.chat`, `R.hud`, `R.suscribite`, `R.arma`. Mapas: `barrio`, `bosque`, `obby`, `granja`, `mar(R)` (playa con olas, islita y barco). Corte cada ~1,6 s. Ejemplos: `shawarma.mjs`, `dragon.mjs`, `vendedor.mjs`.
-3. Hoja de cuadros en los dos idiomas, sonido medido.
+3. Hoja de cuadros en los dos idiomas, sonido medido y, con la voz REAL, recorrer toda la historia cada 0,35 s en miniatura (`render.mjs … --w 108 --cuadros …`): las hojas saltean cuadros y una toma puede fallar recién en GitHub.
 4. Textos en `scripts/generadores/roblox_textos.json` y `python3 -m scripts.generadores.roblox_cola <id>-<lang> <AAAA-MM-DDTHH:MM> …`.
 
 **Horarios** (pedido del usuario el 29/12: son chicos y están de vacaciones, así que de mañana a la tarde, no de noche). En UTC:
@@ -31,7 +31,7 @@
 
 **Largos** (16:9, 8-10 min): siete historias del pueblo como «DÍA 1…7» con apertura y cierre propios. Textos en `scripts/generadores/roblox_largos.json`; `python3 -m scripts.generadores.roblox_largo <clave> <es|en> <AAAA-MM-DDTHH:MM>`. Corta solo la frase puente y los «suscribite» repetidos.
 
-**Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Pueblo: 11 cabezon, 12 lluvia, 13 sombra, 14 congelado, 15 colores, 16 silencio, 17 numero, 18 dibujo, 19 lava, 20 perros, 21 flota (mentira = flotás), 22 mandan (mandan los chicos), 23 crece (algo lindo = crece). Juegos: 24 fruta (Blox Fruits), 25 papa (obby), 26 tarea (Grow a Garden). Próximo número: 27.
+**Hechos:** 1 noche99, 2 huevo, 3 abuela, 4 obby100, 5 amigo, 6 rpuerta, 7 escondidas, 8 vendedor, 9 dragon, 10 shawarma. Pueblo: 11 cabezon, 12 lluvia, 13 sombra, 14 congelado, 15 colores, 16 silencio, 17 numero, 18 dibujo, 19 lava, 20 perros, 21 flota (mentira = flotás), 22 mandan (mandan los chicos), 23 crece (algo lindo = crece). Juegos: 24 fruta (Blox Fruits), 25 papa (obby), 26 tarea (Grow a Garden). Próximo número: 27. Ya hay dos reglas sobre mentir (11 y 21): no hacer una tercera.
 
 **Ideas:** Murder Mystery 2 (el sheriff que no quería), el jugador nivel 1 más bueno, concierto de K-pop, Brookhaven a las 3 AM, el hermanito, la mascota que nadie quería, compilados largos (8 a 10 min) con las mejores historias.
 
