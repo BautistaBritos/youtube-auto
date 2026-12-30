@@ -1,0 +1,28 @@
+{
+ "id": "empuje-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "t",
+  "n",
+  "i g",
+  "u g",
+  "i",
+  "r",
+  "n r"
+ ],
+ "lineas": [
+  "Llevo tres horas encerrado en este escape de Roblox.",
+  "Probé con la llave, y nada.",
+  "Luna probó con dinamita. ¡Y nada!",
+  "El alcalde trajo un cohete espacial. ¡Nada de nada!",
+  "Entonces llegó mi abuela, leyó el cartel, y empujó la puerta.",
+  "El cartel decía: empuje.",
+  "Nadie dijo una palabra. Y ahora, en la puerta de al lado..."
+ ]
+}

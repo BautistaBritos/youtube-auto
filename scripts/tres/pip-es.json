@@ -1,0 +1,28 @@
+{
+ "id": "pip-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "r",
+  "a",
+  "i",
+  "i u",
+  "s",
+  "g",
+  "a r"
+ ],
+ "lineas": [
+  "Robé un bichito en Steal a Brainrot.",
+  "Era chiquito, redondo, y hacía: pip.",
+  "A los cinco segundos, escuché otro: pip.",
+  "Miré por la ventana. ¡Había doscientos haciendo fila!",
+  "Y atrás de todos, estaba la mamá.",
+  "Y la mamá hacía: ¡pip!",
+  "Le devolví su bebé y me dio un beso. Ahora tengo doscientos un amigos, y todo porque..."
+ ]
+}
