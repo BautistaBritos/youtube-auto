@@ -2,6 +2,9 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **stickman-es** 2026-12-30 · 👍1 · «¿Y si es ton 618 cuánto tiempo quedaria?» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
+- **stickman-es** 2026-12-30 · 👍0 · «Primero» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
+- **stickman-es** 2026-12-30 · 👍0 · «Primero» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
 - **futbol-en** 2026-12-30 · 👍0 · «Myth» — en [8 Football Stories That Sound Fake: Messi, Maradona and Zida](https://youtu.be/SGHMnVuv7QY)
 - **futbol-en** 2026-12-30 · 👍0 · «Genius» — en [8 Football Stories That Sound Fake: Messi, Maradona and Zida](https://youtu.be/SGHMnVuv7QY)
 - **futbol-en** 2026-12-30 · 👍0 · «The best goal» — en [Roberto Carlos: The Free Kick That Physics Had to Explain #s](https://youtu.be/d8I7bDpT15Y)
