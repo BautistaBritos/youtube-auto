@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2026-12-30 · 👍0 · «Pero porque en vez de que aparezca Lunch aparece una caja de almuerzo XDDD» — en [Toriyama se olvidó de este personaje de Dragon Ball #shorts](https://youtu.be/sRhw2n-hP-Y)
 - **stickman-es** 2026-12-30 · 👍1 · «¿Y si es ton 618 cuánto tiempo quedaria?» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
 - **stickman-es** 2026-12-30 · 👍0 · «Primero» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
 - **stickman-es** 2026-12-30 · 👍0 · «Primero» — en [¿Cuánto durarías cayendo en un agujero negro? #shorts](https://youtu.be/SAhJwVGCUZ8)
