@@ -73,5 +73,14 @@
     "name": "Roblox Stories",
     "n": 10
   },
-  "publish_at": "2026-12-30T18:30:00Z"
+  "publish_at": "2026-12-30T18:30:00Z",
+  "result": {
+    "short_ids": [
+      "7RP3iR0V4Bw"
+    ],
+    "rendered_at": "2026-12-30T01:23:47Z",
+    "publish_at": {
+      "7RP3iR0V4Bw": "2026-12-30T18:30:00Z"
+    }
+  }
 }
