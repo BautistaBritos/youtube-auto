@@ -209,7 +209,7 @@ Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Zoro vs Sasuke: ¿qué espadachín gana? #shorts](https://youtu.be/8u-q9aGCTqU)
 - **misterios-es** 2026-12-22 · 👍0 · «¿Quién creés que era Jack el Destripador?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Jack el Destripador firmó sus cartas... y nunca lo atraparon](https://youtu.be/HaGNWWZI7_c)
-- **stickman-es** 2026-12-22 · 👍1 · «.» — en [c4YeCll6fHs](https://youtu.be/c4YeCll6fHs)
+- **stickman-es** 2026-12-22 · 👍1 · «.» — en [¿Sobrevivirías 24 horas durante la peste negra? #shorts](https://youtu.be/c4YeCll6fHs)
 - **anime-es** 2026-12-22 · 👍0 · «¿Goku o Naruto?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Goku vs Naruto: ¿quién gana de verdad? #shorts](https://youtu.be/6-jM1uqvAEA)
 - **anime-en** 2026-12-22 · 👍0 · «Goku or Naruto?
