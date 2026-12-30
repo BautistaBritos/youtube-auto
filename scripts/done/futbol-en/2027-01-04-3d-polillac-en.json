@@ -78,5 +78,14 @@
   "reemplaza": {
     "id": "BCfrkTx28P8",
     "archivo": "scripts/done/futbol-en/2027-01-12-3d-polilla-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "HZu8XfM3YaI"
+    ],
+    "rendered_at": "2026-12-30T10:01:24Z",
+    "publish_at": {
+      "HZu8XfM3YaI": "2027-01-04T17:00:00Z"
+    }
   }
 }
