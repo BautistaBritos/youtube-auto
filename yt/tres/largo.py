@@ -35,7 +35,7 @@ def parte(p, k, voz, lang, work, log, fps=24, w=1920):
     Path(f"{base}.json").write_text(json.dumps({**d, "lang": lang, **{k2: p[k2] for k2 in ("plan", "monta", "num", "sello") if p.get(k2)}}, ensure_ascii=False), encoding="utf-8")
     mudo = work / f"p{k}-mudo.mp4"
     subprocess.run(["node", "yt/tres/render.mjs", p.get("escena", "fotos"), f"{base}.json", str(mudo), "--fps", str(fps), "--w", str(w), "--h", str(w * 9 // 16),
-                    "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=10800)
+                    "--crf", "19", "--procs", str(os.cpu_count() or 4)], check=True, timeout=18000)
     mezclar(f"{base}.wav", str(info), str(mudo), str(sal))
     mudo.unlink()
     if "corta" in p:

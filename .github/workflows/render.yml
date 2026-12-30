@@ -176,7 +176,7 @@ jobs:
     if: needs.lista.outputs.n_largos != '0'
     name: ${{ matrix.g.nombre }} · capítulo ${{ matrix.g.k }}
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 320
     strategy:
       fail-fast: false
       max-parallel: 12
