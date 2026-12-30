@@ -79,5 +79,14 @@
   "reemplaza": {
     "id": "3dmJMuK75IU",
     "archivo": "scripts/done/misterios-es/2027-01-05-3d-hachiko-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "gvTj3XLsAWE"
+    ],
+    "rendered_at": "2026-12-30T08:33:18Z",
+    "publish_at": {
+      "gvTj3XLsAWE": "2027-01-05T21:00:00Z"
+    }
   }
 }
