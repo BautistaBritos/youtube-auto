@@ -1,0 +1,28 @@
+{
+ "id": "empuje-en",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "t",
+  "n",
+  "i g",
+  "u g",
+  "i",
+  "r",
+  "n r"
+ ],
+ "lineas": [
+  "I've been stuck in this Roblox escape room for three hours.",
+  "I tried the key, and nothing.",
+  "Luna tried dynamite. And nothing!",
+  "The mayor brought a space rocket. Still nothing!",
+  "Then my grandma walked in, read the sign, and pushed the door.",
+  "The sign said: push.",
+  "Nobody said a word. And now, at the next door over..."
+ ]
+}

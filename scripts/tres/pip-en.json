@@ -1,0 +1,28 @@
+{
+ "id": "pip-en",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "r",
+  "a",
+  "i",
+  "i u",
+  "s",
+  "g",
+  "a r"
+ ],
+ "lineas": [
+  "I stole a tiny critter in Steal a Brainrot.",
+  "It was small, round, and it went: beep.",
+  "Five seconds later, I heard another one: beep.",
+  "I looked out the window. Two hundred of them were standing in line!",
+  "And behind them all, there was the mom.",
+  "And the mom went: beep!",
+  "I gave her baby back, and she gave me a kiss. Now I have two hundred and one friends, all because..."
+ ]
+}
