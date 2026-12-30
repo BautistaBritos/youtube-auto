@@ -77,5 +77,14 @@
   "reemplaza": {
     "id": "yT2_l_uB1-I",
     "archivo": "scripts/done/futbol-en/2027-01-10-3d-estambul-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "hhCGPAX7ChA"
+    ],
+    "rendered_at": "2026-12-30T09:46:52Z",
+    "publish_at": {
+      "hhCGPAX7ChA": "2027-01-03T22:30:00Z"
+    }
   }
 }
