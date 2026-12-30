@@ -320,5 +320,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-30T03:03:13Z",
+    "duration": 520.9,
+    "video_id": "avVq7_w1wEY",
+    "publish_at": {
+      "avVq7_w1wEY": "2027-01-01T15:00:00Z"
+    }
+  }
 }
