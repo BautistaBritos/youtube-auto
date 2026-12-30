@@ -12,7 +12,7 @@
 - Elenco fijo: Tino (protagonista), Luna, la abuela. Los demás se inventan por episodio (`extra(i,{...})`, `Bicho`).
 - Nunca: el logo de Roblox, los colores del muñeco por defecto, personajes de juegos ajenos o de otros canales, promesas de Robux gratis, miedo de verdad, violencia, datos personales.
 - Los canales están declarados «para niños»: no hay comentarios, así que no se piden. En la descripción va siempre «Historia original de ficción… No es contenido oficial de Roblox».
-- Cuentos cortos: 95-110 palabras. Voz (elegida por el usuario, los dos idiomas): en-US-AndrewMultilingualNeural +10 %, SIEMPRE actuada: en `scripts/tres/<id>.json` va `"emo"` con una letra por frase: n normal, a alegre, g grito, u susto, s secreto, t triste, i intriga, r pícaro, p pregunta. El campo `oido` del json de la voz dice cuánto se entiende (mirar lo que marque «distinto»).
+- Cuentos cortos: 95-110 palabras. Voz (elegida por el usuario, los dos idiomas): en-US-AndrewMultilingualNeural +10 %, SIEMPRE actuada: en `scripts/tres/<id>.json` va `"emo"` con una letra por frase: n normal, a alegre, g grito, u susto, s secreto, t triste, i intriga, r pícaro, p pregunta. El campo `oido` del json de la voz dice cuánto se entiende (mirar lo que marque «distinto»). En español la máquina escucha cada frase y, si no se entiende, la repite (el registro de voz-3d.yml dice «se entendía… quedó en…»). Las frases de una a cuatro palabras son las que peor salen («Le hice cosquillas.», «Quise cortarlo.», «Cayeron cien.»): escribirlas pegadas a otra más larga o con otras palabras.
 
 **Cómo se hace uno**
 1. `scripts/tres/<id>-<es|en>.json` en la rama `motor-3d` (con `git push` se genera la voz).
