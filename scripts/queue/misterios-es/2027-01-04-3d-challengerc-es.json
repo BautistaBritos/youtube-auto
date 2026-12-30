@@ -1,0 +1,81 @@
+{
+  "id": "2027-01-04-3d-challengerc-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "Challenger: el ingeniero que avisó la noche anterior",
+  "description": "La noche del 27 de enero de 1986, Roger Boisjoly y otros ingenieros de Morton Thiokol, la empresa que fabricaba los cohetes, pidieron no lanzar el Challenger: el frío podía endurecer los anillos de goma que sellaban las juntas. Sus jefes aprobaron el despegue. A los 73 segundos el transbordador se desintegró y murieron sus siete tripulantes, entre ellos la maestra Christa McAuliffe. Fotos: NASA y archivo presidencial (dominio público); diagramas: MIT OpenCourseWare (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "comment_q": "¿Creés que se podía evitar?",
+  "hashtags": [
+    "#challenger",
+    "#nasa",
+    "#transbordador",
+    "#rogerboisjoly",
+    "#espacio",
+    "#1986",
+    "#christamcauliffe",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "challenger",
+    "transbordador challenger",
+    "explosion del challenger",
+    "nasa",
+    "roger boisjoly",
+    "christa mcauliffe",
+    "richard feynman",
+    "tragedia del challenger",
+    "28 de enero de 1986",
+    "misterios de la historia",
+    "casos reales",
+    "historia real",
+    "lo que oculto la historia",
+    "misterios",
+    "historia",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Challenger: el ingeniero que avisó la noche anterior",
+      "hook": "NO LO ESCUCHARON",
+      "description": "La noche del 27 de enero de 1986, Roger Boisjoly y otros ingenieros de Morton Thiokol, la empresa que fabricaba los cohetes, pidieron no lanzar el Challenger: el frío podía endurecer los anillos de goma que sellaban las juntas. Sus jefes aprobaron el despegue. A los 73 segundos el transbordador se desintegró y murieron sus siete tripulantes, entre ellos la maestra Christa McAuliffe. Fotos: NASA y archivo presidencial (dominio público); diagramas: MIT OpenCourseWare (CC BY-SA 4.0), vía Wikimedia Commons.",
+      "comment_q": "¿Creés que se podía evitar?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "Un ingeniero avisó que el Challenger podía explotar. No lo escucharon.",
+        "Roger Boisjoly trabajaba en la empresa que fabricaba los cohetes del transbordador.",
+        "El problema era un anillo de goma. Con frío, se ponía duro y podía fallar.",
+        "Enero de mil novecientos ochenta y seis. Iba a helar, y él y sus compañeros pidieron no despegar.",
+        "Discutieron durante horas, y sus jefes dijeron que sí. Suscribite, para que no se olvide.",
+        "El Challenger despegó igual. A los setenta y tres segundos, se desintegró. Murieron sus siete tripulantes, entre ellos una maestra.",
+        "El físico Richard Feynman lo demostró en televisión, con goma y agua helada.",
+        "¿Vos creés que se podía evitar? Comentalo.",
+        "Porque la noche anterior,"
+      ],
+      "credits": [],
+      "plan": "challenger-c"
+    }
+  ],
+  "publish_at": "2027-01-04T21:00:00Z",
+  "reemplaza": {
+    "id": "LGgUPGqdZaA",
+    "archivo": "scripts/done/misterios-es/2027-01-04-3d-challenger-es.json"
+  }
+}

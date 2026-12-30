@@ -1,0 +1,81 @@
+{
+  "id": "2027-01-03-3d-estambulc-en",
+  "channel": "futbol-en",
+  "engine": "tres",
+  "title": "Milan Led the Champions League Final 3-0... and Lost",
+  "description": "On May 25, 2005, in Istanbul, AC Milan led Liverpool 3-0 at halftime of the Champions League final: Maldini in the first minute, then two from Crespo. In six second-half minutes, Gerrard, Smicer and Xabi Alonso made it 3-3. In the shootout, Dudek danced on his line and saved the last penalty from Shevchenko. Liverpool won it 3-2 on penalties: the Miracle of Istanbul. Original animation, no match footage.",
+  "comment_q": "Is it the greatest comeback ever?",
+  "hashtags": [
+    "#milan",
+    "#liverpool",
+    "#championsleague",
+    "#istanbul2005",
+    "#gerrard",
+    "#comeback",
+    "#dudek",
+    "#football",
+    "#soccer",
+    "#footballfacts",
+    "#footballstories",
+    "#3danimation",
+    "#shorts"
+  ],
+  "tags": [
+    "milan vs liverpool 2005",
+    "miracle of istanbul",
+    "champions league final 2005",
+    "istanbul 2005",
+    "gerrard",
+    "dudek",
+    "shevchenko",
+    "maldini",
+    "crespo",
+    "xabi alonso",
+    "greatest comebacks",
+    "champions league",
+    "football uncovered",
+    "football",
+    "soccer",
+    "football stories",
+    "soccer history",
+    "football legends",
+    "football moments",
+    "world cup",
+    "football shorts",
+    "soccer shorts",
+    "football trivia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Milan Led the Champions League Final 3-0... and Lost",
+      "hook": "FROM 3-0 TO LOST!",
+      "description": "On May 25, 2005, in Istanbul, AC Milan led Liverpool 3-0 at halftime of the Champions League final: Maldini in the first minute, then two from Crespo. In six second-half minutes, Gerrard, Smicer and Xabi Alonso made it 3-3. In the shootout, Dudek danced on his line and saved the last penalty from Shevchenko. Liverpool won it 3-2 on penalties: the Miracle of Istanbul. Original animation, no match footage.",
+      "comment_q": "Is it the greatest comeback ever?",
+      "escena": "estambul",
+      "voz": [
+        "en-US-AndrewMultilingualNeural",
+        "+19%"
+      ],
+      "lineas": [
+        "Milan were winning the final three-nil. And they lost it!",
+        "Istanbul, two thousand five. Milan against Liverpool, Champions League final.",
+        "First minute: Maldini scores. Then, two from Crespo. And it's only halftime.",
+        "Game over? No. Six minutes of madness were coming.",
+        "Gerrard, with a header: three-one. Smicer, from distance: three-two. And Xabi Alonso, off a rebound: three-three!",
+        "Subscribe, because the ending is next.",
+        "Penalties. And the keeper, Dudek, starts dancing on the line.",
+        "Shevchenko shoots down the middle... and Dudek saves it!",
+        "Liverpool, champions: the Miracle of Istanbul.",
+        "Greatest comeback ever? Yes, or no. Comment below.",
+        "Because nobody forgets it:"
+      ],
+      "credits": []
+    }
+  ],
+  "publish_at": "2027-01-03T22:30:00Z",
+  "reemplaza": {
+    "id": "yT2_l_uB1-I",
+    "archivo": "scripts/done/futbol-en/2027-01-10-3d-estambul-en.json"
+  }
+}
