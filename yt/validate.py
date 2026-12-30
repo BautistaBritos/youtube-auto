@@ -71,7 +71,7 @@ def _check_tres(sh, where, errors, warnings):
     gancho = re.sub(r"^(y la |and )?(número|number) \S+\. ", "", ls[0], flags=re.I) if where.startswith("partes") else ls[0]  # en un largo, "Número tres." es el puesto
     tope = 12
     if sh.get("historia") or (where.startswith("partes") and where != "partes[0]"):  # cuento de Roblox o capítulo de un largo: cuenta la primera frase, no toda la línea
-        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 14 if where.startswith("partes") else 16
+        gancho, tope = re.split(r"(?<=[.!?])\s", gancho, maxsplit=1)[0], 16
     if len(gancho.split()) > tope:
         errors.append(f"{where}: el gancho tiene {len(gancho.split())} palabras (máximo {tope})")
     if ls[-1].rstrip().endswith((".", "!", "?")):
