@@ -100,6 +100,8 @@ def actuada(d, voz, sal):
             toks = [w for w in fr.split() if norm(w)]
             if len(ws) != len(toks):
                 raise ValueError(f"{d['id']} «{fr}»: {len(ws)} palabras de {len(toks)}")
+            if d.get("lang", "es") == "es":
+                f, ws = _clara(f, ws, toks, dicho, voz, rate, pitch)
             a = leer(f)
             ini, fin = max(0, ws[0][0] - .05), min(len(a) / SR, ws[-1][1] + .22)
             s = a[int(ini * SR):int(fin * SR)] * vol
@@ -115,9 +117,30 @@ def actuada(d, voz, sal):
 
 
 CANDADO = threading.Lock()
+# Frases que van adelante de una corta para que la voz multilingüe no la lea con acento inglés; después se recortan.
+GUIAS = ("Esto fue lo que pasó esa tarde en el pueblo.", "Mirá lo que te cuento ahora, porque es buenísimo.")
 
 
-def oido(mp3, lineas, lang):
+def _clara(f, ws, toks, dicho, voz, rate, pitch):
+    """Si la frase no se entiende, la graba de nuevo con una guía en español adelante y se queda con la que mejor se entiende."""
+    def nota(g, w):
+        o = oido(g, [" ".join(toks)], "es", max(0, w[0][0] - .05), w[-1][1] + .22)
+        return o["parecido"] if o else 1.
+    mejor = (nota(f, ws), f, ws)
+    for guia in GUIAS:
+        if mejor[0] >= .8:
+            break
+        n = len([w for w in guia.split() if norm(w)])
+        try:
+            g, wg = _frase(f"{guia} {dicho}", voz, rate, pitch, "es")
+        except RuntimeError:   # el servicio no contestó: queda la que ya estaba
+            break
+        if len(wg) == n + len(toks):
+            mejor = max(mejor, (nota(g, wg[n:]), g, wg[n:]), key=lambda q: q[0])
+    return mejor[1:]
+
+
+def oido(mp3, lineas, lang, desde=0., hasta=None):
     """Escucha la voz ya hecha y dice qué parte del texto se entiende (0 a 1): avisa si una frase salió con acento de otro idioma."""
     try:
         from faster_whisper import WhisperModel
@@ -128,7 +151,8 @@ def oido(mp3, lineas, lang):
     import numpy as np
     with CANDADO:   # de a uno: el modelo usa todos los núcleos
         m = oido.m = getattr(oido, "m", None) or WhisperModel("small", device="cpu", compute_type="int8")
-        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp3), *(["-af", f"atrim={desde:.3f}:{hasta:.3f},adelay=300:all=1,apad=pad_dur=0.4"] if hasta else []),
+                              "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
         txt = " ".join(q.text for q in m.transcribe(np.frombuffer(pcm, np.float32), language=lang, beam_size=3)[0])
     a, b = [norm(w) for w in " ".join(lineas).split() if norm(w)], [norm(w) for w in txt.split() if norm(w)]
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
