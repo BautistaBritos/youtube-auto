@@ -13,7 +13,7 @@ from .retirados import saca_fecha
 from .upload import client, credentials_for
 
 
-def lista(yt):
+def lista(yt, extra=()):   # extra: ids que la lista de subidas de YouTube a veces no trae
     pl = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, tok = [], None
     while True:
@@ -22,7 +22,7 @@ def lista(yt):
         tok = r.get("nextPageToken")
         if not tok:
             break
-    ids, out = list(dict.fromkeys(ids)), []
+    ids, out = list(dict.fromkeys([*ids, *extra])), []
     for k in range(0, len(ids), 50):
         for v in yt.videos().list(part="snippet,status,statistics", id=",".join(ids[k:k + 50])).execute().get("items", []):
             out.append({"id": v["id"], "titulo": v["snippet"]["title"], "estado": v["status"]["privacyStatus"],
@@ -34,7 +34,8 @@ def main(chid, volver=False):
     ch = load_channel(chid)
     f = ROOT / "data" / "archivo" / f"{ch['reemplaza_a']}.json"
     yt = client(credentials_for(ch))
-    ahora = {v["id"]: v for v in lista(yt)}
+    extra = [v["id"] for v in json.loads(f.read_text(encoding="utf-8"))["videos"]] if f.exists() else []
+    ahora = {v["id"]: v for v in lista(yt, extra)}
     f.parent.mkdir(parents=True, exist_ok=True)
     if not f.exists():
         f.write_text(json.dumps({"canal": ch["reemplaza_a"], "id_canal": yt.channels().list(part="id", mine=True).execute()["items"][0]["id"], "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
@@ -67,7 +68,7 @@ def main(chid, volver=False):
                 hechos += 1
     except Exception as e:  # noqa: BLE001
         print("✗ se cortó:", str(e)[:250])
-    ahora = lista(yt)
+    ahora = lista(yt, extra)
     ids = {v["id"] for v in viejos}
     quedan = [v for v in ahora if v["id"] in ids and (v["estado"] != "private" or (v["sale"] or "9") < "2028")]
     print(f"{chid}: {hechos} cambiados; de los {len(viejos)} viejos quedan visibles o con fecha: {len(quedan)}")
