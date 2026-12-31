@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-31 · 👍0 · «😅» — en [Haaland Scored 9 Goals in One Match and Still Went Home #sho](https://youtu.be/aoTjO3uPlkw)
 - **anime-en** 2026-12-30 · 👍0 · «She got replace with» — en [Toriyama Forgot This Dragon Ball Character Existed #shorts](https://youtu.be/eHXsqzg5niU)
 - **misterios-es** 2026-12-30 · 👍0 · «¿Rasputín era un místico o un estafador?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Rasputín no sobrevivió al veneno: qué dijo la autopsia #shor](https://youtu.be/SS0HfLt2N_A)
