@@ -118,6 +118,22 @@ def por_hora(rs):
     return md
 
 
+def arranque(q):
+    """Cuánto tardó cada canal en despegar y qué pasó con lo publicado antes. Despegue = primer Short de tres seguidos con 300 vistas o más."""
+    md = ["", "## Arranque en frío", "", "Despegue = primer Short de tres seguidos con 300 vistas o más. Lo que salió antes casi nunca levanta después: si es bueno, conviene reestrenarlo "
+          "(versión nueva, la vieja en privado) cuando el canal ya despegó.", "", "| Canal | Días hasta despegar | Shorts antes | De esos, hoy con 300 o más |", "|---|---|---|---|"]
+    frios = []
+    for c in sorted({r["c"] for r in q}):
+        rs = sorted([r for r in q if r["c"] == c], key=lambda r: -r["h"])
+        i = next((i for i in range(len(rs) - 2) if all(r["v"] >= 300 for r in rs[i:i + 3])), None)
+        antes = rs[:i] if i is not None else rs
+        dias = f"{(rs[0]['h'] - rs[i]['h']) / 24:.0f}" if i is not None else f"todavía no ({rs[0]['h'] / 24:.0f} hasta hoy)"
+        md.append(f"| {c} | {dias} | {len(antes)} | {sum(r['v'] >= 300 for r in antes)} |")
+        if i is not None and c.startswith("roblox"):
+            frios += [f"- {c} · {r['v']} vistas · [{r['t']}](https://youtu.be/{r['id']})" for r in antes if r["v"] < 50]
+    return md + (["", "Para reestrenar:", *frios] if frios else [])
+
+
 def main():
     todos = [r for r in videos() if r["h"] >= 24 and r["secs"] <= 180]
     grupo = collections.defaultdict(list)
@@ -155,6 +171,7 @@ def main():
     md += [f"| {n} | {k} | x{x:.2f} | {100 * p:.0f} % |" for x, n, k, p in rasgos(usar)] if len(usar) > 30 else ["| (pocos datos) | | | |"]
     md += parejo([r for r in todos if r["h"] < 24 * 21])
     md += por_hora([r for r in todos if r["h"] < 24 * 21 and r["nuevo"]])
+    md += arranque(todos)
     (ROOT / "data" / "aprendizaje.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print("\n".join(md))
 
