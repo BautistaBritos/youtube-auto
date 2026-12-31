@@ -78,5 +78,14 @@
   "reemplaza": {
     "id": "aBTqHCJtQeE",
     "archivo": "scripts/done/futbol-en/2027-01-15-3d-panenka-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "Y-euFtKnoOo"
+    ],
+    "rendered_at": "2026-12-31T10:08:57Z",
+    "publish_at": {
+      "Y-euFtKnoOo": "2027-01-05T01:00:00Z"
+    }
   }
 }
