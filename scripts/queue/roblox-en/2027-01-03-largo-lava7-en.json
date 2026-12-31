@@ -1,0 +1,317 @@
+{
+  "id": "2027-01-03-largo-lava7-en",
+  "channel": "roblox-en",
+  "engine": "tres",
+  "title": "7 Days in the Roblox Town Where the FLOOR IS LAVA",
+  "description": "Luna and I moved to a Roblox town where nobody lasts more than seven days. On day one, the floor is lava. On day two, you turn into whatever you eat. If you lie, you float; if you say something nice, things grow; the dogs tell everybody everything... and on day 7, if someone says your name, you pop up right there. Will we make it through all seven days?\n\nAn original fictional story with our own characters, made by fans. Not official Roblox content.",
+  "hashtags": [
+    "#inthistown",
+    "#thefloorislava",
+    "#brookhaven",
+    "#roleplay",
+    "#7days",
+    "#robloxgames",
+    "#roblox",
+    "#robloxstory",
+    "#robloxstories",
+    "#robloxshorts",
+    "#robloxanimation",
+    "#tinocube",
+    "#3danimation",
+    "#shorts"
+  ],
+  "tags": [
+    "the floor is lava",
+    "floor is lava roblox",
+    "in this town roblox",
+    "7 days in roblox",
+    "brookhaven story",
+    "roblox full movie",
+    "long roblox story",
+    "roblox town",
+    "roblox",
+    "roblox story",
+    "roblox stories",
+    "roblox animation",
+    "roblox shorts",
+    "funny roblox",
+    "roblox short story",
+    "roblox for kids",
+    "tino cube",
+    "roblox games",
+    "animated roblox story",
+    "roblox cartoon",
+    "roblox movie"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "roblox/mini-lava7-3",
+        0.5,
+        0.42,
+        1.0
+      ],
+      [
+        "roblox/mini-lava7-1",
+        0.5,
+        0.36,
+        1.0
+      ],
+      [
+        "roblox/mini-lava7-2",
+        0.5,
+        0.3,
+        1.0
+      ]
+    ],
+    "texto": [
+      "DON'T GET DOWN!"
+    ]
+  },
+  "thumbnail_text": "DON'T GET DOWN!",
+  "publish_at": "2027-01-03T15:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+10%"
+  ],
+  "partes": [
+    {
+      "titulo": "Nobody lasts more than 7 days",
+      "escena": "pueblo9",
+      "lineas": [
+        "Seven days. Seven rules. And on day one, the floor is lava!",
+        "I'm Tino. Luna and I just moved to another Roblox town. An even weirder one.",
+        "There was a sign at the entrance. It said: nobody lasts more than seven days.",
+        "The rules were right below. Don't step on the floor. Don't lie. And be careful what you eat.",
+        "And suddenly, a man flew by, tied to a rope!",
+        "Luna looked at me. I looked at her. And then a bell rang.",
+        "Will you stay all seven days with us? Jump on something, because day one starts now!"
+      ],
+      "audio": "previews/tres/voz/pueblo9-en/en-US-AndrewMultilingualNeural",
+      "corta": []
+    },
+    {
+      "titulo": "Day 1: the floor is lava",
+      "escena": "lava",
+      "lineas": [
+        "In this Roblox town, at noon the floor is lava.",
+        "The bell rings, and you have five seconds. Five, four, three, two... jump!",
+        "The baker bakes on the roof. And my grandma jumps from chair to chair like a champion.",
+        "It lasts one minute, and then everything goes back to normal.",
+        "But one day the bell rang. And the lava didn't go away!",
+        "One minute. Ten minutes. One hour! And it started to rise!",
+        "We climbed on the tables. Then, on the roofs. Then, all of us on top of the mayor!",
+        "Subscribe, my shoes are burning!",
+        "And then I looked down. The lava had a face. And it was sad.",
+        "Everyone was throwing water at it. I asked: what's wrong?",
+        "And it said: I come out for one minute a day. And everybody always runs away.",
+        "It wanted to play! That was all.",
+        "I said: but you burn. And it said: I know, that's why nobody hugs me.",
+        "Then I had an idea. It chases us, and we jump.",
+        "Chairs! Tables! Trampolines! My grandma won three times.",
+        "And the lava laughed so hard, it made bubbles.",
+        "And in winter, guess who keeps our houses warm? Exactly.",
+        "Now at noon, nobody runs away. We all go out to play.",
+        "Shh, listen. Is that the bell? Climb on something, quick!"
+      ],
+      "audio": "previews/tres/voz/lava-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 1
+    },
+    {
+      "titulo": "Day 2: you turn into what you eat",
+      "escena": "comes",
+      "lineas": [
+        "In this Roblox town, you turn into whatever you eat.",
+        "Eat a banana, and you're a banana. Eat a donut, and you roll down the street!",
+        "The mayor ate a hot chili pepper. Now nobody goes near him.",
+        "And my little brother ate bubble gum. We had to tie him to a string.",
+        "Subscribe, before I get hungry again.",
+        "That's why nobody here ever ate broccoli. Who wants to be a broccoli?",
+        "Until the hottest day of the year came. There wasn't a single tree, or any shade at all.",
+        "And Luna, who had just eaten ice cream, started to melt!",
+        "Then my grandma brought me a plate of broccoli. And she said: trust me.",
+        "I closed my eyes, I held my nose, and I ate the whole thing.",
+        "First my hair turned green. Then I started to grow, and grow! Taller than the houses!",
+        "I was a giant tree, with shade for the whole town! And Luna was saved.",
+        "Everybody sat down under me. The baker hung a swing from my arm. And a little bird built a nest on my head.",
+        "The next day, every kid asked for broccoli. There wasn't a single tree before, and now there's a forest.",
+        "The only one who asked for spaghetti was my dad. We're still untangling him.",
+        "So take a good look at your plate, because..."
+      ],
+      "audio": "previews/tres/voz/comes-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 2
+    },
+    {
+      "titulo": "Day 3: lie and you float",
+      "escena": "flota",
+      "lineas": [
+        "In this Roblox town, if you tell a lie, you float.",
+        "A little lie, a little bit. A big lie... all the way up to the clouds!",
+        "The baker said: this bread is fresh. And he bumped his head on the ceiling!",
+        "They walk the mayor around on a rope. Like a balloon!",
+        "So everybody here tells the truth. Well, almost everybody.",
+        "One day I woke up so happy. It was my birthday!",
+        "I asked Luna: what day is it today? She said: nothing special. And she took off flying!",
+        "The baker promised me: there is no cake. Bonk, right into the ceiling again!",
+        "Subscribe if you already know what's going on.",
+        "But I didn't get it. I went to the park, all by myself.",
+        "Until I looked up. The whole town was floating! Grandma, the mayor... even the dog!",
+        "I yelled: what are you hiding from me?",
+        "And they all said together: nothing! And they went even higher.",
+        "Luna couldn't take it anymore. Okay, okay, it's a surprise party!",
+        "And since that was the truth... they all fell down! Right on top of the cake!",
+        "It was the best birthday of my life. And grandma made me another cake. Out of broccoli.",
+        "She asked me: is it good? I said: it's delicious!",
+        "And here I am, up in the clouds. So now you know:"
+      ],
+      "audio": "previews/tres/voz/flota-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        8,
+        -1
+      ],
+      "num": 3
+    },
+    {
+      "titulo": "Day 4: kind words make things grow",
+      "escena": "crece",
+      "lineas": [
+        "In this Roblox town, if you say something nice to a thing, it grows.",
+        "I told my sandwich: you look so yummy. And I ate for three days!",
+        "Luna told her flower: you're so pretty. Now she lives inside it.",
+        "But if you say something mean, it shrinks. The baker yelled at his car. Now he keeps it in his pocket.",
+        "One day I heard a tiny voice. It was a boy the size of my shoe!",
+        "His name was Benny. At school they called him slow, clumsy, weird.",
+        "And with every word, he got a little bit smaller.",
+        "Subscribe, because Benny is waving at you from down there.",
+        "I told him: you're awesome! But he didn't grow. Not even a little.",
+        "Because I didn't even know him. I was just saying it.",
+        "So I spent the whole afternoon with him. He fixed my bike. And he built a bridge for the ants!",
+        "And then I told him the truth: Benny, you take care of the ones nobody looks at.",
+        "And he grew! Up to my knee! Up to my head!",
+        "The next day, the whole school said sorry. And everyone told him something nice, and true.",
+        "And Benny grew way too much! Now he takes us all to school. In his hand.",
+        "And the ants? Well. Benny says nice things to them every day.",
+        "So if you see a giant ant, don't worry:"
+      ],
+      "audio": "previews/tres/voz/crece-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 4
+    },
+    {
+      "titulo": "Day 5: the dogs can talk",
+      "escena": "perros",
+      "lineas": [
+        "In this Roblox town, dogs can talk one day a year.",
+        "Just one day. And the first thing they do is tell everything.",
+        "The baker's dog said: I ate the cake. The mayor's dog said: he snores. And he sings in the shower!",
+        "And the cat said: I always talk, you just don't listen.",
+        "I have Toby. And I had only one question.",
+        "Why does he stare at the door every single night?",
+        "I waited until midnight. And Toby opened his mouth!",
+        "And he said: hi, can you throw the ball?",
+        "Subscribe if you have a dog, or if you want one!",
+        "We played all day. He told me he was the one hiding my socks. And that the vacuum is his enemy.",
+        "One minute left! And I remembered the question.",
+        "Toby, why do you stare at the door every night?",
+        "And he said: because when you fall asleep, I make sure no monsters get in.",
+        "Aren't you scared? Very, he said.",
+        "And the clock struck twelve. I tried to say thank you, and he said: woof.",
+        "That night, I took my pillow to the door. And we guarded it together.",
+        "And the cat? The cat said: how cheesy.",
+        "It's one more year until he talks again. But I already understand everything he says.",
+        "So take a good look at your dog, because you know:"
+      ],
+      "audio": "previews/tres/voz/perros-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        8,
+        -1
+      ],
+      "num": 5
+    },
+    {
+      "titulo": "Day 6: kids are in charge",
+      "escena": "mandan",
+      "lineas": [
+        "In this Roblox town, kids are in charge and grown-ups go to school.",
+        "The mayor is six years old. Her first law: ice cream for breakfast!",
+        "My grandma is in first grade. She got in trouble for talking.",
+        "The baker didn't want to go in. He cried at the door.",
+        "And I'm a firefighter. And a doctor. And I drive the bus!",
+        "At first it was amazing. Nobody sends you to bed. Nobody makes you eat broccoli.",
+        "Subscribe if you would move here today.",
+        "But on Monday, we had to do the dishes. On Tuesday, the dishes. On Wednesday, the dishes again!",
+        "The mayor fell asleep on top of her ice cream.",
+        "And that night, there was a storm. The lights went out!",
+        "And everybody in charge was hiding under the bed.",
+        "Then someone knocked on the door. It was my grandma. With her backpack on, and a flashlight.",
+        "She said: I finished my homework. Need some help?",
+        "She fixed the lights. She did the dishes. And she tucked me in, right up to my nose.",
+        "I asked her: do you do all this every day? Yes, she said. And with no ice cream.",
+        "So we made a new law: we all do the dishes together. And grown-ups get ice cream too!",
+        "The grown-ups went back to work. Except my grandma. She loves recess!",
+        "So if you see an old lady with a backpack, now you know:"
+      ],
+      "audio": "previews/tres/voz/mandan-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 6
+    },
+    {
+      "titulo": "Day 7: they say your name, you pop up",
+      "escena": "nombre",
+      "lineas": [
+        "In this Roblox town, if someone says your name, you pop up next to them.",
+        "Luna says Tino, and poof, I'm at her house. My grandma says Tino, and poof, I still have my toothbrush in my mouth!",
+        "People call the mayor all day long to complain. He hasn't finished a sandwich in three years.",
+        "And the baker's name is Bread. Poor guy. He never gets a minute of peace.",
+        "Subscribe, and say your name out loud.",
+        "But in the last house lived a kid who never popped up anywhere. Nobody said his name, because nobody knew it.",
+        "One day I climbed into a boat, the rope came loose, and I drifted out to sea. With no paddles!",
+        "I yelled: Luna! And poof, Luna in the boat. I yelled: grandma! And poof, my grandma in the boat. I even called the mayor and Bread!",
+        "Now there were five of us, and the boat was sinking! And there was nobody left in town to call us back.",
+        "Nobody, except him. The kid stepped outside, and for the first time ever, he spoke up.",
+        "Tino, Luna, grandma, mayor, Bread! Poof, poof, poof. He knew all of our names by heart!",
+        "I asked him what his name was. And he whispered: Milo.",
+        "The next day, the whole town was calling him. Milo, come and play! Milo, try the cake! He didn't stop for a second, and he couldn't stop smiling.",
+        "So if you know someone really quiet, ask them their name. Because..."
+      ],
+      "audio": "previews/tres/voz/nombre-en/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 7
+    },
+    {
+      "titulo": "Day 8: the empty town",
+      "escena": "pueblo10",
+      "lineas": [
+        "On the eighth day I woke up, and the town was empty.",
+        "Grandma was gone. The mayor was gone. Even the dog was gone.",
+        "Then I remembered rule number seven. And I took a deep breath.",
+        "Luna! Grandma! Milo! Benny! Toby!",
+        "And they all popped up together! Holding paintbrushes.",
+        "Luna said: Tino, we were painting the sign at the entrance!",
+        "We went to see it. It used to say: nobody lasts more than seven days. And now it said: Tino and Luna live here.",
+        "So we stayed. Even if the floor is lava. Even if the dog tells everybody everything.",
+        "Which day would you stay in forever? Subscribe, because the next town is even weirder."
+      ],
+      "audio": "previews/tres/voz/pueblo10-en/en-US-AndrewMultilingualNeural",
+      "corta": []
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}
