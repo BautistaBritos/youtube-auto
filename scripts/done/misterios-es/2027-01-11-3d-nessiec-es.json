@@ -81,5 +81,14 @@
   "reemplaza": {
     "id": "9i0t7UAAQF8",
     "archivo": "scripts/done/misterios-es/2027-01-11-3d-nessie-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "KO0wr1oBcX0"
+    ],
+    "rendered_at": "2026-12-31T08:33:45Z",
+    "publish_at": {
+      "KO0wr1oBcX0": "2027-01-11T21:00:00Z"
+    }
   }
 }
