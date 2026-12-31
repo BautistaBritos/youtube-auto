@@ -80,5 +80,14 @@
   "reemplaza": {
     "id": "7gb56dYEwng",
     "archivo": "scripts/done/misterios-es/2027-01-08-3d-curie-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "7787sWwpxsI"
+    ],
+    "rendered_at": "2026-12-31T08:49:47Z",
+    "publish_at": {
+      "7787sWwpxsI": "2027-01-08T21:00:00Z"
+    }
   }
 }
