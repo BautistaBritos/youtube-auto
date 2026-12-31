@@ -1,0 +1,318 @@
+{
+  "id": "2027-01-03-largo-lava7-es",
+  "channel": "roblox-es",
+  "engine": "tres",
+  "title": "7 días en el pueblo de Roblox donde el PISO ES LAVA",
+  "description": "Con Luna nos mudamos a un pueblo de Roblox donde nadie aguanta más de siete días. El primer día el piso es lava. El segundo, te convertís en lo que comés. Si mentís, flotás; si decís algo lindo, las cosas crecen; los perros cuentan todo... y el día 7, si dicen tu nombre, aparecés ahí. ¿Aguantaremos los siete días?\n\nHistoria original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.",
+  "hashtags": [
+    "#enestepueblo",
+    "#elpisoeslava",
+    "#inthistown",
+    "#brookhaven",
+    "#roleplay",
+    "#7dias",
+    "#juegosderoblox",
+    "#roblox",
+    "#historiasderoblox",
+    "#robloxespañol",
+    "#robloxshorts",
+    "#animacionroblox",
+    "#tinocubo",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "el piso es lava",
+    "el piso es lava roblox",
+    "en este pueblo roblox",
+    "7 dias en roblox",
+    "brookhaven historia",
+    "pelicula de roblox",
+    "roblox pelicula completa",
+    "historias largas de roblox",
+    "roblox",
+    "historias de roblox",
+    "roblox en español",
+    "animacion de roblox",
+    "cuentos de roblox",
+    "roblox shorts",
+    "historia de roblox corta",
+    "roblox divertido",
+    "videos de roblox",
+    "roblox para niños",
+    "tino cubo",
+    "juegos de roblox",
+    "roblox animado",
+    "roblox gracioso"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "roblox/mini-lava7-3",
+        0.5,
+        0.42,
+        1.0
+      ],
+      [
+        "roblox/mini-lava7-1",
+        0.5,
+        0.36,
+        1.0
+      ],
+      [
+        "roblox/mini-lava7-2",
+        0.5,
+        0.3,
+        1.0
+      ]
+    ],
+    "texto": [
+      "¡NO TE BAJES!"
+    ]
+  },
+  "thumbnail_text": "¡NO TE BAJES!",
+  "publish_at": "2027-01-03T14:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+10%"
+  ],
+  "partes": [
+    {
+      "titulo": "Nadie aguanta más de 7 días",
+      "escena": "pueblo9",
+      "lineas": [
+        "Siete días. Siete reglas. ¡Y en la primera, el piso es lava!",
+        "Soy Tino. Y con Luna nos mudamos a otro pueblo de Roblox. Uno todavía más raro.",
+        "En la entrada había un cartel. Decía: nadie aguanta más de siete días.",
+        "Abajo estaban las reglas. No pises el piso. No mientas. Y cuidado con lo que comés.",
+        "¡Y de repente pasó volando un señor, atado a una soga!",
+        "Luna me miró. Yo la miré. Y ahí sonó una campana.",
+        "¿Te quedás los siete días con nosotros? ¡Subite a algo, que empieza el primero!"
+      ],
+      "audio": "previews/tres/voz/pueblo9-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    },
+    {
+      "titulo": "Día 1: el piso es lava",
+      "escena": "lava",
+      "lineas": [
+        "En este pueblo de Roblox, a las doce el piso es lava.",
+        "Suena la campana y tenés cinco segundos. Cinco, cuatro, tres, dos... ¡arriba!",
+        "El panadero cocina en el techo. Y mi abuela salta de silla en silla como una campeona.",
+        "Dura un minuto, y todo vuelve a ser normal.",
+        "Pero un día sonó la campana. ¡Y la lava no se fue!",
+        "Un minuto. Diez minutos. ¡Una hora! ¡Y empezó a subir!",
+        "Nos subimos a las mesas. Después, a los techos. ¡Después, todos arriba del alcalde!",
+        "¡Suscribite, que se me queman las zapatillas!",
+        "Y ahí miré para abajo. La lava tenía cara. Y estaba triste.",
+        "Todos le tiraban agua. Yo le pregunté: ¿qué te pasa?",
+        "Y me dijo: salgo un minuto por día. Y siempre se escapan todos.",
+        "¡Quería jugar! Era eso nada más.",
+        "Le dije: pero quemás. Y me dijo: ya sé, por eso nadie me abraza.",
+        "Entonces se me ocurrió una idea. Ella nos corre, y nosotros saltamos.",
+        "¡Sillas! ¡Mesas! ¡Camas elásticas! Mi abuela ganó tres veces.",
+        "Y la lava se rió tanto que hizo burbujas.",
+        "¿Y en invierno, sabés quién nos calienta las casas? Exacto.",
+        "Ahora a las doce ya nadie se escapa. Salimos todos a jugar.",
+        "Shh, escuchá. ¿Esa es la campana? ¡Subite a algo, rápido!"
+      ],
+      "audio": "previews/tres/voz/lava-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 1
+    },
+    {
+      "titulo": "Día 2: te convertís en lo que comés",
+      "escena": "comes",
+      "lineas": [
+        "En este pueblo de Roblox, te convertís en lo que comés.",
+        "Comés una banana, y sos una banana. Comés una dona, ¡y salís rodando!",
+        "El alcalde se comió un ají picante. Ahora nadie se le acerca.",
+        "Y mi hermanito comió chicle. Lo tuvimos que atar con un hilo.",
+        "Suscribite, antes de que me dé hambre otra vez.",
+        "Por eso acá nadie comía brócoli, nunca jamás. ¿Quién quiere ser un brócoli?",
+        "Hasta que llegó el día más caluroso del año. No había ni un árbol, ni una sola sombra.",
+        "¡Y Luna, que había comido helado, se empezó a derretir!",
+        "Entonces mi abuela me trajo un plato de brócoli. Y me dijo: confiá en mí.",
+        "Cerré los ojos, me tapé la nariz, y me lo comí entero.",
+        "Primero se me puso verde el pelo. Después empecé a crecer, ¡y a crecer! ¡Más alto que las casas!",
+        "¡Era un árbol gigante, con sombra para todo el pueblo! Y Luna se salvó.",
+        "Se sentaron todos abajo. El panadero me colgó una hamaca del brazo. Y un pajarito hizo un nido en mi cabeza.",
+        "Al otro día, todos los chicos pidieron brócoli. Donde no había ni un árbol, ahora hay un bosque.",
+        "El único que pidió fideos fue mi papá. Todavía lo estamos desenredando.",
+        "Así que mirá muy bien tu plato, porque..."
+      ],
+      "audio": "previews/tres/voz/comes-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 2
+    },
+    {
+      "titulo": "Día 3: si mentís, flotás",
+      "escena": "flota",
+      "lineas": [
+        "En este pueblo de Roblox, si decís una mentira, flotás.",
+        "Mentira chiquita, un poquito. Mentira grande... ¡hasta las nubes!",
+        "El panadero dijo: este pan es de hoy. ¡Y se pegó la cabeza contra el techo!",
+        "Al alcalde lo pasean con una soga. ¡Como a un globo!",
+        "Por eso acá todos dicen la verdad. Bueno, casi todos.",
+        "Un día me desperté feliz. ¡Era mi cumpleaños!",
+        "Le pregunté a Luna: ¿qué día es hoy? Me dijo: ninguno en especial. ¡Y salió volando!",
+        "El panadero me juró: no hay ninguna torta. ¡Pum, otra vez contra el techo!",
+        "Suscribite si ya sabés qué está pasando.",
+        "Pero yo no entendí nada. Me fui a la plaza, solito.",
+        "Hasta que miré para arriba. ¡Estaba todo el pueblo flotando! La abuela, el alcalde... ¡hasta el perro!",
+        "Les grité: ¿qué me están escondiendo?",
+        "Y contestaron todos juntos: ¡nada! Y subieron todavía más.",
+        "Luna no aguantó. ¡Está bien, está bien, es una fiesta sorpresa!",
+        "Y como eso era verdad... ¡se cayeron todos! ¡Justo arriba de la torta!",
+        "Fue el mejor cumpleaños de mi vida. Y la abuela me hizo otra torta. De brócoli.",
+        "Me preguntó: ¿está rica? Le dije: ¡riquísima!",
+        "Y acá estoy, en las nubes. Así que ya sabés:"
+      ],
+      "audio": "previews/tres/voz/flota-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        8,
+        -1
+      ],
+      "num": 3
+    },
+    {
+      "titulo": "Día 4: lo lindo crece",
+      "escena": "crece",
+      "lineas": [
+        "En este pueblo de Roblox, si le decís algo lindo a una cosa, crece.",
+        "Le dije a mi sándwich: qué rico que sos. ¡Y comí tres días!",
+        "Luna le dijo a su flor: qué linda estás. Ahora vive adentro.",
+        "Pero si le decís algo feo, se achica. El panadero retó a su auto. Ahora lo lleva en el bolsillo.",
+        "Un día escuché una vocecita. ¡Era un chico del tamaño de mi zapato!",
+        "Se llamaba Beto. En la escuela le decían: lento, torpe, raro.",
+        "Y con cada palabra, se hacía un poquito más chiquito.",
+        "Suscribite, que Beto te saluda desde ahí abajo.",
+        "Yo le dije: ¡sos genial! Pero no creció. Ni un poquito.",
+        "Porque yo ni lo conocía. Lo dije por decir.",
+        "Así que me quedé toda la tarde con él. Me arregló la bici. ¡Y les hizo un puente a las hormigas!",
+        "Y ahí sí, le dije la verdad: Beto, vos cuidás a los que nadie mira.",
+        "¡Y creció! ¡Hasta mi rodilla! ¡Hasta mi cabeza!",
+        "Al otro día, toda la escuela le pidió perdón. Y cada uno le dijo algo lindo, de verdad.",
+        "¡Y Beto se pasó! Ahora nos lleva a todos a la escuela. En la mano.",
+        "¿Y las hormigas? Bueno. Beto les dice cosas lindas todos los días.",
+        "Así que si ves una hormiga gigante, tranquilo:"
+      ],
+      "audio": "previews/tres/voz/crece-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        7,
+        -1
+      ],
+      "num": 4
+    },
+    {
+      "titulo": "Día 5: los perros hablan",
+      "escena": "perros",
+      "lineas": [
+        "En este pueblo de Roblox, los perros hablan un día al año.",
+        "Un solo día. Y lo primero que hacen es contar todo.",
+        "El perro del panadero dijo: la torta me la comí yo. El del alcalde dijo: él ronca. ¡Y canta en la ducha!",
+        "Y el gato dijo: yo hablo siempre, pero ustedes no escuchan.",
+        "Yo tengo a Tobi. Y tenía una sola pregunta.",
+        "¿Por qué todas las noches se queda mirando la puerta?",
+        "Esperé hasta la medianoche. ¡Y Tobi abrió la boca!",
+        "Y me dijo: hola, ¿me tirás la pelota?",
+        "¡Suscribite si tenés un perro, o si querés uno!",
+        "Jugamos todo el día. Me contó que las medias las escondía él. Y que la aspiradora es su enemiga.",
+        "¡Faltaba un minuto! Y me acordé de la pregunta.",
+        "Tobi, ¿por qué mirás la puerta todas las noches?",
+        "Y me dijo: porque cuando te dormís, yo cuido que no entre ningún monstruo.",
+        "¿Y no tenés miedo? Muchísimo, me dijo.",
+        "Y dieron las doce. Quise decirle gracias, y me contestó: guau.",
+        "Esa noche llevé mi almohada hasta la puerta. Y la cuidamos juntos.",
+        "¿Y el gato? El gato dijo: qué cursis.",
+        "Falta un año para que hable otra vez. Pero yo ya entiendo todo lo que me dice.",
+        "Así que mirá bien a tu perro, porque ya sabés:"
+      ],
+      "audio": "previews/tres/voz/perros-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 5
+    },
+    {
+      "titulo": "Día 6: mandan los chicos",
+      "escena": "mandan",
+      "lineas": [
+        "En este pueblo de Roblox, los chicos mandan y los grandes van a la escuela.",
+        "La alcaldesa tiene seis años. Su primera ley: ¡helado para el desayuno!",
+        "Mi abuela está en primer grado. Ayer la retaron por charlar.",
+        "El panadero no quería entrar. Lloró en la puerta y todo.",
+        "Y yo soy bombero. Y doctor. ¡Y manejo el colectivo!",
+        "Al principio era genial. Nadie te manda a dormir. Nadie te hace comer brócoli.",
+        "Suscribite si te mudarías hoy mismo.",
+        "Pero el lunes hubo que lavar los platos. El martes, los platos. ¡El miércoles, otra vez los platos!",
+        "La alcaldesa se quedó dormida arriba del helado.",
+        "Y esa noche hubo tormenta. ¡Se cortó la luz!",
+        "Los que mandábamos estábamos todos abajo de la cama.",
+        "Entonces golpearon la puerta. Era mi abuela. Con la mochila puesta, y una linterna.",
+        "Me dijo: ya hice la tarea. ¿Te ayudo?",
+        "Arregló la luz. Lavó los platos. Y me tapó hasta la nariz.",
+        "Le pregunté: ¿vos hacés todo esto todos los días? Sí, me dijo. Y sin helado.",
+        "Así que hubo una ley nueva: los platos los lavamos entre todos. ¡Y el helado también es para los grandes!",
+        "Los grandes volvieron a su trabajo. Menos mi abuela. ¡Le encanta el recreo!",
+        "Así que si ves a una señora con mochila, ya sabés:"
+      ],
+      "audio": "previews/tres/voz/mandan-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 6
+    },
+    {
+      "titulo": "Día 7: dicen tu nombre y aparecés",
+      "escena": "nombre",
+      "lineas": [
+        "En este pueblo de Roblox, si alguien dice tu nombre, aparecés al lado.",
+        "Luna dice Tino, y puf, aparezco en su casa. Mi abuela dice Tino, y puf, ¡con el cepillo de dientes en la boca!",
+        "Al alcalde lo nombran todo el día para quejarse. Hace tres años que no termina un sándwich.",
+        "Y el panadero se llama Pan. Pobre. No tiene un minuto de paz.",
+        "Suscribite, y decí tu nombre bien fuerte.",
+        "Pero en la última casa vivía un nene que nunca aparecía en ningún lado. Nadie decía su nombre, porque nadie lo sabía.",
+        "Un día me subí a un bote, se soltó la soga, y me fui mar adentro. ¡Sin remos!",
+        "Grité: ¡Luna! Y puf, Luna en el bote. Grité: ¡abuela! Y puf, mi abuela en el bote. ¡Llamé hasta al alcalde y a Pan!",
+        "Ahora éramos cinco, ¡y el bote se hundía! Y en el pueblo ya no quedaba nadie para llamarnos.",
+        "Nadie, menos él. El nene salió a la puerta, y por primera vez habló fuerte.",
+        "¡Tino, Luna, abuela, alcalde, Pan! Puf, puf, puf. ¡Nos sabía a todos de memoria!",
+        "Le pregunté cómo se llamaba. Y me dijo bajito: Milo.",
+        "Al otro día, todo el pueblo lo llamaba. ¡Milo, vení a jugar! ¡Milo, probá la torta! No paró ni un segundo, y no dejaba de sonreír.",
+        "Así que si conocés a alguien muy callado, preguntale el nombre. Porque..."
+      ],
+      "audio": "previews/tres/voz/nombre-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 7
+    },
+    {
+      "titulo": "Día 8: el pueblo vacío",
+      "escena": "pueblo10",
+      "lineas": [
+        "El octavo día me desperté, y el pueblo estaba vacío.",
+        "No estaba la abuela. No estaba el alcalde. No estaba ni el perro.",
+        "Entonces me acordé de la regla número siete. Y respiré hondo.",
+        "¡Luna! ¡Abuela! ¡Milo! ¡Beto! ¡Tobi!",
+        "¡Y aparecieron todos juntos! Con un pincel en la mano.",
+        "Luna me dijo: Tino, ¡estábamos pintando el cartel de la entrada!",
+        "Fuimos a verlo. Antes decía: nadie aguanta más de siete días. Y ahora decía: Tino y Luna viven acá.",
+        "Y nos quedamos. Aunque el piso sea de lava. Aunque el perro cuente todo.",
+        "¿Y vos, qué día te quedarías a vivir? Suscribite, que el próximo pueblo es todavía más raro."
+      ],
+      "audio": "previews/tres/voz/pueblo10-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}
