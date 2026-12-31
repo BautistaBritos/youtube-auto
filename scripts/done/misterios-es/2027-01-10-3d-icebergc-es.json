@@ -79,5 +79,14 @@
   "reemplaza": {
     "id": "jMu2jgniSzA",
     "archivo": "scripts/done/misterios-es/2027-01-10-3d-iceberg-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "sntnAGNV_nI"
+    ],
+    "rendered_at": "2026-12-31T08:43:35Z",
+    "publish_at": {
+      "sntnAGNV_nI": "2027-01-10T21:00:00Z"
+    }
   }
 }
