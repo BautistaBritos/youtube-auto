@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2026-12-31 · 👍0 · «From the movie monkey King» — en [Goku Came From a 400-Year-Old Book: The Monkey King #shorts](https://youtu.be/bb-0Lw5Iohc)
 - **anime-en** 2026-12-31 · 👍0 · «Monkey king» — en [Goku Came From a 400-Year-Old Book: The Monkey King #shorts](https://youtu.be/bb-0Lw5Iohc)
 - **futbol-en** 2026-12-31 · 👍0 · «Yes messi» — en [Messi Quit Argentina. Six Years Later He Won the World Cup #](https://youtu.be/0mM8a8JZ86Q)
 - **futbol-en** 2026-12-31 · 👍0 · «Ronaldo Messi Neymar sala» — en [Maradona Defied Napoli to Save a Little Boy's Life #shorts](https://youtu.be/dPk0aiXN7ZQ)
