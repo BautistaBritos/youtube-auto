@@ -314,5 +314,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-31T03:42:48Z",
+    "duration": 548.342,
+    "video_id": "s8jmghqs8cI",
+    "publish_at": {
+      "s8jmghqs8cI": "2027-01-03T14:00:00Z"
+    }
+  }
 }
