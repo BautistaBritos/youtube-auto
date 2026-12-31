@@ -1,0 +1,34 @@
+{
+ "id": "tortuga-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "i",
+  "a n r",
+  "a r",
+  "g",
+  "r",
+  "n t",
+  "t",
+  "i u",
+  "g a r",
+  "a s"
+ ],
+ "lineas": [
+  "En Adopt Me, nadie quería adoptar a esta mascota.",
+  "Todos querían dragones y unicornios. Y ella era una tortuga. La más lenta del mundo.",
+  "La adopté igual. Tardó un día entero en llegar hasta la puerta.",
+  "Le tiré la pelota el lunes, ¡y me la devolvió el jueves!",
+  "Suscribite, que ella llega en un ratito.",
+  "Una noche la encontré mirando el mar. Extrañaba a su mamá.",
+  "La llevé remando hasta una isla chiquita, pero no había nadie.",
+  "Y entonces, la isla se movió. ¡Y abrió un ojo enorme!",
+  "¡La isla entera era la mamá! Nos llevó de paseo por todo el mar. Despacito, claro.",
+  "Ahora todos quieren una tortuga. Y pensar que..."
+ ]
+}

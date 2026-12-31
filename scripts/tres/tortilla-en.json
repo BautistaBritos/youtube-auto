@@ -1,0 +1,30 @@
+{
+ "id": "tortilla-en",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "a",
+  "a n",
+  "i",
+  "u g",
+  "s",
+  "n a",
+  "i",
+  "r r"
+ ],
+ "lineas": [
+  "I left my Steal An Egg egg with my grandma.",
+  "It was worth a million coins. I said: watch it for five minutes.",
+  "I came back, and the kitchen smelled like omelet.",
+  "Grandma, no! That egg was worth a million!",
+  "And she whispered: don't yell, he just fell asleep.",
+  "He was on the couch, with a tiny hat and a scarf. The omelet was my lunch!",
+  "Then the egg cracked, a little creature came out, looked at her, and said: grandma?",
+  "Now he sleeps on her lap and won't even look at me. And all because..."
+ ]
+}
