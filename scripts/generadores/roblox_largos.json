@@ -95,5 +95,102 @@
     "Day 8: the last rule"
    ]
   }
+ },
+ "lava7": {
+  "partes": [
+   "pueblo9",
+   "lava",
+   "comes",
+   "flota",
+   "crece",
+   "perros",
+   "mandan",
+   "nombre",
+   "pueblo10"
+  ],
+  "es": {
+   "t": "7 días en el pueblo de Roblox donde el PISO ES LAVA",
+   "d": "Con Luna nos mudamos a un pueblo de Roblox donde nadie aguanta más de siete días. El primer día el piso es lava. El segundo, te convertís en lo que comés. Si mentís, flotás; si decís algo lindo, las cosas crecen; los perros cuentan todo... y el día 7, si dicen tu nombre, aparecés ahí. ¿Aguantaremos los siete días?",
+   "hs": "enestepueblo elpisoeslava inthistown brookhaven roleplay 7dias juegosderoblox",
+   "tg": "el piso es lava, el piso es lava roblox, en este pueblo roblox, 7 dias en roblox, brookhaven historia, pelicula de roblox, roblox pelicula completa, historias largas de roblox",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-lava7-3",
+      0.5,
+      0.42,
+      1.0
+     ],
+     [
+      "roblox/mini-lava7-1",
+      0.5,
+      0.36,
+      1.0
+     ],
+     [
+      "roblox/mini-lava7-2",
+      0.5,
+      0.3,
+      1.0
+     ]
+    ],
+    "texto": [
+     "¡NO TE BAJES!"
+    ]
+   },
+   "titulos": [
+    "Nadie aguanta más de 7 días",
+    "Día 1: el piso es lava",
+    "Día 2: te convertís en lo que comés",
+    "Día 3: si mentís, flotás",
+    "Día 4: lo lindo crece",
+    "Día 5: los perros hablan",
+    "Día 6: mandan los chicos",
+    "Día 7: dicen tu nombre y aparecés",
+    "Día 8: el pueblo vacío"
+   ]
+  },
+  "en": {
+   "t": "7 Days in the Roblox Town Where the FLOOR IS LAVA",
+   "d": "Luna and I moved to a Roblox town where nobody lasts more than seven days. On day one, the floor is lava. On day two, you turn into whatever you eat. If you lie, you float; if you say something nice, things grow; the dogs tell everybody everything... and on day 7, if someone says your name, you pop up right there. Will we make it through all seven days?",
+   "hs": "inthistown thefloorislava brookhaven roleplay 7days robloxgames",
+   "tg": "the floor is lava, floor is lava roblox, in this town roblox, 7 days in roblox, brookhaven story, roblox full movie, long roblox story, roblox town",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-lava7-3",
+      0.5,
+      0.42,
+      1.0
+     ],
+     [
+      "roblox/mini-lava7-1",
+      0.5,
+      0.36,
+      1.0
+     ],
+     [
+      "roblox/mini-lava7-2",
+      0.5,
+      0.3,
+      1.0
+     ]
+    ],
+    "texto": [
+     "DON'T GET DOWN!"
+    ]
+   },
+   "titulos": [
+    "Nobody lasts more than 7 days",
+    "Day 1: the floor is lava",
+    "Day 2: you turn into what you eat",
+    "Day 3: lie and you float",
+    "Day 4: kind words make things grow",
+    "Day 5: the dogs can talk",
+    "Day 6: kids are in charge",
+    "Day 7: they say your name, you pop up",
+    "Day 8: the empty town"
+   ]
+  }
  }
 }
