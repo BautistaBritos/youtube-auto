@@ -82,5 +82,14 @@
   "reemplaza": {
     "id": "yB_yy-wD2mI",
     "archivo": "scripts/done/stickman-es/2027-01-14-3d-sentinel-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "2fYGwDmLubw"
+    ],
+    "rendered_at": "2026-12-31T17:34:27Z",
+    "publish_at": {
+      "2fYGwDmLubw": "2027-01-06T00:00:00Z"
+    }
   }
 }
