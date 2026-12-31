@@ -313,5 +313,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2026-12-31T03:42:27Z",
+    "duration": 511.561,
+    "video_id": "P0lxPC_L83w",
+    "publish_at": {
+      "P0lxPC_L83w": "2027-01-03T15:00:00Z"
+    }
+  }
 }
