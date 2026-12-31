@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2026-12-31 · 👍1 · «Es la prima de la mamá de CLAUDIA S» — en [Anastasia: la mujer que engañó al mundo durante 60 años #sho](https://youtu.be/w8K5lErdCf8)
 - **misterios-es** 2026-12-31 · 👍0 · «¿Vos le hubieras creído?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [Anastasia: la mujer que engañó al mundo durante 60 años #sho](https://youtu.be/w8K5lErdCf8)
 - **anime-en** 2026-12-31 · 👍0 · «From the movie monkey King» — en [Goku Came From a 400-Year-Old Book: The Monkey King #shorts](https://youtu.be/bb-0Lw5Iohc)
