@@ -1,0 +1,87 @@
+{
+  "id": "2027-01-06-3d-minerosc-es",
+  "channel": "stickman-es",
+  "engine": "tres",
+  "title": "¿Cuánto durarías atrapado bajo tierra? 33 mineros, 69 días",
+  "description": "El 5 de agosto de 2010 se derrumbó la mina San José, en el desierto de Atacama, Chile, y 33 mineros quedaron atrapados a unos 700 metros. Racionaron la comida: dos cucharadas de atún, un sorbo de leche y una galleta cada 48 horas. A los 17 días una sonda llegó hasta ellos y ataron un papel: «Estamos bien en el refugio, los 33». El 13 de octubre salieron todos vivos en la cápsula Fénix, de a uno, después de 69 días. Escenas recreadas con muñecos 3D.",
+  "comment_q": "¿Qué sería lo primero que comerías al salir?",
+  "hashtags": [
+    "#33mineros",
+    "#chile",
+    "#mina",
+    "#rescate",
+    "#supervivencia",
+    "#historiareal",
+    "#datoscuriosos",
+    "#cuantodurarias",
+    "#stickman",
+    "#historia",
+    "#datoscuriosos",
+    "#sabiasque",
+    "#curiosidades",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "33 mineros",
+    "mineros de chile",
+    "mina san jose",
+    "rescate de los 33",
+    "capsula fenix",
+    "estamos bien en el refugio los 33",
+    "atrapados bajo tierra",
+    "copiapo",
+    "atacama",
+    "cuanto durarias",
+    "historia real",
+    "datos curiosos",
+    "stickman vs la historia",
+    "historia",
+    "curiosidades historicas",
+    "sabias que",
+    "historia en un minuto",
+    "datos historicos",
+    "historia universal",
+    "cultura general",
+    "animacion",
+    "historia divertida",
+    "shorts de historia"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "¿Cuánto durarías atrapado bajo tierra? 33 mineros, 69 días",
+      "hook": "¡69 DÍAS ABAJO!",
+      "description": "El 5 de agosto de 2010 se derrumbó la mina San José, en el desierto de Atacama, Chile, y 33 mineros quedaron atrapados a unos 700 metros. Racionaron la comida: dos cucharadas de atún, un sorbo de leche y una galleta cada 48 horas. A los 17 días una sonda llegó hasta ellos y ataron un papel: «Estamos bien en el refugio, los 33». El 13 de octubre salieron todos vivos en la cápsula Fénix, de a uno, después de 69 días. Escenas recreadas con muñecos 3D.",
+      "comment_q": "¿Qué sería lo primero que comerías al salir?",
+      "escena": "mineros",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+25%"
+      ],
+      "lineas": [
+        "¿Cuánto durarías atrapado bajo tierra?",
+        "Chile, dos mil diez. Una mina se derrumba, y treinta y tres mineros quedan a setecientos metros.",
+        "Afuera, nadie sabe si están vivos. Y adentro, casi no hay comida.",
+        "Cada dos días comen dos cucharadas de atún, un trago de leche y una galletita.",
+        "Así aguantan diecisiete días. Hasta que un taladro atraviesa el techo.",
+        "Y le atan un papel: Estamos bien en el refugio, los treinta y tres.",
+        "Suscribite, que falta lo más difícil: sacarlos.",
+        "Bajaron una cápsula de cincuenta y cuatro centímetros. ¡Subían de a uno!",
+        "Y después de sesenta y nueve días, ¡salieron los treinta y tres, vivos!",
+        "¿Qué comerías primero al salir? Comentalo.",
+        "Ahora apagá la luz, y pensalo:"
+      ],
+      "credits": []
+    }
+  ],
+  "serie": {
+    "name": "¿Cuánto durarías?",
+    "n": 21
+  },
+  "publish_at": "2027-01-06T18:45:00Z",
+  "reemplaza": {
+    "id": "2GPrW5-nVwo",
+    "archivo": "scripts/done/stickman-es/2027-01-15-3d-mineros-es.json"
+  }
+}

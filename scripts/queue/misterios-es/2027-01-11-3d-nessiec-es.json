@@ -1,0 +1,85 @@
+{
+  "id": "2027-01-11-3d-nessiec-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "La foto más famosa del Lago Ness era un submarino de juguete",
+  "description": "La «foto del cirujano» salió en el Daily Mail el 21 de abril de 1934 y se volvió la imagen más famosa del monstruo del Lago Ness. En los años noventa, Christian Spurling, hijastro del cazador Marmaduke Wetherell, contó que era un submarino de juguete con cabeza y cuello de masilla: una venganza contra el diario, después del papelón de las huellas de hipopótamo. Fotos: M. A. Wetherell y dibujo de prensa de 1934 (dominio público); castillo de Urquhart: Sam Fentress (CC BY-SA 2.0); lago: Gregory J. Kingsley (CC BY-SA 3.0); vista aérea: Bmazerolles (CC BY 4.0); mapa: Eric Gaba y NordNordWest (CC BY-SA 3.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+  "comment_q": "¿Vos creés que hay algo en el fondo del Lago Ness?",
+  "hashtags": [
+    "#nessie",
+    "#lagoness",
+    "#monstruo",
+    "#misterio",
+    "#escocia",
+    "#historia",
+    "#engaños",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "monstruo del lago ness",
+    "nessie",
+    "lago ness",
+    "foto del cirujano",
+    "foto de nessie",
+    "foto falsa",
+    "marmaduke wetherell",
+    "christian spurling",
+    "escocia",
+    "misterios resueltos",
+    "daily mail 1934",
+    "misterios de la historia",
+    "casos reales",
+    "historia real",
+    "lo que oculto la historia",
+    "misterios",
+    "historia",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "La foto más famosa del Lago Ness era un submarino de juguete",
+      "hook": "¡UN JUGUETE!",
+      "description": "La «foto del cirujano» salió en el Daily Mail el 21 de abril de 1934 y se volvió la imagen más famosa del monstruo del Lago Ness. En los años noventa, Christian Spurling, hijastro del cazador Marmaduke Wetherell, contó que era un submarino de juguete con cabeza y cuello de masilla: una venganza contra el diario, después del papelón de las huellas de hipopótamo. Fotos: M. A. Wetherell y dibujo de prensa de 1934 (dominio público); castillo de Urquhart: Sam Fentress (CC BY-SA 2.0); lago: Gregory J. Kingsley (CC BY-SA 3.0); vista aérea: Bmazerolles (CC BY 4.0); mapa: Eric Gaba y NordNordWest (CC BY-SA 3.0), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+      "comment_q": "¿Vos creés que hay algo en el fondo del Lago Ness?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+20%"
+      ],
+      "lineas": [
+        "La foto más famosa del Lago Ness era un juguete.",
+        "Mil novecientos treinta y tres. Un diario contrata a un cazador, para encontrar al monstruo.",
+        "Y encuentra huellas enormes. Pero un museo las revisa: eran de una pata de hipopótamo disecada.",
+        "El cazador queda en ridículo. Y decide vengarse.",
+        "Su hijastro toma un submarino de juguete, y le pega una cabeza de masilla.",
+        "Suscribite, porque el truco engañó al mundo.",
+        "Un médico respetado presenta la foto. El diario la publica, y millones la creen.",
+        "Sesenta años después, el hijastro contó la verdad.",
+        "Algunos dudan. Pero al monstruo, nadie lo encontró.",
+        "¿Vos creés que hay algo ahí abajo? Comentalo.",
+        "Pero antes de contestar, acordate:"
+      ],
+      "credits": [],
+      "plan": "nessie-c"
+    }
+  ],
+  "publish_at": "2027-01-11T21:00:00Z",
+  "reemplaza": {
+    "id": "9i0t7UAAQF8",
+    "archivo": "scripts/done/misterios-es/2027-01-11-3d-nessie-es.json"
+  }
+}
