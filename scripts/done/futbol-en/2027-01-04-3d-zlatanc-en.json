@@ -77,5 +77,14 @@
   "reemplaza": {
     "id": "zV5QppJ6NYg",
     "archivo": "scripts/done/futbol-en/2027-01-13-3d-zlatan-en.json"
+  },
+  "result": {
+    "short_ids": [
+      "D0bvgpeZ9B8"
+    ],
+    "rendered_at": "2026-12-31T09:18:47Z",
+    "publish_at": {
+      "D0bvgpeZ9B8": "2027-01-04T20:00:00Z"
+    }
   }
 }
