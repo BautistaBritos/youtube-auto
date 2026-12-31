@@ -79,5 +79,14 @@
   "reemplaza": {
     "id": "eDXq_EHLr_M",
     "archivo": "scripts/done/misterios-es/2026-12-30-3d-alcatraz-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "BHbZnJwVNoA"
+    ],
+    "rendered_at": "2026-12-31T08:37:12Z",
+    "publish_at": {
+      "BHbZnJwVNoA": "2027-01-09T21:00:00Z"
+    }
   }
 }
