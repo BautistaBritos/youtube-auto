@@ -1,145 +1,145 @@
-# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-29T22:29Z
+# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-31T18:56Z
 
 ## futbol
-- x5442.5 su canal · 5,562,257 vistas · 3,340 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
-- x3124.3 su canal · 1,618,405 vistas · 3,910 subs · PT31S · [Ronaldo vs Messi. 🇵🇹🇦🇷 #football #edit #funny #viral #fyp #shorts #trending #ronaldo #messi](https://youtu.be/FlRxTSE7_Vs) — waddle
-- x2949.5 su canal · 2,442,227 vistas · 3,000 subs · PT14S · [Ronaldo Messi and Neymar trend ](https://youtu.be/0K3JC8wmgsc) — CaptainFries
-- x2245.4 su canal · 2,036,608 vistas · 2,880 subs · PT15S · [Cristiano Jr vs Thiago Messi: 👇#cristianojr #thiagomessi #ronaldo #messi #footballmemes  #aivideo](https://youtu.be/l1uIls-zsEs) — Abirarainfo 
-- x1590.4 su canal · 3,611,840 vistas · 4,220 subs · PT1M41S · [Tim Tebow & the John 3:16 Miracle Game!](https://youtu.be/xq0cpO5paLw) — TebowFoundationHope
-- x766.3 su canal · 1,125,735 vistas · 1,930 subs · PT2M51S · [Ronaldo Nazario tragic story with deep #football #shorts #viral #trending](https://youtu.be/NeSQXoF9tvo) — football recap
-- x690.9 su canal · 1,376,327 vistas · 1,310 subs · PT2M23S · [El mejor once de la historia analizado por la IA](https://youtu.be/mRODg5JoCig) — NEXIA
-- x189.4 su canal · 1,663,281 vistas · 919 subs · PT44S · [Football Stadium! #shorts](https://youtu.be/tDOmsl6dBn0) — Hipto Animation 
-- x153.0 su canal · 4,552,674 vistas · 8,580 subs · PT1M · [Real Madrid vs Barcelona: La verdad de los trofeos 🏆🔥 #laliga #championsleague #clasico](https://youtu.be/xVMB1pXbihI) — Desclasificadooo
-- x114.5 su canal · 2,489,102 vistas · 7,140 subs · PT43S · [Messi's reaction to Ronaldo's absence at Tevez's farewell game! ❤️🥹](https://youtu.be/8L6_FOyVw4k) — CR7 Vault
-- x94.6 su canal · 2,608,686 vistas · 7,620 subs · PT1M6S · [Solo René Higuita podía hacer esto 🤯 #futbol #higuita #shorts](https://youtu.be/7gHXfyIsAp4) — Pibe Clips 3D
-- x65.6 su canal · 1,390,039 vistas · 6,180 subs · PT58S · [Creamos al jugador PERFECTO con Messi y Cristiano 🧬 #shorts](https://youtu.be/7OL6-H7vqTg) — Datos90 Futbol
-- x51.8 su canal · 637,571 vistas · 2,250 subs · PT1M24S · [Lo llamaron «indígena» como insulto… y es bicampeón 🏆 Huiqui  #ligamx #futbol](https://youtu.be/5gD_Gm3HUHQ) — Quinielavip Noticias
-- x40.1 su canal · 674,350 vistas · 4,480 subs · PT1M12S · [Los 5 mejores goles en la historia de los Mundiales](https://youtu.be/84J2GSwb9Qs) — ADN Futbolero
-- x33.8 su canal · 937,022 vistas · 1,220 subs · PT31S · [Football Players Are NOT Allowed to Wear These?! 😳⚽ #football #shorts #footballfacts](https://youtu.be/G--QMDNe_Mw) — BALLiq
-- x33.7 su canal · 1,072,402 vistas · 4,210 subs · PT50S · [El origen de la Panenka: el penalti que cambió la historia 🤯#panenka  #futbol #historiadelfutbol](https://youtu.be/Z3c6k_k6CeA) — Noventa Al Revés
-- x30.6 su canal · 885,270 vistas · 8,440 subs · PT2M51S · [Los equipos que JAMÁS han descendido ⚽ #shorts](https://youtu.be/l6FDOJNUirY) — Balón Filtrado
-- x30.0 su canal · 901,680 vistas · 8,840 subs · PT1M38S · [#futebol #curiosidades #sergioramos](https://youtu.be/qeBGrNtru04) — Caius_B Shorts
-- x28.8 su canal · 619,152 vistas · 948 subs · PT51S · [Ian Wright's Story About Having No Money to Get Home](https://youtu.be/8YoJEBu_MYc) — PitchStories
-- x25.8 su canal · 621,039 vistas · 7,310 subs · PT36S · [Neymar Has Scored Goals With THESE Body Parts! 🤯](https://youtu.be/p_czdlNFwt8) — Fact-ZenX
-- x22.0 su canal · 842,400 vistas · 2,000 subs · PT24S · [Es tan alto que Haaland parece pequeño 😳⚽ #shorts](https://youtu.be/iroozdqUMFs) — Don Churrito
-- x21.5 su canal · 793,081 vistas · 3,710 subs · PT1M2S · [Lev Yashin: el único arquero que ganó el Balón de Oro](https://youtu.be/9JeHGD2EpWA) — Total90
-- x20.5 su canal · 568,463 vistas · 3,490 subs · PT26S · [🥶🔥Yamal vs Messi vs Ronaldo Signing Price💸🤯#ytshorts​ #Messi​ #Ronaldo​ #Yamal​ #Football​ ​ #jersey](https://youtu.be/hpLkhLDskXo) — SR SONU
-- x19.2 su canal · 630,577 vistas · 2,320 subs · PT31S · [El secreto del área ⚽](https://youtu.be/HdXR6w3yhqQ) — ahorayalosabesen60
-- x16.9 su canal · 1,316,764 vistas · 8,170 subs · PT1M1S · [Lawrence Taylor Was So Dominant He Forgot Team Names (Bill Burr Story) 🤣 #nfl #shorts](https://youtu.be/eELM3h4Ou8w) — Beyond The Scoreboard
-- x15.0 su canal · 3,531,884 vistas · 8,370 subs · PT19S · [Emilly pode entrar na piscina? 💰🏊‍♀️ Messi 🔥 Cristiano 🧊 Léozinho 💛](https://youtu.be/jdGTe-Jkc0g) — Hellenzinha :)
-- x14.9 su canal · 1,134,164 vistas · 1,180 subs · PT1M11S · [Real Story of Reverse Swing in Cricket](https://youtu.be/BWF49RmPXKc) — Cricketholic
-- x8.9 su canal · 578,209 vistas · 8,550 subs · PT33S · [The Science Behind Football's Most Impossible Goal #shorts](https://youtu.be/31cRiK8SNnc) — Elevenkikz
-- x3.6 su canal · 977,661 vistas · 3,890 subs · PT2M16S · [Las 5 humillaciones más grandes de selecciones 😳⚽](https://youtu.be/9R7fa06Dn5g) — kokefut
-- 611,555 vistas · 3,350 subs · PT1H18M4S · [Noah Lunsi (pro Messi) face à 10 pro CR7](https://youtu.be/eX8G9R8nlxk) — Distraxion
+- x5437.6 su canal · 5,562,678 vistas · 3,330 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
+- x3142.9 su canal · 2,693,505 vistas · 3,290 subs · PT14S · [Ronaldo Messi and Neymar trend ](https://youtu.be/0K3JC8wmgsc) — CaptainFries
+- x2253.1 su canal · 2,054,835 vistas · 3,020 subs · PT15S · [Cristiano Jr vs Thiago Messi: 👇#cristianojr #thiagomessi #ronaldo #messi #footballmemes  #aivideo](https://youtu.be/l1uIls-zsEs) — Abirarainfo 
+- x765.3 su canal · 1,125,769 vistas · 1,930 subs · PT2M51S · [Ronaldo Nazario tragic story with deep #football #shorts #viral #trending](https://youtu.be/NeSQXoF9tvo) — football recap
+- x721.9 su canal · 1,683,716 vistas · 1,590 subs · PT2M23S · [El mejor once de la historia analizado por la IA](https://youtu.be/mRODg5JoCig) — NEXIA
+- x406.0 su canal · 1,755,757 vistas · 1,940 subs · PT53S · [Messi vs. Cristiano sin penales. ¿Quién tiene más goles?](https://youtu.be/Wa470erTup4) — Super Mega Sorprendente
+- x256.9 su canal · 594,426 vistas · 9,380 subs · PT1M7S · [Top 5 4 3 2 1 #football information Ronaldo](https://youtu.be/xOCYoe3K1Co) — Ronaldo genius
+- x244.6 su canal · 5,632,374 vistas · 7,940 subs · PT52S · [Normal Players VS The Ultimate GOAT! 🐐 #shorts #football #footballshorts #cristianoronaldo #cr7](https://youtu.be/74LbZalvI8c) — DribX
+- x155.2 su canal · 1,150,270 vistas · 2,790 subs · PT1M40S · [Ronaldo Took Messi to Court. The Judge Picked a Side. #ronaldo #messi #shorts #goat #soccer](https://youtu.be/pAZjAHHBEwk) — IdeasInMotion
+- x121.2 su canal · 1,420,382 vistas · 5,400 subs · PT35S · [Ronaldo and Messi are having a race. Who will win? #ronaldo #cr7](https://youtu.be/PQN_S-NAJMg) — Clubhouse Chaos
+- x88.8 su canal · 2,595,290 vistas · 8,310 subs · PT43S · [Messi's reaction to Ronaldo's absence at Tevez's farewell game! ❤️🥹](https://youtu.be/8L6_FOyVw4k) — CR7 Vault
+- x87.6 su canal · 2,670,572 vistas · 7,960 subs · PT1M6S · [Solo René Higuita podía hacer esto 🤯 #futbol #higuita #shorts](https://youtu.be/7gHXfyIsAp4) — Pibe Clips 3D
+- x69.2 su canal · 887,502 vistas · 8,530 subs · PT2M51S · [Los equipos que JAMÁS han descendido ⚽ #shorts](https://youtu.be/l6FDOJNUirY) — Balón Filtrado
+- x45.2 su canal · 1,501,016 vistas · 2,000 subs · PT1M34S · [POV: Te despiertas siendo Bellingham 👀😍 #futbol #shorts # #pov #bellingham](https://youtu.be/VrK7mIoemx8) — Una historia que contar IA
+- x40.4 su canal · 1,508,123 vistas · 9,210 subs · PT58S · [Creamos al jugador PERFECTO con Messi y Cristiano 🧬 #shorts](https://youtu.be/7OL6-H7vqTg) — Datos90 Futbol
+- x34.2 su canal · 1,002,929 vistas · 1,370 subs · PT31S · [Football Players Are NOT Allowed to Wear These?! 😳⚽ #football #shorts #footballfacts](https://youtu.be/G--QMDNe_Mw) — BALLiq
+- x30.7 su canal · 1,100,449 vistas · 3,760 subs · PT31S · [Football Match Thousands Of Feet In The Air?! 😱⚽ #football #shortsfeed #shorts](https://youtu.be/1-dTZZufm5o) — FactPm
+- x30.1 su canal · 903,763 vistas · 8,900 subs · PT1M38S · [#futebol #curiosidades #sergioramos](https://youtu.be/qeBGrNtru04) — Caius_B Shorts
+- x30.0 su canal · 513,033 vistas · 3,940 subs · PT40S · [Why Is Ronaldo's 1,000 Goal Milestone So Important?](https://youtu.be/uvE0xXr5efw) — Rounak Mahto
+- x22.8 su canal · 685,436 vistas · 1,130 subs · PT51S · [Ian Wright's Story About Having No Money to Get Home](https://youtu.be/8YoJEBu_MYc) — PitchStories
+- x22.6 su canal · 575,705 vistas · 4,590 subs · PT1M3S · [El balón tiene que cruzar la línea ENTERO ⚽ #construccion #juegos #ingenieria #diversion #sabiasque](https://youtu.be/uNL6GzKRC_0) — Ladrillo a ladrillo
+- x22.0 su canal · 845,564 vistas · 2,260 subs · PT24S · [Es tan alto que Haaland parece pequeño 😳⚽ #shorts](https://youtu.be/iroozdqUMFs) — Don Churrito
+- x21.4 su canal · 793,293 vistas · 4,390 subs · PT1M2S · [Lev Yashin: el único arquero que ganó el Balón de Oro](https://youtu.be/9JeHGD2EpWA) — Total90
+- x19.4 su canal · 1,519,695 vistas · 8,440 subs · PT1M1S · [Lawrence Taylor Was So Dominant He Forgot Team Names (Bill Burr Story) 🤣 #nfl #shorts](https://youtu.be/eELM3h4Ou8w) — Beyond The Scoreboard
+- x19.3 su canal · 579,363 vistas · 1,130 subs · PT54S · [Ben Foster's Hilarious Story About Being Broke at Man United 😂](https://youtu.be/6rp68-ufLfg) — PitchStories
+- x18.0 su canal · 633,888 vistas · 2,590 subs · PT31S · [El secreto del área ⚽](https://youtu.be/HdXR6w3yhqQ) — ahorayalosabesen60
+- x15.9 su canal · 529,881 vistas · 1,530 subs · PT1M40S · [¿Cómo un nombre escrito con tiza se convirtió en el dorsal de la camiseta?](https://youtu.be/bix_2ghM3Pg) — El Taller del Fútbol
+- x13.0 su canal · 1,072,435 vistas · 4,830 subs · PT50S · [El origen de la Panenka: el penalti que cambió la historia 🤯#panenka  #futbol #historiadelfutbol](https://youtu.be/Z3c6k_k6CeA) — Noventa Al Revés
+- x12.5 su canal · 616,789 vistas · 9,220 subs · PT8S · [O cruzamento foi perfeito, a finalização foi ainda melhor 🤯 #curiosidades](https://youtu.be/FyoNwgI9L1w) — DaniGol
+- x4.9 su canal · 1,659,435 vistas · 5,230 subs · PT28S · [1 In 1,000,000 Moments 🥶](https://youtu.be/tkS-t7Z19eM) — Golaza
 
 ## misterios
-- x1728.9 su canal · 1,708,172 vistas · 2,600 subs · PT2M30S · [Rare Historical Photos That Bring History to Life](https://youtu.be/99QLvoACX_M) — NK docs
-- x1400.4 su canal · 649,790 vistas · 755 subs · PT16S · [In 1886, Karl Benz built the first car #history #facts #autofacts](https://youtu.be/oq6yoMz2T20) — D Gray
-- x1208.4 su canal · 713,584 vistas · 3,030 subs · PT1M45S · [Why Do Birds Never Fly Over Jagannath Temple? 😱 | The Mysterious Secret of Puri Temple!](https://youtu.be/kb7QEZZ_bfc) — KAALCHARA
-- x867.0 su canal · 975,322 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
-- x675.7 su canal · 1,047,355 vistas · 8,650 subs · PT2M54S · [You are Alive Today Because of Dr. Yellapragada Subbarow #history #facts #motivation #indianhistory](https://youtu.be/FreBDSsqRVQ) — खोऽनन्तः
-- x565.2 su canal · 876,126 vistas · 8,650 subs · PT2M52S · [Why he Burned Bones Secretly | 1893 Midnight Raid #history #facts #indianhistory #motivation #shorts](https://youtu.be/JjiYVOqvExY) — खोऽनन्तः
-- x546.6 su canal · 2,038,790 vistas · 4,300 subs · PT11S · [greek mythology ~ 🌀🔐 | #history #mythology #facts](https://youtu.be/MMUSx9dWcPs) — Magic of Medea.x
-- x531.8 su canal · 1,072,156 vistas · 3,920 subs · PT2M10S · [Egypt’s Hidden Underground Mystery: What Lies Beneath Giza? 😱 #egypt #history #shorts](https://youtu.be/s85_JDOFRTU) — AR Uncovered 
-- x489.9 su canal · 1,126,842 vistas · 1,620 subs · PT1M3S · [The Ontonagon Boulder](https://youtu.be/7aQc5Vo85L4) — States Before Humans
-- x475.5 su canal · 9,920,065 vistas · 8,910 subs · PT1M28S · [Why Did Enemies Stop Shooting on Christmas Eve?](https://youtu.be/Y8dzUymjEQg) — Problem Forge
-- x424.4 su canal · 3,091,056 vistas · 4,710 subs · PT1M6S · [Why This Indian Surgeon Put a Wax Nose on a Man’s Forehead 😳](https://youtu.be/d57_PHBSl8g) — Inkframe
-- x393.7 su canal · 814,455 vistas · 3,690 subs · PT1M48S · [Did You Know This Queen Defeated the East India Company? 🤯 #VeluNachiyar #HistoryFacts #Shorts](https://youtu.be/LBthlcD-lQw) — PixaForge Studio
-- x386.7 su canal · 654,323 vistas · 5,110 subs · PT1M59S · [El papá que nunca se bajó de la moto 🏍️ (historia real)](https://youtu.be/N8t92kxYHI4) — Shorto
-- x306.2 su canal · 1,083,486 vistas · 921 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
-- x300.7 su canal · 1,060,350 vistas · 5,810 subs · PT2M16S · [Historical toys #history #america #historia #facts #historical #film #didyouknow](https://youtu.be/y9ij9Xin3T8) — Tact History
-- x287.4 su canal · 1,993,747 vistas · 2,170 subs · PT1M40S · [British vs Jaat King #3danimation #3d #indianhistory #historyfacts #history #jaat](https://youtu.be/ZIcRoIX7a2g) — RONITOPEDIA
-- x214.5 su canal · 2,233,582 vistas · 1,930 subs · PT21S · [Why the Nails Didn't Go Through Jesus's Palms (3D) ✝️](https://youtu.be/vTSV2Rpq418) — Biblical Engineering
-- x208.8 su canal · 921,709 vistas · 7,000 subs · PT28M45S · [Mystery of the Lost Desert City and the Team After It | True Story](https://youtu.be/dM3ZkH8YS7M) — TenXplore
-- x169.9 su canal · 749,857 vistas · 7,000 subs · PT27M23S · [Whydah Gally: The Lost Pirate Treasure Mystery | True Story](https://youtu.be/96kxon68Ny4) — TenXplore
-- x138.1 su canal · 743,136 vistas · 4,980 subs · PT1M21S · [OpenAI Claims to Have Solved a Mystery About π and e](https://youtu.be/c_oevB06Yjo) — Dirac
-- x136.3 su canal · 1,372,504 vistas · 1,670 subs · PT1M57S · [Why Nazi Germany Had to Surrender Twice in 48 Hours #shorts](https://youtu.be/xaBKJOVBQCk) — Wartime History
-- x109.2 su canal · 1,681,018 vistas · 2,650 subs · PT44S · [Bhāgabhadra | Kings of Magadha Ep 15](https://youtu.be/UDIYANk3ueA) — Itihāsa | इतिहास
-- x95.7 su canal · 808,376 vistas · 603 subs · PT59S · [Why a Village Planted Corn to Get a Church](https://youtu.be/QwkFLQ80n3g) — factToonery
-- x77.3 su canal · 1,110,430 vistas · 2,830 subs · PT14M47S · [సంగమేశ్వరాలయం  యొక్క పూర్తి చరిత్ర |  సప్త నదీ సంగమం  |  Sangameshwara Temple Mystery  | kurnool](https://youtu.be/WsvX1AnHIeA) — THEJ DARPAN
-- x73.7 su canal · 765,875 vistas · 5,820 subs · PT1M3S · [Why This Princess Refused to Wear Saris #IndianRoyalty #HistoryFacts #FashionIcon](https://youtu.be/Iyw1kcMqnhs) — Elegance Evil
-- x38.1 su canal · 1,343,314 vistas · 7,930 subs · PT8S · [The universe is almost 14 billion years old. And we're just a tiny moment in its history. #facts](https://youtu.be/U6PcKLU_IaE) — FactVault
-- x36.3 su canal · 3,715,738 vistas · 6,420 subs · PT39S · [Why Ancient People Drank Beer Through Straws #shorts](https://youtu.be/bUAyP0iFM9A) — Wild Clippings
-- x17.7 su canal · 627,772 vistas · 4,030 subs · PT1M32S · [The Family Fight That Cut Charlemagne's Empire 👑🗺️  #history #europe #france #germany #shorts](https://youtu.be/G0xrHTOF4EE) — Geo Cartovia
-- x9.1 su canal · 1,615,099 vistas · 6,900 subs · PT18M34S · [Historical Photos That Scientists Can't Explain](https://youtu.be/qYlxPxrllzQ) — Mystery Robot
-- 2,843,047 vistas · 1,260 subs · PT52S · [Ye Mandir ULTA Bana Tha 😳 Upar Se Neeche! | Kailasa Temple Ellora](https://youtu.be/sCmn6T2vKL0) — DevTatva
+- x6365.1 su canal · 636,505 vistas · 305 subs · PT56S · [He Invented Unbreakable Glass—So the Emperor Killed Him #shorts #history #facts](https://youtu.be/mM6TRvet0xU) — Designed On Purpose
+- x2139.1 su canal · 2,136,934 vistas · 3,250 subs · PT2M30S · [Rare Historical Photos That Bring History to Life](https://youtu.be/99QLvoACX_M) — NK docs
+- x1475.1 su canal · 3,515,195 vistas · 7,150 subs · PT1M28S · [What happened on December 29 #december29 #mystery](https://youtu.be/h9kk-m-WTcA) — ROBLOX_E
+- x1252.4 su canal · 741,438 vistas · 3,090 subs · PT1M45S · [Why Do Birds Never Fly Over Jagannath Temple? 😱 | The Mysterious Secret of Puri Temple!](https://youtu.be/kb7QEZZ_bfc) — KAALCHAKRA (  कालचक्र  )
+- x863.2 su canal · 975,419 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
+- x650.2 su canal · 1,079,730 vistas · 8,860 subs · PT2M54S · [You are Alive Today Because of Dr. Yellapragada Subbarow #history #facts #motivation #indianhistory](https://youtu.be/FreBDSsqRVQ) — खोऽनन्तः
+- x534.8 su canal · 887,991 vistas · 8,860 subs · PT2M52S · [Why he Burned Bones Secretly | 1893 Midnight Raid #history #facts #indianhistory #motivation #shorts](https://youtu.be/JjiYVOqvExY) — खोऽनन्तः
+- x459.1 su canal · 1,083,846 vistas · 8,760 subs · PT1M59S · [El papá que nunca se bajó de la moto 🏍️ (historia real)](https://youtu.be/N8t92kxYHI4) — Shorto
+- x392.3 su canal · 839,554 vistas · 3,760 subs · PT1M48S · [Did You Know This Queen Defeated the East India Company? 🤯 #VeluNachiyar #HistoryFacts #Shorts](https://youtu.be/LBthlcD-lQw) — PixaForge Studio
+- x318.0 su canal · 1,140,238 vistas · 6,110 subs · PT2M16S · [Historical toys #history #america #historia #facts #historical #film #didyouknow](https://youtu.be/y9ij9Xin3T8) — Tact History
+- x313.7 su canal · 2,343,015 vistas · 2,140 subs · PT21S · [Why the Nails Didn't Go Through Jesus's Palms (3D) ✝️](https://youtu.be/vTSV2Rpq418) — Biblical Engineering
+- x309.7 su canal · 1,220,653 vistas · 8,530 subs · PT2M9S · [Kuthodari: The Mystery of the Milk River! #shorts](https://youtu.be/ZzMG9jyHRMI) — ShivAsh
+- x308.1 su canal · 1,092,830 vistas · 932 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
+- x275.1 su canal · 2,101,668 vistas · 3,100 subs · PT44S · [Bhāgabhadra | Kings of Magadha Ep 15](https://youtu.be/UDIYANk3ueA) — Itihāsa | इतिहास
+- x240.6 su canal · 2,540,968 vistas · 1,400 subs · PT6S · [True story 🤭](https://youtu.be/eKIjeJT4S3U) — Shelley Lynn
+- x234.3 su canal · 948,467 vistas · 767 subs · PT46S · [What If Every Country Could Bring Back One Dead Leader?  #history #facts #animation #maps #europe](https://youtu.be/tvWJAMIgo_g) — Historical Horse 
+- x225.7 su canal · 3,241,046 vistas · 5,360 subs · PT1M6S · [Why This Indian Surgeon Put a Wax Nose on a Man’s Forehead 😳](https://youtu.be/d57_PHBSl8g) — Inkframe
+- x221.2 su canal · 995,666 vistas · 7,490 subs · PT28M45S · [Mystery of the Lost Desert City and the Team After It | True Story](https://youtu.be/dM3ZkH8YS7M) — TenXplore
+- x205.1 su canal · 2,198,391 vistas · 2,210 subs · PT59S · [This Pond Had No Bottom. Then Four Farmers Bought a Pump.](https://youtu.be/LIE3YKIOzWM) — Florin Studio
+- x190.0 su canal · 641,763 vistas · 475 subs · PT1M12S · [Why Japanese School Uniforms Look Like Sailor Suits](https://youtu.be/JiTUIMGPmeY) — Sir Toons
+- x101.0 su canal · 764,085 vistas · 5,190 subs · PT1M21S · [OpenAI Claims to Have Solved a Mystery About π and e](https://youtu.be/c_oevB06Yjo) — Dirac
+- x85.8 su canal · 2,051,279 vistas · 2,660 subs · PT1M40S · [British vs Jaat King #3danimation #3d #indianhistory #historyfacts #history #jaat](https://youtu.be/ZIcRoIX7a2g) — RONITOPEDIA
+- x80.5 su canal · 824,169 vistas · 5,980 subs · PT1M3S · [Why This Princess Refused to Wear Saris #IndianRoyalty #HistoryFacts #FashionIcon](https://youtu.be/Iyw1kcMqnhs) — Elegance Evil
+- x58.3 su canal · 935,531 vistas · 715 subs · PT59S · [Why a Village Planted Corn to Get a Church](https://youtu.be/QwkFLQ80n3g) — factToonery
+- x38.1 su canal · 1,343,743 vistas · 7,910 subs · PT8S · [The universe is almost 14 billion years old. And we're just a tiny moment in its history. #facts](https://youtu.be/U6PcKLU_IaE) — FactVault
+- x34.9 su canal · 697,880 vistas · 1,410 subs · PT1M9S · [⚔️ एक गुप्त संदेश ने पचास साल पुरानी सत्ता को चुनौती दे दी!#Shorts#History#War#Facts#Mystery](https://youtu.be/PYwNFGMglNU) — Mr.Unfiltered
+- x16.8 su canal · 3,970,100 vistas · 7,330 subs · PT1M32S · [Why Did the Soviets Plug the Biggest Lake in the World? 🕳️🌊](https://youtu.be/y3Zmi_gbgPg) — Masticka
+- x16.2 su canal · 643,518 vistas · 4,180 subs · PT1M32S · [The Family Fight That Cut Charlemagne's Empire 👑🗺️  #history #europe #france #germany #shorts](https://youtu.be/G0xrHTOF4EE) — Geo Cartovia
+- x9.0 su canal · 1,639,860 vistas · 7,090 subs · PT18M34S · [Historical Photos That Scientists Can't Explain](https://youtu.be/qYlxPxrllzQ) — Mystery Robot
+- 2,958,806 vistas · 1,320 subs · PT52S · [Ye Mandir ULTA Bana Tha 😳 Upar Se Neeche! | Kailasa Temple Ellora](https://youtu.be/sCmn6T2vKL0) — DevTatva
 
 ## stickman
-- x886.7 su canal · 856,559 vistas · 4,520 subs · PT1M27S · [¿Sobrevivirías a un día en los 80?](https://youtu.be/K7GcUbOuTLQ) — Lo Que Tuvimos
-- x670.9 su canal · 67,093 vistas · 125 subs · PT1M20S · [Dobló su rifle... y esto fue lo que pasó 🤯 #stickman](https://youtu.be/-_Sc-p5LjiM) — Zonastick
-- x638.3 su canal · 917,490 vistas · 3,510 subs · PT18S · [Ultra Realistic Horror Minecraft RTX 5090: How Long Can You Survive?](https://youtu.be/G68nJLMttn8) — Caarbo
-- x306.2 su canal · 1,083,486 vistas · 921 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
-- x291.9 su canal · 1,800,950 vistas · 1,180 subs · PT1M40S · [They Laughed at Him Because They Lived on an Island 🌊 #stickman #history #stickmananimation](https://youtu.be/z1WA9B0Fj_U) — One More Story
-- x216.4 su canal · 523,219 vistas · 1,180 subs · PT9M43S · [¿Sobreviviría el Cachalote en Cada Océano Prehistórico?](https://youtu.be/l7UBvIUHn0Q) — PrehistoriaExtrema
-- x212.2 su canal · 1,062,307 vistas · 2,320 subs · PT59S · [Kratos vs Doom Slayer: nadie esperaba este final #stickman #animation#godofwar#doomslayer](https://youtu.be/TZzHVJLMQQM) — StickClips
-- x192.9 su canal · 77,917 vistas · 977 subs · PT1M11S · [Why He Washed a Rope in RUM #shorts  #history  #animation #stickman](https://youtu.be/1SQ4hMHQr8I) — OddlyTop 👑
-- x133.8 su canal · 665,065 vistas · 1,490 subs · PT1M20S · [المهندس الذي خدع المديرين بفراغ صغير! #قصص #stickman #قصص_حقيقية #history #animation](https://youtu.be/nnA63rsACxc) — ماذا لو؟ | What If 🤯
-- x79.1 su canal · 163,479 vistas · 701 subs · PT14M32S · [Rankeé Cada Payaso Asesino Según Tu Chance De Sobrevivir](https://youtu.be/Fz6ZnMAAOuo) — Ranking del Miedo
-- x47.2 su canal · 62,901 vistas · 241 subs · PT1M35S · [Su último blindaje no fue a una camioneta 💔 | Cobro de Piso E2 · Parte 3 (final)](https://youtu.be/yv92AxsCyt0) — STICK MAN 
-- x46.1 su canal · 104,744 vistas · 4,200 subs · PT1M25S · [Never Appear Too Perfect | 48 Laws, Law 46....#law #mindset #stickman #history](https://youtu.be/DPWimohSNUI) — The Indian Edits
-- x41.6 su canal · 3,298,373 vistas · 9,950 subs · PT15S · [Would you survive a punch from your pfp? 😭 | join dihcord in bio](https://youtu.be/XgaPM82b7X4) — JoMOG
-- x37.2 su canal · 64,865 vistas · 27 subs · PT1M14S · [Why did he keep pausing this game show? #animation #history #stickman #storytime](https://youtu.be/f8bk_F5405E) — Murphy's Tales
-- x35.8 su canal · 126,099 vistas · 526 subs · PT58S · [The story of Achilles #achilles #greekmythology #history #stickman #story](https://youtu.be/lj-xmOjc8MQ) — History Guy
-- x29.1 su canal · 163,993 vistas · 5,150 subs · PT40S · [Just an Old Bird](https://youtu.be/1OZJwhH7Bu4) — Drawn Grit
-- x28.1 su canal · 545,724 vistas · 3,830 subs · PT2M47S · [¿Cuánto sobrevivirías en la época de los dinosaurios? #viralshort](https://youtu.be/S4zonSYk8sg) — SOBREVIVEYOU
-- x20.5 su canal · 92,813 vistas · 2,210 subs · PT18M23S · [¿Cómo Sobrevivirías 5 Años en el Búnker de un Multimillonario?](https://youtu.be/mloKllIbJxI) — Dan Sobrevive
-- x20.4 su canal · 1,829,013 vistas · 4,890 subs · PT1M16S · [Could You Survive The Top Gun Maverick Mission? ✈️](https://youtu.be/6I_5VjffwMU) — radar hq
-- x19.1 su canal · 1,712,053 vistas · 4,890 subs · PT1M18S · [Could You Survive Ejecting From a Fighter Jet? ✈️](https://youtu.be/jvMYuGlz5vg) — radar hq
-- x16.8 su canal · 597,451 vistas · 6,210 subs · PT2M20S · [El Silbón vs Krampus & Cerberus… Can You Survive Christmas Eve? 🔔 #shorts #horror](https://youtu.be/_slP4ubE5W8) — ClipCentral123
-- x16.7 su canal · 126,526 vistas · 3,220 subs · PT52S · [My Dad Captured A Whole City... ALONE 😳💔 #shorts#history #stickman](https://youtu.be/snNI1TaKUok) — Red Scarf Stories 
-- x15.5 su canal · 97,265 vistas · 1,570 subs · PT36S · [Il a juste posé son vélo… et Paris s'en souvient encore 😯 #animation #humour #stickman #histoire](https://youtu.be/sFoLCFFdDIU) — Histoires dessinées
-- x13.3 su canal · 1,057,947 vistas · 9,950 subs · PT15S · [Would you survive a punch from your pfp? pt 4💀](https://youtu.be/dxtfWT2ro74) — JoMOG
-- x11.5 su canal · 57,617 vistas · 2,320 subs · PT59S · [DC ganó el juicio… y Marvel se quedó con el nombre #historias #stickman #funny #humor #viral](https://youtu.be/Buwu60nxjvk) — StickClips
-- x10.9 su canal · 701,775 vistas · 6,560 subs · PT32M6S · [Why You WOULDN'T Survive "A Quiet Place Part II"](https://youtu.be/c3lE94vlZlo) — Slice of Cinema
-- x9.7 su canal · 620,093 vistas · 6,560 subs · PT31M59S · [Why You WOULDN'T Survive "Krampus"](https://youtu.be/3QXa6ZNIwhs) — Slice of Cinema
-- x5.7 su canal · 154,101 vistas · 4,370 subs · PT22S · [Cuánto SOBREVIVIRÍAS Comiendo SOLO SUSHI](https://youtu.be/7bBU2VVZUis) — Historiass Que Venden
-- 627,289 vistas · 1,200 subs · PT1M22S · [You Accidentally Wake Up a Hibernating Bear… Now What? 🐻😳 #shorts #blizzard #Shorts #BearAttack](https://youtu.be/lPsJV6SEv1Q) — Final Scenario
-- 176,040 vistas · 68 subs · PT1M28S · [Ever Wondered Why Roads Are Made of Tar? #stickman #animation](https://youtu.be/DezRPbpGkJs) — Outlasted
+- x2799.4 su canal · 820,233 vistas · 865 subs · PT1M41S · [Hide One Needle, Win $100 Million (Could You Survive 30 Days?)](https://youtu.be/-r4G61wh3dI) — Doop Create
+- x1772.9 su canal · 955,616 vistas · 4,950 subs · PT1M27S · [¿Sobrevivirías a un día en los 80?](https://youtu.be/K7GcUbOuTLQ) — Lo Que Tuvimos
+- x671.0 su canal · 67,095 vistas · 125 subs · PT1M20S · [Dobló su rifle... y esto fue lo que pasó 🤯 #stickman](https://youtu.be/-_Sc-p5LjiM) — Zonastick
+- x629.1 su canal · 920,722 vistas · 3,780 subs · PT18S · [Ultra Realistic Horror Minecraft RTX 5090: How Long Can You Survive?](https://youtu.be/G68nJLMttn8) — Caarbo
+- x308.1 su canal · 1,092,830 vistas · 932 subs · PT1M11S · [Why Some Bridges Have Holes in the Road #animation #stickman #facts #history #funny](https://youtu.be/Qnj9fmrHQYo) — Ifinity
+- x228.3 su canal · 2,357,539 vistas · 1,650 subs · PT1M40S · [They Laughed at Him Because They Lived on an Island 🌊 #stickman #history #stickmananimation](https://youtu.be/z1WA9B0Fj_U) — One More Story
+- x198.0 su canal · 1,106,754 vistas · 2,400 subs · PT59S · [Kratos vs Doom Slayer: nadie esperaba este final #stickman #animation#godofwar#doomslayer](https://youtu.be/TZzHVJLMQQM) — Monitos en escena
+- x176.6 su canal · 321,771 vistas · 288 subs · PT1M6S · [Why He Dug the Moat Inside the Castle #shorts](https://youtu.be/I_CrWb3DqR8) — Michael Clips
+- x147.9 su canal · 670,298 vistas · 1,560 subs · PT1M20S · [المهندس الذي خدع المديرين بفراغ صغير! #قصص #stickman #قصص_حقيقية #history #animation](https://youtu.be/nnA63rsACxc) — ماذا لو؟ | What If 🤯
+- x136.8 su canal · 81,370 vistas · 993 subs · PT1M11S · [Why He Washed a Rope in RUM #shorts  #history  #animation #stickman](https://youtu.be/1SQ4hMHQr8I) — OddlyTop 👑
+- x84.9 su canal · 177,460 vistas · 744 subs · PT14M32S · [Rankeé Cada Payaso Asesino Según Tu Chance De Sobrevivir](https://youtu.be/Fz6ZnMAAOuo) — Ranking del Miedo
+- x67.9 su canal · 561,004 vistas · 3,920 subs · PT2M47S · [¿Cuánto sobrevivirías en la época de los dinosaurios? #viralshort](https://youtu.be/S4zonSYk8sg) — SOBREVIVEYOU
+- x63.6 su canal · 63,023 vistas · 243 subs · PT1M35S · [Su último blindaje no fue a una camioneta 💔 | Cobro de Piso E2 · Parte 3 (final)](https://youtu.be/yv92AxsCyt0) — STICK MAN 
+- x52.9 su canal · 65,409 vistas · 1,930 subs · PT1M5S · [La banca que nadie debía tocar 🖐️ #Shorts](https://youtu.be/OXM5ejPrCbs) — @Alfa_Omega
+- x50.0 su canal · 688,792 vistas · 3,790 subs · PT52M25S · [30 Days in an Advanced RV During a Zombie Apocalypse](https://youtu.be/Q3jwbXHu-P8) — Your Imaginary Life
+- x46.9 su canal · 79,877 vistas · 27 subs · PT1M14S · [Why did he keep pausing this game show? #animation #history #stickman #storytime](https://youtu.be/f8bk_F5405E) — Murphy's Tales
+- x45.9 su canal · 71,134 vistas · 1,920 subs · PT45M32S · [¿Sobrevivirías a la Edad de Hielo? Despiertas hace 20.000 años](https://youtu.be/0QkAqMQIj3I) — PALEOMIRA 
+- x39.8 su canal · 601,143 vistas · 5,120 subs · PT52S · [My Dad Captured A Whole City... ALONE 😳💔 #shorts#history #stickman](https://youtu.be/snNI1TaKUok) — Red Scarf Stories 
+- x36.6 su canal · 119,498 vistas · 4,470 subs · PT1M25S · [Never Appear Too Perfect | 48 Laws, Law 46....#law #mindset #stickman #history](https://youtu.be/DPWimohSNUI) — The Indian Edits
+- x25.2 su canal · 1,890,568 vistas · 4,950 subs · PT1M16S · [Could You Survive The Top Gun Maverick Mission? ✈️](https://youtu.be/6I_5VjffwMU) — radar hq
+- x23.0 su canal · 1,723,579 vistas · 4,950 subs · PT1M18S · [Could You Survive Ejecting From a Fighter Jet? ✈️](https://youtu.be/jvMYuGlz5vg) — radar hq
+- x17.4 su canal · 262,222 vistas · 5,120 subs · PT45S · [My Grandpa Threw Back Live Grenades 😳 #shorts #stickman #history](https://youtu.be/L2uI3MTJ6kM) — Red Scarf Stories 
+- x16.8 su canal · 597,728 vistas · 6,210 subs · PT2M20S · [El Silbón vs Krampus & Cerberus… Can You Survive Christmas Eve? 🔔 #shorts #horror](https://youtu.be/_slP4ubE5W8) — ClipCentral123
+- x9.5 su canal · 708,440 vistas · 7,000 subs · PT32M6S · [Why You WOULDN'T Survive "A Quiet Place Part II"](https://youtu.be/c3lE94vlZlo) — Slice of Cinema
+- x8.5 su canal · 632,013 vistas · 7,000 subs · PT31M59S · [Why You WOULDN'T Survive "Krampus"](https://youtu.be/3QXa6ZNIwhs) — Slice of Cinema
+- x5.7 su canal · 154,179 vistas · 4,380 subs · PT22S · [Cuánto SOBREVIVIRÍAS Comiendo SOLO SUSHI](https://youtu.be/7bBU2VVZUis) — Historiass Que Venden
+- x4.4 su canal · 214,835 vistas · 10,000 subs · PT40S · [Just an Old Bird](https://youtu.be/1OZJwhH7Bu4) — Drawn Grit
+- x1.8 su canal · 88,993 vistas · 10,000 subs · PT40S · [Just an Old Shield](https://youtu.be/dptk2ydwhac) — Drawn Grit
+- 179,946 vistas · 73 subs · PT1M28S · [Ever Wondered Why Roads Are Made of Tar? #stickman #animation](https://youtu.be/DezRPbpGkJs) — Outlasted
+- 136,925 vistas · 230 subs · PT49S · [The Trap That Swallowed 80,000 Romans #shorts #stickman](https://youtu.be/8xh7xICxRY0) — StickMind
 
 ## anime
-- x11194.8 su canal · 1,119,476 vistas · 2,950 subs · PT1M32S · [The NO  1 rule of Shark Tank #entrepreneurship #anime #facts](https://youtu.be/U2iGZleDjpI) — Achievepreneur
-- x2031.1 su canal · 203,114 vistas · 1,600 subs · PT25S · [¡MACKENYU COMO MASH EN LIVE ACTION SERÍA UNA LOCURA! 💪😂 #curiosidades](https://youtu.be/752EgVYvNt8) — Dos Curiosos.
-- x867.0 su canal · 975,322 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
-- x191.2 su canal · 343,502 vistas · 1,800 subs · PT1M5S · [Tu cuerpo ya tiene el Ultra Instinto de Gokú (y así puedes entrenarlo) ⚡🧠](https://youtu.be/k2HkqfHwn-I) — Super Zak
-- x180.0 su canal · 741,307 vistas · 1,250 subs · PT1M36S · [3 Indian Songs Hidden in Japanese Anime! 🇮🇳](https://youtu.be/0_3pejsOC8U) — Factaku
-- x167.9 su canal · 339,218 vistas · 7,490 subs · PT1M1S · [As Cores dos Animes dos Anos 90 Foram um ACIDENTE 🎨](https://youtu.be/3aDg_X4IJVc) — Gunter Sabichão
-- x143.0 su canal · 210,632 vistas · 2,000 subs · PT1M9S · [Anime characters who owned songs 🔥🔥 #anime #animeedit #animeshorts #animefacts #animeshorts](https://youtu.be/djGgCRyuK5A) — sawan.senpai
-- x88.6 su canal · 5,806,539 vistas · 10,000 subs · PT1M1S · [La bandana de Naruto nació por pereza 😳 #shorts](https://youtu.be/DoQVIgeMOsQ) — Mundo Anime PRO
-- x77.2 su canal · 157,935 vistas · 653 subs · PT24S · [Did you know these facts about Aot? #aot #anime #foryoupage](https://youtu.be/pp2DArhNZPI) — kiku.velvet
-- x64.4 su canal · 493,135 vistas · 7,880 subs · PT40S · [Sukuna was innocent 😇 | Jujutsu Kaisen Facts #jjk #core #anime #phonk](https://youtu.be/nF1G0euJvB8) — Shaddy Sensei
-- x58.7 su canal · 155,154 vistas · 3,020 subs · PT12S · [#anime #fypシ#ddlc #dokidokiliteratureclub #facts #theothersideofmakebelieve #dothingsyoudontwanttodo](https://youtu.be/NTjWqJmEaqg) — Aster (flop era)
-- x52.9 su canal · 266,205 vistas · 8,100 subs · PT1M46S · [The One Piece World From Space #shorts](https://youtu.be/bl_5c0Ega_U) — Halfway Animated
-- x38.0 su canal · 563,481 vistas · 4,910 subs · PT13S · [One Piece Mug🍺Link my bio🔗#onepiece #onepiecetcg #anime #mug](https://youtu.be/gYH8cKiHMy8) — DcStudio8
-- x34.3 su canal · 800,822 vistas · 5,640 subs · PT1M · [O BLACK FLASH EXISTE e só dura 0,000001 segundo ⚡](https://youtu.be/jKgtswcBX68) — Salsicha Careca
-- x31.4 su canal · 245,392 vistas · 651 subs · PT1M3S · [Why Shanks’s Crew Has ZERO Devil Fruit Users?! 🤯 #onepiece #anime #shorts](https://youtu.be/CTDWQa70f6E) — AnimeRecap
-- x28.7 su canal · 190,905 vistas · 765 subs · PT12S · [Pure facts, Naruto fans gon cope #onepiece #anime #naruto #hero #design](https://youtu.be/dH3-sms4D9A) — Dubbs A god( Tlk1 on TikTok)
-- x22.2 su canal · 217,993 vistas · 9,400 subs · PT1M1S · [the students who became stronger than their mentors. #narutoshippuden #naruto #shorts #anime #itachi](https://youtu.be/dEm3P864udU) — Vishalverse
-- x19.9 su canal · 177,553 vistas · 4,870 subs · PT1M3S · [O DESENHO que DOMINA cada país do mundo! 🌍🔥 #curiosidades #desenhos  #pangeiabr](https://youtu.be/r8EYCMXf5h8) — Pangeia BR
-- x19.4 su canal · 686,946 vistas · 4,530 subs · PT9S · [Jujutsu Kaisen Hand Signs & Their Hidden Meanings 🔥 | Anime Hand Signs #shorts #anime](https://youtu.be/gV_8DH9nriU) — CREATIVE Words
-- x16.4 su canal · 397,260 vistas · 7,860 subs · PT49S · [How many days to watch One piece... #onepiece #naruto #anime #onepiecefacts #animefacts](https://youtu.be/W0JCawVptf8) — Master Meal
-- x14.9 su canal · 530,612 vistas · 4,530 subs · PT9S · [Jujutsu Kaisen Characters & Their Special Hand Signs! 🔥🤞 #shorts #hand](https://youtu.be/Ifyzuh__2gs) — CREATIVE Words
-- x10.7 su canal · 341,448 vistas · 7,390 subs · PT40S · [Why Shinobu Can't Donate Blood in Japan 🩸 #DemonSlayer #Shorts](https://youtu.be/4LIOwcuXskY) — Heinzenberg
-- x9.3 su canal · 168,736 vistas · 505 subs · PT11S · [Luffy is lucky he never met… #onepiece #onepieceanime #onepieceedit #onepiecemanga #onepiecefacts](https://youtu.be/98hPBag6mIs) — One Piece Abyss
-- x8.6 su canal · 211,733 vistas · 8,340 subs · PT42S · [Kya Ye Kar Paayega?](https://youtu.be/KMhtqh3DW3g) — SENPAI RAM
-- x8.2 su canal · 233,003 vistas · 2,710 subs · PT1M31S · [Alabasta Is Based On India, NOT Egypt!](https://youtu.be/CaJg9Y0LlrI) — Juan Peace | Anime & Manga
-- x7.9 su canal · 309,947 vistas · 3,040 subs · PT7S · [Naruto Characters 😱🍥Parents vs Their Kids | Naruto Family Secrets| Anime Facts #shorts](https://youtu.be/zsoIlcSnsFw) — Mr.lyrixo
-- x6.9 su canal · 183,579 vistas · 7,890 subs · PT26S · [TRANSFORMAÇÕES DE DRAGON BALL QUE POUCOS CONHECEM! 🤯🔥 #shorts](https://youtu.be/wGXRX9NZQE8) — Isekando
-- x5.2 su canal · 168,540 vistas · 6,540 subs · PT1M26S · [Naruto facts you didn't know! #anime](https://youtu.be/kujf1XJIpsI) — Minato Namikaze
-- x3.1 su canal · 202,715 vistas · 10,000 subs · PT55S · [La rubia de Dragon Ball que Toriyama "olvidó" 🤧 #shorts](https://youtu.be/tzzuKy3_3wU) — Mundo Anime PRO
-- x2.8 su canal · 138,150 vistas · 7,600 subs · PT43S · [como usar o teletransporte do goku na vida real! 🎅 #anime #dragonball #goku](https://youtu.be/2A3I_o96CfA) — Rabisco Épico
+- x11194.8 su canal · 1,119,482 vistas · 2,950 subs · PT1M32S · [The NO  1 rule of Shark Tank #entrepreneurship #anime #facts](https://youtu.be/U2iGZleDjpI) — Achievepreneur
+- x2039.5 su canal · 203,950 vistas · 1,930 subs · PT25S · [¡MACKENYU COMO MASH EN LIVE ACTION SERÍA UNA LOCURA! 💪😂 #curiosidades](https://youtu.be/752EgVYvNt8) — Dos Curiosos.
+- x863.2 su canal · 975,415 vistas · 2,100 subs · PT1M31S · [old human's stories day-1 #anime #ai #history #facts #creative #old #story#inspiration#interesting](https://youtu.be/jBfaOt-3W34) — Story_Stream_real
+- x171.6 su canal · 345,177 vistas · 1,930 subs · PT1M5S · [Tu cuerpo ya tiene el Ultra Instinto de Gokú (y así puedes entrenarlo) ⚡🧠](https://youtu.be/k2HkqfHwn-I) — Super Zak
+- x170.4 su canal · 276,921 vistas · 1,410 subs · PT1M18S · [5 animes donde traicionan al protagonista. 🗡️#anime #otaku #berserk #dororo #recomendacionesanime](https://youtu.be/KrpOT_bRGn4) — Sin Rodeos GT
+- x169.7 su canal · 747,117 vistas · 1,320 subs · PT1M36S · [3 Indian Songs Hidden in Japanese Anime! 🇮🇳](https://youtu.be/0_3pejsOC8U) — Factaku
+- x152.2 su canal · 310,964 vistas · 2,330 subs · PT1M21S · [#onepiece #freefireindiacoming #madaraedit #garenafreefire #funny #freefiremaxnewfact](https://youtu.be/5BEnMpvOMPQ) — DC JORD FF
+- x143.8 su canal · 212,481 vistas · 2,010 subs · PT1M9S · [Anime characters who owned songs 🔥🔥 #anime #animeedit #animeshorts #animefacts #animeshorts](https://youtu.be/djGgCRyuK5A) — sawan.senpai
+- x68.1 su canal · 203,212 vistas · 443 subs · PT1M23S · [animes donde el protagonista #Anime #SoloLeveling #ReZero #JujutsuKaisen #ChainsawMan #OshiNoKo](https://youtu.be/ztAqjXn2aZw) — Anime Natsuki
+- x61.4 su canal · 512,016 vistas · 8,460 subs · PT40S · [Sukuna was innocent 😇 | Jujutsu Kaisen Facts #jjk #core #anime #phonk](https://youtu.be/nF1G0euJvB8) — Shaddy Sensei
+- x60.9 su canal · 158,902 vistas · 3,080 subs · PT12S · [#anime #fypシ#ddlc #dokidokiliteratureclub #facts #theothersideofmakebelieve #dothingsyoudontwanttodo](https://youtu.be/NTjWqJmEaqg) — Aster (flop era)
+- x57.7 su canal · 139,382 vistas · 1,180 subs · PT32S · [🔥 Naruto Anime 💫 | Ultimate Question ❓ 🥶 Only Legends Can Answer! 👑 💯 True Naruto Fans Only!](https://youtu.be/qQTBuUIdqrs) — spzanime fact
+- x31.7 su canal · 244,269 vistas · 5,120 subs · PT1M3S · [O DESENHO que DOMINA cada país do mundo! 🌍🔥 #curiosidades #desenhos  #pangeiabr](https://youtu.be/r8EYCMXf5h8) — Pangeia BR
+- x30.9 su canal · 182,710 vistas · 1,060 subs · PT24S · [Did you know these facts about Aot? #aot #anime #foryoupage](https://youtu.be/pp2DArhNZPI) — kiku.velvet
+- x27.8 su canal · 276,222 vistas · 732 subs · PT1M3S · [Why Shanks’s Crew Has ZERO Devil Fruit Users?! 🤯 #onepiece #anime #shorts](https://youtu.be/CTDWQa70f6E) — AnimeRecap
+- x21.2 su canal · 241,758 vistas · 5,940 subs · PT1M31S · [5 Fakta Unik Seputar Jutsu di Naruto  #naruto #animeindonesia #narutoshippuden #anime](https://youtu.be/iuAbyPoYRuA) — Bozai 吉
+- x19.9 su canal · 243,941 vistas · 9,440 subs · PT1M1S · [the students who became stronger than their mentors. #narutoshippuden #naruto #shorts #anime #itachi](https://youtu.be/dEm3P864udU) — Vishalverse
+- x18.4 su canal · 231,366 vistas · 8,610 subs · PT42S · [Kya Ye Kar Paayega?](https://youtu.be/KMhtqh3DW3g) — SENPAI RAM
+- x15.9 su canal · 735,106 vistas · 5,710 subs · PT9S · [Jujutsu Kaisen Hand Signs & Their Hidden Meanings 🔥 | Anime Hand Signs #shorts #anime](https://youtu.be/gV_8DH9nriU) — CREATIVE Words
+- x13.7 su canal · 215,727 vistas · 850 subs · PT12S · [Pure facts, Naruto fans gon cope #onepiece #anime #naruto #hero #design](https://youtu.be/dH3-sms4D9A) — Dubbs A god( Tlk1 on TikTok)
+- x12.2 su canal · 397,345 vistas · 8,750 subs · PT49S · [How many days to watch One piece... #onepiece #naruto #anime #onepiecefacts #animefacts](https://youtu.be/W0JCawVptf8) — Master Meal
+- x12.0 su canal · 554,094 vistas · 5,710 subs · PT9S · [Jujutsu Kaisen Characters & Their Special Hand Signs! 🔥🤞 #shorts #hand](https://youtu.be/Ifyzuh__2gs) — CREATIVE Words
+- x10.4 su canal · 369,432 vistas · 6,730 subs · PT1M26S · [Naruto facts you didn't know! #anime](https://youtu.be/kujf1XJIpsI) — Minato Namikaze
+- x10.3 su canal · 344,911 vistas · 7,520 subs · PT40S · [Why Shinobu Can't Donate Blood in Japan 🩸 #DemonSlayer #Shorts](https://youtu.be/4LIOwcuXskY) — Heinzenberg
+- x8.5 su canal · 236,748 vistas · 2,890 subs · PT1M31S · [Alabasta Is Based On India, NOT Egypt!](https://youtu.be/CaJg9Y0LlrI) — Juan Peace | Anime & Manga
+- x8.1 su canal · 324,611 vistas · 3,360 subs · PT7S · [Naruto Characters 😱🍥Parents vs Their Kids | Naruto Family Secrets| Anime Facts #shorts](https://youtu.be/zsoIlcSnsFw) — Mr.lyrixo
+- x5.3 su canal · 2,315,491 vistas · 6,510 subs · PT52S · [What Colour Are Your Eyes ? #animation #body #science #facts #eyes](https://youtu.be/7KrpVnGboFE) — Rekin
+- x4.5 su canal · 139,290 vistas · 902 subs · PT55S · [#wildlife #birds #animals #is #anime #se #viralvideo ##facts #nature ##amazingfacts](https://youtu.be/FheXDHikp1M) — Cartun_vines
+- x4.4 su canal · 154,397 vistas · 5,180 subs · PT1M32S · [Los Seis Ojos de Gojo: por qué se llaman seis si solo tiene dos JujutsuKaisen #GojoSatoru #SeisOjos](https://youtu.be/zhhkCyHU0_w) — Giro Final
+- x4.2 su canal · 552,610 vistas · 8,180 subs · PT1M56S · [Finito López, el mexicano que Japón volvió anime](https://youtu.be/TVUYD-cLgJg) — Vision Sport
 
 ## roblox
-- x622.7 su canal · 1,399,282 vistas · 1,010 subs · PT14S · [Brookhaven has changed so much..](https://youtu.be/G4dtZkQ2rwg) — Cherriexx
-- x212.8 su canal · 2,972,826 vistas · 7,780 subs · PT58S · [RANKING THE SADDEST ROBLOX MOMENTS PT.3... 😭💔 (GETS CRAZIER EVERY TIME)](https://youtu.be/hGDER-a8UJw) — RagdollCentral
-- x210.3 su canal · 13,295,731 vistas · 9,500 subs · PT8S · [omii was wrong #roblox #memes #funny #animation](https://youtu.be/CXQ4lRJl9ik) — Rk_cartoon_1
-- x136.2 su canal · 1,989,373 vistas · 3,700 subs · PT28S · [Worst car accident #roblox #ragdollsoccer #fyp #famous #dontflop #soccer #carcrash #caraccident](https://youtu.be/oMHsD0bBB6Q) — 𝓡𝓐𝓖𝓓𝓞𝓛𝓛 𝓡𝓞𝓝𝓐𝓛𝓓�
-- x134.8 su canal · 351,950 vistas · 3,370 subs · PT20M42S · [ME ENAMORÉ DE UNA CRIMINAL SUPER TURBIA EN BROOKHAVEN | 👍🧡 Draki Compilación #roblox #brookhaven](https://youtu.be/-lX4NWCR9DE) — Draki Roblox 
-- x133.1 su canal · 1,072,439 vistas · 9,090 subs · PT1M52S · [En este pueblo cada vez que dicen tu NOMBRE ganas 1 DÓLAR 💵](https://youtu.be/QQ5HKAOy-Kw) — JugandoconSantaClaus
-- x129.1 su canal · 4,143,948 vistas · 6,380 subs · PT31S · [#minecraft #roblox #actuación #animation](https://youtu.be/84CCKA0vC0Q) — lukai
-- x113.8 su canal · 2,261,660 vistas · 5,160 subs · PT1M55S · [My brother never made it under the foot… 💔 #roblox #sad #missing](https://youtu.be/pXJoLyRx0hI) — UNEEKLY
-- x105.8 su canal · 3,147,474 vistas · 1,690 subs · PT1M53S · [Photo📸](https://youtu.be/3qvVt00BOYc) — Crovvle
-- x93.1 su canal · 2,580,943 vistas · 9,280 subs · PT2M6S · [NO LE DES UN PAÑUELO 😭](https://youtu.be/heDQYFIANyU) — DARKOUS
-- x85.2 su canal · 2,336,255 vistas · 8,760 subs · PT2M39S · [Got Locked in a Photo Booth | In this town... #roblox #inthistown #robloxstory #lover #animated](https://youtu.be/IdZ8itxXVzY) — RemyStories
-- x82.0 su canal · 1,255,762 vistas · 1,780 subs · PT2M30S · [My Mom Forgot Him Because She Loved Him Most ☔💔](https://youtu.be/F17VB7c5QCo) — THE LUNEX
-- x70.2 su canal · 1,364,974 vistas · 4,940 subs · PT10M28S · [In This Town, EVERYONE Has a RANK | Roblox Animation](https://youtu.be/Rl4Epr6kbdY) — Koozo
-- x57.5 su canal · 1,552,847 vistas · 3,900 subs · PT23S · [It's not that deep bruh 💀 #roblox #scary #ragdollphysics #ragdolls #shorts](https://youtu.be/gbt8cjTXy30) — CAMonman
+- x317.8 su canal · 1,441,327 vistas · 9,660 subs · PT2M57S · [Death Came to Our Wedding. I Asked for One More Song 💔 #lovestory #roblox #robloxstory](https://youtu.be/RAerAAWAvzk) — ElseBlox
+- x258.8 su canal · 1,072,579 vistas · 9,140 subs · PT1M52S · [En este pueblo cada vez que dicen tu NOMBRE ganas 1 DÓLAR 💵](https://youtu.be/QQ5HKAOy-Kw) — JugandoconSantaClaus
+- x206.2 su canal · 3,042,623 vistas · 8,090 subs · PT58S · [RANKING THE SADDEST ROBLOX MOMENTS PT.3... 😭💔 (GETS CRAZIER EVERY TIME)](https://youtu.be/hGDER-a8UJw) — RagdollCentral
+- x198.9 su canal · 755,402 vistas · 2,870 subs · PT1H3M56S · [Xenost — 1 HOUR of the Funniest Roblox Animations 😂](https://youtu.be/g2GjuokVQDI) — stasy1226
+- x194.3 su canal · 1,675,809 vistas · 1,960 subs · PT20S · [I BECAME Smiley in Horror Stories 😱 #roblox #shorts](https://youtu.be/JxJ0TRBtLvM) — 3lg Blox
+- x133.2 su canal · 6,013,098 vistas · 8,680 subs · PT2M32S · [If you Don't Guess Who, you disappear. #usa #roblox #shorts](https://youtu.be/XQxp3_g5QjQ) — Torvik
+- x132.1 su canal · 1,994,937 vistas · 3,740 subs · PT28S · [Worst car accident #roblox #ragdollsoccer #fyp #famous #dontflop #soccer #carcrash #caraccident](https://youtu.be/oMHsD0bBB6Q) — 𝓡𝓐𝓖𝓓𝓞𝓛𝓛 𝓡𝓞𝓝𝓐𝓛𝓓�
+- x95.1 su canal · 2,263,686 vistas · 5,330 subs · PT1M55S · [My brother never made it under the foot… 💔 #roblox #sad #missing](https://youtu.be/pXJoLyRx0hI) — UNEEKLY
+- x86.1 su canal · 2,102,584 vistas · 2,650 subs · PT2M30S · [My Mom Forgot Him Because She Loved Him Most ☔💔](https://youtu.be/F17VB7c5QCo) — THE LUNEX
+- x58.8 su canal · 1,562,992 vistas · 4,010 subs · PT23S · [It's not that deep bruh 💀 #roblox #scary #ragdollphysics #ragdolls #shorts](https://youtu.be/gbt8cjTXy30) — CAMonman
+- x55.7 su canal · 3,476,819 vistas · 7,630 subs · PT18S · [Merry christmas :3 #animation #whimsical](https://youtu.be/OtA0lu2UHac) — Arong
+- x33.9 su canal · 2,622,301 vistas · 6,410 subs · PT57S · [Fingió estar PARALIZADA durante 20 AÑOS 🤯 #historiasreales #animacion #shorts #robloxshorts](https://youtu.be/ux22nwGh2nM) — Olingo
+- x12.8 su canal · 811,746 vistas · 9,150 subs · PT35M59S · [ROBLOX Funny Compilation 😭🎮 Xenost Funniest Roblox Stories #6](https://youtu.be/WIdwiazo3gU) — Odd Blox
+- x12.1 su canal · 436,778 vistas · 4,200 subs · PT46S · [NO SE QUIEN SOY! #brookhaven #roblox #historiaderoblox #shorts #roleplay](https://youtu.be/9K598qFf7SA) — Los Honixtas 2
