@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2026-12-31 · 👍0 · «messi» — en [Maradona desobedeció al Napoli para salvar a un nene #shorts](https://youtu.be/3a4ddYApCU8)
 - **anime-es** 2026-12-31 · 👍0 · «Primero me fijas?» — en [¿Podría Barbanegra ganarle a Barbablanca en su prime? #short](https://youtu.be/Q4eVHfYAZsg)
 - **futbol-es** 2026-12-31 · 👍0 · «Esto por qué el maracanazo solo fue de pedo esto literalmente los humilló demigro y marco a todo Brazil y luego de eso el pobre Brazil no juega igual en el 2018 eliminado 2022 eliminado y 2026 eliminado por noruega 😊» — en [Brasil recibió 4 goles en 6 minutos: el 7 a 1 de Alemania #s](https://youtu.be/LV8UxY6-QP8)
 - **futbol-en** 2026-12-31 · 👍0 · «😅» — en [Haaland Scored 9 Goals in One Match and Still Went Home #sho](https://youtu.be/aoTjO3uPlkw)
