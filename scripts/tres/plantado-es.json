@@ -1,0 +1,28 @@
+{
+ "id": "plantado-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "a",
+  "n",
+  "n u",
+  "r g",
+  "u",
+  "r",
+  "r r"
+ ],
+ "lineas": [
+  "Mi hermanito quería ser alto, y lo planté en Grow a Garden.",
+  "Le puse tierra, lo regué, y le di mucho sol.",
+  "Al otro día no estaba más alto. ¡Eran dos hermanitos!",
+  "Los regué otra vez. ¡Y al otro día eran cuarenta!",
+  "Cuarenta hermanitos, y todos gritando: ¡tengo hambre!",
+  "Mi mamá abrió la puerta, los miró a todos, y dijo: a bañarse.",
+  "Y al final de la fila estaba mi papá, con una maceta. Todo porque..."
+ ]
+}

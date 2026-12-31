@@ -1,0 +1,30 @@
+{
+ "id": "tortilla-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "a",
+  "a n",
+  "i",
+  "u g",
+  "s",
+  "n a",
+  "i",
+  "r r"
+ ],
+ "lineas": [
+  "Le dejé mi huevo de Steal An Egg a mi abuela.",
+  "Valía un millón de monedas. Le dije: cuidalo cinco minutos.",
+  "Volví, y la cocina olía a tortilla.",
+  "¡Abuela, no! ¡Ese huevo valía un millón!",
+  "Y ella me dijo: shhh, que recién se durmió.",
+  "Estaba en el sillón, con gorrito y bufanda. ¡La tortilla era mi merienda!",
+  "Después se rompió el huevo, salió un bichito, la miró, y dijo: ¿abuela?",
+  "Ahora duerme en su falda y a mí ni me mira. Y todo porque..."
+ ]
+}
