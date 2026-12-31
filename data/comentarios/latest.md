@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-en** 2026-12-31 · 👍0 · «Yes messi» — en [Messi Quit Argentina. Six Years Later He Won the World Cup #](https://youtu.be/0mM8a8JZ86Q)
 - **futbol-en** 2026-12-31 · 👍0 · «Ronaldo Messi Neymar sala» — en [Maradona Defied Napoli to Save a Little Boy's Life #shorts](https://youtu.be/dPk0aiXN7ZQ)
 - **futbol-es** 2026-12-31 · 👍0 · «messi» — en [Maradona desobedeció al Napoli para salvar a un nene #shorts](https://youtu.be/3a4ddYApCU8)
 - **anime-es** 2026-12-31 · 👍0 · «Primero me fijas?» — en [¿Podría Barbanegra ganarle a Barbablanca en su prime? #short](https://youtu.be/Q4eVHfYAZsg)
