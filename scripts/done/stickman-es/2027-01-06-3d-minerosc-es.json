@@ -83,5 +83,14 @@
   "reemplaza": {
     "id": "2GPrW5-nVwo",
     "archivo": "scripts/done/stickman-es/2027-01-15-3d-mineros-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "RK1NPm3dX5E"
+    ],
+    "rendered_at": "2026-12-31T09:26:33Z",
+    "publish_at": {
+      "RK1NPm3dX5E": "2027-01-06T18:45:00Z"
+    }
   }
 }
