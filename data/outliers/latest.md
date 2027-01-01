@@ -1,4 +1,4 @@
-# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2026-12-31T18:56Z
+# Outliers (canales ≤10000 subs, videos ≥50000 vistas, últimos 30 días) — 2027-01-01T16:45Z
 
 ## futbol
 - x5437.6 su canal · 5,562,678 vistas · 3,330 subs · PT20S · [A New Generation, Same Old Story! 😂.....#Barcelona #FCBarcelona #UCL #ChampionsLeague #realmadrid](https://youtu.be/ca6snxySKX0) — Football With Roy
@@ -129,17 +129,50 @@
 - x4.2 su canal · 552,610 vistas · 8,180 subs · PT1M56S · [Finito López, el mexicano que Japón volvió anime](https://youtu.be/TVUYD-cLgJg) — Vision Sport
 
 ## roblox
-- x317.8 su canal · 1,441,327 vistas · 9,660 subs · PT2M57S · [Death Came to Our Wedding. I Asked for One More Song 💔 #lovestory #roblox #robloxstory](https://youtu.be/RAerAAWAvzk) — ElseBlox
-- x258.8 su canal · 1,072,579 vistas · 9,140 subs · PT1M52S · [En este pueblo cada vez que dicen tu NOMBRE ganas 1 DÓLAR 💵](https://youtu.be/QQ5HKAOy-Kw) — JugandoconSantaClaus
-- x206.2 su canal · 3,042,623 vistas · 8,090 subs · PT58S · [RANKING THE SADDEST ROBLOX MOMENTS PT.3... 😭💔 (GETS CRAZIER EVERY TIME)](https://youtu.be/hGDER-a8UJw) — RagdollCentral
-- x198.9 su canal · 755,402 vistas · 2,870 subs · PT1H3M56S · [Xenost — 1 HOUR of the Funniest Roblox Animations 😂](https://youtu.be/g2GjuokVQDI) — stasy1226
-- x194.3 su canal · 1,675,809 vistas · 1,960 subs · PT20S · [I BECAME Smiley in Horror Stories 😱 #roblox #shorts](https://youtu.be/JxJ0TRBtLvM) — 3lg Blox
-- x133.2 su canal · 6,013,098 vistas · 8,680 subs · PT2M32S · [If you Don't Guess Who, you disappear. #usa #roblox #shorts](https://youtu.be/XQxp3_g5QjQ) — Torvik
-- x132.1 su canal · 1,994,937 vistas · 3,740 subs · PT28S · [Worst car accident #roblox #ragdollsoccer #fyp #famous #dontflop #soccer #carcrash #caraccident](https://youtu.be/oMHsD0bBB6Q) — 𝓡𝓐𝓖𝓓𝓞𝓛𝓛 𝓡𝓞𝓝𝓐𝓛𝓓�
-- x95.1 su canal · 2,263,686 vistas · 5,330 subs · PT1M55S · [My brother never made it under the foot… 💔 #roblox #sad #missing](https://youtu.be/pXJoLyRx0hI) — UNEEKLY
-- x86.1 su canal · 2,102,584 vistas · 2,650 subs · PT2M30S · [My Mom Forgot Him Because She Loved Him Most ☔💔](https://youtu.be/F17VB7c5QCo) — THE LUNEX
-- x58.8 su canal · 1,562,992 vistas · 4,010 subs · PT23S · [It's not that deep bruh 💀 #roblox #scary #ragdollphysics #ragdolls #shorts](https://youtu.be/gbt8cjTXy30) — CAMonman
-- x55.7 su canal · 3,476,819 vistas · 7,630 subs · PT18S · [Merry christmas :3 #animation #whimsical](https://youtu.be/OtA0lu2UHac) — Arong
-- x33.9 su canal · 2,622,301 vistas · 6,410 subs · PT57S · [Fingió estar PARALIZADA durante 20 AÑOS 🤯 #historiasreales #animacion #shorts #robloxshorts](https://youtu.be/ux22nwGh2nM) — Olingo
-- x12.8 su canal · 811,746 vistas · 9,150 subs · PT35M59S · [ROBLOX Funny Compilation 😭🎮 Xenost Funniest Roblox Stories #6](https://youtu.be/WIdwiazo3gU) — Odd Blox
-- x12.1 su canal · 436,778 vistas · 4,200 subs · PT46S · [NO SE QUIEN SOY! #brookhaven #roblox #historiaderoblox #shorts #roleplay](https://youtu.be/9K598qFf7SA) — Los Honixtas 2
+Marcados «para niños»: 0 de 268 encontrados; 0 de 11 en canales chicos que explotaron; 0 de 4 en canales chicos creados hace menos de 90 días.
+
+- x244.5 su canal · 1,072,647 vistas · 9,170 subs · PT1M52S · [En este pueblo cada vez que dicen tu NOMBRE ganas 1 DÓLAR 💵](https://youtu.be/QQ5HKAOy-Kw) — JugandoconSantaClaus (creado 2013-10-11)
+- x215.9 su canal · 3,078,528 vistas · 8,210 subs · PT58S · [RANKING THE SADDEST ROBLOX MOMENTS PT.3... 😭💔 (GETS CRAZIER EVERY TIME)](https://youtu.be/hGDER-a8UJw) — RagdollCentral (creado 2026-11-20)
+- x142.0 su canal · 6,440,110 vistas · 8,920 subs · PT2M32S · [If you Don't Guess Who, you disappear. #usa #roblox #shorts](https://youtu.be/XQxp3_g5QjQ) — Torvik (creado 2026-11-05)
+- x125.8 su canal · 1,998,320 vistas · 3,770 subs · PT28S · [Worst car accident #roblox #ragdollsoccer #fyp #famous #dontflop #soccer #carcrash #caraccident](https://youtu.be/oMHsD0bBB6Q) — 𝓡𝓐𝓖𝓓𝓞𝓛𝓛 𝓡𝓞𝓝𝓐𝓛𝓓� (creado 2023-06-09)
+- x124.0 su canal · 2,243,465 vistas · 2,750 subs · PT2M30S · [My Mom Forgot Him Because She Loved Him Most ☔💔](https://youtu.be/F17VB7c5QCo) — THE LUNEX (creado 2025-04-09)
+- x98.9 su canal · 3,207,084 vistas · 4,650 subs · PT1M32S · [All I Did Was Push My Sister #roblox #story](https://youtu.be/VljOJarrdPk) — Oofhearted (creado 2026-10-05)
+- x92.0 su canal · 2,264,716 vistas · 5,490 subs · PT1M55S · [My brother never made it under the foot… 💔 #roblox #sad #missing](https://youtu.be/pXJoLyRx0hI) — UNEEKLY (creado 2026-05-20)
+- x27.4 su canal · 829,115 vistas · 6,770 subs · PT1M18S · [EL MEJOR CARRO DE ROBLOX 🏎️ |  #robloxespañol #robloxespañol #roblox #historiaderoblox #brookhaven](https://youtu.be/dOr7ZWgc7Hg) — CINCO BLOX (creado 2013-01-06)
+- x12.7 su canal · 459,643 vistas · 4,510 subs · PT46S · [NO SE QUIEN SOY! #brookhaven #roblox #historiaderoblox #shorts #roleplay](https://youtu.be/9K598qFf7SA) — Los Honixtas 2 (creado 2026-08-11)
+- x11.2 su canal · 405,855 vistas · 4,510 subs · PT53S · [MI MAMÁ ME QUIERE QUITAR A MI NOVIO (parte 2) #brookhaven #roblox #shorts #roleplay #robloxstory](https://youtu.be/jAl2fawP9JM) — Los Honixtas 2 (creado 2026-08-11)
+- x10.2 su canal · 841,375 vistas · 9,760 subs · PT35M59S · [ROBLOX Funny Compilation 😭🎮 Xenost Funniest Roblox Stories #6](https://youtu.be/WIdwiazo3gU) — Odd Blox (creado 2026-11-06)
+
+## infantil
+Marcados «para niños»: 52 de 150 encontrados; 12 de 47 en canales chicos que explotaron; 7 de 28 en canales chicos creados hace menos de 90 días.
+
+- x22989.4 su canal · 2,298,938 vistas · 7,880 subs · PT31S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/lTcYbUGKPDU) — AV StoryMitra (creado 2026-09-10)
+- x20719.9 su canal · 2,071,988 vistas · 7,880 subs · PT31S · [रहस्यमयी ढाबा 😱True Horror Story | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/TONqhoTHVj4) — AV StoryMitra (creado 2026-09-10)
+- x20654.1 su canal · 2,065,407 vistas · 7,880 subs · PT31S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/P_itjGpX3l4) — AV StoryMitra (creado 2026-09-10)
+- x10315.8 su canal · 1,031,577 vistas · 7,880 subs · PT31S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/pt2liFJxPhg) — AV StoryMitra (creado 2026-09-10)
+- x4855.6 su canal · 1,490,669 vistas · 968 subs · PT11S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/DaAlDGf8s-k) — KANKAAL TOONS (creado 2026-11-27)
+- x3692.9 su canal · 2,566,533 vistas · 3,450 subs · PT34S · [Potato Troubled Radish 😂 | Funny Vegetable Comedy Story | 3D Cartoon](https://youtu.be/EPRTPpjrZaU) — LAXMAN K STORY  •  867k  view’s   • 18 hours ago  (creado 2026-10-19) · PARA NIÑOS
+- x2673.6 su canal · 8,705,151 vistas · 5,200 subs · PT2M19S · [🐟 Los Peces en el Río | Villancico infantil de navidad🎄](https://youtu.be/vNdWHUcQb9g) — CorreKids: Las Aventuras de Nico y Mila (creado 2026-04-27) · PARA NIÑOS
+- x1937.2 su canal · 1,251,400 vistas · 6,780 subs · PT59S · [Nadie se queda fuera — Día 14, Parte 4 | La Isla de los Cuentos](https://youtu.be/9GDSNj0Ih3U) — La Isla de los Cuentos (creado 2026-11-12) · PARA NIÑOS
+- x1383.7 su canal · 4,176,117 vistas · 3,950 subs · PT34S · [The Oldest Child Broke Every Wall But One 🧱 #shorts](https://youtu.be/iHHeYixrdBc) — Brick by Brick Labs (creado 2026-11-13)
+- x1292.1 su canal · 1,240,448 vistas · 1,530 subs · PT16S · [Hindi Horror Story |bhoot wala |bhoot walaXcartoon |bhutiya cartoon |Horror cartoon storyHindi](https://youtu.be/AvE4ftXP-OI) — DarkToon Stories6 (creado 2026-08-20)
+- x1187.9 su canal · 2,568,280 vistas · 9,010 subs · PT23M20S · [Mare Hue Papa Ka Message Aaya 😱 | Papa Typing Full Story | Animated Horror Story in Hindi](https://youtu.be/ENmCruqFoJQ) — Batti Bandh | Hindi Horror Stories (creado 2024-02-06)
+- x1143.8 su canal · 3,668,324 vistas · 1,830 subs · PT11S · [👻True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/R9uDjs64woI) —  Foxe 🦊 (creado 2022-11-28)
+- x890.8 su canal · 1,014,578 vistas · 818 subs · PT32S · [Mia y el perrito chino | Rima infantil | Cuentos y Rimas](https://youtu.be/slxzusex794) — Cuentos (creado 2026-10-14) · PARA NIÑOS
+- x675.3 su canal · 2,660,201 vistas · 3,700 subs · PT57S · [True Horror Story |bhoot wala |bhoot walaXcartoon |bhutiya cartoon |Horror cartoon storyHindi](https://youtu.be/cIC2DXfEtdc) — ToonVexa (creado 2026-12-03)
+- x663.5 su canal · 3,887,077 vistas · 3,600 subs · PT2M18S · [My Dad Fell 11 Years Ago. He Hasn't Landed Yet. #story #kids #anime #viral #shorts #trending](https://youtu.be/hP25MbmuBAQ) — RYFI (creado 2026-12-13)
+- x393.1 su canal · 845,917 vistas · 3,770 subs · PT1M48S · [Did You Know This Queen Defeated the East India Company? 🤯 #VeluNachiyar #HistoryFacts #Shorts](https://youtu.be/LBthlcD-lQw) — PixaForge Studio (creado 2025-08-26)
+- x247.2 su canal · 3,114,753 vistas · 8,440 subs · PT26S · [I thought this was a kids game. Game is called cut to fit on Roblox](https://youtu.be/YHHxkgV-N8A) — Moreperplexwuth (creado 2026-03-04)
+- x246.5 su canal · 1,060,949 vistas · 1,370 subs · PT46S · [😱 7:00 PM Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story](https://youtu.be/kg4tMx9VtBY) — Horror no.1 (creado 2026-12-15)
+- x192.6 su canal · 1,122,118 vistas · 4,470 subs · PT54S · [¡Kenzo se despierta convertido en CARACOL! 🐌 ¿Qué será Kenzo hoy? #shorts #kenzo #animación #humor](https://youtu.be/aNNVnYsoXvY) — KENZO (creado 2017-11-16) · PARA NIÑOS
+- x116.5 su canal · 2,309,573 vistas · 1,710 subs · PT52S · [If Your Bed's Already Warm, Don't Get In 🛏️😱 #roblox #robloxstory](https://youtu.be/-qnPh5kdF3o) — BloxByNoah (creado 2026-12-10)
+- x98.9 su canal · 3,207,084 vistas · 4,650 subs · PT1M32S · [All I Did Was Push My Sister #roblox #story](https://youtu.be/VljOJarrdPk) — Oofhearted (creado 2026-10-05)
+- x87.2 su canal · 2,876,753 vistas · 9,310 subs · PT1M47S · [My Whole City Lives On One Tiny Rock 🌊 #inthistown #roblox #robloxstory](https://youtu.be/BnbxumzenU0) — TimmyStories (creado 2026-11-22)
+- x64.9 su canal · 1,347,401 vistas · 1,360 subs · PT1M32S · [भाई की ट्रेन छूट गई! 😱 #shorts #hindikahani #animation #story](https://youtu.be/sa1hjY714Ho) — Paper & Ash Stories (creado 2026-12-18)
+- x56.6 su canal · 1,251,715 vistas · 3,640 subs · PT30S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/CYNXUh3YDsA) — Khooni Drama (creado 2026-11-23)
+- x54.0 su canal · 1,194,471 vistas · 3,640 subs · PT8S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/mKE3muBv7Is) — Khooni Drama (creado 2026-11-23)
+- x47.3 su canal · 1,046,459 vistas · 3,640 subs · PT22S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/q1B3iHbDzzw) — Khooni Drama (creado 2026-11-23)
+- x43.5 su canal · 4,733,542 vistas · 4,990 subs · PT35S · [Trying the weirdest food in Roblox! 🍡😋 #roblox #gaming](https://youtu.be/YcFAN1Al0Z4) — Roll ASMR (creado 2026-12-10)
+- x37.7 su canal · 834,415 vistas · 3,640 subs · PT33S · [😱True Horror Story | bhoot wala | bhoot wala cartoon | bhutiya cartoon | Horror cartoon story Hindi](https://youtu.be/WwRirkbXNGo) — Khooni Drama (creado 2026-11-23)
+- x37.1 su canal · 1,641,547 vistas · 9,790 subs · PT23M22S · [GANV KI DAYAN | Horror Story |Skull Night | Animated Horror Stories](https://youtu.be/nhjA6emKdYg) — Skull Night (creado 2023-11-30)
+- x21.4 su canal · 864,927 vistas · 2,820 subs · PT10M28S · [LAALTEN - Hindi Horror Story for 16+ | 3D Animated Horror Short Film](https://youtu.be/-gTcUzCTGuc) — After Midnight Stories (creado 2026-04-11)
