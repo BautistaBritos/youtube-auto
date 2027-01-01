@@ -1,0 +1,83 @@
+{
+  "id": "2027-01-13-3d-anticiterac-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "Indiana Jones buscaba esta máquina y existe: tiene 2.000 años",
+  "description": "En 1900 unos buzos griegos que buscaban esponjas encontraron un barco hundido hace dos mil años frente a la isla de Anticitera. Entre las estatuas había un pedazo de bronce que resultó ser una máquina con engranajes: mostraba la posición del Sol y la Luna, anunciaba eclipses y hasta marcaba los Juegos Olímpicos. La última película de Indiana Jones se inspira en ella. La verdadera está en el Museo Arqueológico Nacional de Atenas. Fotos y piezas: Freeth et al. 2021, Kotsanas/Denexeitelos (CC BY 4.0), B. Foley (CC BY-SA 3.0), marsupium (CC BY-SA 2.0), X. Moussas y Moravec (CC BY-SA 4.0), Marsyas (CC BY 2.5), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+  "comment_q": "¿Quién la habrá construido?",
+  "hashtags": [
+    "#anticitera",
+    "#indianajones",
+    "#grecia",
+    "#arqueologia",
+    "#inventos",
+    "#antiguedad",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "mecanismo de anticitera",
+    "anticitera",
+    "indiana jones",
+    "dial del destino",
+    "primera computadora",
+    "computadora mas antigua del mundo",
+    "antigua grecia",
+    "arqueologia",
+    "inventos antiguos",
+    "naufragio",
+    "misterios de la historia",
+    "casos reales",
+    "historia real",
+    "lo que oculto la historia",
+    "misterios",
+    "historia",
+    "misterios sin resolver",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Indiana Jones buscaba esta máquina y existe: tiene 2.000 años",
+      "hook": "¡TIENE 2.000 AÑOS!",
+      "description": "En 1900 unos buzos griegos que buscaban esponjas encontraron un barco hundido hace dos mil años frente a la isla de Anticitera. Entre las estatuas había un pedazo de bronce que resultó ser una máquina con engranajes: mostraba la posición del Sol y la Luna, anunciaba eclipses y hasta marcaba los Juegos Olímpicos. La última película de Indiana Jones se inspira en ella. La verdadera está en el Museo Arqueológico Nacional de Atenas. Fotos y piezas: Freeth et al. 2021, Kotsanas/Denexeitelos (CC BY 4.0), B. Foley (CC BY-SA 3.0), marsupium (CC BY-SA 2.0), X. Moussas y Moravec (CC BY-SA 4.0), Marsyas (CC BY 2.5), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+      "comment_q": "¿Quién la habrá construido?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+19%"
+      ],
+      "lineas": [
+        "La computadora más antigua del mundo salió del fondo del mar.",
+        "Año 1900. Unos buzos que buscaban esponjas encuentran un barco hundido hace dos mil años.",
+        "Había estatuas y joyas. Y un pedazo de bronce, que a nadie le importó.",
+        "Hasta que se partió. Adentro tenía engranajes.",
+        "Mostraba dónde iban a estar el Sol y la Luna. ¡Y anunciaba los eclipses!",
+        "Suscribite, porque ahora viene lo más raro.",
+        "Marcaba hasta los Juegos Olímpicos.",
+        "Nada tan complejo volvió a aparecer en unos mil años.",
+        "Por eso Indiana Jones la persigue en su última película. La verdadera está en un museo de Atenas.",
+        "¿Quién la hizo? Todavía no se sabe. ¿Vos qué creés?",
+        "Porque, aunque parezca mentira:"
+      ],
+      "credits": [],
+      "plan": "anticitera-c"
+    }
+  ],
+  "publish_at": "2027-01-13T21:00:00Z",
+  "reemplaza": {
+    "id": "J990wy7hWOg",
+    "archivo": "scripts/done/misterios-es/2027-01-13-3d-anticitera-es.json"
+  }
+}

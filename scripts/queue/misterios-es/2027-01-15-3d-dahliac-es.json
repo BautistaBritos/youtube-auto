@@ -1,0 +1,80 @@
+{
+  "id": "2027-01-15-3d-dahliac-es",
+  "channel": "misterios-es",
+  "engine": "tres",
+  "title": "Dalia Negra: 80 años después, nadie sabe quién la mató",
+  "description": "El 15 de enero de 1947 encontraron en Los Ángeles el cuerpo de una mujer sin identificar. La policía mandó sus huellas al FBI por un sistema parecido al fax, y 56 minutos después tuvieron un nombre: Elizabeth Short, de 22 años. Los diarios la llamaron la Dalia Negra. Hubo decenas de confesiones falsas y más de 150 sospechosos, pero nunca acusaron a nadie. Ochenta años después, el caso sigue sin resolverse. Fotos: Policía de Los Ángeles y Tichnor Brothers (dominio público), Los Angeles Times (CC BY 4.0), Cámara de Comercio de Los Ángeles (CC BY-SA 3.0) y DarkCryst (CC BY 2.5), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+  "comment_q": "¿Se va a resolver algún día?",
+  "hashtags": [
+    "#dalianegra",
+    "#casosreales",
+    "#losangeles",
+    "#fbi",
+    "#sinresolver",
+    "#truecrime",
+    "#misterios",
+    "#historiareal",
+    "#casosreales",
+    "#fotoshistoricas",
+    "#sabiasque",
+    "#documental",
+    "#shorts"
+  ],
+  "tags": [
+    "dalia negra",
+    "la dalia negra",
+    "elizabeth short",
+    "caso sin resolver",
+    "casos reales",
+    "crimen sin resolver",
+    "fbi",
+    "los angeles 1947",
+    "misterios sin resolver",
+    "historia real",
+    "true crime español",
+    "lo que oculto la historia",
+    "misterios de la historia",
+    "misterios",
+    "historia",
+    "casos sin resolver",
+    "enigmas",
+    "documental",
+    "historia oculta",
+    "fotos historicas",
+    "sabias que",
+    "shorts de misterio"
+  ],
+  "segments": [],
+  "shorts": [
+    {
+      "title": "Dalia Negra: 80 años después, nadie sabe quién la mató",
+      "hook": "SIN RESOLVER",
+      "description": "El 15 de enero de 1947 encontraron en Los Ángeles el cuerpo de una mujer sin identificar. La policía mandó sus huellas al FBI por un sistema parecido al fax, y 56 minutos después tuvieron un nombre: Elizabeth Short, de 22 años. Los diarios la llamaron la Dalia Negra. Hubo decenas de confesiones falsas y más de 150 sospechosos, pero nunca acusaron a nadie. Ochenta años después, el caso sigue sin resolverse. Fotos: Policía de Los Ángeles y Tichnor Brothers (dominio público), Los Angeles Times (CC BY 4.0), Cámara de Comercio de Los Ángeles (CC BY-SA 3.0) y DarkCryst (CC BY 2.5), vía Wikimedia Commons. Algunas escenas son recreaciones con IA y están indicadas en pantalla.",
+      "comment_q": "¿Se va a resolver algún día?",
+      "escena": "fotos",
+      "voz": [
+        "es-MX-JorgeNeural",
+        "+14%"
+      ],
+      "lineas": [
+        "Dalia Negra: ochenta años después, nadie sabe quién la mató.",
+        "Los Ángeles, 1947. Encuentran el cuerpo de una mujer, y nadie sabe quién es.",
+        "La policía manda sus huellas por una especie de fax antiguo.",
+        "Cincuenta y seis minutos después, el FBI tiene un nombre: Elizabeth Short, de veintidós años.",
+        "Los diarios la llamaron la Dalia Negra, y fue tapa todos los días.",
+        "Suscribite, porque acá todo se complica.",
+        "Decenas de personas dijeron: fui yo. Eran confesiones falsas.",
+        "Hubo más de ciento cincuenta sospechosos. Nunca acusaron a nadie.",
+        "¿Se va a resolver algún día? Comentá qué pensás.",
+        "Porque, por ahora:"
+      ],
+      "credits": [],
+      "plan": "dahlia-c"
+    }
+  ],
+  "publish_at": "2027-01-15T21:00:00Z",
+  "reemplaza": {
+    "id": "nUBYw935d6M",
+    "archivo": "scripts/done/misterios-es/2027-01-15-3d-dahlia-es.json"
+  }
+}
