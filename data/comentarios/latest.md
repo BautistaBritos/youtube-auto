@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **futbol-es** 2027-01-01 · 👍0 · «Primero» — en [Dejó inconsciente a un rival en un Mundial y no hubo ni falt](https://youtu.be/AJk5b4a-YmU)
 - **anime-en** 2026-12-31 · 👍0 · «And they say one peicw pacing is bad» — en [Goku vs Frieza: The 5 Minutes That Lasted Almost an Hour #sh](https://youtu.be/-Y-htpuIfgo)
 - **misterios-es** 2026-12-31 · 👍1 · «Es la prima de la mamá de CLAUDIA S» — en [Anastasia: la mujer que engañó al mundo durante 60 años #sho](https://youtu.be/w8K5lErdCf8)
 - **misterios-es** 2026-12-31 · 👍0 · «¿Vos le hubieras creído?
