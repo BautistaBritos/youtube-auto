@@ -4,6 +4,8 @@ Ideas para los 6 canales, ordenadas por potencial dentro de cada sección (prime
 después lo "evergreen" que siempre funciona según `data/outliers/latest.md`). Ya se descartaron los temas hechos o en
 cola (`scripts/done|queue|espera`, `data/historial.md`).
 
+**Lo último (1/1/2027): `guias/temas-2027-01-01.md`** — 16 ideas de Roblox y 3 temas por canal con fuentes; empezar por ahí.
+
 Reglas al usarlas:
 - Los datos de abajo están confirmados en la fuente enlazada. **Si un dato no figura acá, no se pone en el guion**
   sin verificarlo antes. Cuando las fuentes no coinciden, se indica qué cifra es segura y cuál no.
