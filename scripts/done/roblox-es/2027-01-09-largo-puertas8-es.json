@@ -294,5 +294,14 @@
     }
   ],
   "segments": [],
-  "shorts": []
+  "shorts": [],
+  "result": {
+    "short_ids": [],
+    "rendered_at": "2027-01-01T03:03:43Z",
+    "duration": 326.16599999999994,
+    "video_id": "z2wYLm-k-Ho",
+    "publish_at": {
+      "z2wYLm-k-Ho": "2027-01-09T14:00:00Z"
+    }
+  }
 }
