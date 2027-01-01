@@ -2,6 +2,9 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2027-01-01 · 👍0 · «One small correction with One Piece. In the anime Marshall D. Teach, Teach is his first name. The name placement is surnames first, like in Japan. Confusing when they have non-Japanese sounding names.
+
+Funny enough in One Piece, Whitebeard's name is Edward Newgate, and given Whitebeard and Blackbear» — en [One Piece's Blackbeard Was Real and His End Was Brutal #shor](https://youtu.be/Rh20qowyeFw)
 - **futbol-es** 2027-01-01 · 👍0 · «Roja!!!» — en [Dejó inconsciente a un rival en un Mundial y no hubo ni falt](https://youtu.be/AJk5b4a-YmU)
 - **futbol-es** 2027-01-01 · 👍0 · «Primero» — en [Dejó inconsciente a un rival en un Mundial y no hubo ni falt](https://youtu.be/AJk5b4a-YmU)
 - **anime-en** 2026-12-31 · 👍0 · «And they say one peicw pacing is bad» — en [Goku vs Frieza: The 5 Minutes That Lasted Almost an Hour #sh](https://youtu.be/-Y-htpuIfgo)
