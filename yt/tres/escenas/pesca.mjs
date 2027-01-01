@@ -1,10 +1,13 @@
 // Fish It: pesqué algo que no era un pez. Era la abuela... y abajo había un monstruo buenísimo.
 import {T,clamp,lerp,inv,smooth,easeOut,back,hash,group,mesh,V} from '../lib.mjs';
 import {rbx,pueblo,mar,LUZ,cub,plast,plano,Bicho,COMIDA,enMano} from '../roblox.mjs';const PI=Math.PI;
+export function monstruo(R){
+ const mon=R.actor(new Bicho({w:5.2,h:4.6,d:4.2,color:'#22b3a6',panza:'#d0fae6',cresta:'#ff8a5a',alas:'#1a9488',cara:.74,cy:.68,ceja:'#0f6a60',cejota:18,pelos:0,sx:100}));
+ for(let i=0;i<9;i++)mon.cu.add(cub(.55+.3*hash(i),.12,.5+.3*hash(i+4),'#178f84',[(hash(i+9)-.5)*4,4.55,(hash(i+2)-.5)*3],{rad:.05}));for(const e of[-1,1])mon.cu.add(cub(.5,1.1,.9,'#ff8a5a',[e*2.75,3.4,-.3],{rad:.12,r:[0,0,e*-.6]}),cub(.36,.8,.7,'#ffb08a',[e*2.95,3.5,.0],{rad:.1,r:[0,0,e*-.6]}));mon.som.visible=false;return mon}
 export async function crear(voz,w0,h0){const R=rbx(voz,w0,h0,{R:15}),P=pueblo(R),{l,S,s,pon,golpeCam,tr}=R,{q,hud,chat}=P,EN=voz.lang==='en',M=R.mapa(mar(R));M.isla.visible=false;M.barco.visible=false;
  const ag=(k='dia',o)=>{M.g.visible=true;R.amb(o||LUZ[k],0,1)},negro={a:'#071026',b:'#1c3a66',f:['#0c2040',10,46],sol:['#8ab0ff',.8,[-5,10,6]],hem:['#5a7ad8','#0a1c38',.6],con:['#7a90ff',.35]};
- const tino=R.actor('tino'),luna=R.actor('luna'),abu=R.actor('abuela'),mon=R.actor(new Bicho({w:5.2,h:4.6,d:4.2,color:'#22b3a6',panza:'#d0fae6',cresta:'#ff8a5a',alas:'#1a9488',cara:.74,cy:.68,ceja:'#0f6a60',cejota:18,pelos:0,sx:100}));
- for(let i=0;i<9;i++)mon.cu.add(cub(.55+.3*hash(i),.12,.5+.3*hash(i+4),'#178f84',[(hash(i+9)-.5)*4,4.55,(hash(i+2)-.5)*3],{rad:.05}));for(const e of[-1,1])mon.cu.add(cub(.5,1.1,.9,'#ff8a5a',[e*2.75,3.4,-.3],{rad:.12,r:[0,0,e*-.6]}),cub(.36,.8,.7,'#ffb08a',[e*2.95,3.5,.0],{rad:.1,r:[0,0,e*-.6]}));mon.som.visible=false;
+ const tino=R.actor('tino'),luna=R.actor('luna'),abu=R.actor('abuela'),mon=monstruo(R);
+
  const cola=R.cosa((()=>{const g=group();for(let i=0;i<7;i++)g.add(cub(.95-.09*i,.6,.8-.07*i,'#22b3a6',[0,.5*i,0],{rad:.14}));g.add(cub(1.7,.8,.3,'#ff8a5a',[0,3.7,0],{rad:.12}),cub(.7,.7,.32,'#ff8a5a',[-.7,4.1,0],{rad:.12,r:[0,0,.6]}),cub(.7,.7,.32,'#ff8a5a',[.7,4.1,0],{rad:.12,r:[0,0,-.6]}));return g})());
  // antiparras y snorkel de la abuela
  abu.hc.add(cub(.78,.32,.2,'#ff5a3a',[0,.05,.33],{rad:.09}),cub(.66,.2,.05,new T.MeshStandardMaterial({color:'#a8ecff',roughness:.1,transparent:true,opacity:.42}),[0,.05,.44],{rad:.04}),cub(.8,.1,.72,'#22262e',[0,.06,-.02],{rad:.03}),mesh(new T.CylinderGeometry(.055,.055,.95,14),plast('#ffe14d',.4),{p:[.46,.36,.12]}),mesh(new T.CylinderGeometry(.065,.065,.18,14),plast('#ff5a3a',.4),{p:[.46,.86,.12]}));

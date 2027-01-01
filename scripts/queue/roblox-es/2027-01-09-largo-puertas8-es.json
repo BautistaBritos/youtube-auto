@@ -1,0 +1,298 @@
+{
+  "id": "2027-01-09-largo-puertas8-es",
+  "channel": "roblox-es",
+  "engine": "tres",
+  "title": "Abrí 8 PUERTAS secretas de Roblox... y volví con 8 AMIGOS",
+  "description": "Encontré un pasillo secreto adentro de Roblox, con ocho puertas. Cada una lleva a un juego distinto: Steal An Egg, Brookhaven, un obby imposible, Blox Fruits, Adopt Me y Fish It. Y atrás de cada puerta hay un amigo nuevo que quiere venir a mi casa. ¿Entrarán todos? ¡Contalos conmigo!\n\nHistoria original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.",
+  "hashtags": [
+    "#stealanegg",
+    "#brookhaven",
+    "#bloxfruits",
+    "#adoptme",
+    "#fishit",
+    "#obby",
+    "#juegosderoblox",
+    "#roblox",
+    "#historiasderoblox",
+    "#robloxespañol",
+    "#robloxshorts",
+    "#animacionroblox",
+    "#tinocubo",
+    "#animacion3d",
+    "#shorts"
+  ],
+  "tags": [
+    "pelicula de roblox",
+    "roblox pelicula completa",
+    "historias largas de roblox",
+    "puertas roblox",
+    "steal an egg",
+    "brookhaven historia",
+    "blox fruits",
+    "adopt me",
+    "fish it",
+    "roblox",
+    "historias de roblox",
+    "roblox en español",
+    "animacion de roblox",
+    "cuentos de roblox",
+    "roblox shorts",
+    "historia de roblox corta",
+    "roblox divertido",
+    "videos de roblox",
+    "roblox para niños",
+    "tino cubo",
+    "juegos de roblox",
+    "roblox animado",
+    "roblox gracioso"
+  ],
+  "mini": {
+    "fotos": [
+      [
+        "roblox/mini-puertas8-3",
+        0.5,
+        0.55,
+        1.0
+      ],
+      [
+        "roblox/mini-puertas8-1",
+        0.58,
+        0.5,
+        1.25
+      ],
+      [
+        "roblox/mini-puertas8-2",
+        0.5,
+        0.45,
+        1.15
+      ]
+    ],
+    "texto": [
+      "¡NO ABRAS LA 4!"
+    ]
+  },
+  "thumbnail_text": "¡NO ABRAS LA 4!",
+  "publish_at": "2027-01-09T14:00:00Z",
+  "voz": [
+    "en-US-AndrewMultilingualNeural",
+    "+10%"
+  ],
+  "partes": [
+    {
+      "titulo": "Un pasillo secreto con 8 puertas",
+      "escena": "pueblo11",
+      "lineas": [
+        "Ocho puertas de Roblox. ¡Atrás de una, hay una casa con patas!",
+        "Soy Tino. Y hoy encontré un pasillo secreto, adentro de Roblox.",
+        "Cada puerta lleva a un juego distinto. Y en todos me pasó algo imposible.",
+        "Me secuestró una gallina gigante. Y a un cangrejo furioso, le tiré una tostada.",
+        "Pero ojo: atrás de cada puerta hay un amigo nuevo. Y todos quieren venir a mi casa.",
+        "¿Me ayudás a contarlos? ¡Vamos, abrí la primera puerta!"
+      ],
+      "audio": "previews/tres/voz/pueblo11-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    },
+    {
+      "titulo": "Puerta 1: el huevo equivocado (Steal An Egg)",
+      "escena": "huevo",
+      "lineas": [
+        "En este juego de Roblox me robé el huevo equivocado.",
+        "Se llama Steal An Egg: robás un huevo y corrés, antes de que te agarre la mamá.",
+        "Yo vi uno enorme. Dorado. ¡Brillaba! Lo agarré y corrí como nunca.",
+        "En mi base le puse una mantita. Y empezó a romperse...",
+        "Salió un bichito, me miró, y dijo: ¿mamá?",
+        "Suscribite si ya te lo querés quedar.",
+        "Le di de comer. Y creció. Y creció. ¡Y no paraba de crecer!",
+        "Ahora es más grande que mi base. Y cuando alguien viene a robarme...",
+        "me agarra a mí, me mete en el nido, y se sienta arriba.",
+        "Ahora el huevo soy yo. Todo porque..."
+      ],
+      "audio": "previews/tres/voz/huevo-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        -1
+      ],
+      "num": 1,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 2: mi abuela en Brookhaven",
+      "escena": "abuela",
+      "lineas": [
+        "Mi abuela entró a Brookhaven por primera vez.",
+        "Le dije: abuela, en Roblox podés ser lo que quieras. ¡Policía, astronauta, millonaria!",
+        "Eligió una cocina. Y gritó: ¡a comer!",
+        "Vino un jugador. Después, diez. ¡El servidor entero haciendo fila!",
+        "Pero había un chico solo, sentado en la esquina. Nadie le hablaba.",
+        "Mi abuela le llevó un plato y le escribió: acá siempre hay lugar para uno más.",
+        "Suscribite si tu abuela haría lo mismo.",
+        "Al otro día entré, y todos se habían cambiado el nombre. Nieto uno. Nieto dos. Nieto cuarenta y siete.",
+        "¿Y yo? Llegué tarde. Soy Nieto cuarenta y ocho.",
+        "Y todo porque un día..."
+      ],
+      "audio": "previews/tres/voz/abuela-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        6,
+        -1
+      ],
+      "num": 2,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 3: el obby que nadie pasa",
+      "escena": "obby100",
+      "lineas": [
+        "Nadie puede pasar el nivel cien de este obby de Roblox.",
+        "Lo intenté mil veces. Y siempre me caía en el último salto.",
+        "Arriba de todo había un jugador parado. No se movía nunca.",
+        "Pensé: ¡ese sí que es un pro! Y le escribí: ¿cómo llegaste?",
+        "Tardó un montón en contestar: salté hace tres días. Y ahora me da miedo bajar.",
+        "Suscribite si alguna vez te quedaste trabado.",
+        "Entonces salté con todo. ¡Y llegué! Contamos hasta tres, y saltamos juntos.",
+        "¡Caímos en la meta! El premio era una corona. Para uno solo.",
+        "Y él me la puso a mí. Me escribió: yo ya gané un amigo.",
+        "Ahora ayudo a los demás, porque..."
+      ],
+      "audio": "previews/tres/voz/obby100-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        5,
+        -1
+      ],
+      "num": 3,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 4: la fruta de tostadas (Blox Fruits)",
+      "escena": "fruta",
+      "lineas": [
+        "En Blox Fruits comí una fruta, y me tocó la peor.",
+        "Hay frutas de fuego. Hay frutas de hielo. ¡La mía hacía tostadas!",
+        "Todos se rieron. Levanté la mano, y salió una tostada. Con manteca.",
+        "Suscribite si igual la querrías.",
+        "Entonces salió el jefe del mar. ¡Un cangrejo más grande que mi barco!",
+        "Le tiraron fuego. Nada. Le tiraron hielo. Nada.",
+        "Yo cerré los ojos. ¡Y le tiré una tostada!",
+        "El cangrejo la agarró. La olió. ¡Y se puso a llorar!",
+        "Hacía cien años que nadie lo invitaba a desayunar.",
+        "Ahora es mi mejor amigo. ¡Y los de fuego me hacen fila!",
+        "Así que no te rías si alguien te cuenta:"
+      ],
+      "audio": "previews/tres/voz/fruta-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        3,
+        -1
+      ],
+      "num": 4,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 5: el dragón arcoíris (Adopt Me)",
+      "escena": "dragon",
+      "lineas": [
+        "En Adopt Me me ofrecieron la mascota más rara de Roblox.",
+        "Un dragón arcoíris. ¡Gigante! ¡Brillante! Todos me miraban.",
+        "Y sólo me pedían una cosa a cambio: mi perro. El primero que tuve.",
+        "Miré al dragón. Miré a mi perro. Y mi perro me trajo la pelotita.",
+        "Suscribite si ya sabés qué hice.",
+        "¡Le dije que no! Y el chico se puso a llorar.",
+        "Me escribió: yo cambié mi perro por este dragón. Y lo extraño todos los días.",
+        "¿Y sabés quién tenía a su perro? ¡Mi amiga Luna!",
+        "Se lo devolvimos. Y el dragón, ahora, es de los tres.",
+        "Y todo empezó cuando..."
+      ],
+      "audio": "previews/tres/voz/dragon-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 5,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 6: no era un pez (Fish It)",
+      "escena": "pesca",
+      "lineas": [
+        "Pesqué algo en Fish It, y no era un pez.",
+        "La caña se dobló y el barco se inclinó. ¡Casi me caigo al agua!",
+        "Luna gritaba: ¡es el monstruo del mar, soltalo!",
+        "Tiré con más fuerza todavía. Y salió una bota. Y atrás de la bota, ¡un pie!",
+        "Suscribite y te digo de quién era.",
+        "Tiré una vez más. ¡Y salió mi abuela, con snorkel y todo!",
+        "Me dijo: nene, me espantaste el pez. Hace tres horas que lo busco.",
+        "Entonces el agua se puso oscura. Algo gigante nos miraba desde abajo.",
+        "Mi abuela le tiró una galletita. Y el monstruo movió la cola, como un perrito.",
+        "Volvimos a casa arriba del monstruo. Y mañana salimos otra vez, porque la última vez..."
+      ],
+      "audio": "previews/tres/voz/pesca-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 6,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 7: la casa viva (Brookhaven)",
+      "escena": "casaviva",
+      "lineas": [
+        "Compré una casa en Brookhaven por una sola moneda.",
+        "El vendedor me dio la llave, y salió corriendo.",
+        "La primera noche, la casa roncaba. La segunda, estornudó, ¡y me mandó volando al jardín!",
+        "A la tercera mañana abrí la ventana, y estaba en la playa. ¡La casa tenía patas!",
+        "Suscribite, antes de que se me escape.",
+        "La quise devolver. Pero la llave tenía una lista: treinta y siete dueños, todos tachados.",
+        "Todos la habían devuelto. Y a la casa le cayó una lagrimita por la ventana.",
+        "Entonces agarré un marcador, y abajo de todo escribí: Tino, para siempre.",
+        "Si ves una casa corriendo atrás del camión de helados, es la mía. Y pensar que..."
+      ],
+      "audio": "previews/tres/voz/casaviva-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 7,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Puerta 8: la tortuga que nadie quería (Adopt Me)",
+      "escena": "tortuga",
+      "lineas": [
+        "En Adopt Me, nadie quería adoptar a esta mascota.",
+        "Todos querían dragones y unicornios. Y ella era una tortuga. La más lenta del mundo.",
+        "La adopté igual. Tardó un día entero en llegar hasta la puerta.",
+        "Le tiré la pelota el lunes, ¡y me la devolvió el jueves!",
+        "Suscribite, que ella llega en un ratito.",
+        "Una noche la encontré mirando el mar. Extrañaba a su mamá.",
+        "La llevé remando hasta una isla chiquita, pero no había nadie.",
+        "Y entonces, la isla se movió. ¡Y abrió un ojo enorme!",
+        "¡La isla entera era la mamá! Nos llevó de paseo por todo el mar. Despacito, claro.",
+        "Ahora todos quieren una tortuga. Y pensar que..."
+      ],
+      "audio": "previews/tres/voz/tortuga-es/en-US-AndrewMultilingualNeural",
+      "corta": [
+        4,
+        -1
+      ],
+      "num": 8,
+      "rotulo": "PUERTA "
+    },
+    {
+      "titulo": "Ocho amigos y un problema",
+      "escena": "pueblo12",
+      "lineas": [
+        "Ocho puertas, ocho amigos, y un solo problema.",
+        "¡No entraban en mi casa! El pollito gigante se sentó en el techo. Y el cangrejo se metió en la pileta.",
+        "La tortuga todavía estaba llegando.",
+        "Mi papá abrió la puerta, los miró a todos, y la volvió a cerrar despacito.",
+        "Y entonces la casa con patas levantó una pata, como en la escuela.",
+        "¡Claro! ¡Si ella también es una casa! ¡Entraban todos!",
+        "Mi abuela cocinó para cincuenta. Y la tortuga llegó justo para el postre.",
+        "Entré solo a ocho juegos, y volví con ocho amigos.",
+        "¿Con cuál te quedarías vos? Suscribite, que en el pasillo apareció otra puerta."
+      ],
+      "audio": "previews/tres/voz/pueblo12-es/en-US-AndrewMultilingualNeural",
+      "corta": []
+    }
+  ],
+  "segments": [],
+  "shorts": []
+}

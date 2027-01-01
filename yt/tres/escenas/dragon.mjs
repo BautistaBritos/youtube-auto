@@ -1,13 +1,16 @@
 // Adopt Me: el dragón más raro del juego, a cambio de mi primer perro.
 import {T,clamp,lerp,inv,smooth,easeOut,back,hash,group,mesh,sprite} from '../lib.mjs';
 import {rbx,barrio,LUZ,ARCO,Bicho,cub,plast,extra,salto,perrito,papelitos} from '../roblox.mjs';
-export async function crear(voz,w0,h0){const R=rbx(voz,w0,h0,{R:12}),{l,pw,S,s,amb,pon,toma,golpeCam,tr,B,gt}=R;
- const M=R.mapa(barrio(R)),tino=R.actor('tino'),luna=R.actor('luna'),leo=R.actor(extra(4,{piel:'#c98a5c',camisa:'#3aa0ff',pantalon:'#3a3f55',pelo:{tipo:'puntas',color:'#22181a'},iris:'#5a3a1a',pestanas:0})),N=[0,1,2,3,5,6].map(i=>R.actor(extra(i))),dog=perrito(R),pan=perrito(R,{color:'#f6efe4',oreja:'#3a2c28',panza:'#ffffff',mancha:'#3a2c28'});
- // dragón arcoíris propio: cuadrado, blanco nacarado, con crestas y alas de siete colores
+export function dragonArco(R){
  const D=R.actor(new Bicho({w:2.3,h:2.1,d:1.8,color:'#f3ecff',panza:'#ffe9a8',cuernos:'#ffcf3a',patas:'#d8c8ff',pata:.36,cara:.8,cy:.66,cejota:.01,sx:112,sep:1}));
  D.cu.add(cub(1.05,.42,.42,'#e6d8ff',[0,.98,.98],{rad:.15}));for(const e of[-1,1])D.cu.add(mesh(new T.SphereGeometry(.055,10,8),plast('#8a6ac8'),{p:[e*.24,1.06,1.19],cast:false}));
  ARCO.forEach((c,i)=>D.cu.add(cub(.2,.5-.03*Math.abs(i-2),.3,c,[0,2.2-.02*i*i,.62-.26*i],{rad:.07,r:[-.35,0,0]})));const alas=[-1,1].map(e=>{const g=new T.Group();g.position.set(e*1.1,1.55,-.45);ARCO.forEach((c,i)=>{const L=1.75-.15*i,q=group(cub(L,.21,.12,c,[e*L/2,0,0],{rad:.05}));q.rotation.z=e*(.75-.2*i);q.position.y=-.03*i;g.add(q)});D.cu.add(g);return g});
  const cola=group();for(let i=0;i<6;i++)cola.add(cub(.5-.06*i,.42-.05*i,.4,ARCO[i],[0,.3+.09*i*i*.4,-1.0-.32*i],{rad:.1}));D.cu.add(cola);
+ return Object.assign(D,{alas,cola})}
+export async function crear(voz,w0,h0){const R=rbx(voz,w0,h0,{R:12}),{l,pw,S,s,amb,pon,toma,golpeCam,tr,B,gt}=R;
+ const M=R.mapa(barrio(R)),tino=R.actor('tino'),luna=R.actor('luna'),leo=R.actor(extra(4,{piel:'#c98a5c',camisa:'#3aa0ff',pantalon:'#3a3f55',pelo:{tipo:'puntas',color:'#22181a'},iris:'#5a3a1a',pestanas:0})),N=[0,1,2,3,5,6].map(i=>R.actor(extra(i))),dog=perrito(R),pan=perrito(R,{color:'#f6efe4',oreja:'#3a2c28',panza:'#ffffff',mancha:'#3a2c28'});
+ // dragón arcoíris propio: cuadrado, blanco nacarado, con crestas y alas de siete colores
+ const D=dragonArco(R),{alas,cola}=D;
  const dra=(X,Z,ry,c,t,k=1,p={},Y=0)=>{alas.forEach((g,i)=>g.rotation.y=(i?-1:1)*(.18+.28*Math.sin(t*4.2)));cola.rotation.y=.2*Math.sin(t*2.3);pon(D,X,.08*Math.sin(t*2.2)+.08+Y,Z,ry,{sq:.015*Math.sin(t*3),...p},{ceja:.01,...(typeof c==='string'?{ojos:c,sonrie:.8}:c)},t);D.g.scale.setScalar(k)};
  const pel=R.cosa(group(mesh(new T.SphereGeometry(.17,24,18),plast('#ff3a4a',.4)),mesh(new T.TorusGeometry(.166,.022,10,40),plast('#fff',.4)))),bri=R.cosa(group(...[...Array(16)].map((_,i)=>sprite(gt,ARCO[i%7],{s:.4,a:.9})))),pap=papelitos(R.s);R.cosa(pap);
  const brilla=(t,X,Y,Z,r=2.2)=>{bri.visible=true;bri.position.set(X,Y,Z);bri.children.forEach((q,i)=>{const a=i*2.4+t*.5;q.position.set(Math.cos(a)*r*(.6+.4*hash(i)),Math.sin(a*1.3)*r*.75,.6*Math.sin(a));q.scale.setScalar(.2+.35*Math.abs(Math.sin(t*4+i*1.7)))})};
