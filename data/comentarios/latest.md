@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-es** 2027-01-01 · 👍0 · «Pinche chismoso» — en [El pirata real detrás de Zoro de One Piece (y su final) #sho](https://youtu.be/1wYLKqHoreQ)
 - **anime-en** 2027-01-01 · 👍0 · «One small correction with One Piece. In the anime Marshall D. Teach, Teach is his first name. The name placement is surnames first, like in Japan. Confusing when they have non-Japanese sounding names.
 
 Funny enough in One Piece, Whitebeard's name is Edward Newgate, and given Whitebeard and Blackbear» — en [One Piece's Blackbeard Was Real and His End Was Brutal #shor](https://youtu.be/Rh20qowyeFw)
