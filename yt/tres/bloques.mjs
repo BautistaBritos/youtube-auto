@@ -45,7 +45,7 @@ export class Bloque{
   o.extra?.(this);this.pose({});this.cara({})}
  pose(p={}){const r=(g,a=[0,0],s)=>g.rotation.set(-a[0]*D2R,(a[2]||0)*D2R*s,a[1]*D2R*s,'YXZ');const q=p.head||[0,0,0];this.h.rotation.set(-q[0]*D2R,q[1]*D2R,(q[2]||0)*D2R,'YXZ');r(this.aL,p.aL||[4,3],1);r(this.aR,p.aR||[4,3],-1);for(const [g,k,e] of [[this.aL,p.aL,1],[this.aR,p.aR,-1]]){const q=Math.max(0,Math.sin((k?.[1]||0)*D2R))*Math.cos((k?.[2]||0)*D2R);g.position.x=e*(.62-.13*q*q)}/* brazo muy abierto: entra hacia el hombro, sin hueco */r(this.lL,p.lL||[0,1],1);r(this.lR,p.lR||[0,1],-1);this.torso.rotation.set((p.lean||0)*D2R,(p.tw||0)*D2R,(p.lado||0)*D2R);this.up.position.y=.86+(p.y||0);this.som.visible=!p.sinSombra;const s=p.sq||0;this.up.scale.set(1+s*.5,1-s,1+s*.5);return this}
  // ojos: normal | feliz | cerrado | medio | susto | loco; boca 0..1 (apertura), sonrie -1..1, ceja: >0 sube, <0 enojo; sudor/rubor/sombra 0..1
- cara(c={}){const x=this.cx,o=this.o;x.clearRect(0,0,512,512);const t=c.t||0,[mx,my]=c.mira||[0,0],cy=232,sx=o.sx||102;x.lineCap=x.lineJoin='round';
+ cara(c={}){if(Bloque.sonda)return this;const x=this.cx,o=this.o;x.clearRect(0,0,512,512);const t=c.t||0,[mx,my]=c.mira||[0,0],cy=232,sx=o.sx||102;x.lineCap=x.lineJoin='round';
   if(c.rubor){x.fillStyle=`rgba(255,90,90,${.42*c.rubor})`;for(const e of[-1,1]){x.beginPath();x.ellipse(256+e*150,308,44,24,0,0,7);x.fill()}}
   if(c.sombra){const g=x.createLinearGradient(0,20,0,330);g.addColorStop(0,`rgba(40,40,110,${.8*c.sombra})`);g.addColorStop(1,'rgba(40,40,110,0)');x.fillStyle=g;x.beginPath();x.roundRect(6,6,500,330,60);x.fill()}
   for(const e of[-1,1]){const X=256+e*sx,Y=cy,ti=(e>0&&c.ojo2)||c.ojos||'normal';x.save();x.translate(X,Y);x.strokeStyle=x.fillStyle='#17131a';
