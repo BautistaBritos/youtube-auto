@@ -6,6 +6,7 @@ Lee del guion:
   "update_thumbnail": true -> regenera "thumbnails" y reemplaza la del video largo
   "update_date": true -> solo mueve la publicación programada a "publish_at" (no toca nada más)
   "update_title": true -> solo cambia el título de los Shorts
+  "update_meta": true -> solo hashtags y tags (más "frase", un renglón de la descripción)
   shorts[i]: "title", "description", "publish": "now" | "YYYY-MM-DDTHH:MM:SSZ" | "private"
 Los IDs salen de result.video_id / result.short_ids.
 """
@@ -110,6 +111,23 @@ def run(path: Path, log=print):
             except Exception as e:  # noqa: BLE001
                 ok = False
                 log(f"   ✗ título {sid}: {e}")
+        return ok
+    if data.get("update_meta"):  # solo hashtags y tags (y "frase": un renglón que se suma arriba de los hashtags): título, resto de la descripción y fecha quedan igual
+        for sid in r.get("short_ids", []) or [r.get("video_id")]:
+            try:
+                v = yt.videos().list(part="snippet,status", id=sid).execute()["items"][0]
+                sn = {k: v["snippet"][k] for k in ("title", "categoryId", "defaultLanguage", "defaultAudioLanguage") if k in v["snippet"]}
+                par = [x for x in v["snippet"]["description"].split("\n\n") if not x.lstrip().startswith("#")]
+                if data.get("frase") and data["frase"] not in par:
+                    par.append(data["frase"])
+                corto = bool(r.get("short_ids"))
+                sn["description"] = "\n\n".join(par + [" ".join((["#shorts"] if corto else []) + [h for h in hs if h.lower() != "#shorts"][:14])])
+                sn["tags"] = data.get("tags", []) + (["shorts"] if corto else [])
+                yt.videos().update(part="snippet", body={"id": sid, "snippet": sn}).execute()
+                log(f"   ✓ {sid}: «{sn['title']}» con hashtags y tags nuevos (sale {v['status'].get('publishAt', 'ya publicado')})")
+            except Exception as e:  # noqa: BLE001
+                ok = False
+                log(f"   ✗ meta {sid}: {e}")
         return ok
     for sh, sid in zip(data.get("shorts", []) if data.get("update_shorts", True) else [], r.get("short_ids", [])):
         title = sh["title"] if "#shorts" in sh["title"].lower() else f"{sh['title'][:88]} #shorts"

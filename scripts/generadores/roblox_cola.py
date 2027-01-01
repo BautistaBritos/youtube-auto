@@ -6,10 +6,11 @@ import sys
 from pathlib import Path
 
 T = json.loads(Path("scripts/generadores/roblox_textos.json").read_text(encoding="utf-8"))
-HS = {"es": "roblox historiasderoblox robloxespañol robloxshorts animacionroblox tinocubo animacion3d shorts", "en": "roblox robloxstory robloxstories robloxshorts robloxanimation tinocube 3danimation shorts"}
-TG = {"es": "roblox, historias de roblox, roblox en español, animacion de roblox, cuentos de roblox, roblox shorts, historia de roblox corta, roblox divertido, videos de roblox, roblox para niños, tino cubo, juegos de roblox, roblox animado, roblox gracioso",
+HS = {"es": "roblox cuentosinfantiles cuentosparaniños historiasderoblox robloxespañol robloxshorts tinocubo animacion3d shorts", "en": "roblox robloxstory robloxstories robloxshorts robloxanimation tinocube 3danimation shorts"}
+TG = {"es": "cuentos infantiles, cuentos para niños animados, cuentos cortos para niños, dibujos animados para niños, roblox, historias de roblox, roblox en español, cuentos de roblox, roblox para niños, roblox shorts, animacion de roblox, tino cubo, juegos de roblox, roblox animado, roblox gracioso",
       "en": "roblox, roblox story, roblox stories, roblox animation, roblox shorts, funny roblox, roblox short story, roblox for kids, tino cube, roblox games, animated roblox story, roblox cartoon, roblox movie"}
 FIN = {"es": "Historia original de ficción con personajes propios, hecha por fans. No es contenido oficial de Roblox.", "en": "An original fictional story with our own characters, made by fans. Not official Roblox content."}
+CUENTO = {"es": "Un cuento animado para chicos, con Tino, Luna y todo el pueblo.", "en": ""}  # los canales chicos «para niños» que explotan se presentan como cuento (1/1, data/outliers)
 SERIE = {"es": "Historias de Roblox", "en": "Roblox Stories"}
 
 
@@ -24,7 +25,7 @@ def main(a):
                 tags.append(t)
                 n += c
         hs = ["#" + h for h in dict.fromkeys((m["hs"] + " " + HS[g]).split())][:15]
-        desc = m["d"] + "\n\n" + FIN[g]
+        desc = "\n\n".join(x for x in (m["d"], CUENTO[g], FIN[g]) if x)
         o = {"id": f"{cuando[:10]}-rb-{idl}", "channel": f"roblox-{g}", "engine": "tres", "title": m["t"], "description": desc, "hashtags": hs, "tags": tags, "segments": [],
              "shorts": [{"title": m["t"], "hook": m["h"], "description": desc, "escena": k, "voz": d["voces"][0], "lineas": d["lineas"], "credits": [],
                          **({"historia": True} if sum(len(x.split()) for x in d["lineas"]) > 125 else {})}],
