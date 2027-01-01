@@ -2,6 +2,8 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **misterios-es** 2027-01-01 · 👍0 · «¿Vos sabías esta historia?
+👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El día que robaron la Mona Lisa y nadie se dio cuenta #short](https://youtu.be/DsfeNoz4YtQ)
 - **anime-es** 2027-01-01 · 👍0 · «Pinche chismoso» — en [El pirata real detrás de Zoro de One Piece (y su final) #sho](https://youtu.be/1wYLKqHoreQ)
 - **anime-en** 2027-01-01 · 👍0 · «One small correction with One Piece. In the anime Marshall D. Teach, Teach is his first name. The name placement is surnames first, like in Japan. Confusing when they have non-Japanese sounding names.
 
