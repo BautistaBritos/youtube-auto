@@ -82,5 +82,14 @@
   "reemplaza": {
     "id": "sDNSs_kr50c",
     "archivo": "scripts/done/misterios-es/2027-01-25-3d-capone-es.json"
+  },
+  "result": {
+    "short_ids": [
+      "riLvf4Ba6BM"
+    ],
+    "rendered_at": "2027-01-01T08:50:01Z",
+    "publish_at": {
+      "riLvf4Ba6BM": "2027-01-25T21:00:00Z"
+    }
   }
 }
