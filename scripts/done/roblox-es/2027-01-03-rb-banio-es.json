@@ -72,5 +72,14 @@
     "name": "Historias de Roblox",
     "n": 46
   },
-  "publish_at": "2027-01-03T18:30:00Z"
+  "publish_at": "2027-01-03T18:30:00Z",
+  "result": {
+    "short_ids": [
+      "uRTmJ1hwIio"
+    ],
+    "rendered_at": "2027-01-01T02:57:40Z",
+    "publish_at": {
+      "uRTmJ1hwIio": "2027-01-03T18:30:00Z"
+    }
+  }
 }
