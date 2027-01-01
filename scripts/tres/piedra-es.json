@@ -1,0 +1,30 @@
+{
+ "id": "piedra-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "n",
+  "r a",
+  "t",
+  "s",
+  "u",
+  "g s",
+  "t",
+  "a r"
+ ],
+ "lineas": [
+  "Cambié mi dragón por una piedra en Adopt Me.",
+  "Todos se rieron de mí. ¡Era una piedra gris, y nada más!",
+  "Igual le puse un moño, la saqué a pasear, y le leí un cuento.",
+  "Y a la noche, la piedra abrió un ojo.",
+  "¡Tembló la casa, tembló la calle, y el pueblo entero empezó a subir!",
+  "¡No era una piedra! Era la punta de la nariz de un gigante dormido.",
+  "Me miró, y me dijo: nadie me había leído un cuento.",
+  "Ahora paseamos los dos, y todos me la quieren cambiar. Y yo me río, porque..."
+ ]
+}

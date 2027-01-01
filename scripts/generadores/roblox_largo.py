@@ -19,6 +19,8 @@ def main(k, g, cuando):
         if 0 < i < len(T["partes"]) - 1:
             sus = [j for j, x in enumerate(d["lineas"]) if x.lower().startswith(("suscribite", "subscribe"))]
             q |= {"num": i, "corta": ([] if i == 1 else sus) + [-1]}
+            if T.get("rotulo"):  # «PUERTA 3» en vez de «DÍA 3»
+                q["rotulo"] = T["rotulo"][g]
         partes.append(q)
     tags = list(dict.fromkeys(x.strip() for x in (m["tg"] + "," + TG[g]).split(",")))
     while sum(len(t) + 3 for t in tags) > 455:

@@ -88,7 +88,7 @@ export const PLANO={cara:[4.6,4.0,1.98,1.98],medio:[6.2,5.6,1.9,1.72],entero:[8.
 export const plano=(R,tipo,x,z,k,t,o={})=>{const[a,b,h,m]=PLANO[tipo],e=o.d||1,dx=o.dx??.25,dy=o.dy||0;R.toma([x+dx,h+dy+(o.alto||0),z+(o.sale?b:a)*e],[x+dx*.4,h+dy+(o.alto||0),z+(o.sale?a:b)*e],[x,m+dy,z],[x,m+dy,z],o.fov||46,t,o.rapido?easeOut(k):k,{s:o.s||0})};
 // todos los momentos en que suena una palabra
 // cartel de capítulo en los videos largos (voz.num): 'DÍA 3' grande al centro, un segundo y medio
-const dia=(R,t,n)=>{const{B,m,W,H}=R,k=B.ap(t,.05,1.75);if(k>.01){const x=R.x;x.save();x.translate(W/2,H*.2);x.scale(k,k);x.rotate(-.05);x.fillStyle='#ff3a4a';x.strokeStyle='#fff';x.lineWidth=12;const w=W*.27,h=H*.17;x.beginPath();x.roundRect(-w/2,-h/2,w,h,34);x.fill();x.stroke();x.fillStyle='#fff';x.font=`900 ${h*.62}px Montserrat`;x.textAlign='center';x.textBaseline='middle';x.fillText(B.tr('DÍA ','DAY ')+n,0,h*.04);x.restore()}};
+const dia=(R,t,n)=>{const{B,m,W,H}=R,k=B.ap(t,.05,1.75);if(k>.01){const x=R.x;x.save();x.translate(W/2,H*.2);x.scale(k,k);x.rotate(-.05);x.fillStyle='#ff3a4a';x.strokeStyle='#fff';x.lineWidth=12;const q=(R.voz.rotulo||B.tr('DÍA ','DAY '))+n,w=W*Math.max(.27,.045*q.length),h=H*.17;x.beginPath();x.roundRect(-w/2,-h/2,w,h,34);x.fill();x.stroke();x.fillStyle='#fff';x.font=`900 ${h*.62}px Montserrat`;x.textAlign='center';x.textBaseline='middle';x.fillText(q,0,h*.04);x.restore()}};
 export const veces=(voz,li,re)=>voz.lineas[li].filter(w=>re.test(w[2].toLowerCase().replace(/[^\p{L}]/gu,''))).map(w=>w[0]);
 // ---------- serie "En este pueblo": barrio + interior y atajos que comparten todos los capítulos ----------
 export function pueblo(R){const{s,amb,pw,l,golpeCam,tr,B}=R,M=R.mapa(barrio(R)),I=R.mapa(interior(R));

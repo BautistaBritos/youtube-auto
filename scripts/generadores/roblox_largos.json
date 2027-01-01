@@ -192,5 +192,109 @@
     "Day 8: the empty town"
    ]
   }
+ },
+ "puertas8": {
+  "partes": [
+   "pueblo11",
+   "huevo",
+   "abuela",
+   "obby100",
+   "fruta",
+   "dragon",
+   "pesca",
+   "casaviva",
+   "tortuga",
+   "pueblo12"
+  ],
+  "rotulo": {
+   "es": "PUERTA ",
+   "en": "DOOR "
+  },
+  "es": {
+   "t": "Abrí 8 PUERTAS secretas de Roblox... y volví con 8 AMIGOS",
+   "d": "Encontré un pasillo secreto adentro de Roblox, con ocho puertas. Cada una lleva a un juego distinto: Steal An Egg, Brookhaven, un obby imposible, Blox Fruits, Adopt Me y Fish It. Y atrás de cada puerta hay un amigo nuevo que quiere venir a mi casa. ¿Entrarán todos? ¡Contalos conmigo!",
+   "hs": "stealanegg brookhaven bloxfruits adoptme fishit obby juegosderoblox",
+   "tg": "pelicula de roblox, roblox pelicula completa, historias largas de roblox, puertas roblox, steal an egg, brookhaven historia, blox fruits, adopt me, fish it",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-puertas8-3",
+      0.5,
+      0.55,
+      1.0
+     ],
+     [
+      "roblox/mini-puertas8-1",
+      0.58,
+      0.5,
+      1.25
+     ],
+     [
+      "roblox/mini-puertas8-2",
+      0.5,
+      0.45,
+      1.15
+     ]
+    ],
+    "texto": [
+     "¡NO ABRAS LA 4!"
+    ]
+   },
+   "titulos": [
+    "Un pasillo secreto con 8 puertas",
+    "Puerta 1: el huevo equivocado (Steal An Egg)",
+    "Puerta 2: mi abuela en Brookhaven",
+    "Puerta 3: el obby que nadie pasa",
+    "Puerta 4: la fruta de tostadas (Blox Fruits)",
+    "Puerta 5: el dragón arcoíris (Adopt Me)",
+    "Puerta 6: no era un pez (Fish It)",
+    "Puerta 7: la casa viva (Brookhaven)",
+    "Puerta 8: la tortuga que nadie quería (Adopt Me)",
+    "Ocho amigos y un problema"
+   ]
+  },
+  "en": {
+   "t": "I Opened 8 SECRET Roblox Doors... and Came Back With 8 FRIENDS",
+   "d": "I found a secret hallway inside of Roblox, with eight doors. Each one takes you to a different game: Steal An Egg, Brookhaven, an impossible obby, Blox Fruits, Adopt Me and Fish It. And behind every door there's a new friend who wants to come to my house. Will they all fit? Count them with me!",
+   "hs": "stealanegg brookhaven bloxfruits adoptme fishit obby robloxgames",
+   "tg": "roblox full movie, long roblox story, roblox doors, steal an egg, brookhaven story, blox fruits, adopt me, fish it",
+   "mini": {
+    "fotos": [
+     [
+      "roblox/mini-puertas8-3",
+      0.5,
+      0.55,
+      1.0
+     ],
+     [
+      "roblox/mini-puertas8-1",
+      0.58,
+      0.5,
+      1.25
+     ],
+     [
+      "roblox/mini-puertas8-2",
+      0.5,
+      0.45,
+      1.15
+     ]
+    ],
+    "texto": [
+     "DON'T OPEN #4!"
+    ]
+   },
+   "titulos": [
+    "A secret hallway with 8 doors",
+    "Door 1: the wrong egg (Steal An Egg)",
+    "Door 2: my grandma in Brookhaven",
+    "Door 3: the obby nobody can beat",
+    "Door 4: the toast fruit (Blox Fruits)",
+    "Door 5: the rainbow dragon (Adopt Me)",
+    "Door 6: that was no fish (Fish It)",
+    "Door 7: the living house (Brookhaven)",
+    "Door 8: the turtle nobody wanted (Adopt Me)",
+    "Eight friends and one problem"
+   ]
+  }
  }
 }
