@@ -1577,7 +1577,7 @@ sitios están bloqueados desde acá): releer la fuente antes de escribir el guio
 - comment_q ES: «¿Quién le gana al ajedrez: Messi o Cristiano?» / EN: «Who wins at chess: Messi or Ronaldo?»
 - Fecha ideal: 5/2 (Cristiano cumple 42 y Neymar 35, el mismo día). — [UEFA](https://www.uefa.com/uefachampionsleague/news/newsid=2207154.html), [El Comercio](https://www.elcomercio.com/deportes/futbol/ronaldo-neymar-craks-cumpleanos-futbol/)
 
-### F42. Pelé fue expulsado y se tuvo que ir el árbitro — Short · DECISIÓN RARÍSIMA
+### F42. HECHO (6/1). Pelé fue expulsado y se tuvo que ir el árbitro — Short · DECISIÓN RARÍSIMA
 - ES: «Pelé fue expulsado... y el que se tuvo que ir fue el árbitro»
 - EN: «Pelé Was Sent Off, but the Referee Was the One Who Left»
 - Gancho ES: «Echaron a Pelé, y el estadio echó al árbitro.» / EN: «The ref sent Pelé off. The crowd sent the ref off.»
@@ -1655,7 +1655,7 @@ sitios están bloqueados desde acá): releer la fuente antes de escribir el guio
 - comment_q ES: «¿Qué personaje sería de tu país?» / EN: «Which character would be from your country?»
 - Fecha ideal: 6 al 12/2, unos días después de A13.
 
-### A17. Majin Boo se llama así por La Cenicienta — Short · DRAGON BALL + DISNEY · fecha útil 15/2 (estreno de 1950)
+### A17. HECHO (6/1). Majin Boo se llama así por La Cenicienta — Short · DRAGON BALL + DISNEY · fecha útil 15/2 (estreno de 1950)
 - ES: «Majin Boo, el villano de Goku, se llama así por La Cenicienta»
 - EN: «Dragon Ball's Majin Buu Got His Name From Disney's Cinderella»
 - Gancho ES: «El villano rosa de Goku se llama como un hechizo de Disney.» / EN: «Goku's scariest villain is named after a Disney song.»

@@ -10,7 +10,7 @@ Son originales sin tocar, pensadas para alguien que se graba hablando. **Acá ma
 ## Lo que medimos (28/12/2026, 140 Shorts de los canales que arrancaron; se actualiza solo en `data/aprendizaje.md`)
 | Regla | Resultado acá | Qué hacemos |
 |---|---|---|
-| Duración | 31-37 s rinde x1,7; 42 s o más, x0,3 | **95-115 palabras por Short; en los nuevos, apuntar a 95-100 (31-33 s).** El validador avisa desde 117 y frena desde 131 |
+| Duración | 28-31 s rompe la pared de las 1.000 vistas en 5 de 22; 32-37 s, en 1 de 60 (medido el 2/1) | **80-92 palabras en español y 85-98 en inglés (28-31 s).** El validador avisa desde ~35 s y frena desde 42,5 s |
 | La pared de las 1.000 | a las 48 h la pasaron por 40 % o más 5 de 15 Shorts 3D de 28-31 s, y sólo 2 de 22 de los más largos (pocos datos) | Ante la duda, sacar una frase. Se sigue solo en la tabla «A igual cantidad de horas» de `data/aprendizaje.md` |
 | Nombre gigante en el título | x1,5 | Siempre, y en las primeras palabras (en el celular se ven ~40 letras) |
 | Nombre gigante en el gancho | x1,4 (no concluyente) | Siempre que se pueda |
