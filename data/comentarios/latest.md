@@ -832,7 +832,3 @@ Luffy is cooked» — en [Gear 5 Luffy vs Goku: Who Actually Wins? #shorts](http
 - **futbol-en** 2026-12-19 · 👍0 · «Mbappé» — en [Mbappé's Room Was Full of Ronaldo Posters #shorts](https://youtu.be/TLXRL75wCdw)
 - **stickman-es** 2026-12-19 · 👍0 · «🎉🎉🎉🎉🎉🎉❤😮» — en [Los vikingos nunca usaron cascos con cuernos #shorts](https://youtu.be/2Jno4oaztuc)
 - **futbol-en** 2026-12-19 · 👍0 · «Cr7» — en [Ronaldo Is 9 Goals From Something No One Has Done #shorts](https://youtu.be/zqWzYkGRdXM)
-- **misterios-es** 2026-12-18 · 👍0 · «Ehhh me fijas plss  soy sub» — en [Sobrevivió a las dos bombas atómicas (y vivió hasta los 93) ](https://youtu.be/huQrMpVZOfE)
-- **futbol-en** 2026-12-18 · 👍0 · «Can you do Andy Najar» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
-- **futbol-en** 2026-12-18 · 👍1 · «OMG THANKS IM SUBBING» — en [Nobody Knew Elijah Just... Until He Scored 3 World Cup Goals](https://youtu.be/VXBi8k11uqA)
-- **futbol-en** 2026-12-18 · 👍2 · «Do Elijah Just pls» — en [Ronaldo's Heart Almost Ended His Career at 15 #shorts](https://youtu.be/0HNVsNKrj_U)
