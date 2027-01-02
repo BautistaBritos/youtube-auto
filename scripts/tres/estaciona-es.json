@@ -1,0 +1,28 @@
+{
+ "id": "estaciona-es",
+ "lang": "es",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "n",
+  "r a",
+  "g",
+  "n",
+  "g a",
+  "r",
+  "r"
+ ],
+ "lineas": [
+  "Mi papá lleva tres horas estacionando en Brookhaven.",
+  "El lugar es enorme. Adelante, atrás, adelante, atrás, ¡y nada!",
+  "Todo el pueblo lo ayuda: ¡dale, dale, dale, pará!",
+  "Mi abuela ya tejió una bufanda de cuatro metros.",
+  "Se hizo de noche, ¡y por fin entró perfecto! Hubo fuegos artificiales, y la gente lloraba.",
+  "Papá bajó, miró la casa, y dijo: uy, no era acá, es en la otra cuadra.",
+  "Así que se volvió a subir, y por eso..."
+ ]
+}

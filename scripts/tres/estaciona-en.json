@@ -1,0 +1,28 @@
+{
+ "id": "estaciona-en",
+ "lang": "en",
+ "voces": [
+  [
+   "en-US-AndrewMultilingualNeural",
+   "+10%"
+  ]
+ ],
+ "emo": [
+  "n",
+  "r a",
+  "g",
+  "n",
+  "g a",
+  "r",
+  "r"
+ ],
+ "lineas": [
+  "My dad has been parking in Brookhaven for three hours.",
+  "The spot is huge. Forward, back, forward, back, and nothing!",
+  "The whole town is helping: come on, come on, come on, stop!",
+  "My grandma already knitted a twelve-foot scarf.",
+  "It got dark, and finally, he parked it perfectly! There were fireworks, and people were crying.",
+  "Dad got out, looked at the house, and said: oops, not here, it's the next street.",
+  "So he got back in the car, and that's why..."
+ ]
+}
