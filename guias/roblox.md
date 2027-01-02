@@ -41,6 +41,8 @@
 
 **Piezas nuevas (2/1):** `estaciona.mjs: descapotable(c)` (auto abierto con volante, el que maneja se ve entero); `zanahoria.mjs: verduras(R)` → zana, papa, broco, toma, cebo (con cara); `camello.mjs: camellos(R)()` (`.va(X,Y,Z,ry,cara,t,{v,cu,mastica,hz…})`, cuello que se estira). En `estornudo.mjs`, `REB` (rayas de cinta) y una última toma que vuelve a pasar todas las anteriores al revés. **El `id` de `scripts/tres/<id>-<lang>.json` lleva el idioma adentro**: si no, la voz se guarda con otro nombre. `visible` tiene que ser booleano: un 0 se dibuja igual (`!!`).
 
+**Sonido automático (2/1, APAGADO):** `yt/tres/sonido.mjs` + `juego.py`: pasos, saltos y carteles suenan solos y la música cambia de ánimo en cada toma. Nadie lo escuchó todavía: se le mandó al usuario el antes y después de «El baño». Si lo aprueba, poner `sonido=1` en `arma` de `roblox.mjs` (en motor-3d y en main). Apagado da audio y video idénticos a antes (comprobado con hipo y zanahoria).
+
 **Para entrar en YouTube Kids** (lo decide YouTube, nadie lo garantiza): final con un valor claro (amistad, compartir, valentía), nada de compras, retos peligrosos, burlas ni engaños; título que cumpla lo que promete; historia que se entienda sola; pocas llamadas a suscribirse (una por Short). Fuente: https://support.google.com/youtube/answer/10774223
 
 **Diario**

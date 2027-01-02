@@ -10,6 +10,8 @@ from pathlib import Path
 
 import numpy as np
 
+from . import juego
+
 SR = 48000
 SFX = Path(__file__).resolve().parents[2] / "assets/sfx"
 
@@ -257,8 +259,8 @@ def _bestia():
 
 FX = {"disparo": _disparo, "burbuja": _burbuja, "geiger": lambda: ruido(.02, 1800, 9000, 0) * env(.02, .0004, .0028), "golpe_grave": _grave, "patada": _patada, "toque": _toque, "paso": lambda: ruido(.12, 200, 1600, .6) * env(.12, .002, .025), "zas": _zas, "subida": lambda: _subida(1.6), "subida_corta": lambda: _subida(1.2),
       "ohh": _ohh, "rugido_estadio": _rugido, "rugido": _bestia, "latido": _latido, "red": _red, "barrida": _barrida, "tachado": _tachado, "brillo": _brillo, "camara": _camara, "silbato": _silbato, "martillo": _martillo, "aplauso": _aplauso,
-      "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones")}
-AMB = {"estadio": gente, "mar": _mar, "viento": _viento, "sotano": lambda s: .7 * ruido(s, 45, 160, .5) * (.6 + .4 * lento(s, .8)) + .3 * _viento(s)}
+      "tic": lambda: tono(2400, .04, (1, .4)) * env(.04, .001, .008), "crujido": _crujido, "campana": _campana, "bocina": _bocina, "llave": _llave, "salpicon": archivo("splash"), "piedras": archivo("stones"), **juego.FX}
+AMB = {"estadio": gente, "mar": _mar, "viento": _viento, "sotano": lambda s: .7 * ruido(s, 45, 160, .5) * (.6 + .4 * lento(s, .8)) + .3 * _viento(s), **juego.AMB}
 
 
 def musica(tipo, dur, c):
@@ -416,7 +418,7 @@ def cuidar_voz(voz, n):
 
 def mezclar(voz, info, video, final):
     info = json.loads(Path(info).read_text())
-    dur = info["dur"]
+    dur, mu = info["dur"], info["musica"]
     n = int(dur * SR)
     fx, amb, cache = np.zeros((n, 2)), np.zeros((n, 2)), {}
     for e in info["sonidos"]:
@@ -443,18 +445,26 @@ def mezclar(voz, info, video, final):
             s = FX[e["f"]]()
             s = cache[e["f"]] = s / (np.abs(s).max() + 1e-9)
         i = max(0, int(e["t"] * SR))
+        if "r" in e or e["f"] in juego.AFINADOS:  # más agudo y corto, o más grave y largo; las notas, en la tonalidad de la música
+            r = e.get("r", 1) * (2 ** (juego.tonalidad(mu["cortes"]) / 12) if e["f"] in juego.AFINADOS and mu["tipo"] == "juego" else 1)
+            s = np.interp(np.arange(int(len(s) / r)) * r, np.arange(len(s)), s)
         s = s[:max(0, n - i)]
-        fx[i:i + len(s)] += (s * e["v"])[:, None]
+        if mu["tipo"] == "juego":
+            s = s * juego.PESO.get(e["f"], 1)
+        p = e.get("p", 0)  # lado en que se ve: -1 izquierda, 1 derecha
+        fx[i:i + len(s)] += (s * e["v"])[:, None] * (1 - max(0, p), 1 + min(0, p))
     tmp = Path(final).with_suffix("")
-    mu = info["musica"]
+    pista = juego.musica_juego(dur, mu["cortes"], mu["animos"]) if mu["tipo"] == "juego" else musica(mu["tipo"], dur, mu["cortes"])
     cuida = cuidar_voz(voz, n)[:, None]
-    escribir(f"{tmp}.mus.wav", (musica(mu["tipo"], dur, mu["cortes"]) * mu.get("v", .5) + amb * .5) * cuida)
+    escribir(f"{tmp}.mus.wav", (pista * mu.get("v", .5) + amb * .5) * cuida)
     escribir(f"{tmp}.fx.wav", np.tanh(fx * .75) * cuida)
+    # en las historias de bloques los efectos siguen la animación: se apartan menos (antes quedaban 35-45 dB debajo de la voz: no se oían) y tienen un tope más bajo en los silencios
+    fx_f = "[3:a]volume=%s,equalizer=f=2600:t=q:w=.9:g=-4,alimiter=limit=%s:level=0[f];[f][k2]sidechaincompress=threshold=0.03:ratio=%s:attack=4:release=200[fd];" % ((.95, .2, 1.8) if mu["tipo"] == "juego" else (.4, .26, 5))
     filtro = ("[1:a]aresample=48000,highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3400:t=q:w=1.1:g=2.5,treble=g=2:f=9000,"
               "acompressor=threshold=-20dB:ratio=3.2:attack=6:release=110:makeup=5dB,aformat=channel_layouts=stereo,apad,asplit=3[v][ka][kb];[ka]atrim=start=0.07,asetpts=PTS-STARTPTS[k];[kb]atrim=start=0.07,asetpts=PTS-STARTPTS[k2];"  # las llaves van 70 ms adelantadas: el fondo se aparta antes de la palabra
               "[2:a]volume=0.5,equalizer=f=2200:t=q:w=.8:g=-4[m];[m][k]sidechaincompress=threshold=0.03:ratio=6:attack=10:release=280[md];"
               # los efectos también se apartan cuando suena la voz (pedido del usuario: que nunca la tapen)
-              "[3:a]volume=0.4,equalizer=f=2600:t=q:w=.9:g=-4,alimiter=limit=0.26:level=0[f];[f][k2]sidechaincompress=threshold=0.03:ratio=5:attack=4:release=200[fd];"
+              + fx_f +
               "[v]volume=1.15[vv];[vv][md][fd]amix=inputs=3:normalize=0:duration=shortest,"
               "loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", voz, "-i", f"{tmp}.mus.wav", "-i", f"{tmp}.fx.wav", "-filter_complex", filtro, "-map", "0:v", "-map", "[a]",
