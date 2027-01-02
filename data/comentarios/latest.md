@@ -2,6 +2,7 @@
 
 Pedidos del público = ideas de Shorts rápidos (responder haciéndolos).
 
+- **anime-en** 2027-01-02 · 👍0 · «Sasuke» — en [Naruto Shares His Name With the Fish Cake in His Ramen #shor](https://youtu.be/unu6TK_JJKk)
 - **anime-es** 2027-01-02 · 👍0 · «Si» — en [Goku grita el nombre de un rey cada vez que hace el Kamehame](https://youtu.be/NJy12uZoraM)
 - **misterios-es** 2027-01-01 · 👍0 · «¿Vos sabías esta historia?
 👇 Y comentá qué querés ver en el próximo video: los más pedidos los hacemos.» — en [El día que robaron la Mona Lisa y nadie se dio cuenta #short](https://youtu.be/DsfeNoz4YtQ)
