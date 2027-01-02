@@ -396,9 +396,10 @@ def musica(tipo, dur, c):
     return x / (np.abs(x).max() + 1e-9)
 
 
-def cuidar_voz(voz, n):
+def cuidar_voz(voz, n, fondo=None):
     """Curva de volumen del fondo: en las palabras que suenan más bajas que el resto (un «te», un «y»), la compresión
-    no llega a correr el fondo; acá se baja lo que le falte a cada una, con entrada y salida suaves."""
+    no llega a correr el fondo; acá se baja lo que le falte a cada una, con entrada y salida suaves. Con `fondo` (la música),
+    también se suaviza el tambor que cae justo encima de una palabra, que es lo que pasa en cada corte; en las pausas pega entero."""
     g, js = np.ones(n), Path(voz).with_suffix(".json")
     if not js.exists():
         return g
@@ -411,6 +412,14 @@ def cuidar_voz(voz, n):
         if r < ref:
             i, k = max(0, int((t - .08) * SR)), min(n, int((z + .05) * SR))
             g[i:k] = np.minimum(g[i:k], max(.2, r / ref))
+    if fondo is not None:
+        b = np.abs(fondo).mean(1) if fondo.ndim > 1 else fondo
+        d = [float(np.sqrt((b[int(t * SR):int(z * SR)] ** 2).mean() + 1e-12)) / max(r, 1e-4) for t, z, r in w]
+        tope = float(np.median(d)) * .85
+        for (t, z, r), q in zip(w, d):
+            if q > tope:
+                i, k = max(0, int((t - .06) * SR)), min(n, int((z + .02) * SR))
+                g[i:k] = np.minimum(g[i:k], max(.15, tope / q))
     f = int(.05 * SR)
     c = np.cumsum(np.concatenate([np.full(f, g[0]), g, np.full(f, g[-1])]))  # promedio móvil: sin saltos ni clics
     return ((c[2 * f:] - c[:-2 * f]) / (2 * f))[:n]
@@ -455,7 +464,7 @@ def mezclar(voz, info, video, final):
         fx[i:i + len(s)] += (s * e["v"])[:, None] * (1 - max(0, p), 1 + min(0, p))
     tmp = Path(final).with_suffix("")
     pista = juego.musica_juego(dur, mu["cortes"], mu["animos"]) if mu["tipo"] == "juego" else musica(mu["tipo"], dur, mu["cortes"])
-    cuida = cuidar_voz(voz, n)[:, None]
+    cuida = cuidar_voz(voz, n, None if mu["tipo"] == "juego" else pista)[:, None]
     escribir(f"{tmp}.mus.wav", (pista * mu.get("v", .5) + amb * .5) * cuida)
     escribir(f"{tmp}.fx.wav", np.tanh(fx * .75) * cuida)
     # en las historias de bloques los efectos siguen la animación: se apartan menos (antes quedaban 35-45 dB debajo de la voz: no se oían) y tienen un tope más bajo en los silencios
