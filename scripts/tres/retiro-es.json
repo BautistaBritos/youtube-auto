@@ -1,0 +1,25 @@
+{
+ "id": "retiro-es",
+ "lang": "es",
+ "channel": "futbol-es",
+ "escena": "retiro",
+ "title": "Cristiano y Messi, ¿el adiós? Lo que dijo CR7 en Dubái",
+ "voces": [
+  [
+   "es-AR-TomasNeural",
+   "+16%"
+  ]
+ ],
+ "lineas": [
+  "Cristiano avisó que él y Messi se retiran muy pronto.",
+  "Lo dijo en Dubái, con un premio en la mano.",
+  "Y que el futuro es de Mbappé, de Yamal, de los más jóvenes.",
+  "Parecía una despedida. Pero mirá los números de 2026.",
+  "Cristiano, con cuarenta y un años: treinta y cinco goles.",
+  "Messi, con treinta y nueve: ¡cuarenta y un goles!",
+  "Suscribite, y hacé la cuenta: entre los dos, ¡setenta y seis goles en un año!",
+  "Y a Cristiano le faltan solo ocho para llegar a mil.",
+  "¿Quién se retira primero? Comentalo.",
+  "Y disfrutalos ahora, porque"
+ ]
+}
