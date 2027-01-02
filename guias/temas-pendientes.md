@@ -4,7 +4,7 @@ Ideas para los 6 canales, ordenadas por potencial dentro de cada sección (prime
 después lo "evergreen" que siempre funciona según `data/outliers/latest.md`). Ya se descartaron los temas hechos o en
 cola (`scripts/done|queue|espera`, `data/historial.md`).
 
-**Lo último (1/1/2027): `guias/temas-2027-01-01.md`** — 16 ideas de Roblox y 3 temas por canal con fuentes; empezar por ahí.
+**Lo último (2/1/2027): `guias/temas-2027-01-02.md`** — 8 cuentos para Tino Cubo sin la palabra Roblox (hecho: A1, el camello), 8 ideas para un posible canal de 13 o más y 2 temas con noticia por canal. Antes: `guias/temas-2027-01-01.md` (16 ideas de Roblox y 3 temas por canal; hechas el 2/1: hipo, huevo de 365 días, estornudo y papá estacionando).
 
 Reglas al usarlas:
 - Los datos de abajo están confirmados en la fuente enlazada. **Si un dato no figura acá, no se pone en el guion**
